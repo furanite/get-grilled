@@ -234,6 +234,12 @@ export default function Setup({ t, lang, index, indexError, custom, pools, onBac
     )
   }
 
+  /** How many categories a section holds, or how many of them are picked. */
+  const countLabel = (list: CategorySummary[]) => {
+    const k = list.filter((c) => picked.includes(c.id)).length
+    return k > 0 ? `${num(k, lang)} ${t.groupPicked}` : num(list.length, lang)
+  }
+
   const card = (c: CategorySummary, i: number) => {
     const order = picked.indexOf(c.id)
     const counts = poolCounts(c.counts, pools[c.id])
@@ -301,14 +307,38 @@ export default function Setup({ t, lang, index, indexError, custom, pools, onBac
               }}>
                 <summary className="group-title">
                   <span>{groupName[g]}</span>
-                  <span className="group-count">
-                    {(() => {
-                      const k = list.filter((c) => picked.includes(c.id)).length
-                      return k > 0 ? `${num(k, lang)} ${t.groupPicked}` : num(list.length, lang)
-                    })()}
-                  </span>
+                  <span className="group-count">{countLabel(list)}</span>
                 </summary>
-                <div className="cat-grid">{list.map((c) => card(c, n++))}</div>
+                {list.some((c) => !c.course) && <div className="cat-grid">{list.filter((c) => !c.course).map((c) => card(c, n++))}</div>}
+                {[...new Set(list.filter((c) => c.course).map((c) => c.course!))].map((code) => {
+                  // A course (e.g. GEEN2211) opens to its parts (C, Python, ...), and each part to its chapters.
+                  // Each level starts with the mix of everything below it.
+                  const inCourse = list.filter((c) => c.course === code)
+                  const title = inCourse.find((c) => c.courseName)?.courseName
+                  const subs = [...new Set(inCourse.filter((c) => c.sub).map((c) => c.sub!))]
+                  const top = [...inCourse.filter((c) => !c.sub && c.mix), ...inCourse.filter((c) => !c.sub && !c.mix)]
+                  return (
+                    <details className="cat-sub" key={code} data-course={code}>
+                      <summary className="sub-title">
+                        <span>{title ? `${title} (${code})` : code}</span>
+                        <span className="group-count">{countLabel(inCourse)}</span>
+                      </summary>
+                      {top.length > 0 && <div className="cat-grid">{top.map((c) => card(c, n++))}</div>}
+                      {subs.map((s) => {
+                        const inSub = inCourse.filter((c) => c.sub === s)
+                        return (
+                          <details className="cat-sub" key={s} data-sub={s}>
+                            <summary className="sub-title">
+                              <span>{s}</span>
+                              <span className="group-count">{countLabel(inSub)}</span>
+                            </summary>
+                            <div className="cat-grid">{[...inSub.filter((c) => c.mix), ...inSub.filter((c) => !c.mix)].map((c) => card(c, n++))}</div>
+                          </details>
+                        )
+                      })}
+                    </details>
+                  )
+                })}
               </details>
             ))
           })()}

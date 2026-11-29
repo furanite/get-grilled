@@ -174,6 +174,8 @@ const GLYPHS: Record<string, () => string> = {
   urdu: () => `<path d="M40 5L17 28l-3 9 9-3L46 11z" stroke-linejoin="round"/><path d="M17 28l6 6" stroke-width="1.6"/><path d="M4 43c5-4 9 1 14-1s7-5 11-3" stroke-linejoin="round"/>`,
   turkish: () => `<path d="M24 26c-7 0-10-5-10-14l5 4 5-8 5 8 5-4c0 9-3 14-10 14z" stroke-linejoin="round"/><path d="M24 26v17"/><path d="M24 37c-3-5-8-6-12-4 3 4 8 5 12 4zM24 35c3-5 8-6 12-4-3 4-8 5-12 4z" stroke-linejoin="round"/>`,
   farsi: () => `<path d="M24 25c-6 0-9-4-9-9 0-3 2-6 5-7 0 3 2 4 4 4s4-1 4-4c3 1 5 4 5 7 0 5-3 9-9 9z" stroke-linejoin="round"/><path d="M20 9c1-2 2.5-3 4-3s3 1 4 3" stroke-width="1.6"/><path d="M24 25v18"/><path d="M24 35c-4-4-9-4-11-1 3 3 8 3 11 1z" stroke-linejoin="round"/>`,
+  pmu: () => `<path d="M4 16L24 8l20 8-20 8z" stroke-linejoin="round"/><path d="M12 20.5V30c0 3 5.4 6 12 6s12-3 12-6v-9.5"/><path d="M40 17.6v12.4"/>${dot(40, 33, 4)}`,
+  python: () => `<path d="M6 15l8.5 9L6 33M19 15l8.5 9-8.5 9" stroke-linejoin="round"/><path d="M32 33h10"/>`,
   custom: () => `<path d="M17.5 17.5a6.5 6.5 0 1 1 9.6 5.7c-2.1 1.2-3.1 2.6-3.1 5v2.3"/>${dot(24, 37, 5)}<circle cx="24" cy="24" r="19" stroke-width="1.6" opacity=".5"/>`,
 }
 
@@ -207,8 +209,20 @@ export function nightIconId(id: string): string {
 /** Built-in ids that share a drawing with another id. */
 const ALIAS: Record<string, string> = { engmath: 'math' }
 
+/** Course chapters share a drawing per part of the course: geen2211-c-loops draws like Code. */
+const COURSE: [RegExp, string][] = [
+  [/^geen2211-(c|cs)(-|$)/, 'code'],
+  [/^geen2211-matlab(-|$)/, 'math'],
+  [/^geen2211-(py|python)(-|$)/, 'python'],
+  [/^geen2211-(ml|machine-learning)(-|$)/, 'ai'],
+  [/^geen2211$/, 'engineers'],
+  [/^cs1(-|$)/, 'code'],
+]
+
 /** The drawing name for an id. Own keys only, so ids like "constructor" never match. */
 function glyphKey(id: string): string | undefined {
+  const course = COURSE.find(([re]) => re.test(id))
+  if (course) return course[1]
   const k = Object.prototype.hasOwnProperty.call(ALIAS, id) ? ALIAS[id] : id
   return Object.prototype.hasOwnProperty.call(GLYPHS, k) ? k : undefined
 }

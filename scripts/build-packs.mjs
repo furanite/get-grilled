@@ -9,6 +9,13 @@
 //   Clue with a picture {img:gate-and.svg} :: Answer   (picture in questions/img/, copied to public/packs/img/)
 //   ## 200 ...
 // Lines starting with # (but not ##) are comments. Exits non-zero on any problem.
+// Course chapters (e.g. GEEN2211) add two lines after "group:":
+//   course: GEEN2211   (the course code the chapter belongs to)
+//   courseName: Engineering Computing   (optional, shown beside the code)
+//   sub: C             (optional: the part of the course, such as a language or machine learning)
+// They are shown nested in setup (course, then part, then chapter), need fewer questions per level,
+// and the build also makes one pack per part ("C, all chapters") and one for the whole course,
+// mixing every chapter's questions. File names sort the chapters into teaching order.
 // Arabic: questions/ar/<same file name> has the same ## headings and one
 // "ClueAr :: AnswerAr" line per question, in the same order as the English file.
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync, cpSync } from 'node:fs'
@@ -73,7 +80,7 @@ export function parsePack(text, file = 'pack') {
       if (cur < 0) errors.push(`${at} unknown level "${v}"`)
       return
     }
-    const m = /^(id|name|nameAr|group):\s*(.+)$/.exec(line)
+    const m = /^(id|name|nameAr|group|course|courseName|sub):\s*(.+)$/.exec(line)
     if (m && cur < 0) { meta[m[1]] = m[2].trim(); return }
     if (cur < 0) { errors.push(`${at} question before any "## level" heading`); return }
     const parts = line.split(/(?<=^|\s)::(?=\s|$)/)
@@ -117,6 +124,10 @@ export function parsePack(text, file = 'pack') {
   if (!meta.id || !/^[a-z0-9-]+$/.test(meta.id)) errors.push(`${file}: missing or invalid "id:"`)
   if (!meta.name) errors.push(`${file}: missing "name:"`)
   if (!GROUPS.includes(meta.group)) errors.push(`${file}: "group:" must be one of ${GROUPS.join(', ')}`)
+  if (!meta.course && (meta.sub || meta.courseName)) errors.push(`${file}: "sub:" and "courseName:" need a "course:" line`)
+  if (meta.course && !/^[A-Za-z0-9]{2,12}$/.test(meta.course)) errors.push(`${file}: "course:" must be a code of 2 to 12 letters or digits`)
+  if (meta.courseName && meta.courseName.length > 40) errors.push(`${file}: "courseName:" must be up to 40 characters`)
+  if (meta.sub && meta.sub.length > 30) errors.push(`${file}: "sub:" must be up to 30 characters`)
   const seen = new Map()
   levels.forEach((lvl, li) => {
     if (lvl.length < MIN) errors.push(`${file}: level ${LEVELS[li]} has ${lvl.length} questions, needs at least ${MIN}`)
@@ -183,6 +194,42 @@ export function mergeArabic(levels, text, file = 'ar') {
   return { levels: out, errors }
 }
 
+export const courseSlug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+
+/**
+ * The mixed packs for course chapters: one per part of a course ("C, all chapters") and one for the
+ * whole course, in the order the chapters were read. The same clue may not appear in two chapters of one course.
+ */
+export function coursePacks(chapters, errors = []) {
+  const out = []
+  const courses = [...new Set(chapters.map((c) => c.meta.course))]
+  for (const course of courses) {
+    const list = chapters.filter((c) => c.meta.course === course)
+    const seen = new Map()
+    for (const { meta, levels } of list)
+      for (const l of levels)
+        for (const x of l) {
+          const k = x.q.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
+          if (seen.has(k)) errors.push(`${course}: the clue "${x.q.slice(0, 50)}" is in both ${seen.get(k)} and ${meta.id}`)
+          else seen.set(k, meta.id)
+        }
+    const courseName = list.find((c) => c.meta.courseName)?.meta.courseName
+    const mix = (id, name, sub, parts) => {
+      const levels = LEVELS.map((_, li) => parts.flatMap((p) => p.levels[li]))
+      const group = parts[0].meta.group
+      return {
+        pack: { id, name, group, levels },
+        entry: { id, name, group, course, ...(courseName ? { courseName } : {}), ...(sub ? { sub } : {}), mix: true, counts: levels.map((l) => l.length) },
+      }
+    }
+    const subs = [...new Set(list.map((c) => c.meta.sub).filter(Boolean))]
+    if (subs.length && list.some((c) => !c.meta.sub)) errors.push(`${course}: either every chapter has a "sub:" line or none does`)
+    for (const sub of subs) out.push(mix(`${courseSlug(course)}-${courseSlug(sub)}`, `${course} ${sub}: all chapters`, sub, list.filter((c) => c.meta.sub === sub)))
+    out.push(mix(courseSlug(course), `${course}: all chapters`, null, list))
+  }
+  return out
+}
+
 // Themed nights: questions/nights.json, a list of ready-made game setups.
 //   { "id", "name", "nameAr"?, "about", "aboutAr"?, "cats": [1 to 6 category ids], "teams"?: [2 to 4 names], "teamsAr"?, "pictures"?: true (draw picture questions where a level has them),
 //     "extras"?: { "golden": 0-3, "steal": 0-3, "crowd": 0-2, "streak", "comeback", "lightning", "final": true/false } }
@@ -214,6 +261,7 @@ function main() {
   if (existsSync(join(srcDir, 'img'))) cpSync(join(srcDir, 'img'), join(outDir, 'img'), { recursive: true })
   const files = readdirSync(srcDir).filter((f) => f.endsWith('.txt')).sort()
   const index = []
+  const chapters = []
   let errors = []
   for (const f of files) {
     let { meta, levels, modes, errors: errs } = parsePack(readFileSync(join(srcDir, f), 'utf8'), f)
@@ -234,13 +282,19 @@ function main() {
     if (modes) modes = Object.fromEntries(Object.entries(modes).map(([m, l]) => [m, l.map((x) => ({ ...x, qk: questionKey(x) }))]))
     const pack = { id: meta.id, name: meta.name, nameAr: meta.nameAr, group: meta.group, levels, ...(modes ? { modes } : {}) }
     writeFileSync(join(outDir, `${meta.id}.json`), JSON.stringify(pack))
-    const entry = { id: meta.id, name: meta.name, nameAr: meta.nameAr, group: meta.group, counts: levels.map((l) => l.length) }
+    const entry = { id: meta.id, name: meta.name, nameAr: meta.nameAr, group: meta.group, ...(meta.course ? { course: meta.course, ...(meta.courseName ? { courseName: meta.courseName } : {}), ...(meta.sub ? { sub: meta.sub } : {}) } : {}), counts: levels.map((l) => l.length) }
+    if (meta.course) chapters.push({ meta, levels })
     if (modes) entry.modes = Object.fromEntries(Object.entries(modes).map(([m, l]) => [m, l.length]))
     // How many picture questions the category has, for the picture round
     const pics = levels.reduce((n, l) => n + l.filter((q) => q.img).length, 0)
     if (pics) entry.pics = pics
     index.push(entry)
     console.log(`${meta.id.padEnd(18)} ${levels.map((l) => String(l.length).padStart(4)).join(' ')}  total ${levels.reduce((s, l) => s + l.length, 0)}  arabic ${arCount}`)
+  }
+  for (const m of coursePacks(chapters, errors)) {
+    writeFileSync(join(outDir, `${m.pack.id}.json`), JSON.stringify(m.pack))
+    index.push(m.entry)
+    console.log(`${m.pack.id.padEnd(18)} ${m.pack.levels.map((l) => String(l.length).padStart(4)).join(' ')}  (mix)`)
   }
   const ids = index.map((c) => c.id)
   ids.forEach((id, i) => { if (ids.indexOf(id) !== i) errors.push(`duplicate category id "${id}"`) })

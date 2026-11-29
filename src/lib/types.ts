@@ -77,6 +77,12 @@ export interface CategorySummary {
   modes?: Partial<Record<ItemMode, number>>
   /** How many picture questions it has */
   pics?: number
+  /** Course chapters: the course code (e.g. GEEN2211), its name, and the part of the course (e.g. C) */
+  course?: string
+  courseName?: string
+  sub?: string
+  /** A mix of every chapter in a course or part of a course */
+  mix?: boolean
 }
 
 /** Special tiles: Steal moves the points from another team; Audience lets someone in the room answer for the team. */
