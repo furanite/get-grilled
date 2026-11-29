@@ -104,6 +104,7 @@ The operating system of most of the world's web servers and supercomputers. :: L
 The operating system released by Microsoft in 2001 and supported until 2014. :: Windows XP
 The bar along the bottom of the Windows screen that shows open programs and the Start button. :: Taskbar
 The small picture on the screen that stands for a file, folder or program. :: Icon
+In this five-state process diagram, what is state B called? {img:os-process-states.svg} :: Ready
 
 ## 200
 The states a process moves between: new, ready, running, waiting and this. :: Terminated
@@ -219,6 +220,9 @@ The number of processes in the dining philosophers problem. :: 5
 The number of necessary conditions for deadlock, listed by Coffman. :: 4
 The year the Y2K38 problem will cause 32-bit signed Unix time to overflow. :: 2038
 The usable capacity, in terabytes, of RAID 1 built from two 8 TB disks. :: 8
+In this five-state process diagram, what is state D called? {img:os-process-states.svg} :: Waiting (blocked)
+What time quantum does this round-robin Gantt chart use? {img:os-gantt-rr.svg} :: 2
+Each resource here has one instance. Does this resource-allocation graph show a deadlock? {img:os-rag.svg} :: Yes (the cycle P1, R2, P2, R1 is a deadlock)
 
 ## 300
 The average waiting time, in milliseconds, under FCFS for jobs of 24, 3 and 3 ms arriving in that order. :: 17
@@ -337,6 +341,10 @@ The x86 ring in which the kernel runs. :: Ring 0
 The x86 ring in which user programs run. :: Ring 3
 The memory error detector created by Julian Seward. :: Valgrind
 The Sun network file system released in 1984, shortened to three letters. :: NFS
+In this five-state process diagram, what event moves a process along the arrow from C back to B? {img:os-process-states.svg} :: An interrupt (its time slice runs out)
+All three processes in this round-robin Gantt chart arrive at time 0. What is the waiting time of P3? {img:os-gantt-rr.svg} :: 4
+What is the average waiting time, in ms, for these processes under first-come, first-served scheduling? {img:os-sched-table.svg} :: 13/3 ms (about 4.33)
+In this resource-allocation graph, what kind of edge is the arrow from R1 to P1? {img:os-rag.svg} :: Assignment edge
 
 ## 400
 The year Thompson and Ritchie received the Turing Award. :: 1983
@@ -439,6 +447,9 @@ The BSD Fast File System idea of keeping a file's inode and data blocks close to
 The page table design for large address spaces in which the virtual page number is hashed into a table. :: Hashed page table
 The problem in which many processes wake up for one event, but only one of them can proceed. :: Thundering herd problem
 The mutual exclusion algorithm for many processes that works like taking a numbered ticket. :: Lamport's bakery algorithm
+All three processes in this round-robin Gantt chart arrive at time 0. What is their average turnaround time? {img:os-gantt-rr.svg} :: 28/3 (about 9.33)
+What is the average waiting time, in ms, for these processes under non-preemptive shortest job first? {img:os-sched-table.svg} :: 11/3 ms (about 3.67)
+Using this page table with 1 KB pages, what physical address does virtual address 2100 map to? {img:os-page-table.svg} :: 7220
 
 ## 500
 The average turnaround time, in milliseconds, under round robin with a quantum of 4 for jobs of 24, 3 and 3 ms arriving at time 0 in that order. :: 15.67
@@ -541,3 +552,4 @@ The x86 control register that holds the faulting address after a page fault. :: 
 The number of extents that fit directly in an ext4 inode's 60-byte block area, before an extent tree is needed. :: 4
 The tag that lets a TLB keep entries from several address spaces at once, called PCID on x86. :: ASID (address space identifier)
 The process state code that ps shows for a task in uninterruptible sleep, usually waiting on I/O. :: D
+What is the average waiting time, in ms, for these processes under shortest remaining time first (preemptive SJF)? {img:os-sched-table.svg} :: 8/3 ms (about 2.67)

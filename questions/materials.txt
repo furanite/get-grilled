@@ -107,6 +107,7 @@ For a light, stiff beam, the material index to maximise is E^(1/2)/ρ. Here E is
 The process of making parts layer by layer. :: Additive manufacturing (3D printing)
 The Saudi university in Dhahran famous for petroleum, minerals and materials engineering. :: KFUPM
 The skyscraper for which concrete was pumped to a then-record height of over 600 m. :: Burj Khalifa
+On this stress–strain curve, at which lettered point does the specimen break? {img:materials-ss-points.svg} :: C
 
 ## 200
 The regular repeating arrangement of atoms in a solid. :: Crystal structure (lattice)
@@ -227,6 +228,8 @@ The 1912 ship disaster where brittle steel and rivets have been blamed for the h
 The 1986 Space Shuttle disaster caused by O-rings that lost elasticity in the cold. :: Challenger
 The material that won the 2010 Nobel Prize in Physics. :: Graphene
 The 2019 Nobel Prize in Chemistry went for developing these batteries. :: Lithium-ion batteries
+On this stress–strain curve, what is point A, where the straight elastic part ends? {img:materials-ss-points.svg} :: Yield point (elastic limit)
+In this binary phase diagram, which phase fills region A at the top? {img:materials-phase-diagram.svg} :: Liquid
 
 ## 300
 The rule that predicts which elements form solid solutions, based on size and bonding. :: Hume-Rothery rules
@@ -338,6 +341,9 @@ KAUST's campus is on the Red Sea coast at this town. :: Thuwal
 What is the highest point on this stress–strain curve called? {img:stress-strain.svg} :: Ultimate tensile strength
 Name this crystal unit cell, with one extra atom in the centre of the cube. {img:cell-bcc.svg} :: Body-centred cubic (BCC)
 Name this crystal unit cell, with an extra atom in the centre of each face. {img:cell-fcc.svg} :: Face-centred cubic (FCC)
+This graph shows the straight elastic part of a tensile test. What is the Young's modulus of the material? {img:materials-elastic-line.svg} :: 200 GPa
+This steel S–N fatigue curve levels off. What is the endurance limit, in MPa? {img:materials-sn-curve.svg} :: 250 MPa
+In this phase diagram, at what composition is the eutectic point E? {img:materials-phase-diagram.svg} :: 60% metal B
 
 ## 400
 The Miller indices of the close-packed planes in an FCC crystal. :: {111}
@@ -441,6 +447,8 @@ The spherical clusters of radiating crystalline lamellae in a polymer cooled fro
 The return of a sharp yield point after mild steel is strained and then rested or gently heated. :: Strain ageing
 In the Hall–Petch equation, yield strength rises with grain diameter d raised to this power. :: −1/2
 How many atoms belong to one unit cell of this structure? {img:cell-bcc.svg} :: 2
+In this phase diagram, which phases are present in region D, below the horizontal line? {img:materials-phase-diagram.svg} :: α and β (two solid phases)
+This creep curve has three stages A, B and C. Name stage C, which ends in fracture. {img:materials-creep-curve.svg} :: Tertiary creep
 
 ## 500
 The physicist father-and-son team who won the 1915 Nobel Prize for X-ray crystallography. :: William Henry and William Lawrence Bragg
@@ -544,3 +552,4 @@ In the power-law creep equation, strain rate ∝ σⁿ; for diffusional creep n 
 A stretched rubber band contracts when heated because rubber elasticity comes mainly from this. :: Entropy
 Above the entanglement molecular weight, polymer melt viscosity rises with molecular weight to about this power. :: 3.4
 How many atoms belong to one unit cell of this structure? {img:cell-fcc.svg} :: 4
+What are the Miller indices of the shaded plane in this cubic unit cell? {img:materials-miller-plane.svg} :: (110)

@@ -133,12 +133,6 @@ def cells(x, y, vals, idx=None, cw=64, ch=56, name=None, mono=True, hi=None, idx
     return b
 
 
-A6 = [7, 3, 9, 4, 12, 5]
-svg('arr-c', 520, 130, cells(110, 25, A6, list(range(6)), name='a'))
-svg('arr-java', 560, 130, cells(150, 25, A6, list(range(6)), name='scores'))
-svg('arr-py', 560, 150, cells(140, 25, A6, list(range(6)), name='nums', idx2=list(range(-6, 0))))
-svg('str-c', 560, 130, cells(130, 25, ["'H'", "'e'", "'l'", "'l'", "'o'", "'\\0'"], list(range(6)), name='s', cw=68))
-svg('arr-matlab', 560, 130, cells(130, 25, [2, 4, 6, 8, 10, 12], list(range(1, 7)), name='v'))
 
 
 def grid(name, rows, x0, y0, label_txt, base, cw=64, ch=52, hi=None):

@@ -104,6 +104,9 @@ A fake pop-up warning that frightens you into paying for useless "security" soft
 A code that works only once, often sent by text message to confirm a login, shortened to three letters. :: OTP (one-time password)
 A hacker who breaks in without permission but without harmful intent, between white and black hats. :: Grey hat hacker
 Searching through rubbish bins for papers that reveal passwords or company secrets. :: Dumpster diving
+Name the third goal of the CIA triad, marked ? in this diagram. {img:cyber-cia.svg} :: Availability
+In this network, what is the device marked A? {img:cyber-dmz.svg} :: Firewall
+This Caesar cipher wheel maps each outer plain letter to the inner cipher letter. What shift does it use? {img:cyber-caesar-wheel.svg} :: 5
 
 ## 200
 The three-letter acronym for the core security goals of confidentiality, integrity and availability. :: CIA triad
@@ -220,6 +223,9 @@ The value of 7 XOR 5. :: 2
 The output of XORing any value with itself. :: 0
 The CVSS score given to Log4Shell. :: 10.0
 The Nmap option that detects service versions. :: -sV
+In this network, what is the zone marked B, holding the public servers between two firewalls, called? {img:cyber-dmz.svg} :: DMZ (demilitarised zone)
+Using this Caesar cipher wheel (outer plain, inner cipher), what does CAT encrypt to? {img:cyber-caesar-wheel.svg} :: HFY
+In this public-key encryption flow, which of the receiver's keys is key A? {img:cyber-public-key.svg} :: Public key
 
 ## 300
 The block cipher mode that encrypts identical blocks to identical outputs, revealing patterns. :: ECB
@@ -331,6 +337,8 @@ The RSA modulus n when p = 61 and q = 53. :: 3,233
 The theorem that a^(p−1) ≡ 1 mod p for a prime p and a not divisible by p. :: Fermat's little theorem
 The TLS version that removed RSA key exchange and CBC-mode ciphers. :: TLS 1.3
 The HTTP status code a web application firewall commonly returns when it blocks a request. :: 403
+Using this Caesar cipher wheel (outer plain, inner cipher), what does the ciphertext MJQQT decrypt to? {img:cyber-caesar-wheel.svg} :: HELLO
+In this public-key encryption flow, which key is key B? {img:cyber-public-key.svg} :: The receiver's private key
 
 ## 400
 The three inventors of RSA published it in this year. :: 1977
@@ -433,6 +441,7 @@ The North Korean group blamed for the Sony hack and WannaCry. :: Lazarus Group
 The Russian intelligence group, also called Fancy Bear, by its industry number. :: APT28
 The 1998 attack on RSA PKCS #1 v1.5 padding, by Daniel Bleichenbacher. :: Bleichenbacher's attack (million-message attack)
 The 2018 CPU flaw that abuses out-of-order execution to let user programs read kernel memory. :: Meltdown
+In this digital signature flow, what is step X, which turns the message into a fixed-length digest? {img:cyber-signature.svg} :: Hash function
 
 ## 500
 The number of possible keys in a general substitution cipher on 26 letters. :: 26! (about 4 × 10²⁶)
@@ -535,3 +544,4 @@ The Active Directory attack that pretends to be a domain controller and asks for
 The Linux kernel defence against Meltdown that removes most kernel mappings from user-mode page tables. :: KPTI (kernel page-table isolation)
 The 2017 return of Bleichenbacher's attack, which found many TLS servers still leaking RSA padding errors. :: ROBOT
 The short non-interactive zero-knowledge proofs used by Zcash, with a name ending in "SNARK". :: zk-SNARK
+In this digital signature flow, whose key, and which one, is key Y? {img:cyber-signature.svg} :: The sender's private key

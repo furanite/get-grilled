@@ -106,6 +106,7 @@ The value of 2 to the power 10. :: 1,024
 In any graph, the sum of all vertex degrees equals twice this. :: The number of edges
 Which set operation on A and B does the shaded region show? {img:venn-intersection.svg} :: Intersection (A ∩ B)
 Which set operation on A and B does the shaded region show? {img:venn-union.svg} :: Union (A ∪ B)
+In this graph, what is the degree of vertex C? {img:discrete-graph.svg} :: 4
 
 ## 200
 The number of non-empty proper subsets of a set with 4 elements. :: 14
@@ -214,6 +215,7 @@ The number of regular convex polyhedra, proved using Euler's formula. :: 5
 The largest known primes are usually of this type. :: Mersenne primes
 The 2^2^n + 1 primes are named after this mathematician. :: Pierre de Fermat
 The degree of every vertex in K₅, which is why K₅ has an Euler circuit. :: 4
+What is the sum of the degrees of all the vertices in this graph? {img:discrete-graph.svg} :: 14
 
 ## 300
 The number of relations on a set with 3 elements. :: 512
@@ -317,6 +319,9 @@ The closed form for the Fibonacci numbers, named after a French mathematician. :
 In the Königsberg bridges problem, the number of land masses touched by an odd number of bridges. :: 4
 The number of ways to choose 5 items from 20. :: 15,504
 The number of subsets of a set with 5 elements. :: 32
+Which logical connective of p and q gives column X of this truth table? {img:discrete-truth-table.svg} :: Implication (p → q)
+The numbers in this Venn diagram count the elements in each region. How many elements are in set A? {img:discrete-venn3.svg} :: 12
+Which property of a relation do the loops at every vertex of this digraph show? {img:discrete-relation.svg} :: Reflexive
 
 ## 400
 The number of antisymmetric relations on a set with 3 elements. :: 216
@@ -419,6 +424,10 @@ The theorem that names Euclid's algorithm's worst case after a French mathematic
 The number of integers from 1 to 1000 divisible by 3, 5 or 7. :: 543
 The coefficient of x²y³ in (2x + y)⁵. :: 40
 The generating function for the Fibonacci numbers starting 0, 1. :: x/(1 − x − x²)
+An Euler path in this graph must start at one of which two vertices and end at the other? {img:discrete-graph.svg} :: B and D
+Which logical connective of p and q gives column Y of this truth table? {img:discrete-truth-table.svg} :: Biconditional (p ↔ q)
+The numbers in this Venn diagram count the elements in each region. How many elements are in A ∪ B? {img:discrete-venn3.svg} :: 17
+Which ordered pair must be added to make the relation in this digraph transitive? {img:discrete-relation.svg} :: (a, c)
 
 ## 500
 The number of partial orders on a 4-element set. :: 219
@@ -521,3 +530,4 @@ The paradox that a ball can be split and reassembled into two identical balls, u
 The Ramsey number R(4, 4). :: 18
 The Catalan number C₁₀. :: 16,796
 The number of derangements of 7 items. :: 1,854
+In this Hasse diagram of divisibility, which number belongs at the top node marked ? {img:discrete-hasse.svg} :: 12

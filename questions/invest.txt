@@ -105,6 +105,7 @@ Loss from selling an investment for less than you paid. :: Capital loss
 The amount you earn from an investment as a share of what you put in. :: Return on investment (ROI)
 A share bought at 40 and sold at 50 gives this percentage capital gain. :: 25%
 A bond with a 1,000 face value and a 6% coupon pays this much interest a year. :: 60
+Which panel shows an inverted yield curve? {img:invest-yield-curves.svg} :: A
 
 ## 200
 The model that says a share's expected return depends on its beta. :: CAPM
@@ -219,6 +220,9 @@ The Saudi Exchange's daily price limit for most shares. :: 10% up or down
 The Dutch 1630s bubble in flower bulbs. :: Tulip mania
 The scientist who lost money in the South Sea Bubble and said he could not calculate "the madness of people". :: Isaac Newton
 The Amsterdam exchange founded in 1602 is often called the world's first this. :: Stock exchange
+Which panel shows a normal yield curve? {img:invest-yield-curves.svg} :: C
+In this risk-return chart, which asset dominates both asset B and asset C? {img:invest-risk-return.svg} :: A
+On this efficient frontier chart, which point is the minimum-variance portfolio? {img:invest-frontier.svg} :: M
 
 ## 300
 The 1952 journal paper by Markowitz was titled this. :: Portfolio Selection
@@ -321,6 +325,9 @@ A share priced at 50 with earnings per share of 4 has this P/E ratio. :: 12.5
 Owning a share, buying a put below its price and selling a call above it to cap both losses and gains. :: Collar
 The Fama-French three-factor model adds size and this factor to the market factor. :: Value (HML, high minus low)
 The model that values a share as next year's dividend divided by (required return minus growth). :: Gordon growth model
+What is the 5-day simple moving average of the closing prices in this chart? {img:invest-closing-prices.svg} :: 12 riyals
+On this chart, which labelled point is an inefficient portfolio, beaten by others with more return for the same risk? {img:invest-frontier.svg} :: N
+As more stocks are added to a portfolio, which area of this chart, A or B, can diversification remove? {img:invest-diversification.svg} :: A
 
 ## 400
 The two-asset efficient frontier becomes a straight line when correlation is this. :: +1 or -1 (at -1 risk can reach zero)
@@ -423,6 +430,8 @@ The risk-adjusted measure by Franco and Leah Modigliani that levers a portfolio 
 The duration measure that captures a bond's sensitivity to a shift at one maturity on the yield curve. :: Key rate duration
 The spread over the benchmark curve after removing the value of a bond's embedded options. :: Option-adjusted spread (OAS)
 A large order that shows only a small part of its size in the order book at a time. :: Iceberg order
+On this chart, name the straight line L from the risk-free asset that touches the efficient frontier at T. {img:invest-frontier.svg} :: Capital market line (CML)
+Name the kind of risk shown by area B, which stays however many stocks are held. {img:invest-diversification.svg} :: Systematic (market) risk
 
 ## 500
 The two-fund separation theorem is linked to this economist's 1958 paper on liquidity preference. :: James Tobin
@@ -525,3 +534,5 @@ The Saudi Exchange started trading single-stock options in this year. :: 2023
 The Saudi Exchange's first ETF, launched in 2010, tracked this. :: Falcom 30 (the 30 largest Saudi companies)
 The theorem that no arbitrage is equivalent to the existence of an equivalent martingale (risk-neutral) measure. :: Fundamental theorem of asset pricing
 In Kyle's 1985 model, the coefficient measuring price impact per unit of order flow. :: Kyle's lambda
+With a 2% risk-free rate, which asset in this chart has the highest Sharpe ratio? {img:invest-risk-return.svg} :: A (Sharpe ratio 0.6)
+On this chart, what is portfolio T, where line L touches the efficient frontier, usually called? {img:invest-frontier.svg} :: The market (tangency) portfolio

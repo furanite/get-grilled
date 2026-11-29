@@ -104,6 +104,9 @@ A finite set of step-by-step instructions for solving a problem. :: Algorithm
 Automatically translating text from one language to another. :: Machine translation
 The iRobot robot vacuum cleaner. :: Roomba
 The science-fiction writer who created the Three Laws of Robotics. :: Isaac Asimov
+In this neural network, what is the layer of neurons in column B called? {img:ai-neural-net.svg} :: Hidden layer
+Following this decision tree, what label does a red fruit 3 cm across get? {img:ai-decision-tree.svg} :: Cherry
+How many clusters (the value of k) does this k-means result use? {img:ai-kmeans.svg} :: 3
 
 ## 200
 The simplest neural network unit, invented by Frank Rosenblatt in 1958. :: Perceptron
@@ -215,6 +218,9 @@ The company that makes the Grok chatbot. :: xAI
 The OpenAI video generation model announced in 2024. :: Sora
 Anthropic's 2022 paper showed toy networks storing more features than they have neurons by overlapping them; the name of this effect. :: Superposition
 The famous feature found in that 2024 research tied to a bridge in San Francisco. :: Golden Gate Bridge
+In this k-means plot, what does each red cross mark for its cluster? {img:ai-kmeans.svg} :: Centroid (cluster centre)
+Which activation function is plotted in panel B? {img:ai-activations.svg} :: ReLU
+Which activation function, with outputs from −1 to 1, is plotted in panel C? {img:ai-activations.svg} :: Tanh
 
 ## 300
 The 1969 book by Minsky and Papert that showed single-layer networks cannot learn XOR. :: Perceptrons
@@ -319,6 +325,10 @@ The number of matches in the 2016 AlphaGo–Lee Sedol series that AlphaGo won. :
 The 2023 paper "Sparks of Artificial General Intelligence" studied this model. :: GPT-4
 The 2016 paper "Concrete Problems in AI ___". :: Safety
 The harmonic mean of precision and recall. :: F1 score
+Not counting biases, how many weights connect the neurons in this fully connected network? {img:ai-neural-net.svg} :: 20
+Using the elbow method on this plot, which number of clusters k should be chosen? {img:ai-elbow.svg} :: 3
+What is the accuracy of the classifier in this confusion matrix (rows are actual, columns are predicted)? {img:ai-confusion.svg} :: 70%
+In what order does breadth-first search visit the nodes of this tree, starting at S and taking children left to right? {img:ai-search-tree.svg} :: S, P, K, M, A, R, T
 
 ## 400
 The year of the Dartmouth Summer Research Project on Artificial Intelligence. :: 1956
@@ -421,6 +431,8 @@ The researcher who led the ResNet paper. :: Kaiming He
 The two researchers who invented the LSTM in 1997: Hochreiter and this man. :: Jürgen Schmidhuber
 The roughly optimal number of training tokens per parameter suggested by the Chinchilla paper. :: 20
 The Stanford course that taught a generation about convolutional networks, numbered this. :: CS231n
+What is the precision of the classifier in this confusion matrix (rows are actual, columns are predicted)? {img:ai-confusion.svg} :: 2/3 (about 0.67)
+In what order does depth-first search (preorder) visit the nodes of this tree, starting at S and taking children left to right? {img:ai-search-tree.svg} :: S, P, M, T, A, K, R
 
 ## 500
 The scaling factor applied to dot products in transformer attention, in terms of the key dimension. :: 1/√d_k
@@ -523,3 +535,4 @@ The researcher who introduced attention for translation in 2014. :: Dzmitry Bahd
 The number of authors of "Attention Is All You Need". :: 8
 To make softmax numerically stable, implementations subtract this from every logit first. :: The maximum logit
 The optimiser from Loshchilov and Hutter that decouples weight decay from Adam's gradient update. :: AdamW
+What is the F1 score of the classifier in this confusion matrix (rows are actual, columns are predicted)? {img:ai-confusion.svg} :: 8/11 (about 0.73)

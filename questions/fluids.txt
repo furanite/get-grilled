@@ -104,6 +104,7 @@ One kilopascal equals this many pascals. :: 1,000
 Pressure at the bottom of a pool depends on depth, not on this. :: The pool's width (shape)
 The giant ocean wave that travels as a shallow-water wave across ocean basins. :: Tsunami
 Besides liquids, the other state of matter that counts as a fluid because it flows. :: Gas
+Water spurts from three holes A, B and C in the side of this tank. From which hole does it come out fastest? {img:fluids-three-holes.svg} :: C (the deepest hole)
 
 ## 200
 The ratio of a substance's density to that of water. :: Specific gravity (relative density)
@@ -226,6 +227,9 @@ The 'Mpemba effect' claims hot water does this faster than cold. :: Freezes
 The Italian physicist after whom the Venturi effect is named. :: Giovanni Battista Venturi
 The Hoover Dam is on this river. :: Colorado River
 The world's largest hydroelectric dam by installed capacity, in China. :: Three Gorges Dam
+Water flows through this pipe, which narrows from 10 cm to 5 cm across. How fast does it flow in the narrow part? {img:fluids-pipe-narrowing.svg} :: 8 m/s
+Which panel shows the velocity profile of laminar flow in a pipe? {img:fluids-velocity-profiles.svg} :: B (the parabolic profile)
+What is the gauge pressure at point P at the bottom of this water tank? Take water density 1,000 kg/m³ and g = 9.81 m/s². {img:fluids-tank-depth.svg} :: About 49 kPa (49,050 Pa)
 
 ## 300
 The equations of motion for a viscous fluid. :: Navier–Stokes equations
@@ -335,6 +339,8 @@ The French engineer who described the pressure loss formula with 'friction facto
 The American engineer whose 1944 diagram plotted friction factor against Reynolds number. :: Lewis Ferry Moody
 Al-Jazari's water clock shaped like this animal, with a scribe and riders on its back. :: Elephant
 The Kármán line, often used as the edge of space, is at this altitude. :: 100 km
+This block floats in fresh water with 60% of its volume below the surface. What is the block's density? {img:fluids-floating-block.svg} :: 600 kg/m³
+In this hydraulic press, 100 N pushes down on the small piston. What upward force F acts on the large piston? {img:fluids-hydraulic-press.svg} :: 5,000 N
 
 ## 400
 The ratio of the largest to smallest turbulent eddy sizes grows with Re to this power. :: 3/4
@@ -438,6 +444,8 @@ For a given wedge angle and Mach number, an attached oblique shock has a weak so
 The dimensionless cavitation number for pumps and turbines that compares NPSH with the machine's head. :: Thoma cavitation number (σ)
 In supersonic flow, a Pitot tube reads the stagnation pressure behind this. :: A normal (bow) shock in front of it
 Which principle explains why the pressure drops in the narrow part of this device? {img:venturi.svg} :: Bernoulli's principle
+Water leaves a small hole 5 m below the surface of this open tank. Ignoring losses, how fast does it come out? Take g = 9.81 m/s². {img:fluids-torricelli.svg} :: About 9.9 m/s
+On this graph the pump and system curves cross at point A. What flow rate will the pump deliver? {img:fluids-pump-curves.svg} :: 30 L/s (at a head of 40 m)
 
 ## 500
 The French engineer who first derived the viscous flow equations in 1822. :: Claude-Louis Navier
@@ -540,3 +548,4 @@ In two-dimensional turbulence, energy cascades in this direction, unlike in 3D. 
 The turbulence closure that solves a separate transport equation for each Reynolds stress component. :: Reynolds stress model (RSM)
 In Rayleigh flow, the static temperature is greatest at this Mach number. :: 1/√γ (about 0.845 for air)
 Rayleigh's criterion: an inviscid parallel flow can be unstable only if its velocity profile has this. :: An inflection point
+Panel B shows fully developed laminar flow in a round pipe. If the speed on the centreline is 2 m/s, what is the mean flow speed? {img:fluids-velocity-profiles.svg} :: 1 m/s
