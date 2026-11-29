@@ -1,0 +1,266 @@
+id: geen2211-matlab-conditions
+name: MATLAB: Conditionals
+group: engineering
+course: GEEN2211
+courseName: Engineering Computing
+sub: MATLAB
+
+## 100
+The MATLAB keyword that starts a conditional block. :: if
+The one-word MATLAB keyword for another condition tested after the if condition fails. :: elseif
+The MATLAB keyword for the branch that runs when no condition is true. :: else
+The MATLAB keyword that closes an if block. :: end
+The MATLAB relational operator for "equal to". :: ==
+The MATLAB relational operator for "not equal to". :: ~=
+The MATLAB logical NOT operator. :: ~ (tilde)
+The MATLAB short-circuit logical AND operator. :: &&
+The MATLAB short-circuit logical OR operator. :: ||
+The MATLAB element-wise logical AND operator. :: &
+The MATLAB element-wise logical OR operator. :: |
+The MATLAB function that checks whether two strings are exactly the same. :: strcmp
+The MATLAB function that compares two strings while ignoring upper and lower case. :: strcmpi
+The MATLAB keyword that starts a multi-way branch on the value of one expression. :: switch
+The MATLAB keyword that labels each branch inside a switch. :: case
+The MATLAB keyword for the default branch of a switch. :: otherwise
+The MATLAB function that returns true if an array has no elements. :: isempty
+The MATLAB function that returns true if at least one element is nonzero. :: any
+The MATLAB function that returns true only if every element is nonzero. :: all
+The value MATLAB gives for a true comparison such as 5 > 3. :: 1 (logical true)
+The value MATLAB gives for a false comparison such as 5 < 3. :: 0 (logical false)
+The MATLAB data type of the result of a comparison like x > 2. :: logical
+The MATLAB relational operator for "greater than or equal to". :: >=
+The MATLAB relational operator for "less than or equal to". :: <=
+The result of 2 == 3 in MATLAB. :: 0
+The result of 4 ~= 4 in MATLAB. :: 0
+The result of ~1 in MATLAB. :: 0
+The result of ~0 in MATLAB. :: 1
+The MATLAB function for exclusive OR, true when exactly one input is true. :: xor
+The MATLAB function that returns the logical value 1. :: true
+The MATLAB function that returns the logical value 0. :: false
+The MATLAB function form of the & operator. :: and
+The MATLAB function form of the | operator. :: or
+The MATLAB function form of the ~ operator. :: not
+In the MATLAB slide echo program, the function used to test whether reply is 'y'. :: strcmp
+In the MATLAB slide range check, the operator joining (x >= minVal) and (x <= maxVal). :: &&
+In the MATLAB slide with x = 10, minVal = 2, maxVal = 6, the message displayed. :: Value exceeds maximum value.
+What a single = does in MATLAB, unlike ==. :: Assignment
+The result of true && false in MATLAB. :: 0
+The result of true || false in MATLAB. :: 1
+The name for how MATLAB's && and || stop evaluating as soon as the answer is known. :: Short-circuit evaluation
+The result of strcmp('cat', 'cat') in MATLAB. :: 1
+The result of strcmp('cat', 'Cat') in MATLAB. :: 0
+The result of strcmpi('cat', 'Cat') in MATLAB. :: 1
+The result of isempty([]) in MATLAB. :: 1
+The result of any([0 0 1]) in MATLAB. :: 1
+The result of all([1 1 0]) in MATLAB. :: 0
+The result of xor(true, true) in MATLAB. :: 0
+The name for an expression in a MATLAB if statement that is either true or false. :: Condition (logical expression)
+In MATLAB, the block of statements between if and end runs only when the condition is this. :: True (nonzero)
+
+## 200
+What MATLAB prints for x = 7; if x > 5, disp('big'), else, disp('small'), end. :: big
+What MATLAB prints for x = 3; if x > 5, disp('big'), else, disp('small'), end. :: small
+In MATLAB, what writing "else if" as two words requires, compared with elseif. :: An extra end
+The result of 10 >= 10 in MATLAB. :: 1
+The result of (5 > 3) + (2 > 1) in MATLAB. :: 2
+The result of true + true in MATLAB. :: 2
+The result of class(5 > 3) in MATLAB. :: 'logical'
+The result of [1 5 3] > 2 in MATLAB. :: [0 1 1]
+The result of [1 0 1] & [1 1 0] in MATLAB. :: [1 0 0]
+The result of [1 0 1] | [0 0 1] in MATLAB. :: [1 0 1]
+The result of ~[1 0 2] in MATLAB. :: [0 1 0]
+In MATLAB, the property of x that mod(x, 2) == 1 tests. :: x is odd
+The result of isempty('') in MATLAB. :: 1
+The result of isempty(0) in MATLAB. :: 0 (it has one element)
+The result of any([0 0 0]) in MATLAB. :: 0
+The result of all([2 3 4]) in MATLAB. :: 1
+What MATLAB prints for switch 3, case 1, disp('one'), case 3, disp('three'), otherwise, disp('other'), end. :: three
+What MATLAB prints for switch 9, case 1, disp('one'), case 3, disp('three'), otherwise, disp('other'), end. :: other
+The C keyword that MATLAB switch cases do not need, because MATLAB cases never fall through. :: break
+The kind of brackets used so one MATLAB case matches several values, as in case {'y', 'Y'}. :: Curly braces (a cell array)
+The result of strcmp('abc', 'abcd') in MATLAB. :: 0
+The result of strcmpi('YES', 'yes') in MATLAB. :: 1
+The result of strncmp('hello', 'help', 3) in MATLAB. :: 1 (first 3 characters match)
+The result of strncmp('hello', 'help', 4) in MATLAB. :: 0
+The MATLAB function that checks whether a value appears in an array, as in checking 3 in [1 2 3]. :: ismember
+The result of ismember(4, [1 2 3]) in MATLAB. :: 0
+In MATLAB, the size each operand of && and || must have. :: Scalar (one value each)
+The MATLAB function that tests whether a value is a char array. :: ischar
+The MATLAB function that tests whether a value is numeric. :: isnumeric
+The MATLAB function that tests whether a value is NaN, needed because NaN == NaN is false. :: isnan
+The result of NaN == NaN in MATLAB. :: 0
+The result of 0.1 + 0.2 == 0.3 in MATLAB. :: 0 (rounding error)
+What MATLAB prints for x = 4; if mod(x, 2) == 0, disp('even'), else, disp('odd'), end. :: even
+What MATLAB prints for g = 85; if g >= 90, disp('A'), elseif g >= 80, disp('B'), else, disp('C'), end. :: B
+What MATLAB prints for t = 30; if t > 25 && t < 35, disp('warm'), end. :: warm
+The result of logical(5) in MATLAB. :: 1
+The result of logical([2 0 -1]) in MATLAB. :: [1 0 1]
+The result of double(true) in MATLAB. :: 1
+The result of ~isempty([1 2]) in MATLAB. :: 1
+The result of not(3 > 2) in MATLAB. :: 0
+The result of xor(1, 0) in MATLAB. :: 1
+How MATLAB treats any nonzero number used as an if condition. :: As true
+What the MATLAB slide echo program displays when the user types n. :: Nothing
+What the MATLAB slide echo program displays when the user types y. :: y
+In MATLAB's x > 2 && x < 9, the operators that are evaluated before the &&. :: The relational operators > and <
+The MATLAB function a switch effectively uses to compare a text value with a text case. :: strcmp
+What MATLAB prints for x = -3; if x > 0, disp('pos'), elseif x == 0, disp('zero'), else, disp('neg'), end. :: neg
+The MATLAB function that tests whether a value is of type logical. :: islogical
+The result of 3 < 2 in MATLAB. :: 0
+The result of logical(0) in MATLAB. :: 0
+
+## 300
+The result of 5 > 3 > 1 in MATLAB. :: 0 ((5 > 3) is 1, and 1 > 1 is false)
+The result of 1 < 2 < 3 in MATLAB. :: 1
+The result of 3 == 3 == 1 in MATLAB. :: 1 ((3 == 3) is 1, and 1 == 1)
+The result of ~1 == 0 in MATLAB. :: 1 (~1 is done first)
+The result of 1 | 0 & 0 in MATLAB. :: 1 (& is done before |)
+What MATLAB prints for x = [3 8 1]; if x > 2, disp('yes'), else, disp('no'), end. :: no (not every element is true)
+What MATLAB prints for x = [3 8 5]; if x > 2, disp('yes'), else, disp('no'), end. :: yes
+What MATLAB prints for if [], disp('a'), else, disp('b'), end. :: b (an empty condition is false)
+What MATLAB prints for if 'abc', disp('t'), else, disp('f'), end. :: t (all character codes are nonzero)
+What MATLAB prints for if 0, disp('a'), elseif -1, disp('b'), else, disp('c'), end. :: b
+What MATLAB prints for if 0.1, disp('yes'), else, disp('no'), end. :: yes
+The result of 'abc' == 'abc' in MATLAB. :: [1 1 1]
+The result of 'abc' == 'abd' in MATLAB. :: [1 1 0]
+What happens in MATLAB with 'cat' == 'cats'. :: Error: the sizes do not match
+The result of "cat" == "cats" in MATLAB, with string scalars. :: 0
+What MATLAB prints for x = 0; if x ~= 0 && 10/x > 1, disp('big'), else, disp('safe'), end. :: safe
+What happens in MATLAB with [1 0] && 1. :: Error: && needs scalar operands
+The result of any([1 2 3] > 2) in MATLAB. :: 1
+The result of all([1 2 3] > 0) in MATLAB. :: 1
+The result of all([1 2 3] > 1) in MATLAB. :: 0
+The result of sum([4 7 2 9] > 5) in MATLAB. :: 2
+The result of nnz([0 3 0 5]) in MATLAB. :: 2
+The result of any([]) in MATLAB. :: 0
+The result of all([]) in MATLAB. :: 1
+The result of isempty(zeros(0, 3)) in MATLAB. :: 1
+The result of isempty(' ') in MATLAB, where the text is one space. :: 0
+What MATLAB prints for s = 'b'; switch s, case {'a', 'b'}, disp('first'), case 'c', disp('second'), end. :: first
+What MATLAB prints for switch 'Yes', case 'yes', disp(1), otherwise, disp(0), end. :: 0 (case-sensitive)
+What MATLAB prints for n = 5; switch mod(n, 2), case 0, disp('even'), case 1, disp('odd'), end. :: odd
+What MATLAB prints for switch 2, case {1, 2}, disp('low'), case {2, 3}, disp('mid'), end. :: low (only the first match runs)
+What MATLAB prints for x = 15; if x > 10, disp('A'), elseif x > 5, disp('B'), end. :: A (only)
+In the MATLAB slide range check with minVal = 2 and maxVal = 6, the message when x is 4. :: Value within specified range.
+In the MATLAB slide range check with minVal = 2 and maxVal = 6, the message when x is 1. :: Value is below minimum value.
+In the MATLAB slide range check with minVal = 2 and maxVal = 6, the message when x is 6. :: Value within specified range.
+The result of xor([1 1 0], [1 0 0]) in MATLAB. :: [0 1 0]
+The result of true & 5 in MATLAB. :: 1
+The result of 3 | 0 in MATLAB. :: 1
+The result of ~~7 in MATLAB. :: 1
+The result of -1 && 1 in MATLAB. :: 1 (-1 is nonzero, so true)
+The result of strcmp('a', {'a', 'b', 'a'}) in MATLAB. :: [1 0 1]
+The result of strcmpi('Hi', 'HI ') in MATLAB, where the second has a trailing space. :: 0
+The result of isequal([1 2 3], [1 2 3]) in MATLAB. :: 1
+The result of isequal([1 2], [1 2 3]) in MATLAB. :: 0 (no error)
+The result of mod(15, 3) == 0 && mod(15, 5) == 0 in MATLAB. :: 1
+In MATLAB, x = 7; the result of (x > 5) * 10 + (x > 8) * 5. :: 10
+In MATLAB, x = -4; the result of (x > 0) - (x < 0). :: -1
+The result of abs(0.1 + 0.2 - 0.3) < 1e-10 in MATLAB. :: 1
+The result of islogical(1) in MATLAB. :: 0 (1 is a double)
+The result of ischar("hi") in MATLAB. :: 0 (it is a string, not a char array)
+In MATLAB, y = 2024; the result of mod(y,4) == 0 && (mod(y,100) ~= 0 || mod(y,400) == 0). :: 1 (a leap year)
+
+## 400
+In MATLAB, y = 1900; the result of mod(y,4) == 0 && (mod(y,100) ~= 0 || mod(y,400) == 0). :: 0
+In MATLAB, y = 2000; the result of mod(y,4) == 0 && (mod(y,100) ~= 0 || mod(y,400) == 0). :: 1
+What happens in MATLAB with the line if x = 5. :: Error: = is assignment; use ==
+What MATLAB prints for if [1 2 3] == [1 2 4], disp('same'), else, disp('diff'), end. :: diff
+What MATLAB prints for if [1 2] == [1 2], disp('same'), else, disp('diff'), end. :: same
+In MATLAB, a = [1 0 3]; b = [1 1 0]; the result of a | ~b. :: [1 0 1]
+The result of ~[1 0 3] & [1 1 1] in MATLAB. :: [0 1 0]
+The result of -2 < -1 < 0 in MATLAB. :: 0 (1 < 0 is false)
+The result of ~2 + 3 in MATLAB. :: 3 (~2 is 0, done before +)
+The result of ~0 == 0 in MATLAB. :: 0 ((~0) is 1)
+The result of 2 + 3 > 4 in MATLAB. :: 1 (arithmetic first)
+The result of 5 - (3 > 1) in MATLAB. :: 4
+The result of 1:5 > 2 in MATLAB. :: [0 0 1 1 1]
+The result of strcmp('5', 5) in MATLAB. :: 0 (5 is not text)
+The result of strcmp("abc", 'abc') in MATLAB. :: 1
+The result of 'a' < 'b' in MATLAB. :: 1
+The result of 'Z' < 'a' in MATLAB. :: 1 (90 < 97)
+The result of 'abc' < 'b' in MATLAB. :: [1 0 0]
+The result of isempty(find([0 0 0])) in MATLAB. :: 1
+The result of any(isnan([1 NaN 3])) in MATLAB. :: 1
+The result of all([1 1; 1 0]) in MATLAB. :: [1 0] (one result per column)
+The result of any([0 0; 0 1]) in MATLAB. :: [0 1]
+The result of all(all([1 1; 1 0])) in MATLAB. :: 0
+What MATLAB prints for if [1 1; 1 0], disp('t'), else, disp('f'), end. :: f
+What MATLAB prints for s = 'hello'; if s == 'hello', disp('match'), end. :: match
+What happens in MATLAB with s = 'help'; if s == 'hello', disp('match'), end. :: Error: the sizes do not match
+What MATLAB prints for n = 0; if n, disp('A'), elseif ~n, disp('B'), end. :: B
+What MATLAB prints for x = 4; if x > 2, if x > 5, disp('big'), else, disp('mid'), end, end. :: mid
+What MATLAB prints for c = 'M'; if c >= 'A' && c <= 'Z', disp('upper'), end. :: upper
+The result of isletter('a1b') in MATLAB. :: [1 0 1]
+What MATLAB prints for switch lower('YES'), case 'yes', disp('ok'), otherwise, disp('no'), end. :: ok
+What MATLAB prints for x = []; if isempty(x) || x > 0, disp('ok'), end. :: ok (|| skips x > 0)
+The result of xor(true, [1 0 1]) in MATLAB. :: [0 1 0]
+The result of ~isempty('') in MATLAB. :: 0
+The result of contains('hello', 'ell') in MATLAB. :: 1
+The result of startsWith('matlab', 'mat') in MATLAB. :: 1
+The result of ismember('b', 'abc') in MATLAB. :: 1
+The result of ismember([1 5], [1 2 3]) in MATLAB. :: [1 0]
+The result of isequal(3, 3.0) in MATLAB. :: 1
+The result of 3 == '3' in MATLAB. :: 0 ('3' has code 51)
+The result of 51 == '3' in MATLAB. :: 1
+The result of isequal('abc', 'abc ') in MATLAB, where the second has a trailing space. :: 0
+The result of 1:3 == 1:3 in MATLAB. :: [1 1 1]
+What MATLAB prints for x = 5; if x > 3, x = x * 2; elseif x > 8, x = 0; end; disp(x). :: 10
+What MATLAB prints for x = 5; if x > 3, x = x * 2; end; if x > 8, x = 0; end; disp(x). :: 0
+In MATLAB, n = 0; the value of t after t = (n == 0) || (5/n > 1). :: 1
+The result of isstring("hi") in MATLAB. :: 1
+The result of strcmp({'a', 'b'}, {'a', 'c'}) in MATLAB. :: [1 0]
+The result of ismember('Sara', {'Omar', 'Sara', 'Lina'}) in MATLAB. :: 1
+The result of (5 > 3) & (2 > 4) | (1 == 1) in MATLAB. :: 1
+
+## 500
+The result of 0 < 0.5 < 1 in MATLAB. :: 0 ((0 < 0.5) is 1, and 1 < 1 is false)
+The result of 10 > 5 > 2 > 0 in MATLAB. :: 0
+The result of -5 < -3 < -1 in MATLAB. :: 0
+The result of ~3 + ~0 in MATLAB. :: 1
+What happens in MATLAB with if NaN, disp('yes'), end. :: Error: NaN cannot be converted to logical
+The result of any([0 NaN 0]) in MATLAB. :: 0 (any ignores NaN)
+The result of isempty("") in MATLAB, with a double-quoted empty string. :: 0 (it is a 1-by-1 string)
+The result of strcmp(5, 5) in MATLAB. :: 0 (strcmp is false for non-text inputs)
+What MATLAB prints for x = [1 2 3]; if x ~= 2, disp('A'), else, disp('B'), end. :: B (not all elements differ from 2)
+What MATLAB prints for x = [1 2 3]; if any(x ~= 2), disp('A'), else, disp('B'), end. :: A
+What happens in MATLAB with [1 2 3] == [1 2]. :: Error: the sizes are not compatible
+The result of [1 2 3] == [1; 2] in MATLAB, using implicit expansion. :: [1 0 0; 0 1 0]
+What MATLAB prints for if ~[], disp('yes'), else, disp('no'), end. :: no (~[] is still empty)
+What MATLAB prints for if all([]), disp('yes'), else, disp('no'), end. :: yes
+What MATLAB prints for if [] == [], disp('eq'), else, disp('ne'), end. :: ne ([] == [] is empty)
+The result of xor(xor(1, 1), 1) in MATLAB. :: 1
+The result of ~xor(1, 0) in MATLAB. :: 0
+The result of ~0 & 0 in MATLAB. :: 0
+The result of ~(0 & 0) in MATLAB. :: 1
+The result of 2 > 1 + 1 in MATLAB. :: 0 (1 + 1 is done first)
+The result of 3 == 3 > 2 in MATLAB. :: 0 ((3 == 3) is 1, and 1 > 2 is false)
+The result of -1:1 == 0 in MATLAB. :: [0 1 0]
+The result of 'a':'e' > 'b' in MATLAB. :: [0 0 1 1 1]
+The result of sum(mod(1:10, 3) == 0) in MATLAB. :: 3
+The result of nnz(mod(1:20, 2) == 0 & mod(1:20, 3) == 0) in MATLAB. :: 3 (6, 12 and 18)
+The result of sum((1:10) > 3 & (1:10) < 8) in MATLAB. :: 4
+The result of any(mod([3 9 15], 2) == 0) in MATLAB. :: 0
+The result of all(mod([4 8 10], 2) == 0) in MATLAB. :: 1
+In MATLAB, x = 3; the result of (x < 0)*0 + (x >= 0 & x < 2)*x + (x >= 2)*4. :: 4
+In MATLAB, x = 1.5; the result of (x < 0)*0 + (x >= 0 & x < 2)*x + (x >= 2)*4. :: 1.5
+The result of true + true + true == 3 in MATLAB. :: 1
+The result of class(true + true) in MATLAB. :: 'double'
+The result of class(true & 1) in MATLAB. :: 'logical'
+The result of 1 & 0 | 1 & 1 in MATLAB. :: 1
+What MATLAB prints for v = [4 -1 6]; if all(v > 0), disp('pos'), elseif any(v < 0), disp('mixed'), else, disp('zero'), end. :: mixed
+What MATLAB prints for v = [0 0]; if all(v > 0), disp('pos'), elseif any(v < 0), disp('mixed'), else, disp('zero'), end. :: zero
+What MATLAB prints for x = 7; switch true, case x > 10, disp('big'), case x > 5, disp('mid'), otherwise, disp('small'), end. :: mid
+What MATLAB prints for c = 'e'; switch c, case {'a','e','i','o','u'}, disp('vowel'), otherwise, disp('consonant'), end. :: vowel
+What MATLAB prints for x = 0; if x, disp('A'), elseif x == 0 || 1/x > 2, disp('B'), else, disp('C'), end. :: B
+What MATLAB prints for x = 2; y = 3; if x > 1 && y < 3, disp('P'), elseif x > 1 || y < 3, disp('Q'), else, disp('R'), end. :: Q
+In MATLAB, a = 0; the value of b after b = a ~= 0 && 1/a > 0. :: 0 (1/a is never computed)
+The result of strcmpi("ABC", 'abc') in MATLAB, mixing a string and a char array. :: 1
+The result of strcmp('abc', ["abc" "x"]) in MATLAB. :: [1 0]
+The result of ~isempty(strfind('banana', 'na')) in MATLAB. :: 1
+The result of numel(strfind('banana', 'a')) in MATLAB. :: 3
+The result of sum('hello' == 'l') in MATLAB. :: 2
+The result of any('MATLAB' == 'a') in MATLAB. :: 0 (all its A's are capitals)
+The result of all('abc' >= 'a' & 'abc' <= 'z') in MATLAB. :: 1
+In MATLAB, x = [5 -2 0 7]; the result of x(x > 0 & x < 6). :: 5
+In MATLAB, s = 'Lina'; the result of strcmp(s(1), 'L') && length(s) == 4. :: 1

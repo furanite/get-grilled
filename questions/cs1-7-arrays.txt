@@ -1,0 +1,268 @@
+id: cs1-arrays
+name: CS1: 1D Arrays
+group: cces
+course: CS1
+courseName: Computer Science I, GEIT 1411
+
+## 100
+In Java, a data structure that holds a collection of data of the same type. :: Array
+In Java, the preferred way to declare an array variable of doubles named myList. :: double[] myList;
+In Java, the keyword that creates an array, as in myList = ___ double[10];. :: new
+In Java, the index of the first element of an array. :: 0
+In Java, the property that gives the number of elements in an array. :: length
+In Java, the index of the last element of an array named a. :: a.length - 1
+In Java, the default value of the elements of a new int array. :: 0
+In Java, the default value of the elements of a new boolean array. :: false
+In Java, the default value of the elements of a new char array. :: '\u0000'
+In Java, the default value of the elements of a new double array. :: 0.0
+In Java, the number in square brackets used to reach one array element. :: Index (subscript)
+In Java, the name for an array element written as arrayRefVar[index]. :: Indexed variable
+In Java, the word for an array's size once it is created, since it cannot be changed. :: Fixed
+In Java, the shorthand {1.9, 2.9, 3.4, 3.5} that declares, creates and fills an array in one statement. :: Array initializer
+In Java, the name of the loop for (double value : myList). :: Enhanced for loop (for-each loop)
+In Java, the JDK version that introduced the for-each loop. :: JDK 1.5
+In Java, the System method that copies part of one array into another. :: System.arraycopy
+In Java, an array created as new int[]{3, 1, 2} with no variable referring to it. :: Anonymous array
+In Java, the memory area where the JVM stores arrays. :: Heap
+In Java, the search that compares the key with each element in turn. :: Linear search
+In Java, the value the slides' linear search returns when the key is not found. :: -1
+In Java, the search that halves the remaining part of a sorted array at each step. :: Binary search
+In Java, the condition an array must meet before binary search works. :: It must be sorted
+In Java, the java.util class with sort and toString methods for arrays. :: Arrays
+In Java, the method that sorts an array of numbers into increasing order. :: Arrays.sort
+In Java, the Java 8 method that sorts an array using multiple processor cores. :: Arrays.parallelSort
+In Java, the method that returns a string like [1, 2, 3] for an array. :: Arrays.toString
+In Java, the parameter of main that holds the command-line arguments. :: args (String[] args)
+In Java, the type of each element of main's args array. :: String
+In Java, the element of args that holds the first command-line argument. :: args[0]
+In Java, the value a search algorithm looks for. :: The key
+In Java, the sort in the textbook that repeatedly finds the smallest remaining element and swaps it into place. :: Selection sort
+In Java, the exception thrown for an index outside 0 to length - 1. :: ArrayIndexOutOfBoundsException
+In Java, the number of elements in new double[10]. :: 10
+In Java, the index of the last element of myList = new double[10]. :: 9
+In Java, the allowed but not preferred style for declaring an array of doubles named myList. :: double myList[];
+In Java, the default value of the elements of a new String array. :: null
+In Java, the thing an array variable actually holds, rather than the array itself. :: A reference to the array
+In Java, the way Java passes every argument to a method, including arrays. :: Pass by value
+In Java, the Scanner method the slides use to read each value into a double array. :: nextDouble()
+In Java, the expression the slides use to fill an array with random values from 0 up to 100. :: Math.random() * 100
+In Java, the number of elements in {1.9, 2.9, 3.4, 3.5}. :: 4
+In Java, the array operation that mixes the elements into a random order. :: Random shuffling
+In Java, the array operation that moves every element one place left or right. :: Shifting elements
+In Java, the operator in list2 = list1 that copies only the reference, not the elements. :: Assignment (=)
+In Java, the Arrays method that sets every element to one value. :: Arrays.fill
+In Java, the Arrays method that tells whether two arrays have equal contents. :: Arrays.equals
+In Java, the textbook program that reads 100 numbers and counts how many are above their average. :: AnalyzeNumbers
+In Java, the textbook case study that picks four random cards from a deck. :: DeckOfCards
+In Java, the number of cards in the DeckOfCards array. :: 52
+In Java, the parameter type in public static void printArray(___ array) for an array of ints. :: int[]
+
+## 200
+In Java, the value of a.length for int[] a = {5, 6, 7};. :: 3
+In Java, the value of a[2] for int[] a = {5, 6, 7, 8};. :: 7
+In Java, the value of a[a.length - 1] for int[] a = {5, 6, 7, 8};. :: 8
+In Java, the error in double[] myList; myList = {1.9, 2.9, 3.4};. :: Syntax error (the initializer must be in the declaration)
+In Java, the correct way to give an already declared myList the values 1.9 and 2.9 in one line. :: myList = new double[]{1.9, 2.9};
+In Java, the value of values[1] after the slides' trace int[] values = new int[5]; for (int i = 1; i < 5; i++) values[i] = i + values[i-1];. :: 1
+In Java, the value of values[2] after the slides' trace int[] values = new int[5]; for (int i = 1; i < 5; i++) values[i] = i + values[i-1];. :: 3
+In Java, the value of values[3] after the slides' trace int[] values = new int[5]; for (int i = 1; i < 5; i++) values[i] = i + values[i-1];. :: 6
+In Java, the value of values[4] after the slides' trace int[] values = new int[5]; for (int i = 1; i < 5; i++) values[i] = i + values[i-1];. :: 10
+In Java, the value of a[3] after int[] a = new int[5]; and nothing else. :: 0
+In Java, the output of int[] a = {1, 2, 3}; int s = 0; for (int x : a) s += x; System.out.print(s);. :: 6
+In Java, the output of int[] a = {3, 1, 4}; System.out.print(a[0] + a[2]);. :: 7
+In Java, the result of reading a[3] for int[] a = {1, 2, 3}. :: ArrayIndexOutOfBoundsException
+In Java, the index linear search returns for key 4 in the slides' list {6, 4, 1, 9, 7, 3, 2, 8}. :: 1
+In Java, the index linear search returns for key 3 in the slides' list {6, 4, 1, 9, 7, 3, 2, 8}. :: 5
+In Java, the value linear search returns for key 5 in the slides' list {6, 4, 1, 9, 7, 3, 2, 8}. :: -1
+In Java, the number of comparisons linear search makes to find 3 in {6, 4, 1, 9, 7, 3, 2, 8}. :: 6
+In Java, the output of System.out.print(java.util.Arrays.toString(new int[]{1, 2, 3}));. :: [1, 2, 3]
+In Java, the first element of the slides' {6.0, 4.4, 1.9, 2.9, 3.4, 3.5} after Arrays.sort. :: 1.9
+In Java, the last element of the slides' {6.0, 4.4, 1.9, 2.9, 3.4, 3.5} after Arrays.sort. :: 6.0
+In Java, the first element of the slides' {'a', 'A', '4', 'F', 'D', 'P'} after Arrays.sort. :: '4'
+In Java, the last element of the slides' {'a', 'A', '4', 'F', 'D', 'P'} after Arrays.sort. :: 'a'
+In Java, the output of the slides' printArray(new int[]{3, 1, 2, 6, 4, 2}). :: 3 1 2 6 4 2
+In Java, the value printed for x in the slides' example where m(x, y) sets number = 1001 and x starts at 1. :: 1
+In Java, the value printed for y[0] in the slides' example where m(x, y) sets numbers[0] = 5555. :: 5555
+In Java, the array the slides' reverse method returns for {1, 2, 3, 4, 5, 6}. :: {6, 5, 4, 3, 2, 1}
+In Java, the starting values of i and j in the slides' reverse loop for a 6-element list. :: i = 0 and j = 5
+In Java, the return type of public static int[] reverse(int[] list). :: int[]
+In Java, the call that copies all of sourceArray into targetArray starting at index 0. :: System.arraycopy(sourceArray, 0, targetArray, 0, sourceArray.length)
+In Java, the order of System.arraycopy's five arguments. :: Source, source position, target, target position, length
+In Java, the value of args.length when running java TestMain with no arguments. :: 0
+In Java, the value of args.length for java Calculator 2 + 3. :: 3
+In Java, the value of args[1] for java Calculator 2 + 3. :: "+"
+In Java, the output of int[] a = {1, 2, 3}; a[1] = a[0] + a[2]; System.out.print(a[1]);. :: 4
+In Java, the value the slides' find-largest loop gives for {4, 9, 2, 7}. :: 9
+In Java, the starting value of max in the slides' find-largest loop. :: myList[0]
+In Java, the starting value of total in the slides' sum-all-elements loop. :: 0
+In Java, the index the slides' find-largest loop starts at, since max already holds myList[0]. :: 1
+In Java, the output of boolean[] b = new boolean[2]; System.out.print(b[1]);. :: false
+In Java, the output of double[] d = new double[2]; System.out.print(d[0]);. :: 0.0
+In Java, the average of {2, 4, 6, 8} found by summing the elements and dividing by length. :: 5
+In Java, the number of elements above the average in {1, 2, 3, 4, 10}. :: 1
+In Java, the output of int[] a = {5, 3, 8}; for (int i = a.length - 1; i >= 0; i--) System.out.print(a[i]);. :: 835
+In Java, the reason to use an index loop instead of for-each, according to the slides. :: To change elements or visit them in a different order
+In Java, the statement that creates an array of 100 ints named scores. :: int[] scores = new int[100];
+In Java, the result of Arrays.sort on {3, 1, 2}. :: [1, 2, 3]
+In Java, the value of list1[0] after int[] list1 = {1, 2}; int[] list2 = list1; list2[0] = 9;. :: 9
+In Java, the middle index binary search checks first in an array of 7 elements, with low 0 and high 6. :: 3
+In Java, the output of String[] s = {"Sara", "Omar"}; System.out.print(s[1]);. :: Omar
+In Java, the output of System.out.print(new int[5].length);. :: 5
+In Java, the output of char[] c = {'J', 'a', 'v', 'a'}; System.out.print(c.length);. :: 4
+
+## 300
+In Java, the value of values[0] at the end of the slides' trace, after values[0] = values[1] + values[4]. :: 11
+In Java, the output of int[] a = {1, 2, 3, 4, 5}; int s = 0; for (int i = 0; i < a.length; i += 2) s += a[i]; System.out.print(s);. :: 9
+In Java, the output of int[] a = {4, 7, 1, 9, 3}; int m = a[0]; for (int x : a) if (x < m) m = x; System.out.print(m);. :: 1
+In Java, the smallest index of the largest element in {1, 5, 3, 4, 5, 5}. :: 1
+In Java, the array {1, 2, 3, 4} after shifting every element left by one, with the first element moving to the end. :: {2, 3, 4, 1}
+In Java, the array {1, 2, 3, 4} after shifting every element right by one, with the last element moving to the front. :: {4, 1, 2, 3}
+In Java, the value of a[0] after int[] a = {1, 2, 3}; int[] b = new int[3]; System.arraycopy(a, 0, b, 0, 3); b[0] = 100;. :: 1
+In Java, what happens to list2's old array after list2 = list1, if nothing else refers to it. :: It becomes garbage and the JVM reclaims it
+In Java, the JVM's automatic reclaiming of memory that is no longer referenced. :: Garbage collection
+In Java, the output of int[] a = {1, 2, 3}; int[] b = {1, 2, 3}; System.out.print(a == b);. :: false
+In Java, the value of Arrays.equals(a, b) for a = {1, 2, 3} and b = {1, 2, 3}. :: true
+In Java, the output of int[] t = new int[5]; System.arraycopy(new int[]{1, 2, 3}, 0, t, 2, 3); System.out.print(Arrays.toString(t));. :: [0, 0, 1, 2, 3]
+In Java, the output of int[] a = {10, 20, 30, 40}; System.out.print(a[a.length / 2]);. :: 30
+In Java, the output of int[] a = {1, 2, 3, 4}; for (int i = 1; i < a.length; i++) a[i] += a[i - 1]; System.out.print(a[3]);. :: 10
+In Java, the output of int[] a = {5, 2, 8, 1}; java.util.Arrays.sort(a); System.out.print(a[1]);. :: 2
+In Java, the output of int[] count = new int[3]; for (int x : new int[]{0, 2, 2, 1, 2}) count[x]++; System.out.print(count[2]);. :: 3
+In Java, the value of a[0] after int[] a = {1, 2, 3}; for (int x : a) x = 0;. :: 1 (the loop only changes a copy)
+In Java, the array {2, 9, 5, 4, 8, 1, 6} after the first pass of selection sort. :: {1, 9, 5, 4, 8, 2, 6}
+In Java, the number of passes selection sort needs for an array of n elements. :: n - 1
+In Java, the formula binary search uses for the middle index. :: mid = (low + high) / 2
+In Java, the indexes binary search checks when searching for 11 in {2, 4, 7, 10, 11, 45, 50, 59, 60, 66, 69, 70, 79}. :: 6, 2, 4
+In Java, the value of Arrays.binarySearch(new int[]{2, 4, 7, 10}, 7). :: 2
+In Java, the value of Arrays.binarySearch(new int[]{2, 4, 7, 10}, 5). :: -3
+In Java, the output of int[] a = {1, 2, 3}; m(a); System.out.print(a[0]); where m(int[] x) { x[0] = 9; }. :: 9
+In Java, the output of int[] a = {1, 2, 3}; m(a); System.out.print(a[0]); where m(int[] x) { x = new int[]{9, 9}; }. :: 1
+In Java, the output of String[] s = new String[2]; System.out.print(s[0]);. :: null
+In Java, the output of int[] a = {3, 6, 9}; int s = 0; for (int x : a) s += x; System.out.print(s / a.length);. :: 6
+In Java, the output of double[] d = {1, 2}; System.out.print(d[0] + d[1]);. :: 3.0
+In Java, the output of int[] a = new int[4]; for (int i = 0; i < a.length; i++) a[i] = i * i; System.out.print(Arrays.toString(a));. :: [0, 1, 4, 9]
+In Java, the result of int[] a = new int[-1];. :: NegativeArraySizeException
+In Java, the output of int[] a = {}; System.out.print(a.length);. :: 0
+In Java, the output of char[] c = {'a', 'b', 'c'}; System.out.print(c);. :: abc
+In Java, the output of System.out.print(new int[]{2, 4}[1]);. :: 4
+In Java, the problem with typing java Calculator 2 * 3 at a command line. :: The shell expands * into file names
+In Java, the method the Calculator program uses to turn args[0] into an int. :: Integer.parseInt
+In Java, the output of java Calculator 2 / 3, which uses integer division. :: 2 / 3 = 0
+In Java, the expression for a random index when shuffling myList. :: (int)(Math.random() * myList.length)
+In Java, the number of comparisons linear search makes for a key that is not in a 1000-element array. :: 1000
+In Java, the average number of comparisons linear search needs to find a key that is in an n-element array. :: About n / 2
+In Java, the most comparisons binary search needs for a sorted array of 1024 elements, using log2(n) + 1. :: 11
+In Java, the output of int[] a = {1, 2, 3}; a = new int[2]; System.out.print(a.length);. :: 2
+In Java, the output of int[] a = {9, 8, 7}; System.out.print(a[a[2] - 6]);. :: 8
+In Java, the output of int[] a = {1, 1, 1}; for (int i = 0; i < a.length; i++) a[i] = i + a[i]; System.out.print(a[0] + a[1] + a[2]);. :: 6
+In Java, the suit of card number 13 in DeckOfCards, with suits Spades, Hearts, Diamonds, Clubs and suit = cardNumber / 13. :: Hearts
+In Java, the rank of card number 13 in DeckOfCards, with ranks starting at Ace and rank = cardNumber % 13. :: Ace
+In Java, the card for number 51 in DeckOfCards, with suits Spades, Hearts, Diamonds, Clubs and ranks Ace to King. :: King of Clubs
+In Java, the parameter declaration for a method that takes any number of doubles named numbers. :: double... numbers
+In Java, the way a parameter declared as int... nums is treated inside its method. :: As an int array
+In Java, the rule for where a variable-length parameter may appear in a parameter list. :: It must be the last parameter
+In Java, the output of String[] w = {"b", "a", "c"}; Arrays.sort(w); System.out.print(w[0]);. :: a
+
+## 400
+In Java, the output of int[] a = {1, 2, 3, 4, 5}; for (int i = 0; i < a.length / 2; i++) { int t = a[i]; a[i] = a[a.length - 1 - i]; a[a.length - 1 - i] = t; } then Arrays.toString(a). :: [5, 4, 3, 2, 1]
+In Java, the output of int[] a = {1, 2, 3, 4, 5}; for (int i = 0; i < a.length; i++) { int t = a[i]; a[i] = a[a.length - 1 - i]; a[a.length - 1 - i] = t; } then Arrays.toString(a). :: [1, 2, 3, 4, 5] (it reverses twice)
+In Java, the output of int[] a = {1, 2, 3, 4}; for (int i = 1; i < a.length; i++) a[i] = a[i - 1]; System.out.print(Arrays.toString(a));. :: [1, 1, 1, 1]
+In Java, the output of int[] a = {1, 2, 3, 4}; for (int i = a.length - 1; i > 0; i--) a[i] = a[i - 1]; System.out.print(Arrays.toString(a));. :: [1, 1, 2, 3]
+In Java, the output of int[] a = {1, 2, 3}; int[] b = a; a = new int[]{7, 8, 9}; System.out.print(b[0]);. :: 1
+In Java, the value of list1[0] + list2[0] after int[] list2 = reverse(list1); with the slides' reverse and list1 = {1, 2, 3, 4, 5, 6}. :: 7
+In Java, the values of i and j right after the slides' reverse loop ends for a 6-element list. :: i = 6 and j = -1
+In Java, the array {2, 9, 5, 4, 8, 1, 6} after two passes of selection sort. :: {1, 2, 5, 4, 8, 9, 6}
+In Java, the indexes binary search checks when searching for 70 in {2, 4, 7, 10, 11, 45, 50, 59, 60, 66, 69, 70, 79}. :: 6, 9, 11
+In Java, the value Arrays.binarySearch returns for 12 in {2, 4, 7, 10, 11, 45, 50, 59, 60, 66, 69, 70, 79}. :: -6
+In Java, the output of int[] a = new int[5]; a[a.length - 1] = a.length; System.out.print(Arrays.toString(a));. :: [0, 0, 0, 0, 5]
+In Java, the output of int[] f = new int[10]; f[1] = 1; for (int i = 2; i < 10; i++) f[i] = f[i-1] + f[i-2]; System.out.print(f[9]);. :: 34
+In Java, the value of c after int[] a = {2, 7, 1, 8, 2, 8}; int c = 0; for (int i = 1; i < a.length; i++) if (a[i] > a[i-1]) c++;. :: 3
+In Java, the output of String[] s = {"x", "y"}; for (String t : s) t = t + "!"; System.out.print(s[0]);. :: x
+In Java, the kind of output int[] a = {1, 2, 3}; System.out.print(a); gives. :: Something like [I@1b6d3586 (type code and hash code)
+In Java, the output of System.out.print(Arrays.toString(new double[2]));. :: [0.0, 0.0]
+In Java, the output of System.out.print(Arrays.toString(new String[2]));. :: [null, null]
+In Java, the output of System.out.print(Arrays.toString(new char[]{'b', 'a'}));. :: [b, a]
+In Java, the output of System.out.print(Arrays.toString(Arrays.copyOfRange(new int[]{1, 2, 3, 4, 5, 6}, 1, 4)));. :: [2, 3, 4]
+In Java, the output of System.out.print(Arrays.toString(Arrays.copyOf(new int[]{1, 2}, 4)));. :: [1, 2, 0, 0]
+In Java, the output of int[] a = new int[3]; Arrays.fill(a, 7); System.out.print(a[0] + a[1] + a[2]);. :: 21
+In Java, the output of System.out.print(sum() + sum(1, 2, 3)) where static int sum(int... n) adds up its arguments. :: 6
+In Java, the result of System.arraycopy(a, 0, b, 0, 5) when a has 5 elements but b has only 3. :: ArrayIndexOutOfBoundsException
+In Java, whether System.arraycopy creates the target array for you. :: No, the target array must already exist
+In Java, the output of int[] a = {1, 2, 3, 4, 5}; System.arraycopy(a, 0, a, 1, 4); System.out.print(Arrays.toString(a));. :: [1, 1, 2, 3, 4]
+In Java, the output of int[] a = {5, 1, 4}; Arrays.sort(a, 0, 2); System.out.print(Arrays.toString(a));. :: [1, 5, 4]
+In Java, the output of int[] a = {3, 3, 3}; System.out.print(Arrays.binarySearch(a, 3) >= 0);. :: true
+In Java, roughly the most comparisons binary search needs for a sorted array of 1,000,000 elements. :: About 20
+In Java, the total number of comparisons selection sort makes on n elements. :: n(n - 1) / 2
+In Java, the total number of comparisons selection sort makes on 10 elements. :: 45
+In Java, the output of int[] x = {1, 2}; inc(x); inc(x); System.out.print(x[0] + x[1]); where inc adds 1 to every element of its array. :: 7
+In Java, the output of System.out.print(make()[1] * make().length) where static int[] make() { return new int[]{4, 5}; }. :: 10
+In Java, the output of int[] a = {1, 2, 3}; int[] b = a.clone(); b[0] = 9; System.out.print(a[0]);. :: 1
+In Java, the output of int[] a = {1, 2, 3, 4}; int s = 0; for (int x : a) s += x; System.out.print(s / a.length);. :: 2
+In Java, the output of int[] a = {1, 2, 3, 4}; int s = 0; for (int x : a) s += x; System.out.print((double) s / a.length);. :: 2.5
+In Java, the DeckOfCards expression that gives the suit of cardNumber. :: suits[cardNumber / 13]
+In Java, the DeckOfCards expression that gives the rank of cardNumber. :: ranks[cardNumber % 13]
+In Java, the card for number 38 in DeckOfCards, with suits Spades, Hearts, Diamonds, Clubs and ranks Ace to King. :: King of Diamonds
+In Java, the card for number 26 in DeckOfCards, with suits Spades, Hearts, Diamonds, Clubs and ranks Ace to King. :: Ace of Diamonds
+In Java, the value of idx after int[] a = {30, 10, 30}; int idx = 0; for (int i = 1; i < a.length; i++) if (a[i] > a[idx]) idx = i;. :: 0
+In Java, the value of idx after int[] a = {30, 10, 30}; int idx = 0; for (int i = 1; i < a.length; i++) if (a[i] >= a[idx]) idx = i;. :: 2
+In Java, the value of args.length for java TestMain "Hello World" Java. :: 2 (the quoted words count as one argument)
+In Java, the value of args[0] + args[1] for java Test 2 3. :: "23"
+In Java, the value of Integer.parseInt(args[0]) + Integer.parseInt(args[1]) for java Test 2 3. :: 5
+In Java, the output of int[] a = {1, 2, 3, 4, 5, 6}; int s = 0; for (int i = a.length - 1; i >= 0; i -= 2) s += a[i]; System.out.print(s);. :: 12
+In Java, the output of char[] c = "hello".toCharArray(); System.out.print(c.length + "" + c[1]);. :: 5e
+In Java, the output of int[] a = {1, 2, 3}; System.out.print(a[1]++ + a[1]);. :: 5
+In Java, the output of int[] a = {5, 4, 3, 2, 1}; int c = 0; for (int i = 0; i < a.length; i++) if (a[i] == i + 1) c++; System.out.print(c);. :: 1
+In Java, the output of int[] a = {9, 3, 7, 1}; int min = 0; for (int i = 1; i < a.length; i++) if (a[i] < a[min]) min = i; then swapping a[0] and a[min] and printing Arrays.toString(a). :: [1, 3, 7, 9]
+In Java, the output of int[] a = {1, 2, 3}; int[] r = new int[3]; for (int i = 0, j = 2; i < 3; i++, j--) r[j] = a[i] * 10; System.out.print(Arrays.toString(r));. :: [30, 20, 10]
+
+## 500
+In Java, the output of int[] a = {3, 5, 7}; int i = 0; a[i] = i = 2; System.out.print(Arrays.toString(a));. :: [2, 5, 7]
+In Java, the output of int[] a = {4, 3, 2, 1}; for (int i = 0; i < a.length; i++) a[i] = a[a[i] - 1]; System.out.print(Arrays.toString(a));. :: [1, 2, 2, 1]
+In Java, the output of int[] a = new int[3]; int i = 0; for (int x : a) a[i++] = i; System.out.print(Arrays.toString(a));. :: [1, 2, 3]
+In Java, the output of int[] a = {0, 1, 2}; a[a[1]] = a[a[2]] = 5; System.out.print(Arrays.toString(a));. :: [0, 5, 5]
+In Java, the output of int[] a = {1, 2, 3}; int i = 0; a[i++] = a[i] + 10; System.out.print(Arrays.toString(a));. :: [12, 2, 3]
+In Java, the output of int[] a = {1, 2, 3, 4}; for (int i = 0; i < a.length; i++) a[i] = a[(i + 1) % a.length]; System.out.print(Arrays.toString(a));. :: [2, 3, 4, 2]
+In Java, the output of int[] x = {1, 2}; swap(x, 0, 1); System.out.print(Arrays.toString(x)); where swap(int[] a, int i, int j) swaps a[i] and a[j]. :: [2, 1]
+In Java, the output of int[] x = {1, 2}; swap(x[0], x[1]); System.out.print(x[0]); where swap(int a, int b) swaps its two parameters. :: 1
+In Java, the output of int[] x = {1}; m(x); System.out.print(x[0]); where static void m(int[] a) { a[0] = 5; a = new int[]{9}; a[0] = 7; }. :: 5
+In Java, the array {64, 25, 12, 22, 11} after two passes of selection sort. :: {11, 12, 25, 22, 64}
+In Java, the indexes binary search checks when searching for 2 in {2, 4, 7, 10, 11, 45, 50, 59, 60, 66, 69, 70, 79}. :: 6, 2, 0
+In Java, the value of Arrays.binarySearch(new int[]{2, 4, 7, 10}, 100). :: -5
+In Java, the value of Arrays.binarySearch(new int[]{2, 4, 7, 10}, 1). :: -1
+In Java, the reason a missing key gives -(insertionPoint + 1) from binary search, not -insertionPoint. :: So insertion point 0 gives -1, not 0, which would look like a match
+In Java, the result of int[] a = new int[3]; for (int i = 0; i <= a.length; i++) a[i] = i;. :: ArrayIndexOutOfBoundsException (i reaches 3)
+In Java, the kind of output System.out.print("" + new char[]{'h', 'i'}); gives. :: Something like [C@ and a hash code, not hi
+In Java, the output of System.out.print(avg()) where static double avg(double... d) adds the values and returns s / d.length. :: NaN
+In Java, the output of System.out.print(f(new int[]{1, 2, 3}) + f(1, 2) + f()) where static int f(int... n) { return n.length; }. :: 5
+In Java, whether a method can have two variable-length parameters, as in f(int... a, int... b). :: No (only one, and it must be last)
+In Java, the output of int[] a = {3, 1, 2}; int[] b = a; Arrays.sort(b); System.out.print(a[0]);. :: 1
+In Java, the output of int[] a = {3, 1, 2}; int[] b = a.clone(); Arrays.sort(b); System.out.print(a[0] + "" + b[0]);. :: 31
+In Java, the output of int[] a = {1, 2, 3, 4, 5}; System.arraycopy(a, 1, a, 0, 4); System.out.print(Arrays.toString(a));. :: [2, 3, 4, 5, 5]
+In Java, the number of values above average that AnalyzeNumbers would count for the input 5, 5, 5, 5. :: 0
+In Java, the result of int[] a = null; System.out.print(a.length);. :: NullPointerException
+In Java, the output of int[] a = new int[0]; System.out.print(a.length + " " + Arrays.toString(a));. :: 0 []
+In Java, the output of int[] a = {1, 2, 3, 4, 5, 6}; for (int i = 0, j = a.length - 1; i < j; i++, j--) a[i] += a[j]; System.out.print(Arrays.toString(a));. :: [7, 7, 7, 4, 5, 6]
+In Java, the output of int[] h = new int[5]; for (int x : new int[]{4, 1, 4, 3, 4, 1}) h[x]++; System.out.print(Arrays.toString(h));. :: [0, 2, 0, 1, 3]
+In Java, the output of String[] w = {"banana", "Apple", "cherry"}; Arrays.sort(w); System.out.print(w[0]);. :: Apple
+In Java, the output of char[] c = {'b', 'B', '1'}; Arrays.sort(c); System.out.print(c);. :: 1Bb
+In Java, the output of int[] a = {1, 2, 3}; int[] b = {1, 2, 3}; System.out.print(a.equals(b));. :: false (equals on arrays compares references)
+In Java, the output of System.out.print(Arrays.equals(new int[]{1, 2}, new int[]{2, 1}));. :: false
+In Java, the value the slides' random fill myList[i] = Math.random() * 100 can never produce. :: 100.0
+In Java, the number of iterations the slides' reverse loop makes for a list of length n. :: n
+In Java, the output of int[] a = {1, 2, 3}; for (int i = 0; i < a.length; i++) a[i] = a[a.length - 1 - i]; System.out.print(Arrays.toString(a));. :: [3, 2, 3]
+In Java, the output of int[] a = {2, 3, 5}; int p = 1; for (int x : a) p *= x; System.out.print(p % 7);. :: 2
+In Java, the array {1, 2, 3, 4, 5} after a shift-left-with-wraparound (first element moves to the end) is done 7 times. :: {3, 4, 5, 1, 2}
+In Java, the output of int[] a = new int[5]; for (int i = 0; i < 5; i++) a[i] = 2 * i; System.out.print(Arrays.binarySearch(a, 5));. :: -4
+In Java, the output of System.out.print(Arrays.toString(grow(new int[]{1, 2}))) where grow copies its array into a new array twice as long. :: [1, 2, 0, 0]
+In Java, the output of int[] a = {1, 2, 3}; int[] b = a; b[0] = a[1] + b[2]; System.out.print(a[0]);. :: 5
+In Java, the output of double[] d = {0.1, 0.2}; System.out.print(d[0] + d[1] == 0.3);. :: false
+In Java, the error int[] a = new int[Integer.MAX_VALUE]; gives on a standard JVM. :: OutOfMemoryError (requested array size exceeds VM limit)
+In Java, the output of int[] a = {4, 8, 15, 16, 23, 42}; int c = 0; for (int x : a) if (x % 2 == 0) c += x; System.out.print(c);. :: 70
+In Java, the output of int i = 0; int[] a = new int[3]; a[i] = ++i + i++; System.out.print(Arrays.toString(a));. :: [2, 0, 0]
+In Java, the output of the textbook's java Calculator 2 . 3, which uses a period for multiplication. :: 2 . 3 = 6
+In Java, the reason the textbook's Calculator uses a period instead of * for multiplication. :: The shell would expand * into file names
+In Java, the card number of the Queen of Hearts in DeckOfCards, with suits Spades, Hearts, Diamonds, Clubs and ranks Ace to King. :: 24
+In Java, the card number of the 10 of Clubs in DeckOfCards, with suits Spades, Hearts, Diamonds, Clubs and ranks Ace to King. :: 48
+In Java, the most comparisons binary search needs for the 13-element list {2, 4, 7, ..., 79}, using floor(log2 n) + 1. :: 4
+In Java, a binary search midpoint formula that cannot overflow for large low and high. :: low + (high - low) / 2
+In Java, the value of (low + high) / 2 for low = 2000000000 and high = 2100000000. :: -97483648 (int overflow)
+In Java, the result of running java Calculator "2 + 3" with one quoted argument, in a program that checks args.length != 3. :: It prints the usage message and exits (args.length is 1)

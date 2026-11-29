@@ -1,0 +1,267 @@
+id: geen2211-c-pointers
+name: C: Pointers
+group: engineering
+course: GEEN2211
+courseName: Engineering Computing
+sub: C
+
+## 100
+In C, a variable whose value is the address of another variable. :: Pointer
+In C, the operator, written as an ampersand, that gives the address of a variable. :: & (address-of operator)
+In C, the operator that gives the value stored at the address a pointer holds. :: * (dereference or indirection operator)
+In C, the symbol in int *ptr; that tells the compiler ptr is a pointer. :: The asterisk *
+In C, the type of variable that ptr can point to after int *ptr;. :: int
+In C, the general form of a pointer declaration. :: data_type *pointer_name;
+In C, the special pointer value that points nowhere. :: NULL
+In C, the usual size of one memory cell. :: One byte
+In C, the unique number every byte in memory has. :: Its address
+In C, the byte whose address is used as the address of a multi-byte data item. :: The first byte
+In C, what a pointer holds right after int *ptr; with no initial value. :: Garbage (an unknown address)
+In C, the printf format specifier that prints an address. :: %p
+In C, the expression for the address of the variable distance. :: &distance
+In C, the expression for the address of the first element of array x. :: &x[0]
+In C, the index of the element whose address is an array's base address. :: 0
+In C, the element that an array name acts as a constant pointer to. :: The first element
+In C, the function that allocates a block of memory while the program runs. :: malloc
+In C, the header file needed for malloc and free. :: stdlib.h
+In C, the function that releases memory obtained with malloc. :: free
+In C, getting memory while the program runs, instead of fixing sizes in the code, is called this. :: Dynamic memory allocation
+In C, the three standard library functions that allocate or resize memory dynamically. :: malloc, calloc, realloc
+In C, the pointer type that malloc returns. :: void *
+In C, the value malloc returns when it cannot allocate the memory. :: NULL
+In C, the word for the bytes malloc gives: one unbroken block, each next to the other. :: Contiguous
+In C, the stdlib.h function, used as exit(1), that ends the program with a status. :: exit
+In C, the operator used with malloc to get the number of bytes of a type. :: sizeof
+In C, the allocation function that also sets all the bytes to zero. :: calloc
+In C, the function that changes the size of a block allocated earlier. :: realloc
+In C, the value *p gives after p = &x. :: The value of x
+In C, the value of *p after int x = 5, *p = &x;. :: 5
+In C, the declaration of a pointer to float named speed. :: float *speed;
+In C, the declaration of a pointer to char named c. :: char *c;
+In C, pointers are variables too, so each one has its own one of these. :: Address
+In C, the expression for the address of the pointer variable ptr itself. :: &ptr
+In C, a pointer that still holds the address of memory that has been freed. :: Dangling pointer
+In C, memory that is allocated with malloc but never freed. :: Memory leak
+In C, the name for a pointer of type void *. :: Generic (void) pointer
+In C, the name for following a pointer to the value it points at. :: Dereferencing
+In C, after p = &x, p is said to do this to x. :: Point to x
+In C, the region of memory from which malloc takes its blocks. :: The heap
+In C, the part (type *) in ptr = (type *) malloc(byte_size); is called this. :: A type cast
+In C, the number of bytes allocated by cptr = (char *) malloc(20);. :: 20
+In C, adding integers to pointers and subtracting them to move through an array is called this. :: Pointer arithmetic
+In C, the number of bytes p++ moves an int pointer, written with an operator. :: sizeof(int)
+In C, the slides' name for the number of bytes a pointer moves when 1 is added to it. :: Scale factor
+In C, the quantity given by p2 - p1 when both point into the same array. :: The number of elements between them
+In C, the thing passed to scanf by the argument &x. :: The address of x
+In C, the number of asterisks in the declaration of a pointer to a pointer to an int. :: Two (int **pp)
+In C, the name for a variable declared as int **pp. :: Pointer to a pointer (double pointer)
+In C, the relationship between the operators & and *, since *&x is x. :: They are inverses (opposites)
+
+## 200
+In C, the output of int x = 7, *p = &x; printf("%d", *p);. :: 7
+In C, the output of int x = 7, *p = &x; *p = 9; printf("%d", x);. :: 9
+In C, the output of int x = 3, *p = &x; *p = *p + 2; printf("%d", x);. :: 5
+In C, the output of int x[5] = {10, 20, 30, 40, 50}; int *p = &x[1]; printf("%d", *p);. :: 20
+In C, the output of int x[5] = {10, 20, 30, 40, 50}; int *p = &x[1]; p++; printf("%d", *p);. :: 30
+In C, the value of *(A + 2) for int A[] = {4, 8, 15, 16};. :: 15
+In C, the pointer expression that means the same as A[i]. :: *(A + i)
+In C, the pointer expression that means the same as &A[i]. :: A + i
+In C, the reason &235 is illegal. :: A constant has no address
+In C, the reason &(a + b) is illegal. :: An expression has no address
+In C, the & operator may be used only with a simple variable or this. :: An array element
+In C, whether adding two pointers, as in p1 + p2, is allowed. :: No
+In C, whether subtracting two pointers into the same array, as in p2 - p1, is allowed. :: Yes (it gives the element count)
+In C, whether dividing a pointer, as in p2 / 5, is allowed. :: No
+In C, whether adding an integer to a pointer, as in p + 3, is allowed. :: Yes
+In C, the compiler's reaction to double x; int *p; p = &x;. :: It complains (incompatible pointer type)
+In C, the cast in p = ___&x; that lets an int pointer hold the address of a double x. :: (int *)
+In C, the address in p after int *p = &A[0]; p = p + 1; when A starts at 1000 and an int is 4 bytes. :: 1004
+In C, the address in q after q = q + 3; when the double pointer q held 2000 and a double is 8 bytes. :: 2024
+In C, the address in c after c++; when the char pointer c held 500. :: 501
+In C, the output of int a = 4, b = 6, *p1 = &a, *p2 = &b; printf("%d", (*p1) + (*p2));. :: 10
+In C, the output of int a = 4, b = 6, *p1 = &a, *p2 = &b; printf("%d", (*p1) * (*p2));. :: 24
+In C, the output of int x = 10, *p = &x, **pp = &p; printf("%d", **pp);. :: 10
+In C, the malloc call that asks for room for 100 ints, written with sizeof. :: malloc(100 * sizeof(int))
+In C, the number of bytes requested by malloc(100 * sizeof(int)) when an int is 4 bytes. :: 400
+In C, the condition that checks whether p = malloc(...) failed. :: p == NULL
+In C, the header file that declares exit(). :: stdlib.h
+In C, the reason scanf("%d", &x) needs the &. :: scanf needs the address of x to store the value there
+In C, the output of int A[] = {5, 7, 9}, *p = A; printf("%d", *p + 1);. :: 6
+In C, the output of int A[] = {5, 7, 9}, *p = A; printf("%d", *(p + 1));. :: 7
+In C, the output of int A[] = {5, 7, 9}, *p = A + 2; printf("%d", *p);. :: 9
+In C, the value of p - A after int A[] = {5, 7, 9}, *p = A + 2;. :: 2
+In C, the output of int x = 5, *p = &x; printf("%d", *p * 2);. :: 10
+In C, the output of char s[] = "pointer", *p = s; printf("%c", *p);. :: p
+In C, the output of char s[] = "pointer", *p = s + 3; printf("%s", p);. :: nter
+In C, the value of p == &A[0] after int A[5], *p = A;. :: 1 (true)
+In C, the declaration that makes an int pointer p safely point nowhere from the start. :: int *p = NULL;
+In C, the effect free(p) has on the address stored in p. :: None: p keeps the old address (it dangles)
+In C, the good habit right after calling free(p). :: Set p = NULL
+In C, the value of sizeof(char) on every system. :: 1
+In C, the number of chars that fit in the block from cptr = (char *) malloc(20);. :: 20
+In C, the output of int x = 1, y = 2, *p = &x; p = &y; *p = 5; printf("%d %d", x, y);. :: 1 5
+In C, the output of int x = 8, *p = &x; x = 3; printf("%d", *p);. :: 3
+In C, the danger in int *p; *p = 5;. :: p is uninitialized, so 5 goes to an unknown address
+In C, the output of double d = 2.5, *q = &d; printf("%.1f", *q * 2);. :: 5.0
+In C, the statement that makes p point to the third element of array A. :: p = &A[2]; (or p = A + 2;)
+In C, the type of &x when x is an int. :: int * (pointer to int)
+In C, the type of *p when p is a double *. :: double
+In C, the type of b in the declaration int *a, b;. :: int (only a is a pointer)
+In C, whether an array name can be given a new address, as in A = p;. :: No (it is a constant pointer)
+
+## 300
+In C, the output of int x[5] = {10, 20, 30, 40, 50}; int *p = &x[1]; p++; p = p + 2; printf("%d", *p);. :: 50
+In C, the output of int A[] = {2, 4, 6, 8}, *p = A; p += 3; printf("%d", *p - *A);. :: 6
+In C, the output of int A[] = {2, 4, 6, 8}, *p = A, s = 0; for (i = 0; i < 4; i++) s += *(p + i); printf("%d", s);. :: 20
+In C, the output of int A[] = {2, 4, 6, 8}, *p = A; while (p < A + 4) printf("%d", *p++);. :: 2468
+In C, the output of int A[] = {1, 2, 3}, *p = A; *p++ = 9; printf("%d %d", A[0], *p);. :: 9 2
+In C, the output of int A[] = {1, 2, 3}, *p = A; (*p)++; printf("%d %d", A[0], *p);. :: 2 2
+In C, the output of int A[] = {5, 9, 7}, *p = A; printf("%d", *++p);. :: 9
+In C, the output of int A[] = {5, 9, 7}, *p = A; printf("%d", ++*p);. :: 6
+In C, the output of int x = 4, y = 9, *p1 = &x, *p2 = &y, t; t = *p1; *p1 = *p2; *p2 = t; printf("%d %d", x, y);. :: 9 4
+In C, the output of int a = 10, b = 4, *p1 = &a, *p2 = &b; printf("%d", *p1 / *p2 + 5);. :: 7
+In C, the output of int a = 10, *p1 = &a; *p1 = *p1 + 2; printf("%d", a);. :: 12
+In C, the output of int x = 5, *p = &x, **pp = &p; **pp = 20; printf("%d", x);. :: 20
+In C, the value of p2 - p1 after int A[10], *p1 = &A[2], *p2 = &A[7];. :: 5
+In C, the number of bytes between &A[2] and &A[7] for int A[10] with 4-byte ints. :: 20
+In C, the output of char s[] = "Hello", *p = s; while (*p) p++; printf("%d", (int)(p - s));. :: 5
+In C, the output of char s[] = "abc"; for (i = 2; i >= 0; i--) printf("%c", *(s + i));. :: cba
+In C, the output of int A[] = {3, 6, 9}; printf("%d", *A + *(A + 2));. :: 12
+In C, the output of int x = 3; printf("%d", *&x);. :: 3
+In C, the simpler form of the expression *&x. :: x
+In C, the simpler form of the expression &*p for a valid pointer p. :: p
+In C, the output of int *p = (int *) malloc(3 * sizeof(int)); p[0] = 1; p[1] = 2; p[2] = 3; printf("%d", p[0] + p[2]);. :: 4
+In C, the output of int *p = (int *) calloc(5, sizeof(int)); printf("%d", p[3]);. :: 0
+In C, the two ways calloc differs from malloc. :: It zero-fills the block and takes a count and a size
+In C, the second argument of calloc(n, ___), after the number of items. :: The size of each item
+In C, what happens to the old contents after p = realloc(p, 10 * sizeof(int)); grows the block. :: They are kept (up to the old size)
+In C, the risk of writing p = realloc(p, n); if realloc fails. :: p becomes NULL and the old block is leaked
+In C, the output of int x = 1, *p = &x, *q = p; *q = 7; printf("%d", *p);. :: 7
+In C, the value of p == q when both pointers point to the same variable. :: 1 (true)
+In C, the output of char *s = "Ada"; printf("%c", *(s + 2));. :: a
+In C, the output of char s[] = "Omar", *p = s; p[0] = 'A'; printf("%s", s);. :: Amar
+In C, the reason char *s = "hi"; s[0] = 'H'; is wrong. :: String literals are read-only (undefined behaviour)
+In C, the output of int A[3] = {10, 20, 30}, *p = &A[2]; printf("%d", p[-1]);. :: 20
+In C, the output of int A[] = {1, 3, 5, 7}, *p = A + 1, *q = A + 3; printf("%d", *q - *p);. :: 4
+In C, the value of q - p after int A[] = {1, 3, 5, 7}, *p = A + 1, *q = A + 3;. :: 2
+In C, the problem with *p after int A[] = {1, 3, 5, 7}, *p = A; p = p + 4;. :: p points one past the end; reading *p is undefined
+In C, the output of double D[] = {1.5, 2.5, 3.5}, *q = D; q++; printf("%.1f", *q);. :: 2.5
+In C, the number of bytes a double pointer moves for p = p + 2 when a double is 8 bytes. :: 16
+In C, the value of sizeof(int *) on a typical 64-bit system. :: 8
+In C, true or false: on a typical system an int * and a char * have the same size. :: True
+In C, the output of int A[] = {4, 5, 6}, *p = A; printf("%d", (int)(sizeof(A) / sizeof(*p)));. :: 3
+In C, the output of int x = 2, y = 3, *p = &x, *q = &y; *p = *q * 4; printf("%d", x);. :: 12
+In C, the output of int x = 5, *p = &x, *q = &x; *p += 1; *q += 1; printf("%d", x);. :: 7
+In C, the output of int A[5], *p = A; for (i = 0; i < 5; i++) *(p + i) = i * 2; printf("%d", A[4]);. :: 8
+In C, the statement that uses malloc to make d point to room for n doubles. :: d = (double *) malloc(n * sizeof(double));
+In C, the output of int n = 4, *p = malloc(n * sizeof(int)), s = 0; for (i = 0; i < n; i++) p[i] = i + 1; for (i = 0; i < n; i++) s += p[i]; printf("%d", s);. :: 10
+In C, the pointer notation for p[2] when p came from malloc. :: *(p + 2)
+In C, the output of char s[] = "Sara", *p = s + strlen(s) - 1; printf("%c", *p);. :: a
+In C, the meaning of p < q when p and q point into the same array. :: p points to an earlier element than q
+In C, the output of int A[] = {1, 2, 3, 4}, *p = A, *q = A + 3, n = 0; while (p < q) { p++; q--; n++; } printf("%d", n);. :: 2
+In C, the statement that makes p point to the last element of an int array A with n elements. :: p = A + n - 1;
+In C, the output of int x = 10, *p = &x; printf("%d", *p / 3);. :: 3
+
+## 400
+In C, the output of int A[] = {3, 6, 9}; printf("%d", *(A + *A - 1));. :: 9
+In C, the output of int A[] = {10, 20, 30}, *p = A; int a = *p++; int b = *p; printf("%d %d", a, b);. :: 10 20
+In C, the output of int A[] = {10, 20, 30}, *p = A; int a = (*p)++; printf("%d %d", a, A[0]);. :: 10 11
+In C, the output of int A[] = {10, 20, 30}, *p = A; int a = *++p; printf("%d %d", a, (int)(p - A));. :: 20 1
+In C, the output of int A[] = {10, 20, 30}, *p = A; int a = ++*p; printf("%d %d", a, A[0]);. :: 11 11
+In C, the output of int x = 5, *p = &x, **pp = &p; printf("%d", **pp + *p + x);. :: 15
+In C, the output of int a = 1, b = 2, *p = &a, **pp = &p; *pp = &b; **pp = 9; printf("%d %d", a, b);. :: 1 9
+In C, the output of char s[] = "Grilled", *p = s; while (*p) { if (*p == 'l') *p = 'L'; p++; } printf("%s", s);. :: GriLLed
+In C, the output of char s[] = "hello", *p = s, *q = s + 4, t; while (p < q) { t = *p; *p++ = *q; *q-- = t; } printf("%s", s);. :: olleh
+In C, the output of char a[] = "abc", b[10], *p = a, *q = b; while ((*q++ = *p++)); printf("%s", b);. :: abc
+In C, the output of int A[] = {5, 1, 4}, *p = A, *m = A; for (i = 1; i < 3; i++) if (*(p + i) > *m) m = p + i; printf("%d", (int)(m - A));. :: 0
+In C, the output of int A[] = {2, 4, 6, 8, 10}, *p = A + 1, *q = A + 4; printf("%d", *q - *p + (int)(q - p));. :: 9
+In C, the output of int x[5] = {10, 20, 30, 40, 50}, *p = x + 4; p -= 3; printf("%d", *p);. :: 20
+In C, the output of int A[2][3] = {{1, 2, 3}, {4, 5, 6}}; printf("%d", *(*(A + 1) + 2));. :: 6
+In C, the array notation for the expression *(*(A + i) + j) on a 2D array A. :: A[i][j]
+In C, the output of int A[2][3] = {{1, 2, 3}, {4, 5, 6}}; printf("%d", **A + **(A + 1));. :: 5
+In C, the output of int A[3] = {1, 2, 3}, *p = A; p[1] = p[0] + p[2]; printf("%d", A[1]);. :: 4
+In C, the address held by A + 5 for int A[10] starting at address 1000, with 4-byte ints. :: 1020
+In C, the output of int x = 10, y = 20, *p = &x, *q = &y, *t; t = p; p = q; q = t; printf("%d %d", x, *p);. :: 10 20
+In C, the output of int x = 3, *p = &x; *p = *p * *p; printf("%d", x);. :: 9
+In C, the output of int *p = malloc(4 * sizeof(int)); for (i = 0; i < 4; i++) *(p + i) = (i + 1) * (i + 1); printf("%d", *(p + 3) - *p);. :: 15
+In C, the output of int A[] = {1, 2, 3, 4, 5}, *p, s = 0; for (p = A; p < A + 5; p += 2) s += *p; printf("%d", s);. :: 9
+In C, the output of char *s = "engineering"; int c = 0; while (*s) if (*s++ == 'e') c++; printf("%d", c);. :: 3
+In C, the output of char s[] = "abcdef", *p = s + 1; *(p + 2) = 'X'; printf("%s", s);. :: abcXef
+In C, the output of int A[] = {7, 8, 9}, *p = &A[1]; printf("%d %d", p[-1], p[1]);. :: 7 9
+In C, the output of int a[4] = {1, 2, 3, 4}, *p = a + 1, *q = p + 2; *q = *p * 10; printf("%d", a[3]);. :: 20
+In C, the output of double d[3] = {1.0, 2.0, 3.0}, *p = d; printf("%d", (int)((char *)(p + 2) - (char *)p));. :: 16
+In C, the number of bytes requested by malloc(20 * sizeof(double)) when a double is 8 bytes. :: 160
+In C, the number of ints that fit in the block from malloc(100) when an int is 4 bytes. :: 25
+In C, the output of int *p = calloc(3, sizeof(int)); p[1] += 5; printf("%d%d%d", p[0], p[1], p[2]);. :: 050
+In C, the bug in int *p = malloc(10 * sizeof(int)); p = malloc(20 * sizeof(int));. :: Memory leak: the first block can never be freed
+In C, the bug in int *p = malloc(sizeof(int)); free(p); *p = 3;. :: Use after free (p is a dangling pointer)
+In C, the bug in calling free(p); twice on the same pointer. :: Double free (undefined behaviour)
+In C, the effect of free(NULL);. :: Nothing: it is safe and does nothing
+In C, the output of int A[] = {4, 3, 2, 0}, *p = A; printf("%d", p[p[3]]);. :: 4
+In C, the output of int A[] = {4, 3, 1, 2}, *p = A; printf("%d", *(p + *(p + 2)));. :: 3
+In C, the declaration of p as a pointer to a pointer to an int. :: int **p;
+In C, the output of int x = 1, *p = &x, **pp = &p, ***ppp = &pp; ***ppp = 4; printf("%d", x);. :: 4
+In C, the thing that cannot be changed through p after const int *p = &x;. :: The int it points to (*p)
+In C, the thing that cannot be changed after int * const p = &x;. :: The pointer p itself (where it points)
+In C, the output of char s[] = "ABC", *p = s; *p = *(p + 2); printf("%s", s);. :: CBC
+In C, the output of int A[5] = {1, 2, 3, 4, 5}, *p = A, *q = A + 4, t; while (p < q) { t = *p; *p = *q; *q = t; p++; q--; } printf("%d%d", A[0], A[2]);. :: 53
+In C, the output of char s[] = "Lina"; printf("%s", s + 1); printf("%c", *s);. :: inaL
+In C, the output of int A[] = {1, 2, 3}, *p = A + 1; printf("%d", *p * p[1] - *(p - 1));. :: 5
+In C, the thing that the slides write before malloc, as in (int *) malloc(...), but that C does not require. :: The type cast
+In C, the reason you cannot dereference a void * pointer directly. :: It has no pointed-to type; cast it first
+In C, the output of int A[3][2] = {{1, 2}, {3, 4}, {5, 6}}, *p = &A[1][0]; printf("%d", *(p + 1));. :: 4
+In C, the output of int x = 4, *p = &x; *p += *p; *p *= *p; printf("%d", x);. :: 64
+In C, the output of int A[] = {5, 10, 15}, *p = A; printf("%d", (*p + 1) * *(p + 1));. :: 60
+In C, the output of int A[] = {2, 4, 6}, *p = A + 2; printf("%d", *p / *(p - 2) + p[-1]);. :: 7
+
+## 500
+In C, the output of int A[] = {1, 2, 3, 4, 5}, *p = A; p += *(p + 2); printf("%d", *p);. :: 4
+In C, the output of int A[] = {1, 2, 3, 4, 5}, *p = A + 4; p -= *p - 2; printf("%d", *p);. :: 2
+In C, the output of int A[] = {10, 20, 30, 40}, *p = A; *p++ += 5; *++p += 7; printf("%d %d %d", A[0], A[1], A[2]);. :: 15 20 37
+In C, the output of int x = 2, y = 5, *p = &x, *q = &y; *p += *q; *q -= *p; *p -= *q; printf("%d %d", x, y);. :: 9 -2
+In C, the output of int a[] = {2, 0, 3, 1}, *p = a, n = 0; do { p = a + *p; n++; } while (p != a); printf("%d", n);. :: 4
+In C, the output of char s[] = "programming", *p = s, *q = s; while (*p) { if (*p != 'm') *q++ = *p; p++; } *q = '\0'; printf("%s", s);. :: prograing
+In C, the output of char *s = "abcde"; printf("%s", s + strlen(s) - 2);. :: de
+In C, the output of char s[] = "abc", *p = s; printf("%c", *p + 1); printf("%c", *(p + 1));. :: bb
+In C, the output of int A[] = {3, 0, 2, 1}, *p = A; for (i = 0; i < 4; i++) printf("%d", *(p + *(p + i)));. :: 1320
+In C, the output of int A[2][3] = {{1, 2, 3}, {4, 5, 6}}; int (*r)[3] = A; r++; printf("%d", (*r)[1]);. :: 5
+In C, the meaning of r in the declaration int (*r)[3];. :: A pointer to an array of 3 ints
+In C, the meaning of r in the declaration int *r[3];. :: An array of 3 pointers to int
+In C, the value of sizeof(A[0]) for int A[2][3] with 4-byte ints. :: 12
+In C, the number of bytes that A + 1 moves past A for int A[2][3] with 4-byte ints. :: 12
+In C, the output of int x = 10, *p = &x, *q = p; p = NULL; printf("%d", *q);. :: 10
+In C, the output of int A[] = {1, 2, 3, 4}, *p = A, *q = &A[3]; printf("%d", (int)(q - p) * *q);. :: 12
+In C, the number of bytes &A + 1 moves past &A for int A[5] with 4-byte ints. :: 20 (it skips the whole array)
+In C, the output of char s[] = "Hello", *p = s; p += 5; printf("%d", *p);. :: 0
+In C, the output of char *w[] = {"red", "green", "blue"}; printf("%c%c", *w[1], *(w[2] + 3));. :: ge
+In C, the output of char *w[] = {"red", "green", "blue"}; printf("%s", *(w + 2) + 1);. :: lue
+In C, the value of sizeof(w) for char *w[] = {"red", "green", "blue"}; on a 64-bit system. :: 24
+In C, the output of int x = 5, y = 7, *p = &x, **pp = &p; *pp = &y; printf("%d", *p);. :: 7
+In C, the output of int A[] = {1, 2, 3, 4, 5}, *p = A, *q = A + 4, s = 0; while (p <= q) s += *p++ * *q--; printf("%d", s);. :: 22
+In C, the output of char s[] = "abcd", *p = s + 3; while (p > s) printf("%c", *p--); printf("%c", *p);. :: dcba
+In C, the output of int A[] = {9, 7, 5, 3, 1}, *p = A + 1, *q = A + 3; printf("%d", p[2] + q[-2] + *(q + 1));. :: 11
+In C, the output of int n = 3, *p = malloc(n * sizeof(int)); for (i = 0; i < n; i++) p[i] = i * 10; p = realloc(p, 2 * n * sizeof(int)); printf("%d", p[2]);. :: 20
+In C, the output of int x = 6, y = 4, *a = &x, *b = &y, *t; if (*a > *b) { t = a; a = b; b = t; } printf("%d %d %d", *a, x, y);. :: 4 6 4
+In C, the output of char s[] = "UAE", *p = s; printf("%d", *p - *(p + 1));. :: 20
+In C, the output of int A[4] = {1, 2, 3, 4}, *p; for (p = A + 3; p > A; p--) *p += *(p - 1); printf("%d%d%d%d", A[0], A[1], A[2], A[3]);. :: 1357
+In C, the output of int A[4] = {1, 2, 3, 4}, *p; for (p = A + 1; p < A + 4; p++) *p += *(p - 1); printf("%d %d %d %d", A[0], A[1], A[2], A[3]);. :: 1 3 6 10
+In C, the output of char s[] = "2a3b4", *p = s; int prod = 1; while (*p) { if (*p >= '0' && *p <= '9') prod *= *p - '0'; p++; } printf("%d", prod);. :: 24
+In C, the output of int x = 7, *p = &x; char *c = (char *)p; printf("%d", (int)((char *)(p + 1) - c)); with 4-byte ints. :: 4
+In C, the bytes leaked by for (i = 0; i < 10; i++) p = malloc(100); free(p);. :: 900 (only the last of 10 blocks is freed)
+In C, the value of *p after int A[] = {4, 8, 12}, *p = A; p = p + 2; p = p - 1; *p = *p / 4;. :: 2
+In C, the output of int A[] = {1, 2, 3, 4, 5, 6}, *p = A, *q = A + 5; while (q - p > 1) { p++; q -= 2; } printf("%d %d", *p, *q);. :: 3 2
+In C, the runtime error that dereferencing a NULL pointer usually causes on Linux. :: Segmentation fault
+In C, the output of int x = 3, y = 4, *p = &x, *q = &y; *p = *p * *q - *q; *q = *p - *q * 2; printf("%d %d", x, y);. :: 8 0
+In C, the output of char s[] = "ABCDE", *p = s + 1, *q = s + 3; *p ^= *q; *q ^= *p; *p ^= *q; printf("%s", s);. :: ADCBE
+In C, the output of int A[3] = {1, 2, 3}, *p = A, *q = A; q++; *q = *p + *q; q++; *q = *(q - 1) + *q; printf("%d", A[2]);. :: 6
+In C, the value of sizeof(p) / sizeof(*p) after double *p = malloc(10 * sizeof(double)); on a 64-bit system. :: 1 (sizeof(p) is the pointer's size, not the block's)
+In C, the output of char s[] = "pointer"; char *t = "pointer"; printf("%d %d", (int)sizeof(s), (int)sizeof(t)); on a 64-bit system. :: 8 8
+In C, the output of int A[] = {5, 4, 3, 2, 1}, *p = A, n = 0; while (*p > 2) { p++; n++; } printf("%d %d", n, *p);. :: 3 2
+In C, the address held by p + 0x10 when the int pointer p holds 0x1000 and an int is 4 bytes. :: 0x1040
+In C, the output of int x[5] = {10, 20, 30, 40, 50}, *p = &x[1]; printf("%d", *(p + 2) - *(p - 1));. :: 30
+In C, the output of char s[] = "Engineering", *p = strchr(s, 'g'); printf("%d", (int)(p - s));. :: 2
+In C, the output of char *p = strstr("Get Grilled", "ill"); printf("%s", p);. :: illed
+In C, the output of int A[] = {1, 2, 3, 4}, *p = A + 3; printf("%d", p[-3] + p[-1] * *p);. :: 13
+In C, the number of free calls needed to release int **m when m and each of its 3 rows came from separate malloc calls. :: 4
+In C, the output of int A[] = {1, 2, 3}, *p = A; int x = *p++ * 10; x += *p; printf("%d", x);. :: 12
+In C, the output of char s[] = "abc", *p = s; while (*p) *p++ -= 32; printf("%s", s);. :: ABC

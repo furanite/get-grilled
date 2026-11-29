@@ -1,0 +1,269 @@
+id: cs1-elementary
+name: CS1: Elementary Programming
+group: cces
+course: CS1
+courseName: Computer Science I, GEIT 1411
+
+## 100
+In Java, a name given to a variable, method or class, made of letters, digits, underscores and dollar signs. :: Identifier
+In Java, an identifier cannot start with this kind of character. :: A digit
+Besides a letter, the two symbols a Java identifier may start with. :: Underscore (_) and dollar sign ($)
+Words such as class, int and public that cannot be used as Java identifiers. :: Reserved words (keywords)
+Besides true and false, this third literal word cannot be used as a Java identifier. :: null
+A named memory location in a Java program whose value can change while the program runs. :: Variable
+The Java primitive type used for whole numbers by default. :: int
+The Java primitive type used for decimal numbers by default. :: double
+The Java primitive type that holds a single character such as 'A'. :: char
+A Java statement of the form x = 1; that stores a value in a variable. :: Assignment statement
+The symbol Java uses as the assignment operator. :: = (equals sign)
+The Java keyword that makes a variable a constant. :: final
+In Java, a named value that cannot change once set, such as final double PI = 3.14159;. :: Constant
+In Java, the naming style for variables like computeArea: lowercase first word, capital first letter on later words. :: Camel case (lower camel case)
+In Java naming conventions, how class names such as ComputeArea are written. :: Capitalize the first letter of each word
+In Java naming conventions, how constant names such as MAX_VALUE are written. :: All capitals, words joined by underscores
+The Java operator that gives the remainder of a division. :: % (remainder)
+In Java, the value of 5 / 2. :: 2
+In Java, the value of 5 % 2. :: 1
+In Java, the value of 5.0 / 2. :: 2.5
+The name for dividing one Java int by another, which drops the fractional part. :: Integer division
+The Java operator ++, which adds 1 to a variable. :: Increment operator
+The Java operator --, which subtracts 1 from a variable. :: Decrement operator
+The Java class from java.util used to read input from the keyboard. :: Scanner
+The Scanner method that reads an int from the keyboard in Java. :: nextInt()
+The Scanner method that reads a double from the keyboard in Java. :: nextDouble()
+The object passed to new Scanner(...) so that a Java program reads from the keyboard. :: System.in
+In Java, a constant value written directly in the code, such as 34 or 5.0. :: Literal
+The letter appended to a Java integer literal to make it a long. :: L
+The letter appended to a Java decimal literal to make it a float. :: F (or f)
+The Java method used for exponents, such as raising 2 to the power 3. :: Math.pow
+In Java, the output of System.out.println(Math.pow(2, 3)). :: 8.0
+The smallest Java integer type, only 8 bits. :: byte
+The Java integer type that uses 16 bits. :: short
+The Java integer type that uses 64 bits. :: long
+The Java floating-point type that uses 32 bits. :: float
+The number of bits in a Java int. :: 32
+The number of bits in a Java double. :: 64
+In Java, converting a value from one type to another, as in (int)3.9. :: Type casting
+In Java, the value of (int)3.9. :: 3
+The name for the Java operators +=, -=, *=, /= and %=. :: Augmented (compound) assignment operators
+In Java, x += 3 is short for this. :: x = x + 3
+Of float and double, the Java type whose values are more accurate. :: double
+The type Java gives a decimal literal like 5.0 by default. :: double
+The Java method System.___ returns the time in milliseconds since midnight, January 1, 1970 GMT. :: currentTimeMillis
+The number of milliseconds in one second, used when converting System.currentTimeMillis(). :: 1000
+The error when a Java int calculation becomes too large to store and wraps around. :: Integer overflow
+The kind of error caused by floating-point numbers not being stored exactly, as in Java's 1.0 - 0.9. :: Round-off error
+The Java statement placed at the top of a file to use the Scanner class. :: import java.util.Scanner;
+Writing int x; in Java, which creates the variable before it gets a value, is called this. :: Declaring the variable (declaration)
+In Java, declaring a variable and giving its first value in one step, as in int year = 1435;. :: Initializing it (declaration with initialization)
+
+## 200
+In Java, the value of 17 / 5. :: 3
+In Java, the value of 17 % 5. :: 2
+In Java, the value of 10 / 4.0. :: 2.5
+In Java, the value of 1234 % 10, which gives the last digit. :: 4
+In Java, the value of 1234 / 100. :: 12
+In Java, an even number % 2 always gives this. :: 0
+In Java, a positive odd number % 2 always gives this. :: 1
+In Java, the output of System.out.println(Math.pow(4, 0.5)). :: 2.0
+In Java, the output of System.out.println(Math.pow(2.5, 2)). :: 6.25
+In Java, the output of System.out.println(Math.pow(2, 10)). :: 1024.0
+Is 2ndValue a legal Java identifier? :: No, it starts with a digit
+Is $total a legal Java identifier? :: Yes
+Is _count a legal Java identifier? :: Yes
+Is my-name a legal Java identifier? :: No, the hyphen is not allowed
+Is class a legal Java identifier? :: No, it is a reserved word
+In Java, the value of x after int x = 5; x *= 3;. :: 15
+In Java, the value of x after int x = 20; x /= 6;. :: 3
+In Java, the value of x after int x = 7; x %= 4;. :: 3
+In Java, the value of x after int x = 10; x -= 4;. :: 6
+In Java, the value of i after int i = 3; i++;. :: 4
+In Java, the value of j after int j = 3; j--;. :: 2
+In Java, the ++ operator written before the variable, as in ++i. :: Preincrement
+In Java, the ++ operator written after the variable, as in i++. :: Postincrement
+In Java, the value of (double)5 / 2. :: 2.5
+In Java, the value of (int)7.99. :: 7
+Java's term for automatically converting an int to a double, as in double d = 3;. :: Widening (implicit casting)
+Java's term for converting a double to an int with a cast, as in (int)3.0. :: Narrowing (explicit casting)
+In Java, what happens to the fraction part in (int)3.9. :: It is truncated (dropped)
+In Java, the value of d after double d = 3;. :: 3.0
+Java's rule when one operand of a binary operator is double and the other is int. :: The int is converted to double
+The range of a Java byte. :: −128 to 127
+The largest value a Java int can hold. :: 2,147,483,647 (2^31 − 1)
+The smallest value a Java int can hold. :: −2,147,483,648 (−2^31)
+In Java, the value of the scientific-notation literal 1.23456e+2. :: 123.456
+In Java, the value of the scientific-notation literal 1.23456e-2. :: 0.0123456
+In Java, the output of System.out.println(1e3). :: 1000.0
+The Java statement that declares an int constant SIZE equal to 3. :: final int SIZE = 3;
+In Java, the area computed by radius * radius * 3.14159 for radius 20. :: 1256.636
+In Java, the value of 2 + 3 * 4 - 6 / 2. :: 11
+In Java, the operators *, / and % have higher precedence than these two. :: + and − (binary addition and subtraction)
+In Java, the direction in which operators of equal precedence like * and / are evaluated. :: Left to right
+In Java, the whole minutes in 500 seconds, using 500 / 60. :: 8
+In Java, the leftover seconds in 500 seconds, using 500 % 60. :: 20
+Today is Saturday, day 6 with Sunday as 0. In Java, the day number given by (6 + 10) % 7. :: 2 (Tuesday)
+The Scanner method that reads a long in Java. :: nextLong()
+The Scanner method that reads a float in Java. :: nextFloat()
+In Java, the value of 10 % 3 * 2. :: 2
+The first step of the software development process, documenting what the program must do. :: Requirements specification
+The last step of the software development process, updating and improving the program after release. :: Maintenance
+In Java, the value of 5 / 2 * 2.0. :: 4.0
+
+## 300
+In Java, the value of 1 / 2 + 1 / 2.0. :: 0.5
+In Java, the value of 5 / 2 * 1.0. :: 2.0
+In Java, the value of 1.0 * 5 / 2. :: 2.5
+In Java, the value of (double)(5 / 2). :: 2.0
+In Java, the value of 3 / 4 * 2.0. :: 0.0
+In Java, the value of 3.0 * 2 / 4. :: 1.5
+In Java, the value of 7 / 2 + 7 % 2. :: 4
+In Java, the value of 1234 / 10 % 10, which gives the tens digit. :: 3
+In Java, the value of sum after int sum = 0; sum += 4.5;. :: 4
+In Java, the statement int sum = 0; sum += 4.5; is actually carried out as this. :: sum = (int)(sum + 4.5);
+In Java, the value of k after int i = 10; int k = 10 * i++;. :: 100
+In Java, the value of k after int i = 10; int k = 10 * ++i;. :: 110
+In Java, the value of i after int i = 10; int k = 10 * i++;. :: 11
+In Java, the value of x after int x = 5; x *= 2 + 3;. :: 25
+In Java, the value of x after int x = 10; x -= 3 - 1;. :: 8
+Why int x = 5 / 2.0; fails to compile in Java. :: Possible lossy conversion from double to int
+Why byte b = 1000; fails to compile in Java. :: 1000 is too large to fit in a byte
+Why float f = 5.0; fails to compile in Java. :: 5.0 is a double; write 5.0f or cast
+In Java, the output of System.out.println(1.0 / 3.0). :: 0.3333333333333333 (sixteen 3s)
+In Java, the output of System.out.println(1.0F / 3.0F). :: 0.33333334
+In Java, the output of System.out.println(10 / 3.0). :: 3.3333333333333335
+In Java, the output of System.out.println(1.0 - 0.9). :: 0.09999999999999998
+In Java, the output of System.out.println(0.1 + 0.2). :: 0.30000000000000004
+In Java, the output of System.out.println(Math.pow(2.5, -2)). :: 0.16
+In Java, the output of System.out.println(Math.pow(9, 0.5)). :: 3.0
+In Java, the value stored by int value = 2147483647 + 1;. :: −2147483648
+In Java, the Celsius value of 212 Fahrenheit computed as (5.0 / 9) * (212 - 32). :: 100.0
+In Java, the bug in celsius = (5 / 9) * (fahrenheit - 32);. :: 5 / 9 is integer division, so it is 0
+Java's conversion rule: if neither operand is double or float but one is long, the other becomes this. :: long
+Java's conversion rule: if no operand is double, float or long, both operands become this. :: int
+In Java, the value of k after byte i = 100; long k = i * 3 + 4;. :: 304
+In Java, the value of d after byte i = 100; long k = i * 3 + 4; double d = i * 3.1 + k / 2;. :: 462.0
+In Java, a sales tax of 11.853 kept to two decimals by (int)(tax * 100) / 100.0. :: 11.85
+In Java, a total of 3725 seconds shown as hours:minutes:seconds using / and %. :: 1:2:5
+In Java, the whole minutes in 1,000,000 milliseconds, computed as ms / 1000 / 60. :: 16
+In Java, the seconds left over in 1,000,000 milliseconds, computed as ms / 1000 % 60. :: 40
+Today is Saturday, day 6 with Sunday as 0. In Java, the day number given by (6 + 100) % 7. :: 1 (Monday)
+The Java expression for the math formula (3 + 4x) / 5. :: (3 + 4 * x) / 5
+In Java, the value of 20 / 3 % 4. :: 2
+In Java, the value of (2 + 3) * 4 % 7. :: 6
+In Java, the value of 10 / 4 * 4 + 10 % 4. :: 10
+In Java, the value of 5 + 5 / 2. :: 7
+In Java, the value of -3 + 4 * 5 % 3. :: −1
+The long-literal suffix Java style prefers, because the lowercase one looks like the digit 1. :: Uppercase L
+In Java, the error in double interestRate = 0.05; double interest = interestrate * 45;. :: interestrate is undeclared (Java is case-sensitive)
+The Java compiler error for int y; System.out.println(y);. :: Variable y might not have been initialized
+What happens in Java with final int SIZE = 3; SIZE = 4;. :: Compile error: cannot assign a value to a final variable
+Why creating a new Scanner(System.in) for every input in one Java program is a pitfall. :: Redundant input objects; one Scanner is enough
+The 1970 event that explains why Java's System.currentTimeMillis() counts from January 1, 1970. :: Unix was formally introduced (the Unix epoch)
+In Java, the value of the literal 12.5e1. :: 125.0
+In Java, the value of the literal 2e-3. :: 0.002
+
+## 400
+In Java, the value of k after int i = 5; int k = ++i + i;. :: 12
+In Java, the value of k after int i = 5; int k = i++ + i;. :: 11
+In Java, the value of -7 % 3. :: −1
+In Java, the value of 7 % -3. :: 1
+In Java, the value of -17 % 5. :: −2
+In Java, the value of -7 / 2. :: −3
+In Java, the value of 5.5 % 2. :: 1.5
+In Java, the value of (int)-3.9. :: −3
+In Java, the value of (int)(12.7 + 0.5), an add-a-half rounding trick. :: 13
+In Java, the output of System.out.println(1.0 - 0.1 - 0.1 - 0.1 - 0.1 - 0.1). :: 0.5000000000000001
+In Java, the output of System.out.println(3 * 0.1). :: 0.30000000000000004
+In Java, the value of Integer.MIN_VALUE - 1. :: 2147483647
+In Java, the value of (byte)200. :: −56
+In Java, the value of (byte)128. :: −128
+In Java, the output of System.out.println(5.0 / 0). :: Infinity
+In Java, the output of System.out.println(-5.0 / 0). :: -Infinity
+In Java, the output of System.out.println(0.0 / 0). :: NaN
+In Java, what happens when the int division 5 / 0 runs. :: ArithmeticException: / by zero
+In Java, the value of 1 / 3 * 3. :: 0
+In Java, the value of 1.0 / 3 * 3. :: 1.0
+In Java, the value of Math.pow(9, 1 / 2). :: 1.0
+Why Math.pow(9, 1 / 2) in Java gives 1.0 instead of 3.0. :: 1 / 2 is integer division (0), so it is 9 to the power 0
+In Java, the Celsius value of 100 Fahrenheit computed as (5.0 / 9) * (100 - 32). :: 37.77777777777778
+In Java, the value of 1 / 2 * 4.0. :: 0.0
+The Java compiler error for long l = 2147483648; written without a suffix. :: Integer number too large
+Why short s = 10; s = s + 5; fails to compile in Java, while s += 5; works. :: s + 5 is an int; += casts back to short automatically
+In Java, the value of i after int i = 3; i += i++ * 2;. :: 9
+In Java, the value of j after int i = 5; int j = i-- - --i;. :: 2
+In Java, the value of i after int i = 5; int j = i-- - --i;. :: 3
+In Java, the decimal value of the hexadecimal literal 0x1F. :: 31
+In Java, the decimal value of the binary literal 0b1111. :: 15
+In Java, the decimal value of the literal 017, which starts with a zero. :: 15 (it is octal)
+The Java 7 feature that lets you write one million as 1_000_000. :: Underscores in numeric literals
+In Java, the prefix of a hexadecimal integer literal. :: 0x (or 0X)
+In Java, the prefix of a binary integer literal. :: 0b (or 0B)
+The largest value a Java long can hold. :: 9,223,372,036,854,775,807 (2^63 − 1)
+In Java, the output of System.out.println(1000000 * 1000000). :: −727379968
+In Java, the output of System.out.println(1000000L * 1000000). :: 1000000000000
+Since Java 2, is x + 1; on its own a valid Java statement? :: No, compile error "not a statement"
+The range of a Java short. :: −32,768 to 32,767
+The type of the result when Java adds two byte values. :: int
+In Java, the value of (int)(4.35 * 100). :: 434
+Why (int)(4.35 * 100) gives 434 in Java. :: 4.35 * 100 is 434.99999999999994, and the cast truncates
+In Java, the output of System.out.println(Math.pow(2, 0.5)). :: 1.4142135623730951
+In Java, the output of System.out.println(Math.pow(0, 0)). :: 1.0
+The Java expression for 4 divided by 3(r + 34), minus 9(a + bc). :: 4 / (3 * (r + 34)) - 9 * (a + b * c)
+In Liang's Java current-time program, the expression that gives the current GMT hour from totalHours. :: totalHours % 24
+In Liang's Java current-time program, the expression that gives the current second from totalSeconds. :: totalSeconds % 60
+In Java, the values of 1.0 * 7 / 2 and 7 / 2 * 1.0, as a pair. :: 3.5 and 3.0
+In Java, the value of (4 + 4) / 4 * 2. :: 4
+In Java, the value of x after int x = 7; x /= 2; x *= 2;. :: 6
+
+## 500
+In Java, the value of a after int a = 2; a = a++;. :: 2
+In Java, the value of i after int i = 1; i = i++ + ++i;. :: 4
+In Java, the output of float f = 1.1f; double d = f; System.out.println(d);. :: 1.100000023841858
+In Java, the value of (int)Math.pow(2, 31). :: 2147483647
+Why (int)Math.pow(2, 31) in Java is 2147483647 and not −2147483648. :: Casting a too-large double to int clamps it to Integer.MAX_VALUE
+In Java, the value of (int)1e10. :: 2147483647
+In Java, the value of (byte)(127 + 1). :: −128
+In Java, the value of -5.5 % 2. :: −1.5
+In Java, the value of 17 % -5. :: 2
+In Java, the output of System.out.println(Math.pow(-8, 1.0 / 3)). :: NaN
+In Java, the output of System.out.println(0.1f + 0.2f). :: 0.3
+In Java, the output of int x = 5; System.out.println(x++ + ++x);. :: 12
+In Java, the value of x after int x = 5; x = x++ * 2 + x--;. :: 16
+In Java, the output of System.out.println(2147483647 + 1L). :: 2147483648
+In Java, the output of System.out.println(Integer.MAX_VALUE * 2). :: −2
+In Java, the output of long m = 24 * 60 * 60 * 1000 * 1000; System.out.println(m);. :: 500654080 (int overflow before the long)
+In Java, the fix for long m = 24 * 60 * 60 * 1000 * 1000; overflowing. :: Make the first literal a long: 24L * 60 * ...
+In Java, the value of 7 / 2 * 2 + 7 % 2 * 0.5. :: 6.5
+In Java, the output of System.out.println(1 / 0.0 - 1 / 0.0). :: NaN
+In Java, the output of double x = 0.1 * 3; System.out.println(x == 0.3);. :: false
+In Java, the value of sum after int sum = 10; sum -= 2.7;. :: 7
+In Java, the value of x after int x = 7; x *= 1.5;. :: 10
+In Java, the value of k after int k = 1; k += (k += 1);. :: 3
+In Java, the value of i after int i = 0; i = i++ + i++ + i++;. :: 3
+In Java, the value of 0x10 + 010 + 0b10. :: 26
+In Java, the output of System.out.println(5 / 2 + 5 % 2 + 5.0 / 2). :: 5.5
+In Java, the output of System.out.println(-7 / 2 * 2 + -7 % 2). :: −7
+For Java ints a and b with b not zero, a / b * b + a % b always gives back this. :: a
+In Java, the output of System.out.println(0.1 + 0.7). :: 0.7999999999999999
+In Java, the output of System.out.println(2.0 - 1.1). :: 0.8999999999999999
+In Java, the value of 3 + 4 * 2 / 3 % 2. :: 3
+In Java, the value of 25 / 2 / 2.0. :: 6.0
+In Java, the value of 25 / 2.0 / 2. :: 6.25
+In Java, the type of the result of a long plus a float. :: float
+In Java, the output of System.out.println(Long.MAX_VALUE + 1). :: −9223372036854775808
+In Java, the value of 10 / 3 * 3.0 + 10 % 3. :: 10.0
+In Java, the output of System.out.println(1e308 * 10). :: Infinity
+In Java, the output of System.out.println(Math.pow(10, 2) / 3). :: 33.333333333333336
+In Java, the value of (int)(-2.6 + 0.5), showing the add-a-half rounding trick fails for negatives. :: −2
+In Java, the value of x after int x = 5; x = -x++ + 2;. :: −3
+In Java, the output of System.out.println(1 + 2 * 3 % 4 - 5 / 2). :: 1
+In Java, the value of b after byte b = 10; b *= 30;. :: 44
+In Java, the value of s after short s = 32767; s++;. :: −32768
+In Java, the value of x after int x = 9; x /= 2.5;. :: 3
+In Java, the value of 7.0 % 2.5. :: 2.0
+In Java, the reason int k = ++i + i; is discouraged even though it compiles. :: It modifies and reads i in one expression, hard to read
+In Java, the output of System.out.println(1.0 - 0.1 * 9 == 0.1). :: false
+In Java, the value of 1.0 / 0 > Long.MAX_VALUE. :: true
+In Java, the output of int x = 2147483647; x++; System.out.println(x - 1);. :: 2147483647
+In Java, the output of double d = 5 / 2 + 0.5; System.out.println(d);. :: 2.5
+In Java, the value of j after int i = 2; int j = i++ * i++ * i++;. :: 24

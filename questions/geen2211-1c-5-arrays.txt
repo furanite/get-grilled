@@ -1,0 +1,268 @@
+id: geen2211-c-arrays
+name: C: Arrays & Strings
+group: engineering
+course: GEEN2211
+courseName: Engineering Computing
+sub: C
+
+## 100
+In C, a collection of variables of the same type referred to through a common name. :: Array
+In C, the index of the first element of an array. :: 0
+In C, the index of the last element of int A[6]. :: 5
+In C, the number of elements in int A[6]. :: 6
+In C, the general form of an array declaration is type var_name[___]. :: size
+In C, the kind of brackets used to declare and index an array. :: Square brackets [ ]
+In C, the number inside square brackets that picks one element of an array. :: Index (subscript)
+In C, what a local array holds right after it is declared without initial values. :: Garbage values
+In C, giving an array its values in braces when it is declared, as in int A[] = {1, 2, 3}, is called this in the slides. :: Static initialization
+In C, filling an array with values inside a loop while the program runs is called this. :: Run time initialization
+In C, an array of characters that ends with a special null character. :: String
+In C, the character that marks the end of a string. :: '\0' (the null character)
+In C, the header file that declares strlen, strcpy, strcmp and strcat. :: string.h
+In C, the string.h function that returns the length of a string. :: strlen
+In C, the string.h function that copies one string into another. :: strcpy
+In C, the string.h function that compares two strings. :: strcmp
+In C, the string.h function that joins one string onto the end of another. :: strcat
+In C, the printf format specifier that prints a whole string. :: %s
+In C, the printf format specifier that prints one character. :: %c
+In C, the kind of quotes that surround a string literal such as "hello". :: Double quotes
+In C, the kind of quotes that surround a single character constant such as 'A'. :: Single quotes
+In C, the data type of each element of a string. :: char
+In C, an array with rows and columns, such as int M[3][4]. :: Two-dimensional (2D) array
+In C, the number of rows in int M[3][4]. :: 3
+In C, the number of columns in int M[3][4]. :: 4
+In C, the total number of elements in int M[3][4]. :: 12
+In C, the way to write the element of array A with index 2. :: A[2]
+In C, the way to write the first element of array A. :: A[0]
+In C, the number of elements in int month_days[] = {31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31}. :: 12
+In C, the value of month_days[1] in the slides' array of days in each month. :: 28
+In C, the kind of loop most often used to visit every element of an array. :: for loop
+In C, reading A[10] from an array declared int A[10] goes past this. :: The array bounds (the end of the array)
+In C, true or false: the compiler always checks that an array index is inside the bounds. :: False
+In C, the word for how array elements sit in memory, one right after another. :: Contiguous
+In C, the operator that gives the size of an array in bytes. :: sizeof
+In C, the number of bytes in char s[10]. :: 10
+In C, the number of chars stored for the literal "cat", counting the null character. :: 4
+In C, the value returned by strlen("cat"). :: 3
+In C, the scanf format that reads one word into a char array. :: %s
+In C, the standard function that prints a string and then a newline. :: puts
+In C, the value strcmp returns when the two strings are equal. :: 0
+In C, the name for the number written in the brackets of a declaration such as double d[15]. :: The size (array length)
+In C, the number of elements in double d[15]. :: 15
+In C, the type of every element in double d[15]. :: double
+In C, the integer value of the null character '\0'. :: 0
+In C, the structure used to store 1000 related numbers instead of 1000 separate variables. :: An array
+In C, a string written directly in code inside double quotes, such as "hi". :: String literal
+In C, the two indices needed to reach one element of a 2D array. :: Row and column
+In C, the way to write the element in the first row and first column of a 2D array M. :: M[0][0]
+In C, the stdio.h function that safely reads a whole line of text, spaces included, into a char array. :: fgets
+
+## 200
+In C, the value of A[2] after int A[] = {5, 10, 15, 20};. :: 15
+In C, the value of A[0] after int A[6]; for (i = 0; i < 6; i++) A[i] = 6 - i;. :: 6
+In C, the value of A[5] after int A[6]; for (i = 0; i < 6; i++) A[i] = 6 - i;. :: 1
+In C, the value of A[3] after int A[5] = {1, 2};. :: 0
+In C, the value given to the elements left out of a partial initializer such as int A[5] = {1, 2}. :: 0
+In C, the size the compiler gives the array in int A[] = {4, 8, 15, 16, 23, 42};. :: 6
+In C, the value of sizeof(A) for int A[10] when an int is 4 bytes. :: 40
+In C, the value of sizeof(d) for double d[15] when a double is 8 bytes. :: 120
+In C, the quantity computed by the idiom sizeof(A) / sizeof(A[0]). :: The number of elements in A
+In C, the value of strlen("hello"). :: 5
+In C, the value of sizeof("hello"). :: 6
+In C, the value of s[0] after char s[] = "hello";. :: 'h'
+In C, the value of s[4] after char s[] = "hello";. :: 'o'
+In C, the value of s[5] after char s[] = "hello";. :: '\0' (the null character)
+In C, the output of char s[] = "code"; printf("%c", s[1]);. :: o
+In C, the value of strlen(name) after char name[] = "Omar";. :: 4
+In C, the value of strcmp("abc", "abc"). :: 0
+In C, the sign of strcmp("apple", "banana"). :: Negative
+In C, the sign of strcmp("dog", "cat"). :: Positive
+In C, the contents of s after char s[20] = "Lina"; strcat(s, "!");. :: Lina!
+In C, the contents of t after char t[10]; strcpy(t, "Ada");. :: Ada
+In C, the reason char s[] = "hi"; char t[3]; t = s; does not compile. :: An array cannot be assigned; use strcpy
+In C, the function to use instead of == to check whether two strings hold the same text. :: strcmp
+In C, the output of int A[3] = {1, 2, 3}; printf("%d", A[0] + A[2]);. :: 4
+In C, the output of int A[] = {2, 4, 6, 8}, s = 0; for (i = 0; i < 4; i++) s += A[i]; printf("%d", s);. :: 20
+In C, the range of valid indices of an array declared with n elements. :: 0 to n - 1
+In C, the condition in for (i = 0; ___; i++) that visits every element of int A[10]. :: i < 10
+In C, the bug in for (i = 0; i <= 10; i++) A[i] = 0; when A is int A[10]. :: It writes A[10], one past the end (off-by-one)
+In C, the value of M[1][2] after int M[2][3] = {{1, 2, 3}, {4, 5, 6}};. :: 6
+In C, the value of M[0][1] after int M[2][3] = {{1, 2, 3}, {4, 5, 6}};. :: 2
+In C, the order in which the elements of a 2D array are stored in memory. :: Row-major (row by row)
+In C, the value of M[1][0] after int M[2][3] = {1, 2, 3, 4, 5, 6};. :: 4
+In C, the one dimension that may be left empty in an initialized 2D array declaration such as int M[][3] = {...}. :: The first (number of rows)
+In C, the number of bytes in int M[3][4] when an int is 4 bytes. :: 48
+In C, the output of char s[] = "ABC"; printf("%c", s[0] + 1);. :: B
+In C, the smallest size of a char array that can hold the word "engineer". :: 9
+In C, the output of char s[] = "Hello"; s[0] = 'J'; printf("%s", s);. :: Jello
+In C, the output of char s[] = "Hello"; s[2] = '\0'; printf("%s", s);. :: He
+In C, the scanf call that reads a word into char name[20]. :: scanf("%s", name);
+In C, the reason scanf("%s", name) needs no & when name is a char array. :: The array name is already an address
+In C, the character at which scanf with %s stops reading a word. :: Whitespace (the first space)
+In C, the output of int A[5] = {0}; printf("%d", A[4]);. :: 0
+In C, the effect of the declaration int A[100] = {0};. :: All 100 elements are set to 0
+In C, the output of char s[] = "Hi"; printf("%d", (int)sizeof(s));. :: 3
+In C, the ctype.h function that turns a lowercase letter into uppercase. :: toupper
+In C, the output of printf("%c", toupper('q'));. :: Q
+In C, the word that the name strcat is short for. :: Concatenate (string concatenation)
+In C, which argument of strcpy(a, b) receives the copy. :: The first one (a, the destination)
+In C, the starting value of i in a loop that prints int A[5] from the last element back to the first. :: 4
+In C, the output of int A[4] = {7, 3, 9, 2}, m = A[0]; for (i = 1; i < 4; i++) if (A[i] > m) m = A[i]; printf("%d", m);. :: 9
+In C, the value of strlen(""). :: 0
+
+## 300
+In C, the output of int A[] = {3, 1, 4, 1, 5}; printf("%d", A[A[0]]);. :: 1
+In C, the output of int A[] = {3, 1, 4, 1, 5}; printf("%d", A[A[2]]);. :: 5
+In C, the output of int A[5]; for (i = 0; i < 5; i++) A[i] = i * i; printf("%d", A[3]);. :: 9
+In C, the output of int A[] = {2, 4, 6, 8, 10}, c = 0; for (i = 0; i < 5; i++) if (A[i] > 5) c++; printf("%d", c);. :: 3
+In C, the output of int A[] = {5, 3, 8, 1}, m = A[0]; for (i = 1; i < 4; i++) if (A[i] < m) m = A[i]; printf("%d", m);. :: 1
+In C, the output of int A[] = {1, 2, 3, 4}; for (i = 3; i >= 0; i--) printf("%d", A[i]);. :: 4321
+In C, the output of int A[] = {-2, 5, -1, 4}, s = 0; for (i = 0; i < 4; i++) s += abs(A[i]); printf("%d", s);. :: 12
+In C, the value of strlen("Hello World"). :: 11
+In C, the value of sizeof("Hello World"). :: 12
+In C, the value of strlen("A\0BC"). :: 1
+In C, the value of sizeof("A\0BC"). :: 5
+In C, the contents of s after char s[20] = "Get"; strcat(s, " "); strcat(s, "Grilled");. :: Get Grilled
+In C, the value of strlen(s) after char s[20] = "abc"; strcat(s, "de");. :: 5
+In C, the output of char s[10]; strcpy(s, "hello"); strcpy(s, "hi"); printf("%s", s);. :: hi
+In C, the value of s[3] after char s[10]; strcpy(s, "hello"); strcpy(s, "hi");. :: 'l'
+In C, the sign of strcmp("Zebra", "apple") on an ASCII system. :: Negative (uppercase codes are smaller)
+In C, the sign of strcmp("abc", "abcd"). :: Negative
+In C, the sign of strcmp("abd", "abc"). :: Positive
+In C, the output of char s[] = "level"; int n = strlen(s); printf("%c", s[n - 1]);. :: l
+In C, the output of char s[] = "banana"; c = 0; for (i = 0; s[i] != '\0'; i++) if (s[i] == 'a') c++; printf("%d", c);. :: 3
+In C, the character tested in the loop condition s[i] != ___ to walk a string until its end. :: '\0'
+In C, the output of char s[] = "abc"; for (i = 2; i >= 0; i--) printf("%c", s[i]);. :: cba
+In C, the output of int M[2][3] = {{1, 2, 3}, {4, 5, 6}}, s = 0; for (i = 0; i < 2; i++) for (j = 0; j < 3; j++) s += M[i][j]; printf("%d", s);. :: 21
+In C, the output of int M[3][3] = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}}, s = 0; for (i = 0; i < 3; i++) s += M[i][i]; printf("%d", s);. :: 15
+In C, the output of int M[3][3] = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}}; printf("%d", M[2][0] * M[0][2]);. :: 21
+In C, the number of elements stored before M[1][2] in memory for int M[3][4]. :: 6
+In C, the value of M[1][2] after int M[2][3] = {{1}, {4, 5}};. :: 0
+In C, the value of M[0][0] + M[1][1] after int M[2][3] = {{1}, {4, 5}};. :: 6
+In C, the number of rows the compiler makes for int M[][3] = {1, 2, 3, 4};. :: 2
+In C, the output of int A[5] = {1, 2, 3}; printf("%d", A[2] + A[3]);. :: 3
+In C, the output of char s[] = "Omar"; printf("%c%c", s[3], s[0]);. :: rO
+In C, the output of char s[] = "hello"; s[0] = s[0] - 32; printf("%s", s);. :: Hello
+In C, the output of char s[] = "ABC"; for (i = 0; s[i]; i++) printf("%d ", s[i] - 'A');. :: 0 1 2
+In C, the value of A[4] after int A[] = {1, 2, 3, 4, 5}; for (i = 0; i < 5; i++) A[i] *= 2;. :: 10
+In C, the output of int A[] = {4, 7, 1}, t; t = A[0]; A[0] = A[2]; A[2] = t; printf("%d%d%d", A[0], A[1], A[2]);. :: 174
+In C, the problem with char s[5]; strcpy(s, "hello");. :: Overflow: "hello" needs 6 bytes with the '\0'
+In C, the output of char s[] = "Hello"; printf("%.3s", s);. :: Hel
+In C, the output of printf("[%5s]", "ab");. :: [   ab] (3 spaces, then ab)
+In C, the output of printf("[%-5s]", "ab");. :: [ab   ] (ab, then 3 spaces)
+In C, the output of char s[6] = "hi"; printf("%d", (int)sizeof(s));. :: 6
+In C99, an array such as int A[n] whose size n is known only when the program runs. :: Variable-length array (VLA)
+In C, the result of s == t for two different char arrays that hold the same text. :: False (0): it compares addresses
+In C, the output of int A[6] = {1, 2, 3, 4, 5, 6}; for (i = 0; i < 6; i += 2) printf("%d", A[i]);. :: 135
+In C, the numeric codes strcmp compares, character by character, on most systems. :: ASCII codes
+In C, the string.h function that compares only the first n characters of two strings. :: strncmp
+In C, the string.h function that copies at most n characters. :: strncpy
+In C, the string.h function that finds the first occurrence of a character in a string. :: strchr
+In C, the string.h function that finds a substring inside a string. :: strstr
+In C, the output of char s[] = "abc", t[] = "abc"; printf("%d", strcmp(s, t) == 0);. :: 1
+In C, the number of bytes in char names[5][10]. :: 50
+In C, the longest string, not counting the '\0', that each row of char names[5][10] can hold. :: 9 characters
+
+## 400
+In C, the output of int A[5] = {1, 2, 3, 4, 5}; for (i = 0; i < 5; i++) A[i] = A[4 - i]; for (i = 0; i < 5; i++) printf("%d", A[i]);. :: 54345
+In C, the output of int A[] = {1, 2, 3, 4, 5}; for (i = 0; i < 2; i++) { t = A[i]; A[i] = A[4 - i]; A[4 - i] = t; } then printing all five. :: 54321
+In C, the output of int A[] = {1, 2, 3, 4, 5}; for (i = 1; i < 5; i++) A[i] += A[i - 1]; then printing all five with %d. :: 1361015
+In C, the output of int A[] = {1, 2, 3, 4, 5}; for (i = 4; i > 0; i--) A[i] = A[i - 1]; then printing all five. :: 11234
+In C, the output of int A[] = {1, 2, 3, 4, 5}; for (i = 0; i < 4; i++) A[i] = A[i + 1]; then printing all five. :: 23455
+In C, the array {1, 2, 3, 4, 5} after the practice problem that exchanges A[0] with A[1], A[2] with A[3], and so on. :: 2 1 4 3 5
+In C, the sum of the absolute values computed by the practice program for the array {-3, 4, -5, 6}. :: 18
+In C, the intersection array C built by the practice program from A = {1, 3, 5, 7} and B = {3, 4, 5, 6}. :: 3 5
+In C, the union array C built by the practice program from A = {1, 2, 3} and B = {2, 3, 4}. :: 1 2 3 4
+In C, the difference array C (in A but not in B) built by the practice program from A = {1, 3, 5, 7} and B = {3, 4, 5, 6}. :: 1 7
+In C, the output of char s[] = "hello"; n = strlen(s); for (i = 0; i < n / 2; i++) { t = s[i]; s[i] = s[n-1-i]; s[n-1-i] = t; } printf("%s", s);. :: olleh
+In C, the output of char s[] = "engineer"; int ok = 1, n = strlen(s); for (i = 0; i < n / 2; i++) if (s[i] != s[n-1-i]) ok = 0; printf("%d", ok);. :: 0
+In C, the output of char s[] = "Hello World"; c = 0; for (i = 0; s[i]; i++) if (s[i] == ' ') c++; printf("%d", c + 1);. :: 2
+In C, the output of char s[] = "a1b2c3"; int sum = 0; for (i = 0; s[i]; i++) if (s[i] >= '0' && s[i] <= '9') sum += s[i] - '0'; printf("%d", sum);. :: 6
+In C, the danger in char s[] = "abc"; strcat(s, "def");. :: Buffer overflow: s has room for only 4 chars
+In C, the value of strlen(s) after char s[10] = "abcdef"; s[3] = '\0';. :: 3
+In C, the value of sizeof(s) after char s[10] = "abcdef"; s[3] = '\0';. :: 10
+In C, the output of char s[10] = "abcdef"; s[3] = '\0'; printf("%s", s + 4);. :: ef
+In C, the output of char s[] = "Hello"; printf("%s", s + 2);. :: llo
+In C, the output of printf("%c", "ABCDE"[3]);. :: D
+In C, the output of int M[3][3] = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}}; printf("%d", M[1][1] + M[2][0] - M[0][2]);. :: 9
+In C, the value of T[0][2] after T[j][i] = M[i][j] for all i, j with int M[3][3] = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}}. :: 7
+In C, the output of int M[2][3] = {{1, 2, 3}, {4, 5, 6}}; for (j = 0; j < 3; j++) printf("%d", M[0][j] + M[1][j]);. :: 579
+In C, the output of int M[2][3] = {{1, 2, 3}, {4, 5, 6}}; for (i = 0; i < 2; i++) { s = 0; for (j = 0; j < 3; j++) s += M[i][j]; printf("%d ", s); }. :: 6 15
+In C, the element of int M[3][4] stored 7 places after M[0][0] in memory. :: M[1][3]
+In C, the formula for how many elements come before M[i][j] in a row-major array with C columns. :: i * C + j
+In C, the output of int A[10], n = 0; for (i = 1; i <= 20; i++) if (i % 3 == 0) A[n++] = i; printf("%d %d", n, A[n - 1]);. :: 6 18
+In C, the counts nb and nc after copying the positives of A = {3, -1, 4, -1, -5} into B and the negatives into C. :: nb = 2, nc = 3
+In C, the output of int A[] = {2, 7, 1, 8, 2, 8}, c = 0; for (i = 0; i < 6; i++) for (j = i + 1; j < 6; j++) if (A[i] == A[j]) c++; printf("%d", c);. :: 2
+In C, the answer of the practice problem "is there x + y in A equal to some z in B" for A = {1, 4, 6} and B = {5, 9, 13}. :: Yes (1 + 4 = 5)
+In C, the output of char s[] = "Engineering"; c = 0; for (i = 0; s[i]; i++) if (strchr("aeiouAEIOU", s[i])) c++; printf("%d", c);. :: 5
+In C, the output of char s[20] = "abc"; strcpy(s + strlen(s), "xyz"); printf("%s", s);. :: abcxyz
+In C, the output of char a[] = "cat", b[] = "car"; printf("%d", strcmp(a, b) > 0);. :: 1
+In C, the output of printf("%d", strcmp("10", "9") < 0);. :: 1 ('1' comes before '9')
+In C, the value of strlen("tab\there"). :: 8
+In C, the value of sizeof("\n"). :: 2
+In C, the output of int A[3] = {1, 2, 3}, B[3]; for (i = 0; i < 3; i++) B[i] = A[2 - i] * 10; printf("%d", B[0] + B[2]);. :: 40
+In C, the output of int A[] = {9, 8, 7, 6}; printf("%d", (int)(sizeof(A) / sizeof(A[0])));. :: 4
+In C, the problem with printing char s[] = {'h', 'i'}; using printf("%s", s);. :: No '\0' at the end, so printf reads past the array
+In C, the value of sizeof(s) for char s[] = {'h', 'i'};. :: 2
+In C, the output of char s[] = "abc"; s[1] = 0; printf("%d", (int)strlen(s));. :: 1
+In C, the address of A[3] for int A[5] that starts at address 1000, with 4-byte ints. :: 1012
+In C, the address of D[4] for double D[10] that starts at address 2000, with 8-byte doubles. :: 2032
+In C, the byte offset of M[2][1] from M[0][0] for int M[3][4] with 4-byte ints. :: 36
+In C, the output of char s[] = "Lina"; for (i = 0; s[i]; i++) printf("%c", s[i] + 1);. :: Mjob
+In C, the output of char s[] = "a1b"; for (i = 0; s[i]; i++) printf("%c", toupper(s[i]));. :: A1B
+In C, the output of one bubble-sort pass on int A[] = {5, 2, 9, 1}: for (i = 0; i < 3; i++) if (A[i] > A[i + 1]) swap them; then print all. :: 2519
+In C, the output of int A[5] = {[2] = 7, [4] = 9}; for (i = 0; i < 5; i++) printf("%d", A[i]);. :: 00709
+In C99, the name of the initializer form [2] = 7 inside braces, which sets one chosen element. :: Designated initializer
+In C, the output of char s[] = "Ada"; printf("%d", (int)(strlen(s) * sizeof(s)));. :: 12
+
+## 500
+In C, the output of int A[] = {1, 2, 3, 4, 5}; for (i = 0; i < 5; i++) A[i] = A[(i + 1) % 5]; then printing all five. :: 23452
+In C, the output of int A[] = {0, 0, 0, 0}; for (i = 0; i < 4; i++) A[A[i]]++; for (i = 0; i < 4; i++) printf("%d", A[i]);. :: 4000
+In C, the output of int A[] = {2, 0, 3, 1}; for (i = 0; i < 4; i++) printf("%d", A[A[A[i]]]);. :: 1302
+In C, the output of char s[] = "Grill"; int i = 0, j = strlen(s) - 1; while (i < j) { char t = s[i]; s[i++] = s[j]; s[j--] = t; } printf("%s", s);. :: llirG
+In C, the output of char s[] = "Engineers"; for (i = 0; s[i]; i += 3) printf("%c", s[i]);. :: Eie
+In C, the value of strlen("C:\new\table"), remembering escape sequences. :: 10
+In C, the value of sizeof("\0\0"). :: 3
+In C, the output of char s[] = "abcdef"; printf("%d", (int)strlen(s + strlen(s) / 2));. :: 3
+In C, the output of char s[20]; strcpy(s, "abc"); strcat(s, "abc"); printf("%d", strcmp(s, "abcabc"));. :: 0
+In C, the output of char s[] = "Hello", t[] = "Hello"; printf("%d %d", s == t, strcmp(s, t) == 0);. :: 0 1
+In C, the output of int M[3][3]; for (i = 0; i < 3; i++) for (j = 0; j < 3; j++) M[i][j] = i * 3 + j; printf("%d", M[2][1]);. :: 7
+In C, for int M[3][3] = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}}, the sum of all M[i][j] with i < j (above the diagonal). :: 11
+In C, for int M[3][3] = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}}, the sum of all M[i][j] with i > j (below the diagonal). :: 19
+In C, element R[1][0] of the matrix product R = M times M for int M[2][2] = {{1, 2}, {3, 4}}. :: 15
+In C, the output of int A[] = {3, 8, 1, 9, 4}, b = 0; for (i = 1; i < 5; i++) if (A[i] > A[b]) b = i; printf("%d", b);. :: 3
+In C, the output of int A[] = {3, 8, 1, 9, 4}, m1 = -1, m2 = -1; for (i = 0; i < 5; i++) if (A[i] > m1) { m2 = m1; m1 = A[i]; } else if (A[i] > m2) m2 = A[i]; printf("%d", m2);. :: 8
+In C, the number of swaps a full bubble sort makes to sort the array {4, 3, 2, 1} into increasing order. :: 6
+In C, the array int A[] = {5, 1, 4, 2, 8} after one full bubble-sort pass that swaps neighbours when the left one is larger. :: 1 4 2 5 8
+In C, the number of comparisons bubble sort makes on 5 elements when pass i compares only the first 4 - i pairs (i = 0 to 3). :: 10
+In C, the output of int A[] = {4, 7, 1, 7}, k = -1; for (i = 0; i < 4; i++) if (A[i] == 7) k = i; printf("%d", k);. :: 3
+In C, the most comparisons a binary search needs to find a value in a sorted array of 16 elements. :: 5
+In C, the value of sizeof(M[0]) / sizeof(M[0][0]) for int M[3][4]. :: 4
+In C, the value of sizeof(M) / sizeof(M[0]) for int M[3][4]. :: 3
+In C, the output of char s[] = "aabbbc"; for (i = 0; s[i]; ) { j = i; while (s[j] == s[i]) j++; printf("%c%d", s[i], j - i); i = j; }. :: a2b3c1
+In C, the output of char s[] = "hello world"; for (i = 0; s[i]; i++) if (i == 0 || s[i-1] == ' ') s[i] = toupper(s[i]); printf("%s", s);. :: Hello World
+In C, the output of char s[] = "12345"; int n = 0; for (i = 0; s[i]; i++) n = n * 10 + (s[i] - '0'); printf("%d", n % 1000);. :: 345
+In C, the output of int n = 2026, d[10], k = 0; while (n) { d[k++] = n % 10; n /= 10; } for (i = 0; i < k; i++) printf("%d", d[i]);. :: 6202
+In C, the output of int f[10] = {0, 1}; for (i = 2; i < 10; i++) f[i] = f[i-1] + f[i-2]; printf("%d", f[9]);. :: 34
+In C, the output of int c[26] = {0}; char s[] = "banana"; for (i = 0; s[i]; i++) c[s[i] - 'a']++; printf("%d%d%d", c[0], c[1], c[13]);. :: 312
+In C, the number of entries still marked prime after the Sieve of Eratosthenes runs on an array for the numbers 2 to 30. :: 10
+In C, the output of int A[] = {1, 2, 3}; printf("%d", 2[A]);. :: 3 (2[A] means *(2 + A), same as A[2])
+In C, the output of printf("%c", "hello"[strlen("hello") - 1]);. :: o
+In C, the thing missing from s after the legal declaration char s[8] = "abcdefgh";. :: The null terminator '\0' (no room left)
+In C, the output of char s[] = "abc\0def"; printf("%d %d", (int)sizeof(s), (int)strlen(s));. :: 8 3
+In C, the output of int M[3][3] = {0}; for (i = 0; i < 3; i++) M[i][2 - i] = i + 1; s = 0; for (i = 0; i < 3; i++) for (j = 0; j < 3; j++) s += M[i][j] * (i + j); printf("%d", s);. :: 12
+In C, the output of printf("%d", strcmp("abc", "ABC") > 0);. :: 1
+In C, the output of char a[10] = "Sara", b[10]; strcpy(b, a); b[0] = 'T'; printf("%s %s", a, b);. :: Sara Tara
+In C, the output of char w[3][6] = {"one", "two", "six"}; printf("%c%c%c", w[0][0], w[1][1], w[2][2]);. :: owx
+In C, the output of char w[][6] = {"red", "green", "blue"}; printf("%d", (int)sizeof(w));. :: 18
+In C, the output of char w[][6] = {"red", "green", "blue"}; printf("%s", w[1] + 2);. :: een
+In C, the output of int A[5] = {1, 2, 3, 4, 5}, s = 0; for (i = 0; i < 5; i++) s += A[i] * A[4 - i]; printf("%d", s);. :: 35
+In C, the output of int A[] = {1, 2, 3, 4, 5, 6}, k = 0; for (i = 0; i < 6; i++) if (A[i] % 2) A[k++] = A[i]; printf("%d %d", k, A[k]);. :: 3 4
+In C, the output of int A[] = {4, 2, 7}; for (i = 0; i < 3; i++) A[i] = A[i] * A[i] - A[(i + 2) % 3]; printf("%d %d %d", A[0], A[1], A[2]);. :: 9 -5 54
+In C, the decimal values of the four bytes stored for char s[] = "UAE" on an ASCII system. :: 85 65 69 0
+In C, the output of printf("%d", "abc"[3]);. :: 0
+In C, the dimension that may be left empty when writing a 2D array as a function parameter, as in void f(int M[][4]). :: The first (number of rows)
+In C, the output of int A[4] = {1, 2, 3, 4}; for (i = 0; i < 4; i++) A[i] = A[3 - i] - A[i]; printf("%d %d %d %d", A[0], A[1], A[2], A[3]);. :: 3 1 -2 -1
+In C, the output of char s[10] = "ab"; printf("%d", s[7]);. :: 0 (the rest of the array is zero-filled)
+In C, the output of int A[3][2] = {1, 2, 3}, s = 0; for (i = 0; i < 3; i++) for (j = 0; j < 2; j++) s += A[i][j] * (j + 1); printf("%d", s);. :: 8
+In C, the output of int A[] = {1, 2, 3, 4, 5, 6}; for (i = 0; i < 3; i++) A[i] += A[5 - i]; printf("%d%d%d", A[0], A[1], A[2]);. :: 777

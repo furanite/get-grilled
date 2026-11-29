@@ -1,0 +1,266 @@
+id: cs1-selections
+name: CS1: Selections
+group: cces
+course: CS1
+courseName: Computer Science I, GEIT 1411
+
+## 100
+The Java primitive type whose only values are true and false. :: boolean
+The two values a Java boolean can hold. :: true and false
+Another name for Java's comparison operators such as < and >=. :: Relational operators
+The number of relational (comparison) operators Java provides. :: 6
+The Java operator that tests whether two values are equal. :: ==
+The Java operator that tests whether two values are not equal. :: !=
+The Java operator for "greater than or equal to". :: >=
+The Java operator for "less than or equal to". :: <=
+In Java, the value of 1 > 2. :: false
+In Java, the value of 3 != 4. :: true
+The Java statement that runs a block only when its condition is true, with no else part. :: One-way if statement
+The Java statement with one block for the true case and another for the false case. :: Two-way if-else statement
+The Java keyword that introduces the false-case block of an if statement. :: else
+A chain of if, else if, else if, ... else in Java. :: Multiple alternative (multi-way) if statement
+An if statement placed inside another if statement in Java. :: Nested if statement
+The Java logical operator written as !. :: not (logical negation)
+The Java logical operator written as &&. :: and (logical conjunction)
+The Java logical operator written as ||. :: or (logical disjunction)
+The Java logical operator written as ^. :: exclusive or (XOR)
+In Java, the value of !true. :: false
+In Java, the value of true && false. :: false
+In Java, the value of true || false. :: true
+In Java, the value of true ^ true. :: false
+In Java, the value of true ^ false. :: true
+A table listing an operator's result for every combination of true and false inputs. :: Truth table
+The Java statement that picks one of many branches based on the value of a single expression. :: switch
+The Java keyword that starts each branch inside a switch statement. :: case
+The constant written after the word case in a Java switch. :: Case label
+The optional Java switch section that runs when no case label matches. :: default
+The Java statement used at the end of each case to leave the switch. :: break
+In a Java switch, running on into the next case because break was left out. :: Fall-through
+The Java operator ?: that picks one of two values based on a condition. :: Ternary (conditional) operator
+The number of operands the Java ternary operator takes. :: 3
+The rules that decide which Java operator is applied first in an expression. :: Operator precedence
+The rule that decides the order of Java operators that have the same precedence. :: Associativity
+Logic errors in a program are commonly called these. :: Bugs
+The process of finding and correcting errors in a program. :: Debugging
+A program that helps debugging by running a program one statement at a time. :: Debugger
+A marker set in a debugger where the program pauses when it is reached. :: Breakpoint
+In Java, the result type of a comparison such as i > j. :: boolean
+In Java, the value of 5 >= 5. :: true
+In Java, the value of 4 == 4.0. :: true
+The Java operator that tests if a year is divisible by 4 in year % 4 == 0. :: % (remainder)
+In Java, the parentheses around the condition of an if statement are this. :: Required
+The kind of Java error caused by a semicolon right after if (radius >= 0);. :: Logic error
+Java's && and || skip the right side when the result is already known; this is called this. :: Short-circuit evaluation
+In a debugger, running one line at a time is called this. :: Stepping (single-stepping)
+In Java, the value of !(1 > 2). :: true
+The Java statement form of y = (x > 0) ? 1 : -1; written with if and else. :: if (x > 0) y = 1; else y = -1;
+In Java, a Boolean variable such as boolean b = (1 > 2); gets this value. :: false
+
+## 200
+In Java, the output of if (score >= 90.0) print "A", else if >= 80.0 "B", else if >= 70.0 "C", else if >= 60.0 "D", else "F", for score 70.0. :: C
+In Java, the grade from Liang's A/B/C/D/F if-else chain for score 89.9. :: B
+In Java, the grade from Liang's A/B/C/D/F if-else chain for score 60. :: D
+In Java, the grade from Liang's A/B/C/D/F if-else chain for score 59.5. :: F
+In Java, the grade from Liang's A/B/C/D/F if-else chain for score 90. :: A
+In Liang's grade chain, the number of conditions tested when the score is 70.0. :: 3
+The Java condition for "number is a multiple of 5". :: number % 5 == 0
+The Java condition for "number is even". :: number % 2 == 0
+In Liang's HiFive/HiEven demo, the output for 30. :: HiFiveHiEven
+In Liang's HiFive/HiEven demo, the output for 25. :: HiFive
+In Liang's HiFive/HiEven demo, the output for 7. :: Nothing
+In Java, the value of false || true. :: true
+In Java, the value of false && true. :: false
+In Java, the value of false ^ false. :: false
+In Java, the only case where p1 && p2 is true. :: Both p1 and p2 are true
+In Java, the only case where p1 || p2 is false. :: Both p1 and p2 are false
+In Java, the cases where p1 ^ p2 is true. :: Exactly one of them is true (they differ)
+The rule for a leap year that Liang's Java program checks. :: Divisible by 4 but not by 100, or divisible by 400
+Is 2024 a leap year by Liang's rule? :: Yes
+Is 2023 a leap year by Liang's rule? :: No
+Is 2000 a leap year by Liang's rule? :: Yes
+In Java, the value of y after int x = -2; int y = (x > 0) ? 1 : -1;. :: −1
+In Java, the value of y after int x = 7; int y = (x > 0) ? 1 : -1;. :: 1
+In Java, the output of System.out.println(3 > 2 ? "yes" : "no"). :: yes
+The Java expression using ?: that gives the larger of a and b. :: (a > b) ? a : b
+In Java, the output of switch (day) for day 2, where cases 1 to 5 print "Weekday" then break, and cases 0 and 6 print "Weekend". :: Weekday
+In that Java weekday switch, the output for day 6. :: Weekend
+In that Java weekday switch, the output for day 7, which matches no case. :: Nothing
+In Liang's Java month switch with month = -3, the output. :: Invalid Month
+In Liang's Java month switch, the output for month = 9. :: September
+In Liang's Java ship-class switch, the output for sClass = 'B'. :: Battleship
+In Liang's Java ship-class switch, the output for sClass = 'f'. :: Frigate
+In Liang's Java ship-class switch, the output for sClass = 'Z'. :: Unknown ship class Z
+In Java, the position of the default section in a switch, by convention. :: Usually last
+Must every Java switch have a default section? :: No, it is optional
+Does the Java compiler give an error when a break is left out of a switch case? :: No
+In Java, case labels must be of this kind of value, known at compile time. :: Constants (constant expressions)
+In Java, can the same case label appear twice in one switch? :: No, duplicate case label error
+In Java, the program that randomly asks "What is 7 + 9?" to practise addition. :: AdditionQuiz (simple math learning tool)
+In Liang's AdditionQuiz, (int)(System.currentTimeMillis() % 10) gives a number in this range. :: 0 to 9 (a single digit)
+In Java, the value of 10 > 5 && 3 > 4. :: false
+In Java, the value of 10 > 5 || 3 > 4. :: true
+The Java condition for "x is between 1 and 100", written correctly. :: x > 1 && x < 100 (or with <=)
+In Java, the value of 'a' < 'b'. :: true
+A Java debugger can show this list of method calls currently in progress. :: Call stack
+Of "trace into" and "step over" in a debugger, the one that enters a called method. :: Trace into (step into)
+The Java comparison 5 = 5 fails to compile because = is this operator. :: Assignment
+In Java, the value of 7 % 2 == 1. :: true
+In Liang's divisibility example, the output for number 6 from the if (% 2 == 0 && % 3 == 0) branch. :: 6 is divisible by 2 and 3
+In Java, the value of !(3 > 2). :: false
+
+## 300
+In Java, the value of 3 + 4 * 4 > 5 * (4 + 3) - 1. :: false
+In Liang's precedence example 3 + 4 * 4 > 5 * (4 + 3) - 1, the value of each side. :: 19 and 34
+In Java, the value of true || false && false. :: true
+In Java, the value of (true || false) && false. :: false
+In Java, of && and ||, the one with higher precedence. :: &&
+In Java, of ! and &&, the one with higher precedence. :: !
+In Java, of relational operators like < and equality operators like ==, the group with higher precedence. :: Relational (<, <=, >, >=)
+In Java, the operators with the lowest precedence in Liang's table. :: Assignment operators (=, +=, ...)
+In Java, the associativity of assignment operators. :: Right to left (right-associative)
+In Java, the values of a, b and c after int a, b, c; a = b = c = 5;. :: 5, 5, 5
+In Java, the value of 2 * 3 % 4, evaluated left to right. :: 2
+In Java, the value of 10 - 4 - 3. :: 3
+In Java, the value of (n % 2 == 0) ^ (n % 3 == 0) for n = 10. :: true
+In Java, the value of (n % 2 == 0) ^ (n % 3 == 0) for n = 6. :: false
+In Java, the value of (n % 2 == 0) ^ (n % 3 == 0) for n = 9. :: true
+In Liang's Java example, the message printed for 9 by the XOR test. :: 9 is divisible by 2 or 3, but not both
+Is 1900 a leap year by Liang's rule? :: No
+Is 2100 a leap year by Liang's rule? :: No
+Is 1600 a leap year by Liang's rule? :: Yes
+The Java boolean expression Liang uses for a leap year. :: (year % 4 == 0 && year % 100 != 0) || (year % 400 == 0)
+In Java, the output of int x = 10; if (x > 5) print "A"; if (x > 8) print "B"; else print "C";. :: AB
+In Java, the output of int x = 7; if (x > 5) print "A"; else if (x > 3) print "B"; else print "C";. :: A
+In Java, the value of y after int y = 0, x = 5; if (x > 3); y++;. :: 1
+In Java, the output of if (radius >= 0); { System.out.println("Area"); } when radius is -1. :: Area
+The Java code style that makes the stray if semicolon mistake most likely. :: The next-line block style
+The Java Tip: rewrite if (even == true) as this. :: if (even)
+The Java Caution: if (even = true) compiles but does this. :: Assigns true to even, so the condition is always true
+The simpler Java statement for if (number % 2 == 0) even = true; else even = false;. :: boolean even = number % 2 == 0;
+In Java, the output of switch (x) { case 1: print "a"; case 2: print "b"; break; case 3: print "c"; default: print "d"; } for x = 1. :: ab
+In that same Java switch, the output for x = 3. :: cd
+In that same Java switch, the output for x = 9. :: d
+In that same Java switch, the output for x = 2. :: b
+In Java, the value of x after int x = 5; x = x > 3 ? x * 2 : x / 2;. :: 10
+In Java, the output of int n = 0; System.out.println(n > 0 ? "pos" : n < 0 ? "neg" : "zero");. :: zero
+In Java, the output of int score = 85; System.out.println(score >= 90 ? "A" : score >= 80 ? "B" : "C");. :: B
+In Java, the value of x after int x = 10; x = x > 5 ? x - 5 : x + 5;. :: 5
+In Java, the value of 1 + 2 > 2 && 3 < 4. :: true
+In Java, the value of 5 > 3 == true. :: true
+In Java, the value of !(5 > 3) || 2 > 1. :: true
+Why int x = 1; if (x = 5) { } fails to compile in Java. :: int cannot be converted to boolean
+Why 1 < x < 100 fails to compile in Java. :: 1 < x is boolean, which cannot be compared with 100
+In Java, the BMI category from Liang's chart for a BMI of 17. :: Underweight
+In Java, the BMI category from Liang's chart (below 18.5, below 25, below 30, else) for a BMI of 25. :: Overweight
+In Java, the BMI category from Liang's chart for a BMI of 30. :: Obese
+In Java, the output of int x = 15; System.out.println(x % 3 == 0 && x % 5 == 0 ? "FizzBuzz" : "No");. :: FizzBuzz
+In Java, the error for if (x > 0) print("a"); print("b"); else print("c"); with no braces. :: 'else' without 'if'
+In Java, the switch selector types listed in Liang's slides. :: char, byte, short, int
+Since Java 7, the reference type a switch expression may also be. :: String
+In Java, the output of String s = "b"; switch (s) { case "a": print "A"; break; case "b": print "B"; break; }. :: B
+In Java, what happens if the ternary condition is not a boolean, as in int y = x ? 1 : 0; with int x. :: Compile error: int cannot be converted to boolean
+In Java, the value of 10 > 5 == 3 < 4. :: true
+
+## 400
+In Java, the output of int i = 1, j = 2, k = 3; if (i > j) if (i > k) print "A"; else print "B"; with no braces. :: Nothing
+In Java, the rule that explains why that unbraced if prints nothing. :: else matches the most recent if in the same block
+In Java, the output of int i = 1, j = 2, k = 3; if (i > j) { if (i > k) print "A"; } else print "B";. :: B
+In Java, the output of int x = 0; if (x == 0) if (x > 5) print "A"; else print "B";. :: B
+In Java, the value of c after int c = 0; boolean r = false & (++c > 0);. :: 1
+In Java, the value of c after int c = 0; boolean r = false && (++c > 0);. :: 0
+In Java, the value of c after int c = 0; boolean r = true | (++c > 0);. :: 1
+In Java, the value of c after int c = 0; boolean r = true || (++c > 0);. :: 0
+In Java, the difference between & and && on booleans. :: & always evaluates both sides; && can skip the right
+In Java, the value of int x = 0; (x != 0 && 10 / x > 1). :: false (no division happens)
+In Java, the value of int x = 0; (x == 0 || 10 / x > 1). :: true (no division happens)
+In Java, what happens with int x = 0; (x != 0 & 10 / x > 1). :: ArithmeticException: / by zero
+In Java, the output of switch (5) { default: print "d"; case 1: print "1"; }. :: d1
+In Java, the output of switch (2) { case 1: print "1"; default: print "d"; case 3: print "3"; }. :: d3
+In Java, the output of int x = 3; switch (x * 2) { case 6: print "six"; case 7: print "seven"; break; case 8: print "eight"; }. :: sixseven
+In Java, the output of int x = 2; switch (x) { case 1: print "one "; case 2: print "two "; case 3: print "three "; default: print "many"; }. :: two three many
+In Java, the compiler error for switch on a double variable. :: Selector type double is not allowed
+In Java, the compiler error for switch on a long variable. :: Selector type long is not allowed
+In Java, the compiler error for switch on a boolean variable. :: Selector type boolean is not allowed
+In Java, the compiler error for case k: where k is an ordinary int variable. :: Constant expression required
+In Java, can case K: be used when K is declared final int K = 2;? :: Yes, a final variable with a constant value works
+In Java, the output of boolean b = true; if (b = false) print "yes"; System.out.println(b);. :: false
+In Java, the values of a and b after int b = 2; int a = b += 3;. :: 5 and 5
+In Java, the value of (4 > 3) ^ (2 > 1) ^ (1 > 0). :: true
+In Java, the value of y after int x = 4, y = x > 3 ? x++ : x--;. :: 4
+In Java, the value of x after int x = 4, y = x > 3 ? x++ : x--;. :: 5
+In Java, the compiler error for int x = 5; int y; if (x > 3) y = 1; System.out.println(y);. :: Variable y might not have been initialized
+In Java, the value of 2 + 3 > 4 && 6 / 2 == 3. :: true
+In Java, the value of (3 > 4) ^ (4 > 0). :: true
+In Java, the precedence order of ^, && and || from highest to lowest. :: ^, then &&, then ||
+In Java, the operator with higher precedence: * or &&. :: *
+In Java, the value of !false && false. :: false
+In Java, the value of !(false && false). :: true
+De Morgan's law in Java: !(a && b) equals this. :: !a || !b
+De Morgan's law in Java: !(a || b) equals this. :: !a && !b
+The Java expression equivalent to !(x >= 1 && x <= 10). :: x < 1 || x > 10
+The Java expression equivalent to !(age > 18). :: age <= 18
+Besides a break statement, this also ends a Java switch statement. :: Reaching the end of the switch
+In Java, the value of x after int x = 5; if (x > 2) x *= 2; if (x > 8) x -= 3;. :: 7
+In Java, the value of x after int x = 5; if (x > 2) x *= 2; else if (x > 8) x -= 3;. :: 10
+In Java, the output of int a = 7; if (a % 2 == 0) print "even"; else if (a % 3 == 0) print "three"; else print "other";. :: other
+In Java, the output of char ch = 'b'; switch (ch) { case 'a': print 1; case 'b': print 2; case 'c': print 3; break; default: print 4; }. :: 23
+In Java, the minimum number of tests needed to cover every branch of if-else if-else with three branches. :: 3
+In Java, why if (x > 0 && x < 10 || x == 20) needs no extra parentheses to mean (x > 0 && x < 10) || x == 20. :: && has higher precedence than ||
+In Java, the output of int t = 25; System.out.println(t > 30 ? "hot" : t > 20 ? "warm" : "cold");. :: warm
+In Java, the value of x after int x = 1; x += x > 0 ? 10 : 20;. :: 11
+In Java, the precedence of the ternary ?: compared with ||. :: Lower than ||, higher than assignment
+In Java, the result of 5 > 3 > 1. :: Compile error: boolean cannot be compared with 1
+In Java, the output of System.out.println(1 > 0 ? 1 : 2.0);. :: 1.0
+In Java, the value of 'Z' < 'a'. :: true
+
+## 500
+In Java, the output of int x = 5, y = 10; boolean z = x > 3 && y++ > 10 || ++x > 5; then printing z, x and y. :: true 6 11
+In Java, the values of x and y after int x = 1, y = 1; boolean z = x++ > 1 && y++ > 1;. :: x = 2, y = 1
+In Java, the values of x and y after int x = 1, y = 1; boolean z = x++ >= 1 || y++ > 1;. :: x = 2, y = 1
+In Java, the value of z after int x = 1, y = 1; boolean z = ++x > 1 & ++y > 2;. :: false (and y is 2)
+In Java, the output of int x = 1; if (x == 0) if (x > 5) print "A"; else print "B";. :: Nothing
+In Java, the output of int x = 1; if (x == 0) { if (x > 5) print "A"; } else print "B";. :: B
+In Java, the value of a after int a = 2; switch (a) { case 1: a++; case 2: a++; case 3: a++; }. :: 4
+In Java, the value of a after int a = 1; switch (a) { case 1: a++; case 2: a++; break; case 3: a++; }. :: 3
+In Java, the value of a after int a = 3; switch (a) { default: a = 0; case 1: a += 10; }. :: 10
+In Java, the value of a after int a = 1; switch (a) { default: a = 0; case 1: a += 10; }. :: 11
+In Java, the output of switch ('A' + 1) { case 'B': print "B"; break; default: print "?"; }. :: B
+In Java, the output of int x = 3; if (x > 2) if (x > 4) print "A"; else print "B"; else print "C";. :: B
+In Java, the output of int x = 1; if (x > 2) if (x > 4) print "A"; else print "B"; else print "C";. :: C
+In Java, the value of b after int a = 5, b = 0; if (a > 3 || (b = 7) > 0) { }. :: 0
+In Java, the value of b after int a = 1, b = 0; if (a > 3 || (b = 7) > 0) { }. :: 7
+In Java, the value of b after int a = 1, b = 0; if (a > 3 && (b = 7) > 0) { }. :: 0
+In Java, the value of b after int a = 1, b = 0; if (a > 3 & (b = 7) > 0) { }. :: 7
+In Java, the value of y after int x = 5, y = 0; y = x > 3 ? x < 10 ? 1 : 2 : 3;. :: 1
+In Java, the value of y after int x = 12, y = 0; y = x > 3 ? x < 10 ? 1 : 2 : 3;. :: 2
+In Java, the output of int day = 0; switch (day) { case 0: case 6: print "Weekend"; default: print "!"; }. :: Weekend!
+In Java, the value of count after int count = 0, x = 6; if (x % 2 == 0) count++; if (x % 3 == 0) count++; if (x % 6 == 0) count++;. :: 3
+In Java, the value of count after int count = 0, x = 6; if (x % 2 == 0) count++; else if (x % 3 == 0) count++; else if (x % 6 == 0) count++;. :: 1
+In Java, the output of int x = 4; x = x++ + (x > 4 ? 10 : 20); System.out.println(x);. :: 14
+In Java, the output of System.out.println(false ? 1 : 'a');. :: a
+In Java, the output of int i = 0; System.out.println(i++ == 0 ? i : -i);. :: 1
+In Java, the value of i after int i = 0; boolean b = (i++ > 0) == (i++ > 0);. :: 2
+In Java, the value of b after int i = 0; boolean b = (i++ > 0) == (i++ > 0);. :: false
+In Java, the value of !(true ^ false) || false && true. :: false
+In Java, the value of true ^ true && false. :: false
+In Java, the value of (true ^ true) && false. :: false
+In Java, the value of true ^ false && false, which shows ^ binds tighter than &&. :: false
+In Java, the output of int x = 10; x = x++ > 10 ? x : -x; System.out.println(x);. :: −11
+In Java, the leap-year rule fails for 1900 if you only test year % 4 == 0; the wrong answer it gives. :: Leap year (true)
+In Java, the output of String s = "Hi"; switch (s) { case "hi": print 1; break; default: print 2; }. :: 2 (String case labels are case-sensitive)
+In Java, the output of int x = 4; switch (x % 3) { case 0: print "zero"; case 1: print "one"; case 2: print "two"; }. :: onetwo
+In Java, the output of int x = 9; switch (x % 3) { case 0: print "zero"; case 1: print "one"; break; case 2: print "two"; }. :: zeroone
+In Java, the value of x after int x = 5; x = x > 5 ? 1 : x == 5 ? 2 : 3;. :: 2
+In Java, the value of 3 > 2 == 2 > 1 == true. :: true
+In Java, the value of 5 + 3 > 7 ^ 2 * 2 > 4. :: true
+In Java, the output of int a = 3, b = 3; if (a == b) if (a > 3) print "X"; else print "Y"; else print "Z";. :: Y
+Of 2096, 2100 and 2104, the year Liang's leap-year rule says is not a leap year. :: 2100
+Of all years from 1900 to 2000 inclusive, how many does Liang's rule call leap years. :: 25
+In Java, the value of y after int x = -3, y; y = x < 0 ? -x : x; y = y > 2 ? y * y : y;. :: 9
+In Java, the value of ok after int a = 5; boolean ok = a > 0 & a++ < 6 & a++ < 6;. :: false
+In Java, the value of a after int a = 5; boolean ok = a > 0 & a++ < 6 & a++ < 6;. :: 7
+In Java, the value of a after int a = 5; boolean ok = a > 0 && a++ < 6 && a++ < 6;. :: 7
+In Java, the value of a after int a = 5; boolean ok = a < 0 && a++ < 6 && a++ < 6;. :: 5
+In Java, the output of int m = 2; switch (m) { case 1: case 3: print 31; break; case 2: print 28; case 4: print 30; break; }. :: 2830
+In Java, the output of char g = 'C'; switch (g) { case 'A': case 'B': print "pass"; break; case 'C': print "ok"; default: print "?"; }. :: ok?
+In Java, the value of 10 % 3 == 1 ? 10 / 3 : 10 % 3. :: 3
