@@ -133,7 +133,7 @@ export function parsePack(text, file = 'pack') {
     if (lvl.length < MIN) errors.push(`${file}: level ${LEVELS[li]} has ${lvl.length} questions, needs at least ${MIN}`)
     lvl.forEach(({ q, img, at }) => {
       // The same words can ask about different pictures
-      const key = q.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim() + (img ? ` ${img}` : '')
+      const key = clueNorm(q, !!meta.course) + (img ? ` ${img}` : '')
       if (seen.has(key)) errors.push(`${at} duplicate clue (also at ${seen.get(key)})`)
       else seen.set(key, at)
     })
@@ -154,8 +154,16 @@ export function parsePack(text, file = 'pack') {
 }
 
 /** A short key from a question's clue (and picture): the same words give the same key, whatever line they are on. */
-export function questionKey({ q, img }) {
-  const norm = q.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim() + (img ? ` ${img}` : '')
+/**
+ * The words of a clue, for spotting repeats. Course chapters are full of code, where "4 < 5" and "4 > 5" or
+ * 'a' and 'A' are different questions, so for them only spacing is ignored.
+ */
+export function clueNorm(q, code = false) {
+  return code ? q.replace(/\s+/g, ' ').trim() : q.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
+}
+
+export function questionKey({ q, img }, code = false) {
+  const norm = clueNorm(q, code) + (img ? ` ${img}` : '')
   return createHash('sha256').update(norm).digest('hex').slice(0, 10)
 }
 
@@ -209,7 +217,7 @@ export function coursePacks(chapters, errors = []) {
     for (const { meta, levels } of list)
       for (const l of levels)
         for (const x of l) {
-          const k = x.q.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
+          const k = clueNorm(x.q, true)
           if (seen.has(k)) errors.push(`${course}: the clue "${x.q.slice(0, 50)}" is in both ${seen.get(k)} and ${meta.id}`)
           else seen.set(k, meta.id)
         }
@@ -278,7 +286,7 @@ function main() {
     }
     // Each question gets a key made from its own words, so adding, removing or moving lines in a file
     // doesn't change which question a saved "already played" or "taken out of play" mark points to.
-    levels = levels.map((l) => l.map((x) => ({ ...x, qk: questionKey(x) })))
+    levels = levels.map((l) => l.map((x) => ({ ...x, qk: questionKey(x, !!meta.course) })))
     if (modes) modes = Object.fromEntries(Object.entries(modes).map(([m, l]) => [m, l.map((x) => ({ ...x, qk: questionKey(x) }))]))
     const pack = { id: meta.id, name: meta.name, nameAr: meta.nameAr, group: meta.group, levels, ...(modes ? { modes } : {}) }
     writeFileSync(join(outDir, `${meta.id}.json`), JSON.stringify(pack))
