@@ -56,6 +56,8 @@ Submitting another person's work as your own. :: Plagiarism
 The illegal copying of software for use on another computer. :: Software piracy
 The step-by-step plan for solving a problem, before it becomes code. :: Algorithm
 Finding and fixing errors in a program. :: Debugging
+Name the part of the computer marked A in this diagram, where data comes in. {img:computer-parts.svg} :: Input devices
+Name the part marked B in this diagram of a computer, the "brain" that runs the instructions. {img:computer-parts.svg} :: CPU (central processing unit)
 
 ## 200
 The two basic roles of the CPU: coordinating all computer operations and doing this. :: Arithmetic and logical operations
@@ -108,6 +110,8 @@ Checking an algorithm by hand, step by step, before coding it. :: Desk check
 Breaking each step of an algorithm into smaller, more detailed steps. :: Stepwise refinement
 In the miles-to-kilometres case study, this is the input. :: Distance in miles
 In the miles-to-kilometres case study, this is the output. :: Distance in kilometres
+Name the part marked C in this computer diagram, which holds running programs and data while the power is on. {img:computer-parts.svg} :: Main memory (RAM)
+Name the part marked E in this computer diagram, which keeps data after the power goes off. {img:computer-parts.svg} :: Storage (secondary storage)
 
 ## 300
 The number of kilometres in one mile, as used in the course case study. :: 1.609

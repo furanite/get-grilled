@@ -55,6 +55,13 @@ A flowchart is this kind of representation of an algorithm: textual or graphical
 Pseudocode is this kind of representation of an algorithm: textual or graphical. :: Textual
 A schematic representation of a sequence of operations, as in a manufacturing process or computer program. :: Flowchart
 The variable name used in the CS1 slides for the length in feet. :: Lft
+Name this flowchart symbol, drawn as a rounded box for Start or End. {img:fc-sym-terminal.svg} :: Terminal (start/end)
+Name this flowchart symbol, drawn as a rectangle for one step of work. {img:fc-sym-process.svg} :: Process
+Name this flowchart symbol, drawn as a slanted box for reading or printing data. {img:fc-sym-io.svg} :: Input/output
+Name this diamond-shaped flowchart symbol. {img:fc-sym-decision.svg} :: Decision
+If this flowchart reads 12, what does it output? {img:fc-double.svg} :: 24
+This flowchart reads 5 and 6. What does it display? {img:fc-sum2.svg} :: 11
+This flowchart reads a mark of 75. What does it print? {img:fc-pass.svg} :: Pass
 
 ## 200
 In the CS1 slides, after producing a general algorithm, you do this to get a detailed algorithm close to a computer language. :: Refine it successively (step by step)
@@ -107,6 +114,11 @@ The kind of flowchart shown by the CS1 grade example, since it contains one deci
 The flowchart rule for how many Start blocks a single program flowchart should have. :: Exactly one
 The block a flowchart uses to show "Display the result". :: Input/Output block
 The output of the algorithm Input A, B; Print A + B, for A = 12 and B = 30. :: 42
+This flowchart reads 2, 6 and 10. What does it print? {img:fc-avg3.svg} :: 6
+This flowchart reads R = 2. What area does it print? {img:fc-circle.svg} :: 12.56
+In a few words, what does this flowchart find? {img:fc-max2.svg} :: The larger of two numbers
+This flowchart reads 8. What does it print? {img:fc-evenodd.svg} :: Even
+This flowchart reads -6. What does it print? {img:fc-abs.svg} :: 6
 
 ## 300
 The output of the CS1 grade algorithm for marks 49, 51, 50 and 49. :: FAIL (the average is 49.75)
@@ -159,6 +171,10 @@ The value of D after Input N (N = 3725); D ← (N div 10) mod 10. :: 2
 The pseudocode condition that tests whether YEAR is divisible by 4. :: YEAR mod 4 = 0
 The output of: Input T (T = 38); if T < 0 then Print "ICE" else if T < 100 then Print "WATER" else Print "STEAM". :: WATER
 The logic error in this pseudocode: if GRADE > 50 then Print "PASS" else Print "FAIL", for the rule pass at 50 or more. :: A grade of exactly 50 prints FAIL; it should use >= 50
+In a few words, what does this flowchart do to A and B? {img:fc-swap.svg} :: Swaps their values
+This flowchart reads -4. What does it print? {img:fc-sign.svg} :: Negative
+What is I when this flowchart prints "Done"? {img:fc-count5.svg} :: 6
+Name the two circles marked A in this flowchart. {img:fc-connector.svg} :: Connectors
 
 ## 400
 The value of S after N ← 12345; S ← 0; while N > 0: S ← S + N mod 10; N ← N div 10. :: 15 (the digit sum)
@@ -211,6 +227,11 @@ The output of: X ← 15; if X > 10 then X ← X - 10; if X > 3 then X ← X x 2;
 The output of: X ← 15; if X > 10 then X ← X - 10 else if X > 3 then X ← X x 2; Print X. :: 5
 The value of S after S ← 0; for I from 1 to 20: if I mod 4 = 0 then S ← S + I. :: 60
 The value of C after C ← 0; N ← 64; while N > 1: N ← N div 4; C ← C + 1. :: 3
+This flowchart reads 4, 9 and 2. What does it print? {img:fc-max3.svg} :: 9
+In a few words, what does this flowchart work out? {img:fc-sum10.svg} :: The sum of 1 to 10 (55)
+What is the last number this flowchart prints before "Go"? {img:fc-countdown.svg} :: 1
+What number does this flowchart print? {img:fc-sumeven.svg} :: 30
+Which rule for decision symbols does this flowchart break? {img:fc-bug-branch.svg} :: A decision needs a Yes and a No exit
 
 ## 500
 The value of C after N ← 27; C ← 0; while N ≠ 1: if N mod 2 = 0 then N ← N div 2 else N ← 3N + 1; C ← C + 1. :: 111
@@ -263,3 +284,7 @@ The number of times the loop body runs in for I from 1 to N: for J from 1 to I, 
 The number of times "*" prints in: for I from 1 to 4: for J from 1 to 5 - I: Print "*". :: 10
 The value of S after S ← 0; for I from 1 to 6: if I mod 2 = 0 then S ← S + I else S ← S x 2. :: 22
 The value of S after S ← 1; for I from 1 to 5: S ← S x 2 - I. :: -25
+This flowchart reads N = 0. What does it print? {img:fc-factorial.svg} :: 1
+This flowchart reads B = 3 and E = 4. What does it print? {img:fc-power.svg} :: 81
+What does this flowchart print, and how many times? {img:fc-forever.svg} :: 1, forever (I never changes)
+What is the only number this flowchart prints? {img:fc-dowhile.svg} :: 10

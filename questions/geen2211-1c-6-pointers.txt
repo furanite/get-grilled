@@ -56,6 +56,7 @@ In C, the thing passed to scanf by the argument &x. :: The address of x
 In C, the number of asterisks in the declaration of a pointer to a pointer to an int. :: Two (int **pp)
 In C, the name for a variable declared as int **pp. :: Pointer to a pointer (double pointer)
 In C, the relationship between the operators & and *, since *&x is x. :: They are inverses (opposites)
+In this memory diagram, what is *p? {img:ptr-basic.svg} :: 25
 
 ## 200
 In C, the output of int x = 7, *p = &x; printf("%d", *p);. :: 7
@@ -108,6 +109,8 @@ In C, the type of &x when x is an int. :: int * (pointer to int)
 In C, the type of *p when p is a double *. :: double
 In C, the type of b in the declaration int *a, b;. :: int (only a is a pointer)
 In C, whether an array name can be given a new address, as in A = p;. :: No (it is a constant pointer)
+In this memory diagram, what is the value of p? {img:ptr-basic.svg} :: 1000
+In this memory diagram, what is &p? {img:ptr-basic.svg} :: 2000
 
 ## 300
 In C, the output of int x[5] = {10, 20, 30, 40, 50}; int *p = &x[1]; p++; p = p + 2; printf("%d", *p);. :: 50
@@ -161,6 +164,8 @@ In C, the meaning of p < q when p and q point into the same array. :: p points t
 In C, the output of int A[] = {1, 2, 3, 4}, *p = A, *q = A + 3, n = 0; while (p < q) { p++; q--; n++; } printf("%d", n);. :: 2
 In C, the statement that makes p point to the last element of an int array A with n elements. :: p = A + n - 1;
 In C, the output of int x = 10, *p = &x; printf("%d", *p / 3);. :: 3
+In this memory diagram, the code runs *p = 40. What is x now? {img:ptr-basic.svg} :: 40
+In this diagram, p points into the array a. What is *p? {img:ptr-array.svg} :: 30
 
 ## 400
 In C, the output of int A[] = {3, 6, 9}; printf("%d", *(A + *A - 1));. :: 9
@@ -213,6 +218,8 @@ In C, the output of int A[3][2] = {{1, 2}, {3, 4}, {5, 6}}, *p = &A[1][0]; print
 In C, the output of int x = 4, *p = &x; *p += *p; *p *= *p; printf("%d", x);. :: 64
 In C, the output of int A[] = {5, 10, 15}, *p = A; printf("%d", (*p + 1) * *(p + 1));. :: 60
 In C, the output of int A[] = {2, 4, 6}, *p = A + 2; printf("%d", *p / *(p - 2) + p[-1]);. :: 7
+In this diagram, p points into the array a. What is *(p + 1)? {img:ptr-array.svg} :: 40
+In this diagram, p points into the array a. What address is p + 1? {img:ptr-array.svg} :: 2012
 
 ## 500
 In C, the output of int A[] = {1, 2, 3, 4, 5}, *p = A; p += *(p + 2); printf("%d", *p);. :: 4
@@ -265,3 +272,4 @@ In C, the output of int A[] = {1, 2, 3, 4}, *p = A + 3; printf("%d", p[-3] + p[-
 In C, the number of free calls needed to release int **m when m and each of its 3 rows came from separate malloc calls. :: 4
 In C, the output of int A[] = {1, 2, 3}, *p = A; int x = *p++ * 10; x += *p; printf("%d", x);. :: 12
 In C, the output of char s[] = "abc", *p = s; while (*p) *p++ -= 32; printf("%s", s);. :: ABC
+In this diagram, p points into the array a. What is *(p - 2)? {img:ptr-array.svg} :: 10

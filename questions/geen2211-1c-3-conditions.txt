@@ -109,6 +109,8 @@ Using = instead of == in if (x = 5) makes the condition always this. :: True (be
 Using = instead of == in if (x = 0) makes the condition always this. :: False
 The discriminant of x² − 5x + 6 = 0. :: 1
 The two roots of x² − 5x + 6 = 0. :: 2 and 3
+This flowchart puts one decision inside another. In C, what is that called? {img:fc-max3.svg} :: A nested if
+In C, which operator gives the remainder tested in this flowchart's diamond? {img:fc-evenodd.svg} :: % (modulus)
 
 ## 300
 The output of the nested if for x = 150 when written without braces: if (x >= 0) if (x <= 100) printf("ABC"); else printf("XYZ");. :: XYZ
@@ -162,6 +164,8 @@ In C, || stops early, without checking the right side, when the left side is thi
 The name for && and || skipping the right side when the answer is already known. :: Short-circuit evaluation
 
 The output of if (x >= 10) printf("two digits"); for x = 10. :: two digits
+Which C structure matches this flowchart: if / else if / else, or switch on a range? {img:fc-sign.svg} :: if / else if / else
+For an int, which C library function gives the same result as this flowchart? {img:fc-abs.svg} :: abs()
 
 ## 400
 The output of int x = 5; if (x = 0) printf("zero"); else printf("not zero");. :: not zero

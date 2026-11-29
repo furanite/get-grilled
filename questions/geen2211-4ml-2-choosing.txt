@@ -56,6 +56,7 @@ In honest testing, a model is trained on one part of the data and tested on data
 The first step of the slides' four-step workflow, before any model. :: Define success first
 The question that splits supervised from unsupervised on the slides' decision map. :: Do I have labelled examples?
 The kind of model the slides say an intro course should focus on before deep learning. :: Classical models
+In this split of a data set, name the 20% part kept aside to check the model. {img:ml-split.svg} :: Test set
 
 ## 200
 The machine-learning family for predicting tomorrow's temperature from today's readings. :: Supervised regression
@@ -108,6 +109,9 @@ The scikit-learn class that scales each feature to mean 0 and standard deviation
 The scikit-learn class that scales each feature to the range 0 to 1. :: MinMaxScaler
 The six-step recap on the slides begins with this step: number, category, group or simplify? :: Classify
 The lesson the slides say is learned best by watching a wrong tool fail. :: A model's hidden assumption
+Which panel here shows a model that underfits? {img:ml-fits.svg} :: A (a straight line)
+Which panel here shows a model that overfits? {img:ml-fits.svg} :: C (it bends through every point)
+Sorting points into groups, as in this plot, is which kind of machine-learning problem? {img:ml-classes.svg} :: Classification
 
 ## 300
 The precision of a classifier with 40 true positives and 10 false positives. :: 0.8
@@ -160,6 +164,7 @@ The kind of model the slides suggest when relationships twist rather than run st
 Why comparing models in scikit-learn is easy, per the slides. :: Every model shares the same fit / predict / score interface
 The name for a setting, such as k in k-NN or tree depth, that you choose before training. :: Hyperparameter
 The separate slice of data used to tune hyperparameters before the final test. :: Validation set
+Which panel here would most likely predict new data best? {img:ml-fits.svg} :: B
 
 ## 400
 The F1 score for precision 0.8 and recall 2/3, to two decimals. :: 0.73

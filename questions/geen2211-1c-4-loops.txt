@@ -109,6 +109,8 @@ The loop condition written as while (1) is always this. :: True
 The output of for (i = 2; i <= 6; i += 2) printf("%d", i);. :: 246
 The number of times for (i = 1; i < 10; i++) runs its body. :: 9
 The output of i = 5; while (i > 2) { printf("%d", i); i--; }. :: 543
+Which C loop matches this flowchart, which runs the body before it tests? {img:fc-dowhile.svg} :: do-while
+Name the bug in this flowchart, which never reaches "Done". {img:fc-forever.svg} :: An infinite loop
 
 ## 300
 The output of i = 1; while (i <= 4) { printf("%d ", i * i); i++; }. :: 1 4 9 16
@@ -162,6 +164,7 @@ The nested loop that prints a 3 by 5 rectangle has this many rows. :: 3
 
 The output of s = 0; for (i = 1; i <= 5; i++) s += i * i; printf("%d", s);. :: 55 (sum of squares 1 to 5)
 The output of for (i = 1; i <= 16; i *= 2) printf("%d ", i);. :: 1 2 4 8 16
+Write the C for loop header that matches this flowchart. {img:fc-count5.svg} :: for (i = 1; i <= 5; i++)
 
 ## 400
 The output of x = 1; while (x < 100) x = x * 2 + 1; printf("%d", x);. :: 127
@@ -214,6 +217,7 @@ The value of s after for (i = 1, s = 0; i <= 5; s += i, i++);. :: 15
 The sum of the first N natural numbers as a formula, to check a loop. :: N(N + 1) / 2
 The value a sum loop gives for the first 100 natural numbers, using the formula N(N + 1) / 2. :: 5,050
 The sum of the squares of the first N natural numbers as a formula. :: N(N + 1)(2N + 1) / 6
+In this flowchart, what value of I ends the loop? {img:fc-sum10.svg} :: 11
 
 ## 500
 The output of i = 0; while (i < 10) { i += 3; if (i == 6) continue; printf("%d ", i); }. :: 3 9 12
@@ -266,3 +270,4 @@ The output of the "add positives until 0" program for inputs −1, −2, 0. :: S
 The output of that program for inputs 5, 5, −5, 5, 0. :: Sum = 15
 The number of times the condition is tested in for (i = 0; i < 5; i++). :: 6
 The number of times the update runs in for (i = 0; i < 5; i++). :: 5
+In this flowchart, what is N when "Go" is printed? {img:fc-countdown.svg} :: -2

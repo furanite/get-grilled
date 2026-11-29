@@ -56,6 +56,13 @@ Visual Basic, Java, C#, C++ and COBOL are examples of these. :: Programming lang
 Software that translates a programming language into machine language: a compiler or this. :: Interpreter
 The word in a flowchart box that shows a variable will hold numbers. :: Numeric
 A flowchart helps in this process of finding and fixing errors. :: Debugging
+Name this flowchart symbol, used for Start and Stop. {img:fc-sym-terminal.svg} :: Terminal (start/stop)
+Name this flowchart symbol, used for a calculation such as Sum = A + B. {img:fc-sym-process.svg} :: Process
+Name this flowchart symbol, used for Read and Print steps. {img:fc-sym-io.svg} :: Input/output
+Name this flowchart symbol, which asks a yes-or-no question. {img:fc-sym-decision.svg} :: Decision
+If the input is 7, what does this flowchart output? {img:fc-double.svg} :: 14
+This flowchart reads 49. What does it print? {img:fc-pass.svg} :: Fail
+In one phrase, what does this flowchart work out? {img:fc-sum2.svg} :: The sum of two numbers
 
 ## 200
 The phase of programming that may be the most difficult. :: Understanding the problem
@@ -108,6 +115,13 @@ Programmers may have to learn the user's job tasks to do this. :: Understand the
 User needs that change often make this phase harder. :: Understanding the problem
 A flowchart should leave no room for this when someone reads it. :: Ambiguity
 The guideline for writing inside flowchart symbols. :: Write briefly
+Name this small round flowchart symbol, used to join parts of a chart without long lines. {img:fc-sym-connector.svg} :: Connector
+Name this flowchart symbol, which shows the order the steps run in. {img:fc-sym-flowline.svg} :: Flow line (arrow)
+Name this flowchart symbol, an open bracket used to add a comment. {img:fc-sym-annotation.svg} :: Annotation
+This flowchart reads R = 10. What area does it print? {img:fc-circle.svg} :: 314
+This flowchart reads 4, 8 and 9. What does it print? {img:fc-avg3.svg} :: 7
+This flowchart reads 5 and 9. What does it print? {img:fc-max2.svg} :: 9
+This flowchart reads 15. What does it print? {img:fc-evenodd.svg} :: Odd
 
 ## 300
 The order of the six programming phases: understand, plan, code, translate, ___, deploy. :: Test
@@ -160,6 +174,11 @@ External storage is located here. :: Outside the computer system
 Floppy drives, hard drives, flash media and this are listed as external storage. :: Magnetic tape
 The planning tools named in the slides for the logic phase. :: Flowcharts and pseudocode
 Planning the logic means planning the ___ the program will take. :: Steps
+This flowchart reads 3 and 8. What does it print? {img:fc-swap.svg} :: 8, 3
+This flowchart reads C = 100. What does it print? {img:fc-temp.svg} :: 212
+This flowchart reads 0. What does it print? {img:fc-sign.svg} :: Zero
+How many numbers does this flowchart print before "Done"? {img:fc-count5.svg} :: 5
+This chart is split in two and joined by the circles marked A. If it reads 3, what does it print? {img:fc-connector.svg} :: 16
 
 ## 400
 The rule: only one flow line should enter this symbol, but two or three may leave it. :: Decision
@@ -212,6 +231,11 @@ A flowchart is especially helpful for understanding this kind of problem, says t
 A flowchart drawn early lets people outside programming see this. :: The logic of the solution
 In the "typical morning" example, a question like "Is it a weekday?" goes in this symbol. :: Decision
 The flowchart example that uses division and checks the remainder against zero. :: Divisible by 5 (or by the second number)
+This flowchart reads 7, 3 and 8. What does it print? {img:fc-max3.svg} :: 8
+What number does this flowchart print? {img:fc-sum10.svg} :: 55
+This flowchart reads N = 5. What does it print? {img:fc-factorial.svg} :: 120
+How many numbers does this flowchart print before "Go"? {img:fc-countdown.svg} :: 4 (10, 7, 4, 1)
+What is missing from the decision in this flowchart? {img:fc-bug-branch.svg} :: The "No" branch
 
 ## 500
 The three flowchart verbs from the exercise that all go in the Output symbol. :: Write, Display, Output
@@ -265,3 +289,7 @@ The pseudocode "if n mod 5 = 0 then print Yes" prints nothing for this input amo
 The best symbol to describe a calculation more clearly without changing the flow. :: Annotation
 In the slides, the flow line rule for terminals: only this many lines. :: One
 The pseudocode "set x to 10; while x > 0, subtract 3 from x" ends with x equal to this. :: −2
+This flowchart reads B = 2 and E = 5. What does it print? {img:fc-power.svg} :: 32
+This flowchart reads 4071. What does it print? {img:fc-digits.svg} :: 4 (it counts the digits)
+What goes wrong when this flowchart runs? {img:fc-forever.svg} :: It never stops (I is never increased)
+How many times does this flowchart print? {img:fc-dowhile.svg} :: Once (it prints 10)

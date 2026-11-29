@@ -56,6 +56,8 @@ In Java, the textbook program that reads 100 numbers and counts how many are abo
 In Java, the textbook case study that picks four random cards from a deck. :: DeckOfCards
 In Java, the number of cards in the DeckOfCards array. :: 52
 In Java, the parameter type in public static void printArray(___ array) for an array of ints. :: int[]
+For the Java array drawn here, what is scores.length? {img:arr-java.svg} :: 6
+For the Java array drawn here, what is scores[1] + scores[2]? {img:arr-java.svg} :: 12
 
 ## 200
 In Java, the value of a.length for int[] a = {5, 6, 7};. :: 3
@@ -109,6 +111,8 @@ In Java, the middle index binary search checks first in an array of 7 elements, 
 In Java, the output of String[] s = {"Sara", "Omar"}; System.out.print(s[1]);. :: Omar
 In Java, the output of System.out.print(new int[5].length);. :: 5
 In Java, the output of char[] c = {'J', 'a', 'v', 'a'}; System.out.print(c.length);. :: 4
+For the Java array drawn here, what is scores[scores.length - 1]? {img:arr-java.svg} :: 5
+At which index does the Java array drawn here hold its largest value? {img:arr-java.svg} :: 4
 
 ## 300
 In Java, the value of values[0] at the end of the slides' trace, after values[0] = values[1] + values[4]. :: 11
@@ -161,6 +165,7 @@ In Java, the parameter declaration for a method that takes any number of doubles
 In Java, the way a parameter declared as int... nums is treated inside its method. :: As an int array
 In Java, the rule for where a variable-length parameter may appear in a parameter list. :: It must be the last parameter
 In Java, the output of String[] w = {"b", "a", "c"}; Arrays.sort(w); System.out.print(w[0]);. :: a
+For the Java array drawn here, what happens when the code reads scores[6]? {img:arr-java.svg} :: ArrayIndexOutOfBoundsException
 
 ## 400
 In Java, the output of int[] a = {1, 2, 3, 4, 5}; for (int i = 0; i < a.length / 2; i++) { int t = a[i]; a[i] = a[a.length - 1 - i]; a[a.length - 1 - i] = t; } then Arrays.toString(a). :: [5, 4, 3, 2, 1]

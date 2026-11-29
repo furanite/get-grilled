@@ -107,6 +107,7 @@ The Java comparison 5 = 5 fails to compile because = is this operator. :: Assign
 In Java, the value of 7 % 2 == 1. :: true
 In Liang's divisibility example, the output for number 6 from the if (% 2 == 0 && % 3 == 0) branch. :: 6 is divisible by 2 and 3
 In Java, the value of !(3 > 2). :: false
+In Java, what is the name for one if statement inside another, as in this flowchart? {img:fc-max3.svg} :: A nested if
 
 ## 300
 In Java, the value of 3 + 4 * 4 > 5 * (4 + 3) - 1. :: false
@@ -160,6 +161,8 @@ Since Java 7, the reference type a switch expression may also be. :: String
 In Java, the output of String s = "b"; switch (s) { case "a": print "A"; break; case "b": print "B"; break; }. :: B
 In Java, what happens if the ternary condition is not a boolean, as in int y = x ? 1 : 0; with int x. :: Compile error: int cannot be converted to boolean
 In Java, the value of 10 > 5 == 3 < 4. :: true
+Which Java structure matches this flowchart: if / else if / else, or a single if? {img:fc-sign.svg} :: if / else if / else
+Which Java Math method gives the same result as this flowchart? {img:fc-abs.svg} :: Math.abs
 
 ## 400
 In Java, the output of int i = 1, j = 2, k = 3; if (i > j) if (i > k) print "A"; else print "B"; with no braces. :: Nothing
@@ -212,6 +215,7 @@ In Java, the precedence of the ternary ?: compared with ||. :: Lower than ||, hi
 In Java, the result of 5 > 3 > 1. :: Compile error: boolean cannot be compared with 1
 In Java, the output of System.out.println(1 > 0 ? 1 : 2.0);. :: 1.0
 In Java, the value of 'Z' < 'a'. :: true
+Write one Java statement with the conditional operator that prints what this flowchart prints. {img:fc-pass.svg} :: System.out.println(mark >= 50 ? "Pass" : "Fail");
 
 ## 500
 In Java, the output of int x = 5, y = 10; boolean z = x > 3 && y++ > 10 || ++x > 5; then printing z, x and y. :: true 6 11

@@ -56,6 +56,8 @@ In C, a string written directly in code inside double quotes, such as "hi". :: S
 In C, the two indices needed to reach one element of a 2D array. :: Row and column
 In C, the way to write the element in the first row and first column of a 2D array M. :: M[0][0]
 In C, the stdio.h function that safely reads a whole line of text, spaces included, into a char array. :: fgets
+Using this array, what is a[3]? {img:arr-c.svg} :: 4
+At which index does this array hold 12? {img:arr-c.svg} :: 4
 
 ## 200
 In C, the value of A[2] after int A[] = {5, 10, 15, 20};. :: 15
@@ -109,6 +111,9 @@ In C, which argument of strcpy(a, b) receives the copy. :: The first one (a, the
 In C, the starting value of i in a loop that prints int A[5] from the last element back to the first. :: 4
 In C, the output of int A[4] = {7, 3, 9, 2}, m = A[0]; for (i = 1; i < 4; i++) if (A[i] > m) m = A[i]; printf("%d", m);. :: 9
 In C, the value of strlen(""). :: 0
+Using this array, what is a[0] + a[5]? {img:arr-c.svg} :: 12
+For the char array s drawn here, what does strlen(s) return? {img:str-c.svg} :: 5
+Name the character in the last box of this C string. {img:str-c.svg} :: The null character '\0'
 
 ## 300
 In C, the output of int A[] = {3, 1, 4, 1, 5}; printf("%d", A[A[0]]);. :: 1
@@ -162,6 +167,10 @@ In C, the string.h function that finds a substring inside a string. :: strstr
 In C, the output of char s[] = "abc", t[] = "abc"; printf("%d", strcmp(s, t) == 0);. :: 1
 In C, the number of bytes in char names[5][10]. :: 50
 In C, the longest string, not counting the '\0', that each row of char names[5][10] can hold. :: 9 characters
+If an int is 4 bytes, what is sizeof(a) for the array drawn here? {img:arr-c.svg} :: 24 bytes
+For the char array s drawn here, what does sizeof(s) give? {img:str-c.svg} :: 6
+Using this 2D array, what is m[1][2]? {img:grid-c.svg} :: 6
+Using this 2D array, what is m[2][0]? {img:grid-c.svg} :: 7
 
 ## 400
 In C, the output of int A[5] = {1, 2, 3, 4, 5}; for (i = 0; i < 5; i++) A[i] = A[4 - i]; for (i = 0; i < 5; i++) printf("%d", A[i]);. :: 54345

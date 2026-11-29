@@ -56,6 +56,7 @@ In Java, the method signature of public static int max(int num1, int num2). :: m
 In Java, the number of values a method can directly return with one return statement. :: One
 In Java, the term for organizing a program into separate methods to improve its quality. :: Modularizing code
 In Java, the kind of error a method call like max(1, 2) has when both max(int, double) and max(double, int) exist. :: Compile error
+In this Java method header, what is the part marked C? {img:java-header.svg} :: The method name
 
 ## 200
 In Java, what myPrintln("Welcome to Java", 5) prints, if myPrintln(String message, int n) prints message n times. :: "Welcome to Java" five times, one per line
@@ -109,6 +110,8 @@ In Java, the value of sum(1, 3) + sum(4, 6) with the slides' method that adds th
 In Java, the smallest value roll() can return, where static int roll() { return (int)(Math.random() * 6) + 1; }. :: 1
 In Java, the signature of the slides' Pay method. :: Pay(int x, int y)
 In Java, whether a value-returning method can be called as a statement on its own, ignoring the value. :: Yes
+In this Java method header, what is the part marked A? {img:java-header.svg} :: Modifiers
+In this Java method header, what is the part marked B? {img:java-header.svg} :: The return value type
 
 ## 300
 In Java, the slides' Pay method's result for a rate of 10 and 50 hours. :: 550.0
@@ -162,6 +165,7 @@ In Java, the number of different signatures among void f(int a), void f(int b) a
 In Java, the output of System.out.print(sub(sub(10, 3), 2)) where sub(int a, int b) returns a - b. :: 5
 In Java, the character getRandomCharacter('a', 'a') always returns. :: 'a'
 In Java, the output of System.out.print(isPrime(1)) for a correctly written prime-testing method. :: false
+In this Java method header, what is the part marked D? {img:java-header.svg} :: The formal parameters (parameter list)
 
 ## 400
 In Java, the decimal value of hexadecimal 1000. :: 4096

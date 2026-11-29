@@ -57,6 +57,8 @@ In MATLAB, the number of columns in the matrix made by zeros(2, 3). :: 3
 In MATLAB, the size of the matrix made by eye(4). :: 4-by-4
 In MATLAB, the value of the elements on the main diagonal of eye(3). :: 1
 In MATLAB, the value of every element off the main diagonal of an identity matrix. :: 0
+In MATLAB, using the vector v drawn here, what is v(3)? {img:arr-matlab.svg} :: 6
+In MATLAB, using the vector v drawn here, what is v(end)? {img:arr-matlab.svg} :: 12
 
 ## 200
 In MATLAB, the vector v3 made by linspace(0, 10, 5). :: [0 2.5 5 7.5 10]
@@ -109,6 +111,8 @@ In MATLAB, the value of A(end, end) when A = [1 2; 3 4]. :: 4
 In MATLAB, the value of zeros(1, 3) + 5. :: [5 5 5]
 In MATLAB, the value of x(2) when x = 5:-1:1. :: 4
 In MATLAB, the value of fliplr([1 2 3]). :: [3 2 1]
+In MATLAB, using the vector v drawn here, what is v(2:4)? {img:arr-matlab.svg} :: [4 6 8]
+In MATLAB, using the matrix A drawn here, what is A(2,3)? {img:grid-matlab.svg} :: 6
 
 ## 300
 In MATLAB, the value of [1 2; 3 4] * [1 2; 3 4]. :: [7 10; 15 22]
@@ -161,6 +165,9 @@ In MATLAB, the matrix A after A = [1 2; 3 4]; A = [A; 5 6]; :: [1 2; 3 4; 5 6]
 In MATLAB, the matrix A after A = [1 2; 3 4]; A(1,:) = []; :: [3 4]
 In MATLAB, the value of max(max([4 9; 7 2])). :: 9
 In MATLAB, the value of mean([1 2 3 10]). :: 4
+In MATLAB, using the vector v drawn here, what does v(0) give? {img:arr-matlab.svg} :: An error (indices start at 1)
+In MATLAB, using the matrix A drawn here, what is A(:,2)? {img:grid-matlab.svg} :: [2; 5; 8]
+In MATLAB, using the matrix A drawn here, what is A(end,1)? {img:grid-matlab.svg} :: 7
 
 ## 400
 In MATLAB, the result of x = 0:5; y = x^2; :: An error (use x.^2 for element-wise squares)

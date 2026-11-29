@@ -108,6 +108,8 @@ In Java, the value of p after int p = 1; for (int i = 1; i <= 4; i++) p *= 2;. :
 In Java, what must change inside a while loop's body so the loop can end. :: The loop variable, so the condition becomes false
 In Java, the tuition after one year in FutureTuition, starting at $10,000 with a 7% increase. :: $10,700
 In Java, the output of int i = 0; while (i < 4) { i++; System.out.print(i); }. :: 1234
+Which Java loop matches this flowchart, which runs the body before it tests? {img:fc-dowhile.svg} :: do-while
+Name the bug in this flowchart, which never prints "Done". {img:fc-forever.svg} :: An infinite loop
 
 ## 300
 In Java, the number of times for (int i = 1; i <= 1000; i *= 10) runs its body. :: 4
@@ -161,6 +163,7 @@ In Java, the output of String s = ""; for (int i = 0; i < 3; i++) s = i + s; Sys
 In Java, the exact value the TestSum series 0.01 + 0.02 + ... + 1.0 should add up to. :: 50.5
 In Java, what n % 10 gives inside a loop that takes a number apart digit by digit. :: The last digit of n
 In Java, the output of int i = 0; do { i++; } while (i < 0); System.out.print(i);. :: 1
+Write the Java for loop header that matches this flowchart. {img:fc-count5.svg} :: for (int i = 1; i <= 5; i++)
 
 ## 400
 In Java, the output of int i = 0; do { i += 2; } while (i < 7); System.out.print(i);. :: 8
@@ -214,6 +217,7 @@ In Java, the smallest whole number of years n for which 10000 * Math.pow(1.07, n
 In Java, the output of int t = 0; for (int i = 1; i <= 4; i++) t = t * 10 + i; System.out.print(t);. :: 1234
 In Java, the output of int x = 2; while (x < 1000) x = x * x; System.out.print(x);. :: 65536
 In Java, the sum of all 81 products in a 9 by 9 multiplication table made with nested loops. :: 2025
+What value of I ends the loop in this flowchart? {img:fc-sum10.svg} :: 11
 
 ## 500
 In Java, how many times for (int i = 0; i < 10; i--) runs its body. :: 2,147,483,649 (it stops only when i overflows)
@@ -267,3 +271,4 @@ In Java, the number of iterations of for (int i = 1; i <= 100; i += i + 1). :: 6
 In Java, the output of int n = 0; for (int i = 0; i < 10; i++) n += i % 3; System.out.print(n);. :: 9
 In Java, the output of String s = ""; for (int i = 1; i <= 3; i++) s += i + i; System.out.print(s);. :: 246
 In Java, the output of String s = ""; for (int i = 1; i <= 3; i++) s = s + i + i; System.out.print(s);. :: 112233
+This flowchart reads N = 1000. How many times does its loop body run? {img:fc-digits.svg} :: 4

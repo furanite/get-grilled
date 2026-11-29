@@ -108,6 +108,7 @@ What MATLAB prints for x = -3; if x > 0, disp('pos'), elseif x == 0, disp('zero'
 The MATLAB function that tests whether a value is of type logical. :: islogical
 The result of 3 < 2 in MATLAB. :: 0
 The result of logical(0) in MATLAB. :: 0
+Which MATLAB function gives the remainder tested in this flowchart's diamond? {img:fc-evenodd.svg} :: mod
 
 ## 300
 The result of 5 > 3 > 1 in MATLAB. :: 0 ((5 > 3) is 1, and 1 > 1 is false)
@@ -160,6 +161,7 @@ The result of abs(0.1 + 0.2 - 0.3) < 1e-10 in MATLAB. :: 1
 The result of islogical(1) in MATLAB. :: 0 (1 is a double)
 The result of ischar("hi") in MATLAB. :: 0 (it is a string, not a char array)
 In MATLAB, y = 2024; the result of mod(y,4) == 0 && (mod(y,100) ~= 0 || mod(y,400) == 0). :: 1 (a leap year)
+Which MATLAB keyword handles this flowchart's second diamond? {img:fc-sign.svg} :: elseif
 
 ## 400
 In MATLAB, y = 1900; the result of mod(y,4) == 0 && (mod(y,100) ~= 0 || mod(y,400) == 0). :: 0

@@ -55,6 +55,8 @@ The output device that displays text and graphics. :: Monitor
 In Java, the symbols that enclose a string such as "Welcome to Java!". :: Double quotation marks
 Java is a general purpose language that the CS1 slides also call the ___ programming language. :: Internet
 The programming approach Java was designed for from the start, abbreviated OOP. :: Object-oriented programming
+Name the part marked B in this diagram of a computer. {img:computer-parts.svg} :: CPU (central processing unit)
+Name the part marked D in this diagram of a computer, where results go out. {img:computer-parts.svg} :: Output devices
 
 ## 200
 In the CS1 slides, the inventor of Java at Sun Microsystems. :: James Gosling
@@ -107,6 +109,8 @@ The JVM includes this tool, which runs bytecode, according to the CS1 slides. ::
 The CPU speed of the Intel Pentium 4 processor named in the CS1 slides. :: 3 gigahertz
 The category of device, such as a monitor or printer, that shows results from the computer. :: Output device
 Numbers, characters and strings are all encoded inside a computer as a series of these. :: Bits (zeros and ones)
+Name the part marked C in this computer diagram, which the CPU reads and writes while a program runs. {img:computer-parts.svg} :: Memory (RAM)
+Name the part marked E in this computer diagram, such as a disk drive. {img:computer-parts.svg} :: Storage devices
 
 ## 300
 The type of error in the CS1 slides' program that has public static main(String[] args) with no return type. :: Syntax error

@@ -56,6 +56,9 @@ The ideal intercept of a stress-strain fit, since no strain means no stress. :: 
 The scikit-learn method that returns R² for a fitted LinearRegression. :: .score()
 In the electrical example, the name of the slope of resistance against temperature. :: Temperature coefficient
 The number of lines of Python code the regression lesson says a fit takes. :: Three
+Using the fitted line in this plot, predict y when x = 4. {img:ml-fit-line.svg} :: 9
+What is the slope of the fitted line in this plot? {img:ml-fit-line.svg} :: 2
+What is the y-intercept of the fitted line in this plot? {img:ml-fit-line.svg} :: 1
 
 ## 200
 The residual when the measured stress is 420 MPa and the line predicts 400 MPa. :: +20 MPa
@@ -108,6 +111,7 @@ The mean of the lesson's four strains 1, 2, 3 and 4. :: 2.5
 The mean of the lesson's four stresses 200, 420, 610 and 830 MPa. :: 515 MPa
 What MATLAB prints for fprintf('slope = %.1f\n', 206). :: slope = 206.0
 The three things disp(mdl) shows for a fitlm model, as listed in the lesson. :: Slope, intercept and R-squared
+Using the fitted line in this plot, predict y when x = 10. {img:ml-fit-line.svg} :: 21
 
 ## 300
 The least-squares slope through the origin, Σxy / Σx², for strains 1–4 and stresses 200, 420, 610, 830. :: About 206.33 (6190 / 30)

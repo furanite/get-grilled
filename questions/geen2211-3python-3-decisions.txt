@@ -108,6 +108,7 @@ In Python, the pattern that catches any value in a match statement, like a defau
 In Python, the error raised when you compare int(input()) and the user typed "abc". :: ValueError
 In Python, the usual tool to simplify a deeply nested if inside an if. :: Combine the tests with and (or use elif)
 In Python, the value an if statement returns, unlike a conditional expression. :: Nothing (an if statement is not an expression)
+Which Python keyword handles this flowchart's second diamond? {img:fc-sign.svg} :: elif
 
 ## 300
 In Python, the output of: x = 7; if x > 5: print("A") elif x > 3: print("B") else: print("C"). :: A
