@@ -104,9 +104,8 @@ describe('built-in question files', () => {
       // A category where every question is a picture (drawn by hand, e.g. flags) needs at least 30 per level.
       const allPics = r.levels.every((l: { img?: string }[]) => l.every((q) => q.img))
       // A course chapter (GEEN2211, CS1) needs 50 per level, the owner's choice on 2026-11-29.
-      // PMU uses only facts from the university's own site, so it has 30 per level.
       const chapter = !!r.meta.course
-      const min = chapter ? 50 : allPics || f === 'pmu.txt' ? 30 : 100
+      const min = chapter ? 50 : allPics ? 30 : 100
       r.levels.forEach((l: unknown[]) => expect(l.length).toBeGreaterThanOrEqual(min))
       for (const l of r.levels) for (const q of l as { img?: string }[]) if (q.img) expect(existsSync(join(dir, 'img', q.img.replace('packs/img/', ''))), q.img).toBe(true)
       const arPath = join(dir, 'ar', f)

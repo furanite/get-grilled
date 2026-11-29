@@ -14,7 +14,7 @@
 //   courseName: Engineering Computing   (optional, shown beside the code)
 //   sub: C             (optional: the part of the course, such as a language or machine learning)
 // They are shown nested in setup (course, then part, then chapter), need fewer questions per level,
-// and the build also makes one pack per part ("C, all chapters") and one for the whole course,
+// and the build also makes one pack per part ("GEEN2211 C: all") and one for the whole course,
 // mixing every chapter's questions. File names sort the chapters into teaching order.
 // Arabic: questions/ar/<same file name> has the same ## headings and one
 // "ClueAr :: AnswerAr" line per question, in the same order as the English file.
@@ -205,7 +205,7 @@ export function mergeArabic(levels, text, file = 'ar') {
 export const courseSlug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 
 /**
- * The mixed packs for course chapters: one per part of a course ("C, all chapters") and one for the
+ * The mixed packs for course chapters: one per part of a course ("GEEN2211 C: all", kept short so it fits a board heading on a small projector) and one for the
  * whole course, in the order the chapters were read. The same clue may not appear in two chapters of one course.
  */
 export function coursePacks(chapters, errors = []) {
@@ -232,7 +232,7 @@ export function coursePacks(chapters, errors = []) {
     }
     const subs = [...new Set(list.map((c) => c.meta.sub).filter(Boolean))]
     if (subs.length && list.some((c) => !c.meta.sub)) errors.push(`${course}: either every chapter has a "sub:" line or none does`)
-    for (const sub of subs) out.push(mix(`${courseSlug(course)}-${courseSlug(sub)}`, `${course} ${sub}: all chapters`, sub, list.filter((c) => c.meta.sub === sub)))
+    for (const sub of subs) out.push(mix(`${courseSlug(course)}-${courseSlug(sub)}`, `${course} ${sub}: all`, sub, list.filter((c) => c.meta.sub === sub)))
     out.push(mix(courseSlug(course), `${course}: all chapters`, null, list))
   }
   return out
