@@ -245,7 +245,7 @@ export default function Setup({ t, lang, index, indexError, custom, pools, onBac
     const counts = poolCounts(c.counts, pools[c.id])
     const playable = counts.length === 5 && counts.every((n) => n > 0)
     return (
-      <button key={c.id} className="cat-pick" aria-pressed={order >= 0} disabled={!playable || (order < 0 && picked.length >= limit)} onClick={() => toggle(c.id)} style={{ ['--d' as string]: `${i * 40}ms` }} data-cat={c.id}>
+      <button key={c.id} className="cat-pick" aria-pressed={order >= 0} disabled={!playable || (order < 0 && picked.length >= limit)} onClick={() => toggle(c.id)} style={{ ['--d' as string]: `${Math.min(i, 15) * 40}ms` }} data-cat={c.id}>
         <CatIcon id={c.builtIn ? c.id : 'custom'} />
         <b>{lang === 'ar' && c.nameAr ? c.nameAr : c.name}</b>
         {c.nameAr && <small lang={lang === 'ar' ? 'en' : 'ar'}>{lang === 'ar' ? c.name : c.nameAr}</small>}
