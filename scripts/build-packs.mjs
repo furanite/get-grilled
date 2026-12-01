@@ -17,7 +17,8 @@
 // and the build also makes one pack per part ("GEEN2211 C: all") and one for the whole course,
 // mixing every chapter's questions. File names sort the chapters into teaching order.
 // Arabic: questions/ar/<same file name> has the same ## headings and one
-// "ClueAr :: AnswerAr" line per question, in the same order as the English file.
+// "ClueAr :: AnswerAr" line per question, in the same order as the English file. A line that is just
+// "=" keeps that question in English in the Arabic game.
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync, cpSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { createHash } from 'node:crypto'
@@ -184,6 +185,9 @@ export function mergeArabic(levels, text, file = 'ar') {
       return
     }
     if (cur < 0) { errors.push(`${at} line before any "## level" heading`); return }
+    // A line that is just "=" keeps that question in English in the Arabic game (owner, 2026-12-01: no new
+    // translations, so new picture questions in the older Arabic packs stay English).
+    if (line === '=') { ar[cur].push({ same: true, at }); return }
     const parts = line.split(/(?<=^|\s)::(?=\s|$)/)
     if (parts.length !== 2 || !parts[0].trim() || !parts[1].trim()) { errors.push(`${at} needs "clue :: answer"`); return }
     ar[cur].push({ qAr: parts[0].trim(), aAr: parts[1].trim(), at })
@@ -195,6 +199,7 @@ export function mergeArabic(levels, text, file = 'ar') {
     }
     return lvl.map((qa, qi) => {
       const t = ar[li][qi]
+      if (t.same) return qa
       if (digits(qa.a) !== digits(t.aAr)) errors.push(`${t.at} numbers in the answer differ from the English (${qa.a}), lines may be out of step`)
       return { ...qa, qAr: t.qAr, aAr: t.aAr }
     })
