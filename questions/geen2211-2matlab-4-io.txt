@@ -1,0 +1,267 @@
+id: geen2211-matlab-io
+name: MATLAB: Input & Output
+group: engineering
+course: GEEN2211
+courseName: Engineering Computing
+sub: MATLAB
+
+## 100
+The MATLAB function that shows a prompt and waits for the user to type a value. :: input
+The second argument you give MATLAB's input so that it returns the typed text instead of evaluating it. :: 's'
+The simple MATLAB function that shows a value or text without printing the variable's name. :: disp
+The MATLAB function that prints formatted text using placeholders like %d and %f. :: fprintf
+The MATLAB fprintf format specifier for a whole number (integer). :: %d
+The MATLAB fprintf format specifier for a fixed-point decimal number. :: %f
+The MATLAB fprintf format specifier for text. :: %s
+The MATLAB fprintf format specifier for scientific (exponential) notation. :: %e
+The MATLAB fprintf format specifier that chooses the more compact of %f and %e. :: %g
+The escape sequence that starts a new line in a MATLAB fprintf format. :: \n
+The escape sequence for a horizontal tab in a MATLAB fprintf format. :: \t
+The MATLAB function that turns the number 42 into the text '42'. :: num2str
+The MATLAB function that works like fprintf but returns the formatted text instead of printing it. :: sprintf
+The punctuation at the end of a MATLAB statement that hides its result. :: Semicolon (;)
+In MATLAB, text written in single quotes, such as 'hello', has this type. :: Character array (char)
+In MATLAB, text written in double quotes, such as "hello", has this type. :: string
+The MATLAB window where input prompts appear and where fprintf prints by default. :: Command Window
+In the MATLAB slide line fprintf('Hello, %s! You are %d years old.\n', name, age), the specifier that name fills. :: %s
+In the MATLAB slide line fprintf('Hello, %s! You are %d years old.\n', name, age), the specifier that age fills. :: %d
+The MATLAB function that converts the text '3.5' into the number 3.5, giving NaN if it cannot. :: str2double
+The character that begins every format specifier in a MATLAB fprintf format. :: % (percent sign)
+What MATLAB prints for disp('Hello'). :: Hello
+What MATLAB prints for disp(7). :: 7
+The output of fprintf('%d\n', 12) in MATLAB. :: 12
+The word for the message, such as 'Enter your age: ', that MATLAB's input shows the user. :: Prompt
+The MATLAB function that converts text to capital letters. :: upper
+The MATLAB function that converts text to small letters. :: lower
+The MATLAB function that gives the number of characters in the char array 'hello'. :: length (or numel)
+Besides square brackets, the MATLAB function that joins char arrays end to end. :: strcat
+The result of ['Hi' ' there'] in MATLAB. :: 'Hi there'
+The MATLAB command that clears all text from the Command Window. :: clc
+The MATLAB function that reports a variable's type, such as 'char' or 'double'. :: class
+The symbol that starts a comment in MATLAB. :: %
+The output of fprintf('%s\n', 'MATLAB') in MATLAB. :: MATLAB
+The MATLAB function that stops a program and shows a message in red. :: error
+The MATLAB function that prints a caution message but lets the program keep running. :: warning
+The MATLAB command that switches the display to about 15 digits after the decimal point. :: format long
+The MATLAB command that returns the display to the default 4 digits after the decimal point. :: format short
+The MATLAB variable that holds the result of an expression typed without assigning it. :: ans
+The MATLAB function that opens a file and returns a file identifier. :: fopen
+The MATLAB function that closes a file opened with fopen. :: fclose
+The MATLAB command that writes workspace variables to a .mat file. :: save
+The MATLAB command that reads variables back from a .mat file. :: load
+In MATLAB, the type of value age = input('Enter your age: ') holds when the user types 20. :: double (a number)
+In MATLAB, the type of value name = input('Enter your name: ', 's') holds. :: char (character array)
+The MATLAB function that turns the character code 65 into 'A'. :: char
+The MATLAB function that turns the character 'A' into its code 65. :: double
+What MATLAB prints for disp('2 + 3'). :: 2 + 3
+What MATLAB prints for disp(2 + 3). :: 5
+The name for a placeholder like %d inside a MATLAB fprintf format string. :: Format specifier
+
+## 200
+The output of fprintf('%.2f\n', 3.14159) in MATLAB. :: 3.14
+The output of fprintf('%.3f\n', 2/3) in MATLAB. :: 0.667
+The output of fprintf('%f\n', 5) in MATLAB. :: 5.000000
+The output of fprintf('%e\n', 1500) in MATLAB. :: 1.500000e+03
+The output of fprintf('%g\n', 2.5) in MATLAB. :: 2.5
+The output of fprintf('%d apples\n', 3) in MATLAB. :: 3 apples
+The text returned by sprintf('%d + %d = %d', 2, 3, 5) in MATLAB. :: '2 + 3 = 5'
+The text returned by num2str(42) in MATLAB. :: '42'
+The text returned by num2str(pi) in MATLAB. :: '3.1416'
+What MATLAB prints for disp(['Score: ' num2str(90)]). :: Score: 90
+The result of class('hello') in MATLAB. :: 'char'
+The result of class("hello") in MATLAB. :: 'string'
+The result of length('MATLAB') in MATLAB. :: 6
+The result of strlength("MATLAB") in MATLAB. :: 6
+The result of "Good" + " day" in MATLAB. :: "Good day"
+The result of double('a') in MATLAB. :: 97
+The result of char(66) in MATLAB. :: 'B'
+The result of upper('matlab') in MATLAB. :: 'MATLAB'
+What MATLAB prints for disp('It''s') (the apostrophe is typed twice). :: It's
+How you write a literal percent sign in a MATLAB fprintf format. :: %%
+How you write a literal backslash in a MATLAB fprintf format. :: \\
+In the MATLAB specifier %8.3f, what the 8 sets. :: Field width (at least 8 characters)
+In the MATLAB specifier %8.3f, what the 3 sets. :: Precision (3 digits after the decimal point)
+The result of str2double('12.5') + 1 in MATLAB. :: 13.5
+The result of str2double('abc') in MATLAB. :: NaN
+In MATLAB, the value of x after x = input('Enter: ') when the user types 3*4. :: 12
+In MATLAB, the value of x after x = input('Enter: ', 's') when the user types 3*4. :: '3*4' (text)
+The output of fprintf('Hello'); fprintf('World\n') in MATLAB. :: HelloWorld
+Of MATLAB's disp and fprintf, the one that adds a new line automatically. :: disp
+What MATLAB shows after typing x = 5 with no semicolon. :: x = 5
+The output of fprintf('%c%c\n', 72, 105) in MATLAB. :: Hi
+The text returned by sprintf('%5d', 42) in MATLAB. :: '   42' (3 spaces, then 42)
+The text returned by sprintf('%-5d|', 42) in MATLAB. :: '42   |' (42, 3 spaces, bar)
+The text returned by sprintf('%05d', 42) in MATLAB. :: '00042'
+The text returned by sprintf('%+d', 8) in MATLAB. :: '+8'
+The output of fprintf('%d\n', 'A') in MATLAB. :: 65
+The result of strtrim('  hi  ') in MATLAB. :: 'hi'
+The result of strrep('cat', 'c', 'b') in MATLAB. :: 'bat'
+The result of fliplr('abc') in MATLAB. :: 'cba'
+The value MATLAB's fopen returns when it cannot open the file. :: -1
+What the permission 'w' means in MATLAB's fopen(name, 'w'). :: Write (create or overwrite the file)
+What the permission 'a' means in MATLAB's fopen(name, 'a'). :: Append (add to the end of the file)
+In MATLAB, the screen output that fprintf(1, 'Hi\n') writes to. :: Standard output (the Command Window)
+The text returned by int2str(3.7) in MATLAB. :: '4'
+The text returned by mat2str([1 2 3]) in MATLAB. :: '[1 2 3]'
+The result of string(25) in MATLAB. :: "25"
+The MATLAB function that cuts the text 'a,b,c' into pieces at each comma. :: strsplit
+The result of strjoin({'a', 'b'}, '-') in MATLAB. :: 'a-b'
+How MATLAB displays x = 1/3 in the default format short. :: 0.3333
+The MATLAB function that converts the text '42' into a number, besides str2double. :: str2num
+
+## 300
+The text returned by sprintf('%6.2f|', pi) in MATLAB. :: '  3.14|' (2 spaces, 3.14, bar)
+The text returned by sprintf('%.3e', 12346) in MATLAB. :: '1.235e+04'
+The text returned by sprintf('%g', 100000) in MATLAB. :: '100000'
+The text returned by sprintf('%g', 1000000) in MATLAB. :: '1e+06'
+The text returned by sprintf('%g', 0.0001) in MATLAB. :: '0.0001'
+The text returned by sprintf('%g', 0.00001) in MATLAB. :: '1e-05'
+The output of fprintf('%d, ', 1:3) in MATLAB. :: 1, 2, 3,
+The number of lines printed by fprintf('%d\n', [4 5 6]) in MATLAB. :: 3 (the format is reused for each value)
+The text returned by sprintf('%d', [1 2 3]) in MATLAB. :: '123'
+The output of fprintf('%d-%d\n', 1:4) in MATLAB. :: 1-2 on one line, then 3-4
+The text returned by sprintf('%s', 'ab', 'cd') in MATLAB. :: 'abcd'
+The text returned by sprintf('%.2s', 'hello') in MATLAB. :: 'he'
+The text returned by sprintf('%5s|', 'ab') in MATLAB. :: '   ab|' (3 spaces, ab, bar)
+The text returned by sprintf('%-5s|', 'ab') in MATLAB. :: 'ab   |' (ab, 3 spaces, bar)
+The text returned by sprintf('%x', 255) in MATLAB. :: 'ff'
+The text returned by sprintf('%o', 8) in MATLAB. :: '10'
+The text returned by sprintf('%X', 255) in MATLAB. :: 'FF'
+The text returned by sprintf('%3d', 12345) in MATLAB. :: '12345' (the width is only a minimum)
+The text returned by num2str(pi, 8) in MATLAB. :: '3.1415927'
+The text returned by num2str(1/3) in MATLAB. :: '0.33333'
+The text returned by num2str(3.14159, 3) in MATLAB. :: '3.14'
+What MATLAB prints for disp(pi) in format short. :: 3.1416
+How MATLAB displays pi after the command format long. :: 3.141592653589793
+What MATLAB prints for disp(2.5) in format short. :: 2.5000
+The result of '5' + 1 in MATLAB. :: 54
+The result of '7' - '0' in MATLAB. :: 7
+The result of 'abc' + 1 in MATLAB. :: [98 99 100]
+The result of char('abc' + 1) in MATLAB. :: 'bcd'
+The result of double('42') in MATLAB. :: [52 50] (the character codes)
+The result of double("42") in MATLAB. :: 42 (the number)
+The result of length("hello") in MATLAB, where "hello" is a string scalar. :: 1
+The result of size('hello') in MATLAB. :: [1 5] (1 row, 5 columns)
+The result of strlength("") in MATLAB. :: 0
+The result of numel(["ab" "cd"]) in MATLAB. :: 2
+The result of numel(['ab' 'cd']) in MATLAB. :: 4
+The result of strcat('Hi ', 'there') in MATLAB, with char inputs. :: 'Hithere' (trailing space removed)
+The result of strcat("Hi ", "there") in MATLAB, with string inputs. :: "Hi there" (space kept)
+What MATLAB prints for disp('a\nb'). :: a\nb (disp does not process escapes)
+In MATLAB, x = input('Enter: ', 's') and the user types 42; the result of x + 1. :: [53 51]
+In MATLAB, x = input('Enter: ') and the user types [1 2 3]; the result of numel(x). :: 3
+In MATLAB, what x = input('Enter: ') stores when the user just presses Enter. :: [] (an empty array)
+The output of fprintf('%d %s\n', 3, 'cats') in MATLAB. :: 3 cats
+The output of fprintf('%.1f%%\n', 45.67) in MATLAB. :: 45.7%
+The text returned by sprintf('%d', 2.5) in MATLAB, where %d gets a non-integer. :: '2.500000e+00'
+The text returned by sprintf('%i', 9) in MATLAB. :: '9' (%i is the same as %d)
+The output of fprintf('Total: %8.2f\n', 1234.5) in MATLAB. :: Total:  1234.50 (two spaces)
+The text returned by sprintf('%e', 0.5) in MATLAB. :: '5.000000e-01'
+The result of [num2str(3) num2str(4)] in MATLAB. :: '34'
+The result of str2double('3e2') in MATLAB. :: 300
+The result of string(3) + 4 in MATLAB. :: "34"
+
+## 400
+The output of fprintf('%d %d\n', [1 2; 3 4]) in MATLAB. :: 1 3, then 2 4 (column order)
+The text returned by sprintf('%d,', [1 2; 3 4]) in MATLAB. :: '1,3,2,4,'
+The output of fprintf('%s=%d\n', 'x', 5) in MATLAB. :: x=5
+The text returned by sprintf('%d%%', 50) in MATLAB. :: '50%'
+The text returned by sprintf('%7.3f', -2.5) in MATLAB. :: ' -2.500' (one leading space)
+The text returned by sprintf('%08.3f', 3.14159) in MATLAB. :: '0003.142'
+The text returned by sprintf('%-8.2f|', 3.14159) in MATLAB. :: '3.14    |' (3.14, 4 spaces, bar)
+The text returned by sprintf('%.2g', 12345) in MATLAB. :: '1.2e+04'
+The text returned by sprintf('%.3g', 3.14159) in MATLAB. :: '3.14'
+The text returned by sprintf('%g', 123456789) in MATLAB. :: '1.23457e+08'
+The text returned by sprintf('%g', 1/3) in MATLAB. :: '0.333333'
+What MATLAB prints for disp(num2str(7) + 1). :: 56
+In MATLAB, x = '12'; the result of x * 2. :: [98 100]
+The result of str2double('12') * 2 in MATLAB. :: 24
+The result of length(['abc'; 'def']) in MATLAB. :: 3
+The result of size(['abc'; 'def']) in MATLAB. :: [2 3]
+What happens in MATLAB with ['abc'; 'de']. :: Error: the rows have different lengths
+The result of size(char('abc', 'de')) in MATLAB. :: [2 3] (char pads 'de' with a space)
+The result of numel("hello world") in MATLAB. :: 1
+The result of strlength("hello world") in MATLAB. :: 11
+In MATLAB, s = "abc"; the result of s(1). :: "abc" (the whole string)
+In MATLAB, s = 'abc'; the result of s(1). :: 'a'
+The result of 'abc' == "abc" in MATLAB. :: 1 (logical true, one value)
+The type of text returned by sprintf("%d", 5) in MATLAB, with a double-quoted format. :: string
+The type of text returned by sprintf('%d', 5) in MATLAB, with a single-quoted format. :: char
+In MATLAB, the value of n after n = fprintf('abc\n'). :: 4 (bytes written)
+In MATLAB, x = input('Enter: ') and the user types hello without quotes; what happens. :: An error (hello is read as an undefined name), and it asks again
+In MATLAB, x = input('Enter: ') and the user types 'hello' with quotes; the value of x. :: The char array 'hello'
+In MATLAB, x = input('Enter: ') and the user types 2:2:8; the value of x. :: [2 4 6 8]
+In MATLAB, x = input('Enter: ') and the user types 1:4; the result of sum(x). :: 10
+The output of fprintf('%5.1f\n', [1.26 2.5]) in MATLAB. :: '  1.3' and '  2.5' on two lines
+The output of fprintf('%d\n', 3.0) in MATLAB. :: 3
+The output of fprintf('%d\n', int8(200)) in MATLAB. :: 127 (int8 saturates)
+The output of fprintf('%d %f\n', 1, 2, 3, 4) in MATLAB. :: 1 2.000000, then 3 4.000000
+The result of char([72 105]) in MATLAB. :: 'Hi'
+The result of upper('a1b2') in MATLAB. :: 'A1B2'
+The result of strrep('banana', 'an', 'AN') in MATLAB. :: 'bANANa'
+The result of num2str(0.1 + 0.2 == 0.3) in MATLAB. :: '0'
+The result of "abc" + 1 in MATLAB. :: "abc1"
+The result of string(pi) in MATLAB. :: "3.1416"
+The result of "Total: " + 2.5 in MATLAB. :: "Total: 2.5"
+The result of ['Total: ' 65] in MATLAB. :: 'Total: A' (65 becomes a character)
+The result of numel(strsplit('1,2,3', ',')) in MATLAB. :: 3
+The result of str2double(strsplit('1,2,3', ',')) in MATLAB. :: [1 2 3]
+The result of isspace('a b') in MATLAB. :: [0 1 0]
+The text returned by num2str(5, '%04d') in MATLAB. :: '0005'
+The text returned by sprintf('%6.3s|', 'abcdef') in MATLAB. :: '   abc|' (3 spaces, abc, bar)
+The text returned by sprintf('%.1e', 0.000123) in MATLAB. :: '1.2e-04'
+Of MATLAB's fgetl and fgets, the one that reads a line of a file and drops the newline. :: fgetl
+The output stream that fprintf(2, 'Oops\n') writes to in MATLAB. :: Standard error (shown in red)
+What MATLAB prints for disp([]). :: Nothing
+
+## 500
+The text returned by sprintf('%d', 'hi') in MATLAB. :: '104105'
+The result of length(num2str(pi)) in MATLAB. :: 6
+The result of length(num2str(1/3)) in MATLAB. :: 7
+The result of length(sprintf('%8.3f', pi)) in MATLAB. :: 8
+The result of length(sprintf('%.3e', 5)) in MATLAB. :: 9 ('5.000e+00')
+The result of length(sprintf('%d\n', 12)) in MATLAB. :: 3 (the newline is one character)
+The result of length('a\nb') in MATLAB, with no sprintf. :: 4 (single quotes keep \n as 2 characters)
+The result of length(sprintf('a\nb')) in MATLAB. :: 3
+The result of strlength("a\nb") in MATLAB. :: 4 (double quotes do not process escapes either)
+The result of sum('abc') in MATLAB. :: 294
+The result of char('a' + 25) in MATLAB. :: 'z'
+The result of char('A' + 32) in MATLAB. :: 'a'
+In MATLAB, x = input('Enter: ', 's') and the user types 7; the result of x * 2. :: 110 ('7' has code 55)
+The result of double(string('7')) * 2 in MATLAB. :: 14
+The output of fprintf('%d\n', [1 2; 3 4]') in MATLAB. :: 1, 2, 3, 4, each on its own line
+The text returned by sprintf('%d', [1 2; 3 4]) in MATLAB. :: '1324'
+The text returned by sprintf('%d', magic(3)) in MATLAB. :: '834159672'
+The text returned by sprintf('%c', [72 101 108 108 111]) in MATLAB. :: 'Hello'
+The text returned by num2str(3.0) in MATLAB. :: '3'
+The text returned by num2str(-0.5) in MATLAB. :: '-0.5'
+The text returned by sprintf('%.2f', 1e-3) in MATLAB. :: '0.00'
+The text returned by sprintf('%5.2f', 123.456) in MATLAB. :: '123.46' (wider than 5 is allowed)
+The text returned by sprintf('%e', 0) in MATLAB. :: '0.000000e+00'
+The result of numel('') in MATLAB. :: 0
+The result of size("") in MATLAB. :: [1 1] (one empty string)
+The result of numel(["a" 'bc']) in MATLAB. :: 2 (a string array of "a" and "bc")
+The result of "a" + 'bc' in MATLAB. :: "abc"
+The result of 'ab' + 'cd' in MATLAB. :: [196 198]
+What happens in MATLAB with 'ab' + 'cde'. :: Error: the sizes do not match
+The result of dec2hex(255) in MATLAB. :: 'FF'
+The result of dec2bin(5) in MATLAB. :: '101'
+The result of str2num('2+3') in MATLAB. :: 5 (str2num evaluates the text)
+The result of str2double('2+3') in MATLAB. :: NaN
+The result of str2double('1,200') in MATLAB. :: 1200 (thousands commas are allowed)
+The output of fprintf('%s\n', 'abc', 'de') in MATLAB. :: abc, then de on the next line
+The output of fprintf('%d\n', true) in MATLAB. :: 1
+The output of fprintf('%.2f\n', 1/0) in MATLAB. :: Inf
+The output of fprintf('%f\n', -1/0) in MATLAB. :: -Inf
+The output of fprintf('%.1f\n', 0.1 + 0.2) in MATLAB. :: 0.3
+In MATLAB, the value of n after n = fprintf('%5.2f', pi). :: 5
+The text returned by sprintf('%*d', 5, 42) in MATLAB, where * takes the width from the arguments. :: '   42' (width 5)
+What MATLAB prints for disp(1e-5) in format short. :: 1.0000e-05
+What MATLAB prints for disp(int8(127) + 1). :: 127
+The result of class(['a' 66]) in MATLAB. :: 'char'
+The result of str2double(fliplr(num2str(1230))) in MATLAB. :: 321
+The result of sum(num2str(123) - '0') in MATLAB. :: 6
+The result of length(num2str(2^10)) in MATLAB. :: 4
+The text returned by mat2str([1 2; 3 4]) in MATLAB. :: '[1 2;3 4]'
+The result of strjoin(string(1:3), ', ') in MATLAB. :: "1, 2, 3"
+The result of join(["a" "b"]) in MATLAB, with the default delimiter. :: "a b"

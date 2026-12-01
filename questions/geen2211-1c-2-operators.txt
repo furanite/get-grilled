@@ -1,0 +1,266 @@
+id: geen2211-c-operators
+name: C: Data Types & Operators
+group: engineering
+course: GEEN2211
+courseName: Engineering Computing
+sub: C
+
+## 100
+The C operator for addition. :: +
+The C operator for multiplication. :: *
+The C operator for division. :: /
+The C operator that gives the remainder of a division. :: % (modulus)
+The single symbol that stores a value in a variable in C. :: = (assignment)
+The C operator that tests whether two values are equal. :: ==
+The C operator that tests whether two values are not equal. :: !=
+The C logical AND operator. :: &&
+The C logical OR operator. :: ||
+The C logical NOT operator. :: !
+The operator ++ does this to a variable. :: Adds 1 (increments it)
+The operator -- does this to a variable. :: Subtracts 1 (decrements it)
+The C type used to store whole numbers. :: int
+The C type used to store a single character. :: char
+The two C types used to store decimal numbers. :: float and double
+The size in bytes of a char in C. :: 1
+The usual size in bytes of a float. :: 4
+The usual size in bytes of a double. :: 8
+The C keyword that gives an existing data type a new name. :: typedef
+A data type that can hold only zero and positive numbers. :: Unsigned
+A data type that can hold both negative and positive numbers. :: Signed
+Converting a value from one type to another on purpose, as in (float) x. :: Typecasting
+The C header you include to use sqrt, pow and sin. :: math.h
+The C math function that returns a square root. :: sqrt
+The C math function that raises a number to a power. :: pow
+The C math function that gives the absolute value of a double. :: fabs
+The type that every math.h function such as sqrt returns. :: double
+The value of 12 % 5 in C. :: 2
+The value of 10 % 2 in C. :: 0
+The value of 5 + 4 * 3 in C. :: 17
+The value of 2 * 3 + 4 in C. :: 10
+The value of 9 - 4 in C. :: 5
+The value of 7 * 6 in C. :: 42
+In C, a true condition is represented by this kind of number. :: Non-zero (usually 1)
+In C, false is represented by this number. :: 0
+The value of 4 < 5 in C. :: 1 (true)
+The value of 4 > 5 in C. :: 0 (false)
+The value of 3 == 3 in C. :: 1 (true)
+An expression followed by a semicolon becomes this. :: A statement
+Braces group statements together into this. :: A block (compound statement)
+The operator a += 1 is short for this. :: a = a + 1
+The operator a -= 2 is short for this. :: a = a − 2
+The operator that has higher precedence: * or +. :: *
+The operator that has higher precedence: / or −. :: /
+The way to make C add before multiplying. :: Use parentheses
+The format specifier %i means the same as this. :: %d
+The format specifier %u prints this kind of integer. :: Unsigned integer
+The format specifier %x prints a number in this base. :: Hexadecimal
+The format specifier %o prints a number in this base. :: Octal
+The left side of an assignment, such as x in x = 5, is called this. :: l-value
+
+## 200
+The value of b after int a = 5; b = ++a;. :: 6
+The value of a after int a = 5; b = ++a;. :: 6
+The value of b after int a = 5; b = a++;. :: 5
+The value of a after int a = 5; b = a++;. :: 6
+The name of ++a, where the increment happens first. :: Prefix (pre-increment)
+The name of a++, where the value is used first. :: Postfix (post-increment)
+The value of a after int a = 4; a += 1;. :: 5
+The value of a after int a = 10; a *= 3;. :: 30
+The value of a after int a = 20; a /= 4;. :: 5
+The value of a after int a = 17; a %= 5;. :: 2
+The value of 7 / 2 in C with ints. :: 3
+The value of 7.0 / 2 in C. :: 3.5
+The value of 1 / 2 in C with ints. :: 0
+The value of 20 % 6 in C. :: 2
+The value of 15 % 4 in C. :: 3
+The value of 8 >> 1 in C. :: 4
+The value of 1 << 3 in C. :: 8
+The C bitwise AND operator. :: &
+The C bitwise OR operator. :: |
+The C bitwise exclusive-OR operator. :: ^
+The C bitwise NOT (complement) operator. :: ~
+The C left-shift operator. :: <<
+The C right-shift operator. :: >>
+The value of a = 3, as an assignment expression. :: 3
+After a = b = c = 5, the value stored in a. :: 5
+The assignment in a = b = c = 5 that is done first. :: c = 5
+The value of the expression b = 2*4 − 6. :: 2
+The way a signed int stores negative numbers in C. :: Two's complement
+The bit reserved for the sign in a signed int, 0 meaning this. :: Positive
+In a signed int, a sign bit of 1 means this. :: Negative
+In an unsigned int, all bits store this. :: The magnitude
+The range of a 2-byte unsigned int: 0 to this. :: 65,535 (2^16 − 1)
+The largest positive value of a 2-byte signed int. :: 32,767 (2^15 − 1)
+The user-defined data types the slides list after typedef: enum, struct and this. :: union
+After typedef int integer;, this declares an int named x. :: integer x;
+The relational operator meaning "less than or equal to." :: <=
+The relational operator meaning "greater than or equal to." :: >=
+The value of !0 in C. :: 1
+The value of !5 in C. :: 0
+The value of (4 < 5) && (2 > 3). :: 0
+The value of (4 < 5) || (2 > 3). :: 1
+The function call that prints the square root of 900 in the slides. :: printf("%f", sqrt(900.0))
+The value of sqrt(900.0). :: 30.0
+The value of pow(2, 10). :: 1024.0
+The value of fabs(-3.5). :: 3.5
+The value of ceil(4.1). :: 5.0
+The value of floor(4.9). :: 4.0
+The math.h function for e raised to a power. :: exp
+The math.h function for the natural logarithm. :: log
+The math.h functions sin, cos and tan take angles in these units. :: Radians
+
+## 300
+The value of 2 + 3 * 4 in C. :: 14
+The value of (2 + 3) * 4 in C. :: 20
+The value of 10 - 4 - 3 in C. :: 3
+The value of 100 / 10 / 5 in C. :: 2
+The value of 2 * 3 % 4 in C. :: 2
+The value of 10 - 2 * 3 + 1 in C. :: 5
+The value of 18 / 4 * 4 in C with ints. :: 16
+The value of 18 % 4 + 18 / 4 in C. :: 6
+The associativity of * and / when they appear together. :: Left to right
+The associativity of the assignment operator =. :: Right to left
+The operator with the lowest precedence among +, &&, = and <. :: =
+The operator with higher precedence: && or ||. :: &&
+The operator with higher precedence: < or &&. :: <
+The operator with higher precedence: ! or &&. :: !
+The value of 5 / 2 * 2.0 in C. :: 4.0
+The value of 5 / 2.0 * 2 in C. :: 5.0
+The value of (float) 7 / 2 in C. :: 3.5
+The value of (float) (7 / 2) in C. :: 3.0
+The value of (int) 3.99 in C. :: 3
+The value of (int) -3.99 in C. :: −3
+The average of the ints 3 and 4, written (a + b) / 2 in C. :: 3
+The average of the ints 3 and 4, written (a + b) / 2.0 in C. :: 3.5
+The "similar code, different results" problem in the slides is fixed with this. :: Typecasting
+The value of 'a' + 1 printed with %d. :: 98
+The value of 'C' - 'A'. :: 2
+The value of 6 & 3 in C. :: 2
+The value of 6 | 3 in C. :: 7
+The value of 6 ^ 3 in C. :: 5
+The value of 5 << 2 in C. :: 20
+The value of 32 >> 3 in C. :: 4
+The value of ~0 in C, for a signed int. :: −1
+The two's complement of 0000 0101 is this, which means −5. :: 1111 1011
+To make the two's complement of a binary number: flip every bit, then do this. :: Add 1
+The value of y after int x = 3; int y = x++ * 2;. :: 6
+The value of y after int x = 3; int y = ++x * 2;. :: 8
+The value of i after int i = 10; i--; i--;. :: 8
+The value of the logical expression ((marks >= 80) && (marks < 90)) for marks = 85. :: 1 (true)
+The value of ((marks >= 80) && (marks < 90)) for marks = 90. :: 0 (false)
+The value of ((balance > 5000) || (no_of_trans > 25)) for balance 3000 and 30 transactions. :: 1 (true)
+The value of (!(grade == 'A')) for grade 'A'. :: 0 (false)
+The value of ((gender == 'M') && (age >= 21)) for 'M' and 19. :: 0 (false)
+The value of ((math + phys + chem) / 3 >= 60) for 70, 50 and 60. :: 1 (true)
+The value of (count <= 100) for count = 100. :: 1 (true)
+The value of n = 2*u + 3*v − w when u = 1, v = 2 and w = 3. :: 5
+The value of 2 * 3 > 5 in C. :: 1
+The value of 10 == 10.0 in C. :: 1
+The distance between (0, 0) and (3, 4), using sqrt in C. :: 5.0
+The simple interest formula used in the practice problems, with P, I and N. :: P × N × I / 100
+The simple interest on 1000 at 5% for 2 years. :: 100
+The result of 3 + 4 / 2 in C. :: 5
+
+## 400
+The value of a + b / c / d * 10 * 5 − b + 20 * d / c for a = 1, b = 2, c = 2, d = 1. :: 59
+The value of 1 + 2 * 3 / 4 in C with ints. :: 2
+The value of 2 * 3 / 4 in C with ints. :: 1
+The value of 3 / 4 * 2 in C with ints. :: 0
+The value of 1 && 0 || 1 in C. :: 1
+The value of 0 && 1 || 0 in C. :: 0
+The value of a && b || c && d for a = 1, b = 0, c = 1, d = 1. :: 1
+The value of 5 > 3 > 1 in C. :: 0 (5 > 3 is 1, and 1 > 1 is 0)
+The value of 1 < 2 < 3 in C. :: 1
+The value of -7 % 3 in C99. :: −1
+The value of 7 % -3 in C99. :: 1
+The value of -7 / 2 in C99. :: −3
+The value of x after int x = 5; x *= 2 + 3;. :: 25
+The value of x after int x = 10; x -= 3 - 1;. :: 8
+The value of x after int x = 2; x <<= 3;. :: 16
+The value of 255 & 15 in C. :: 15
+The value of 12 ^ 12 in C. :: 0
+The value of 0x0F | 0xF0 in C. :: 255 (0xFF)
+The value of (5 > 2) + (3 > 7) in C. :: 1
+The value of !!7 in C. :: 1
+The value of 'A' + 'B' - 'C' printed with %c. :: @ (64)
+The integer stored in int n = 3.7;. :: 3
+The value stored in float f = 7 / 2;. :: 3.0
+The value stored in double d = 7 / 2.0;. :: 3.5
+The type of the result of an int plus a double in C. :: double
+The type of the result of a char plus an int in C. :: int
+The C rule that turns the smaller type into the larger one in a mixed expression. :: Implicit type conversion (promotion)
+Casting a double to an int does this to the fraction. :: Drops (truncates) it
+Typecasting cannot turn this into a number, unlike a char. :: A string
+The output of printf("%d", 10 / 3 * 3 + 10 % 3). :: 10
+The value of the sum of the digits of 345 found with % 10 and / 10. :: 12
+The value of 345 % 10. :: 5
+The value of 345 / 10. :: 34
+The value of 345 / 100. :: 3
+The value of (345 / 10) % 10. :: 4
+The C operator that gives the bytes a variable uses. :: sizeof
+The value of sizeof(double) / sizeof(float) on most systems. :: 2
+The value of sqrt(2.0) * sqrt(2.0) == 2.0 may be false in C because of this. :: Rounding error in floating point
+The value of pow(2, 0.5), to 3 decimals. :: 1.414
+The value of floor(-2.5). :: −3.0
+The value of ceil(-2.5). :: −2.0
+The math.h function that gives the remainder of two doubles. :: fmod
+The value of fmod(7.5, 2). :: 1.5
+The value of log10(1000). :: 3.0
+The value of exp(0). :: 1.0
+The value of sin(0). :: 0.0
+The value of cos(0). :: 1.0
+The two values of ((n % 2) == 0) for n = 7 and n = 8. :: 0 and 1
+The value of x after int x = 5, y = 3; x = x + y; y = x - y; x = x - y; (x is now). :: 3
+The value of y after int x = 5, y = 3; x = x + y; y = x - y; x = x - y;. :: 5
+
+## 500
+The value of 10 - 5 - 2 * 3 / 2 + 1 in C with ints. :: 3
+The value of 2 + 3 * 4 % 5 - 6 / 4 in C with ints. :: 3
+The value of 8 / 3 * 3 + 8 % 3 in C. :: 8
+The value of -8 / 3 in C99. :: −2
+The value of -8 % 3 in C99. :: −2
+The value of 5 & 3 | 2 in C. :: 3
+The value of 5 | 3 & 2 in C, where & binds tighter than |. :: 7
+The value of 1 << 2 + 1 in C, where + binds tighter than <<. :: 8
+The value of 6 & 3 == 3 in C, where == binds tighter than &. :: 0
+The value of 4 > 3 == 1 in C. :: 1
+The value of x after int x = 1; x = x << 4 | 1;. :: 17
+The value of ~5 in C for a signed int. :: −6
+The value of -1 >> 31 on a typical 32-bit system, where right shift keeps the sign. :: −1
+The two's complement 8-bit pattern for −1. :: 1111 1111
+The two's complement 8-bit pattern for −128. :: 1000 0000
+The 8-bit value of the two's complement pattern 1111 0000. :: −16
+The range of an 8-bit two's complement integer. :: −128 to 127
+The value an unsigned char 255 becomes after adding 1. :: 0 (it wraps around)
+The value of (unsigned) -1 on a 32-bit system. :: 4,294,967,295
+The value of the expression a = 3, b = a + 2, with the comma operator. :: 5
+The value of i after int i = 0; i = i++ + 1; is undefined because of this rule. :: i is changed twice without a sequence point
+The value of b after int a = 5, b; b = a++ + a; is this kind of behaviour. :: Undefined
+The value of c after int a = 2, b = 3, c; c = a++ * --b; :: 4
+The value of a after int a = 2, b = 3, c; c = a++ * --b;. :: 3
+The value of x after int x = 10; int y = x--;. :: 9
+The value of z after int x = 7, y = 2; float z = x / y;. :: 3.0
+The value of z after int x = 7, y = 2; float z = (float) x / y;. :: 3.5
+The value of z after int x = 7, y = 2; float z = (float) (x / y);. :: 3.0
+The value printed by printf("%d", (int) (2.9 + 2.9)). :: 5
+The value printed by printf("%d", (int) 2.9 + (int) 2.9). :: 4
+The value of 5 / 9 * (98.6 - 32) in C with int 5 and 9. :: 0
+The fix that makes 5 / 9 * (F − 32) give the right Celsius value. :: Write 5.0 / 9 (make one operand a double)
+The value of (char) 321 on a system with 8-bit chars, as a character. :: A (321 − 256 = 65)
+The value of 'a' > 'Z' in C with ASCII. :: 1
+The value of sqrt(-1.0) in C. :: NaN (not a number)
+The value of 1.0 / 0.0 in C with IEEE floats. :: Infinity
+The result of the integer 1 / 0 in C. :: Undefined (a run-time error)
+The value of pow(-8, 1.0/3) in C. :: NaN
+The distance between (3, 4) and (2, 7), to 4 decimal places. :: 3.1623
+The value of the expression a = (b = 4) + 1 stored in a. :: 5
+The type of the value sqrt returns, even for sqrt(4). :: double
+The format specifier that prints a double with printf. :: %f (or %lf)
+The value of 0.1 + 0.2 == 0.3 in C with doubles. :: 0 (false)
+The value of 3 * 0.1 printed with %.17f begins 0.3000000000000000 and ends with this digit. :: 4
+The value of (a > b) ? a : b for a = 4 and b = 9. :: 9
+The value of 017 + 0x11 + 11 in decimal. :: 43
+The value of 07 & 0x3 in C. :: 3
+The value of 10 >> 1 << 1 in C. :: 10
+The value of 11 >> 1 << 1 in C. :: 10
+The number of 1 bits in the binary form of 255. :: 8

@@ -1,0 +1,267 @@
+id: geen2211-ml-examples
+name: ML: Models on Real Data
+group: engineering
+course: GEEN2211
+courseName: Engineering Computing
+sub: Machine Learning
+
+## 100
+The Python library whose built-in datasets the worked-examples deck uses for every model. :: scikit-learn (sklearn)
+The import name of scikit-learn in Python code. :: sklearn
+The number of datasets the worked-examples deck needs to download from the internet. :: Zero (they ship with scikit-learn)
+The scikit-learn loader for the dataset of ten body measurements against disease progression a year later. :: load_diabetes()
+The scikit-learn loader for thirty scan measurements with two tumour classes. :: load_breast_cancer()
+The scikit-learn loader for 8×8 images of handwritten digits. :: load_digits()
+The scikit-learn function that generates two interleaving crescents of points. :: make_moons()
+The scikit-learn loader for 150 flowers of three species, used in the hierarchical clustering example. :: load_iris()
+The sklearn submodule that holds load_diabetes, load_digits and make_moons. :: sklearn.datasets
+In the deck, the diabetes dataset is the testbed for this kind of task: predicting a number. :: Regression
+In the deck, the breast cancer dataset is the testbed for this kind of task: predicting one of two classes. :: Binary classification
+The task of grouping data without using any labels, tested on make_moons in the deck. :: Clustering
+After d = load_diabetes(), the attribute that holds the features X. :: d.data
+After d = load_diabetes(), the attribute that holds the answers y. :: d.target
+The number of classes in load_digits(). :: 10
+The number of classes in load_breast_cancer(). :: 2
+The number of species in load_iris(). :: 3
+The number of features in load_diabetes(). :: 10
+The number of features in load_breast_cancer(). :: 30
+The number of features in load_digits(). :: 64
+The image size of each picture in load_digits(), in pixels. :: 8×8
+The make_moons dataset is this kind of data: made up by code rather than measured. :: Synthetic
+The sklearn function in the deck that splits data into a training part and a held-out test part. :: train_test_split
+The fraction of the data held out for testing in every split in the deck. :: 30% (test_size=0.3)
+The model the deck says to always run first for regression. :: Linear regression
+The model the deck says to always run first for classification. :: Logistic regression
+Despite its name, logistic regression is this kind of model. :: A classifier
+The sklearn method that trains a model on X and y. :: fit
+The sklearn method that returns a model's score on test data, R² for regressors and accuracy for classifiers. :: score
+The sklearn method that returns a model's predictions for new rows. :: predict
+The single most important lesson of the bake-off: always build this first. :: The simple (dumb) baseline
+In the regression bake-off on diabetes, the model that won. :: Linear regression
+In the classification bake-off on breast cancer, the model that won. :: Logistic regression
+The model in the deck that grows clusters through dense regions and labels leftover points as noise. :: DBSCAN
+The clustering model that splits data into k round groups by moving k centres. :: k-Means
+The technique that rebuilds data on new axes ordered by how much variation each explains. :: PCA (principal component analysis)
+The model the deck uses for anomaly detection. :: Isolation Forest
+The two picture-making methods the deck says are for visualizing only, not for modelling. :: t-SNE and UMAP
+A model made of a flowchart of yes/no splits. :: Decision tree
+A model that combines hundreds of decision trees by voting or averaging. :: Random forest
+The model that predicts by finding the k most similar rows already seen. :: k-Nearest Neighbours (k-NN)
+The model that assumes every feature is independent of every other. :: Naive Bayes
+The model that finds the boundary with the widest possible margin between classes. :: Support Vector Machine (SVM)
+The sklearn class that rescales each feature to mean 0 and standard deviation 1. :: StandardScaler
+The sklearn helper that chains steps like StandardScaler and a model into one object. :: make_pipeline
+In IsolationForest, the value predict returns for an anomaly. :: −1
+The metric the deck uses to compare clusters with known true labels. :: Adjusted Rand Index (ARI)
+The ARI value that means a perfect match with the true labels. :: 1.0
+The ARI value that means no better than random. :: 0
+The deck's slogan for the classification bake-off: "The dataset picks the model. Not ___." :: Fashion
+The number of rows in load_iris(). :: 150
+
+## 200
+The number of rows in load_diabetes(). :: 442
+The number of rows in load_breast_cancer(). :: 569
+The number of rows in load_digits(). :: 1797
+The number of features in load_iris(). :: 4
+The number of models the worked-examples deck runs on its datasets. :: 18
+The rough time the deck says each example takes to run. :: About 10 seconds
+The test R² of plain linear regression on the diabetes dataset in the deck. :: 0.393
+The mean absolute error of linear regression on the diabetes dataset in the deck. :: 44.6
+The test R² of a model that predicts the average every time. :: 0.000
+The R² of 0.393 means the linear model explains roughly this share of the variation. :: About 39%
+The sklearn class in the deck for linear regression that shrinks coefficients but never to exactly zero. :: Ridge
+The sklearn class in the deck that can shrink useless coefficients to exactly zero. :: Lasso
+The parameter of Ridge and Lasso that sets how strongly coefficients are shrunk. :: alpha
+Lasso doubles as this kind of tool because it drops useless features. :: Feature selector
+The sklearn class that creates squared and cross-multiplied versions of features. :: PolynomialFeatures
+The sklearn regressor class for a single tree. :: DecisionTreeRegressor
+The sklearn classifier class for a single tree. :: DecisionTreeClassifier
+The tree parameter that caps how many levels of splits it may grow. :: max_depth
+The parameter of a random forest that sets the number of trees. :: n_estimators
+The k-NN parameter that sets how many neighbours are used. :: n_neighbors
+The default value of n_neighbors in KNeighborsClassifier. :: 5
+The sklearn regressor class for k-nearest neighbours. :: KNeighborsRegressor
+The sklearn classifier class for k-nearest neighbours. :: KNeighborsClassifier
+The sklearn class for logistic regression. :: LogisticRegression
+The sklearn class for a support vector classifier. :: SVC
+The sklearn class for Gaussian Naive Bayes. :: GaussianNB
+The sklearn class for the random forest classifier. :: RandomForestClassifier
+The sklearn class for the gradient boosting regressor. :: GradientBoostingRegressor
+The sklearn class for hierarchical clustering used in the deck. :: AgglomerativeClustering
+The sklearn module that holds KMeans and DBSCAN. :: sklearn.cluster
+The sklearn module that holds PCA. :: sklearn.decomposition
+The sklearn module that holds RandomForestClassifier and IsolationForest. :: sklearn.ensemble
+The sklearn module that holds TSNE. :: sklearn.manifold
+The sklearn function that computes the Adjusted Rand Index. :: adjusted_rand_score
+The KMeans parameter that sets the number of clusters. :: n_clusters
+The DBSCAN parameter that sets the neighbourhood radius. :: eps
+The DBSCAN parameter that sets how many points make a dense region. :: min_samples
+The PCA parameter that sets how many new axes to keep. :: n_components
+The IsolationForest parameter that gives the expected fraction of anomalies. :: contamination
+The test accuracy of logistic regression on breast cancer in the deck. :: 95.9%
+The accuracy of always guessing the majority class on the breast cancer test set. :: 62.6%
+The test accuracy of the random forest on breast cancer in the deck. :: 95.3%
+The test accuracy of Gaussian Naive Bayes on breast cancer in the deck. :: 92.4%
+The test accuracy of SVC on the digits images in the deck, the best of any model. :: 98.1%
+The test accuracy of the depth-3 decision tree on breast cancer, the weakest classifier there. :: 90.1%
+The ARI of k-Means with 10 clusters on the digits, without using labels. :: 0.666
+The ARI of DBSCAN on the two moons in the deck. :: 1.000 (perfect)
+The ARI of k-Means on the two moons in the deck. :: 0.234
+The rare cases Isolation Forest caught out of 20 in the deck. :: 12
+The type of data where the deck says SVM and k-NN win the classification bake-off. :: Image data (digits pixels)
+
+## 300
+The R² of an unrestrained DecisionTreeRegressor on the diabetes test set in the deck. :: −0.133
+A negative test R² means the model does worse than this. :: Always predicting the mean
+The R² of the diabetes tree once max_depth=3 is set. :: 0.188
+The test R² of PolynomialFeatures(2) plus linear regression on diabetes in the deck. :: 0.225
+The number of features the deck says degree-2 PolynomialFeatures made from diabetes' 10. :: 65
+The number of features the deck warns degree 3 would produce from diabetes' 10. :: 285
+The polynomial regression result on diabetes is the deck's worked example of this problem. :: Overfitting
+The test R² of Ridge(alpha=1.0) on diabetes in the deck. :: 0.365
+The test R² of Lasso(alpha=0.1) on diabetes in the deck. :: 0.388
+Why Ridge and Lasso score slightly below plain linear regression on diabetes, per the deck. :: Only 10 features, so little overfitting to prevent
+The test R² of RandomForestRegressor with 200 trees on diabetes in the deck. :: 0.316
+The test R² of GradientBoostingRegressor on diabetes in the deck. :: 0.281
+The test R² of scaled KNeighborsRegressor with 5 neighbours on diabetes in the deck. :: 0.243
+The mean absolute error of always predicting the average diabetes progression. :: 59.5
+The deck's rule after the regression bake-off: without the baseline you have no idea whether this score is good. :: 0.316
+Ranked by test R² on diabetes, the model in second place after linear regression. :: Lasso (0.388)
+The worst model by test R² in the regression bake-off. :: The unrestrained decision tree (−0.133)
+The test accuracy of gradient boosting on breast cancer in the deck. :: 93.6%
+The test accuracy of SVC on breast cancer in the deck. :: 95.3%
+The test accuracy of scaled k-NN with 5 neighbours on breast cancer in the deck. :: 94.7%
+The test accuracy of k-NN with 5 neighbours on unscaled digits pixels in the deck. :: 98.0%
+The test accuracy of GaussianNB on the digits dataset in the deck. :: 84.8%
+The test accuracy of an unrestricted decision tree on breast cancer, no better than depth 3. :: 90.6%
+On digits, these two models collapse to about 84%, over ten points behind the leaders. :: Naive Bayes and the single decision tree
+The ARI of AgglomerativeClustering with 3 clusters on iris in the deck. :: 0.731
+The ARI of k-Means on iris in the deck, essentially tied with hierarchical clustering. :: 0.730
+The real advantage of hierarchical clustering over k-Means on iris, per the deck. :: The tree (dendrogram) you get for free
+The share of the digits' variation kept by PCA with 2 components. :: 28.5%
+The share of the digits' variation kept by PCA with 10 components. :: 73.8%
+The share of the digits' variation kept by PCA with 20 components. :: 89.4%
+The share of the digits' variation kept by PCA with 30 components. :: 95.9%
+The share of the digits' variation kept by PCA with 40 components. :: 98.8%
+The PCA attribute that gives the share of variance each component explains. :: explained_variance_ratio_
+Logistic regression's accuracy on digits with all 64 features, per the PCA slide. :: 97.2%
+Logistic regression's accuracy on digits after PCA down to 20 components. :: 95.2%
+The number of ordinary rows in the deck's Isolation Forest data. :: 357
+The number of false alarms Isolation Forest raised in the deck's 377 rows. :: 8
+The accuracy of saying "normal" every time on the 377-row anomaly data. :: 94.7%
+The contamination value the deck passes to IsolationForest. :: 0.053
+The random forest attribute that tells you which columns mattered. :: feature_importances_
+The sklearn function in the deck that prints a decision tree as readable text rules. :: export_text
+The SVC option you must set if you need probabilities as well as labels. :: probability=True
+The scikit-learn function that tells train_test_split to keep class proportions equal in both parts. :: stratify
+The random_state value used in every split and model in the deck. :: 0
+The make_moons noise level used in the DBSCAN example. :: 0.06
+The number of points made with make_moons in the DBSCAN example. :: 300
+The eps used for DBSCAN on the moons in the deck. :: 0.25
+The number of digits images the deck feeds to t-SNE. :: 600
+The digits pixel values range from 0 to this. :: 16
+Why k-NN on digits works without StandardScaler, per the deck. :: All pixels already share one scale (0 to 16)
+
+## 400
+The number of rows in the diabetes training set after test_size=0.3 with random_state=0. :: 309
+The number of rows in the breast cancer test set after a 30% stratified split. :: 171
+Of the 569 breast cancer rows, the number labelled benign, the majority class. :: 357
+Of the 569 breast cancer rows, the number labelled malignant. :: 212
+The number of features Lasso(alpha=0.1) kept on diabetes when the deck's code is run. :: 7 of 10
+PolynomialFeatures(2) on 10 features actually returns 66 columns; the extra one is this. :: The constant (bias) column of ones
+The ratio of degree-3 polynomial features to rows that the deck warns about on diabetes. :: 285 features on 442 rows
+Capping the diabetes tree at depth 3 improves its test R² by this much, from −0.133. :: 0.321 (to 0.188)
+Why the unrestrained regression tree scored below zero, per the deck. :: It memorised the training set (pure leaves) and learned nothing general
+Two reasons the deck gives for still preferring a straight line over a forest on diabetes. :: Faster and easier to explain (and it scored higher)
+Without StandardScaler, k-NN fails because of this. :: The feature with the largest raw numbers dominates the distance
+The deck's warning about logistic regression if max_iter is too small. :: It fails to converge, warns, and stops early
+The max_iter value the deck gives LogisticRegression on breast cancer. :: 5000
+The n_estimators of the RandomForestClassifier on breast cancer in the deck. :: 300
+The n_estimators of the RandomForestRegressor on diabetes in the deck. :: 200
+The default n_estimators of RandomForestClassifier in current scikit-learn. :: 100
+The default kernel of sklearn's SVC. :: rbf (radial basis function)
+The default eps of sklearn's DBSCAN. :: 0.5
+The default min_samples of sklearn's DBSCAN. :: 5
+The default n_clusters of sklearn's KMeans. :: 8
+The default max_depth of a sklearn decision tree. :: None (grow until leaves are pure)
+The n_init value the deck passes to KMeans, the number of restarts with new centres. :: 10
+Why Naive Bayes trails on breast cancer, per the deck. :: The 30 tumour measurements move together, breaking independence
+The kind of problem where the deck recommends Naive Bayes as a baseline. :: Text classification and spam filtering
+The cost drawback of k-NN, per the deck. :: All the work is at prediction time, comparing every stored row
+SVM's scaling drawback, per the deck. :: It slows sharply past a few tens of thousands of rows
+The hierarchical clustering drawback the deck names. :: It compares every pair, so it scales poorly
+The two DBSCAN drawbacks the deck names. :: Sensitive to eps; struggles when density varies
+The two k-Means assumptions the deck warns about. :: k chosen in advance; clusters round and similar in size
+Why k-Means splits the moons badly. :: The crescents are not round, so it slices them in half
+The PCA drawback the deck names. :: New axes are mixes of the originals, with no physical meaning
+Two t-SNE warnings from the deck. :: Gaps between clusters mean nothing; layout changes with the seed
+The rule the deck gives for t-SNE output. :: Never fit a model on it
+The idea behind Isolation Forest. :: Rare points are isolated by random splits in fewer steps
+Of the 377 anomaly rows, the share that are rare cases, matching the contamination setting. :: About 5.3% (20 of 377)
+The recall of Isolation Forest on the rare cases in the deck. :: 60% (12 of 20)
+The precision of Isolation Forest in the deck, with 12 caught and 8 false alarms. :: 60% (12 of 20 flagged)
+The two metrics the deck says to use instead of accuracy when classes are imbalanced. :: Precision and recall
+The deck's advice for judging clusters when you truly have no labels. :: Plot them and ask a domain expert
+The deck's three-word lesson from k-Means on the moons: "Always ___ ___ ___." :: Plot the clusters
+The deck's lesson 5: "Choose the ___ before the model." :: Metric
+The deck's lesson 2 title: "Complexity can score ___ ___." :: Below zero
+The deck's lesson 4 title: "The wrong tool fails ___." :: Quietly
+Of the six classifiers, the one the deck says you can print in full and hand to a non-specialist. :: The decision tree
+The instability the deck warns about for a single tree. :: Change a few rows and the whole structure can change
+The three settings where the deck says an interpretable tree is favoured. :: Regulators, safety cases and viva defences
+The difference in accuracy points between SVC and GaussianNB on digits. :: 13.3 (98.1 minus 84.8)
+The gap in test R² between linear regression and the random forest on diabetes. :: 0.077 (0.393 minus 0.316)
+Exercise 02 in the deck asks you to remove this step from the k-NN pipeline and explain the result. :: StandardScaler
+Exercise 01 asks you to change random_state to this value and see if the winner changes. :: 1
+
+## 500
+In the deck, which of these beat linear regression on diabetes: Ridge, Lasso, forest, boosting, polynomial, k-NN, tree? :: None of them
+Name the two models that, by the deck's recap, "won twice" as the simplest model. :: Linear regression and logistic regression
+Ranked by R², order the deck's forest, boosting, k-NN and polynomial results on diabetes from best to worst. :: Forest 0.316, boosting 0.281, k-NN 0.243, polynomial 0.225
+The fall in test R² from linear (0.393) to degree-2 polynomial (0.225), as a share of the original. :: About 43% (nearly half)
+The accuracy lead of logistic regression over the majority-class baseline on breast cancer, in points. :: 33.3 (95.9 minus 62.6)
+The breast cancer test set has 171 rows, 107 benign. The majority-guess accuracy, to one decimal place. :: 62.6%
+Of the 377 anomaly rows, how many does Isolation Forest flag in total, given 12 hits and 8 false alarms? :: 20
+The number of rare cases Isolation Forest missed in the deck's example. :: 8
+Accuracy of the deck's Isolation Forest on 377 rows, given it got 12 hits, 8 misses and 8 false alarms. :: About 95.8% (361 of 377)
+Why the deck's 94.7% "always normal" accuracy is useless. :: It catches zero rare cases: recall is 0
+The fraction of rows matching contamination=0.053 in the 377-row anomaly data, as a count. :: About 20
+If DBSCAN labels a point −1, it has done this. :: Marked it as noise (no cluster)
+Two clusterings: true labels [0,0,1,1] and found labels [1,1,0,0]. Their ARI. :: 1.0 (names do not matter, only grouping)
+Why ARI rather than accuracy is used to score k-Means against true digits. :: Cluster numbers are arbitrary; ARI ignores label names
+The minimum number of PCA components in the deck's sweep that keeps at least 95% of the digits' variance. :: 30 (95.9%)
+PCA from 64 to 20 components keeps about this fraction of the original number of features. :: About a third (20/64 ≈ 31%)
+The extra variance gained going from 20 to 40 PCA components on digits. :: 9.4 points (89.4% to 98.8%)
+The deck's PCA lesson: 64 to 20 features cost logistic regression this many points of accuracy. :: About 2 (97.2% to 95.2%)
+On breast cancer the forest ties SVC at 95.3%; on digits SVC beats GaussianNB. Which model led both bake-offs? :: Neither: logistic won tabular, SVC won images
+Why k-NN with raw pixels nearly wins on digits, per the deck. :: Two images of the same digit really are close pixel by pixel
+The two models that led on image data by about ten points, per lesson 3. :: SVM and k-NN
+The deck's lesson 4 contrast in numbers: DBSCAN versus k-Means ARI on the crescents. :: 1.000 versus 0.234
+The unrestrained classification tree on breast cancer scored 90.6%; depth 3 scored 90.1%. The lesson. :: Extra depth bought almost nothing, but cost readability
+Of the deck's 18 models, the one listed as "not a model, no score". :: t-SNE (and UMAP)
+The reason the deck gives that judging unsupervised results is "a different skill". :: There are no labels and no accuracy score
+When you happen to have labels for a clustering problem, the deck says to do this. :: Score the clusters against them (e.g. with ARI)
+Removing StandardScaler from a k-NN pipeline on diabetes mostly hurts because of this one feature trait. :: Features on different scales distort distances
+In make_pipeline(StandardScaler(), SVC()), the scaler is fitted on this data when pipe.fit(X_tr, y_tr) runs. :: Only the training data
+Why the scaler belongs inside the pipeline rather than fitted on all the data first. :: To avoid leaking test information into training
+For SVC, the deck says scaling is this. :: Mandatory
+Of RandomForest, LogisticRegression, SVC and k-NN, the one the deck runs on breast cancer with no scaling. :: RandomForest (trees need no scaling)
+Why random forests need no feature scaling. :: Tree splits compare one feature to a threshold; units do not matter
+The default n_estimators of sklearn's GradientBoostingClassifier. :: 100
+The default learning_rate of sklearn's GradientBoostingClassifier. :: 0.1
+The default max_depth of each tree in sklearn's GradientBoostingClassifier. :: 3
+The default n_estimators of sklearn's IsolationForest. :: 100
+The default C of sklearn's SVC. :: 1.0
+The default alpha of sklearn's Ridge and Lasso. :: 1.0
+The default max_iter of sklearn's LogisticRegression. :: 100
+In the deck's t-SNE call, the perplexity used. :: 30
+In the deck's t-SNE call, the init setting used. :: 'pca'
+The rough time the deck reports for t-SNE on 600 digits. :: About 1.7 seconds
+The deck's TSNE call uses this method, which fits and returns the embedding in one step. :: fit_transform
+How many times larger the digits dataset is than iris, by rows (to the nearest whole number). :: About 12 (1797/150)
+Rows in the diabetes test set after test_size=0.3, given 442 rows and 309 for training. :: 133
+The breast cancer target value for benign in sklearn, the majority class. :: 1
+In sklearn's breast cancer data, target 0 stands for this class. :: Malignant
+The number of models in the deck's regression bake-off, all scored on the same held-out 30%. :: 6
+Exercise 03 asks you to plot logistic regression accuracy on digits against this. :: The number of PCA components
+Exercise 04 asks you to state these three things for a problem in your own field. :: The family, the metric and the starter model

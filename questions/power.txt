@@ -111,6 +111,7 @@ The 2011 nuclear accident caused by a tsunami. :: Fukushima Daiichi
 The 1986 nuclear disaster in Ukraine. :: Chernobyl
 The Aswan High Dam is on this river. :: Nile
 The physicist whose 1905 equation E = mc² explains where nuclear energy comes from. :: Albert Einstein
+In this single-line diagram of a power system, what is component A? {img:power-single-line.svg} :: Generator
 
 ## 200
 In a three-phase system, the phases are separated by this angle. :: 120 degrees
@@ -227,6 +228,9 @@ Einstein's 1921 Nobel Prize was for explaining this effect, key to solar cells. 
 The German engineer who patented the compression-ignition engine in the 1890s. :: Rudolf Diesel
 The 2023 UN climate summit, COP28, was held in this city. :: Dubai
 The Saudi industrial city on the Gulf with huge power and desalination plants such as Marafiq's. :: Jubail
+In this single-line diagram, what kind of transformer is B, between the generator and the transmission line? {img:power-single-line.svg} :: Step-up transformer
+This ideal transformer has 500 primary turns and 50 secondary turns. With 230 V on the primary, what is V₂? {img:power-transformer-turns.svg} :: 23 V
+What is the frequency of this AC voltage? {img:power-sine-wave.svg} :: 50 Hz
 
 ## 300
 The per-unit system expresses quantities as fractions of this. :: Base values
@@ -340,6 +344,11 @@ The Swiss-Swedish company formed in 1988 by merging ASEA and Brown Boveri. :: AB
 The 2014 Nobel Prize in Physics was for inventing this energy-saving light source. :: Blue LED
 Name this three-phase connection. {img:three-phase-wye.svg} :: Wye (star) connection
 Name this three-phase connection. {img:three-phase-delta.svg} :: Delta connection
+In this single-line diagram, what does the square symbol C stand for? {img:power-single-line.svg} :: Circuit breaker
+These are the phasors of a balanced three-phase set, with Va at 0°. At what angle is Vb? {img:power-phasors.svg} :: −120° (or 240°)
+In this power triangle, what is the apparent power S? {img:power-triangle.svg} :: 100 kVA
+This AC voltage peaks at 325 V. What is its RMS value, to the nearest volt? {img:power-sine-wave.svg} :: 230 V
+How much energy does this daily load curve use in the whole day? {img:power-load-curve.svg} :: 1,680 MWh
 
 ## 400
 The matrix of partial derivatives used in the Newton–Raphson load flow. :: Jacobian
@@ -444,6 +453,8 @@ The 'V curves' of a synchronous machine plot armature current against this. :: F
 In this three-phase connection, the line voltage is how many times the phase voltage? {img:three-phase-wye.svg} :: √3 (about 1.73)
 The first nuclear reactor, built under the stands of a Chicago stadium. :: Chicago Pile-1
 The Grand Ethiopian Renaissance Dam is on this river. :: Blue Nile
+In this power triangle, what is the power factor cos φ? {img:power-triangle.svg} :: 0.8 (lagging)
+For this ideal transformer, if the primary current is 2 A, what is the secondary current? {img:power-transformer-turns.svg} :: 20 A
 
 ## 500
 The year Edison opened the Pearl Street power station in New York. :: 1882
@@ -546,3 +557,4 @@ The effect that cuts reactor power as fuel heats up, by widening the U-238 absor
 The delayed neutron fraction β for U-235 fission, roughly. :: About 0.65%
 Reactivity equal to the delayed neutron fraction is called this unit. :: One dollar
 The transformation that turns three-phase machine quantities into direct and quadrature axes fixed to the rotor. :: Park (dq0) transformation
+What is the load factor of this daily load curve? {img:power-load-curve.svg} :: 70% (average 70 MW ÷ peak 100 MW)

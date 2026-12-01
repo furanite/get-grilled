@@ -104,6 +104,7 @@ Profit kept in the company rather than paid out. :: Retained earnings
 The official legal paper that creates a company and sets its rules. :: Articles of association (bylaws)
 A company's yearly plan of how much capital it will spend. :: Capital budget
 The Saudi riyal has been pegged to the US dollar at this rate since 1986. :: 3.75 riyals per dollar
+On this project's cash-flow timeline (in riyals), how much is invested at time 0? {img:corpfin-cash-flows.svg} :: 1,000 riyals
 
 ## 200
 The formula for future value of a single sum. :: FV = PV x (1 + r)^n
@@ -215,6 +216,8 @@ Companies that hedge raw materials, such as airlines, often hedge this. :: Jet f
 A company's weighted average cost of capital is 9%. A project as risky as the firm returns 8%. Accept or reject? :: Reject
 Warren Buffett's company. :: Berkshire Hathaway
 The Saudi investor and Kingdom Holding founder known for early investments in Citigroup and Twitter. :: Prince Alwaleed bin Talal
+What is the payback period of the project on this cash-flow timeline? {img:corpfin-cash-flows.svg} :: 2.5 years
+This graph shows a project's NPV at different discount rates. What is the NPV at a 0% discount rate? {img:corpfin-npv-profile.svg} :: 150 riyals
 
 ## 300
 The 1958 Modigliani-Miller Proposition I says, without taxes, firm value is independent of this. :: Capital structure
@@ -317,6 +320,8 @@ Next year's dividend 2, share price 25, constant growth 3%. The cost of equity. 
 A firm with a debt-to-equity ratio of 0.5 has debt making up this share of its total capital. :: One third
 The point where a project's NPV profile crosses the horizontal axis. :: The IRR
 The price of a zero-coupon bond paying 1,000 in two years when the yield is 5%. :: About 907.03
+This graph shows a project's NPV at different discount rates. What is the project's IRR? {img:corpfin-npv-profile.svg} :: 15%
+What is the debt-to-equity ratio of the firm whose financing is shown in this pie? {img:corpfin-capital-structure.svg} :: 0.67 (2/3)
 
 ## 400
 The 1990 Nobel Prize in economics went to Markowitz, Sharpe and this economist. :: Merton Miller
@@ -419,6 +424,8 @@ Saudi Arabia's Bankruptcy Law, which introduced financial reorganisation, took e
 The equivalent annual annuity method is used to compare projects with these. :: Unequal lives
 The real option to abandon a project is like holding this kind of option. :: A put option
 The discount rate at which two projects' NPV profiles intersect. :: Crossover rate (Fisher's intersection)
+What is the IRR of the project on this cash-flow timeline? {img:corpfin-two-year.svg} :: 10%
+What is the cash conversion cycle shown in this timeline? {img:corpfin-cash-cycle.svg} :: 75 days
 
 ## 500
 The 1963 correction MM published adds this to their 1958 theory. :: Corporate taxes
@@ -521,3 +528,5 @@ The momentum factor added by Carhart in 1997. :: UMD or WML (winners minus loser
 The PIF's first green bond was issued in this year. :: 2022
 Franco Modigliani won the Nobel Prize in this year. :: 1985
 In the Black-Scholes model, N(d2) is the risk-neutral probability of this. :: The option finishing in the money (being exercised)
+At a 10% discount rate, what is the NPV of the project on this cash-flow timeline, to the nearest riyal? {img:corpfin-cash-flows.svg} :: 268 riyals
+Using the weights and costs shown, what is this firm's weighted average cost of capital (WACC)? {img:corpfin-capital-structure.svg} :: 9.2%

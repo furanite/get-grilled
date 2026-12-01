@@ -2,9 +2,34 @@ import { describe, expect, it } from 'vitest'
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 // @ts-expect-error plain JS build script
-import { parsePack, mergeArabic } from '../scripts/build-packs.mjs'
+import { parsePack, mergeArabic, coursePacks } from '../scripts/build-packs.mjs'
 
 const dir = join(__dirname, '..', 'questions')
+
+describe('course chapters', () => {
+  const ch = (id: string, sub: string | null, clue: string) =>
+    parsePack(`id: ${id}\nname: ${id}\ngroup: engineering\ncourse: GEEN2211\ncourseName: Engineering Computing\n${sub ? `sub: ${sub}\n` : ''}## 100\n${clue} A :: a\n## 200\n${clue} B :: b\n## 300\n${clue} C :: c\n## 400\n${clue} D :: d\n## 500\n${clue} E :: e\n`, id)
+  it('reads course, course name and part', () => {
+    const r = ch('geen2211-c-loops', 'C', 'Loop')
+    expect(r.errors).toEqual([])
+    expect(r.meta).toMatchObject({ course: 'GEEN2211', courseName: 'Engineering Computing', sub: 'C' })
+    expect(parsePack('id: x\nname: X\ngroup: general\nsub: C\n## 100\nA :: a\n## 200\nB :: b\n## 300\nC :: c\n## 400\nD :: d\n## 500\nE :: e\n', 'x').errors.join()).toMatch(/need a "course:"/)
+  })
+  it('mixes chapters into one pack per part and one for the whole course', () => {
+    const errors: string[] = []
+    const out = coursePacks([ch('geen2211-c-loops', 'C', 'Loop'), ch('geen2211-c-arrays', 'C', 'Array'), ch('geen2211-py-lists', 'Python', 'List')], errors)
+    expect(errors).toEqual([])
+    expect(out.map((m: { pack: { id: string } }) => m.pack.id)).toEqual(['geen2211-c', 'geen2211-python', 'geen2211'])
+    expect(out[0].entry).toMatchObject({ course: 'GEEN2211', courseName: 'Engineering Computing', sub: 'C', mix: true, counts: [2, 2, 2, 2, 2] })
+    expect(out[2].entry.sub).toBeUndefined()
+    expect(out[2].entry.counts).toEqual([3, 3, 3, 3, 3])
+  })
+  it('refuses the same clue in two chapters of a course', () => {
+    const errors: string[] = []
+    coursePacks([ch('geen2211-c-loops', 'C', 'Loop'), ch('geen2211-py-loops', 'Python', 'Loop')], errors)
+    expect(errors.join()).toMatch(/in both geen2211-c-loops and geen2211-py-loops/)
+  })
+})
 
 describe('question file parser', () => {
   it('reads a valid file', () => {
@@ -78,7 +103,10 @@ describe('built-in question files', () => {
       // 100 per level, plus a few picture questions in some CCES categories.
       // A category where every question is a picture (drawn by hand, e.g. flags) needs at least 30 per level.
       const allPics = r.levels.every((l: { img?: string }[]) => l.every((q) => q.img))
-      r.levels.forEach((l: unknown[]) => expect(l.length).toBeGreaterThanOrEqual(allPics ? 30 : 100))
+      // A course chapter (GEEN2211, CS1) needs 50 per level, the owner's choice on 2026-11-29.
+      const chapter = !!r.meta.course
+      const min = chapter ? 50 : allPics ? 30 : 100
+      r.levels.forEach((l: unknown[]) => expect(l.length).toBeGreaterThanOrEqual(min))
       for (const l of r.levels) for (const q of l as { img?: string }[]) if (q.img) expect(existsSync(join(dir, 'img', q.img.replace('packs/img/', ''))), q.img).toBe(true)
       const arPath = join(dir, 'ar', f)
       if (existsSync(arPath)) expect(mergeArabic(r.levels, readFileSync(arPath, 'utf8'), f).errors).toEqual([])

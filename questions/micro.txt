@@ -104,6 +104,7 @@ Which digit is this seven-segment display showing? {img:seg-4.svg} :: 4
 Which digit is this seven-segment display showing? {img:seg-7.svg} :: 7
 The Arduino IDE window that shows the text a sketch prints with Serial.print(). :: Serial Monitor
 The pin labelled GND on a microcontroller board connects to this. :: Ground (0 V)
+This LED is on for 1 second and off for 1 second, again and again. How many times does it flash in one minute? {img:micro-led-blink.svg} :: 30
 
 ## 200
 The microcontroller chip on the Arduino Uno. :: ATmega328P
@@ -216,6 +217,9 @@ The Saudi Space Commission, set up in 2018, was renamed this in 2023. :: Saudi S
 The 2021 to 2023 global problem that made microcontrollers very hard to buy. :: Chip shortage
 Which digit is this seven-segment display showing? {img:seg-2.svg} :: 2
 Which digit is this seven-segment display showing? {img:seg-9.svg} :: 9
+What is the duty cycle of this PWM signal? {img:micro-pwm.svg} :: 25%
+What voltage V does the ADC pin read from this divider of two 10 kΩ resistors? {img:micro-divider.svg} :: 2.5 V
+Resistor R holds this input pin at 5 V until the button is pressed. What is this kind of resistor called? {img:micro-pullup.svg} :: Pull-up resistor
 
 ## 300
 The AVR instruction set is this kind of design. :: RISC
@@ -321,6 +325,10 @@ The NASA computer that flew Apollo to the Moon, an early embedded computer. :: A
 The Arduino Uno's name means this in Italian. :: One
 The USB device class for keyboards and mice. :: HID
 How many of the seven segments are lit to show this digit? {img:seg-9.svg} :: 6
+What is the average voltage of this 5 V PWM signal? {img:micro-pwm.svg} :: 1.25 V
+About how much current flows through this LED? {img:micro-led-resistor.svg} :: About 9 mA ((5 − 2) V ÷ 330 Ω)
+In this circuit, what logic level does the input pin read while the button is pressed? {img:micro-pullup.svg} :: LOW (0)
+A lit LED means 1. What decimal number do these eight LEDs show? {img:micro-led-byte.svg} :: 165
 
 ## 400
 The Cortex-M feature that saves registers automatically on interrupt entry. :: Hardware stacking (exception frame)
@@ -425,6 +433,7 @@ The timer used for PWM on Arduino pins 5 and 6. :: Timer0
 The ESP32 deep sleep current is around this. :: About 10 μA
 The ESP32 can wake up from deep sleep using a timer, a pin or this. :: Touch sensor (or ULP coprocessor)
 Rate-monotonic scheduling guarantees deadlines for many tasks if utilisation is below about this. :: 69% (ln 2)
+This is one UART frame sent in 8N1 format. What is bit A, which pulls the line low first? {img:micro-uart-frame.svg} :: Start bit
 
 ## 500
 The first commercial single-chip microcontroller, from Texas Instruments in 1974. :: TMS1000
@@ -527,3 +536,4 @@ To free an I²C bus whose slave holds SDA low after a reset, the master clocks S
 The two Arm barrier instructions used after changing the MPU or VTOR before relying on the change. :: DSB and ISB
 The ESP32's two Xtensa cores are called PRO_CPU and this. :: APP_CPU
 The Cortex-M System Control Register bit that sends the core back to sleep automatically after an ISR returns. :: SLEEPONEXIT
+In this motor driver circuit, which switch must close together with S1 to make the motor turn? {img:micro-h-bridge.svg} :: S4

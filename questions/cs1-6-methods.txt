@@ -1,0 +1,273 @@
+id: cs1-methods
+name: CS1: Methods
+group: cces
+course: CS1
+courseName: Computer Science I, GEIT 1411
+
+## 100
+In Java, a collection of statements grouped together to perform an operation. :: Method
+In Java, the combination of a method's name and its parameter list. :: Method signature
+In Java, the variables defined in a method header. :: Formal parameters
+In Java, the value passed to a parameter when a method is invoked. :: Actual parameter (argument)
+In Java, the return type keyword of a method that returns no value. :: void
+In Java, the return type of the main method. :: void
+In Java, the statement that sends a value back from a method to its caller. :: return
+In Java, the data type of the value a method gives back, written before its name. :: Return value type
+In Java, the word for calling a method. :: Invoking
+In Java, the first line of a method definition, with modifiers, return type, name and parameters. :: Method header
+In Java, the statements between a method's braces. :: Method body
+In Java, the two modifiers at the start of public static int max(int num1, int num2). :: public static
+In Java, a variable defined inside a method. :: Local variable
+In Java, the part of a program where a variable can be referenced. :: Scope
+In Java, the way arguments are passed: the argument's value is copied into the parameter. :: Pass-by-value
+In Java, having two methods in one class with the same name but different parameter lists. :: Overloading methods
+In Java, a call that matches two overloaded methods equally well, causing a compile error. :: Ambiguous invocation
+In Java, the memory structure that stores each running method's parameters and local variables. :: Call stack
+In Java, the block of memory pushed on the call stack for one method call. :: Activation record (stack frame)
+In Java, the "divide and conquer" approach to splitting a large program into smaller subproblems. :: Stepwise refinement
+In Java, the slides' picture of a method body as hidden detail the caller need not see. :: Black box
+In Java, the benefit of methods that hides the implementation from the user. :: Information hiding
+In Java, the benefit of methods summed up as: write a method once and ___ it anywhere. :: Reuse
+In Java, the name of the slides' method that returns the larger of two numbers. :: max
+In Java, a method that gives back a value to its caller. :: Value-returning method
+In Java, a method whose return type is void. :: Void method
+In Java, the punctuation that separates the parameters in a parameter list. :: A comma
+In Java, the modifier that lets main call the slides' methods without creating an object. :: static
+In Java, the RandomCharacter method that returns a random digit character. :: getRandomDigitCharacter
+In Java, the class in the slides that has getRandomLowerCaseLetter. :: RandomCharacter
+In Java, the method where a program starts running. :: main
+In Java, besides number and order, the thing arguments must match in their parameters. :: Type (a compatible type)
+In Java, the compile error when a value-returning method may reach its end without returning. :: Missing return statement
+In Java, the number base used by hexadecimal numbers. :: 16
+In Java, the decimal value of the hexadecimal digit A. :: 10
+In Java, the decimal value of the hexadecimal digit F. :: 15
+In Java, the case study that uses stepwise refinement to print a month's calendar. :: PrintCalendar
+In Java, the name of the slides' method that computes a salary from a rate and hours worked. :: Pay
+In Java, the point where a local variable's scope begins. :: At its declaration
+In Java, the point where a local variable's scope ends. :: At the end of the block that contains it
+In Java, a local variable must be ___ before it can be used. :: Declared
+In Java, the return type to put in public static ___ max(int num1, int num2) if it returns an int. :: int
+In Java, the list inside the parentheses after a method's name in its header. :: Parameter list
+In Java, a method that calls itself. :: Recursive method
+In Java, the largest Unicode value in hexadecimal, from the random character case study. :: FFFF
+In Java, the largest Unicode value written in decimal, from the random character case study. :: 65535
+In Java, the cast that turns a number into a character, as in (___)('a' + 2). :: char
+In Java, the method signature of public static int max(int num1, int num2). :: max(int num1, int num2)
+In Java, the number of values a method can directly return with one return statement. :: One
+In Java, the term for organizing a program into separate methods to improve its quality. :: Modularizing code
+In Java, the kind of error a method call like max(1, 2) has when both max(int, double) and max(double, int) exist. :: Compile error
+In this Java method header, what is the part marked C? {img:java-header.svg} :: The method name
+
+## 200
+In Java, what myPrintln("Welcome to Java", 5) prints, if myPrintln(String message, int n) prints message n times. :: "Welcome to Java" five times, one per line
+In Java, whether myPrintln(5, "Computer Science") compiles for myPrintln(String message, int n). :: No (the arguments are in the wrong order)
+In Java, whether myPrintln("Computer Science") compiles for myPrintln(String message, int n). :: No (an argument is missing)
+In Java, the value returned by the slides' max method for max(3, 7). :: 7
+In Java, the value of sum(1, 10) for the slides' method that adds the integers from i1 to i2. :: 55
+In Java, the value of sum(20, 30) for the slides' method that adds the integers from i1 to i2. :: 275
+In Java, the value of sum(35, 45) for the slides' method that adds the integers from i1 to i2. :: 440
+In Java, the value of x after the call in the slides' pass-by-value example, where x is 1 and the method adds 1 to its parameter n. :: 1
+In Java, the value of n inside the method in the slides' pass-by-value example, where x is 1 and the method adds 1 to n. :: 2
+In Java, the return type of public static double max(double num1, double num2). :: double
+In Java, the max that runs for max(3, 4) if both max(int, int) and max(double, double) exist. :: max(int, int)
+In Java, the max that runs for max(3.0, 4) if both max(int, int) and max(double, double) exist. :: max(double, double)
+In Java, the output of System.out.println(max(3, 4.0)) with max(double num1, double num2). :: 4.0
+In Java, the result of max(1, 2) when only max(int, double) and max(double, int) exist. :: Compile error (ambiguous invocation)
+In Java, the slides' Pay method's result for a rate of 10 and 40 hours. :: 400.0
+In Java, the slides' Pay method's result for a rate of 10 and 30 hours. :: 300.0
+In Java, the overtime multiplier the slides' Pay method applies to hours above 40. :: 1.5
+In Java, the number of hours in the slides' Pay method before overtime begins. :: 40
+In Java, the decimal value of hexadecimal 1B. :: 27
+In Java, the decimal value of hexadecimal FF. :: 255
+In Java, the decimal value of hexadecimal 10. :: 16
+In Java, the RandomCharacter method that returns a random uppercase letter. :: getRandomUpperCaseLetter
+In Java, the two arguments getRandomLowerCaseLetter() passes to getRandomCharacter. :: 'a' and 'z'
+In Java, the two arguments the no-argument getRandomCharacter() passes to getRandomCharacter(char, char). :: '\u0000' and '\uFFFF'
+In Java, the value of 'z' - 'a' + 1. :: 26
+In Java, the kind of character getRandomCharacter('0', '9') always returns. :: A digit character
+In Java, the kind of character getRandomCharacter('A', 'Z') returns. :: An uppercase letter
+In Java, the header of a public static method named isEven that takes an int and returns true or false. :: public static boolean isEven(int n)
+In Java, the return type of a method that returns true or false. :: boolean
+In Java, the problem in the slides' incorrectMethod, which declares int x = 0 inside a for loop when x is already declared in the method. :: Compile error (x is declared twice in nested blocks)
+In Java, whether one method can declare for (int i ...) in two separate, non-nested for loops. :: Yes
+In Java, the value returned by the slides' max method for max(-3, -8). :: -3
+In Java, the method whose activation record is on top of the call stack. :: The one currently running (most recently called)
+In Java, what happens to a method's activation record when the method returns. :: It is popped off the call stack
+In Java, the number of methods named getRandomCharacter in the slides' RandomCharacter class. :: 2 (overloaded)
+In Java, the output of System.out.println(after('a')) where static char after(char c) { return (char)(c + 1); }. :: b
+In Java, the output of System.out.println(code('a')) where static int code(char c) { return c + 1; }. :: 98
+In Java, the output of System.out.println(sum(5, 5)) with the slides' method that adds the integers from i1 to i2. :: 5
+In Java, the output of System.out.println(sum(10, 1)) with the slides' method that adds the integers from i1 to i2. :: 0
+In Java, the number of return statements a value-returning method must be able to reach on every path. :: At least one
+In Java, what return; with no value does inside a void method. :: Ends the method early
+In Java, whether return 5; is allowed inside a void method. :: No (compile error)
+In Java, in the call max(i, j), the name for the variables i and j. :: Actual parameters (arguments)
+In Java, the value of i after int i = 5; increment(i); where void increment(int n) { n++; }. :: 5
+In Java, the number of formal parameters in public static double Pay(int x, int y). :: 2
+In Java, the value of Math.pow(2, 10). :: 1024.0
+In Java, the value returned by Math.max(4, 9). :: 9
+In Java, the value of sum(1, 3) + sum(4, 6) with the slides' method that adds the integers from i1 to i2. :: 21
+In Java, the smallest value roll() can return, where static int roll() { return (int)(Math.random() * 6) + 1; }. :: 1
+In Java, the signature of the slides' Pay method. :: Pay(int x, int y)
+In Java, whether a value-returning method can be called as a statement on its own, ignoring the value. :: Yes
+In this Java method header, what is the part marked A? {img:java-header.svg} :: Modifiers
+In this Java method header, what is the part marked B? {img:java-header.svg} :: The return value type
+
+## 300
+In Java, the slides' Pay method's result for a rate of 10 and 50 hours. :: 550.0
+In Java, the slides' Pay method's result for a rate of 20 and 45 hours. :: 950.0
+In Java, the slides' Pay method's result for a rate of 12 and 41 hours. :: 498.0
+In Java, the decimal value of hexadecimal ABCD from the slides' case study. :: 43981
+In Java, the nested (Horner) form the slides use to evaluate hexadecimal ABCD. :: ((A*16 + B)*16 + C)*16 + D
+In Java, the decimal value of hexadecimal 7F. :: 127
+In Java, the decimal value of hexadecimal 100. :: 256
+In Java, the decimal value of hexadecimal 2A. :: 42
+In Java, the value of 'F' - 'A' + 10, used to turn a hex letter into its value. :: 15
+In Java, the value digit('7') returns, where static int digit(char c) { return c - '0'; }. :: 7
+In Java, the output of int x = 3; m(x); System.out.print(x); where static void m(int n) { n = n * 2; }. :: 3
+In Java, the output of int x = 3; x = m(x); System.out.print(x); where static int m(int n) { return n * 2; }. :: 6
+In Java, the values of x and y after swap(x, y) with x = 1, y = 2, if swap(int a, int b) swaps its two parameters. :: x = 1, y = 2 (unchanged)
+In Java, what (char)('a' + Math.random() * ('z' - 'a' + 1)) generates. :: A random lowercase letter
+In Java, the slides' general expression for a random character between ch1 and ch2. :: (char)(ch1 + Math.random() * (ch2 - ch1 + 1))
+In Java, the reason the slides add 1 in (int)(Math.random() * (65535 + 1)). :: Math.random() never reaches 1.0, so 65535 is included
+In Java, the problem with static int sign(int n) { if (n > 0) return 1; else if (n == 0) return 0; else if (n < 0) return -1; }. :: Compile error: missing return statement
+In Java, the slides' fix for a value-returning method whose last branch is else if (n < 0) return -1;. :: Delete if (n < 0) so a plain else always returns
+In Java, the output of System.out.println(max(max(3, 9), 5)) with the slides' max. :: 9
+In Java, the call in the slides' better solution that prints the sum from 1 to 10. :: sum(1, 10)
+In Java, the number of times the slides' sum method's loop body runs for sum(35, 45). :: 11
+In Java, the overload that runs for m(5) given m(long x) and m(double x). :: m(long x)
+In Java, the overload that runs for m('a') given m(int x) and m(double x). :: m(int x)
+In Java, whether int max(int a, int b) and double max(int a, int b) can both exist in one class. :: No (a different return type alone is not overloading)
+In Java, whether void f(int a, double b) and void f(double a, int b) can both exist in one class. :: Yes (the parameter lists differ)
+In Java, the output of System.out.print(f(f(1))) where static int f(int x) { return x * x + 1; }. :: 5
+In Java, the output of System.out.print(f(3) + f(0)) where static int f(int x) { return x * x + 1; }. :: 11
+In Java, the output of p(3) where static void p(int n) { if (n > 0) { System.out.print(n); p(n - 1); } }. :: 321
+In Java, the number of activation records on the call stack while main is running max(i, j). :: 2
+In Java, the variables stored in max's activation record in the slides' call-stack trace. :: num1, num2 and result
+In Java, the variables stored in main's activation record in the slides' call-stack trace. :: i, j, k (and args)
+In Java, the value assigned to k in the slides' call-stack trace, where i = 5, j = 2 and k = max(i, j). :: 5
+In Java, the output of int x = 1; System.out.print(x + " " + inc(x) + " " + x); where inc(int n) returns n + 1. :: 1 2 1
+In Java, the output of System.out.print(toChar(66)) where static char toChar(int n) { return (char) n; }. :: B
+In Java, the last letter of the alphabet getRandomUpperCaseLetter() can return. :: Z
+In Java, the problem in static void f() { { int a = 1; } System.out.print(a); }. :: Compile error (a is out of scope)
+In Java, whether one method can declare int x in two sibling, non-nested blocks. :: Yes
+In Java, the output of System.out.print(avg(3, 4)) where static double avg(int a, int b) { return (a + b) / 2; }. :: 3.0
+In Java, the value of avg(3, 4) if avg(int a, int b) returns (a + b) / 2.0. :: 3.5
+In Java, the output of System.out.print(sq(2 + 3)) where static int sq(int n) { return n * n; }. :: 25
+In Java, the output of System.out.print("" + sq(2) + sq(3)) where sq(n) returns n * n. :: 49
+In Java, the output of System.out.print(sq(2) + sq(3) + "") where sq(n) returns n * n. :: 13
+In Java, the term for simple placeholder methods written first while building a program top-down. :: Stubs
+In Java, the two ways to implement a design made by stepwise refinement. :: Top-down and bottom-up
+In Java, the number of activation records on the call stack when main calls a, a calls b, and b is running. :: 3
+In Java, the value of count("banana", 'a') for a method that counts how often a character appears in a string. :: 3
+In Java, the decimal value of hexadecimal 3E8. :: 1000
+In Java, the number of different signatures among void f(int a), void f(int b) and void f(double a). :: 2
+In Java, the output of System.out.print(sub(sub(10, 3), 2)) where sub(int a, int b) returns a - b. :: 5
+In Java, the character getRandomCharacter('a', 'a') always returns. :: 'a'
+In Java, the output of System.out.print(isPrime(1)) for a correctly written prime-testing method. :: false
+In this Java method header, what is the part marked D? {img:java-header.svg} :: The formal parameters (parameter list)
+
+## 400
+In Java, the decimal value of hexadecimal 1000. :: 4096
+In Java, the decimal value of hexadecimal C0DE. :: 49374
+In Java, the decimal value of hexadecimal FACE. :: 64206
+In Java, the slides' Pay method's result for a rate of 15 and 60 hours. :: 1050.0
+In Java, the printed result of the slides' Pay method, where int x times int y is stored in a double, for a rate of 7 and 40 hours. :: 280.0
+In Java, the overload that runs for m(5) given m(double x) and m(Integer x). :: m(double x) (widening beats boxing)
+In Java, the overload that runs for m(5, 5) given m(int a, double b) and m(double a, double b). :: m(int a, double b) (the most specific)
+In Java, the output of System.out.print(f(f(3))) where static int f(int n) { int r = 0; for (int i = 1; i <= n; i++) r += i; return r; }. :: 21
+In Java, the output of int a = 1; int b = m(a); System.out.print(a + " " + b); where static int m(int a) { a += 5; return a * 2; }. :: 1 12
+In Java, the output of int x = 5; m(x); System.out.print(x); where static void m(int x) { x = 10; System.out.print(x); }. :: 105
+In Java, the number of times "Hi" prints in for (int i = 1; i <= 3; i++) hi(i); where hi(n) prints "Hi" n times. :: 6
+In Java, the output of System.out.print(g(g(g(7)))) where static int g(int n) { return n % 2 == 0 ? n / 2 : 3 * n + 1; }. :: 34
+In Java, the output of System.out.print(isEven(-4) + " " + isEven(-3)) where isEven(n) returns n % 2 == 0. :: true false
+In Java, the value of isOdd(-3) where static boolean isOdd(int n) { return n % 2 == 1; }. :: false (-3 % 2 is -1)
+In Java, the largest value (int)(Math.random() * 100) + 50 can give. :: 149
+In Java, the range of int values of (int)(ch1 + Math.random() * (ch2 - ch1 + 1)) for ch1 = 'a', ch2 = 'c'. :: 97 to 99
+In Java, whether max(1, 2) compiles when only max(int num1, double num2) is declared. :: Yes (2 is widened to double)
+In Java, the output of System.out.println(max(1, 2)) when only double max(int num1, double num2) is declared. :: 2.0
+In Java, the output of int x = 2; x = twice(x) + twice(x); System.out.print(x); where twice(n) returns 2 * n. :: 8
+In Java, the output of System.out.print(next() + next() * next()) where next() returns ++counter and counter starts at 0. :: 7
+In Java, the output of System.out.print(next() - next()) where next() returns ++counter and counter starts at 0. :: -1
+In Java, the decimal value of hexadecimal 1A3. :: 419
+In Java, the running value after processing "AB" when the slides' Horner method converts hexadecimal ABCD. :: 171
+In Java, the running value after processing "ABC" when the slides' Horner method converts hexadecimal ABCD. :: 2748
+In Java, the output of System.out.print(half(7)) where static double half(int n) { return n / 2; }. :: 3.0
+In Java, the output of System.out.print(half(7.9)) where static int half(double d) { return (int) d / 2; }. :: 3
+In Java, the output of show('A') given show(double d) printing "double" and show(int i) printing "int". :: int
+In Java, the output of show(5L) given show(double d) printing "double" and show(int i) printing "int". :: double
+In Java, the output of show(5.0f) given show(double d) printing "double" and show(int i) printing "int". :: double
+In Java, the number of different signatures among f(int a, int b), f(int x, int y), f(int a, double b) and f(double a, int b). :: 3
+In Java, the output of System.out.print(f(f(1, 2), 3)) where static int f(int a, int b) { return a * 10 + b; }. :: 123
+In Java, the output of System.out.print(f(5)) where static int f(int n) { if (n <= 1) return 1; return n * f(n - 1); }. :: 120
+In Java, the output of int i = 0; System.out.print(add(i++, i++)); where add(a, b) returns a + b. :: 1
+In Java, the output of int i = 5; System.out.print(sub(i, ++i)); where sub(a, b) returns a - b. :: -1
+In Java, the salary the slides' Pay program prints for a rate of 10 and 44 hours. :: 460.0
+In Java, the result of calling Pay(10.5, 40) for the slides' Pay(int x, int y). :: Compile error (a double cannot be passed to an int parameter)
+In Java, the output of System.out.print(Pay('A', 1)) for the slides' Pay(int x, int y). :: 65.0
+In Java, the number of activation records on the stack at the deepest point when main calls f(4), and f(n) calls f(n - 1) until n is 0. :: 6
+In Java, the error thrown when a method keeps calling itself and never stops. :: StackOverflowError
+In Java, the output of int n = 1; m(n); m(n); System.out.print(n); where static void m(int n) { n++; System.out.print(n); }. :: 221
+In Java, the output of int n = 1; n = m(n); n = m(n); System.out.print(n); where static int m(int n) { return ++n; }. :: 3
+In Java, the value of Character.toUpperCase('b') - 'A' + 10, used in a hex conversion method. :: 11
+In Java, the value of Integer.parseInt("FF", 16). :: 255
+In Java, the value of Integer.toHexString(255). :: ff
+In Java, the value of Integer.toHexString(43981). :: abcd
+In Java, whether a method's local variable keeps its value between two calls of that method. :: No (it is created fresh each call)
+In Java, the number of different characters getRandomLowerCaseLetter() can return. :: 26
+In Java, the number of different characters getRandomCharacter('0', '9') can return. :: 10
+In Java, the output of int a = 4; f(a); System.out.print(a); where static int f(int x) { x = x * 2; return x; }. :: 4
+In Java, the value of Pay(x, y) for x = 9 and y = 41 in the slides' Pay method. :: 373.5
+
+## 500
+In Java, the reason max(1, 2) is a compile error when both max(int, double) and max(double, int) exist. :: Neither method is more specific than the other
+In Java, the overload that runs for m(5) given m(long x) and m(Integer x). :: m(long x)
+In Java, the overload that runs for m(5) given m(Object x) and m(double x). :: m(double x)
+In Java, the overload that runs for m(5) given m(Integer x) and m(int... x). :: m(Integer x) (boxing is tried before varargs)
+In Java, the overload that runs for m(null) given m(String s) and m(Object o). :: m(String s) (the most specific)
+In Java, the result of m(null) given m(String s) and m(Integer i). :: Compile error (ambiguous)
+In Java, the value of f(-2) where static int f(int n) { while (true) { if (n > 0) return n; n++; } }. :: 1 (it compiles, since while (true) never falls through)
+In Java, whether static int f(boolean b) { if (b) return 1; if (!b) return 0; } compiles. :: No (missing return statement)
+In Java, the output of System.out.print(f(9876)) where static int f(int n) { return n == 0 ? 0 : n % 10 + f(n / 10); }. :: 30
+In Java, the output of System.out.print(bin(19)) where static String bin(int n) { return n < 2 ? "" + n : bin(n / 2) + n % 2; }. :: 10011
+In Java, the output of System.out.print(f() * f() - f()) where static int f() { c += 2; return c; } and c starts at 0. :: 2
+In Java, the output of System.out.print(a(1) + a(2)) where static int a(int x) { System.out.print("a"); return x; }. :: aa3
+In Java, the output of if (f() && t()) System.out.print("!"); where f() prints F and returns false, and t() prints T and returns true. :: F
+In Java, the output of if (t() || f()) System.out.print("!"); where t() prints T and returns true, and f() prints F and returns false. :: T!
+In Java, the decimal value of hexadecimal 7FFFFFFF. :: 2147483647 (Integer.MAX_VALUE)
+In Java, the result of Integer.parseInt("FFFFFFFF", 16). :: NumberFormatException (too big for an int)
+In Java, the value of (int) Long.parseLong("FFFFFFFF", 16). :: -1
+In Java, the slides' Pay method's result for a rate of 3 and 43 hours. :: 133.5
+In Java, the slides' Pay method's result for a rate of 10 and -5 hours. :: -50.0
+In Java, the output of System.out.print(Pay(100000000, 40)) for the slides' Pay method, which computes p = x*y with ints. :: -2.94967296E8 (int overflow)
+In Java, the output of String t = "Hi"; m(t); System.out.print(t); where static void m(String s) { s = s + "!"; }. :: Hi
+In Java, the output of StringBuilder sb = new StringBuilder("Hi"); m(sb); System.out.print(sb); where m appends "!". :: Hi!
+In Java, the number of activation records at the deepest point when main calls naive fib(4), with fib(n) = fib(n - 1) + fib(n - 2) and base case n < 2. :: 5
+In Java, the total number of fib calls made by naive recursive fib(5), counting the first call. :: 15
+In Java, the output of System.out.print(f(100)) where static int f(int n) { if (n == 0) return 0; return f(n - 1) + n; }. :: 5050
+In Java, the output of pr(3); pr(3L); pr(3f); where pr(int) prints I, pr(long) prints L and pr(double) prints D. :: ILD
+In Java, the output of pr('3'); pr((byte) 3); pr(3.0); where pr(int) prints I, pr(long) prints L and pr(double) prints D. :: IID
+In Java, the output of System.out.println(Math.max(1, 2.0)). :: 2.0
+In Java, the output of System.out.print(m(5 / 2) + m(5 / 2.0)) where int m(int x) and double m(double x) both return x. :: 4.5
+In Java, the characters (char)('a' + Math.random() * ('z' - 'a')) can produce, missing the + 1. :: 'a' to 'y' ('z' never appears)
+In Java, the output of f(); System.out.print(x); where static int x = 10; and static void f() { int x = 5; x++; }. :: 10
+In Java, whether static void f() { int x = 1; { int x = 2; } } compiles. :: No (x is redeclared in a nested block)
+In Java, whether static void f() { { int x = 1; } int x = 2; } compiles. :: Yes (the first x is already out of scope)
+In Java, whether static void f() { for (int i = 0; i < 3; i++) { } int i = 5; } compiles. :: Yes
+In Java, whether static void f() { int i = 5; for (int i = 0; i < 3; i++) { } } compiles. :: No (i is already defined)
+In Java, the output of System.out.print(f(5)) where static int f(int x) { return x++; }. :: 5
+In Java, the output of System.out.print(f(5)) where static int f(int x) { return x++ + ++x; }. :: 12
+In Java, the number of times "x" prints for p(3) where static void p(int n) { if (n <= 0) return; System.out.print("x"); p(n - 1); p(n - 1); }. :: 7
+In Java, the output of p(3) where static void p(int n) { if (n > 0) { p(n - 1); System.out.print(n); } }. :: 123
+In Java, the output of p(3) where static void p(int n) { if (n > 0) { System.out.print(n); p(n - 2); System.out.print(n); } }. :: 3113
+In Java, the value of Integer.toHexString(65535). :: ffff
+In Java, the value of Integer.toHexString(-1). :: ffffffff
+In Java, whether int f(int a) and int f(final int a) can both exist in one class. :: No (they have the same signature)
+In Java, the output of System.out.print(f(2)) given static long f(long x) { return x * 10; } and static int f(double x) { return 1; }. :: 20
+In Java, the output of System.out.print(next('z')) where static char next(char c) { return (char)(c + 1); }. :: {
+In Java, the output of System.out.print(next('A') + next('B')) where next(char c) returns (char)(c + 1). :: 133
+In Java, the output of System.out.print("" + next('A') + next('B')) where next(char c) returns (char)(c + 1). :: BC
+In Java, the value a hexadecimal-to-decimal method returns for "FFF". :: 4095
+In Java, the day of the week of January 1, 1800, the start date the textbook's PrintCalendar counts from. :: Wednesday
+In Java, the leap-year test used by the PrintCalendar case study. :: year % 400 == 0 || (year % 4 == 0 && year % 100 != 0)
+In Java, the digit a left-to-right Horner loop processes first when converting hexadecimal "ABCD". :: A (the leftmost digit)

@@ -1,0 +1,273 @@
+id: geen2211-py-decisions
+name: Python: Decisions
+group: engineering
+course: GEEN2211
+courseName: Engineering Computing
+sub: Python
+
+## 100
+In Python, the keyword that starts a decision statement. :: if
+In Python, the keyword for the branch that runs when no earlier condition was True. :: else
+In Python, the keyword short for "else if". :: elif
+In Python, the punctuation mark that must end every if, elif and else line. :: Colon (:)
+In Python, instead of curly braces, this shows which statements belong to an if block. :: Indentation
+In Python, the two Boolean values, spelled with capital letters. :: True and False
+In Python, the name of the data type of the value 5 > 3. :: bool
+In Python, the logical operator that gives True only when both sides are True. :: and
+In Python, the logical operator that gives True when at least one side is True. :: or
+In Python, the logical operator that turns True into False and False into True. :: not
+In Python, the comparison operator that means "is equal to". :: ==
+In Python, the comparison operator that means "is not equal to". :: !=
+In Python, the comparison operator that means "greater than or equal to". :: >=
+In Python, an if statement written inside the block of another if. :: Nested if
+In Python, a value that counts as True in an if condition, such as a non-empty string. :: Truthy value
+In Python, a value that counts as False in an if condition, such as 0 or "". :: Falsy value
+The name of the Python one-line form A if condition else B. :: Conditional expression (ternary)
+In Python, the number of spaces per indent level that the PEP 8 style guide recommends. :: 4
+In Python, the output of: temp = 38; if temp > 37.5: print("You have a fever"). :: You have a fever
+In Python, the output of: score = 62; if score >= 60: print("Pass") else: print("Fail"). :: Pass
+In Python, how many of the two blocks of an if/else run each time. :: Exactly one
+In Python, how many conditions an else clause has. :: None (else has no condition of its own)
+In Python, the statement that does nothing, used as a placeholder for an empty if block. :: pass
+In Python, the kind of error you get when an if line is missing its colon. :: SyntaxError
+In Python, the kind of error you get when the line after if x > 0: is not indented at all. :: IndentationError
+In Python, is the number 0 truthy or falsy? :: Falsy
+In Python, is the empty string "" truthy or falsy? :: Falsy
+In Python, is an empty list [] truthy or falsy? :: Falsy
+In Python, the built-in function that converts any value to True or False. :: bool()
+In Python, the built-in function that reads a line the user types, often tested by an if. :: input()
+In Python, the function that turns typed text into a whole number before you compare it. :: int()
+In Python, fill in the even test: if n % 2 ___ 0: :: ==
+In Python, the value of 7 > 3. :: True
+In Python, the value of 4 == 5. :: False
+In Python, the keyword that may appear many times in one if chain, each with its own condition. :: elif
+In Python, the clause that must come last in an if chain, when it is used. :: else
+In Python, the output of: x = 5; if x > 0: print("Positive"). :: Positive
+In Python, how many elif clauses one if statement may have. :: Any number (zero or more)
+In Python, the special value meaning "no value", which is falsy. :: None
+In Python, the operator that tests whether an item is inside a list or a string. :: in
+In Python, the two-word operator that tests that an item is NOT inside a sequence. :: not in
+In Python, the operator that tests whether two names refer to the very same object. :: is
+In Python, the recommended way to write the test "x is None" in an if. :: if x is None:
+In Python, the name for an expression in an if line that evaluates to True or False. :: Condition (Boolean expression)
+In Python, the kind of program flow where only some statements run, depending on a condition. :: Selection (decision or branching)
+In Python, the statement added in version 3.10 that compares a value against several patterns. :: match
+In Python, the keyword that begins each pattern inside a match statement. :: case
+In Python, the value of not True. :: False
+In Python, the value of True and False. :: False
+In Python, the value of True or False. :: True
+
+## 200
+In Python, the output of marks = 85 with: if marks >= 90: g = "A" elif marks >= 80: g = "B" elif marks >= 70: g = "C" else: g = "F"; print(g). :: B
+In Python, fill in: in an if/elif chain, Python runs only the ___ branch whose condition is True. :: First
+In Python, the output of: age = 20; status = "adult" if age >= 18 else "minor"; print(status). :: adult
+In Python, the output of n = -4 with: if n > 0: print("Positive") elif n < 0: print("Negative") else: print("Zero"). :: Negative
+In Python, the output of n = 0 with: if n > 0: print("Positive") elif n < 0: print("Negative") else: print("Zero"). :: Zero
+In Python, the output of: age = 20; has_id = True; if age >= 18 and has_id: print("Entry allowed"). :: Entry allowed
+In Python, the output of: x = 10; if x % 2 == 0: print("even") else: print("odd"). :: even
+In Python, the output of: x = 7; print("even" if x % 2 == 0 else "odd"). :: odd
+In Python, the value of 3 < 5 < 7. :: True (a chained comparison)
+In Python, the value of 5 < 3 or 2 < 4. :: True
+In Python, the value of not (4 > 2). :: False
+In Python, the single chained comparison that tests x is from 1 to 10 inclusive. :: 1 <= x <= 10
+In Python, the value of bool(0). :: False
+In Python, the value of bool("hello"). :: True
+In Python, the value of bool(None). :: False
+In Python, the value of bool(-1). :: True
+In Python, why if x = 5: is an error. :: = assigns; comparison needs == (SyntaxError)
+In Python, the output of: name = ""; if name: print("Hi") else: print("Empty"). :: Empty
+In Python, the output of: x = 3; if x > 5: print("big") followed by an unindented print("done"). :: done
+In Python, the output of: if "a" in "cat": print("yes") else: print("no"). :: yes
+In Python, the value of "z" in "pizza". :: True
+In Python, the value of 3 in [1, 2, 3]. :: True
+In Python, whether the condition 4 not in [1, 2, 3] is True or False. :: True
+In Python, in an if/elif chain that assigns letter grades from marks, the case to check first. :: The strictest one (the highest mark)
+In Python, the condition that tests whether n is divisible by 5. :: n % 5 == 0
+In Python, the output of logged_in = True, is_admin = False with: if logged_in: if is_admin: print("Admin panel") else: print("User dashboard") else: print("Please log in"). :: User dashboard
+In Python, the output of logged_in = False, is_admin = True with: if logged_in: if is_admin: print("Admin panel") else: print("User dashboard") else: print("Please log in"). :: Please log in
+In Python, the value of 10 == 10.0. :: True
+In Python, the value of "5" == 5. :: False
+In Python, the truth value of the condition "apple" < "banana" in an if. :: True
+In Python, the output of: x = 15; if x > 10: print("A"); then a separate if x > 5: print("B"). :: A B (on two lines)
+In Python, the output of: x = 15; if x > 10: print("A") elif x > 5: print("B"). :: A
+In Python, the output of: a, b = 4, 9; print(a if a > b else b). :: 9
+In Python, the output of: t = 25; if t < 0: print("freezing") elif t < 20: print("cool") else: print("warm"). :: warm
+In Python, the type of value input() always returns, so you must convert it before comparing numbers. :: A string (str)
+In Python, the value of not 0. :: True
+In Python, the value of not "". :: True
+In Python, the short if line that runs its block only when the list items is empty. :: if not items:
+In Python, fill in the leap-year test: y % 4 == 0 and y % 100 != 0 ___ y % 400 == 0 :: or
+In Python, fill in the triangle test for sides a, b, c: a + b > c and a + c > b and ___ :: b + c > a
+In Python, the output of: x = 0; if x: print("yes") else: print("no"). :: no
+In Python, the output of: x = 5; if x > 3 and x < 10: print("in range"). :: in range
+In Python, the output of: if None: print("A") else: print("B"). :: B
+In Python, the operator you should use, == or is, to compare two numbers by value. :: ==
+In Python, the output of: x = 4; if x > 2: if x > 3: print("C") else: print("D"). :: C
+In Python, the output of: cmd = "stop"; match cmd: case "go": print(1) case "stop": print(2) case _: print(3). :: 2
+In Python, the pattern that catches any value in a match statement, like a default case. :: case _ (the wildcard)
+In Python, the error raised when you compare int(input()) and the user typed "abc". :: ValueError
+In Python, the usual tool to simplify a deeply nested if inside an if. :: Combine the tests with and (or use elif)
+In Python, the value an if statement returns, unlike a conditional expression. :: Nothing (an if statement is not an expression)
+Which Python keyword handles this flowchart's second diamond? {img:fc-sign.svg} :: elif
+
+## 300
+In Python, the output of: x = 7; if x > 5: print("A") elif x > 3: print("B") else: print("C"). :: A
+In Python, the output of: x = 7; if x > 3: print("B") elif x > 5: print("A"). :: B
+In Python, the output of marks = 90 with: if marks >= 90: g = "A" elif marks >= 80: g = "B" elif marks >= 70: g = "C" else: g = "F"; print(g). :: A
+In Python, the output of marks = 79.5 with: if marks >= 90: g = "A" elif marks >= 80: g = "B" elif marks >= 70: g = "C" else: g = "F"; print(g). :: C
+In Python, the output of marks = 69 with: if marks >= 90: g = "A" elif marks >= 80: g = "B" elif marks >= 70: g = "C" else: g = "F"; print(g). :: F
+In Python, the output of y = 1900 with: if y % 4 == 0 and y % 100 != 0 or y % 400 == 0: print("Leap") else: print("Not leap"). :: Not leap
+In Python, the output of y = 2000 with: if y % 4 == 0 and y % 100 != 0 or y % 400 == 0: print("Leap") else: print("Not leap"). :: Leap
+In Python, the value of bool("0"). :: True (any non-empty string is truthy)
+In Python, the value of bool(" "). :: True
+In Python, the value of bool(0.0). :: False
+In Python, the value of bool([0]). :: True (the list is not empty)
+In Python, the value of bool({}). :: False
+In Python, the value of bool("False"). :: True
+In Python, the value of 5 if 0 else 6. :: 6
+In Python, the value of "yes" if [] else "no". :: 'no'
+In Python, the value of 1 < 3 > 2. :: True
+In Python, the value of (3 > 2) > 1. :: False (True > 1 is False)
+In Python, the output of: x = 10; if x > 5: x -= 3; then a separate if x > 5: x -= 3; then print(x). :: 4
+In Python, the output of: x = 10; if x > 5: x -= 3 elif x > 2: x -= 3; then print(x). :: 7
+In Python, the value of 0 or "hi". :: 'hi'
+In Python, the value of 5 and 0. :: 0
+In Python, the value of "" or "default". :: 'default'
+In Python, the value of 3 and 4. :: 4
+In Python, with x = 0, why x != 0 and 10 / x > 1 gives False instead of a ZeroDivisionError. :: and stops at the first False side (short-circuit)
+In Python, the output of: n = -3; print("Positive" if n > 0 else "Negative" if n < 0 else "Zero"). :: Negative
+In Python, the output of: n = 0; print("Positive" if n > 0 else "Negative" if n < 0 else "Zero"). :: Zero
+In Python, the output of: x, y = 5, 10; if x > 3 or y < 5: print("ok") else: print("no"). :: ok
+In Python, the output of: x, y = 5, 10; if not (x > 3 and y < 5): print("ok") else: print("no"). :: ok
+In Python, by De Morgan's law, not (a and b) is the same as this. :: not a or not b
+In Python, by De Morgan's law, not (a or b) is the same as this. :: not a and not b
+In Python, the value of not 1 == 2. :: True (not applies after ==)
+In Python, the value of 0 == False. :: True
+In Python, the value of "" == False. :: False (falsy does not mean equal to False)
+In Python, the value of None == 0. :: False
+In Python, the output of: age = 17; has_id = True; if not has_id or age < 18: print("Entry denied") else: print("Entry allowed"). :: Entry denied
+In Python, the output of: x = 12; if x % 3 == 0 and x % 4 == 0: print("both") elif x % 3 == 0: print("three") else: print("neither"). :: both
+In Python, the output of: x = 9; if x % 3 == 0 and x % 4 == 0: print("both") elif x % 3 == 0: print("three") else: print("neither"). :: three
+In Python, the output of n = 15 with: if n % 15 == 0: print("FizzBuzz") elif n % 3 == 0: print("Fizz") elif n % 5 == 0: print("Buzz"). :: FizzBuzz
+In Python, the output of n = 15 with: if n % 3 == 0: print("Fizz") elif n % 5 == 0: print("Buzz") elif n % 15 == 0: print("FizzBuzz"). :: Fizz
+In Python, the output of: x = -8; print(x if x >= 0 else -x). :: 8
+In Python, the output of: t = 37.5; if t > 37.5: print("Fever") else: print("Normal"). :: Normal
+In Python, the output of: s = "Ada"; if s[0] == "A": print("starts with A") else: print("other"). :: starts with A
+In Python, the output of: a = b = 3; print("same" if a == b else "different"). :: same
+In Python, the output of: x = 4; match x: case 1 | 2 | 3: print("small") case _: print("big"). :: big
+In Python, the symbol that joins alternatives in one match pattern, as in case 1 | 2. :: | (vertical bar, meaning or)
+In Python, the extra if test written after a case pattern, as in case n if n < 0: :: A guard
+In Python, the output of: x = 3; result = "odd" if x % 2 else "even"; print(result). :: odd
+In Python, the value of 10 if None else 20. :: 20
+In Python, the output of: temp = 36; if temp > 37.5: print("Fever") followed by an unindented print("Drink water"). :: Drink water
+In Python, the output of: x = 6; if x % 2 == 0: print("even", end=" "); then a separate if x % 3 == 0: print("three"). :: even three
+In Python, the value of "a" in ["abc", "d"]. :: False (in checks whole items of a list)
+In Python, the value of "ab" in "abc". :: True (in finds substrings of a string)
+In Python, the condition that tests x is a multiple of 3 but not of 6. :: x % 3 == 0 and x % 6 != 0
+In Python, the output of: x = 10; if x > 5: pass; then an unindented print("end"). :: end
+In Python, the error raised by if score > 50: when score was never assigned. :: NameError
+
+## 400
+In Python, the value of 0.1 + 0.2 == 0.3. :: False (floating-point rounding)
+In Python, the math module function that safely tests two floats for being nearly equal. :: math.isclose()
+In Python, the value of [] == False. :: False ([] is falsy but not equal to False)
+In Python, the value of "10" > "9". :: False (strings compare character by character)
+In Python, the value of "abc" < "abd". :: True
+In Python, the value of 2 < 3 == 3. :: True (means 2 < 3 and 3 == 3)
+In Python, the value of 1 < 2 > 3. :: False
+In Python, the output of: x = 5; if x > 3: if x > 7: print("A") else: print("B"), where else lines up with the inner if. :: B
+In Python, the output of: x = 2; if x > 3: if x > 7: print("A") else: print("B"), where else lines up with the outer if. :: B
+In Python, the output of: x = 5; if x > 3: if x > 7: print("A"), then else: print("B") lined up with the outer if. :: (nothing is printed)
+In Python, the output of: x, y = 0, 5; if x and y / x > 1: print("big") else: print("safe"). :: safe
+In Python, the value of 1 if "False" else 2. :: 1
+In Python, the value of True == 1. :: True
+In Python, the value of 2 or 3 and 0. :: 2 (and binds tighter: 2 or 0)
+In Python, the value of (2 or 3) and 0. :: 0
+In Python, the value of not 2 or 3. :: 3 (False or 3)
+In Python, the output of: a = [1]; b = [1]; print(a == b, a is b). :: True False
+In Python, the output of: x = "5"; if x == 5: print("number") elif x == "5": print("text"). :: text
+In Python, the value of "B" > "a". :: False (uppercase codes are smaller)
+In Python, the output of marks = 95 with: if marks >= 70: g = "C" elif marks >= 80: g = "B" elif marks >= 90: g = "A"; print(g). :: C
+In Python, the value of [] or [0]. :: [0]
+In Python, the value of "" and 5. :: '' (the empty string)
+In Python, the value of 0 or None. :: None
+In Python, the value printed by: x = 7; print(0 < x < 5). :: False
+In Python, the value of 5 > 3 > 1 > 0. :: True
+In Python, the output of: match (2, 3): case (0, y): print(y) case (x, 3): print(x). :: 2
+In Python, the output of: n = -5; match n: case 0: print("zero") case x if x < 0: print("neg") case _: print("pos"). :: neg
+In Python, the output of: a, b = 5, 5.0; print(a == b, type(a) == type(b)). :: True False
+In Python, the value of len("") == 0 and "empty". :: 'empty'
+In Python, the output of: a, b, c = 3, 8, 5; print(a if a > b and a > c else b if b > c else c). :: 8
+In Python, the output of: x = -0.0; print("zero" if x == 0 else "nonzero"). :: zero
+In Python, the value of not not "hi". :: True
+In Python, the value of bool("   ".strip()). :: False (strip leaves an empty string)
+In Python, the error raised when one if block indents with a tab and the next line with spaces. :: TabError
+In Python, the output of y = 2024 with: if y % 4 == 0 and y % 100 != 0 or y % 400 == 0: print("Leap") else: print("Not leap"). :: Leap
+In Python, the output of y = 2100 with: if y % 4 == 0 and y % 100 != 0 or y % 400 == 0: print("Leap") else: print("Not leap"). :: Not leap
+In Python, the output of: x = 3; if x > 1: print("a", end="") elif x > 2: print("b", end=""); then a separate if x > 2: print("c"). :: ac
+In Python, how many branches of an if/elif/elif chain with no else run when every condition is False. :: 0 (none)
+In Python, the output of a triangle check with sides 1, 2, 3: if a + b > c and a + c > b and b + c > a: print("valid") else: print("invalid"). :: invalid
+In Python, the operator := added in version 3.8, which assigns inside a condition, is nicknamed this. :: The walrus operator
+In Python, the output of: x = 5; if (y := x * 2) > 8: print(y). :: 10
+In Python, the value of (not True) == False. :: True
+In Python, the value of not (True and not False). :: False
+In Python, the value of "abc" == "ABC".lower(). :: True
+In Python, the output of: x = None; if x == 0: print("zero") elif not x: print("falsy") else: print("other"). :: falsy
+In Python, the output of: x = 0; if x is None: print("A") elif x == False: print("B") else: print("C"). :: B
+In Python, the value of None == False. :: False
+In Python, the error raised by 3 < "4". :: TypeError
+In Python, the value of "" < "a". :: True (the empty string sorts first)
+In Python, the value of [1, 2] < [1, 3]. :: True
+
+## 500
+In Python, the value of not [] == False. :: True (it is not ([] == False))
+In Python, the value of False == False in [False]. :: True (chained: both comparisons hold)
+In Python, the value of 1 in [1, 2] == True. :: False (chained: [1, 2] == True fails)
+In Python, the value of True + True == 2. :: True
+In Python, the value of isinstance(True, int). :: True (bool is a subclass of int)
+In Python, the value of 0.1 * 3 == 0.3. :: False
+In Python, the value of bool(float("nan")). :: True (NaN is not zero)
+In Python, the value of float("nan") == float("nan"). :: False (NaN is not equal to anything)
+In Python, how many years from 1896 to 1904 inclusive pass the test y % 4 == 0 and y % 100 != 0 or y % 400 == 0. :: 2 (1896 and 1904; 1900 fails)
+In Python, the output of: x = 5; y = x > 3 and "big" or "small"; print(y). :: big
+In Python, the output of: x = 1; y = x > 3 and "big" or "small"; print(y). :: small
+In Python, the output of: x = 5; y = x > 3 and "" or "fallback"; print(y). :: fallback (because "" is falsy)
+In Python, the value of [] and 1/0. :: [] (1/0 is never evaluated)
+In Python, the value of 1 or 1/0. :: 1 (1/0 is never evaluated)
+In Python, the value of 0 and 1/0 or 5. :: 5
+In Python, the value of not 0 and 3. :: 3
+In Python, the value of "a" < "B". :: False (ord 97 > ord 66)
+In Python, the output of: x = 10; x = x if x < 5 else x - 5 if x < 20 else 0; print(x). :: 5
+In Python, the value of "abc" < "abcd". :: True (a prefix sorts first)
+In Python, whether the condition (1, 2, 3) < (1, 2) is True or False. :: False
+In Python, the output of: match (3, -3): case (x, y) if x == -y: print("opposite") case _: print("other"). :: opposite
+In Python, the output of: point = (0, 5); match point: case (0, 0): print("origin") case (0, y): print(f"y={y}") case _: print("other"). :: y=5
+In Python, what a bare-name pattern such as case x: does in a match statement. :: Matches anything and binds the value to x
+In Python, the output of: color = "red"; RED = "blue"; match color: case RED: print("caught", RED). :: caught red (RED is a capture, not a constant)
+In Python, the error raised when case x: comes before other cases in the same match. :: SyntaxError (it makes later patterns unreachable)
+In Python, the value of 2 ** 3 == 8 > 7. :: True
+In Python, the value of -1 if -1 else 1. :: -1 (any nonzero number is truthy)
+In Python, the output of: x = 15; print("Fizz" * (x % 3 == 0) + "Buzz" * (x % 5 == 0) or str(x)). :: FizzBuzz
+In Python, the output of: x = 7; print("Fizz" * (x % 3 == 0) + "Buzz" * (x % 5 == 0) or str(x)). :: 7
+In Python, the value of 5 == 5.0 == True. :: False (5.0 == True fails)
+In Python, the value of 1 == 1.0 == True. :: True
+In Python, the value of (0.1 + 0.2) - 0.3 < 1e-9. :: True
+In Python, the value of "Yes" if "" or 0 else "No". :: 'No'
+In Python, the value of [] is []. :: False (two different list objects)
+In Python, the value of True in [1]. :: True (True == 1)
+In Python, the value of 0 in [False]. :: True (0 == False)
+In Python, the value of not 1 + 1 == 3. :: True (it is not (2 == 3))
+In Python, the output of: x = 0; print("A" if x else "B" if x == 0 else "C"). :: B
+In Python, the output of: x = 5; if x > 2 or 1/0: print("ok"). :: ok (1/0 is skipped)
+In Python, the output of: x = 1; if x > 2 or 1/0: print("ok"). :: ZeroDivisionError
+In Python, the output of: x = 7; print((x > 5) + (x > 6) + (x > 7)). :: 2
+In Python, the output of: a = 0; b = a or 10; c = a and 10; print(b, c). :: 10 0
+In Python, the output of: s = "Ada"; print("long" if len(s) > 3 else "short" if s else "empty"). :: short
+In Python, the output of: n = 7; print(["even", "odd"][n % 2]). :: odd
+In Python, the output of: x = 3; print({True: "yes", False: "no"}[x > 2]). :: yes
+In Python, the output of: x = 2; match x: case int() if x > 5: print("big int") case int(): print("int") case _: print("other"). :: int
+In Python, the output of: data = [1, 2, 3]; match data: case [first, *rest]: print(first, rest). :: 1 [2, 3]
+In Python, the value of 3 > 2 == True. :: False (it means 3 > 2 and 2 == True)
+In Python, the value of "" or [] or 0. :: 0 (or returns the last operand when all are falsy)
+In Python, the value of "a" and "b" and "c". :: 'c' (and returns the last operand when all are truthy)
+In Python, the value of min(3, 7) if 3 > 7 else max(3, 7). :: 7

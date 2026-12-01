@@ -1,0 +1,270 @@
+id: geen2211-ml-regression
+name: ML: Linear Regression
+group: engineering
+course: GEEN2211
+courseName: Engineering Computing
+sub: Machine Learning
+
+## 100
+In linear regression, the gap between a measured value and the value the line predicts. :: Residual
+The regression method that picks the line with the smallest sum of squared residuals. :: Least squares
+In the line equation y = mx + c, the letter that stands for the slope. :: m
+In the line equation y = mx + c, the letter that stands for the intercept. :: c
+On a fitted line, how much y changes for each unit of x. :: The slope
+The place where a fitted line crosses x = 0. :: The intercept
+The material property given by the slope of a stress-strain line. :: Young's modulus (E)
+The number from 0 to 1 that says how much of the data's variation a fitted line explains. :: R² (R-squared)
+Using a fitted line to predict a value between the points you measured. :: Interpolation
+Using a fitted line to predict a value beyond the range you measured. :: Extrapolation
+Of interpolation and extrapolation, the one the regression lesson calls safe. :: Interpolation
+The machine-learning model the lesson calls the simplest there is: a straight line through data. :: Linear regression
+The scikit-learn class used to fit a straight line in Python. :: LinearRegression
+The scikit-learn module that LinearRegression is imported from. :: sklearn.linear_model
+The scikit-learn method that finds the best line for the data you give it. :: .fit()
+The scikit-learn method that uses the fitted line to answer a new question. :: .predict()
+The attribute of a fitted LinearRegression that holds the slope. :: coef_
+The attribute of a fitted LinearRegression that holds the intercept. :: intercept_
+The MATLAB function the regression lesson calls the quick route to fitting a line. :: polyfit
+The MATLAB function that fits a line and prints a full statistical summary. :: fitlm
+In MATLAB's polyfit(strain, stress, 1), the meaning of the 1. :: Degree 1, a straight line
+In machine learning, the input variable a model uses, such as strain in the lesson. :: Feature
+In machine learning, the output variable a model predicts, such as stress in the lesson. :: Label (target)
+In linear regression, residual = measured value minus ___. :: The value the line predicts
+In linear regression, a residual of zero means the line does this at that point. :: Passes exactly through it
+In linear regression, a positive residual means the line sat too ___ at that point. :: Low
+In linear regression, a negative residual means the line sat too ___ at that point. :: High
+To turn residuals into one score for a line, you square them and then do this. :: Add them up
+In least squares, the best line is the one with the ___ score. :: Lowest
+An R² very close to 1 means the points sit almost exactly ___. :: On the line
+The habit that catches all four regression pitfalls: plot this on top of your measured points. :: The fitted line
+The regression lesson's warning: "Correlation is not a ___." :: Mechanism (it is not proof of cause)
+A single reading that sits far away from all the others. :: Outlier
+The number of points that always give a perfect line and an R² of 1. :: Two
+In the lesson's tensile test, the quantity on the x-axis. :: Strain
+In the lesson's tensile test, the quantity on the y-axis. :: Stress
+The unit of stress in the lesson's tensile test data. :: MPa (megapascals)
+The number of readings in the lesson's tensile test dataset. :: Four
+The Python library imported as np in the regression code. :: NumPy
+The scikit-learn dataset of 442 patients used in the regression lesson. :: The diabetes dataset (load_diabetes)
+The online repository from which the Auto MPG and Concrete lab datasets download. :: UCI Machine Learning Repository
+The Python library imported as pd to read a downloaded CSV in the regression lab. :: pandas
+The pandas method that drops rows with missing values, used on the Auto MPG data. :: dropna()
+The MATLAB function written as ___(mdl, 2.5) to get a prediction from a fitlm model. :: predict
+"Fitting a model" means finding the bottom of this curve of score against slope. :: The valley (the minimum)
+Squaring residuals stops positive and negative misses from doing this. :: Cancelling each other out
+The ideal intercept of a stress-strain fit, since no strain means no stress. :: Zero
+The scikit-learn method that returns R² for a fitted LinearRegression. :: .score()
+In the electrical example, the name of the slope of resistance against temperature. :: Temperature coefficient
+The number of lines of Python code the regression lesson says a fit takes. :: Three
+Using the fitted line in this plot, predict y when x = 4. {img:ml-fit-line.svg} :: 9
+What is the slope of the fitted line in this plot? {img:ml-fit-line.svg} :: 2
+What is the y-intercept of the fitted line in this plot? {img:ml-fit-line.svg} :: 1
+
+## 200
+The residual when the measured stress is 420 MPa and the line predicts 400 MPa. :: +20 MPa
+The residual when the measured stress is 610 MPa and the line predicts 618 MPa. :: −8 MPa
+The squared residual for a residual of −12. :: 144
+The least-squares score of a line whose residuals are 0, 20, 10 and 30. :: 1400
+The least-squares score of a line whose residuals are −6, +8, −8 and +6. :: 200
+Of the candidate slopes 200, 203, 206, 209 and 212 in the lesson's table, the one with the lowest score. :: 206
+The stress predicted at strain 3 by the line stress = 200 × strain. :: 600 MPa
+The stress the lesson predicts at strain 2.5 using a slope of 206. :: 515 MPa
+The stress the lesson's line (slope 206, no intercept) predicts at strain 40. :: 8240 MPa
+The reason the lesson rejects the 8240 MPa prediction at strain 40. :: It is extrapolation; the steel would fail long before
+The residual at strain 4 (measured 830 MPa) for the line with slope 200. :: +30 MPa
+The residual at strain 1 (measured 200 MPa) for the line with slope 206. :: −6 MPa
+The first reason the regression lesson gives for squaring residuals before adding them. :: So that + and − misses cannot cancel
+The squared contribution of a single miss of 30, compared with 100 for a miss of 10. :: 900
+What an R² of about 0.7 means, according to the regression lesson. :: A real trend with real scatter
+What an R² of about 0.1 means, according to the regression lesson. :: Barely a relationship; a line was probably wrong
+After p = polyfit(x, y, 1) in MATLAB, what p(1) holds. :: The slope
+After p = polyfit(x, y, 1) in MATLAB, what p(2) holds. :: The intercept
+The MATLAB call that draws the data, the fitted line and a confidence band for a fitlm model mdl. :: plot(mdl)
+In Python, why the strain array gets .reshape(-1, 1) before LinearRegression().fit. :: scikit-learn needs X as 2-D: rows by features
+In Python, why model.predict([[2.5]]) uses double brackets. :: X must be 2-D: one row with one feature
+In Python, why the lesson prints model.coef_[0] rather than model.coef_. :: coef_ is an array with one slope per feature
+What a large intercept on a stress-strain fit warns you about, per the lesson. :: A calibration offset or a bad dataset
+The feature fitted against disease progression in the lesson's diabetes example. :: Body mass index (BMI)
+The R² the lesson reports for BMI against diabetes progression. :: 0.344
+What the lesson says a low R² like 0.344 really means. :: Other things matter too, not that there is nothing there
+The R² the lesson reports for mean area against mean radius in the tumour data. :: 0.975
+The true relationship between tumour area and radius in the lesson's second dataset. :: Quadratic: area = pi × radius²
+The R² the lesson reports after fitting tumour area against radius squared. :: 0.998
+How residuals from a good fit should look when plotted. :: Random, with no pattern
+The number of tumour scans in the lesson's second real dataset. :: 569
+The sign of the slope expected for vehicle weight against fuel economy in Auto MPG. :: Negative
+The sign of the slope for water–cement ratio against concrete strength. :: Negative
+The relationship the lesson expects between ambient temperature and power plant output. :: Strongly negative with very low scatter
+The approximate number of rows in the Combined Cycle Power Plant dataset. :: Nearly 10,000
+What the Energy Efficiency dataset is good for showing, per the lesson. :: Several features beat any single one
+The region of a stress-strain curve you should fit to get Young's modulus. :: The elastic region (before yield)
+In the civil example, what the negative slope of strength against water–cement ratio measures. :: How much strength each extra unit of water costs
+The regression lesson's first pitfall: the data is not ___. :: Straight
+The lesson's advice on what to do with an outlier. :: Inspect it; do not delete it silently
+The number of measurements per patient in the diabetes dataset. :: Ten
+In the lesson, the problem with Engineer C's line of slope 212. :: Too steep; it overshoots everything
+In the lesson, the problem with Engineer A's line of slope 200. :: Too shallow; it sits under the later points
+What a computer does instead of trying slopes one by one, per the lesson. :: Solves for the minimum directly
+Whether an R² of 0.35 on real measurements is a failed experiment, per the lesson. :: No; it can still be a genuine, useful relationship
+The two real datasets in the regression lesson that load inside scikit-learn with no internet. :: Diabetes and breast cancer
+The mean of the lesson's four strains 1, 2, 3 and 4. :: 2.5
+The mean of the lesson's four stresses 200, 420, 610 and 830 MPa. :: 515 MPa
+What MATLAB prints for fprintf('slope = %.1f\n', 206). :: slope = 206.0
+The three things disp(mdl) shows for a fitlm model, as listed in the lesson. :: Slope, intercept and R-squared
+Using the fitted line in this plot, predict y when x = 10. {img:ml-fit-line.svg} :: 21
+
+## 300
+The least-squares slope through the origin, Σxy / Σx², for strains 1–4 and stresses 200, 420, 610, 830. :: About 206.33 (6190 / 30)
+The least-squares score of the slope-203 line on the lesson data, with residuals −3, +14, +1, +18. :: 530
+The least-squares score of the slope-209 line on the lesson data, with residuals −9, +2, −17, −6. :: 410
+The slope and intercept of the least-squares line through (0, 1), (1, 3) and (2, 5). :: Slope 2, intercept 1
+The slope of the least-squares line through (1, 2), (2, 4) and (3, 5). :: 1.5
+The intercept of the least-squares line through (1, 2), (2, 4) and (3, 5). :: 2/3 (about 0.667)
+The slope and intercept of the line through the two points (1, 3) and (3, 7). :: Slope 2, intercept 1
+The prediction of the fitted line y = 2x + 1 at x = 10. :: 21
+The formula for R² in terms of the residual sum of squares and the total sum of squares. :: R² = 1 − SS_res / SS_tot
+The R² when the residual sum of squares is 20 and the total sum of squares is 100. :: 0.8
+The size of the correlation coefficient r for a straight-line fit with R² = 0.64. :: 0.8
+The sum of the residuals of any least-squares line that includes an intercept. :: Zero
+The point that a least-squares line with an intercept always passes through. :: (x̄, ȳ), the point of the means
+The point (x̄, ȳ) the least-squares line passes through for the lesson's tensile data. :: (2.5, 515)
+The least-squares slope formula in terms of deviations from the means. :: m = Σ(x − x̄)(y − ȳ) / Σ(x − x̄)²
+The least-squares intercept once the slope m is known. :: c = ȳ − m·x̄
+The scikit-learn option that forces LinearRegression through the origin. :: fit_intercept=False
+The number of values in coef_ after fitting LinearRegression on 3 features. :: 3
+What LinearRegression().fit(X, y) returns, which lets you chain it in one line. :: The fitted model itself
+The MATLAB function that evaluates the polyfit coefficients p at strain 2.5. :: polyval(p, 2.5)
+The shape fitted by MATLAB's polyfit(x, y, 2). :: A parabola (degree-2 polynomial)
+What a U-shaped pattern in a residual plot tells you. :: The relationship is curved; a straight line is wrong
+The feature you should fit tumour area against to get a truly straight relationship. :: Radius squared
+Why fitting y against x² still counts as linear regression. :: The model is still linear in its coefficients
+Whether strain 0.5 is interpolation or extrapolation for data measured at strains 1 to 4. :: Extrapolation (below the tested range)
+The units of the slope when resistance in ohms is fitted against temperature in °C. :: Ohms per °C
+What happens to a line's least-squares score if every residual doubles. :: It becomes four times larger
+How many residuals of 10 add up to the same squared score as one residual of 40. :: 16
+The least-squares score for residuals +50 and −50, whose plain sum is zero. :: 5000
+The slope the lesson's diabetes code reports for BMI, m.coef_[0]. :: 949.4
+The average residual the lesson reports for middle-sized tumours in the area-versus-radius fit. :: −31
+Why the tumour fit with R² = 0.975 is still wrong. :: Its residuals follow a pattern, not random noise
+Two things a high R² does not tell you, per the regression lesson. :: Whether it is physically real, or holds outside the tested range
+Why a two-point fit with R² = 1 tells you nothing. :: Two points always fit a line perfectly
+What a thermistor calibration line is used for, per the lesson. :: Reading the thermistor as a thermometer
+The slope in GPa if a stress-strain fit gives 206 MPa per 0.001 of strain. :: 206 GPa
+The slope a fit would report if the lesson's strains were written as 0.001 to 0.004 instead of 1 to 4. :: About 206,000 MPa (1000 times larger)
+The effect on the slope if every stress value is doubled. :: The slope doubles
+The effect on the slope and intercept if 50 MPa is added to every stress value. :: Slope unchanged; intercept rises by 50
+The effect on R² of converting the stresses from MPa to GPa. :: None; R² has no units and does not change
+The lesson's MATLAB line that prints the slope from p, as written on the slide. :: fprintf('slope = %.1f\n', p(1))
+Of the lesson's candidate slopes, the two with scores 410 and 530. :: 209 (410) and 203 (530)
+Which of the four pitfalls a single faulty reading illustrates. :: One bad point drags the line
+Why one bad point can drag a least-squares line, per the lesson. :: Squaring punishes big misses, so the line moves toward it
+The regression lesson's five-sentence recap ends with: "Trust it between your data points. ___ them." :: Doubt it beyond
+In the Auto MPG lab code, the two pandas selections X = df[["weight"]] and y = df["mpg"]: which one is 2-D? :: X (double brackets give a one-column table)
+The fitted value at x = 4 for the line y = 1.5x + 2/3, to two decimals. :: 6.67
+The least-squares score for slope 206 on the lesson data, compared with 1400 for slope 200. :: 200
+The physical constant you are measuring when you fit stress against strain for a new material. :: Its Young's modulus
+The R² of a fit whose residual sum of squares is one quarter of the total sum of squares. :: 0.75
+
+## 400
+The slope and intercept of the least-squares line with an intercept for strains 1–4 and stresses 200, 420, 610, 830. :: Slope 208, intercept −5
+The residuals of the line stress = 208 × strain − 5 at strains 1, 2, 3 and 4. :: −3, +9, −9, +3
+The residual sum of squares for the line stress = 208 × strain − 5 on the lesson data. :: 180
+The R² of the full least-squares fit to the lesson's four tensile readings, to three decimals. :: 0.999
+The total sum of squares SS_tot of the stresses 200, 420, 610 and 830 about their mean. :: 216,500
+The prediction of stress = 208 × strain − 5 at strain 2.5, and why it equals the slope-206 answer. :: 515 MPa; 2.5 is the mean strain, so the line hits the mean stress
+The prediction of stress = 208 × strain − 5 at strain 40. :: 8315 MPa
+The value Python prints for LinearRegression().fit(strain, stress).coef_[0] on the lesson's four readings. :: 208.0 (with intercept_ −5.0)
+The best slope for a line forced through the origin on the lesson data, and its score. :: 206.33, score about 196.7
+The least-squares slope and intercept for (1, 1), (2, 2), (3, 2) and (4, 3). :: Slope 0.6, intercept 0.5
+The R² of the least-squares line through (1, 1), (2, 2), (3, 2) and (4, 3). :: 0.9
+The least-squares slope for (1, 2), (2, 4), (3, 6) and (4, 20), where the last point is an outlier. :: 5.6 (it would be 2 without the outlier)
+The slope and intercept of the least-squares line through (1, 1), (2, 4), (3, 9), (4, 16) and (5, 25). :: Slope 6, intercept −7
+The R² of a straight line fitted to y = x² at x = 1, 2, 3, 4, 5, to two decimals. :: 0.96 (high, yet the data is curved)
+The R² of a straight line fitted to (−2, 4), (−1, 1), (0, 0), (1, 1) and (2, 4). :: 0 (the best line is flat: y = 2)
+The root-mean-square residual of the line stress = 208 × strain − 5 on the lesson data, to two decimals. :: 6.71 MPa (√45)
+The correlation r for the lesson's diabetes BMI fit with R² = 0.344, to two decimals. :: 0.59
+The product of the slope of y on x and the slope of x on y for a simple linear fit. :: R²
+Whether swapping x and y gives a slope that is exactly the reciprocal of the original. :: Only when R² = 1
+What adding another feature does to the training R² of a least-squares fit. :: It never goes down
+The closed-form least-squares solution in matrix form. :: The normal equation: (XᵀX)⁻¹Xᵀy
+The shape of the least-squares score plotted against the slope for a line through the origin. :: A parabola (a single valley)
+The slope through the origin that minimises Σ(y − mx)², found by setting the derivative to zero. :: m = Σxy / Σx²
+The fraction of the variation in disease progression that BMI explains in the lesson's fit. :: About 34%
+Why a straight line through area-versus-radius data sits low at both ends. :: The true curve is a parabola, steeper than the line at large radius
+The tumour-data residual averages for small, middle and large radius in the lesson. :: +39, −31, +33
+The lesson's average residual for small-radius tumours in the area-versus-radius fit. :: +39
+The danger of deleting outliers silently, per the regression lesson. :: You may hide a real effect or a fault; inspect them instead
+The step the lesson calls "the habit": what you should do after every fit. :: Plot the fitted line over the measured points and look
+How a mechanical engineer should treat data past the yield point when fitting E. :: Leave it out; past yield the data is not straight
+The MATLAB route to the same line as fitlm, without the statistical report. :: polyfit(x, y, 1)
+The scikit-learn method name and argument used to get R² for the diabetes fit in the lesson. :: m.score(X, y)
+In the diabetes code, what X = d.data[:, [2]] selects. :: Column 2 (BMI) of every row, kept as a 2-D array
+The difference between d.data[:, 2] and d.data[:, [2]] in NumPy. :: The first is 1-D; the second keeps a 2-D column
+Why X = df[["weight"]] uses double square brackets in pandas. :: To get a one-column DataFrame (2-D) rather than a Series
+The reason the lesson calls 200 the winning score among its five candidate lines. :: It is smaller than every other score in the column
+The value of the least-squares score of slope 212 on the lesson data. :: 1160
+The residuals of the slope-212 line on the lesson data. :: −12, −4, −26, −18
+The residual sum of squares for a perfect fit through every point. :: 0
+The R² of a line that fits every point exactly. :: 1
+The quantity on the y-axis of a "valley" plot whose x-axis is the candidate slope. :: The score (sum of squared residuals)
+The expected slope of fuel economy against weight if the fit gives about −0.008 mpg per pound, for 1000 extra pounds. :: About 8 mpg lower
+What intercept_ means in a stress-strain fit with a clean, calibrated test. :: Something close to zero
+Why the lesson says always state the slope in your units before reporting it. :: A slope with no physical meaning suggests you fitted the wrong thing
+The number of candidate slopes the lesson scores by hand in its table. :: Five
+The strain at which the line stress = 208 × strain − 5 predicts zero stress, to three decimals. :: About 0.024
+The least-squares line through (1, 4), (2, 6), (3, 8) and (4, 10), and its R². :: y = 2x + 2, with R² = 1
+The R² of the least-squares line through (1, 2), (2, 4) and (3, 5), to three decimals. :: 0.964
+The residuals of the line y = 0.6x + 0.5 at the points (1, 1), (2, 2), (3, 2) and (4, 3). :: −0.1, +0.3, −0.3, +0.1
+The stress predicted at strain 2.5 by the line stress = 217 × strain − 20. :: 522.5 MPa
+
+## 500
+The R² of the lesson's full least-squares fit, 1 − 180 / 216,500, to four decimals. :: 0.9992
+Why the full fit (slope 208) and the through-origin fit (slope 206.33) give different slopes on the same data. :: One also fits an intercept (−5); the other forces it to zero
+The score of the through-origin line with slope 206 versus the best through-origin score, and why they are close. :: 200 versus about 196.7; 206 is near the optimum 206.33
+Why the lesson's comment "# 206.0" next to print(model.coef_[0]) is not what LinearRegression actually prints. :: LinearRegression also fits an intercept, giving 208.0 and −5.0
+The least-squares slope for (1, 2), (2, 4), (3, 6), (4, 8) and how much the outlier (4, 20) changes it. :: Slope 2; the outlier raises it to 5.6
+The R² of the line fitted to (1, 2), (2, 4), (3, 6) and (4, 20), to three decimals. :: 0.784
+The residual sum of squares for y = x² at x = 1–5 fitted with the line y = 6x − 7. :: 14
+The residuals of y = 6x − 7 against y = x² at x = 1, 2, 3, 4, 5. :: +2, −1, −2, −1, +2 (a U-shaped pattern)
+The residual sum of squares for the flat line y = 2 through (−2, 4), (−1, 1), (0, 0), (1, 1), (2, 4). :: 14
+Why fitting a line to the symmetric parabola points (−2, 4) to (2, 4) gives R² = 0. :: The rise and fall cancel, so the best slope is zero
+The sum of the residuals of the through-origin line with slope 206 on the lesson data, −6, +8, −8, +6. :: 0
+Why residuals of a line forced through the origin need not sum to zero. :: Without an intercept, the fit cannot shift up or down to balance them
+The R² you would get by regressing strain on stress for the lesson data, compared with 0.9992 the other way. :: The same, 0.9992
+The slope of strain on stress for the lesson data, given slope 208 and R² 0.99917 for stress on strain. :: About 0.0048 (0.99917 / 208)
+The change in the full-fit slope if the 830 MPa reading were 830 + 30 = 860 MPa. :: It rises by 9, to 217
+The least-squares line through just (2, 420) and (3, 610), and its R². :: Slope 190, intercept 40, R² = 1
+What R² tells you about the two-point fit through (2, 420) and (3, 610). :: Nothing: two points always give R² = 1
+The prediction at strain 4 of the two-point line through (2, 420) and (3, 610), versus the measured 830. :: 800 MPa, a residual of +30
+Why R² measured on the training points can only rise when you add features, yet the model may get worse. :: Extra features fit noise; check on new data instead
+The least-squares slope for (0, 0), (1, 1), (2, 2) and (10, 0), where the last point is a bad reading. :: About −0.08 (the bad point tips the line downward)
+The intercept of the least-squares line for (0, 0), (1, 1), (2, 2) and (10, 0). :: About 1.0
+For data (1, 3), (2, 5), (3, 7), the score of the line y = 2x, and of the least-squares line. :: 3 for y = 2x; 0 for y = 2x + 1
+The least-squares line for (1, 3), (2, 5), (3, 7) forced through the origin, Σxy / Σx². :: Slope 34/14 ≈ 2.43
+The engineer's reason to prefer squared residuals over absolute residuals, per the lesson. :: Big misses are punished much harder
+The main drawback of that same squaring, per the lesson's second pitfall. :: One bad point can drag the whole line
+The value of Σx² and Σxy for strains 1–4 and stresses 200, 420, 610, 830. :: Σx² = 30, Σxy = 6190
+The value of Σ(x − x̄)² and Σ(x − x̄)(y − ȳ) for the lesson's tensile data. :: 5 and 1040
+The slope from 1040 / 5 and the intercept from 515 − slope × 2.5. :: 208 and −5
+The R² if SS_res equals SS_tot. :: 0
+The correlation r for the lesson's tumour area-versus-radius fit with R² = 0.975, to three decimals. :: 0.987
+The proportion of variation left unexplained by the tumour radius-squared fit with R² = 0.998. :: 0.2%
+The one-line Python that fits stress on strain with no intercept in scikit-learn. :: LinearRegression(fit_intercept=False).fit(strain, stress)
+The coef_[0] that LinearRegression(fit_intercept=False) gives on the lesson's four readings, to two decimals. :: 206.33
+The predicted stress at strain 2.5 from the through-origin best slope 206.33, to one decimal. :: 515.8 MPa
+Why the full fit and the through-origin fit agree at strain 2.5 to within 1 MPa. :: Both lines pass close to the mean point (2.5, 515)
+The minimum number of points needed before R² can tell you anything about a straight-line fit. :: Three (two always fit exactly)
+The least-squares slope for (1, 10), (2, 8), (3, 6), (4, 4). :: −2
+The intercept of the least-squares line through (1, 10), (2, 8), (3, 6), (4, 4). :: 12
+The x value where y = 12 − 2x predicts zero, and whether using it on data from x = 1 to 4 is safe. :: x = 6; no, it is extrapolation
+The four regression pitfalls in the lesson, in order. :: Not straight; one bad point; correlation not mechanism; too few points
+The ratio of the squared penalty for a miss of 30 to that for a miss of 10. :: 9
+The physical reason the lesson's slope of 206 is reasonable for steel. :: 206 GPa is close to steel's known Young's modulus (about 200 GPa)
+The fraction of the score of the slope-200 line that comes from its single worst point. :: 900 / 1400, about 64%
+The value of SS_res / SS_tot for the lesson's full fit, to five decimals. :: 0.00083
+The least-squares line slope for (1, 5), (2, 5), (3, 5). :: 0 (a flat line, y = 5)
+Why R² is undefined for the data (1, 5), (2, 5), (3, 5). :: SS_tot is zero: y never varies
+The residual sum of squares and the total sum of squares for y = 0.6x + 0.5 on (1, 1), (2, 2), (3, 2), (4, 3). :: 0.2 and 2 (so R² = 0.9)
+The intercept of the full least-squares fit if the lesson's 830 MPa reading were 860 MPa. :: −20 (with slope 217)
+The slope, intercept and R² of the least-squares line through (1, 1), (2, 3) and (3, 2). :: Slope 0.5, intercept 1, R² = 0.25
+The prediction at x = 6 of the least-squares line through (1, 1), (2, 3) and (3, 2), and how far to trust it. :: 4; barely, since x = 6 is extrapolation beyond 1 to 3

@@ -109,6 +109,8 @@ The signal phase interval between green and red. :: Yellow (amber) change interv
 The 1950s US road test whose results gave the "fourth power law" of pavement damage from axle loads. :: AASHO Road Test
 Mass concrete specifications often limit the core-to-surface temperature difference to about this. :: 20 °C
 The Japanese bridge that held the longest-span record from 1998 to 2022. :: Akashi Kaikyō Bridge
+Do these contour lines show a hill or a hollow? {img:civil-contours.svg} :: A hill (heights rise towards the middle)
+Name steel section A. {img:civil-steel-sections.svg} :: I-beam (I-section)
 
 ## 200
 The four main compounds in Portland cement are C3S, C2S, C3A and this. :: C4AF
@@ -241,6 +243,10 @@ The architect of the Jeddah Tower, who also designed the Burj Khalifa's architec
 The length of the Haramain High-Speed Railway, roughly. :: About 450 km
 The huge expansion project around the Grand Mosque in Makkah. :: Third Saudi Expansion
 The ancient wells and channels used to bring water to Makkah, built by Zubaida. :: Ain Zubaida (Zubaida's spring)
+What is the contour interval of this map? {img:civil-contours.svg} :: 10 m
+Name steel section B. {img:civil-steel-sections.svg} :: Channel (C-section)
+This road rises 3 m over 60 m measured horizontally. What is its gradient as a percentage? {img:civil-road-grade.svg} :: 5%
+What is each support reaction of this simply supported beam with a uniform load? {img:civil-beam-udl.svg} :: 20 kN
 
 ## 300
 Concrete's design strength symbol, as in 'C30' or 'f′c = 30 MPa'. :: Specified (characteristic) compressive strength
@@ -357,6 +363,8 @@ The NEOM mountain resort designed for outdoor skiing in Saudi Arabia. :: Trojena
 The tensile fabric roof terminal at Jeddah airport designed for pilgrims, completed in 1981. :: Hajj Terminal
 The Danish architect of the Sydney Opera House. :: Jørn Utzon
 The French diplomat who led the building of the Suez Canal. :: Ferdinand de Lesseps
+What is the vertical reaction at support A of this simply supported beam? {img:civil-beam-point-load.svg} :: 20 kN
+What bending moment acts at the fixed support of this cantilever? {img:civil-cantilever-tip-load.svg} :: 30 kN·m
 
 ## 400
 The equation for consolidation in one dimension was published by Terzaghi in this year. :: 1925
@@ -461,6 +469,8 @@ In a settling tank, the flow rate divided by the surface area, which sets the sm
 The steel connection failure where a block of plate tears out along a shear plane and a tension plane. :: Block shear
 Name this type of truss: its diagonals slope down towards the middle of the span. {img:truss-pratt.svg} :: Pratt truss
 Name this type of truss: its diagonals slope up towards the middle of the span. {img:truss-howe.svg} :: Howe truss
+What is the largest bending moment in this simply supported beam? {img:civil-beam-point-load.svg} :: 40 kN·m (under the load)
+At this truss joint, members A and B are in a straight line and no load acts. Which member carries zero force? {img:civil-truss-joint.svg} :: C
 
 ## 500
 The English engineer who first called himself a 'civil engineer' and founded the first engineering society in 1771. :: John Smeaton
@@ -564,3 +574,4 @@ The legal rule that an owner who causes delay cannot hold the contractor to the 
 This bending moment diagram is for a simply supported beam. What loading gives a triangle that peaks at midspan? {img:bmd-point.svg} :: A single point load at midspan (largest moment PL/4)
 A simply supported beam has this parabolic bending moment diagram. What loading causes it? {img:bmd-udl.svg} :: A uniformly distributed load (largest moment wL²/8)
 Name this graphical method for finding principal stresses σ₁ and σ₂. {img:mohr-circle.svg} :: Mohr's circle
+In this levelling, point A has a reduced level of 100.00 m. What is the reduced level of point B? {img:civil-levelling.svg} :: 99.20 m

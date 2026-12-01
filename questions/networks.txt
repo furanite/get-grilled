@@ -107,6 +107,8 @@ Name the network topology drawn here. {img:topology-star.svg} :: Star topology
 Name the network topology drawn here. {img:topology-ring.svg} :: Ring topology
 The HTTP status code for "Not Found". :: 404
 The Saudi company that is the kingdom's largest telecom operator. :: stc
+In this OSI stack, with A at the top, which layer is D? {img:networks-osi.svg} :: Transport layer
+In this TCP three-way handshake, what is message A from the client? {img:networks-handshake.svg} :: SYN
 
 ## 200
 The number of layers in the OSI model. :: 7
@@ -220,6 +222,8 @@ The Danish king whose nickname gave Bluetooth its name. :: Harald Bluetooth
 The number of IPv4 addresses in total, about 4.3 billion, is 2 to this power. :: 32
 The maximum number of hops RIP allows before a route is unreachable. :: 15
 The number of usable hosts in a /29 network. :: 6
+In this OSI stack, with A at the top, which layer is B? {img:networks-osi.svg} :: Presentation layer
+In this TCP three-way handshake, what is message B from the server? {img:networks-handshake.svg} :: SYN-ACK
 
 ## 300
 The subnet mask of a /26 network. :: 255.255.255.192
@@ -330,6 +334,10 @@ The number of bits per symbol in 4096-QAM, used by Wi-Fi 7. :: 12
 The attack named after the 2014 bug in OpenSSL's heartbeat extension. :: Heartbleed
 The submarine cable owned by Google that links the US and Spain, named after an American computer pioneer. :: Grace Hopper
 The number of bits in an IPv6 address. :: 128
+In this OSI stack, with A at the top, which layer is C? {img:networks-osi.svg} :: Session layer
+How many usable host addresses does LAN 1 in this network have? {img:networks-subnets.svg} :: 62
+In this Ethernet frame, which kind of addresses does header A hold? {img:networks-frame.svg} :: MAC addresses
+In this Ethernet frame, header B holds the IP addresses. Which OSI layer adds header C? {img:networks-frame.svg} :: Transport layer (TCP or UDP header)
 
 ## 400
 The first message sent over ARPANET was meant to be "LOGIN" but only these two letters arrived. :: LO
@@ -432,6 +440,7 @@ The VLAN whose frames cross an 802.1Q trunk without a tag. :: Native VLAN
 The attack that puts two 802.1Q tags on a frame to reach another VLAN. :: VLAN hopping (double tagging)
 The switch security feature that blocks rogue DHCP servers by trusting only chosen ports. :: DHCP snooping
 The translation mechanism that lets IPv6-only clients reach IPv4 servers, paired with DNS64. :: NAT64
+What is the broadcast address of LAN 1 in this network? {img:networks-subnets.svg} :: 192.168.10.63
 
 ## 500
 The number of usable hosts in a /22 network. :: 1,022
@@ -534,3 +543,4 @@ The default bridge priority on most switches running spanning tree. :: 32,768
 In TCP Reno, the size the congestion window drops to after a retransmission timeout. :: One segment (1 MSS)
 The TCP Reno phase after fast retransmit that halves the window and skips slow start. :: Fast recovery
 The well-known BGP community that tells a peer not to advertise a route outside its own AS. :: NO_EXPORT
+What is the last usable host address on LAN 2 in this network? {img:networks-subnets.svg} :: 192.168.10.94

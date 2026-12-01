@@ -1,0 +1,276 @@
+id: geen2211-matlab-plotting
+name: MATLAB: Plotting
+group: engineering
+course: GEEN2211
+courseName: Engineering Computing
+sub: MATLAB
+
+## 100
+In MATLAB, the basic function that draws a 2-D line graph of y against x. :: plot
+In MATLAB, the function that puts a label on the horizontal axis. :: xlabel
+In MATLAB, the function that puts a label on the vertical axis. :: ylabel
+In MATLAB, the function that puts a heading above a plot. :: title
+In MATLAB, the command that adds grid lines to a plot. :: grid on
+In MATLAB, the command that removes the grid lines from a plot. :: grid off
+In MATLAB, the function that adds a key naming each line on a plot. :: legend
+In MATLAB, the command that opens a new, empty figure window. :: figure
+In MATLAB, the command that keeps the current graph so the next plot is drawn on top of it. :: hold on
+In MATLAB, the command that makes the next plot replace the current graph again. :: hold off
+In MATLAB, the function that splits a figure window into a grid of smaller plots. :: subplot
+In MATLAB, the function that sets the limits of the x and y axes in one call. :: axis
+In MATLAB, the function that returns the sine of an angle given in radians. :: sin
+In MATLAB, the function that returns the cosine of an angle given in radians. :: cos
+In MATLAB, the unit that sin and cos expect their input to be in. :: Radians
+In MATLAB, the line colour code 'r' in a plot. :: Red
+In MATLAB, the line colour code 'b' in a plot. :: Blue
+In MATLAB, the line colour code 'g' in a plot. :: Green
+In MATLAB, the line colour code 'k' in a plot. :: Black
+In MATLAB, the line colour code 'm' in a plot. :: Magenta
+In MATLAB, the line colour code 'c' in a plot. :: Cyan
+In MATLAB, the line colour code 'y' in a plot. :: Yellow
+In MATLAB, the line colour code 'w' in a plot. :: White
+In MATLAB, the line style code '--' in a plot. :: Dashed line
+In MATLAB, the line style code ':' in a plot. :: Dotted line
+In MATLAB, the line style code '-' in a plot. :: Solid line
+In MATLAB, the line style code '-.' in a plot. :: Dash-dot line
+In MATLAB, the marker code 'o' in a plot. :: Circle
+In MATLAB, the marker code '*' in a plot. :: Asterisk (star)
+In MATLAB, the marker code '+' in a plot. :: Plus sign
+In MATLAB, the marker code 'x' in a plot. :: Cross
+In MATLAB, the marker code 's' in a plot. :: Square
+In MATLAB, the marker code 'd' in a plot. :: Diamond
+In MATLAB, the marker code '.' in a plot. :: Point (dot)
+In MATLAB, the short text such as 'r--' that sets a line's colour, style and marker. :: Line specification (LineSpec)
+In MATLAB, the command that closes all open figure windows. :: close all
+In MATLAB, the command that clears everything drawn in the current figure. :: clf
+In MATLAB, the function that sets only the x-axis limits. :: xlim
+In MATLAB, the function that sets only the y-axis limits. :: ylim
+In MATLAB, the function that draws a bar chart. :: bar
+In MATLAB, the function that draws a pie chart. :: pie
+In MATLAB, the modern function that draws a histogram. :: histogram
+In MATLAB, the function that draws separate points (markers only) whose size and colour can vary. :: scatter
+In MATLAB, the function that places a text string at a given (x, y) point on a plot. :: text
+In MATLAB, the function that draws a 3-D line from x, y and z vectors. :: plot3
+In MATLAB, the function that draws a shaded 3-D surface. :: surf
+In MATLAB, the function that draws a 3-D wireframe mesh surface. :: mesh
+In MATLAB, the function that puts a label on the z-axis of a 3-D plot. :: zlabel
+In MATLAB, the built-in constant used in x = 0:0.2:2*pi to go once around a full circle. :: pi
+In MATLAB, the window in which a plot appears. :: Figure window
+In MATLAB, the name of the property you set to make a plotted line thicker, as in plot(x, y, '___', 2). :: LineWidth
+Which MATLAB command draws a chart like this one? {img:mat-bar.svg} :: bar
+Which MATLAB command draws a chart like this one, with slices of a circle? {img:mat-pie.svg} :: pie
+
+## 200
+In MATLAB, the line style and colour drawn by plot(x, y, 'r--'). :: Red dashed line
+In MATLAB, the line style and colour drawn by plot(x, y2, 'b:'). :: Blue dotted line
+In MATLAB, what plot(x, y, 'g-o') draws. :: A green solid line with circle markers
+In MATLAB, what plot(x, y, 'k*') draws. :: Black stars only, with no line
+In MATLAB, what plot(x, y, 'ms') draws. :: Magenta squares only, with no line
+In MATLAB, what plot(x, y, 'c-.') draws. :: A cyan dash-dot line
+In MATLAB, what plot(x, y, 'o') draws. :: Circle markers only, with no connecting line
+In MATLAB, what plot(x, y, 'r') draws. :: A solid red line
+In MATLAB, the first value of x = 0:0.2:2*pi. :: 0
+In MATLAB, the second value of x = 0:0.2:2*pi. :: 0.2
+In MATLAB, the step size in x = 0:0.2:2*pi. :: 0.2
+In MATLAB, the first value of y after x = 0:0.2:2*pi; y = sin(x); :: 0
+In MATLAB, the first value of y2 after x = 0:0.2:2*pi; y2 = cos(x); :: 1
+In MATLAB, the text that title('Sine Function') puts on the plot. :: Sine Function
+In MATLAB, the label put on the vertical axis by ylabel('sin(x)'). :: sin(x)
+In MATLAB, the two line names shown by legend('sin(x)', 'cos(x)'), in order. :: sin(x) first, then cos(x)
+In MATLAB, the number of lines drawn by plot(x, y, 'r--', x, y2, 'b:'). :: 2
+In MATLAB, the command in the slides that opens a new window before the sine and cosine are plotted together. :: figure
+In MATLAB, the value of sin(0). :: 0
+In MATLAB, the value of cos(0). :: 1
+In MATLAB, the value of sin(pi/2). :: 1
+In MATLAB, the value of cos(pi). :: -1
+In MATLAB, the number of points made by 0:0.5:2. :: 5
+In MATLAB, the number of points made by 0:0.1:1. :: 11
+In MATLAB, the number of points made by linspace(0, 2*pi, 100). :: 100
+In MATLAB, the function that gives the sine of an angle in degrees, as in ___(90) = 1. :: sind
+In MATLAB, the function that gives the cosine of an angle in degrees. :: cosd
+In MATLAB, the function that converts degrees to radians. :: deg2rad
+In MATLAB, what plot(y) does when given only one vector. :: Plots y against its index numbers 1, 2, 3, ...
+In MATLAB, what happens to the old graph when you call plot again without hold on. :: It is replaced by the new plot
+In MATLAB, the command that opens figure window number 2 or makes it current. :: figure(2)
+In MATLAB, the command that closes only the current figure window. :: close
+In MATLAB, the command that adds a finer grid of minor lines. :: grid minor
+In MATLAB, the axis command that fits the axes tightly around the data. :: axis tight
+In MATLAB, the axis command that makes one unit the same length on both axes. :: axis equal
+In MATLAB, the axis command that makes the plot area a square. :: axis square
+In MATLAB, the axis command that hides the axes, ticks and labels. :: axis off
+In MATLAB, the order of numbers inside axis([ ... ]). :: [xmin xmax ymin ymax]
+In MATLAB, the function that plots with a logarithmic y-axis and a linear x-axis. :: semilogy
+In MATLAB, the function that plots with a logarithmic x-axis and a linear y-axis. :: semilogx
+In MATLAB, the function that plots with logarithmic scales on both axes. :: loglog
+In MATLAB, the function that draws each data value as a vertical line with a marker on top, used for discrete signals. :: stem
+In MATLAB, the function that draws a staircase graph. :: stairs
+In MATLAB, the function that draws a horizontal bar chart. :: barh
+In MATLAB, the function that plots a function handle over an interval, as in ___(@sin, [0 2*pi]). :: fplot
+In MATLAB, the function that adds a colour scale bar beside a surface or image plot. :: colorbar
+In MATLAB, the function that saves a figure to a file such as 'plot.png'. :: saveas
+In MATLAB, the function that returns the handle of the current figure. :: gcf
+In MATLAB, the function that returns the handle of the current axes. :: gca
+In MATLAB, the property name used to set the size of the markers on a line. :: MarkerSize
+In MATLAB, which command keeps the first curve so a second can be drawn on the same axes, as here? {img:mat-hold.svg} :: hold on
+In MATLAB, which command adds the box that names each curve in this plot? {img:mat-hold.svg} :: legend
+
+## 300
+In MATLAB, the number of points in x = 0:0.2:2*pi. :: 32
+In MATLAB, the last value of x = 0:0.2:2*pi. :: 6.2 (it stops before 2*pi, about 6.2832)
+In MATLAB, the sixth value of x = 0:0.2:2*pi. :: 1
+In MATLAB, the number of points made by -1:0.25:1. :: 9
+In MATLAB, the number of points made by 0:pi/4:2*pi. :: 9
+In MATLAB, the position (row and column) of the plot made by subplot(2, 1, 1). :: Top of two plots stacked vertically
+In MATLAB, the position of the plot made by subplot(1, 2, 2). :: Right half of two side-by-side plots
+In MATLAB, the position of the plot made by subplot(2, 2, 3). :: Bottom-left of a 2-by-2 grid
+In MATLAB, the position of the plot made by subplot(2, 2, 2). :: Top-right of a 2-by-2 grid
+In MATLAB, the position of the plot made by subplot(2, 3, 4). :: Row 2, column 1
+In MATLAB, the position of the plot made by subplot(1, 3, 2). :: The middle of three side-by-side plots
+In MATLAB, the number of plot areas in the grid made by subplot(3, 4, p). :: 12
+In MATLAB, the direction in which subplot numbers the plot areas. :: Across each row, left to right, then down
+In MATLAB, the error you get from x = 0:0.2:2*pi; y = x^2; :: An error: x is a vector, so use x.^2
+In MATLAB, the correct way to compute y = x squared for every element of x = 0:0.2:2*pi. :: y = x.^2;
+In MATLAB, the correct way to compute y = x times sin(x) for a vector x. :: y = x .* sin(x);
+In MATLAB, the command to set the x-axis from 0 to 2*pi and the y-axis from -1 to 1. :: axis([0 2*pi -1 1])
+In MATLAB, the command that sets the x-axis limits to 0 and 10 only. :: xlim([0 10])
+In MATLAB, the plot command that draws y in red with circle markers and a solid line. :: plot(x, y, 'r-o')
+In MATLAB, the plot command that draws y as a black dashed line. :: plot(x, y, 'k--')
+In MATLAB, the line spec for green triangles pointing up, with no line. :: 'g^'
+In MATLAB, the marker code 'p' in a plot. :: Pentagram (five-pointed star)
+In MATLAB, the marker code 'h' in a plot. :: Hexagram (six-pointed star)
+In MATLAB, the marker code 'v' in a plot. :: Downward-pointing triangle
+In MATLAB, the name-value pair that makes a line 2 points wide. :: 'LineWidth', 2
+In MATLAB, the name-value pair that colours a line pure red using an RGB triplet. :: 'Color', [1 0 0]
+In MATLAB, the range of each number in an RGB colour triplet such as [0 0.5 1]. :: 0 to 1
+In MATLAB, the colour of the RGB triplet [0 0 1]. :: Blue
+In MATLAB, the colour of the RGB triplet [0 0 0]. :: Black
+In MATLAB, the colour of the RGB triplet [1 1 1]. :: White
+In MATLAB, the name-value pair that fills the inside of the markers, for example in blue. :: 'MarkerFaceColor', 'b'
+In MATLAB, the legend option that lets MATLAB pick the spot with the least overlap. :: 'Location', 'best'
+In MATLAB, the legend location keyword for the upper-left corner. :: 'northwest'
+In MATLAB, the command that removes the legend from a plot. :: legend off
+In MATLAB, the order in which legend matches its labels to lines. :: The order in which the lines were plotted
+In MATLAB, what xlabel('\theta') shows on the axis, using the default TeX interpreter. :: The Greek letter theta
+In MATLAB, the character used in a title such as 'x^2' to make a superscript. :: ^ (caret)
+In MATLAB, the character used in a label such as 'x_1' to make a subscript. :: _ (underscore)
+In MATLAB, the function that makes the 2-D grid matrices X and Y needed for surf from vectors x and y. :: meshgrid
+In MATLAB, the function that draws contour lines of a surface. :: contour
+In MATLAB, the function that draws a plot in polar coordinates (angle and radius) in recent versions. :: polarplot
+In MATLAB, the function that adds a second y-axis on the right side of a plot. :: yyaxis
+In MATLAB, the function that gives one shared title above a whole grid of subplots (R2018b and later). :: sgtitle
+In MATLAB, the function that changes a property of a graphics object, as in ___(gca, 'FontSize', 14). :: set
+In MATLAB, the function that lets you place text on a plot by clicking with the mouse. :: gtext
+In MATLAB, the function that reads (x, y) coordinates from mouse clicks on a plot. :: ginput
+In MATLAB, the function that draws a filled area under a curve. :: area
+In MATLAB, the function that draws a plot with error bars. :: errorbar
+In MATLAB, the function that changes the 3-D viewing angle, as in ___(3). :: view
+In MATLAB, the function that changes the set of colours used by a surface plot, as in ___(jet). :: colormap
+In MATLAB, which call makes the shaded pane in this figure the active one? {img:mat-subplot.svg} :: subplot(2,2,3)
+In MATLAB, give the line-spec string for the curve in this plot. {img:mat-dashed.svg} :: 'r--'
+Which MATLAB command draws a plot like this, with a line and a circle for each value? {img:mat-stem.svg} :: stem
+
+## 400
+In MATLAB, the largest value of y after x = 0:0.2:2*pi; y = sin(x); to 4 decimal places. :: 0.9996 (at x = 1.6)
+In MATLAB, the x value where y = sin(x) is largest for x = 0:0.2:2*pi. :: 1.6
+In MATLAB, the x value where y2 = cos(x) is smallest for x = 0:0.2:2*pi. :: 3.2
+In MATLAB, the last value of y after x = 0:0.2:2*pi; y = sin(x); to 2 significant digits. :: -0.083 (sin(6.2))
+In MATLAB, the number of strictly positive values in y = sin(x) for x = 0:0.2:2*pi. :: 15 (x = 0.2 to 3.0)
+In MATLAB, the number of elements in the vector y = sin(x) when x = 0:0.2:2*pi. :: 32 (the same as x)
+In MATLAB, the result of plot(1:5, 1:4). :: An error: the vectors must be the same length
+In MATLAB, the result of running plot(x, y) and then plot(x, y2) with no hold on. :: Only the cos curve is left on the axes
+In MATLAB, the commands that draw sin and cos on the same axes using two separate plot calls. :: plot(x, y); hold on; plot(x, y2)
+In MATLAB, the single call that draws y and y2 against x on the same axes without hold on. :: plot(x, y, x, y2)
+In MATLAB, the default colour of the first line drawn by plot in versions since R2014b. :: Blue
+In MATLAB, the default colour of the second line drawn in one plot call since R2014b. :: Orange (reddish orange)
+In MATLAB, what subplot(2, 1, 2) followed by plot(x, y2) does. :: Draws cos in the bottom of two stacked plots
+In MATLAB, the position of the plot made by subplot(3, 2, 4). :: Row 2, column 2
+In MATLAB, the position of the plot made by subplot(3, 2, 5). :: Row 3, column 1
+In MATLAB, the position of the plot made by subplot(2, 3, 6). :: Row 2, column 3 (bottom-right)
+In MATLAB, the subplot call for the top-right plot in a grid of 2 rows and 3 columns. :: subplot(2, 3, 3)
+In MATLAB, the subplot call for the bottom-left plot in a grid of 3 rows and 3 columns. :: subplot(3, 3, 7)
+In MATLAB, the subplot call that makes one plot span the whole top row of a 2-by-2 grid. :: subplot(2, 2, [1 2])
+In MATLAB, the line spec that draws a magenta dash-dot line with diamond markers. :: 'm-.d'
+In MATLAB, the line spec that draws a black dotted line with plus markers. :: 'k:+'
+In MATLAB, the line spec 'b--o' draws this. :: A blue dashed line with circle markers
+In MATLAB, why plot(x, y, 'b') draws a blue line but plot(x, y, 'k') is needed for black. :: 'b' is taken by blue, so black uses 'k'
+In MATLAB, the name-value pair that removes the line and leaves only markers. :: 'LineStyle', 'none'
+In MATLAB, the default value of the LineWidth property, in points. :: 0.5
+In MATLAB, the default value of the MarkerSize property, in points. :: 6
+In MATLAB, the code that writes a title showing the value of n, such as 'n = 5'. :: title(['n = ', num2str(n)])
+In MATLAB, the code that adds the label 'Time (s)' to the x-axis. :: xlabel('Time (s)')
+In MATLAB, the code that puts the legend of a sin and cos plot in the upper-right corner. :: legend('sin(x)', 'cos(x)', 'Location', 'northeast')
+In MATLAB, what plot(x, [y; y2]) draws when y and y2 are row vectors the same length as x. :: Two lines, one for each row
+In MATLAB, the command that saves the current figure as a PNG with the print function. :: print('-dpng', 'myplot.png') (or print -dpng myplot)
+In MATLAB, the command that saves the current figure as 'fig.png' with saveas. :: saveas(gcf, 'fig.png')
+In MATLAB, the line that makes the x and y grids for surf from x = -2:0.1:2 and y = -2:0.1:2. :: [X, Y] = meshgrid(x, y);
+In MATLAB, the operator you need in Z = X.^2 + Y.^2 so the surface is computed element by element. :: .^ (element-wise power)
+In MATLAB, the function that animates a 2-D line being traced out, like a comet tail. :: comet
+In MATLAB, the function that forces MATLAB to redraw a figure immediately inside a loop. :: drawnow
+In MATLAB, the command that turns the box outline around the axes on. :: box on
+In MATLAB, the function that draws filled 2-D polygons. :: fill
+In MATLAB, the older function that drew histograms before histogram replaced it. :: hist
+In MATLAB, the function that sets the tick positions on the x-axis, as in ___([0 pi 2*pi]). :: xticks
+In MATLAB, the function that sets the text written at each x tick, as in ___({'0', '\pi', '2\pi'}). :: xticklabels
+In MATLAB, the function that draws a 3-D surface with contour lines underneath. :: surfc
+In MATLAB, the plot that most clearly shows exponential growth as a straight line. :: semilogy (log scale on y)
+In MATLAB, the plot that shows a power law y = x^n as a straight line. :: loglog
+In MATLAB, the slope of the straight line loglog draws for y = x.^3. :: 3
+In MATLAB, the function that plots a symbolic or anonymous function of two variables as a surface. :: fsurf
+In MATLAB, the effect of the command hold with no argument. :: It toggles hold between on and off
+In MATLAB, the number of points in linspace(0, 1, 5), and their spacing. :: 5 points, spacing 0.25
+In MATLAB, the value of x(end) after x = linspace(0, 2*pi, 50). :: 2*pi (about 6.2832; linspace includes the end point)
+In MATLAB, the function that draws vectors (arrows) at points, as in a velocity field. :: quiver
+Which MATLAB command draws a plot like this, made of flat steps? {img:mat-stairs.svg} :: stairs
+Which MATLAB command draws a plot like this, with a log scale on the y-axis only? {img:mat-semilogy.svg} :: semilogy
+
+## 500
+In MATLAB, the number of grid points used in x = 0:pi/10:2*pi. :: 21
+In MATLAB, the number of points in 0:0.3:2. :: 7 (0 to 1.8)
+In MATLAB, the last value of 0:0.3:2. :: 1.8
+In MATLAB, the number of points in x = -pi:0.5:pi. :: 13 (from -pi to about 2.86)
+In MATLAB, the smallest value of y after x = 0:0.2:2*pi; y = sin(x); to 4 decimal places. :: -0.9962 (at x = 4.8)
+In MATLAB, the number of points where sin(x) > cos(x) for x = 0:0.2:2*pi. :: 16
+In MATLAB, the number of strictly positive values of cos(x) for x = 0:0.2:2*pi. :: 16
+In MATLAB, why plot(x, sin(x)) with x = 0:2:20 looks jagged and not like a smooth sine wave. :: The step of 2 is too large: too few points are sampled
+In MATLAB, why plotting y = sin(x) with x = 0:pi:10*pi gives an almost flat line at 0. :: Every sample lands on a multiple of pi, where sine is 0
+In MATLAB, the shape drawn by plot(cos(t), sin(t)) with t = linspace(0, 2*pi), after axis equal. :: A circle
+In MATLAB, the shape drawn by plot(cos(t), sin(t)) without axis equal on a wide window. :: An ellipse (the circle looks stretched)
+In MATLAB, the shape drawn by plot(2*cos(t), sin(t)) with t = linspace(0, 2*pi) and axis equal. :: An ellipse twice as wide as it is tall
+In MATLAB, the shape drawn by plot(t, t) for t = 0:10. :: A straight line through the origin with slope 1
+In MATLAB, the shape drawn by plot3(cos(t), sin(t), t) for t = 0:0.1:10*pi. :: A helix (spiral)
+In MATLAB, what plot(x, y, 'r--', x, y2, 'b:') draws when y = sin(x) and y2 = cos(x). :: A red dashed sine curve and a blue dotted cosine curve
+In MATLAB, what goes wrong with legend('cos(x)', 'sin(x)') after plot(x, sin(x), x, cos(x)). :: The labels are swapped: legend follows plot order
+In MATLAB, what is shown after subplot(2,1,1); plot(x, y); subplot(2,1,2); plot(x, y2); title('Cosine'). :: Sine on top, cosine below, and only the bottom plot has the title
+In MATLAB, the result of hold on; plot(x, y); plot(x, y2); hold off; plot(x, x). :: Only the line y = x is left (hold off let it replace the axes)
+In MATLAB, the number of points in x = 0:0.05:1, and the value of x(end). :: 21 points, ending at 1
+In MATLAB, why plot(x, x^2) fails for x = 0:0.2:2*pi but plot(x, x.^2) works. :: x^2 is a matrix power of a non-square matrix; .^ squares each element
+In MATLAB, the result of plot(x, sin(x)) when x = 0:0.2:2*pi is a column, not a row. :: It still works: a vector can be a row or a column
+In MATLAB, the number of points in linspace(0, 2*pi) minus the number in 0:0.2:2*pi. :: 68 (100 - 32)
+In MATLAB, the step size of linspace(0, 1, 101). :: 0.01
+In MATLAB, the step size of linspace(0, 2*pi, 9), in terms of pi. :: pi/4
+In MATLAB, the value of numel(x) for x = linspace(-5, 5, 21), and its spacing. :: 21 points, spacing 0.5
+In MATLAB, the y value plotted at x = pi/6 by y = sin(x). :: 0.5 (up to rounding)
+In MATLAB, the y value plotted at x = 0.2*5 by y = sin(x), to 4 decimal places. :: 0.8415 (sin(1))
+In MATLAB, the number of lines drawn by plot(x, Y) when x has 10 elements and Y is 10-by-3. :: 3 (one per column)
+In MATLAB, the size Z must be for surf(X, Y, Z) after [X, Y] = meshgrid(1:4, 1:3). :: 3-by-4
+In MATLAB, the size of X after [X, Y] = meshgrid(1:5, 1:2). :: 2-by-5
+In MATLAB, the first row of X after [X, Y] = meshgrid(1:3, 1:2). :: [1 2 3]
+In MATLAB, the first column of Y after [X, Y] = meshgrid(1:3, 1:2). :: [1; 2]
+In MATLAB, the slope of the straight line semilogy draws for y = 10.^x, in decades per unit of x. :: 1
+In MATLAB, the plot you would use to show that y = 5*x.^2 is a power law. :: loglog (it gives a straight line of slope 2)
+In MATLAB, the value of x(26) for x = linspace(0, 1, 51). :: 0.5
+In MATLAB, the line style when you give only a marker, as in plot(x, y, 'ro'). :: No line: only red circles are drawn
+In MATLAB, the line spec order that is allowed for a red dashed line with stars. :: Any order, such as 'r--*' or '*--r'
+In MATLAB, what the code figure; figure; plot(x, y) leaves on screen. :: Two figure windows, with the plot only in the second
+In MATLAB, the function that makes a figure window current without creating a new one when figure number 1 already exists. :: figure(1)
+In MATLAB, the difference between clf and close. :: clf clears the figure contents; close removes the window
+In MATLAB, the difference between cla and clf. :: cla clears only the current axes; clf clears the whole figure
+In MATLAB, what axis equal does to a plot of y = sin(x) over 0 to 2*pi. :: It makes it look very flat, since x spans about 6.3 but y only 2
+In MATLAB, the name of the TeX code that shows the Greek letter pi in a label. :: \pi
+In MATLAB, the label text that shows "x squared" with a real superscript, using TeX. :: 'x^2'
+In MATLAB, the label text that shows "x to the power 10" correctly with TeX, so both digits are raised. :: 'x^{10}'
+In MATLAB, why 'x^10' in a TeX label raises only the 1. :: The ^ applies to one character unless braces are used
+In MATLAB, the function that turns off the TeX interpretation so an underscore prints as an underscore, as in title('a_b', 'Interpreter', ___). :: 'none'
+In MATLAB, the plot type best suited to show parts of a whole, such as a budget split. :: pie
+In MATLAB, the plot type best suited to show a sampled discrete-time signal x[n]. :: stem
+In MATLAB, the number of figure windows open after figure(3); figure(3); figure(5) if none were open before. :: 2

@@ -1,0 +1,290 @@
+id: cs1-flowcharts
+name: CS1: Algorithms & Flowcharts
+group: cces
+course: CS1
+courseName: Computer Science I, GEIT 1411
+
+## 100
+A step-by-step sequence of instructions for carrying out some task. :: Algorithm
+A graphical diagram that shows the sequence of operations in a program. :: Flowchart
+An artificial, informal language, very similar to everyday English, that helps programmers develop algorithms. :: Pseudocode
+The flowchart block shaped like a diamond that asks a True/False question. :: Decision block
+The flowchart block shaped like a rectangle that holds a calculation. :: Process block
+The flowchart block shaped like a parallelogram used to read or print data. :: Input/Output block
+The flowchart blocks, usually drawn as ovals, that begin and finish a program. :: Start and End (terminal) blocks
+The lines with arrowheads that join flowchart blocks and show the order of steps. :: Flowlines (arrows)
+In the CS1 slides, the first of the two phases of a programming task, which produces the algorithm. :: Problem solving phase
+In the CS1 slides, the second of the two phases of a programming task, where the algorithm is written in a language. :: Implementation (programming) phase
+In the CS1 slides, the central concept underlying all computation. :: The algorithm
+In the CS1 slides, the algorithm is called the conceptual solution and this is called the technical solution. :: The program
+The kind of answer a flowchart decision block must have, according to the CS1 slides. :: True or False (yes or no)
+The two labels written on the two arrows that leave a decision block. :: T and F (True and False)
+The flowchart block where the word "Start" is written. :: The start (terminal) block
+The flowchart block where the word "End" or "Stop" is written. :: The end (terminal) block
+The flowchart block used for the step "Input M1, M2, M3, M4". :: Input/Output block
+The flowchart block used for the step "Print PASS". :: Input/Output block
+The flowchart block used for the step GRADE = (M1+M2+M3+M4)/4. :: Process block
+The flowchart block used for the step "Is GRADE < 50?". :: Decision block
+The kind of flowchart that shows the sequence of instructions in a single program or subroutine. :: Program flowchart
+The kind of flowchart that shows how data flows from source documents through the computer to users. :: Information system flowchart
+In the CS1 slides, the word printed when a student's average is below 50. :: FAIL
+In the CS1 slides, the word printed when a student's average is 50 or more. :: PASS
+In the CS1 slides' grade example, the number of marks that are averaged. :: Four
+In the CS1 slides' length example, the number you multiply feet by to get centimetres. :: 30
+The person whose job is to create an algorithm and translate its steps into a programming language. :: A programmer
+The usual first step of almost every algorithm that works on user data. :: Input (read the data)
+The flowchart symbol drawn as a small circle that joins parts of a chart on the same page. :: Connector
+In pseudocode, the keyword pair used to choose between two actions. :: if ... else
+In pseudocode, the keyword that closes an if block in the CS1 slides' detailed algorithm. :: endif
+The name for the three basic control structures: sequence, selection and this. :: Repetition (looping)
+The control structure in which steps run one after another, in order. :: Sequence
+The control structure in which a condition chooses which steps run. :: Selection (decision)
+The control structure in which steps run again and again while a condition holds. :: Repetition (loop)
+The language a computer understands that the programmer's job is to translate the algorithm into, per the slides. :: A programming language
+Pseudocode is written for this audience, not for the computer. :: People (programmers)
+The flowchart block that should be labelled with a brief description of the calculation. :: Process block
+The flowchart block whose label should contain the question being asked. :: Decision block
+The number of arrows that normally leave a decision block. :: Two
+The number of arrows that normally leave a process block. :: One
+The number of arrows that leave an End block. :: Zero
+The number of arrows that enter a Start block. :: Zero
+The direction a flowchart is normally read in. :: Top to bottom (and left to right)
+In the CS1 slides, the mathematical operation used to combine four marks before dividing. :: Addition (summing)
+In the CS1 slides, the number you divide the sum of the four marks by. :: 4
+A flowchart is this kind of representation of an algorithm: textual or graphical. :: Graphical
+Pseudocode is this kind of representation of an algorithm: textual or graphical. :: Textual
+A schematic representation of a sequence of operations, as in a manufacturing process or computer program. :: Flowchart
+The variable name used in the CS1 slides for the length in feet. :: Lft
+Name this flowchart symbol, drawn as a rounded box for Start or End. {img:fc-sym-terminal.svg} :: Terminal (start/end)
+Name this flowchart symbol, drawn as a rectangle for one step of work. {img:fc-sym-process.svg} :: Process
+Name this flowchart symbol, drawn as a slanted box for reading or printing data. {img:fc-sym-io.svg} :: Input/output
+Name this diamond-shaped flowchart symbol. {img:fc-sym-decision.svg} :: Decision
+If this flowchart reads 12, what does it output? {img:fc-double.svg} :: 24
+This flowchart reads 5 and 6. What does it display? {img:fc-sum2.svg} :: 11
+This flowchart reads a mark of 75. What does it print? {img:fc-pass.svg} :: Pass
+
+## 200
+In the CS1 slides, after producing a general algorithm, you do this to get a detailed algorithm close to a computer language. :: Refine it successively (step by step)
+In the CS1 slides, the tool suggested for writing the first general algorithm. :: Pseudocode
+In the CS1 slides' detailed algorithm, the arrow in GRADE ← (M1+M2+M3+M4)/4 means this. :: Assign (store) the value in GRADE
+Fill in the CS1 slides' algorithm: Step 1: Input Lft. Step 2: Lcm ← ___. Step 3: Print Lcm. :: Lft x 30
+Fill in the CS1 slides' algorithm: Step 2: GRADE ← (M1+M2+M3+M4)/___. :: 4
+Fill in the CS1 slides' algorithm: Step 3: if (GRADE ___ 50) then Print "FAIL". :: <
+The output of the CS1 grade algorithm for marks 70, 40, 55 and 35. :: PASS (the average is 50)
+The value of GRADE in the CS1 grade algorithm for marks 70, 40, 55 and 35. :: 50
+The output of the CS1 grade algorithm for marks 40, 50, 45 and 45. :: FAIL (the average is 45)
+The output of the CS1 length algorithm for an input of 6 feet. :: 180
+The output of the CS1 length algorithm for an input of 2.5 feet. :: 75
+The output of the CS1 length algorithm for an input of 0 feet. :: 0
+The flowchart for converting feet to centimetres uses these three kinds of block between Start and End, in order. :: Input, Process, Output
+The minimum number of decision blocks needed to print PASS or FAIL from one average. :: One
+The minimum number of decision blocks needed to classify a number as positive, negative or zero. :: Two
+The flowchart symbol shaped like a rectangle with double side lines, used for a predefined process or subroutine. :: Predefined process block
+The flowchart symbol shaped like a home-plate pentagon, used to continue a chart on another page. :: Off-page connector
+The flowchart symbol for a printed document, drawn as a rectangle with a wavy bottom. :: Document symbol
+In a flowchart, a loop is drawn as an arrow that goes back up to this. :: An earlier step (usually a decision block)
+In a flowchart, what makes a loop eventually stop. :: A decision block whose condition becomes false (or true)
+A loop in an algorithm whose stop condition can never be reached. :: Infinite loop
+A good algorithm must finish after a finite number of steps; this property is called this. :: Finiteness
+A good algorithm's steps must be clear and unambiguous; this property is called this. :: Definiteness
+An algorithm that always gives the right answer for valid input is said to be this. :: Correct
+The step of following an algorithm by hand with sample values to check it. :: Tracing (desk checking)
+A table that records each variable's value step by step while following an algorithm by hand. :: Trace table
+The pseudocode keyword pair that repeats steps while a condition is true and closes the loop. :: while ... endwhile
+The difference between an algorithm and a program, in a few words. :: An algorithm is the idea; a program is its code in a language
+In the CS1 slides, the reason pseudocode is helpful before writing code. :: It lets you plan the logic in plain English, free of syntax
+The value of X after the steps X ← 5, X ← X + 3, X ← X * 2. :: 16
+The value of A after A ← 4, B ← A + 1, A ← B * B. :: 25
+The value of C after A ← 7, B ← 2, C ← A - B * 3. :: 1
+The output of: Input N (N = 9); if N > 10 then Print "BIG" else Print "SMALL". :: SMALL
+The output of: Input N (N = 10); if N >= 10 then Print "YES" else Print "NO". :: YES
+The output of: Input A, B (A = 3, B = 8); if A > B then Print A else Print B. :: 8
+The value of AREA from the algorithm Input L, W; AREA ← L x W, with L = 7 and W = 4. :: 28
+The value of PERIM from the algorithm Input L, W; PERIM ← 2 x (L + W), with L = 7 and W = 4. :: 22
+The value of AVG from the algorithm Input A, B, C; AVG ← (A + B + C) / 3, with 4, 5 and 9. :: 6
+The value of F from the algorithm Input C; F ← C x 9 / 5 + 32, with C = 100. :: 212
+The value of S after S ← 0, then S ← S + 2 done three times. :: 6
+The order of the three phases of input-processing-output in a simple algorithm. :: Input, then Process, then Output
+The block a flowchart uses to show "Read the radius R". :: Input/Output block
+The block a flowchart uses to show "AREA ← 3.14 x R x R". :: Process block
+The block a flowchart uses to show "Is R negative?". :: Decision block
+In a flowchart, what you draw where two flowlines would otherwise cross messily or a chart gets too long. :: A connector
+A flowchart in which every step runs exactly once in order, with no decisions, shows this structure. :: Sequence
+The kind of flowchart shown by the CS1 grade example, since it contains one decision. :: Selection (if-then-else)
+The flowchart rule for how many Start blocks a single program flowchart should have. :: Exactly one
+The block a flowchart uses to show "Display the result". :: Input/Output block
+The output of the algorithm Input A, B; Print A + B, for A = 12 and B = 30. :: 42
+This flowchart reads 2, 6 and 10. What does it print? {img:fc-avg3.svg} :: 6
+This flowchart reads R = 2. What area does it print? {img:fc-circle.svg} :: 12.56
+In a few words, what does this flowchart find? {img:fc-max2.svg} :: The larger of two numbers
+This flowchart reads 8. What does it print? {img:fc-evenodd.svg} :: Even
+This flowchart reads -6. What does it print? {img:fc-abs.svg} :: 6
+
+## 300
+The output of the CS1 grade algorithm for marks 49, 51, 50 and 49. :: FAIL (the average is 49.75)
+The output of the CS1 grade algorithm for marks 45, 60, 50 and 50. :: PASS (the average is 51.25)
+The output of the CS1 grade algorithm for marks 100, 100, 0 and 0. :: PASS (the average is 50)
+The smallest whole-number fourth mark that makes the CS1 grade algorithm print PASS when the first three marks are 40, 40 and 40. :: 80
+The input in feet that makes the CS1 length algorithm print 150. :: 5
+The number of feet the CS1 length algorithm needs to output 1000 cm, to two decimals. :: 33.33
+The value of S after S ← 0; for I from 1 to 5: S ← S + I. :: 15
+The value of F after F ← 1; N ← 5; while N > 1: F ← F x N; N ← N - 1. :: 120
+The value of X after X ← 1; repeat 5 times: X ← X x 2. :: 32
+The value of S after S ← 0; for I from 1 to 10: if I is even then S ← S + I. :: 30
+The value of MAX after MAX ← first item, then comparing each item of 3, 9, 2, 7 and keeping the larger. :: 9
+The value of T after T ← 0; for I from 1 to 3: for J from 1 to I: T ← T + 1. :: 6
+The number of times the loop body runs in X ← 10; C ← 0; while X > 0: X ← X - 3; C ← C + 1. :: 4
+The final value of X in X ← 10; while X > 0: X ← X - 3. :: -2
+The output of: Input X (X = 3); if X > 5 then Y ← 1 else if X > 2 then Y ← 2 else Y ← 3; Print Y. :: 2
+The output of: Input X (X = 7); if X > 5 then Y ← 1 else if X > 2 then Y ← 2 else Y ← 3; Print Y. :: 1
+The output of: Input X (X = 0); if X > 5 then Y ← 1 else if X > 2 then Y ← 2 else Y ← 3; Print Y. :: 3
+The values of X and Y after X ← 5; Y ← 8; X ← X + Y; Y ← X - Y; X ← X - Y. :: X = 8, Y = 5 (swapped)
+The values of A and B after A ← 2; B ← 9; A ← B; B ← A. :: A = 9, B = 9
+The extra variable needed to swap A and B safely in a simple algorithm. :: A temporary variable (TEMP)
+The three-step algorithm that swaps A and B using TEMP. :: TEMP ← A; A ← B; B ← TEMP
+The output of: N ← 4; if N mod 2 = 0 then Print "EVEN" else Print "ODD". :: EVEN
+The output of: N ← 15; if N mod 3 = 0 and N mod 5 = 0 then Print "BOTH" else Print "NO". :: BOTH
+The output of: A ← 6; B ← 6; if A > B then Print "A" else if B > A then Print "B" else Print "EQUAL". :: EQUAL
+The number of decision blocks needed to find the largest of three numbers A, B and C with nested ifs. :: Three (one at the top, one on each branch)
+The number of decision blocks needed to give a letter grade A, B, C, D or F using a chain of ifs. :: Four
+In a flowchart for summing numbers until the user types 0, the special value 0 is called this. :: Sentinel value
+A loop controlled by a counter that runs a known number of times. :: Counter-controlled loop
+A loop that stops when a special input value is read. :: Sentinel-controlled loop
+The loop kind whose test is placed before the body in a flowchart, so the body may run zero times. :: Pre-test loop (while)
+The loop kind whose test is placed after the body in a flowchart, so the body runs at least once. :: Post-test loop (repeat-until / do-while)
+In the CS1 slides, the problem with flowcharts for large programs that pseudocode avoids. :: They get big and hard to draw and change
+The value of C after C ← 0; for D from 1 to 6: if 6 mod D = 0 then C ← C + 1. :: 4 (the divisors of 6)
+The value of S after S ← 0; I ← 1; while I ≤ 10: S ← S + I x I; I ← I + 2. :: 165
+The values of N and S after N ← 0; S ← 0; while S ≤ 20: N ← N + 1; S ← S + N. :: N = 6, S = 21
+The value of P after P ← 1000, then P ← P x 1.1 done twice. :: 1210
+The value of C after C ← 0; for I from 1 to 4: for J from 1 to 3: C ← C + 1. :: 12
+The value of K after K ← 1; while K < 50: K ← K x 3. :: 81
+The value of N after N ← 20; while N mod 7 ≠ 0: N ← N + 1. :: 21
+The number of times "Hi" prints in: for I from 1 to 10 step 3: Print "Hi". :: 4 (I = 1, 4, 7, 10)
+The number of times "Hi" prints in: I ← 5; while I < 5: Print "Hi"; I ← I + 1. :: 0
+The number of times "Hi" prints in: I ← 5; repeat: Print "Hi"; I ← I + 1 until I > 5. :: 1
+The value of X after X ← 2; X ← X x X; X ← X x X; X ← X x X. :: 256
+The value of R after A ← 17; B ← 5; R ← A - (A div B) x B, where div is whole-number division. :: 2
+The value of Q after A ← 17; B ← 5; Q ← A div B, where div is whole-number division. :: 3
+The value of D after Input N (N = 3725); D ← N mod 10. :: 5
+The value of D after Input N (N = 3725); D ← (N div 10) mod 10. :: 2
+The pseudocode condition that tests whether YEAR is divisible by 4. :: YEAR mod 4 = 0
+The output of: Input T (T = 38); if T < 0 then Print "ICE" else if T < 100 then Print "WATER" else Print "STEAM". :: WATER
+The logic error in this pseudocode: if GRADE > 50 then Print "PASS" else Print "FAIL", for the rule pass at 50 or more. :: A grade of exactly 50 prints FAIL; it should use >= 50
+In a few words, what does this flowchart do to A and B? {img:fc-swap.svg} :: Swaps their values
+This flowchart reads -4. What does it print? {img:fc-sign.svg} :: Negative
+What is I when this flowchart prints "Done"? {img:fc-count5.svg} :: 6
+Name the two circles marked A in this flowchart. {img:fc-connector.svg} :: Connectors
+
+## 400
+The value of S after N ← 12345; S ← 0; while N > 0: S ← S + N mod 10; N ← N div 10. :: 15 (the digit sum)
+The value of R after N ← 1234; R ← 0; while N > 0: R ← R x 10 + N mod 10; N ← N div 10. :: 4321
+The value of A after A ← 48; B ← 18; while B ≠ 0: T ← B; B ← A mod B; A ← T. :: 6 (the GCD)
+The famous algorithm that finds the greatest common divisor by repeatedly replacing (A, B) with (B, A mod B). :: Euclid's algorithm
+The value of C after N ← 100; C ← 0; while N ≥ 1: N ← N div 2; C ← C + 1. :: 7
+The value of A after A ← 0; B ← 1; repeat 6 times: T ← A + B; A ← B; B ← T. :: 8 (a Fibonacci number)
+The output of: for I from 1 to 15: if I mod 15 = 0 then Print "FB" else if I mod 5 = 0 then Print "B" else if I mod 3 = 0 then Print "F". How many F's print. :: 4 (I = 3, 6, 9, 12)
+The value of COUNT after COUNT ← 0; for I from 1 to 100: if I mod 7 = 0 then COUNT ← COUNT + 1. :: 14
+The value of S after S ← 0; for I from 1 to 100: S ← S + I. :: 5050
+The value of P after P ← 1; for I from 1 to 4: P ← P x I. :: 24
+The value of X after X ← 0; for I from 1 to 3: for J from I to 3: X ← X + 1. :: 6
+The value of X after X ← 0; for I from 1 to 4: for J from 1 to 4: if I = J then X ← X + 1. :: 4
+The value of M after M ← 0; for each V in 4, -2, 9, 0, -7: if V < M then M ← V. :: -7
+The value of POS after POS ← 0; for each V in 3, -1, 0, 8, -5, 2: if V > 0 then POS ← POS + 1. :: 3
+The value of E after E ← 0; for each V in 12, 7, 30, 5, 18: if V mod 2 = 0 then E ← E + V. :: 60
+The values of MIN and MAX after scanning 7, 3, 11, 3, 9 with MIN and MAX both starting at the first value. :: MIN = 3, MAX = 11
+The output of: Input YEAR (2100); if YEAR mod 400 = 0 then Print "LEAP" else if YEAR mod 100 = 0 then Print "NOT" else if YEAR mod 4 = 0 then Print "LEAP" else Print "NOT". :: NOT
+The output of the same leap-year chain of ifs for YEAR = 2000. :: LEAP
+The output of the leap-year chain (mod 400, then mod 100, then mod 4) for YEAR = 2024. :: LEAP
+The bug in a leap-year algorithm that tests YEAR mod 4 = 0 before YEAR mod 100 = 0 in an else-if chain. :: Years like 1900 are wrongly called leap years
+The number of times the body runs in I ← 1; while I ≤ 1000: I ← I x 2. :: 10
+The value of I after I ← 1; while I ≤ 1000: I ← I x 2. :: 1024
+The value of N after N ← 0; S ← 0; while S < 100: N ← N + 1; S ← S + 2 x N - 1. :: 10 (sums of odd numbers are squares)
+The value of X after X ← 1; Y ← 1; for I from 1 to 3: X ← X + Y; Y ← X - Y. :: 5
+The output of: A ← 5; B ← 3; if A > B then if B > 4 then Print "P" else Print "Q" else Print "R". :: Q
+The output of: A ← 2; B ← 3; if A > B then if B > 4 then Print "P" else Print "Q" else Print "R". :: R
+The number of different paths from Start to End through a flowchart with two separate (not nested) if-else decisions in sequence. :: 4
+The number of different paths from Start to End through a flowchart with three separate if-else decisions in sequence. :: 8
+The number of different paths through a flowchart with a chain of if / else if / else if / else. :: 4
+The value of BIG after Input A, B, C (4, 9, 6); BIG ← A; if B > BIG then BIG ← B; if C > BIG then BIG ← C. :: 9
+The error in the algorithm BIG ← 0; for each V in the list: if V > BIG then BIG ← V, when every number is negative. :: It returns 0, which is not in the list
+The usual fix for a find-the-maximum algorithm that must also work on all-negative lists. :: Start BIG at the first item of the list
+The value of AVG after summing 5 inputs 10, 20, 30, 40, 50 in a loop and then dividing the sum by the counter. :: 30
+The output of a sentinel loop that reads 4, 7, 2, 0 and adds each value until 0 is read, then prints the sum. :: 13
+The output of a sentinel loop that reads 4, 7, 2, 0, counts the values before 0, and prints the count. :: 3
+The problem with the sentinel loop algorithm: Input X; while X ≠ 0: S ← S + X, with nothing else inside the loop. :: X is never read again, so it loops forever
+The value of N when this loop ends: N ← 1; while N x N < 50: N ← N + 1. :: 8
+The value of T after T ← 0; for I from 1 to 5: if I mod 2 = 1 then T ← T + I else T ← T - I. :: 3
+The value of X after X ← 100; repeat: X ← X div 3 until X < 5. :: 3
+The value of F after F ← 0; G ← 1; for I from 1 to 5: F ← F + G; G ← G x 2. :: 31
+The value of R after A ← 7; B ← 3; R ← 0; while A ≥ B: A ← A - B; R ← R + 1. :: 2 (7 div 3)
+The value of A after A ← 7; B ← 3; while A ≥ B: A ← A - B. :: 1 (7 mod 3)
+The value of P after P ← 1; for I from 1 to 3: P ← P x 10 + I. :: 1123
+The values printed by: for I from 1 to 3: Print I x I. :: 1, 4, 9
+The value of S after S ← 0; for I from 10 down to 1 step -2: S ← S + I. :: 30
+The value of C after C ← 0; for I from 1 to 5: for J from 1 to 5: if I + J = 6 then C ← C + 1. :: 5
+The output of: X ← 15; if X > 10 then X ← X - 10; if X > 3 then X ← X x 2; Print X. :: 10
+The output of: X ← 15; if X > 10 then X ← X - 10 else if X > 3 then X ← X x 2; Print X. :: 5
+The value of S after S ← 0; for I from 1 to 20: if I mod 4 = 0 then S ← S + I. :: 60
+The value of C after C ← 0; N ← 64; while N > 1: N ← N div 4; C ← C + 1. :: 3
+This flowchart reads 4, 9 and 2. What does it print? {img:fc-max3.svg} :: 9
+In a few words, what does this flowchart work out? {img:fc-sum10.svg} :: The sum of 1 to 10 (55)
+What is the last number this flowchart prints before "Go"? {img:fc-countdown.svg} :: 1
+What number does this flowchart print? {img:fc-sumeven.svg} :: 30
+Which rule for decision symbols does this flowchart break? {img:fc-bug-branch.svg} :: A decision needs a Yes and a No exit
+
+## 500
+The value of C after N ← 27; C ← 0; while N ≠ 1: if N mod 2 = 0 then N ← N div 2 else N ← 3N + 1; C ← C + 1. :: 111
+The value of C after N ← 6; C ← 0; while N ≠ 1: if N even then N ← N / 2 else N ← 3N + 1; C ← C + 1. :: 8
+The value of B after N ← 13; B ← 0; P ← 1; while N > 0: B ← B + (N mod 2) x P; P ← P x 10; N ← N div 2. :: 1101 (13 in binary)
+The value of D after B ← 1011; D ← 0; P ← 1; while B > 0: D ← D + (B mod 10) x P; P ← P x 2; B ← B div 10. :: 11
+The value of C after N ← 255; C ← 0; while N > 0: C ← C + N mod 2; N ← N div 2. :: 8
+The value of P after N ← 29; P ← "YES"; for D from 2 to N - 1: if N mod D = 0 then P ← "NO". :: YES (29 is prime)
+The number of times the inner test runs in a prime check of N = 29 that tries every D from 2 to N - 1. :: 27
+The highest D a smarter prime check needs to try for N = 101, testing D up to the square root of N. :: 10
+The value of K after K ← 0; for I from 1 to 30: if I mod 2 = 0 or I mod 3 = 0 then K ← K + 1. :: 20
+The value of K after K ← 0; for I from 1 to 30: if I mod 2 = 0 and I mod 3 = 0 then K ← K + 1. :: 5
+The value of S after S ← 0; for I from 1 to 4: for J from 1 to I: S ← S + J. :: 20
+The value of S after S ← 0; for I from 1 to 3: for J from 1 to 3: S ← S + I x J. :: 36
+The value of X after X ← 0; for I from 1 to 5: for J from I + 1 to 5: X ← X + 1. :: 10
+The number of comparisons made by a find-the-largest algorithm on a list of 20 numbers that starts BIG at the first item. :: 19
+The number of steps in a linear search for the value 8 in the list 3, 5, 8, 1, 9, counting one step per comparison. :: 3
+The worst-case number of comparisons a linear search makes in a list of N items. :: N
+The maximum number of guesses a halving (binary search) algorithm needs to find a number from 1 to 100. :: 7
+The maximum number of guesses a halving (binary search) algorithm needs to find a number from 1 to 1000. :: 10
+The number of swaps a bubble sort makes on 3, 2, 1 to sort it in ascending order. :: 3
+The list after one full pass of bubble sort, swapping neighbours that are out of order, on 5, 1, 4, 2, 8. :: 1, 4, 2, 5, 8
+The output of: A ← 1; B ← 2; C ← 3; A ← B; B ← C; C ← A; Print A, B, C. :: 2, 3, 2
+The output of: A ← 1; B ← 2; C ← 3; T ← A; A ← B; B ← C; C ← T; Print A, B, C. :: 2, 3, 1
+The values of X and Y after X ← 6; Y ← 4; X ← X x Y; Y ← X / Y; X ← X / Y. :: X = 4, Y = 6
+The value of S after S ← 0; I ← 1; while I < 20: S ← S + I; I ← I x 2 + 1. :: 26 (1 + 3 + 7 + 15)
+The value of N after N ← 1; S ← 0; while S + N ≤ 100: S ← S + N; N ← N + 1. :: 14 (S stops at 91)
+The value of S after N ← 1; S ← 0; while S + N ≤ 100: S ← S + N; N ← N + 1. :: 91
+The value of Y after X ← 0.1 summed ten times into Y starting at 0, then if Y = 1 then Print "ONE" else Print "NOT". What prints on a real computer. :: NOT (floating-point rounding makes Y slightly less than 1)
+The output of: for I from 1 to 4: Print I; if I = 2 then exit the loop. :: 1, 2
+The output of: for I from 1 to 5: if I = 3 then skip to the next I; Print I. :: 1, 2, 4, 5
+The value of C after C ← 0; I ← 0; while I < 10: I ← I + 1; if I mod 3 = 0 then continue; C ← C + 1. :: 7
+The value of M after M ← 0; for each V in 3, 8, 8, 2, 8: if V = 8 then M ← M + 1 else M ← 0. :: 1 (the last run of 8s has length 1)
+The length of the longest run of equal neighbours in 4, 4, 1, 1, 1, 7, 7. :: 3
+The value of X after X ← 1; for I from 1 to 10: X ← (X x 2) mod 7. :: 2
+The value of A after A ← 3; repeat 3 times: A ← A x A. :: 6561
+The value of S after S ← 0; for I from 1 to 9 step 2: for J from I to 9 step 2: S ← S + 1. :: 15
+The value of T after A ← 5; B ← 0; T ← 0; if B ≠ 0 and A / B > 1 then T ← 1, when "and" stops early if the left side is false. :: 0 (the division is never done)
+The reason the order of conditions matters in "if B ≠ 0 and A / B > 1". :: Testing B first avoids a division-by-zero error
+The output of the CS1 grade algorithm if a programmer forgets the parentheses and writes GRADE ← M1+M2+M3+M4/4 with marks 40, 40, 40, 40. :: PASS (GRADE becomes 130)
+The minimum equal mark that all four marks must reach for the CS1 grade algorithm to print PASS. :: 50
+The kind of programming error the parentheses mistake GRADE ← M1+M2+M3+M4/4 is. :: A logic error
+The pseudocode condition for "X is between 10 and 20 inclusive". :: X >= 10 and X <= 20
+The pseudocode condition for "X is outside the range 10 to 20". :: X < 10 or X > 20
+The value of X after X ← 7; if X > 5 then X ← X - 5; if X > 5 then X ← X - 5; if X > 5 then X ← X - 5. :: 2
+The value of C after N ← 1000; C ← 0; while N > 1: N ← N div 10; C ← C + 1. :: 3
+The value of X after X ← 2; for I from 1 to 3: X ← X x X - 1. :: 63
+The number of times the loop body runs in for I from 1 to N: for J from 1 to N, when N = 10. :: 100
+The number of times the loop body runs in for I from 1 to N: for J from 1 to I, when N = 10. :: 55
+The number of times "*" prints in: for I from 1 to 4: for J from 1 to 5 - I: Print "*". :: 10
+The value of S after S ← 0; for I from 1 to 6: if I mod 2 = 0 then S ← S + I else S ← S x 2. :: 22
+The value of S after S ← 1; for I from 1 to 5: S ← S x 2 - I. :: -25
+This flowchart reads N = 0. What does it print? {img:fc-factorial.svg} :: 1
+This flowchart reads B = 3 and E = 4. What does it print? {img:fc-power.svg} :: 81
+What does this flowchart print, and how many times? {img:fc-forever.svg} :: 1, forever (I never changes)
+What is the only number this flowchart prints? {img:fc-dowhile.svg} :: 10

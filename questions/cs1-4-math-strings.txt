@@ -1,0 +1,268 @@
+id: cs1-math-strings
+name: CS1: Math, Characters & Strings
+group: cces
+course: CS1
+courseName: Computer Science I, GEIT 1411
+
+## 100
+The Java class that holds methods such as sqrt, pow, max and random. :: Math
+The Java Math constant for the ratio of a circle's circumference to its diameter. :: Math.PI
+The Java Math constant for the base of natural logarithms. :: Math.E
+The Java Math method that returns the square root of a number. :: Math.sqrt
+The Java Math method that returns the absolute value of a number. :: Math.abs
+The Java Math method that returns the larger of two numbers. :: Math.max
+The Java Math method that returns the smaller of two numbers. :: Math.min
+The Java Math method that returns a random double from 0.0 up to but not including 1.0. :: Math.random
+The Java Math method that rounds a number up to the nearest integer, as a double. :: Math.ceil
+The Java Math method that rounds a number down to the nearest integer, as a double. :: Math.floor
+The Java Math method that returns e raised to a power. :: Math.exp
+The Java Math method that returns the natural logarithm of a number. :: Math.log
+The Java Math method that returns the base-10 logarithm of a number. :: Math.log10
+The unit Java's Math.sin, Math.cos and Math.tan expect their angle in. :: Radians
+In Java, the output of System.out.println(Math.sqrt(4)). :: 2.0
+In Java, the output of System.out.println(Math.max(2, 3)). :: 3
+In Java, the output of System.out.println(Math.abs(-2)). :: 2
+In Java, the output of System.out.println(Math.sin(0)). :: 0.0
+In Java, the output of System.out.println(Math.cos(0)). :: 1.0
+The Java primitive type that stores a single character. :: char
+The kind of quote marks used around a Java char literal such as 'A'. :: Single quotes
+The kind of quote marks used around a Java String literal such as "Java". :: Double quotes
+The 16-bit character encoding Java uses for its char type. :: Unicode
+The older 7-bit code whose values, like 65 for 'A', match the start of Unicode. :: ASCII
+In Java, the prefix written before four hex digits in a Unicode escape such as 'A'. :: \u
+In Java, the character a backslash followed by n stands for. :: Newline
+In Java, the character a backslash followed by t stands for. :: Tab
+The name for codes such as \n, \t and \" in Java strings. :: Escape sequences
+The Java data type used for a sequence of characters, such as "Welcome to Java". :: String
+In Java, String is not a primitive type; it is this kind of type. :: Reference type
+The Java String method that returns the number of characters. :: length()
+The Java String method that returns the character at a given index. :: charAt(index)
+The index of the first character of a Java String. :: 0
+The Java String method that returns a copy in all capital letters. :: toUpperCase()
+The Java String method that returns a copy in all small letters. :: toLowerCase()
+The Java String method that removes spaces from both ends. :: trim()
+Joining two Java strings end to end, with + or concat. :: Concatenation
+The Java String method that joins one string onto another, as in s1.___(s2). :: concat
+The Java String method that tests whether two strings have the same contents. :: equals
+The Java String method that returns part of a string between two indexes. :: substring
+The Java String method that returns the position of the first match of a character or substring. :: indexOf
+The value Java's indexOf returns when the character is not found. :: −1
+The Java method that converts the string "123" into the int 123. :: Integer.parseInt
+The Java method that converts the string "3.5" into the double 3.5. :: Double.parseDouble
+The Java method used for formatted output, with specifiers such as %d. :: System.out.printf
+The Java printf format specifier for a decimal integer. :: %d
+The Java printf format specifier for a floating-point number. :: %f
+The Java printf format specifier for a string. :: %s
+The Java printf format specifier for a single character. :: %c
+The Java printf format specifier for a boolean value. :: %b
+Methods like length() that are called on one particular String object. :: Instance methods
+
+## 200
+In Java, the Unicode value (int) of 'A'. :: 65
+In Java, the Unicode value (int) of 'a'. :: 97
+In Java, the Unicode value (int) of the character '0'. :: 48
+In Java, the Unicode value (int) of a space ' '. :: 32
+In Java, the character stored by char c = 97;. :: a
+In Java, the character 'A'. :: A
+In Java, the character '4'. :: 4
+How many characters Unicode's original 16-bit range, '\u0000' to '￿', can represent. :: 65,536
+In Java, the output of char ch = 'a'; System.out.println(++ch);. :: b
+In Java, the output of System.out.println("Chapter" + 2);. :: Chapter2
+In Java, the value of "Supplement" + 'B'. :: SupplementB
+In Java, the output of String message = "Welcome to Java"; System.out.println(message.length());. :: 15
+In Java, the value of "Welcome to Java".charAt(0). :: W
+In Java, the value of "Welcome".toUpperCase(). :: WELCOME
+In Java, the value of "Welcome".toLowerCase(). :: welcome
+In Java, the value of "Welcome to Java".substring(11). :: Java
+In Java, the value of "Welcome to Java".substring(0, 7). :: Welcome
+In Java, the value of "Welcome to Java".indexOf('W'). :: 0
+In Java, the value of "Welcome to Java".indexOf('z'). :: −1
+In Java, the value of "Welcome to Java".indexOf("Java"). :: 11
+In Java, the value of "abc".equals("ABC"). :: false
+In Java, the value of "abc".equalsIgnoreCase("ABC"). :: true
+In Java, the value of Integer.parseInt("123") + 1. :: 124
+In Java, the value of "123" + 1. :: 1231
+In Java, the simple way to turn the number 42 into a String, as in Liang's slides. :: 42 + "" (concatenate with an empty string)
+In Java, the value of Character.isDigit('5'). :: true
+In Java, the value of Character.toUpperCase('q'). :: Q
+In Java, the value of Character.isLowerCase('a'). :: true
+The Java Character method that tests whether a char is a letter. :: Character.isLetter
+The Java Character method that tests whether a char is a letter or a digit. :: Character.isLetterOrDigit
+In Java, the output of System.out.println(Math.ceil(2.1)). :: 3.0
+In Java, the output of System.out.println(Math.floor(2.1)). :: 2.0
+In Java, the output of System.out.println(Math.ceil(2.0)). :: 2.0
+In Java, the output of System.out.println(Math.max(2.5, 3)). :: 3.0
+In Java, the output of System.out.println(Math.min(2.5, 3.6)). :: 2.5
+In Java, the output of System.out.println(Math.abs(-2.1)). :: 2.1
+In Java, the output of System.out.println(Math.sin(Math.PI / 2)). :: 1.0
+In Java, the output of System.out.println(Math.log10(1000)). :: 3.0
+In Java, the output of System.out.println(Math.round(2.6f)). :: 3
+In Java, the output of System.out.println(Math.round(-2.6)). :: −3
+The Scanner method that reads one word, stopping at whitespace, as a String in Java. :: next()
+The Scanner method that reads a whole line of text as a String in Java. :: nextLine()
+In Java, how Liang reads one character from the console with Scanner. :: Read a String with nextLine(), then take charAt(0)
+The Java String method that compares two strings and returns a negative, zero or positive int. :: compareTo
+Java methods that can be called without an object, like those in Math, are called these. :: Static methods
+The Java escape sequence for a double quote inside a string. :: \"
+The Java escape sequence for a backslash inside a string. :: \\
+The Java Math method that converts degrees to radians. :: Math.toRadians
+The Java Math method that converts radians to degrees. :: Math.toDegrees
+The range of (int)(Math.random() * 10) in Java. :: 0 to 9
+
+## 300
+In Java, the output of System.out.println(Math.ceil(-2.1)). :: −2.0
+In Java, the output of System.out.println(Math.floor(-2.1)). :: −3.0
+In Java, the output of System.out.println(Math.rint(2.1)). :: 2.0
+In Java, the output of System.out.println(Math.rint(2.5)). :: 2.0
+In Java, the output of System.out.println(Math.rint(3.5)). :: 4.0
+The rule Java's Math.rint uses when a value is equally close to two integers. :: It returns the even one
+In Java, the output of System.out.println(Math.round(2.5)). :: 3
+In Java, Math.round(x) for a double x returns this expression, as in Liang's slides. :: (long)Math.floor(x + 0.5)
+In Java, the return type of Math.round(2.5), a double argument. :: long
+In Java, the return type of Math.round(2.5f), a float argument. :: int
+In Java, the output of System.out.println(Math.exp(1)). :: 2.718281828459045
+In Java, the output of System.out.println(Math.log(Math.E)). :: 1.0
+In Java, the output of System.out.println(Math.sqrt(-1)). :: NaN
+In Java, the output of System.out.println(Math.toDegrees(Math.PI / 2)). :: 90.0
+In Java, the output of System.out.println(Math.pow(2, -1)). :: 0.5
+In Java, the output of System.out.println('a' + 1). :: 98
+In Java, the output of System.out.println((char)('a' + 1)). :: b
+In Java, the value of '7' - '0', used to turn a digit character into its number. :: 7
+In Java, the value of (char)('A' + 25). :: Z
+In Java, the output of char ch = 'A'; System.out.println((char)(ch + 32));. :: a
+In Java, the difference 'a' - 'A', used to switch letter case. :: 32
+In Java, the value of "Welcome to Java".charAt(14). :: a
+In Java, the value of "Welcome to Java".indexOf('o'). :: 4
+In Java, the value of "Welcome to Java".lastIndexOf('o'). :: 9
+In Java, the value of "Welcome to Java".indexOf("come"). :: 3
+In Java, the value of "Welcome to Java".indexOf('o', 5). :: 9
+In Java, the value of "Welcome to Java".indexOf(' '). :: 7
+In Java, the value of "Welcome to Java".substring(8, 10). :: to
+In Java, the value of " Welcome ".trim(). :: Welcome
+In Java, the value of "  a b ".trim().length(). :: 3
+In Java, the value of "Welcome".replace('e', 'A'). :: WAlcomA
+In Java, the value of "Java".concat("Script"). :: JavaScript
+In Java, the value of "Hello".charAt("Hello".length() - 1). :: o
+In Java, the value of "b".compareTo("a"). :: 1
+In Java, the value of "java".compareTo("java"). :: 0
+In Java, the value of "Welcome to Java".startsWith("Wel"). :: true
+In Java, the value of "Welcome to Java".endsWith("java"). :: false (case-sensitive)
+In Java, the value of "Welcome to Java".contains("to"). :: true
+In Java, the first and last names from s = "Sara Ali" using k = s.indexOf(' '), s.substring(0, k) and s.substring(k + 1). :: Sara and Ali
+In Java, the output of System.out.printf("%.3f", 3.14159). :: 3.142
+In Java, the output of System.out.printf("%f", 45.46). :: 45.460000
+In Java, the output of System.out.printf("%e", 45.56). :: 4.556000e+01
+In Java, the output of System.out.printf("%6d", 123), counting the spaces. :: Three spaces then 123
+In Java, the width and precision in the format specifier %10.2f. :: Width 10, 2 digits after the point
+In Java, the printf code that prints a literal percent sign. :: %%
+The Java printf flag that left-justifies an item, as in %-10s. :: The minus sign (-)
+In Java, the output of System.out.printf("%b", 3 > 2). :: true
+In Java, the number of characters in the string "a\tb". :: 3
+In Java, the value of Character.toUpperCase('5'). :: 5 (unchanged)
+In Java, the value of Character.isLetter('$'). :: false
+In Java, the output of System.out.println(Math.max(Math.min(5, 9), 7)). :: 7
+
+## 400
+In Java, the output of System.out.println(1 + 2 + "3"). :: 33
+In Java, the output of System.out.println("1" + 2 + 3). :: 123
+In Java, the output of System.out.println("1" + (2 + 3)). :: 15
+In Java, the output of System.out.println('a' + 'b' + "c"). :: 195c
+In Java, the output of System.out.println("c" + 'a' + 'b'). :: cab
+In Java, the output of System.out.println('A' + 'B'). :: 131
+In Java, the output of System.out.println("" + 'A' + 'B'). :: AB
+In Java, the output of System.out.println(2 + 3 + "" + 2 + 3). :: 523
+In Java, the value of "abc".compareTo("abg"). :: −4
+In Java, the value of "abc".compareTo("abcde"). :: −2
+In Java, the value of "Z".compareTo("a"). :: −7
+In Java, the value of "Chicago".compareTo("Atlanta"). :: 2
+In Java, what happens with "Welcome to Java".charAt(15). :: StringIndexOutOfBoundsException
+In Java, the value of "Welcome to Java".substring(3, 3). :: "" (the empty string)
+In Java, the value of "Java".substring(4). :: "" (the empty string)
+In Java, what happens with "Java".substring(3, 1). :: StringIndexOutOfBoundsException
+In Java, what happens with Integer.parseInt("12.5"). :: NumberFormatException
+In Java, the output of String s = "Hi"; s.toUpperCase(); System.out.println(s);. :: Hi (strings are immutable)
+In Java, the value of "Welcome to Java".lastIndexOf('e'). :: 6
+In Java, the value of "Welcome to Java".lastIndexOf('o', 8). :: 4
+In Java, the value of "banana".replace("an", "AN"). :: bANANa
+In Java, the value of "JAVA".toLowerCase().substring(1, 3). :: av
+In Java, the value of " hi ".trim().toUpperCase().length(). :: 2
+In Java, the output of System.out.println(Math.round(-2.5)). :: −2
+In Java, the output of System.out.println(Math.rint(-2.5)). :: −2.0
+In Java, the output of System.out.println(Math.floor(-2.5)). :: −3.0
+In Java, the output of System.out.println(Math.ceil(2.0001)). :: 3.0
+In Java, the output of System.out.println(Math.sin(Math.PI / 6)). :: 0.49999999999999994
+In Java, the output of System.out.println(Math.pow(3.5, 2.5)). :: 22.91765149399039
+In Java, the value of (int)Math.ceil(7 / 2). :: 3
+In Java, the value of (int)Math.ceil(7 / 2.0). :: 4
+In Java, the value of (int)Math.sqrt(17). :: 4
+In Java, the output of System.out.println(Math.max('a', 98)). :: 98
+In Java, the output of System.out.println(Math.max(3, 4L)). :: 4
+In Java, the output of char ch = 'a'; ch += 2; System.out.println(ch);. :: c
+In Java, the output of System.out.println("ab".charAt(0) + "ab".charAt(1)). :: 195
+In Java, the output of System.out.println(1 + '1'). :: 50
+In Java, the output of System.out.println(Character.toUpperCase('a') + 1). :: 66
+In Java, the Java expression giving a random int from 0 to 99. :: (int)(Math.random() * 100)
+In Java, the range of 50 + (int)(Math.random() * 50). :: 50 to 99
+In Java, the general form a + Math.random() * b gives a double in this range. :: From a up to but not including a + b
+The Java expression for a random dice roll from 1 to 6. :: 1 + (int)(Math.random() * 6)
+The Java expression for a random lowercase letter. :: (char)('a' + Math.random() * 26)
+In Java, the output of System.out.printf("%5.2f", 45.556), with spaces shown. :: 45.56 (5 wide, no padding needed)
+In Java, the output of System.out.printf("%10.2f", 1234.567), counting the spaces. :: Three spaces then 1234.57
+In Java, the output of System.out.printf("%5s", "abcdefg"). :: abcdefg (width is a minimum, not cut)
+In Java, what happens with System.out.printf("%d", 3.5). :: IllegalFormatConversionException
+In Java, the output of System.out.printf("%d%%", 50). :: 50%
+In Java, the output of System.out.printf("%,d", 1234567). :: 1,234,567
+In Java, the number of characters in the string literal "\\n". :: 2
+In Java, the int value of the Greek letter 'α'. :: 945
+
+## 500
+In Java, the output of System.out.println(Math.ceil(-0.5)). :: -0.0
+In Java, the output of System.out.println(Math.floor(-0.5)). :: −1.0
+In Java, the output of System.out.println(Math.round(-0.5)). :: 0
+In Java, the output of System.out.println(Math.rint(0.5)). :: 0.0
+In Java, the output of System.out.println(Math.rint(1.5)). :: 2.0
+In Java, the output of System.out.println(Math.round(-2.5f)). :: −2
+In Java, the output of System.out.println(Math.abs(Integer.MIN_VALUE)). :: −2147483648
+Why Math.abs(Integer.MIN_VALUE) is still negative in Java. :: +2147483648 does not fit in an int, so it overflows
+In Java, the output of System.out.println(Math.cos(Math.PI / 2)). :: 6.123233995736766E-17 (not exactly 0)
+In Java, the output of System.out.println(Math.toDegrees(Math.acos(0.5))). :: 60.00000000000001
+In Java, the output of System.out.println(Math.atan(1) * 4). :: 3.141592653589793
+In Java, the output of System.out.println(Math.sqrt(10.5)). :: 3.24037034920393
+In Java, the output of System.out.println('1' + 1 + ""). :: 50
+In Java, the output of char ch = 'z'; ch++; System.out.println(ch);. :: { (the next Unicode character)
+In Java, the output of System.out.println("Java".charAt(1) + 1). :: 98
+In Java, the value of "ab".compareTo("B"). :: 31
+In Java, the value of "abc".compareToIgnoreCase("ABD"). :: −1
+In Java, the value of "Welcome to Java".indexOf(""). :: 0
+In Java, the value of "Welcome to Java".indexOf("a", 12). :: 12
+In Java, the value of "Welcome to Java".lastIndexOf(' '). :: 10
+In Java, the output of String s1 = new String("Java"); System.out.println(s1 == "Java");. :: false
+In Java, the output of String s1 = new String("Java"); System.out.println(s1.equals("Java"));. :: true
+Why == is the wrong way to compare two Java String contents. :: == checks if they are the same object, not same characters
+In Java, the output of System.out.println(String.valueOf(3.5) + 1). :: 3.51
+In Java, the output of System.out.println(Math.sqrt(16) + ""). :: 4.0
+In Java, the output of System.out.println(Math.pow(2, 3) + Math.pow(3, 2)). :: 17.0
+In Java, the output of System.out.println(Math.log(1) + Math.exp(0)). :: 1.0
+In Java, the output of System.out.println(Math.abs(-5) / 2). :: 2
+In Java, the output of System.out.println("" + 2 * 3). :: 6
+In Java, the output of System.out.println("" + 2 + 3). :: 23
+In Java, the output of System.out.printf("%08.3f", 3.14159). :: 0003.142
+In Java, the output of System.out.printf("[%-10s]", "Java"). :: [Java      ] (Java then six spaces)
+In Java, the output of System.out.printf("%.1f", 0.25). :: 0.3
+In Java, the output of System.out.printf("%c%c", 'J', 'a'). :: Ja
+In Java, the output of System.out.printf("%s is %d", "Ada", 20). :: Ada is 20
+In Java, the output of String s = "Programming"; System.out.println(s.substring(s.indexOf('g'), s.lastIndexOf('g')));. :: grammin
+In Java, the output of String s = "level"; System.out.println(s.charAt(0) == s.charAt(s.length() - 1));. :: true
+In Java, the output of String s = "Java"; System.out.println(s.toUpperCase().charAt(1) - 'A');. :: 0
+In Java, the output of String s = "a1b2"; System.out.println(s.charAt(1) + s.charAt(3));. :: 99
+In Java, the output of String s = "a1b2"; System.out.println("" + s.charAt(1) + s.charAt(3));. :: 12
+In Java, the output of String s = "a1b2"; System.out.println((s.charAt(1) - '0') + (s.charAt(3) - '0'));. :: 3
+In Java, the output of System.out.println("Hello".indexOf('l') + "Hello".lastIndexOf('l')). :: 5
+In Java, the output of System.out.println("Hi".length() + "Hi"). :: 2Hi
+In Java, the output of System.out.println("Hi" + "Hi".length() * 2). :: Hi4
+In Java, the output of char c = 'A'; c += 1.5; System.out.println(c);. :: B
+In Java, the output of char c = 'A'; int i = c + 1.5 > 66 ? 1 : 0; System.out.println(i);. :: 1
+In Java, the output of System.out.println((int)'9' - (int)'0' + "0"). :: 90
+In Java, the output of System.out.println(Character.isLetterOrDigit('_')). :: false
+In Java, the output of System.out.println(Math.min(-0.0, 0.0)). :: -0.0
+In Java, the output of System.out.println(Math.round(0.49999999999999994)). :: 0

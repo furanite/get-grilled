@@ -1,0 +1,269 @@
+id: geen2211-py-strings
+name: Python: Strings
+group: engineering
+course: GEEN2211
+courseName: Engineering Computing
+sub: Python
+
+## 100
+In Python, a piece of text written between quotes. :: String (str)
+The Python built-in function that gives the number of characters in a string. :: len()
+In Python, the position number of the first character of a string. :: 0
+In Python, the negative index that always means the last character of a string. :: -1
+In Python, the value of "Python"[0]. :: 'P'
+In Python, the value of "Python"[-1]. :: 'n'
+In Python, the value of len("Python"). :: 6
+The Python string method that turns every letter into a capital. :: upper()
+The Python string method that turns every letter into a small letter. :: lower()
+The Python string method that removes the spaces around both ends of a string. :: strip()
+The Python string method that swaps one piece of text for another. :: replace()
+The Python operator that checks whether one piece of text appears inside a string. :: in
+The Python string method that gives the position of a piece of text, or -1 if it is absent. :: find()
+The Python string method that tallies how many times a piece of text appears in a string. :: count()
+The Python string method that checks whether a string begins with given text. :: startswith()
+The Python string method that checks whether a string ends with given text. :: endswith()
+The Python string method that breaks text into a list of pieces. :: split()
+The Python string method that glues a list of strings back into one string. :: join()
+In Python, taking out a range of characters with word[start:stop]. :: Slicing
+The property of Python strings that they cannot be edited in place. :: Immutability
+In Python, a function attached to a value with a dot, like s.upper(). :: Method
+In Python, joining two strings end to end, as in "ab" + "cd". :: Concatenation
+The Python operator that repeats a string, as in "ha" * 3. :: *
+In Python, the value of "ha" * 3. :: 'hahaha'
+In Python, the value of "ab" + "cd". :: 'abcd'
+In Python, the type name of the value "hello". :: str
+In Python, the name for the string "" that has no characters. :: Empty string
+In Python, the value of len(""). :: 0
+The Python function that turns the number 42 into the text "42". :: str()
+The Python function that turns the text "42" into the whole number 42. :: int()
+In Python, the type of a single character such as "a", since Python has no separate char type. :: str
+The Python escape sequence for a new line inside a string. :: \n
+The Python escape sequence for a tab inside a string. :: \t
+In Python, the kind of quotes used for a string that spans several lines. :: Triple quotes (""" or ''')
+In Python, the value of "Python"[0:3]. :: 'Pyt'
+In Python, the slice of word that gives the whole string reversed. :: word[::-1]
+In Python, the value of "gin" in "engineering". :: True
+In Python, the value of "engineering".count("e"). :: 3
+In Python, the value of "Hi".upper(). :: 'HI'
+In Python, the value of "HELLO".lower(). :: 'hello'
+In Python, the loop header that visits every character ch of the string text. :: for ch in text:
+The Python string method that capitalizes the first letter of every word. :: title()
+The Python string method that capitalizes only the first character of a string. :: capitalize()
+The Python string method that checks whether every character is a digit. :: isdigit()
+The Python string method that checks whether every character is a letter. :: isalpha()
+The prefix letter that makes a Python formatted string, as in ___"Hi {name}". :: f (f-string)
+The Python built-in function that gives the Unicode code number of a character. :: ord()
+The Python built-in function that turns a Unicode code number into its character. :: chr()
+In Python, a word that reads the same forwards and backwards, like "level". :: Palindrome
+The Python string method that removes spaces from the left end only. :: lstrip()
+
+## 200
+In Python, the value of "Python"[2:]. :: 'thon'
+In Python, the value of "Python"[:4]. :: 'Pyth'
+In Python, the value of "Python"[::-1]. :: 'nohtyP'
+In Python, the value of "Python"[-2]. :: 'o'
+In Python, the value of "Python"[1]. :: 'y'
+In Python, the value of "engineering".find("neer"). :: 4
+In Python, the value of "engineering".startswith("eng"). :: True
+In Python, the value of "engineering".find("z"). :: -1
+In Python, the value of " Hello World ".strip(). :: 'Hello World'
+In Python, the value of len("Hello World"). :: 11
+In Python, the value of "Sara,Omar,Lina".split(","). :: ['Sara', 'Omar', 'Lina']
+In Python, the value of " & ".join(["Sara", "Omar"]). :: 'Sara & Omar'
+In Python, the value of "cat".replace("c", "b"). :: 'bat'
+In Python, the result of word = "cat" followed by word[0] = "b". :: TypeError (strings are immutable)
+In Python, the expression that turns word = "cat" into "bat" by building a new string from a slice. :: "b" + word[1:]
+In Python, the count the course's vowel-counting loop prints for the word "Engineering". :: Vowels: 5
+In Python, the reason the vowel-counting loop calls .lower() on the input first. :: So capital vowels such as "E" are counted too
+In Python, the value of "a b c".split(). :: ['a', 'b', 'c']
+In Python, the value of len("to be or not".split()). :: 4
+In Python, the value of "-".join("abc"). :: 'a-b-c'
+In Python, the value of "Hello"[1:4]. :: 'ell'
+In Python, the value of "hello world".title(). :: 'Hello World'
+In Python, the value of "hello world".capitalize(). :: 'Hello world'
+In Python, the value of "123".isdigit(). :: True
+In Python, the value of "12a".isdigit(). :: False
+In Python, the value of "abc".isalpha(). :: True
+In Python, the value of "data.csv".endswith(".csv"). :: True
+In Python, the value of ord("A"). :: 65
+In Python, the value of chr(97). :: 'a'
+In Python, the value of "5" + "3". :: '53'
+In Python, the error from "Age: " + 20. :: TypeError
+In Python, the fix for "Age: " + 20 using a conversion function, so it gives Age: 20. :: "Age: " + str(20)
+In Python, the output of name = "Omar"; print(f"Hi {name}!"). :: Hi Omar!
+In Python, the value of "abc" == "ABC". :: False
+In Python, the value of "banana".count("a"). :: 3
+In Python, the value of "banana".find("a"). :: 1
+In Python, the value of "ab" * 0. :: '' (the empty string)
+In Python, the value of "Python"[1::2]. :: 'yhn'
+In Python, the value of "  hi  ".lstrip(). :: 'hi  '
+In Python, the value of "  hi  ".rstrip(). :: '  hi'
+In Python, the error from "Python"[6]. :: IndexError
+In Python, the last valid positive index of a string of length n. :: n - 1
+In Python, the slice of s that gives its last three characters. :: s[-3:]
+In Python, the slice of s that gives its first three characters. :: s[:3]
+In Python, the value of "lina".upper()[0]. :: 'L'
+The Python string method that checks whether all the letters are capitals. :: isupper()
+In Python, the value of len("a\nb"). :: 3
+The Python string method that splits a multi-line string into a list of its lines. :: splitlines()
+In Python, the expression that checks whether word is a palindrome using a slice. :: word == word[::-1]
+In Python, the value of "Sara" < "Omar". :: False
+
+## 300
+In Python, the value of "Python"[-3:]. :: 'hon'
+In Python, the value of "Python"[1:-1]. :: 'ytho'
+In Python, the value of "Python"[::2]. :: 'Pto'
+In Python, the value of "Python"[-4:-1]. :: 'tho'
+In Python, the value of "Python"[3:3]. :: '' (the empty string)
+In Python, the value of "Python"[4:100]. :: 'on'
+In Python, the value of "Mississippi".count("ss"). :: 2
+In Python, the value of "Mississippi".find("ss"). :: 2
+In Python, the value of "Mississippi".replace("ss", "SS"). :: 'MiSSiSSippi'
+In Python, the value of "a,b,,c".split(","). :: ['a', 'b', '', 'c']
+In Python, the value of "one two   three".split(). :: ['one', 'two', 'three']
+In Python, the value of "".join(["P", "y"]). :: 'Py'
+In Python, the value of "Sara Omar".split()[1][0]. :: 'O'
+In Python, the value of "".join(w[0].upper() for w in "lina sara".split()). :: 'LS'
+In Python, the value of "hello".find("l"). :: 2
+In Python, the value of "hello".rfind("l"). :: 3
+In Python, the value of "hello".index("l"). :: 2
+In Python, what "hello".index("z") does, where find would give -1. :: Raises ValueError
+In Python, the value of "Hello World".lower().count("o"). :: 2
+In Python, the value of "abc" * 2 + "d". :: 'abcabcd'
+In Python, the value of len("abc" * 4). :: 12
+In Python, the value of "apple" < "banana", comparing two strings. :: True
+In Python, the value of "Zebra" < "apple". :: True (capital letters have smaller codes)
+In Python, the value of "10" < "9". :: True
+In Python, the value of ord("a") - ord("A"). :: 32
+In Python, the value of chr(ord("c") + 1). :: 'd'
+In Python, the value of "  Sara  ".strip().upper(). :: 'SARA'
+In Python, the value of "x".join(["1", "2", "3"]). :: '1x2x3'
+In Python, the value of "car".replace("r", "t") + "s". :: 'cats'
+In Python, the output of s = "hi"; s.upper(); print(s). :: hi
+In Python, the output of for ch in "abc": print(ch, end="-"). :: a-b-c-
+In Python, the value of "level" == "level"[::-1]. :: True
+In Python, the value of "Racecar" == "Racecar"[::-1]. :: False
+In Python, the value of "E" in "engineering". :: False
+In Python, the value of "eng" in "Engineering". :: False
+In Python, the value of len("Python"[1:4]). :: 3
+In Python, the value of "data, more, end".split(", "). :: ['data', 'more', 'end']
+In Python, the value of "2024-11-29".split("-")[1]. :: '11'
+In Python, the value of int("2024-11-29".split("-")[0]) + 1. :: 2025
+In Python, the value of "hello world".split("o"). :: ['hell', ' w', 'rld']
+In Python, the value of f"{3.14159:.2f}". :: '3.14'
+In Python, the value of "a1b2c3".isalnum(). :: True
+In Python, the value of "hello world".isalpha(). :: False
+In Python, the value of "Hi There".swapcase(). :: 'hI tHERE'
+In Python, the value of "abc".center(7, "*"). :: '**abc**'
+In Python, the value of "7".zfill(3). :: '007'
+In Python, the value of "banana".replace("a", "o", 1). :: 'bonana'
+In Python, the value of "a-b-c".split("-", 1). :: ['a', 'b-c']
+In Python, the value of max("python"). :: 'y'
+In Python, the value of sorted("cab"). :: ['a', 'b', 'c']
+In Python, the value of "".join(sorted("cab")). :: 'abc'
+
+## 400
+In Python, the value of "Python"[5:1:-1]. :: 'noht'
+In Python, the value of "Python"[-1:-4:-1]. :: 'noh'
+In Python, the value of "Python"[::-2]. :: 'nhy'
+In Python, the value of "Python"[10:]. :: '' (the empty string)
+In Python, the value of "Python"[-10:2]. :: 'Py'
+In Python, the value of "aaaa".count("aa"). :: 2
+In Python, the value of "banana".find("na", 3). :: 4
+In Python, the value of "banana".count("an"). :: 2
+In Python, the value of " a b ".split(" "). :: ['', 'a', 'b', '']
+In Python, the value of "".split(","). :: ['']
+In Python, the value of "".split(). :: []
+In Python, the value of len("hello world".split("l")). :: 4
+In Python, the value of ",".join("1 2 3".split()). :: '1,2,3'
+In Python, the value of "abc".find(""). :: 0
+In Python, the value of "" in "abc". :: True
+In Python, the value of "Hello".replace("l", ""). :: 'Heo'
+In Python, the value of "xxhixx".strip("x"). :: 'hi'
+In Python, the value of "www.site.com".strip("wcom."). :: 'site'
+In Python, the output of word = "cat"; word.replace("c", "b"); print(word). :: cat
+In Python, the count the course's vowel loop gives for "AEIOU" if its .lower() call is removed. :: 0
+In Python, the count the course's vowel loop gives for the word "Programming". :: 3
+In Python, the value of sum(1 for ch in "banana" if ch == "a"). :: 3
+In Python, the value of "".join(ch for ch in "h3ll0" if ch.isalpha()). :: 'hll'
+In Python, the value of "-".join(reversed("abc")). :: 'c-b-a'
+In Python, the value of "Sara"[::-1].lower(). :: 'aras'
+In Python, the value of "12" * 2 + "3". :: '12123'
+In Python, the value of int("12" * 2) + 3. :: 1215
+In Python, the value of str(12) * 2. :: '1212'
+In Python, the value of len(str(2 ** 10)). :: 4
+In Python, the value of "Hello"[len("Hello") - 1]. :: 'o'
+In Python, the value of "ab" in "a b". :: False
+In Python, the value of "Abc" < "abc". :: True
+In Python, the value of "apple" < "app". :: False
+In Python, the value of "app" < "apple". :: True
+In Python, the value of chr(ord("z") - 25). :: 'a'
+In Python, the value of ord("0"). :: 48
+In Python, the value of ord("7") - ord("0"). :: 7
+In Python, the value of "hello"[1:3] + "hello"[-1]. :: 'elo'
+In Python, the value of "one,two".split(",")[1].upper(). :: 'TWO'
+In Python, the value of "x=5".split("=")[1] * 2. :: '55'
+In Python, the value of "The cat".lower().find("cat"). :: 4
+In Python, the value of "hi".upper() == "HI" and "hi".isupper(). :: False
+In Python, the output of s = "abc"; s += "d"; print(s, len(s)). :: abcd 4
+In Python, the value of len("  many   spaces here ".split()). :: 3
+In Python, the value of "a".join("bcd"). :: 'bacad'
+In Python, the value of f"{'hi':>5}". :: '   hi' (three spaces, then hi)
+In Python, the value of f"{7:03d}". :: '007'
+In Python, the value of "%d items" % 5. :: '5 items'
+In Python, the value of "{} and {}".format("Sara", "Omar"). :: 'Sara and Omar'
+In Python, the value of "one two".partition(" "). :: ('one', ' ', 'two')
+In Python, the value of "ABC".lower().upper().isupper(). :: True
+
+## 500
+In Python, the value of "Python"[::-1][1:4]. :: 'oht'
+In Python, the value of "Python"[1:5][::-1]. :: 'ohty'
+In Python, the value of "Python"[-2:-5:-1]. :: 'oht'
+In Python, the value of "Python"[4:1]. :: '' (the empty string)
+In Python, the value of "Python"[5:-7:-1]. :: 'nohtyP'
+In Python, the value of "abcdef"[::3]. :: 'ad'
+In Python, the value of "abcdef"[-1::-2]. :: 'fdb'
+In Python, the value of "aaaaa".count("aa"). :: 2
+In Python, the value of "aaaaa".replace("aa", "b"). :: 'bba'
+In Python, the value of "abc".count(""). :: 4
+In Python, the value of "abc".replace("", "-"). :: '-a-b-c-'
+In Python, the value of len("a,b,c,".split(",")). :: 4
+In Python, the value of "hello"[1:3] * 2 + "hello"[::4]. :: 'elelho'
+In Python, the value of "Mississippi".split("s"). :: ['Mi', '', 'i', '', 'ippi']
+In Python, the value of "Mississippi".strip("Mip"). :: 'ssiss'
+In Python, the value of "banana".rfind("an"). :: 3
+In Python, the value of "banana".find("an", 2, 4). :: -1
+In Python, the value of max("Sara", "Omar", "Lina"). :: 'Sara'
+In Python, the value of min("banana"). :: 'a'
+In Python, the value of sorted("Bab"). :: ['B', 'a', 'b']
+In Python, the value of "10" + str(int("10") + 10). :: '1020'
+In Python, the value of int("3" * 3) // 3. :: 111
+In Python, the value of "abc" < "abd" < "b". :: True
+In Python, the value of "a" * 3 == "aaa" == "a" + "aa". :: True
+In Python, the value of "".join([c * 2 for c in "abc"]). :: 'aabbcc'
+In Python, the value of "".join([c.upper() if i % 2 == 0 else c for i, c in enumerate("python")]). :: 'PyThOn'
+In Python, the exact error type and message from t = "abc"; t[0] = "z". :: TypeError: 'str' object does not support item assignment
+In Python, the output of s = "abc"; t = s; s = s + "d"; print(t). :: abc
+In Python, the output of the course's vowel-counting program when the user types "Why". :: Vowels: 0
+In Python, the output of the course's vowel-counting program when the user types "Queue". :: Vowels: 4
+In Python, the value of "Hello, World".swapcase().count("L"). :: 3
+In Python, the value of "-".join("a b c".split()).upper(). :: 'A-B-C'
+In Python, the value of " ".join("Sara Omar Lina".split()[::-1]). :: 'Lina Omar Sara'
+In Python, the value of "Sara,Omar,Lina".split(",")[-1][::-1]. :: 'aniL'
+In Python, the value of len(" & ".join(["Sara", "Omar", "Lina"])). :: 18
+In Python, the value of "x".join(["a"]). :: 'a'
+In Python, the value of "abc".find("c", -1). :: 2
+In Python, the value of "abc"[-1:] + "abc"[:-1]. :: 'cab'
+In Python, the value of "rotate"[2:] + "rotate"[:2]. :: 'tatero'
+In Python, the value of "Engineering".lower().count("e") + "Engineering".count("n"). :: 6
+In Python, the value of "%s=%d" % ("x", 3.9). :: 'x=3'
+In Python, the value of f"{10/4:.1f}". :: '2.5'
+In Python, the value of f"{2/3:.3f}". :: '0.667'
+In Python, the value of len("a\tb\\n"). :: 5
+In Python, the value of len(r"a\nb"). :: 4
+In Python, the value of "ab".join(["", ""]). :: 'ab'
+In Python, the value of "hello world".title().swapcase(). :: 'hELLO wORLD'
+In Python, the value of str(3.0) + str(3). :: '3.03'
+In Python, the value of "Python".index("th") * len("ok"). :: 4
+In Python, the value of chr(ord("A") + 25) + chr(ord("a")). :: 'Za'
+In Python, the value of "AbC".lower() < "abd". :: True

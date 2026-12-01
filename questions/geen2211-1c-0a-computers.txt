@@ -1,0 +1,270 @@
+id: geen2211-c-computers
+name: C: Computers & Programming
+group: engineering
+course: GEEN2211
+courseName: Engineering Computing
+sub: C
+
+## 100
+The physical equipment of a computer, such as the monitor, keyboard and mouse. :: Hardware
+The programs that tell a computer what to do. :: Software
+The part of a computer often called the "processor." :: CPU (central processing unit)
+CPU stands for this. :: Central processing unit
+A single binary digit, either 0 or 1. :: Bit
+A group of 8 bits. :: Byte
+The number of bits in one byte. :: 8
+The storage needed for a single character, according to the course slides. :: One byte
+RAM stands for this. :: Random access memory
+ROM stands for this. :: Read-only memory
+The main memory that loses everything when the computer is switched off. :: RAM
+The memory, burned in at the factory, whose contents can only be read. :: ROM
+A device used to type text into a computer. :: Keyboard
+A pointing device you move across a desk to control the cursor. :: Mouse
+A device that copies a paper page into the computer as an image. :: Scanner
+An output device that puts text and pictures on paper. :: Printer
+An output device you wear over your ears to hear sound. :: Headphones
+LAN stands for this kind of network. :: Local area network
+WAN stands for this kind of network. :: Wide area network
+WWW stands for this. :: World Wide Web
+The network of computers in one building, office or home. :: LAN
+The software that manages a computer's hardware and runs all its programs. :: Operating system
+OS is short for this. :: Operating system
+Loading the operating system into memory when a computer starts is called this. :: Booting
+GUI stands for this. :: Graphical user interface
+CLI stands for this. :: Command line interface
+An interface built from icons and menus. :: GUI (graphical user interface)
+The short message a command line shows when it is ready for your command. :: Prompt
+Software for a specific task, such as MS Office or a game. :: Application software
+A list of instructions written for a computer. :: Program
+The language of binary number codes that a CPU understands directly. :: Machine language
+C, C++, Python and Java are all examples of this level of language. :: High-level languages
+The software that translates a high-level program into machine language. :: Compiler
+The file holding the code you write, given to the compiler as input. :: Source file
+The grammar rules of a programming language. :: Syntax
+IDE stands for this. :: Integrated development environment
+The tiny piece of silicon that holds a whole processor today. :: Chip
+The first large-scale general-purpose electronic digital computer, completed in 1946. :: ENIAC
+The electronic part early computers used as their basic component. :: Vacuum tube
+The large computers that run real-time transaction systems such as airline bookings. :: Mainframe computers
+The fastest computers, used for weather forecasting and research. :: Supercomputers
+Desktop PCs, laptops and smartphones belong to this category of computer. :: Personal computers
+A machine that hands out cash from your bank account, known by three letters. :: ATM
+The four basic arithmetic operations a CPU performs: addition, subtraction, multiplication and this. :: Division
+Code attached to another program that spreads and can erase information. :: Virus
+Breaking into other people's computers or secure databases. :: Hacking
+Submitting another person's work as your own. :: Plagiarism
+The illegal copying of software for use on another computer. :: Software piracy
+The step-by-step plan for solving a problem, before it becomes code. :: Algorithm
+Finding and fixing errors in a program. :: Debugging
+Name the part of the computer marked A in this diagram, where data comes in. {img:computer-parts.svg} :: Input devices
+Name the part marked B in this diagram of a computer, the "brain" that runs the instructions. {img:computer-parts.svg} :: CPU (central processing unit)
+
+## 200
+The two basic roles of the CPU: coordinating all computer operations and doing this. :: Arithmetic and logical operations
+The comparison work a CPU does, as opposed to arithmetic. :: Logical operations
+The high-speed memory locations inside the CPU that hold the current instruction and data. :: Registers
+The first step the processor takes to run each instruction in memory. :: Fetching the instruction
+Each memory cell has one of these, so information can be stored and found again. :: A unique address
+The data stored in a memory cell is called this. :: The contents of the cell
+The ability to store a program in memory, as well as data. :: Stored program concept
+Where a program's instructions must be before they can be executed. :: Main memory
+Setting the values of each bit in a memory cell; it destroys the old contents. :: Storing
+Copying the pattern of 0s and 1s from a memory cell without destroying it. :: Retrieving
+Memory whose contents are lost when the power goes off is described with this word. :: Volatile
+Storage that keeps data when the power is off, such as a hard drive. :: Secondary storage
+A drive storing data as magnetised spots on a thin spinning platter. :: Hard drive
+A drive that uses a laser to read CDs, DVDs and Blu-ray discs. :: Optical drive
+A drive that plugs into a USB port and stores bits as trapped electrons. :: Flash drive
+The three kinds of disc an optical drive reads: CD, DVD and this. :: Blu-ray
+A connection of different LANs and computers over a large geographic area. :: WAN (wide area network)
+The most widely used part of the Internet, reached through a graphical interface. :: World Wide Web
+A collection of computers linked together so they can share information and resources. :: Computer network
+Modem is short for these two words. :: Modulator/demodulator
+The device that converts binary data into analog signals for telephone lines. :: Modem
+The cable that carries cable TV and also cable Internet. :: Coaxial cable
+A small part of the OS stored here is available the moment a computer is turned on. :: ROM
+For a computer with many users, the OS is responsible for this kind of permission. :: User authorization
+DOS and UNIX shells are examples of this kind of user interface. :: Command line interface
+Windows, macOS and Ubuntu are examples of this kind of user interface. :: Graphical user interface
+Before buying application software, check it is compatible with the OS and this. :: The computer hardware
+The language one step above machine language, using names instead of binary codes. :: Assembly language
+Machine language changes for different types of this. :: CPU
+A language that does not depend on one particular machine is described as this. :: Machine-independent
+The file of machine language instructions that the compiler produces. :: Object file
+The software that combines object files and creates an executable program. :: Linker
+The program file, ready to run, that the linker creates. :: Executable
+The software package that combines a compiler, linker, loader and error-finding tools. :: IDE
+Visual Studio, MATLAB and LabVIEW are given in the slides as examples of this. :: Software
+The inventor who made about 1,000 unsuccessful attempts at the light bulb, used in the slides to show failure is part of the process. :: Thomas Edison
+The physical location the first electronic computer was built at in the late 1930s. :: Iowa State University
+John Atanasoff built the first electronic computer with this partner. :: Clifford Berry
+ENIAC was completed in this year. :: 1946
+ENIAC weighed about this many tons. :: 30
+A virus that disrupts a network by copying itself onto other computers on it. :: Worm
+Illegally getting money by falsifying information in a computer database. :: Computer fraud (computer theft)
+Programmers must respect this right when they see sensitive personal data. :: Privacy
+Running a program with different sets of data to make sure it works. :: Testing
+Changing a finished program to remove errors found later. :: Maintenance
+In the software development method, this step identifies inputs, outputs and constraints. :: Analyzing the problem
+Checking an algorithm by hand, step by step, before coding it. :: Desk check
+Breaking each step of an algorithm into smaller, more detailed steps. :: Stepwise refinement
+In the miles-to-kilometres case study, this is the input. :: Distance in miles
+In the miles-to-kilometres case study, this is the output. :: Distance in kilometres
+Name the part marked C in this computer diagram, which holds running programs and data while the power is on. {img:computer-parts.svg} :: Main memory (RAM)
+Name the part marked E in this computer diagram, which keeps data after the power goes off. {img:computer-parts.svg} :: Storage (secondary storage)
+
+## 300
+The number of kilometres in one mile, as used in the course case study. :: 1.609
+The formula for the miles-to-kilometres program: kilometres = ___ × miles. :: 1.609
+The first step of the software development method. :: Specify the problem requirements
+The last step of the software development method. :: Maintain and update the program
+The six steps of the software development method in order: requirements, analysis, design, ___, testing, maintenance. :: Implementation
+Developing variables and expressing their relationships as formulas is called this. :: Abstraction
+The step that converts each algorithm step into programming language statements. :: Implementation
+Dividing a problem into smaller sub-problems is part of designing this. :: The algorithm
+The five steps a CPU takes for each instruction: fetch, interpret, retrieve data, ___, send control signals. :: Process the data
+After fetching an instruction, the processor does this to decide what should be done. :: Interprets (decodes) it
+Displaying results or storing data in memory is done when the CPU sends these. :: Control signals
+Different computers can have a different number of these per memory cell. :: Bytes
+A memory cell can hold a program instruction or this. :: Data
+Changing the program stored in memory changes this. :: What the computer does (its operation)
+RAM gives temporary storage for programs and data while they are being ___. :: Processed
+ROM holds the startup instructions and this kind of information. :: Critical information
+The two main reasons computers need secondary storage: keeping data when power is off, and this. :: More storage space
+A hard drive's magnetised spots are arranged in these circles. :: Tracks
+Early modems transmitted at only this many bits per second. :: 300
+Today's modems can transmit at over this many megabits per second, per the slides. :: 150
+Wireless and satellite links give data speeds comparable to this kind of Internet access. :: Cable
+The OS conveys program output to these devices. :: Screen, printer or other output devices
+The OS reads and writes data from and to this. :: Secondary storage
+The OS gives each running program memory, processor time and these. :: Other resources
+The OS collects data from input devices and gives it to this. :: Running programs
+The six OS responsibilities include communicating with this person. :: The user
+Before it is loaded into memory, the rest of the OS usually resides here. :: On a disk
+Application software is usually installed on this part of the computer. :: The hard disk
+High-level languages combine algebraic expressions with symbols from this language. :: English
+Assembly language is more readable than machine language because this can be given names. :: Variables (memory cells)
+Writing programs as long binary numbers made early programming this. :: Very difficult
+The language the course names as making programming much easier than binary codes. :: C
+Entering, translating and running a program: the source file goes to this program first. :: Compiler
+The compiler's output goes to this program next. :: Linker
+The program that copies an executable into memory to run it. :: Loader
+If the compiler finds syntax errors, this is produced instead of an object file. :: A list of error messages
+A program that fails because it breaks grammar rules has this kind of error. :: Syntax error
+The automatic vacuum cleaner in the slides is used to show how this drawing illustrates program logic. :: Flowchart
+The step-by-step approach helps problem solving but does not guarantee this. :: A correct solution every time
+What the slides say lets us write programs, so that we can communicate with computers. :: Programming languages
+Edison was fired from his first two jobs for being this. :: Non-productive
+Penalties for plagiarism are serious because it is this kind of practice. :: Fraudulent
+Software piracy increases the chance that the computer receives this. :: A virus
+Computer fraud can lead to fines or this. :: Imprisonment
+Keeping account details secret is listed in the slides under "Misuse of a computer resource: account information ___." :: Confidentiality
+Watches, cellphones, GPS systems and cameras contain computer chips because chips are small and this. :: Affordable
+Corporate reservation systems for motels, airlines and car rentals run on these computers. :: Mainframes
+Microwave ovens and automobiles are given as proof that almost every part of life depends on these. :: Computers
+The quantity measured in a storage capacity chart: kilobyte, megabyte, gigabyte and so on. :: Storage capacity
+One kilobyte is about this many bytes. :: 1,000 (exactly 1,024)
+
+## 400
+In the water bill example, the analysis step identifies these two things first. :: The inputs and outputs (the data requirements)
+The memory unit in the slides' diagram: a sequence of these, each with an address. :: Memory cells
+A computer storing the program in the same memory as its data is following this concept, named in the slides. :: Stored program concept
+Reading a memory cell twice in a row gives the same value, because retrieving does not do this. :: Destroy the contents
+Writing 5 into a memory cell that held 9: what happens to the 9. :: It is destroyed (overwritten)
+The CPU part where the current instruction is held temporarily, at very high speed. :: A register
+Main memory comes in these two types. :: RAM and ROM
+A smartphone, a supercomputer and a mainframe: the one used for weather forecasting. :: Supercomputer
+An ATM is given in the slides as an example of a terminal for this kind of computer. :: Mainframe
+ENIAC filled a space of 30 feet by this many feet. :: 50
+The first electronic computer was built in this decade. :: 1930s
+Input, processing, output and this are the four major operations of a computer. :: Storage
+The kind of software a word processor is, as opposed to an operating system. :: Application software
+A language understood by a specific CPU and not standardized. :: Machine language
+A high-level language program is called this before it is compiled. :: Source code
+An executable is created by the linker after it resolves these between object files. :: Cross-references
+The file the linker needs from the compiler. :: Object file
+The tools in an IDE for finding errors are usually called this. :: Debugger
+In the case study, refining "convert the distance" adds this detail. :: Distance in km is 1.609 times the distance in miles
+The case study's three algorithm steps: get the miles, convert, and this. :: Display the distance in kilometres
+Using a few test values to verify the miles program is this step. :: Testing
+In the medical service example, the flowchart shows this. :: The logic of a process (a sequence of decisions)
+A disciplined approach makes programs easier to read, understand and do this to. :: Maintain
+The software development step that removes previously undetected errors. :: Maintenance
+Outstanding problem solvers, according to the slides, are not discouraged by this. :: Initial failures
+A programmer who uses confidential health records for personal benefit breaks this. :: Professional ethics
+Copying a friend's program, changing variable names and handing it in. :: Plagiarism
+Installing a paid program bought by your friend on your own laptop without a licence. :: Software piracy
+A program that copies itself across a network without being attached to a file. :: Worm
+The OS part that starts loading the rest of the OS from disk. :: Boot instructions in ROM
+The OS feature that asks for a username and password on a shared computer. :: User authorization
+A computer with no operating system cannot do this when switched on. :: Boot (load and run programs)
+The computer element CPU, monitor and printer belong to. :: Hardware
+Notepad, MATLAB and a web browser belong to this computer element. :: Software
+An LCD screen is this kind of device. :: Output device
+A scanner is this kind of device. :: Input device
+A hard drive is this kind of device. :: Storage device (secondary storage)
+A modem does this to digital data before sending it on a phone line. :: Modulates it (turns it into an analog signal)
+A modem does this to the analog signal it receives. :: Demodulates it (turns it back into digital data)
+The Internet is the largest example of this kind of network. :: WAN
+Your home Wi-Fi with a laptop and a printer forms this kind of network. :: LAN
+The number of distinct values a single bit can hold. :: 2
+The number of distinct values one byte can hold. :: 256
+The number of bits in 4 bytes. :: 32
+The number of bytes in 64 bits. :: 8
+Compilers check a program for these before it can run. :: Syntax errors
+A program with no syntax errors may still give wrong answers if this is wrong. :: The logic
+Rewriting each algorithm step as a C statement belongs to this step. :: Implementation
+The slides warn that programmers may have access to large databases about finance, health and this. :: Personal details
+The kind of computer languages C, C++ and Python are, unlike assembly. :: High-level
+
+## 500
+The number of steps in the software development method in the course slides. :: 6
+The step of the development method where a desk check is done. :: Designing the algorithm
+The CPU step between interpreting an instruction and processing the data. :: Retrieving the data the instruction needs
+The process of copying a cell's bit pattern elsewhere for processing. :: Retrieving
+A computer's operation can be changed simply by doing this. :: Storing a different program in memory
+The memory that holds the instructions for loading the rest of the OS from disk. :: ROM
+The order of translation and running: compiler, linker, then this. :: Loader
+The two outputs of a compiler's work: an object file, or this. :: Error messages
+A language whose programs need the same code rewritten for each new CPU type. :: Machine language
+A language that is somewhat more readable than binary but still tied to one CPU. :: Assembly language
+The program that turns assembly language into machine code. :: Assembler
+The modern computer's processor can be packed onto one chip, unlike early computers that used these. :: Vacuum tubes
+The 1946 computer whose name begins with the word "Electronic." :: ENIAC
+The first electronic computer's builders, named in the slides: Dr. John ___ and Clifford Berry. :: Atanasoff
+The data speed of a 150-megabit modem compared with an early 300 bit-per-second modem: about this many times faster. :: 500,000
+The number of channels cable Internet uses out of hundreds on the coaxial cable. :: Two
+Cable Internet access is described in the slides as two-way and this. :: High-speed
+In the miles case study, 10 miles converts to this many kilometres. :: 16.09
+In the miles case study, 100 miles converts to this many kilometres. :: 160.9
+The number of bytes in 1 kilobyte, in the binary sense. :: 1,024
+The number of bits in 1 kilobyte, in the binary sense. :: 8,192
+The number of bytes in 1 megabyte, in the binary sense. :: 1,048,576
+The largest value an unsigned 8-bit byte can hold. :: 255
+The number of bits needed to store a 10-character name at one byte per character. :: 80
+The six OS responsibilities in the slides include accessing or writing data to this. :: Secondary storage
+The OS responsibility listed only for computers with many users. :: User authorization
+An interface that shows a prompt and waits for typed commands. :: Command line interface
+The kind of interface that the slides pair with "a system of icons and menus." :: Graphical user interface
+Analysis turns the problem into a list of these, with their relationships as formulas. :: Variables
+The development step that identifies the root problem and drops unimportant aspects. :: Specifying the problem requirements
+The development step that finds the output format. :: Analysis
+Which happens first: desk check or implementation. :: Desk check
+Which happens first: linking or compiling. :: Compiling
+The ethical issue when a bank programmer quietly moves cents from many accounts into their own. :: Computer fraud (computer theft)
+The difference between a virus and a worm, in a word: a worm spreads through this. :: A network
+Privacy, computer fraud, hacking, plagiarism and piracy are all topics under this heading in the slides. :: Professional ethics for programmers
+The name of the lesson's case study about distances on maps. :: Converting miles to kilometres
+The kind of drive a USB stick is. :: Flash drive
+The stored-program idea is that memory can contain both data and these. :: Program instructions
+The CPU sends coordinating control signals to other components after this step. :: Processing the data
+The slides compare memory to a sequence of these, each with a unique address. :: Storage locations (memory cells)
+A personal computer, mainframe and supercomputer: the one used by large real-time transaction systems. :: Mainframe
+The word that describes ROM contents being written once at the factory. :: Burned in
+Information system flowcharts show this, as opposed to program logic. :: How data flows through a system
+The storage that is internal and volatile: main memory or secondary storage. :: Main memory
+The kind of language C is described as, on the slides about computer languages. :: High-level language
+The two software categories in the slides: operating system and this. :: Application software
+An executable machine language program is created by this software. :: Linker
+A software package that combines a compiler, linker, loader and debugger, such as Visual Studio. :: IDE (integrated development environment)
+The number of bits in 1 megabyte, in the binary sense. :: 8,388,608

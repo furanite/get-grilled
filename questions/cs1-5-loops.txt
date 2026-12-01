@@ -1,0 +1,274 @@
+id: cs1-loops
+name: CS1: Loops
+group: cces
+course: CS1
+courseName: Computer Science I, GEIT 1411
+
+## 100
+In Java, a structure that repeats a block of statements while a condition stays true. :: Loop
+In Java, one single run through a loop's body. :: Iteration
+In Java, the statements that a loop repeats. :: Loop body
+In Java, the Boolean expression that decides whether a loop runs again. :: Loop-continuation condition
+The Java loop written as while (condition) { body }. :: while loop
+The Java loop whose body always runs at least once. :: do-while loop
+The Java loop with an initial action, a continuation condition and an action after each iteration all in one header. :: for loop
+In Java, the keyword that exits a loop immediately. :: break
+In Java, the keyword that ends the current iteration and jumps to the next one. :: continue
+In Java, a loop whose condition never becomes false. :: Infinite loop
+In Java, a loop placed inside the body of another loop. :: Nested loop
+In Java, the first part of a for loop header, run only once before the loop starts. :: Initial action
+In Java, the third part of a for loop header, run after every pass. :: Action after each iteration
+In Java, the operator in count++ that adds 1 to count. :: Increment operator (++)
+In Java, the operator in count-- that subtracts 1 from count. :: Decrement operator (--)
+In Java, a special input value that marks the end of the data and stops a loop. :: Sentinel value
+A Java loop that stops when it reads a special end-of-data value. :: Sentinel-controlled loop
+In Java, the loop the slides suggest when the number of repetitions is known in advance. :: for loop
+In Java, the loop the slides suggest when the number of repetitions is not known. :: while loop
+In Java, the punctuation that must end a do-while statement, right after its condition. :: A semicolon
+In Java, the number of times "Welcome to Java!" prints in int count = 0; while (count < 100) { System.out.println("Welcome to Java!"); count++; }. :: 100
+In Java, the number of times "Welcome to Java!" prints in the slide trace that uses while (count < 2) with count starting at 0. :: 2
+In Java, the variable that counts how many times a loop has run, like count in the slides. :: Counter (loop control variable)
+In Java, the value of count when while (count < 2) exits, if count starts at 0 and goes up by 1 each pass. :: 2
+In Java, what a for loop with its continuation condition left empty, as in for ( ; ; ), does. :: Loops forever (the condition is implicitly true)
+In Java, the while loop the slides recommend instead of for ( ; ; ) to avoid confusion. :: while (true)
+In Java, the data type a loop-continuation condition must have. :: boolean
+In Java, the three loop forms while, do-while and for are said to be expressively ___. :: Equivalent
+In Java, a variable that adds up values inside a loop and usually starts at 0. :: Accumulator (sum)
+In Java, the kind of error caused by a semicolon right after for (int i=0; i<10; i++). :: Logic error
+In Java, the kind of loop do-while is, since it tests its condition after the body. :: Post-test loop
+In Java, the kind of loop while and for are, since they test the condition before the body. :: Pre-test loop
+In Java, the keyword written at the very start of a do-while loop. :: do
+In Java, the class the slide programs use to read the number of lines from the keyboard. :: Scanner
+In Java, the Scanner method the pyramid program uses to read an int. :: nextInt()
+In Java, the method that prints a star and stays on the same line, used inside the inner loop of a pattern. :: System.out.print
+In Java, the call that only moves to a new line after a row of stars is printed. :: System.out.println()
+In Java, the outer loop of a pattern-printing nested loop usually controls these. :: The rows (lines)
+In Java, the inner loop of a pattern-printing nested loop usually controls these. :: The characters in each row (columns)
+The meaning of GCD in the Java loop case study. :: Greatest Common Divisor
+In Java, an integer greater than 1 whose only positive divisors are 1 and itself, as tested in the PrimeNumber program. :: Prime number
+In Java, the kind of values the slides warn never to compare for equality in a loop condition. :: Floating-point values (double, float)
+In Java, the "not equal" operator used in while (item != 0). :: !=
+In Java, the place where a variable declared as for (int i = 0; ...) can be used. :: Only inside the loop
+The JOptionPane method that asks "Continue?" in the slides' GUI sentinel loop. :: showConfirmDialog
+The JOptionPane constant that keeps the slides' confirmation-dialog loop running. :: JOptionPane.YES_OPTION
+In Java, the shortcut operator that adds item to sum inside a loop: sum ___ item. :: +=
+In Java, following a loop by hand, step by step, writing down each variable's value. :: Tracing
+In Java, the number of parts, separated by semicolons, in a for loop header. :: 3
+In Java, the number of times the body of for (int i = 0; i < 10; i++) runs. :: 10
+The Java case study that asks how many years until a $10,000 tuition doubles at 7% a year. :: FutureTuition (predicting future tuition)
+
+## 200
+In Java, the output of int i = 0; while (i < 3) { System.out.print(i); i++; }. :: 012
+In Java, the output of for (int i = 1; i <= 5; i++) System.out.print(i);. :: 12345
+In Java, the output of for (int i = 5; i > 0; i--) System.out.print(i);. :: 54321
+In Java, the output of for (int i = 0; i < 10; i += 2) System.out.print(i);. :: 02468
+In Java, the number of times the body of for (int i = 1; i < 100; i++) runs. :: 99
+In Java, the value of sum after int sum = 0; for (int i = 1; i <= 10; i++) sum += i;. :: 55
+In Java, the number of times int n = 10; do { n++; } while (n < 5); runs its body. :: 1
+In Java, the number of times int n = 10; while (n < 5) { n++; } runs its body. :: 0
+In Java, the output of int i = 0; do { System.out.print(i); i++; } while (i < 3);. :: 012
+In Java, the output of for (int i = 0; i < 5; i++) { if (i == 3) break; System.out.print(i); }. :: 012
+In Java, the output of for (int i = 0; i < 5; i++) { if (i == 3) continue; System.out.print(i); }. :: 0124
+In Java, the value of i after int i; for (i = 0; i < 100; i++) { } finishes. :: 100
+In Java, the greatest common divisor of 16 and 24, the slides' second GCD example. :: 8
+In Java, the greatest common divisor of 4 and 2, the slides' first GCD example. :: 2
+In Java, the number that is always a common divisor of two positive integers, the safe starting value in the GCD loop. :: 1
+In Java, the first four prime numbers named in the PrimeNumber problem. :: 2, 3, 5, 7
+In Java, the total number of primes the slides' PrimeNumber program displays. :: 50
+In Java, the number of primes the PrimeNumber program prints on each line. :: 10
+In Java, the number the tuition is multiplied by each year in the slides' FutureTuition loop. :: 1.07
+In Java, the total number of times the condition count < 2 is checked in the slides' while-loop trace. :: 3
+In Java, the number of stars on the last line of the slides' pyramid program, for (int i = 0; i <= n; i++) for (int j = 0; j <= i; j++), when n = 3. :: 4
+In Java, the number of lines the slides' pyramid program prints when n = 3. :: 4
+In Java, the total number of inner-body runs in for (int i = 0; i < 3; i++) for (int j = 0; j < 4; j++). :: 12
+In Java, the best loop for a menu that must be shown at least once before checking the user's choice. :: do-while
+In Java, the output of int x = 1; while (x < 20) x *= 2; System.out.print(x);. :: 32
+In Java, the value of f after int f = 1; for (int i = 1; i <= 5; i++) f *= i;. :: 120
+In Java, the number of times "Hi" prints in for (int i = 0; i < 10; i++); { System.out.println("Hi"); }. :: 1
+In Java, what int i = 0; while (i < 10); { i++; } does. :: Loops forever (the semicolon is an empty body)
+In Java, the output of int count = 3; while (count > 0) { System.out.print(count + " "); count--; }. :: 3 2 1
+In Java, the number of times for (int i = 10; i >= 0; i -= 2) runs its body. :: 6
+In Java, the output of for (char c = 'a'; c <= 'e'; c++) System.out.print(c);. :: abcde
+In Java, the value of sum after int sum = 0; int i = 1; while (i <= 5) { sum += i * i; i++; }. :: 55
+In Java, the keyword a loop body can use to leave not just the loop but the whole method. :: return
+In Java, the last number printed by the slides' for (int i = 1; i < 100; System.out.println(i++));. :: 99
+In Java, the number of iterations of the slides' for (int i = 0, j = 0; (i + j < 10); i++, j++). :: 5
+In Java, the output of int n = 1234, s = 0; while (n > 0) { s += n % 10; n /= 10; } System.out.print(s);. :: 10
+In Java, the final value of c in int n = 98765, c = 0; while (n > 0) { n /= 10; c++; }. :: 5
+In Java, the output of for (int i = 1; i <= 10; i++) if (i % 3 == 0) System.out.print(i);. :: 369
+In Java, the output of int i = 10; do { System.out.print(i); i++; } while (i < 5);. :: 10
+In Java, the operator that joins two loop conditions so both must be true. :: &&
+In Java, besides inside the loop, the other place a sentinel loop must read a value. :: Before the loop (the priming read)
+In Java, the error when a loop runs one time too many or one time too few. :: Off-by-one error
+In Java, the value of sum after int sum = 0; for (int i = 2; i <= 10; i += 2) sum += i;. :: 30
+In Java, the output of int k = 0; while (k < 5) k += 2; System.out.print(k);. :: 6
+In Java, the output of for (int i = 0; i < 3; i++) System.out.print("ab");. :: ababab
+In Java, the number of times "Omar" appears on the first line printed by the slides' rising Omar triangle program. :: 1
+In Java, the value of p after int p = 1; for (int i = 1; i <= 4; i++) p *= 2;. :: 16
+In Java, what must change inside a while loop's body so the loop can end. :: The loop variable, so the condition becomes false
+In Java, the tuition after one year in FutureTuition, starting at $10,000 with a 7% increase. :: $10,700
+In Java, the output of int i = 0; while (i < 4) { i++; System.out.print(i); }. :: 1234
+Which Java loop matches this flowchart, which runs the body before it tests? {img:fc-dowhile.svg} :: do-while
+Name the bug in this flowchart, which never prints "Done". {img:fc-forever.svg} :: An infinite loop
+
+## 300
+In Java, the number of times for (int i = 1; i <= 1000; i *= 10) runs its body. :: 4
+In Java, the number of times int n = 100; while (n > 1) n /= 2; runs its body. :: 6
+In Java, the output of for (int i = 1; i <= 4; i++) { for (int j = 1; j <= i; j++) System.out.print(j); System.out.print(" "); }. :: 1 12 123 1234
+In Java, the total number of "Omar" words the slides' program prints (rising triangle, then falling triangle) when n = 2. :: 12
+In Java, the number of lines the slides' Omar program (rising then falling triangle) prints when n = 2. :: 6
+In Java, the total stars printed by the slides' pyramid program for (int i = 0; i <= n; i++) for (int j = 0; j <= i; j++) when n = 4. :: 15
+In Java, the number of years FutureTuition finds for $10,000 growing 7% a year to reach at least $20,000. :: 11
+In Java, the value of a loop that adds 1 + 2 + ... + 100. :: 5050
+In Java, the greatest common divisor of 125 and 2525, found by the k-loop method. :: 25
+In Java, the greatest common divisor of 36 and 48. :: 12
+In Java, the 10th prime number, the last one on the first line of PrimeNumber's output. :: 29
+In Java, the 50th prime number, the last one PrimeNumber prints. :: 229
+In Java, the output of int i = 0; while (i++ < 3) System.out.print(i);. :: 123
+In Java, the output of int i = 0; while (++i < 3) System.out.print(i);. :: 12
+In Java, the output of for (int i = 0; i < 6; i++) { if (i % 2 == 0) continue; System.out.print(i); }. :: 135
+In Java, the output of int i = 0; for (; i < 10; i += 3); System.out.print(i);. :: 12
+In Java, the output of int sum = 0; for (int i = 1; i <= 10; i++) { if (sum > 10) break; sum += i; } System.out.print(sum);. :: 15
+In Java, the output of int n = 5; while (n-- > 0) System.out.print(n);. :: 43210
+In Java, the value of count after int count = 0; for (int i = 0; i < 5; i++) for (int j = i; j < 5; j++) count++;. :: 15
+In Java, the output of int x = 0; do { x += 3; } while (x < 10); System.out.print(x);. :: 12
+In Java, the output of for (int i = 1; i < 50; i *= 3) System.out.print(i + " ");. :: 1 3 9 27
+In Java, the value of r after int n = 1230, r = 0; while (n > 0) { r = r * 10 + n % 10; n /= 10; }. :: 321
+In Java, the number of products a nested-loop 9 by 9 multiplication table prints. :: 81
+In Java, the output of int a = 0, b = 1; for (int i = 0; i < 6; i++) { int t = a + b; a = b; b = t; } System.out.print(a);. :: 8
+In Java, the place where i is increased in the slides' loop for (int i = 1; i < 100; System.out.println(i++));. :: In the action-after-each-iteration part (println(i++))
+In Java, the reason the slides' loop double item = 1; while (item != 0) { sum += item; item -= 0.1; } may never stop. :: 0.1 is not stored exactly, so item may never equal 0 exactly
+In Java, the kind of loop control variable to use instead of a double to avoid floating-point loop errors. :: An integer counter
+In Java, the number of times for (int i = 0; i <= 20; i += 4) runs its body. :: 6
+In Java, the output of int i = 1; while (i <= 10) { System.out.print(i); i += 4; }. :: 159
+In Java, the output of for (int i = 3; i >= 1; i--) for (int j = 1; j <= 2; j++) System.out.print(i);. :: 332211
+In Java, the total number of inner-body runs in for (int i = 1; i <= 5; i++) for (int j = 1; j <= i; j++). :: 15
+In Java, the number of times int i = 1; do { i *= 2; } while (i < 100); runs its body. :: 7
+In Java, the last number printed by for (int i = 1; i * i <= 50; i++) System.out.print(i * i + " ");. :: 49
+In Java, the value of s after int s = 0; for (int i = 1; i <= 9; i += 2) s += i;. :: 25
+In Java, the output of for (int i = 0; i < 3; i++) { for (int j = 0; j < 3; j++) { if (j == 1) break; System.out.print(i); } }. :: 012
+In Java, the output of for (int i = 0; i < 3; i++) { for (int j = 0; j < 3; j++) { if (j == 1) continue; System.out.print(j); } }. :: 020202
+In Java, the number of times int x = 64; while (x != 1) x /= 2; runs its body. :: 6
+In Java, the value of count after int count = 0; for (int i = 1; i <= 100; i++) if (i % 7 == 0) count++;. :: 14
+In Java, the output of int n = 6; int f = 1; while (n > 1) { f *= n; n -= 2; } System.out.print(f);. :: 48
+In Java, the value of c after int c = 0; for (int i = 1; i <= 24; i++) if (24 % i == 0) c++;. :: 8
+In Java, the output of int n = 13; while (n > 0) { System.out.print(n % 2); n /= 2; }. :: 1011
+In Java, the output of for (int i = 1; i <= 5; i++) System.out.print(i % 2 == 0 ? "E" : "O");. :: OEOEO
+In Java, the value of x after int x = 10; for (int i = 0; i < 3; i++) x -= i;. :: 7
+In Java, the number of times for (int i = 100; i > 0; i -= 7) runs its body. :: 15
+In Java, the statement the GuessNumberUsingBreak program uses to leave its while (true) loop when the guess is right. :: break
+In Java, the tuition after two years in FutureTuition, starting at $10,000 with a 7% increase. :: $11,449
+In Java, the output of int i = 5; do { System.out.print(i); i -= 2; } while (i > 0);. :: 531
+In Java, the output of String s = ""; for (int i = 0; i < 3; i++) s = i + s; System.out.print(s);. :: 210
+In Java, the exact value the TestSum series 0.01 + 0.02 + ... + 1.0 should add up to. :: 50.5
+In Java, what n % 10 gives inside a loop that takes a number apart digit by digit. :: The last digit of n
+In Java, the output of int i = 0; do { i++; } while (i < 0); System.out.print(i);. :: 1
+Write the Java for loop header that matches this flowchart. {img:fc-count5.svg} :: for (int i = 1; i <= 5; i++)
+
+## 400
+In Java, the output of int i = 0; do { i += 2; } while (i < 7); System.out.print(i);. :: 8
+In Java, the number of iterations of for (int i = 0, j = 10; i < j; i++, j--). :: 5
+In Java, the output of for (int i = 1; i <= 3; i++) for (int j = 1; j <= 3; j++) if (i == j) System.out.print(i * j);. :: 149
+In Java, the total number of "Omar" words the slides' rising-then-falling triangle program prints when n = 3. :: 20
+In Java, the value the TestSum loop for (float i = 0.01f; i <= 1.0f; i = i + 0.01f) sum += i; fails to add because of rounding. :: 1.0 (the last term)
+In Java, the fix the textbook gives for the TestSum loop's floating-point problem. :: Control the loop with an integer count
+In Java, the FutureTuition amount after 10 years, starting at $10,000 with 7% a year, to the nearest dollar. :: $19,672
+In Java, the output of int x = 0; for (int i = 0; i < 5; i++) for (int j = 0; j < i; j++) x++; System.out.print(x);. :: 10
+In Java, the output of int n = 10; while (n > 0) { n -= 3; } System.out.print(n);. :: -2
+In Java, the output of int i = 0; for (System.out.print("A"); i < 2; System.out.print("C")) { System.out.print("B"); i++; }. :: ABCBC
+In Java, the output of int i = 10; while (i > 0) { if (i % 4 == 0) break; i--; } System.out.print(i);. :: 8
+In Java, the number of times "Hi" prints in for (int i = 0; i < 4; i++) for (int j = 0; j < 4; j++) { if (j > i) break; System.out.print("Hi"); }. :: 10
+In Java, the output of int s = 0; for (int i = 1; i <= 10; i++) { if (i % 2 == 0) continue; if (i > 7) break; s += i; } System.out.print(s);. :: 16
+In Java, the greatest common divisor of 1071 and 462. :: 21
+In Java, the first prime on the second line of the PrimeNumber output (10 primes per line). :: 31
+In Java, the number of primes below 100. :: 25
+In Java, the output of int x = 5; do { x--; } while (x > 10); System.out.print(x);. :: 4
+In Java, the number of iterations of for (double d = 0; d < 1.0; d += 0.25). :: 4
+In Java, the value of a after Euclid's loop while (b != 0) { int t = b; b = a % b; a = t; } with a = 48 and b = 18. :: 6
+In Java, the number of iterations Euclid's loop while (b != 0) { int t = b; b = a % b; a = t; } makes for a = 48, b = 18. :: 3
+In Java, the output of for (int i = 1; i <= 16; i *= 2) System.out.print(i + ",");. :: 1,2,4,8,16,
+In Java, the output of int i = 1, s = 0; while (s < 20) { s += i; i += 2; } System.out.print(i);. :: 11
+In Java, the output of int count = 0; for (int i = 2; i <= 30; i++) { boolean p = true; for (int d = 2; d * d <= i; d++) if (i % d == 0) p = false; if (p) count++; } System.out.print(count);. :: 10
+In Java, the output of for (int i = 0; i < 4; i++) { for (int j = 0; j < 4 - i; j++) System.out.print("*"); System.out.print("|"); }. :: ****|***|**|*|
+In Java, the value of k after int k = 0; for (int i = 1; i <= 100; i *= 2) k++;. :: 7
+In Java, the output of int i = 0; while (true) { if (i * i > 30) break; i++; } System.out.print(i);. :: 6
+In Java, the output of String s = "Java"; for (int i = s.length() - 1; i >= 0; i--) System.out.print(s.charAt(i));. :: avaJ
+In Java, the output of int r = 0; for (int i = 1; i <= 5; i++) r += (i % 2 == 0) ? -i : i; System.out.print(r);. :: 3
+In Java, the number of iterations of for (int i = 0, j = 0; i + j < 10; i++, j += 2). :: 4
+In Java, the output of int a = 1; for (int i = 0; i < 5; i++) a = a * 2 + 1; System.out.print(a);. :: 63
+In Java, the number of spaces before the star on the first line of for (int i = 1; i <= 3; i++) { for (int j = 3; j > i; j--) System.out.print(" "); for (int k = 1; k <= i; k++) System.out.print("*"); System.out.println(); }. :: 2
+In Java, the output of int i = 3; while (i --> 0) System.out.print(i);. :: 210
+In Java, the number of passes of while (n != 1) { n = (n % 2 == 0) ? n / 2 : 3 * n + 1; } when n starts at 6. :: 8
+In Java, the output of int x = 1; for (int i = 1; i <= 3; i++) x += x; System.out.print(x);. :: 8
+In Java, the output of int i; for (i = 0; i < 5; i++) { if (i == 2) { i += 2; } } System.out.print(i);. :: 5
+In Java, the output of int c = 0; for (int i = 1; i <= 3; i++) for (int j = 1; j <= 3; j++) for (int k = 1; k <= 3; k++) c++; System.out.print(c);. :: 27
+In Java, the output of int s = 0, i = 0; do { s += i; i += 3; } while (i <= 9); System.out.print(s);. :: 18
+In Java, the output of int x = 100; int c = 0; while (x >= 1) { x /= 3; c++; } System.out.print(c);. :: 5
+In Java, the output of for (int i = 0; i < 5; i++) { System.out.print(i); i++; }. :: 024
+In Java, the number of perfect numbers (equal to the sum of their proper divisors) below 1000. :: 3 (6, 28, 496)
+In Java, the output of long f = 1; for (int i = 1; i <= 10; i++) f *= i; System.out.print(f);. :: 3628800
+In Java, the output of int sum = 0; for (int i = 1; i <= 100; i++) if (i % 3 == 0 || i % 5 == 0) sum += i; System.out.print(sum);. :: 2418
+In Java, the output of int a = 10, b = 0; while (a > b) { a--; b++; } System.out.print(a + " " + b);. :: 5 5
+In Java, the output of for (int i = 1, j = 10; i < j; i *= 2, j -= 2) System.out.print(i + j + " ");. :: 11 10 10
+In Java, the number of times "x" prints in for (int i = 0; i < 5; i++) for (int j = 0; j < 5; j++) if ((i + j) % 2 == 0) System.out.print("x");. :: 13
+In Java, the output of int n = 0; for (int i = 10; i > 0; i /= 2) n++; System.out.print(n);. :: 4
+In Java, the output of int i = 0; while (i < 10) { i++; if (i % 3 != 0) continue; System.out.print(i); }. :: 369
+In Java, the smallest whole number of years n for which 10000 * Math.pow(1.07, n) is at least 15000. :: 6
+In Java, the output of int t = 0; for (int i = 1; i <= 4; i++) t = t * 10 + i; System.out.print(t);. :: 1234
+In Java, the output of int x = 2; while (x < 1000) x = x * x; System.out.print(x);. :: 65536
+In Java, the sum of all 81 products in a 9 by 9 multiplication table made with nested loops. :: 2025
+What value of I ends the loop in this flowchart? {img:fc-sum10.svg} :: 11
+
+## 500
+In Java, how many times for (int i = 0; i < 10; i--) runs its body. :: 2,147,483,649 (it stops only when i overflows)
+In Java, the output of double item = 1, sum = 0; int n = 0; while (item > 0) { sum += item; item -= 0.1; n++; } System.out.print(n);. :: 11
+In Java, the output of int x = 0; for (int i = 0; i < 3; i++) { x = x++; } System.out.print(x);. :: 0
+In Java, the number of lines the slides' Omar program (rising then falling triangle) prints for input n, as a formula. :: 2n + 2
+In Java, the total "Omar" words the slides' rising-then-falling triangle program prints for input n, as a formula. :: (n + 1)(n + 2)
+In Java, the total stars the slides' pyramid program prints for input n, as a formula. :: (n + 1)(n + 2) / 2
+In Java, the output of float f = 0; for (int i = 0; i < 10; i++) f += 0.1f; System.out.print(f == 1.0f);. :: false
+In Java, the output of double d = 0; for (int i = 0; i < 10; i++) d += 0.1; System.out.print(d);. :: 0.9999999999999999
+In Java, what for (byte b = 0; b < 200; b++) does. :: Loops forever (a byte wraps from 127 to -128, never reaching 200)
+In Java, the output of outer: for (int i = 1; i <= 3; i++) for (int j = 1; j <= 3; j++) { if (j == 2) continue outer; System.out.print(i + "" + j + " "); }. :: 11 21 31
+In Java, the output of outer: for (int i = 1; i <= 3; i++) for (int j = 1; j <= 3; j++) { if (i * j == 4) break outer; System.out.print(i * j); }. :: 1232
+In Java, the name for a statement like break outer; that leaves a named enclosing loop. :: Labeled break
+In Java, the output of int sum = 0; for (int i = 1; i <= 5; i++) for (int j = i; j <= 5; j++) sum += j; System.out.print(sum);. :: 55
+In Java, the output of int i = 0, j = 10; while (i++ < j--) ; System.out.print(i + " " + j);. :: 6 4
+In Java, the FutureTuition amount in the year the $10,000 tuition first doubles at 7% a year, to the cent. :: $21,048.52
+In Java, the output of int n = 0; for (int i = 1; i <= 1000; i++) if (i % 3 == 0 && i % 5 == 0) n++; System.out.print(n);. :: 66
+In Java, the output of int a = 0; for (int i = 0; i < 4; i++) { switch (i) { case 1: continue; case 2: break; } a += i; } System.out.print(a);. :: 5
+In Java, the output of int x = 10; do { x -= 3; if (x < 0) break; System.out.print(x); } while (x != 1);. :: 741
+In Java, the number of stars printed by for (int i = 1; i <= 10; i++) for (int j = 1; j <= 10; j++) if (j % i == 0) System.out.print("*");. :: 27
+In Java, the output of char c = 'A'; while (c < 'Z') c += 5; System.out.print(c);. :: Z
+In Java, the output of int i = 1; while (i < 100) i = i * 3 + 1; System.out.print(i);. :: 121
+In Java, the result of for (int i = 0; i < 5; i++) { int sq = i * i; } System.out.print(sq);. :: Compile error (sq is out of scope)
+In Java, the output of int s = 0; for (int i = 1; i <= 3; i++) { int j = i; while (j > 0) { s += j; j--; } } System.out.print(s);. :: 10
+In Java, the value of c after int c = 0; for (int i = 1; i < 1000; i++) if (Integer.toString(i).contains("7")) c++;. :: 271
+In Java, the number of k values the slides' GCD loop for (k = 2; k <= n1 && k <= n2; k++) tests for n1 = 16, n2 = 24. :: 15
+In Java, the output of int i = 0; while (i < 5) { i++; if (i == 2) continue; if (i == 4) break; System.out.print(i); }. :: 13
+In Java, the output of int x = 1; for (int i = 0; i < 31; i++) x *= 2; System.out.print(x);. :: -2147483648
+In Java, the output of int x = 1; for (int i = 0; i < 32; i++) x *= 2; System.out.print(x);. :: 0
+In Java, the output of int i; for (i = 0; i < 3; i++); System.out.print(i);. :: 3
+In Java, the value of r after int n = -123, r = 0; while (n != 0) { r = r * 10 + n % 10; n /= 10; }. :: -321
+In Java, the value of r after int n = -123, r = 0; while (n > 0) { r = r * 10 + n % 10; n /= 10; }. :: 0
+In Java, the output of int sum = 0; for (int i = 1; i <= 10; i++) { sum += i; i++; } System.out.print(sum);. :: 25
+In Java, the output of for (int i = 1; i <= 4; i++) { for (int j = 1; j <= 4; j++) { if (j == i) break; System.out.print(j); } }. :: 112123
+In Java, the number of times int i = 5; do { i += 2; } while (i % 3 != 0); runs its body. :: 2
+In Java, the output of int x = 0; while (x < 10) x += x + 1; System.out.print(x);. :: 15
+In Java, the output of int count = 0; for (int i = 0; i <= 100; i += 5) count++; System.out.print(count);. :: 21
+In Java, how many times for (int i = 1; i != 10; i += 2) runs its body. :: Forever (i is always odd, so it never equals 10)
+In Java, the output of String r = ""; for (int n = 10; n > 0; n /= 2) r = (n % 2) + r; System.out.print(r);. :: 1010
+In Java, the output of int f0 = 0, f1 = 1; for (int i = 2; i <= 10; i++) { int f2 = f0 + f1; f0 = f1; f1 = f2; } System.out.print(f1);. :: 55
+In Java, the output of int i = 0, s = 0; do { s += i++; } while (i < 5); System.out.print(s + " " + i);. :: 10 5
+In Java, the output of for (int i = 0; i < 3; i++) for (int j = 0; j < 3; j++) { if (j == i) continue; System.out.print(i + j); }. :: 121323
+In Java, the number of passes of while (n != 1) { n = (n % 2 == 0) ? n / 2 : 3 * n + 1; } when n starts at 7. :: 16
+In Java, the number of times "Hi" prints in for (int i = 1; i <= 64; i *= 2) for (int j = 0; j < i; j++) System.out.print("Hi");. :: 127
+In Java, the output of int i = 10; for (; i > 0; i /= 3); System.out.print(i);. :: 0
+In Java, the output of int s = 0; for (int i = 1; i <= 20; i++) { if (i % 2 == 0) continue; if (i % 3 == 0) continue; s += i; } System.out.print(s);. :: 73
+In Java, the reason the slides' loop int option = 0; while (option == JOptionPane.YES_OPTION) runs at least once. :: YES_OPTION is 0, so the condition starts true
+In Java, the output of int x = 3; while (x > 0) { x--; if (x == 1) continue; System.out.print(x); }. :: 20
+In Java, the number of iterations of for (int i = 1; i <= 100; i += i + 1). :: 6
+In Java, the output of int n = 0; for (int i = 0; i < 10; i++) n += i % 3; System.out.print(n);. :: 9
+In Java, the output of String s = ""; for (int i = 1; i <= 3; i++) s += i + i; System.out.print(s);. :: 246
+In Java, the output of String s = ""; for (int i = 1; i <= 3; i++) s = s + i + i; System.out.print(s);. :: 112233
+This flowchart reads N = 1000. How many times does its loop body run? {img:fc-digits.svg} :: 4

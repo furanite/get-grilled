@@ -1,0 +1,295 @@
+id: geen2211-c-flowcharts
+name: C: Flowcharting
+group: engineering
+course: GEEN2211
+courseName: Engineering Computing
+sub: C
+
+## 100
+A diagram that uses graphic symbols to show the steps of a process in order. :: Flowchart
+An English-like way of writing out program logic, without real code. :: Pseudocode
+The flowchart symbol shaped like an oval, used to begin or end. :: Terminal (Start/Stop)
+The flowchart symbol shaped like a rectangle. :: Process
+The flowchart symbol shaped like a diamond. :: Decision
+The flowchart symbol shaped like a parallelogram. :: Input/Output
+The lines with arrows that join flowchart symbols. :: Flow lines
+The flowchart symbol for "Add the two numbers." :: Process (rectangle)
+The flowchart symbol for "Is the number greater than 10?" :: Decision (diamond)
+The flowchart symbol for "Get the first number." :: Input/Output (parallelogram)
+The flowchart symbol for "Stop." :: Terminal (oval)
+The Microsoft tool the slides recommend for drawing flowcharts. :: Visio
+The two major components of any computer system. :: Hardware and software
+The four major operations of a computer: input, processing, output and this. :: Storage
+Devices that let data enter the computer. :: Input devices
+Devices that give data back to the user. :: Output devices
+Printer, monitor and speakers are examples of these. :: Output devices
+Mouse, keyboard and scanner are examples of these. :: Input devices
+The rules for word use and punctuation in a programming language. :: Syntax
+The language that controls a computer's on/off circuitry. :: Machine language
+A program can only run if it is free of these errors. :: Syntax errors
+Main memory, which loses its contents when the power goes down, is this kind of storage. :: Internal storage
+Hard drives, flash media and magnetic tape are this kind of storage. :: External storage
+Storage whose contents are lost when the power goes down is described as this. :: Volatile
+Storage whose contents stay when power is lost is described as this. :: Persistent
+The first of the six programming phases. :: Understand the problem
+The phase where you plan the steps using flowcharts or pseudocode. :: Plan the logic
+The phase where you write the program in a language. :: Code the program
+The phase where you check the program works with sample data. :: Test the program
+The last of the six programming phases. :: Deploy the program into production
+Walking through the logic by hand before coding. :: Desk-checking
+The usual directions of flow in a flowchart: left to right, or this. :: Top to bottom
+Every flowchart should have a logical start and this. :: Finish
+The flowchart symbol used to join parts of a chart on the same page. :: Connector (on-page connector)
+The flowchart symbol used to continue a chart on another page. :: Off-page connector
+Verbs like Start and Stop go in this flowchart symbol. :: Terminal (Start/Stop)
+Verbs like Add, Multiply, Subtract and Divide go in this symbol. :: Process
+Verbs like Get, Read and Input go in this symbol. :: Input
+Verbs like Write, Display and Output go in this symbol. :: Output
+The verb "If" goes in this symbol. :: Decision
+A flowchart is a ___ representation of the logic steps. :: Pictorial
+Pseudocode is an ___-like representation of the logic. :: English
+The first step of the "add two numbers" algorithm in the slides. :: Start
+The last step of the "add two numbers" algorithm in the slides. :: Stop
+The answers that usually leave a decision symbol. :: Yes and No (True and False)
+The part of the computer that performs processing tasks. :: CPU (central processing unit)
+Visual Basic, Java, C#, C++ and COBOL are examples of these. :: Programming languages
+Software that translates a programming language into machine language: a compiler or this. :: Interpreter
+The word in a flowchart box that shows a variable will hold numbers. :: Numeric
+A flowchart helps in this process of finding and fixing errors. :: Debugging
+Name this flowchart symbol, used for Start and Stop. {img:fc-sym-terminal.svg} :: Terminal (start/stop)
+Name this flowchart symbol, used for a calculation such as Sum = A + B. {img:fc-sym-process.svg} :: Process
+Name this flowchart symbol, used for Read and Print steps. {img:fc-sym-io.svg} :: Input/output
+Name this flowchart symbol, which asks a yes-or-no question. {img:fc-sym-decision.svg} :: Decision
+If the input is 7, what does this flowchart output? {img:fc-double.svg} :: 14
+This flowchart reads 49. What does it print? {img:fc-pass.svg} :: Fail
+In one phrase, what does this flowchart work out? {img:fc-sum2.svg} :: The sum of two numbers
+
+## 200
+The phase of programming that may be the most difficult. :: Understanding the problem
+The major cause of most project failures, according to the slides. :: Failure to understand the problem
+The two phases the flowcharting lesson focuses on. :: Understanding the problem and planning the logic
+The fourth programming phase: use software to do this to the program. :: Translate it into machine language
+Organizing data and checking it for accuracy are examples of this computer operation. :: Processing
+Where internal storage such as RAM is located. :: Inside the computer system
+The number of flow lines that should come out of a process symbol. :: One
+The number of flow lines that should enter a decision symbol. :: One
+The number of flow lines that can leave a decision symbol. :: Two or three (one per answer)
+The number of flow lines used with a terminal (Start/Stop) symbol. :: One
+Use these symbols to cut down the number of flow lines in a complex flowchart. :: Connectors
+Flow lines in a good flowchart should avoid doing this to each other. :: Crossing (intersecting)
+The symbol you can add to describe data or steps more clearly. :: Annotation symbol
+A good way to test a flowchart: pass through it with this. :: Simple test data
+Flowcharts help communication between programmers and these people. :: Business people
+Flowcharts are drawn at this stage of making a computer solution. :: The early stages
+Once a flowchart is drawn, it becomes easy to write the program in any of these. :: High-level languages
+A flowchart is described as a must for good ___ of a complex program. :: Documentation
+The flowchart advantage: it is a better way to explain the logic of a system to everyone. :: Communication
+The flowchart advantage: it acts as a guide or blueprint during program development. :: Efficient coding
+The flowchart advantage: problems can be analysed in a better way. :: Effective analysis
+The flowchart advantage: it serves as good program documentation. :: Proper documentation
+The flowchart advantage: it makes maintaining a working program easier. :: Efficient program maintenance
+The flowchart limitation: it becomes clumsy when program logic is complicated. :: Complex logic
+The flowchart limitation: a change may mean redrawing the whole chart. :: Alterations and modifications
+The flowchart limitation: since symbols cannot be typed, copying is a problem. :: Reproduction
+The flowchart limitation: what is done gets lost in the details of how. :: The essentials get lost in technical details
+In "Find out if a number is divisible by 5," the decision checks this. :: Whether the remainder after dividing by 5 is 0
+In "Display the largest of three numbers," the flowchart uses this many numeric variables. :: 4 (nNum1, nNum2, nNum3, nLargest)
+The variable naming prefix used in the slides' flowcharts, as in nNumber. :: n (for numeric)
+The variable in "Check if the age is negative." :: nAge
+In "Check if the age is negative," the decision tests this. :: Is nAge less than 0?
+The example flowchart that shows a typical morning in this person's life. :: A student
+The example program whose flowchart and pseudocode double a number does this calculation. :: Multiplies the number by 2
+In "Display the product of 2 and a specified number," the process box does this. :: Multiplies the number by 2
+The formula for converting Fahrenheit to Celsius in the flowchart example. :: C = (F − 32) × 5/9
+The formula for the area of a circle in the flowchart example. :: Area = π × r²
+In "Display the sum of five numbers," the flowchart adds this many inputs. :: 5
+In "Count the number of odd and even numbers," the flowchart keeps this many counters. :: 2
+In "Display the day of the week," the input is a number and the output is this. :: The name of the day
+The example that finds whether the first number divides the second uses this operation. :: The remainder (modulus)
+In "Display the highest of any ten numbers," this is compared with each new number. :: The highest so far
+"Display the square of the first 100 natural numbers" repeats a step this many times. :: 100
+The kind of storage the slides list floppy drives under. :: External storage
+The phase after coding the program. :: Translating it into machine language
+Users may not be able to do this well, which makes understanding the problem hard. :: Explain (articulate) their needs
+Programmers may have to learn the user's job tasks to do this. :: Understand the problem
+User needs that change often make this phase harder. :: Understanding the problem
+A flowchart should leave no room for this when someone reads it. :: Ambiguity
+The guideline for writing inside flowchart symbols. :: Write briefly
+Name this small round flowchart symbol, used to join parts of a chart without long lines. {img:fc-sym-connector.svg} :: Connector
+Name this flowchart symbol, which shows the order the steps run in. {img:fc-sym-flowline.svg} :: Flow line (arrow)
+Name this flowchart symbol, an open bracket used to add a comment. {img:fc-sym-annotation.svg} :: Annotation
+This flowchart reads R = 10. What area does it print? {img:fc-circle.svg} :: 314
+This flowchart reads 4, 8 and 9. What does it print? {img:fc-avg3.svg} :: 7
+This flowchart reads 5 and 9. What does it print? {img:fc-max2.svg} :: 9
+This flowchart reads 15. What does it print? {img:fc-evenodd.svg} :: Odd
+
+## 300
+The order of the six programming phases: understand, plan, code, translate, ___, deploy. :: Test
+The phase between planning the logic and translating the program. :: Coding the program
+For a program to work properly, the syntax must be right and so must this. :: The logic
+The correct order for adding two numbers: start, get first, get second, ___, display, stop. :: Add the two numbers
+The answer for the slides' flowchart that doubles 7. :: 14
+If the input to "Display the product of 2 and a number" is 12, the output is this. :: 24
+In "Is the number divisible by 5?", the answer for 35. :: Yes
+In "Is the number divisible by 5?", the answer for 52. :: No
+In "Display the largest of three numbers," the output for 4, 9 and 2. :: 9
+In "Display the lowest of three numbers," the output for 4, 9 and 2. :: 2
+In "Check if the age is negative," the result for an age of −3. :: Negative (yes)
+In "Check if the first number is divisible by the second," the result for 20 and 4. :: Divisible (yes)
+In "Check if the first number is divisible by the second," the result for 20 and 6. :: Not divisible (no)
+Fahrenheit 212 converts to this in Celsius. :: 100
+Fahrenheit 32 converts to this in Celsius. :: 0
+Fahrenheit 98.6 converts to this in Celsius. :: 37
+The area of a circle with radius 10, using π = 3.14. :: 314
+The area of a circle with radius 2, using π = 3.14. :: 12.56
+The sum of the five numbers 2, 4, 6, 8 and 10. :: 30
+The average of the first ten odd numbers. :: 10
+The sum of the first ten odd numbers. :: 100
+The first ten odd numbers end with this number. :: 19
+The square of the 100th natural number, the last value in that flowchart. :: 10,000
+For the inputs 3, 8, 5, 6 and 7, the odd-and-even counter flowchart reports this. :: 3 odd and 2 even
+The day-of-the-week flowchart needs this many decisions to cover all days from a number. :: 6 (or 7)
+A flowchart decision gives "Yes" for 15 divided by 5 because the remainder is this. :: 0
+The product of ten even numbers flowchart starts nProduct at this value, not 0. :: 1
+The highest-of-ten flowchart should start the highest value as this. :: The first number entered
+A counter that counts ten numbers starts at this value. :: 0 (or 1)
+In a flowchart, a loop is drawn as a flow line going back to this. :: An earlier step (above the decision)
+In a flowchart, the loop stops when this symbol's answer changes. :: Decision
+The average of students' marks is found by dividing the total by this. :: The number of students
+Two flow lines leave the "Is the age negative?" decision because there are this many answers. :: 2
+The symbol that a print step uses in the slides' symbol table: Display or Print or this. :: Output
+The symbol in a flowchart that cannot have a line going into it at the start. :: Start
+The symbol in a flowchart that cannot have a line coming out of it. :: Stop
+The flowchart symbol where you would write "sum = sum + n." :: Process
+The flowchart symbol where you would write "Print sum." :: Output
+The flowchart symbol where you would write "Is n < 0?" :: Decision
+The flowchart symbol where you would write "Read n." :: Input
+The flowchart rule broken by a process box with two lines leaving it. :: Only one flow line should come out of a process
+The flowchart rule broken by a chart with lines crossing everywhere. :: Avoid intersecting flow lines
+The flowchart rule broken by a chart with no Stop symbol. :: Ensure a logical start and finish
+The rule broken when long sentences are written inside the boxes. :: Write briefly within symbols
+The flowchart advantage that helps a programmer find errors. :: Proper debugging
+A flowchart helps the programmer put effort into the right part during this. :: Program maintenance
+External storage is located here. :: Outside the computer system
+Floppy drives, hard drives, flash media and this are listed as external storage. :: Magnetic tape
+The planning tools named in the slides for the logic phase. :: Flowcharts and pseudocode
+Planning the logic means planning the ___ the program will take. :: Steps
+This flowchart reads 3 and 8. What does it print? {img:fc-swap.svg} :: 8, 3
+This flowchart reads C = 100. What does it print? {img:fc-temp.svg} :: 212
+This flowchart reads 0. What does it print? {img:fc-sign.svg} :: Zero
+How many numbers does this flowchart print before "Done"? {img:fc-count5.svg} :: 5
+This chart is split in two and joined by the circles marked A. If it reads 3, what does it print? {img:fc-connector.svg} :: 16
+
+## 400
+The rule: only one flow line should enter this symbol, but two or three may leave it. :: Decision
+The flowchart guideline: list all requirements out in this order. :: Logical order
+To convert 50 °F to Celsius with the course formula, the answer is this. :: 10
+To convert −40 °F to Celsius, the answer is this. :: −40
+The product of the first ten even numbers starts 2 × 4 × 6 and ends with this number. :: 20
+The product of the first three even numbers. :: 48
+The product of the first five even numbers. :: 3,840
+The average of 70, 80 and 90 in "Calculate the average marks." :: 80
+The sum of the squares of the first 3 natural numbers. :: 14
+The sum of the squares of the first 10 natural numbers. :: 385
+In "Count odd and even numbers," the test that decides odd. :: Remainder after dividing by 2 is 1
+A flowchart to find the highest of ten numbers needs this many comparisons. :: 9
+A flowchart that finds the largest of 3 distinct numbers needs at least this many comparisons. :: 2
+The "largest of three" flowchart for 5, 5 and 2 might fail if it uses this kind of comparison only. :: Strict greater-than (>)
+The flowchart error when a loop's decision never becomes false. :: Infinite loop
+A flowchart for "Display the square of the first 100 natural numbers" needs a counter and this symbol to repeat. :: Decision (loop test)
+The flowchart variable used in "Display the product of ten even numbers" to count evens. :: nEven
+The flowchart variable that holds the running product in that same example. :: nProduct
+The value the "Find out if divisible by 5" flowchart prints for 0. :: Divisible (0 has remainder 0)
+A connector circle with the letter A on two places in a chart means this. :: The flow jumps from one A to the other
+Flowcharts and pseudocode are both tools for this programming phase. :: Planning the logic
+The phase in which the program is put to real use. :: Deployment (production)
+The phase whose difficulty is caused by users' changing needs. :: Understanding the problem
+The stage where using software to translate code may show syntax errors. :: Translation (compiling)
+Reproducing a flowchart is a problem because flowchart symbols cannot be this. :: Typed
+The slides' guideline for a complex flowchart, to keep it readable. :: Use connector symbols
+A good flowchart has a ___ start and finish. :: Logical
+Pseudocode for "If the number is divisible by 5, print 'Yes'" is written in this kind of language. :: English-like
+In "Calculate the average marks of students," these two values are kept as the loop runs. :: The total and the count
+In "Display the day of the week," input 1 commonly maps to this day. :: Sunday (or Monday)
+The temperature formula the flowchart uses can be rearranged to give Fahrenheit as this. :: F = C × 9/5 + 32
+37 °C converts to this in Fahrenheit. :: 98.6
+The area of a circle of radius 7, using π = 22/7. :: 154
+The circumference is not asked in the circle flowchart; the area uses radius this many times. :: Twice (r × r)
+The four major operations of a computer, in order, for a sum program: read numbers, add, ___, save. :: Print the result (output)
+The kind of storage where a program you just saved to disk sits. :: External (persistent) storage
+The kind of storage where a program runs. :: Internal storage (main memory)
+Translation software turns code into this language. :: Machine language
+A program that runs but prints wrong answers has a ___ error, not a syntax error. :: Logic
+The slides' name for checking each flowchart step with a pen and test values. :: Desk-checking (walking through)
+The odd one out among Start, Stop, Process, Verify: the one not a flowchart symbol in the slides. :: Verify
+The odd one out among Get, Read, Input, Display: the output verb. :: Display
+The odd one out among Add, Multiply, If, Divide: the decision verb. :: If
+The odd one out among Write, Output, Display, Subtract: the process verb. :: Subtract
+Microsoft Visio is described in the slides as this kind of tool for flowcharts. :: Excellent
+The kind of problems flowcharts graphically represent, with decision choices. :: Sequential problems
+A flowchart is especially helpful for understanding this kind of problem, says the introduction. :: Complicated and lengthy problems
+A flowchart drawn early lets people outside programming see this. :: The logic of the solution
+In the "typical morning" example, a question like "Is it a weekday?" goes in this symbol. :: Decision
+The flowchart example that uses division and checks the remainder against zero. :: Divisible by 5 (or by the second number)
+This flowchart reads 7, 3 and 8. What does it print? {img:fc-max3.svg} :: 8
+What number does this flowchart print? {img:fc-sum10.svg} :: 55
+This flowchart reads N = 5. What does it print? {img:fc-factorial.svg} :: 120
+How many numbers does this flowchart print before "Go"? {img:fc-countdown.svg} :: 4 (10, 7, 4, 1)
+What is missing from the decision in this flowchart? {img:fc-bug-branch.svg} :: The "No" branch
+
+## 500
+The three flowchart verbs from the exercise that all go in the Output symbol. :: Write, Display, Output
+The three flowchart verbs from the exercise that all go in the Input symbol. :: Get, Read, Input
+The four flowchart verbs from the exercise that all go in the Process symbol. :: Add, Multiply, Subtract, Divide
+The two flowchart verbs from the exercise that go in the terminal symbol. :: Start and Stop
+The number of verbs in the slides' matching exercise. :: 13
+The number of advantages of flowcharts listed in the slides. :: 6
+The number of limitations of flowcharts listed in the slides. :: 4
+The number of guidelines for flowcharting listed in the slides, a to j. :: 10
+The number of programming phases in the slides. :: 6
+The number of major computer operations in the slides. :: 4
+The guideline letter in the slides that says to test the flowchart with simple test data. :: j
+The phase that the flowcharting slides call "may be the most difficult." :: Understanding the problem
+The flowchart for "the product of ten even numbers" ends with nProduct equal to this. :: 3,715,891,200
+The sum of the squares of the first 100 natural numbers. :: 338,350
+The average of the first 100 natural numbers. :: 50.5
+The sum of the first 100 natural numbers. :: 5,050
+The number of times the decision is checked in a loop that runs 10 times. :: 11
+In a flowchart that counts down from 10 to 1, the decision usually tests this. :: Is the counter greater than 0 (or at least 1)?
+For the inputs 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, the odd-and-even counter reports this. :: 5 odd and 5 even
+The largest-of-three flowchart can be written with 3 comparisons by first finding this. :: The larger of the first two
+In the Fahrenheit-to-Celsius flowchart, 0 °F gives this, to one decimal place. :: −17.8
+The Celsius value at which Celsius and Fahrenheit read the same number. :: −40
+The area of a circle of radius 0.5, using π = 3.14. :: 0.785
+If the radius doubles, the circle's area becomes this many times bigger. :: 4
+The flowchart symbol used for a "page-off" link. :: Off-page connector
+The flowchart verb Read belongs in the same symbol as this verb: Get or Display. :: Get
+The flowchart where an input of 0 for both numbers would cause a problem with division. :: Check if the first number is divisible by the second
+The kind of check that stops a "divisible by the second number" flowchart from crashing. :: Checking the second number is not zero
+Internal storage is described in the slides by this pair of words. :: Volatile, inside the computer
+External storage is described in the slides by these words. :: Persistent, outside the computer
+The phase where the user finally starts using the program. :: Deploy the program into production
+The programming phases the flowcharting lesson leaves for later. :: Coding, translating, testing and deploying
+Software that translates and runs a program one line at a time. :: Interpreter
+The difference between a compiler and an interpreter: a compiler translates this. :: The whole program at once
+A flowchart that never reaches Stop for some inputs breaks this guideline. :: Logical start and finish
+The two ways the slides say flowcharts graphically represent problems. :: Sequential steps and decision choices
+The flowchart advantage closest to "a blueprint." :: Efficient coding
+The flowchart limitation closest to "redrawing completely." :: Alterations and modifications
+The variable list for "largest of three" written in the first box of the flowchart: numeric nNum1, nNum2, nNum3 and this. :: nLargest
+The variable list for "lowest of three" ends with this variable. :: nLowest
+The day-of-the-week flowchart gives this for an input of 8 if it has an error branch. :: Invalid day
+The output of the largest-of-three flowchart for −1, −5 and −3. :: −1
+The output of the lowest-of-three flowchart for −1, −5 and −3. :: −5
+The ten numbers 3, 9, 2, 14, 7, 1, 11, 6, 13, 8: the highest. :: 14
+In a pseudocode loop "repeat 5 times: total = total + 3" starting at 0, the final total. :: 15
+In a pseudocode loop that doubles x three times starting at 1, the final x. :: 8
+The pseudocode "if n mod 2 = 0 then print Even else print Odd" prints this for 0. :: Even
+The pseudocode "if n mod 5 = 0 then print Yes" prints nothing for this input among 25, 30, 33. :: 33
+The best symbol to describe a calculation more clearly without changing the flow. :: Annotation
+In the slides, the flow line rule for terminals: only this many lines. :: One
+The pseudocode "set x to 10; while x > 0, subtract 3 from x" ends with x equal to this. :: −2
+This flowchart reads B = 2 and E = 5. What does it print? {img:fc-power.svg} :: 32
+This flowchart reads 4071. What does it print? {img:fc-digits.svg} :: 4 (it counts the digits)
+What goes wrong when this flowchart runs? {img:fc-forever.svg} :: It never stops (I is never increased)
+How many times does this flowchart print? {img:fc-dowhile.svg} :: Once (it prints 10)

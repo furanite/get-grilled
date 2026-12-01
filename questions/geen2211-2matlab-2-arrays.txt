@@ -1,0 +1,274 @@
+id: geen2211-matlab-arrays
+name: MATLAB: Vectors & Matrices
+group: engineering
+course: GEEN2211
+courseName: Engineering Computing
+sub: MATLAB
+
+## 100
+In MATLAB, the kind of brackets that enclose the elements in v1 = [1 2 3 4 5]. :: Square brackets [ ]
+In MATLAB, the operator in v2 = 1:5 that makes a sequence of numbers. :: Colon operator (:)
+In MATLAB, the function that makes a given number of equally spaced points between two values. :: linspace
+In MATLAB, the function that makes a matrix filled with ones. :: ones
+In MATLAB, the function that makes a matrix filled with zeros. :: zeros
+In MATLAB, the function that makes an identity matrix. :: eye
+In MATLAB, the function that makes uniformly distributed random numbers between 0 and 1. :: rand
+In MATLAB, the index of the first element of a vector. :: 1
+In MATLAB, the keyword that stands for the last index inside v(___). :: end
+In MATLAB, the character that separates rows inside square brackets. :: Semicolon (;)
+In MATLAB, the two characters you can use to separate elements in the same row inside square brackets. :: A space or a comma
+In MATLAB, a vector with one row and several columns. :: Row vector
+In MATLAB, a vector with one column and several rows. :: Column vector
+In MATLAB, the operator for element-by-element multiplication. :: .* (dot-star)
+In MATLAB, the operator for element-by-element division. :: ./ (dot-slash)
+In MATLAB, the operator for element-by-element power. :: .^ (dot-caret)
+In MATLAB, the operator that does true matrix multiplication (rows times columns). :: * (star)
+In MATLAB, the operator that transposes a matrix, turning rows into columns. :: ' (apostrophe)
+In MATLAB, the function that returns the number of rows and columns of a matrix. :: size
+In MATLAB, the function that returns the number of elements in the largest dimension of an array. :: length
+In MATLAB, the function that returns the total number of elements in an array. :: numel
+In MATLAB, the function that adds up the elements of a vector. :: sum
+In MATLAB, the function that returns the largest element of a vector. :: max
+In MATLAB, the function that returns the smallest element of a vector. :: min
+In MATLAB, the function that returns the average of the elements of a vector. :: mean
+In MATLAB, the function that returns the inverse of a square matrix. :: inv
+In MATLAB, the function that returns the determinant of a square matrix. :: det
+In MATLAB, the value of secondElement after v = [10 20 30 40 50]; secondElement = v(2); :: 20
+In MATLAB, the vector made by 1:5. :: [1 2 3 4 5]
+In MATLAB, the value of element after A = [1 2; 3 4]; element = A(1,2); :: 2
+In MATLAB, A(r,c) picks the element in row r and this. :: Column c
+In MATLAB, what A(2,:) picks out of a matrix A. :: All of row 2
+In MATLAB, what A(:,1) picks out of a matrix A. :: All of column 1
+In MATLAB, a rectangular array of numbers arranged in rows and columns. :: Matrix
+In MATLAB, the name of a matrix with no elements, written [ ]. :: Empty matrix
+In MATLAB, the function that sorts the elements of a vector in ascending order. :: sort
+In MATLAB, the function that multiplies all the elements of a vector together. :: prod
+In MATLAB, the function that returns the running (cumulative) sum of a vector. :: cumsum
+In MATLAB, the function that returns the indices of the non-zero elements of an array. :: find
+In MATLAB, the function that returns random whole numbers, as in ___(6) for a die roll. :: randi
+In MATLAB, the function that returns normally distributed random numbers. :: randn
+In MATLAB, the function that makes a magic square. :: magic
+In MATLAB, the function that tests whether an array has no elements. :: isempty
+In MATLAB, the function that changes the shape of an array without changing its elements. :: reshape
+In MATLAB, the function that returns the diagonal of a matrix, or builds a diagonal matrix from a vector. :: diag
+In MATLAB, the function that returns the middle value of a sorted vector. :: median
+In MATLAB, the number of rows in the matrix made by zeros(2, 3). :: 2
+In MATLAB, the number of columns in the matrix made by zeros(2, 3). :: 3
+In MATLAB, the size of the matrix made by eye(4). :: 4-by-4
+In MATLAB, the value of the elements on the main diagonal of eye(3). :: 1
+In MATLAB, the value of every element off the main diagonal of an identity matrix. :: 0
+In MATLAB, using the vector v drawn here, what is v(3)? {img:arr-matlab.svg} :: 6
+In MATLAB, using the vector v drawn here, what is v(end)? {img:arr-matlab.svg} :: 12
+
+## 200
+In MATLAB, the vector v3 made by linspace(0, 10, 5). :: [0 2.5 5 7.5 10]
+In MATLAB, the vector v after v = [10 20 30 40 50]; v(3) = 35; :: [10 20 35 40 50]
+In MATLAB, the vector sumVec after v = [10 20 35 40 50]; sumVec = v + 10; :: [20 30 45 50 60]
+In MATLAB, the vector elementWise after v = [10 20 35 40 50]; elementWise = v .* 2; :: [20 40 70 80 100]
+In MATLAB, the size of the matrix B made by B = ones(3). :: 3-by-3
+In MATLAB, the size of the array v4 made by rand(1, 5). :: 1-by-5 (a row of 5 numbers)
+In MATLAB, the matrix A after A = [1 2; 3 4]; A(2,1) = 5; :: [1 2; 5 4]
+In MATLAB, the vector row after A = [1 2; 5 4]; row = A(2,:); :: [5 4]
+In MATLAB, the vector column after A = [1 2; 5 4]; column = A(:,1); :: [1; 5] (a column)
+In MATLAB, the vector made by 0:2:10. :: [0 2 4 6 8 10]
+In MATLAB, the vector made by 5:-1:1. :: [5 4 3 2 1]
+In MATLAB, the vector made by 1:2:9. :: [1 3 5 7 9]
+In MATLAB, the value of v(end) when v = [10 20 30 40 50]. :: 50
+In MATLAB, the value of v(end-1) when v = [10 20 30 40 50]. :: 40
+In MATLAB, the transpose of [1 2; 3 4]. :: [1 3; 2 4]
+In MATLAB, the result shown after typing sum([1 2 3 4]) at the prompt. :: 10
+In MATLAB, the value of max([3 9 2]). :: 9
+In MATLAB, the value of min([4 -1 7]). :: -1
+In MATLAB, the value of mean([2 4 6 8]). :: 5
+In MATLAB, the value of numel(zeros(2, 3)). :: 6
+In MATLAB, the value of length(zeros(2, 3)). :: 3
+In MATLAB, the value of size(zeros(2, 3)). :: [2 3]
+In MATLAB, the value of [1 2 3] .* [4 5 6]. :: [4 10 18]
+In MATLAB, the value of [1 2 3] .^ 2. :: [1 4 9]
+In MATLAB, the value of [6 8] ./ [2 4]. :: [3 2]
+In MATLAB, the value of [2 4 6] / 2. :: [1 2 3]
+In MATLAB, the value of [1 2 3] + [4 5 6]. :: [5 7 9]
+In MATLAB, the value of 3 * [1 2 3]. :: [3 6 9]
+In MATLAB, the value of [5 6 7] - 1. :: [4 5 6]
+In MATLAB, the value of det([1 2; 3 4]). :: -2
+In MATLAB, the value of det(eye(3)). :: 1
+In MATLAB, the value of inv([2 0; 0 4]). :: [0.5 0; 0 0.25]
+In MATLAB, the value of sort([3 1 2]). :: [1 2 3]
+In MATLAB, the result shown after typing prod([1 2 3 4]) at the prompt. :: 24
+In MATLAB, the value of cumsum([1 2 3 4]). :: [1 3 6 10]
+In MATLAB, the value of find([0 3 0 5]). :: [2 4]
+In MATLAB, the value of median([3 1 2]). :: 2
+In MATLAB, the size of v' when v is a 1-by-5 row vector. :: 5-by-1
+In MATLAB, the matrix typed as [1 2; 3 4] can also be typed with commas between elements like this. :: [1, 2; 3, 4]
+In MATLAB, the value of size(A, 1) for a 3-by-4 matrix A. :: 3 (the number of rows)
+In MATLAB, the value of size(A, 2) for a 3-by-4 matrix A. :: 4 (the number of columns)
+In MATLAB, the number of points linspace(a, b) makes when you leave out the third input. :: 100
+In MATLAB, the value of numel([]). :: 0
+In MATLAB, the value of isempty([]). :: 1 (true)
+In MATLAB, the value of linspace(1, 2, 3). :: [1 1.5 2]
+In MATLAB, the value of x(2:4) when x = 10:10:60. :: [20 30 40]
+In MATLAB, the value of A(end, end) when A = [1 2; 3 4]. :: 4
+In MATLAB, the value of zeros(1, 3) + 5. :: [5 5 5]
+In MATLAB, the value of x(2) when x = 5:-1:1. :: 4
+In MATLAB, the value of fliplr([1 2 3]). :: [3 2 1]
+In MATLAB, using the vector v drawn here, what is v(2:4)? {img:arr-matlab.svg} :: [4 6 8]
+In MATLAB, using the matrix A drawn here, what is A(2,3)? {img:grid-matlab.svg} :: 6
+
+## 300
+In MATLAB, the value of [1 2; 3 4] * [1 2; 3 4]. :: [7 10; 15 22]
+In MATLAB, the value of [1 2; 3 4] .* [1 2; 3 4]. :: [1 4; 9 16]
+In MATLAB, the value of inv([1 2; 3 4]). :: [-2 1; 1.5 -0.5]
+In MATLAB, the value of sum([1 2; 3 4]) (sum works down each column). :: [4 6]
+In MATLAB, the value of sum([1 2; 3 4], 2). :: [3; 7] (row sums, as a column)
+In MATLAB, the value of max([1 5; 7 2]). :: [7 5] (the maximum of each column)
+In MATLAB, the value of mean([1 2; 3 4]). :: [2 3]
+In MATLAB, the value of [1 2 3] * [4 5 6]'. :: 32
+In MATLAB, the size of [1 2 3]' * [1 2 3]. :: 3-by-3
+In MATLAB, the value of 2 .^ [1 2 3]. :: [2 4 8]
+In MATLAB, the value of 1 ./ [1 2 4]. :: [1 0.5 0.25]
+In MATLAB, the vector x after x = [1 2 3]; x(5) = 9; :: [1 2 3 0 9] (the gap is filled with 0)
+In MATLAB, the vector x after x = [1 2 3]; x(2) = []; :: [1 3]
+In MATLAB, the values of m and idx after [m, idx] = max([3 9 2]); :: m = 9, idx = 2
+In MATLAB, the value of sort([3 1 2], 'descend'). :: [3 2 1]
+In MATLAB, the value of length(0:0.1:1). :: 11
+In MATLAB, the value of numel(1:0.5:3). :: 5
+In MATLAB, the value of v(end:-1:1) when v = [10 20 30]. :: [30 20 10]
+In MATLAB, the value of v([1 3]) when v = [10 20 30 40 50]. :: [10 30]
+In MATLAB, the value of A(:, end) when A = [1 2 3; 4 5 6]. :: [3; 6]
+In MATLAB, the value of A([1 2], [2 3]) when A = [1 2 3; 4 5 6]. :: [2 3; 5 6]
+In MATLAB, the value of A(3) when A = [1 2; 3 4] (one index, counted down the columns). :: 2
+In MATLAB, the result of A(:) for A = [1 2; 3 4]. :: [1; 3; 2; 4] (one column, column by column)
+In MATLAB, the size of the product of a 2-by-3 matrix and a 3-by-4 matrix. :: 2-by-4
+In MATLAB, for A * B to work, the number of columns of A must equal this. :: The number of rows of B
+In MATLAB, the value of trace([1 2; 3 4]). :: 5
+In MATLAB, the value of det([2 1; 1 3]). :: 5
+In MATLAB, the value of det([1 2; 2 4]). :: 0 (the matrix is singular)
+In MATLAB, the value of x = A \ b when A = [2 0; 0 4] and b = [2; 8]. :: [1; 2]
+In MATLAB, the operator that solves the linear system A*x = b directly, as in x = A ___ b. :: \ (backslash, left division)
+In MATLAB, the value of ones(2, 3) * ones(3, 2). :: [3 3; 3 3]
+In MATLAB, the value of eye(2) * [5 6; 7 8]. :: [5 6; 7 8]
+In MATLAB, the value of x > 2 when x = 1:5. :: [0 0 1 1 1]
+In MATLAB, the value of x(x > 2) when x = 1:5. :: [3 4 5]
+In MATLAB, the value of sum(x > 2) when x = 1:5. :: 3
+In MATLAB, the value of reshape(1:6, 2, 3). :: [1 3 5; 2 4 6]
+In MATLAB, the value of repmat([1 2], 1, 3). :: [1 2 1 2 1 2]
+In MATLAB, the value of diag([1 2; 3 4]). :: [1; 4]
+In MATLAB, the value of length(zeros(3, 7)). :: 7
+In MATLAB, the value of numel(zeros(3, 4)). :: 12
+In MATLAB, the vector v after v = []; v(end+1) = 4; v(end+1) = 7; :: [4 7]
+In MATLAB, the value of sum((0:3) .^ 2). :: 14
+In MATLAB, the value of x * x' when x = 1:4. :: 30
+In MATLAB, the value of dot([1 2 3], [4 5 6]). :: 32
+In MATLAB, the value of cross([1 0 0], [0 1 0]). :: [0 0 1]
+In MATLAB, the value of norm([3 4]). :: 5
+In MATLAB, the matrix A after A = [1 2; 3 4]; A = [A; 5 6]; :: [1 2; 3 4; 5 6]
+In MATLAB, the matrix A after A = [1 2; 3 4]; A(1,:) = []; :: [3 4]
+In MATLAB, the value of max(max([4 9; 7 2])). :: 9
+In MATLAB, the value of mean([1 2 3 10]). :: 4
+In MATLAB, using the vector v drawn here, what does v(0) give? {img:arr-matlab.svg} :: An error (indices start at 1)
+In MATLAB, using the matrix A drawn here, what is A(:,2)? {img:grid-matlab.svg} :: [2; 5; 8]
+In MATLAB, using the matrix A drawn here, what is A(end,1)? {img:grid-matlab.svg} :: 7
+
+## 400
+In MATLAB, the result of x = 0:5; y = x^2; :: An error (use x.^2 for element-wise squares)
+In MATLAB, the result of [1 2 3] * [4 5 6] (no transpose). :: An error (inner matrix dimensions do not agree)
+In MATLAB, the result of [1 2 3] ^ 2. :: An error (^ needs a square matrix; use .^)
+In MATLAB, the result of A = [1 2; 3 4]; A(3,3) = 9; :: [1 2 0; 3 4 0; 0 0 9] (A grows, filled with 0)
+In MATLAB, the result of A = [1 2; 3 4]; x = A(2,3); :: An error (index exceeds the matrix dimensions)
+In MATLAB, the result of v = [10 20 30]; v(0) :: An error (indices start at 1, not 0)
+In MATLAB, the result of [1 2; 3] (rows of different lengths). :: An error (dimensions not consistent)
+In MATLAB, the value of 1:0. :: An empty 1-by-0 vector
+In MATLAB, the vector made by 10:-3:1. :: [10 7 4 1]
+In MATLAB, the vector made by 1:3:12. :: [1 4 7 10]
+In MATLAB, the value of length([1 2; 3 4; 5 6]). :: 3
+In MATLAB, the value of size([]). :: [0 0]
+In MATLAB, the result shown after typing sum([]) at the prompt. :: 0
+In MATLAB, the value of mean([]). :: NaN
+In MATLAB, the value of x(end:-2:1) when x = 1:6. :: [6 4 2]
+In MATLAB, the value of A(:)' when A = [1 2; 3 4]. :: [1 3 2 4]
+In MATLAB, the value of x(logical([1 0 1 0 1])) when x = 1:5. :: [1 3 5]
+In MATLAB, the value of rank([1 2; 2 4]). :: 1
+In MATLAB, the value of idx after [m, idx] = max([4 9 9 1]); :: 2 (the first of the tied maximums)
+In MATLAB, the value of [1+2i 3]'. :: [1-2i; 3] (the apostrophe also takes the conjugate)
+In MATLAB, the operator that transposes without taking the complex conjugate. :: .' (dot-apostrophe)
+In MATLAB, the matrix A^-1 is the same as this function call. :: inv(A)
+In MATLAB, the value of A * inv(A) for an invertible A. :: The identity matrix, eye(n) (up to rounding)
+In MATLAB, the value of [1 2 3] + [10; 20] (implicit expansion, R2016b and later). :: [11 12 13; 21 22 23]
+In MATLAB, the function that computes the matrix square root, as opposed to the element-wise sqrt. :: sqrtm
+In MATLAB, the value of sqrt([4 9; 16 25]). :: [2 3; 4 5] (element by element)
+In MATLAB, the value of min([3 8; 6 1], [], 2). :: [3; 1] (minimum of each row)
+In MATLAB, the value of sum(magic(3)). :: [15 15 15]
+In MATLAB, the value of sum(magic(4)). :: [34 34 34 34]
+In MATLAB, the value of sum(diag(magic(3))). :: 15
+In MATLAB, the value of A(2,:) * 2 when A = [1 2; 3 4]. :: [6 8]
+In MATLAB, the value of numel(0:0.25:1). :: 5
+In MATLAB, the value of the last element of 0:0.3:1. :: 0.9
+In MATLAB, the value of x = A \ b when A = [1 1; 1 -1] and b = [4; 2]. :: [3; 1]
+In MATLAB, the matrix [A, [5; 6]] when A = [1 2; 3 4]. :: [1 2 5; 3 4 6]
+In MATLAB, the value of any([0 0 3]). :: 1 (true)
+In MATLAB, the value of all([1 0 1]). :: 0 (false)
+In MATLAB, the value of cumsum([1 2; 3 4]). :: [1 2; 4 6] (down each column)
+In MATLAB, the value of [1 2; 3 4] - [1 2; 3 4]'. :: [0 -1; 1 0]
+In MATLAB, the value of det(2 * eye(3)). :: 8
+In MATLAB, the value of inv([0 1; 1 0]). :: [0 1; 1 0] (it is its own inverse)
+In MATLAB, the value of find([5 0 7 0] > 4). :: [1 3]
+In MATLAB, the value of numel(find(magic(4) > 8)). :: 8
+In MATLAB, the value of max([2 7 4], 5). :: [5 7 5] (element-wise against 5)
+In MATLAB, the value of x after x = 1:5; x(x > 3) = 0; :: [1 2 3 0 0]
+In MATLAB, the value of flipud([1; 2; 3]). :: [3; 2; 1]
+In MATLAB, the value of mean(1:100). :: 50.5
+In MATLAB, the value of sum(1:100). :: 5050
+In MATLAB, the value of x' * x when x = [1 2], a row vector. :: [1 2; 2 4]
+In MATLAB, the value of prod(1:5). :: 120
+
+## 500
+In MATLAB, the value of A^2 - A.^2 when A = [1 2; 3 4]. :: [6 6; 6 6]
+In MATLAB, the value of A' * A when A = [1 2; 3 4]. :: [10 14; 14 20]
+In MATLAB, the value of A * A' when A = [1 2; 3 4]. :: [5 11; 11 25]
+In MATLAB, the value of det(A) * det(inv(A)) for any invertible A, in exact arithmetic. :: 1
+In MATLAB, the value of det(3 * [1 2; 3 4]). :: -18 (det scales by 3^2)
+In MATLAB, the value of the determinant of [1 2 3; 4 5 6; 7 8 9] in exact arithmetic. :: 0
+In MATLAB, the value of inv([1 2; 3 4]) * [5; 6]. :: [-4; 4.5]
+In MATLAB, the value of x = [2 1; 1 3] \ [3; 5]. :: [0.8; 1.4]
+In MATLAB, the value of reshape(1:6, 3, 2)'. :: [1 2 3; 4 5 6]
+In MATLAB, the value of A(end, :) when A = reshape(1:12, 3, 4). :: [3 6 9 12]
+In MATLAB, the value of A(2, 3) when A = reshape(1:12, 3, 4). :: 8
+In MATLAB, the value of A(7) when A = magic(3) = [8 1 6; 3 5 7; 4 9 2]. :: 6
+In MATLAB, the value of A(:, [3 1]) when A = [1 2 3; 4 5 6]. :: [3 1; 6 4]
+In MATLAB, the value of A(end:-1:1, :) when A = [1 2; 3 4; 5 6]. :: [5 6; 3 4; 1 2]
+In MATLAB, the value of x after x = 1:6; x([1 end]) = x([end 1]); :: [6 2 3 4 5 1]
+In MATLAB, the value of x after x = 10:10:50; x([2 4]) = []; :: [10 30 50]
+In MATLAB, the value of numel(x) after x = 1:10; x(x > 3 & x < 8) = []; :: 6
+In MATLAB, the value of sum(mod(1:10, 2) == 0). :: 5
+In MATLAB, the value of sum(x(mod(x, 3) == 0)) when x = 1:10. :: 18
+In MATLAB, the value of max(cumsum([3 -5 4 -1 2])). :: 3
+In MATLAB, the value of cumsum([3 -5 4 -1 2]). :: [3 -2 2 1 3]
+In MATLAB, the value of mean(A(:)) when A = magic(4). :: 8.5
+In MATLAB, the value of sum(A(:)) when A = magic(3). :: 45
+In MATLAB, the value of trace(magic(4)). :: 34
+In MATLAB, the value of numel(A) after A = zeros(2, 3); A(4, 5) = 1; :: 20
+In MATLAB, the value of size(A) after A = 1:6; A = reshape(A, [], 2); :: [3 2]
+In MATLAB, the value of length(linspace(0, 1, 11)) + length(0:0.1:1). :: 22
+In MATLAB, the value of the third element of linspace(0, 1, 11). :: 0.2
+In MATLAB, the value of size([1 2 3]' + [10 20]) (implicit expansion). :: [3 2]
+In MATLAB, the value of [1 2 3]' .* [1 2]. :: [1 2; 2 4; 3 6]
+In MATLAB, the value of sum(eye(4), 'all') or equivalently sum(sum(eye(4))). :: 4
+In MATLAB, the value of ones(3) * ones(3). :: A 3-by-3 matrix of 3s
+In MATLAB, the value of ones(3) .* ones(3). :: A 3-by-3 matrix of 1s
+In MATLAB, the value of (1:3) * (1:3)'. :: 14
+In MATLAB, the value of (1:3)' * (1:3) on its main diagonal. :: [1 4 9]
+In MATLAB, the result of inv([1 2; 2 4]). :: A warning that the matrix is singular, and Inf entries
+In MATLAB, the value of i after [m, i] = min([4 2 8 2]); :: 2 (the first minimum)
+In MATLAB, the value of k after [s, k] = sort([30 10 20]); :: [2 3 1] (original positions of the sorted values)
+In MATLAB, the value of max([]). :: [] (an empty array)
+In MATLAB, the value of length(1:0). :: 0
+In MATLAB, the value of numel(10:-2:1). :: 5
+In MATLAB, the value of the last element of 10:-2:1. :: 2
+In MATLAB, the value of find([0 4 0; 5 0 6]). :: [2; 3; 6] (linear indices, column by column)
+In MATLAB, the value of A(A > 2)' when A = [1 3; 4 2]. :: [4 3] (picked column by column)
+In MATLAB, the value of x.^2 - x*2 when x = [1 2 3]. :: [-1 0 3]
+In MATLAB, the value of [1 2; 3 4] / [1 2; 3 4] (matrix right division). :: The 2-by-2 identity matrix [1 0; 0 1]
+In MATLAB, the value of [2 4; 6 8] ./ [1 2; 3 4]. :: [2 2; 2 2]
+In MATLAB, the value of 2 ./ [1 2; 4 8]. :: [2 1; 0.5 0.25]
+In MATLAB, the value of rank(magic(4)). :: 3
+In MATLAB, the value of det(magic(3)). :: -360

@@ -109,6 +109,8 @@ The next number in the sequence 1, 2, 4, 8, 16, 32. :: 64
 A 12-slice pizza is shared equally by 4 friends. The fraction each gets. :: 1/4 (3 slices)
 The probability of rolling a 6 on a fair die. :: 1/6
 The probability of rolling an even number on a die. :: 1/2
+In this magic square every row, column and diagonal has the same total. What number goes in the blank square? {img:mathpuzzles-magic-square.svg} :: 8
+Two angles of this triangle are 50° and 60°. What is the missing angle? {img:mathpuzzles-missing-angle.svg} :: 70°
 
 ## 200
 10 percent of 450. :: 45
@@ -245,6 +247,10 @@ The integral of 2x with respect to x. :: x squared + C
 The value of i squared, where i is the imaginary unit. :: -1
 Walking 1 km in 12 minutes, your speed in km/h. :: 5
 The value of 0! (zero factorial). :: 1
+In this number wall, each brick is the sum of the two bricks below it. What number goes in the top brick? {img:mathpuzzles-number-wall.svg} :: 30
+How many triangles of any size are in this figure? {img:mathpuzzles-triangles-6.svg} :: 6
+The dot patterns grow 1, 3, 6, 10. How many dots are in the next pattern? {img:mathpuzzles-dot-triangles.svg} :: 15
+The two horizontal lines are parallel. What is angle x? {img:mathpuzzles-parallel-lines.svg} :: 115°
 
 ## 300
 23 times 11. :: 253
@@ -352,6 +358,9 @@ A clock gains 5 minutes every hour. Hours until it is 1 hour ahead. :: 12
 A bacteria colony doubles every minute and fills a jar in 60 minutes. Minutes to half fill it. :: 59
 Pi to 5 decimal places. :: 3.14159
 The probability of rolling a total of 7 with two dice. :: 1/6
+How many squares of any size are in this 3 by 3 grid? {img:mathpuzzles-grid-squares.svg} :: 14
+This clock shows 2:30. What is the smaller angle between its hour and minute hands? {img:mathpuzzles-clock-230.svg} :: 105°
+How many triangles of any size are in this square with both diagonals drawn? {img:mathpuzzles-square-diagonals.svg} :: 8
 
 ## 400
 37 times 37. :: 1,369
@@ -454,6 +463,9 @@ The angle between clock hands at 3:15. :: 7.5 degrees
 The number of ways to arrange the letters of COFFEE. :: 180
 24 squared. :: 576
 Seventeen percent of 300. :: 51
+Move one matchstick to make this equation true. What does the new equation say? {img:mathpuzzles-matchsticks.svg} :: 9 − 7 = 2
+The square has sides of 10 cm, and the white part is a quarter circle centred on the bottom-left corner. What is the shaded area? {img:mathpuzzles-shaded-corner.svg} :: 100 − 25π, about 21.5 cm²
+In this number wall, each brick is the sum of the two bricks below it. The top brick is 40. What number goes in the bottom-left brick? {img:mathpuzzles-number-wall-base.svg} :: 18
 
 ## 500
 The smallest number that is the sum of two cubes in two different ways. :: 1,729
@@ -556,3 +568,5 @@ The number of digits in 2 to the power 50. :: 16
 The smallest positive whole number with exactly 10 positive divisors. :: 48
 The angle between clock hands at 10:10. :: 115 degrees
 The number 2,026 in binary. :: 11111101010
+How many triangles of any size are in this figure? {img:mathpuzzles-triangles-12.svg} :: 12
+Moving only right or up along the lines, how many different shortest routes go from A to B? {img:mathpuzzles-grid-paths.svg} :: 35

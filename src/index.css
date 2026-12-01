@@ -85,6 +85,17 @@ textarea.input{resize:vertical;min-height:44px}
 .cat-group>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .group-count{margin-inline-start:auto;font-family:var(--fb);font-size:12.5px;color:var(--muted);letter-spacing:0}
 .cat-group[open]>.cat-grid{margin-top:6px;margin-bottom:6px}
+.cat-sub{margin-inline-start:10px;padding-inline-start:10px;border-inline-start:2px solid color-mix(in oklab,var(--accent) 35%,transparent)}
+.cat-sub+.cat-sub,.cat-grid+.cat-sub{margin-top:4px}
+.cat-sub>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:6px 10px;border-radius:10px;user-select:none}
+.cat-sub>summary::-webkit-details-marker{display:none}
+.cat-sub>summary::before{content:"";width:7px;height:7px;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(45deg);translate:0 -2px;transition:transform .25s,translate .25s;flex:none}
+.cat-sub:not([open])>summary::before{transform:rotate(-45deg);translate:0 0}
+:root[dir="rtl"] .cat-sub:not([open])>summary::before{transform:rotate(135deg)}
+.cat-sub>summary:hover{background:color-mix(in oklab,var(--edge) 14%,transparent)}
+.cat-sub>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.cat-sub[open]>.cat-grid{margin-top:6px;margin-bottom:6px}
+.sub-title{margin:0;font-family:var(--fd);font-size:14px;letter-spacing:.03em;color:var(--text);opacity:.9}
 .group-title{margin:0;font-family:var(--fd);font-size:15px;letter-spacing:.04em;color:var(--text);opacity:.9}
 .cat-pick{position:relative;display:flex;flex-direction:column;gap:2px;padding:12px 14px;border-radius:14px;text-align:start;border:1px solid color-mix(in oklab,var(--text) 12%,transparent);background:color-mix(in oklab,var(--bg2) 30%,transparent);transition:border-color .3s,transform .3s var(--spring),background .3s;animation:slideIn .5s var(--spring) both;animation-delay:var(--d,0ms)}
 .cat-pick:hover:not(:disabled){transform:translateY(-2px);border-color:var(--accent)}

@@ -1,0 +1,269 @@
+id: geen2211-matlab-variables
+name: MATLAB: Variables & Operations
+group: engineering
+course: GEEN2211
+courseName: Engineering Computing
+sub: MATLAB
+
+## 100
+In MATLAB, the operator that raises a number to a power, as in a^b. :: ^ (caret)
+In MATLAB, the built-in function that returns the square root of a number. :: sqrt
+In MATLAB, the character put at the end of a statement to stop its result from being displayed. :: Semicolon (;)
+In MATLAB, the default variable that stores the result of an expression you did not assign to a name. :: ans
+In MATLAB, the panel that lists all the variables currently stored in memory. :: Workspace
+In MATLAB, the window where you type commands after the >> prompt. :: Command Window
+In MATLAB, the symbol that starts a comment. :: % (percent sign)
+In MATLAB, the two characters that start a new code section in a script. :: %%
+In MATLAB, the relational operator that tests whether two values are equal. :: ==
+In MATLAB, the relational operator meaning "not equal to". :: ~=
+In MATLAB, the logical NOT operator. :: ~ (tilde)
+In MATLAB, the short-circuit logical AND operator, written with two characters. :: &&
+In MATLAB, the short-circuit logical OR operator, written with two characters. :: ||
+In MATLAB, the built-in constant for the ratio of a circle's circumference to its diameter. :: pi
+In MATLAB, the two built-in letters that both stand for the imaginary unit, the square root of -1. :: i and j
+In MATLAB, the special value meaning "not a number", produced for example by 0/0. :: NaN
+In MATLAB, the special value produced by 1/0. :: Inf
+In MATLAB, the built-in constant for the distance from 1 to the next larger double, about 2.2e-16. :: eps
+In MATLAB, the function that returns the real part of a complex number. :: real
+In MATLAB, the function that returns the imaginary part of a complex number. :: imag
+In MATLAB, the function that returns the magnitude (modulus) of a complex number. :: abs
+In MATLAB, the function that returns the phase angle of a complex number, in radians. :: angle
+In MATLAB, the function that returns the complex conjugate of a number. :: conj
+In MATLAB, the number a relational expression such as 3 > 2 gives when it is true. :: 1 (logical true)
+In MATLAB, the number a relational expression such as 2 > 3 gives when it is false. :: 0 (logical false)
+In MATLAB, the command that removes all variables from the workspace. :: clear
+In MATLAB, the command that clears the text in the Command Window. :: clc
+In MATLAB, the command that lists just the names of the variables in the workspace. :: who
+In MATLAB, the command that lists the workspace variables with their size and class. :: whos
+In MATLAB, the format command that shows numbers with about 15 digits after the decimal point. :: format long
+In MATLAB, the format command that goes back to the default 4 digits after the decimal point. :: format short
+In MATLAB, the default numeric data type of a number you type, such as 5. :: double
+In MATLAB, the operator that stores a value in a variable. :: = (assignment)
+In MATLAB, the value of a + b after a = 5; b = 3; :: 8
+In MATLAB, the value of a * b after a = 5; b = 3; :: 15
+In MATLAB, the value of 2^3. :: 8
+In MATLAB, the value of sqrt(16). :: 4
+In MATLAB, the value of real(3 + 4i). :: 3
+In MATLAB, the value of imag(3 + 4i). :: 4
+In MATLAB, the value of 10 == 5. :: 0 (false)
+In MATLAB, the value of 10 > 5. :: 1 (true)
+In MATLAB, a variable that holds a single value, stored as a 1-by-1 array. :: Scalar
+In MATLAB, the function that tells you the data type of a variable. :: class
+In MATLAB, the two functions (or keywords) that give logical 1 and logical 0. :: true and false
+In MATLAB, the function that returns e raised to a power. :: exp
+In MATLAB, the function that returns the natural logarithm. :: log
+In MATLAB, the function that returns the base-10 logarithm. :: log10
+In MATLAB, true or false: the variable names Speed and speed are the same variable. :: False (names are case-sensitive)
+In MATLAB, the command that prints the short documentation of a function in the Command Window. :: help
+In MATLAB, the relational operator meaning "less than or equal to". :: <=
+In MATLAB, the relational operator meaning "greater than or equal to". :: >=
+
+## 200
+In MATLAB, the value of 10 / 4. :: 2.5
+In MATLAB, the value of 9^0.5. :: 3
+In MATLAB, the value of sqrt(25) + 2. :: 7
+In MATLAB, the value of abs(-7). :: 7
+In MATLAB, the value of abs(3 + 4i). :: 5
+In MATLAB, the value of conj(3 + 4i). :: 3 - 4i
+In MATLAB, the value of (5 > 3) && (2 > 4). :: 0 (false)
+In MATLAB, the value of (5 > 3) || (2 > 4). :: 1 (true)
+In MATLAB, the value of ~0. :: 1
+In MATLAB, the value of ~5. :: 0 (any non-zero counts as true)
+In MATLAB, the value of 4 ~= 4. :: 0
+In MATLAB, the value of 3 == 3. :: 1
+In MATLAB, the class of the result of 3 > 2. :: logical
+In MATLAB, the value of power_ab after a = 5; b = 3; power_ab = a^b; :: 125
+In MATLAB, the value of isEqual after x = 10; y = 5; isEqual = (x == y); :: 0 (false)
+In MATLAB, the value of logicalCheck after x = 10; y = 5; logicalCheck = (x > 0) && (y < 10); :: 1 (true)
+In MATLAB, the value of sqrt(-4). :: 2i (0 + 2i)
+In MATLAB, the value of 1i^2. :: -1
+In MATLAB, the value of -1/0. :: -Inf
+In MATLAB, the value of 0/0. :: NaN
+In MATLAB, typing 5 + 3 with no variable name stores the 8 in this variable. :: ans
+In MATLAB, what the Command Window displays after x = 7; is typed. :: Nothing (the semicolon suppresses it)
+In MATLAB, what the Command Window displays after x = 7 is typed with no semicolon. :: x = 7
+In MATLAB, how pi is displayed in the default format short. :: 3.1416
+In MATLAB, the result shown after typing round(2.5) at the prompt. :: 3
+In MATLAB, the value of floor(3.7). :: 3
+In MATLAB, the value of ceil(3.2). :: 4
+In MATLAB, the result shown after typing fix(-3.7) at the prompt. :: -3
+In MATLAB, the result shown after typing mod(17, 5) at the prompt. :: 2
+In MATLAB, the value of exp(0). :: 1
+In MATLAB, the value of log(1). :: 0
+In MATLAB, the value of log10(1000). :: 3
+In MATLAB, the value of angle(-1), in terms of pi. :: pi
+In MATLAB, the value of imag(5). :: 0
+In MATLAB, the value of magnitude after z = 3 + 4i; magnitude = abs(z); :: 5
+In MATLAB, the value of 2 + 3 * 4. :: 14
+In MATLAB, the value of 8 / 2 / 2. :: 2
+In MATLAB, the value of (-2)^2. :: 4
+In MATLAB, true or false: 2abc is a valid variable name. :: False (it must start with a letter)
+In MATLAB, besides letters and digits, the only character allowed in a variable name. :: Underscore (_)
+In MATLAB, the value of isreal(3 + 4i). :: 0 (false)
+In MATLAB, the class of true. :: logical
+In MATLAB, the class of 5. :: double
+In MATLAB, the value of xor(true, false). :: 1 (true)
+In MATLAB, the element-wise (not short-circuit) logical AND operator, one character. :: &
+In MATLAB, the element-wise (not short-circuit) logical OR operator, one character. :: |
+In MATLAB, the value of a after a = 5; a = a + 1; :: 6
+In MATLAB, the value of y after x = 3; y = x^2 + 1; :: 10
+In MATLAB, the value of 1e3. :: 1000
+In MATLAB, the value of 2.5e-2. :: 0.025
+In MATLAB, the value of 5 ~= 3. :: 1 (true)
+
+## 300
+In MATLAB, the value of 2 + 3^2. :: 11
+In MATLAB, the value of (2 + 3)^2. :: 25
+In MATLAB, the value of 10 - 4 / 2. :: 8
+In MATLAB, the value of abs(6 - 8i). :: 10
+In MATLAB, the value of abs(5 + 12i). :: 13
+In MATLAB, the value of (3 + 4i) * (3 - 4i). :: 25
+In MATLAB, the value of (1 + 2i) + (3 - 5i). :: 4 - 3i
+In MATLAB, the value of (1 + 1i)^2. :: 2i (0 + 2i)
+In MATLAB, the value of (2 + 3i) * (1 - 1i). :: 5 + 1i
+In MATLAB, the value of angle(1 + 1i), in terms of pi. :: pi/4 (about 0.7854)
+In MATLAB, the value of angle(-1i), in terms of pi. :: -pi/2
+In MATLAB, the value of angle(1i), in terms of pi. :: pi/2 (about 1.5708)
+In MATLAB, the value of ~(3 > 2). :: 0
+In MATLAB, the value of ~~7. :: 1
+In MATLAB, the value of (4 == 4) + (2 == 2). :: 2
+In MATLAB, the value of true + true. :: 2
+In MATLAB, the value of (x > 0) && (x < 10) when x = 15. :: 0 (false)
+In MATLAB, the value of (x < 0) || (x == 15) when x = 15. :: 1 (true)
+In MATLAB, the value of 2*pi as shown in format short. :: 6.2832
+In MATLAB, the value of pi/2 as shown in format short. :: 1.5708
+In MATLAB, how 1/3 is displayed in format short. :: 0.3333
+In MATLAB, how 2/3 is displayed in format short. :: 0.6667
+In MATLAB, the value of Inf + 1. :: Inf
+In MATLAB, the value of isnan(0/0). :: 1 (true)
+In MATLAB, the value of isinf(1/0). :: 1 (true)
+In MATLAB, the value of exp(1) as shown in format short. :: 2.7183
+In MATLAB, the value of sqrt(9) + 3^2. :: 12
+In MATLAB, the value of 3 * 4i. :: 12i (0 + 12i)
+In MATLAB, the value of real((2 + 3i) * (2 - 3i)). :: 13
+In MATLAB, the value of sqrt_a after a = 5; sqrt_a = sqrt(a); in format short. :: 2.2361
+In MATLAB, the value of logical(5). :: 1 (true)
+In MATLAB, the value of 7 / 2. :: 3.5
+In MATLAB, the value of 4 >= 4. :: 1 (true)
+In MATLAB, the value of (3 < 2) || (4 > 1). :: 1 (true)
+In MATLAB, the value of ~isEqual after isEqual = (10 == 5); :: 1 (true)
+In MATLAB, the value of mod(10, 3) + rem(10, 4). :: 3
+In MATLAB, the result shown after typing floor(-2.5) at the prompt. :: -3
+In MATLAB, the value of ceil(-2.5). :: -2
+In MATLAB, the value of fix(-2.5). :: -2
+In MATLAB, the value of nthroot(27, 3). :: 3
+In MATLAB, the value of hypot(3, 4). :: 5
+In MATLAB, the value of sign(-4). :: -1
+In MATLAB, the value of 3 + true. :: 4
+In MATLAB, the value of 3 + 4 > 6. :: 1 (the addition is done first)
+In MATLAB, the value of a^2 - a after a = 5; :: 20
+In MATLAB, the value of abs(1 + 1i), to 4 decimal places. :: 1.4142 (the square root of 2)
+In MATLAB, the value of 1/Inf. :: 0
+In MATLAB, the value of NaN > 1. :: 0 (any comparison with NaN except ~= is false)
+In MATLAB, the function that builds a complex number from a real part and an imaginary part, as in ___(3, 4). :: complex
+In MATLAB, the value of isreal(5). :: 1 (true)
+
+## 400
+In MATLAB, the value of 2^3^2 (MATLAB evaluates ^ from left to right). :: 64
+In MATLAB, the value of -2^2. :: -4 (^ is done before the unary minus)
+In MATLAB, the value of 2^-1. :: 0.5
+In MATLAB, the value of 1 < 2 < 3. :: 1 (true)
+In MATLAB, the value of 3 > 2 > 1. :: 0 (3 > 2 gives 1, and 1 > 1 is false)
+In MATLAB, the value of 5 > 3 > 1. :: 0 (false)
+In MATLAB, the value of 1i * 1j. :: -1
+In MATLAB, the value of 3 + 2i after the line i = 5; has redefined i. :: 3 + 2i (2i is always imaginary)
+In MATLAB, the value of 3 + 2*i after the line i = 5; has redefined i. :: 13
+In MATLAB, the value of z' when z = 3 + 4i (the apostrophe on a scalar). :: 3 - 4i (complex conjugate)
+In MATLAB, the value of 2 \ 8 (backslash, left division). :: 4
+In MATLAB, the class of 3 + 4i. :: double (a complex double)
+In MATLAB, the value of (1 + 1i) / (1 - 1i). :: 1i (0 + 1i)
+In MATLAB, the value of 1 / 1i. :: -1i (0 - 1i)
+In MATLAB, the value of abs((3 + 4i) / 5). :: 1
+In MATLAB, the value of real(exp(1i*pi/3)), rounded. :: 0.5
+In MATLAB, the value of imag(exp(1i*pi/2)), rounded. :: 1
+In MATLAB, the value of angle(3 + 4i) in radians, to 4 decimal places. :: 0.9273
+In MATLAB, the value of angle(-1 - 1i), in terms of pi. :: -3*pi/4 (about -2.3562)
+In MATLAB, the value of log(-1). :: pi*i (0 + 3.1416i)
+In MATLAB, the value of sqrt(-9) + 3. :: 3 + 3i
+In MATLAB, the result shown after typing round(-2.5) at the prompt. :: -3 (halves round away from zero)
+In MATLAB, the result shown after typing mod(-7, 3) at the prompt. :: 2
+In MATLAB, the result shown after typing rem(-7, 3) at the prompt. :: -1
+In MATLAB, the value of Inf - Inf. :: NaN
+In MATLAB, the value of 0 * Inf. :: NaN
+In MATLAB, the value of 10/0 - 10/0. :: NaN
+In MATLAB, the value of 1e308 * 10. :: Inf (overflow)
+In MATLAB, the value of class(true + true). :: double
+In MATLAB, the value of int8(200). :: 127 (integer types saturate)
+In MATLAB, the value of uint8(-5). :: 0 (saturates at the lowest value)
+In MATLAB, the value of int8(100) + int8(100). :: 127 (saturates)
+In MATLAB, the value of uint8(3) - uint8(5). :: 0
+In MATLAB, the value of int32(7) / int32(2). :: 4 (3.5 is rounded)
+In MATLAB, the value of int8(2.5). :: 3
+In MATLAB, the class of int8(1) + 1. :: int8
+In MATLAB, the value of intmax('int8'). :: 127
+In MATLAB, the value of intmin('int8'). :: -128
+In MATLAB, how pi is displayed after the command format rat. :: 355/113
+In MATLAB, how 0.75 is displayed after the command format rat. :: 3/4
+In MATLAB, what the command format compact changes in the output. :: It removes the blank lines
+In MATLAB, the order of precedence of +, ^ and *, from first done to last done. :: ^ then * then +
+In MATLAB, the value of ~1 == 0. :: 1 (true)
+In MATLAB, the value of x == 5 && x ~= 6 when x = 5. :: 1 (true)
+In MATLAB, the value of (x ~= 0) && (10/x > 1) when x = 0. :: 0 (the second part is never evaluated)
+In MATLAB, the maximum number of characters MATLAB uses in a variable name (the value of namelengthmax). :: 63
+In MATLAB, the function that checks whether a text such as 'my_var' is a valid variable name. :: isvarname
+In MATLAB, true or false: end can be used as a variable name. :: False (it is a keyword)
+In MATLAB, the function that lists all of MATLAB's reserved keywords. :: iskeyword
+In MATLAB, the value of -2^0.5, to 4 decimal places. :: -1.4142
+
+## 500
+In MATLAB, the value of 0.1 + 0.2 == 0.3. :: 0 (rounding error in binary)
+In MATLAB, the value of sqrt(2)^2 == 2. :: 0 (sqrt(2)^2 is not exactly 2)
+In MATLAB, the value of 0.1 * 3 == 0.3. :: 0 (false)
+In MATLAB, the value of abs((0.1 + 0.2) - 0.3) < eps. :: 1 (true)
+In MATLAB, the value of 1 + eps > 1. :: 1 (true)
+In MATLAB, the value of 1 + eps/2 > 1. :: 0 (1 + eps/2 rounds back to 1)
+In MATLAB, the value of NaN == NaN. :: 0 (NaN is not equal to anything, even itself)
+In MATLAB, the value of NaN ~= NaN. :: 1 (true)
+In MATLAB, the value of 1i^1i, to 4 decimal places. :: 0.2079 (a real number, e^(-pi/2))
+In MATLAB, the value of sqrt(1i), to 4 decimal places. :: 0.7071 + 0.7071i
+In MATLAB, the value of (-8)^(1/3). :: 1.0000 + 1.7321i (the principal complex root)
+In MATLAB, the function that returns the real cube root -2 for an input of -8. :: nthroot (nthroot(-8, 3))
+In MATLAB, the value of exp(1i*pi). :: -1 (plus a tiny imaginary part, about 1.2e-16i)
+In MATLAB, the value of mod(10, 0). :: 10 (mod(x, 0) returns x)
+In MATLAB, the value of rem(10, 0). :: NaN
+In MATLAB, the value of int16(5) / int16(2). :: 3 (2.5 rounds away from zero)
+In MATLAB, the value and class of int8(5) * 2.5. :: 13, int8 (12.5 is rounded)
+In MATLAB, the value of intmax (with no argument). :: 2147483647 (the largest int32)
+In MATLAB, the largest integer n such that every whole number up to n is exact in a double (flintmax). :: 2^53 (9007199254740992)
+In MATLAB, the value of realmax, roughly. :: 1.7977e+308
+In MATLAB, the value of eps, to 4 significant digits. :: 2.2204e-16
+In MATLAB, the value of eps(1) == eps. :: 1 (true)
+In MATLAB, a student types pi = 3; and then area = pi * 2^2. The value of area. :: 12 (pi now holds 3)
+In MATLAB, after pi = 3; has hidden the constant, the command that brings back the built-in pi. :: clear pi
+In MATLAB, the value of i after the loop for i = 1:3, end has run. :: 3 (i no longer means the imaginary unit)
+In MATLAB, the reason MathWorks recommends writing 1i instead of i for the imaginary unit. :: i may have been reused as a variable, such as a loop counter
+In MATLAB, the value of ans after typing 4 + 4 and then x = ans * 2; :: 8 (ans is not changed by an assignment)
+In MATLAB, the value of ans after typing 4 + 4 and then ans * 2 with no assignment. :: 16
+In MATLAB, the value of ~2 + 3, given that ~ binds tighter than +. :: 3
+In MATLAB, the value of -1 ^ 0.5 (precedence matters). :: -1 (it means -(1^0.5))
+In MATLAB, the value of (-1)^0.5. :: 0 + 1i (complex)
+In MATLAB, the value of 2^3^0. :: 1
+In MATLAB, the value of 10 - 2 - 3. :: 5 (left to right)
+In MATLAB, the value of 12 / 2 * 3. :: 18 (left to right)
+In MATLAB, the value of 2 * 3 > 5 && 4 < 2 + 1. :: 0 (6 > 5 is true, but 4 < 3 is false)
+In MATLAB, the value of 5 > 3 & 2 > 1 | 0. :: 1 (true)
+In MATLAB, the value of xor(3, 0) + xor(3, 4). :: 1
+In MATLAB, the value of real(z) + imag(z) + abs(z) when z = 3 + 4i. :: 12
+In MATLAB, the value of z * conj(z) - abs(z)^2 for z = 6 + 8i, in exact arithmetic. :: 0
+In MATLAB, the value of abs(1 + 1i)^2. :: 2 (up to rounding)
+In MATLAB, the value of (1 + 1i)^4. :: -4
+In MATLAB, the value of 1i^3. :: -1i (0 - 1i)
+In MATLAB, the value of 1i^4. :: 1
+In MATLAB, the value of angle(-3 + 0i) - angle(3), in terms of pi. :: pi
+In MATLAB, the value of abs(int8(-128)). :: 127 (128 does not fit in int8)
+In MATLAB, the value of uint8(250) + 10. :: 255 (saturates)
+In MATLAB, the value of int8(-7) / int8(2). :: -4 (-3.5 rounds away from zero)
+In MATLAB, the class of y after x = int8(5); y = x > 2; :: logical (comparisons give logical, whatever the inputs)
+In MATLAB, the value of 1/0 > realmax. :: 1 (true)
+In MATLAB, the value of isnan(Inf - Inf) + isinf(-1/0). :: 2
+In MATLAB, the value of 3 == 3.0000000000000001 (seventeen significant digits). :: 1 (the two literals are the same double)

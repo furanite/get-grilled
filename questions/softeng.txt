@@ -105,6 +105,8 @@ The principle "You Aren't Gonna Need It", shortened. :: YAGNI
 Old code that is hard to change but still in use. :: Legacy code
 Shortcuts in code that will cost extra work later. :: Technical debt
 The number of authors in the "Gang of Four". :: 4
+What does the middle compartment of this UML class box list? {img:softeng-class-box.svg} :: Attributes
+In this Waterfall model, which phase is at C, between design and testing? {img:softeng-waterfall.svg} :: Implementation (coding)
 
 ## 200
 The model that adds risk analysis to each loop of development, proposed by Barry Boehm. :: Spiral model
@@ -214,6 +216,10 @@ Knuth's saying that premature optimisation is the root of all this. :: Evil
 The 2024 outage that crashed about 8.5 million Windows machines came from an update by this company. :: CrowdStrike
 The Bell Labs engineer who created C++. :: Bjarne Stroustrup
 The debugging method of explaining code line by line to a toy. :: Rubber duck debugging
+Which UML relationship does the line ending marked A show? {img:softeng-uml-arrows.svg} :: Inheritance (generalisation)
+In this UML class box, what does the minus sign before balance mean? {img:softeng-class-box.svg} :: Private
+In this V-model, which testing phase is at A, paired with module design? {img:softeng-v-model.svg} :: Unit testing
+In this Waterfall model, what is the final phase E, after the software is released? {img:softeng-waterfall.svg} :: Maintenance
 
 ## 300
 The US engineer whose 1970 paper is often cited as the origin of the Waterfall model. :: Winston Royce
@@ -316,6 +322,11 @@ The software engineer who created Extreme Programming. :: Kent Beck
 A short, time-boxed piece of research to reduce uncertainty in Agile. :: Spike
 The Amazon rule says a team should be small enough to be fed by this many pizzas. :: 2
 The SOLID principle that a class should have only one reason to change. :: Single responsibility principle
+Which UML relationship does the line ending marked B, with a filled diamond, show? {img:softeng-uml-arrows.svg} :: Composition
+Which UML relationship does the line ending marked C, with a hollow diamond, show? {img:softeng-uml-arrows.svg} :: Aggregation
+In this UML class box, what does the # sign before owner mean? {img:softeng-class-box.svg} :: Protected
+In this V-model, which testing phase is at D, paired with requirements? {img:softeng-v-model.svg} :: Acceptance testing
+In this UML sequence diagram, what is the dashed vertical line marked A called? {img:softeng-sequence.svg} :: Lifeline
 
 ## 400
 The 1972 paper by David Parnas on decomposing systems into modules introduced this idea. :: Information hiding
@@ -418,6 +429,8 @@ UML's "Three Amigos" were Grady Booch, James Rumbaugh and this man. :: Ivar Jaco
 The US ski resort where the Agile Manifesto was written. :: Snowbird, Utah
 The 1968 NATO conference location where the term "software engineering" was popularised. :: Garmisch, Germany
 In SRE alerting, how fast a service is using up its error budget compared with the rate the SLO allows. :: Burn rate
+Which UML relationship does the dashed line with an open arrowhead, marked D, show? {img:softeng-uml-arrows.svg} :: Dependency
+In this UML sequence diagram, what is the thin rectangle marked B on the Server line called? {img:softeng-sequence.svg} :: Activation bar (execution occurrence)
 
 ## 500
 The 1987 Brooks essay distinguished essential complexity from this kind. :: Accidental complexity
@@ -520,3 +533,5 @@ The branching-time temporal logic introduced by Clarke and Emerson in 1981, shor
 Barbara Liskov's 1987 OOPSLA keynote that introduced her substitution idea: "Data Abstraction and ___". :: Hierarchy
 The tightest and worst kind of coupling, in which one module changes another's internal data. :: Content coupling
 The 1971 Gerald Weinberg book that introduced "egoless programming". :: The Psychology of Computer Programming
+Which UML relationship, used when a class implements an interface, does the dashed line marked E show? {img:softeng-uml-arrows.svg} :: Realisation (realization)
+What is the cyclomatic complexity of this control-flow graph? {img:softeng-cfg.svg} :: 3

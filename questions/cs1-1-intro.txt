@@ -1,0 +1,269 @@
+id: cs1-intro
+name: CS1: Computers & Java
+group: cces
+course: CS1
+courseName: Computer Science I, GEIT 1411
+
+## 100
+The part of a computer called its brain, which fetches instructions from memory and executes them. :: CPU (central processing unit)
+The part of a computer that stores data and program instructions for the CPU to execute. :: Memory
+A unit of storage that holds eight bits. :: Byte
+The smallest unit of data: a single zero or one. :: Bit
+The number of bits in one byte. :: 8
+Instructions to the computer, also known as software. :: Programs
+The program that manages and controls a computer's activities. :: Operating system (OS)
+The tiny dots, short for "picture elements", that form an image on a screen. :: Pixels
+The device that lets a computer connect to a local area network, abbreviated NIC. :: Network interface card
+The set of primitive binary instructions built into every computer. :: Machine language
+The low-level language that uses short words like ADDF3 instead of binary codes. :: Assembly language
+The program that converts assembly language into machine code. :: Assembler
+English-like languages such as Java, C++ and Python, which are easy to learn. :: High-level languages
+A program written in a high-level language. :: Source program (source code)
+A tool that translates the entire source code into a machine-code file before it runs. :: Compiler
+A tool that translates and executes source code one statement at a time. :: Interpreter
+The company where Java was developed. :: Sun Microsystems
+The original name of the Java language. :: Oak
+The year Java was announced at Sun World. :: 1995
+The first Java-enabled Web browser. :: HotJava
+The code that the Java compiler produces, which runs on the Java Virtual Machine. :: Bytecode
+The software that interprets Java bytecode, abbreviated JVM. :: Java Virtual Machine
+The Java slogan made possible by the JVM: "Write once, run ___". :: anywhere
+The kit of tools for developing Java programs, abbreviated JDK. :: Java Development Kit
+A set of ready-made classes and methods for Java programs, abbreviated API. :: Application Programming Interface
+A program like NetBeans or Eclipse that combines editing, compiling and running code, abbreviated IDE. :: Integrated Development Environment
+Two popular Java IDEs named in the CS1 slides. :: NetBeans and Eclipse
+The character that ends every statement in Java. :: Semicolon (;)
+The method every runnable Java class must contain, where execution starts. :: main
+In Java, the two characters that start a comment that runs to the end of the line. :: //
+In Java, the symbols that form a block grouping parts of a program. :: Braces { }
+In Java, words like class, public and static that have a specific meaning to the compiler. :: Reserved words (keywords)
+The kind of error the compiler detects, such as a missing semicolon. :: Syntax error
+The kind of error that causes a running program to abort, such as dividing by zero. :: Runtime error
+The kind of error where the program runs but produces an incorrect result. :: Logic error
+In Java, the statement that prints a line of text to the console. :: System.out.println
+The output of the Java program in Listing 1.1 of the CS1 slides. :: Welcome to Java!
+The class name of the first Java program in the CS1 slides. :: Welcome
+The three popular operating systems named in the CS1 slides. :: Windows, Mac OS and Linux
+The file extension of a Java source file. :: .java
+The file extension of a compiled Java bytecode file. :: .class
+The JDK command that compiles a Java source file. :: javac
+The JDK command that runs a compiled Java program. :: java
+The unit for CPU speed equal to one million pulses per second. :: Megahertz (MHz)
+The number of megahertz in one gigahertz. :: 1000
+Memory loses its data when the power is off, so it is described with this word. :: Volatile
+The output device that displays text and graphics. :: Monitor
+In Java, the symbols that enclose a string such as "Welcome to Java!". :: Double quotation marks
+Java is a general purpose language that the CS1 slides also call the ___ programming language. :: Internet
+The programming approach Java was designed for from the start, abbreviated OOP. :: Object-oriented programming
+Name the part marked B in this diagram of a computer. {img:computer-parts.svg} :: CPU (central processing unit)
+Name the part marked D in this diagram of a computer, where results go out. {img:computer-parts.svg} :: Output devices
+
+## 200
+In the CS1 slides, the inventor of Java at Sun Microsystems. :: James Gosling
+The exact date in 1995 when Java was announced at Sun World. :: May 20, 1995
+The language Java is partially modeled on, but simplified and improved. :: C++
+The joke name some people give Java because it is like C++ with fewer negative aspects. :: C++--
+The three main types of storage devices named in the CS1 slides. :: Disk drives, CD drives and tape drives
+The reason programs and data are kept on storage devices instead of only in memory. :: Memory is volatile; storage keeps data when power is off
+Where a program and its data must be before the CPU can execute them. :: In memory
+The reason computers use zeros and ones. :: Digital devices have two stable states
+The minimum unit of storage that no two data items can share or split. :: Byte
+What a computer does to store a number too large for one byte. :: Uses several adjacent bytes
+The bit pattern that represents the character 'J' in one byte, from the CS1 slides. :: 01001010
+What happens to the old content of a memory byte when new information is placed in it. :: It is lost (overwritten)
+The setting that specifies the number of pixels across and down a display. :: Screen resolution
+The amount of space between pixels, measured in millimetres. :: Dot pitch
+For a sharper display, the dot pitch should be this: larger or smaller. :: Smaller
+For a sharper display, the resolution should be this: higher or lower. :: Higher
+The common 17-inch screen resolution given in the CS1 slides. :: 1,024 by 768 pixels
+The top speed of a regular phone-line modem in the CS1 slides. :: 56,000 bps
+How many times faster a DSL line is than a regular modem, per the CS1 slides. :: 20 times
+The communication device that uses the TV cable line and is about as fast as DSL. :: Cable modem
+The network kind, abbreviated LAN, common in businesses and universities. :: Local area network
+The data rate of a 10BaseT network card. :: 10 Mbps (million bits per second)
+The Java edition, abbreviated J2SE, used for client-side standalone applications or applets. :: Java Standard Edition
+The Java edition, abbreviated J2EE, used for server-side applications such as servlets. :: Java Enterprise Edition
+The Java edition, abbreviated J2ME, used for mobile devices such as cell phones. :: Java Micro Edition
+The Java edition the CS1 textbook uses to introduce programming. :: J2SE (Standard Edition)
+JDK 1.5, released in 2004, is also known by this shorter name. :: Java 5 (JDK 5)
+The release year of JDK 1.8, also known as Java 8. :: 2014
+The release year of JDK 1.2. :: 1998
+In Java, the parameter written in the parentheses of public static void main(___). :: String[] args
+In Java, the full header of the main method. :: public static void main(String[] args)
+By convention, a Java class name starts with this kind of letter. :: An uppercase (capital) letter
+The Java class-naming style shown by ComputeExpression, capitalizing each word. :: Capitalize the first letter of each word (Pascal case)
+In Java, the comment style that can span several lines, opening with these two characters. :: /*
+In Java, the special comment that starts with /** and is used to make documentation. :: Javadoc comment
+The brace style recommended in the CS1 slides, with the opening brace at the end of the line. :: End-of-line style
+The number of spaces the CS1 slides recommend for each level of indentation. :: Two
+The CS1 slides recommend separating segments of code with this. :: A blank line
+In Java, the word after class in public class Welcome. :: The class name
+In Java, the name your source file must have if it contains public class Welcome. :: Welcome.java
+In Java, the file javac produces from Welcome.java. :: Welcome.class
+The command that runs the compiled Welcome program in a terminal. :: java Welcome
+The command that compiles Welcome.java in a terminal. :: javac Welcome.java
+The Java characteristic that lets the same bytecode run on any platform without recompiling. :: Portable (architecture-neutral)
+The Java characteristic meaning several computers work together on a network. :: Distributed
+The Java characteristic meaning several tasks can run at the same time in one program. :: Multithreaded
+The JVM includes this tool, which runs bytecode, according to the CS1 slides. :: An interpreter
+The CPU speed of the Intel Pentium 4 processor named in the CS1 slides. :: 3 gigahertz
+The category of device, such as a monitor or printer, that shows results from the computer. :: Output device
+Numbers, characters and strings are all encoded inside a computer as a series of these. :: Bits (zeros and ones)
+Name the part marked C in this computer diagram, which the CPU reads and writes while a program runs. {img:computer-parts.svg} :: Memory (RAM)
+Name the part marked E in this computer diagram, such as a disk drive. {img:computer-parts.svg} :: Storage devices
+
+## 300
+The type of error in the CS1 slides' program that has public static main(String[] args) with no return type. :: Syntax error
+The two syntax errors in the CS1 slides' ShowSyntaxErrors program. :: Missing void in main, and a missing closing quote in the string
+The type of error caused by System.out.println(1 / 0); in Java. :: Runtime error
+The exception Java throws for System.out.println(1 / 0);. :: ArithmeticException
+The output of System.out.println((9 / 5) * 35 + 32); in Java. :: 67
+The type of error in the CS1 slides' program that prints (9 / 5) * 35 + 32 for 35 Celsius. :: Logic error
+The reason (9 / 5) * 35 + 32 gives the wrong Fahrenheit value in Java. :: 9 / 5 is integer division and gives 1, not 1.8
+The correct Fahrenheit value of 35 degrees Celsius that the CS1 logic-error program should print. :: 95
+The output of System.out.println((9.0 / 5) * 35 + 32); in Java. :: 95.0
+The output of System.out.println(3 + 4); in Java. :: 7
+The output of System.out.println("3 + 4"); in Java. :: 3 + 4
+The output of System.out.print("A"); System.out.println("B"); System.out.print("C"); in Java. :: AB on one line, then C on the next
+The output of System.out.print("X"); System.out.print("Y"); System.out.println("Z"); in Java. :: XYZ
+The difference between System.out.print and System.out.println in Java. :: println moves to a new line after printing; print does not
+The output of System.out.println("Welcome" + " to " + "Java"); in Java. :: Welcome to Java
+The output of a Java program whose only print statement is commented out as /* System.out.println("hidden"); */. :: Nothing
+The javac error message when public class Welcome is saved in a file named W.java. :: class Welcome is public, should be declared in a file named Welcome.java
+The error you get when you write System.out.println("hi") with no semicolon. :: ';' expected (a syntax error)
+The error type when you write system.out.println with a lowercase s. :: Syntax (compile) error: Java is case-sensitive
+What happens when a class has public static void Main(String[] args) with a capital M and you run it. :: It compiles, but the JVM reports main method not found
+The error type of int class = 5; in Java. :: Syntax error: class is a reserved word
+The number of bytes in 1 kilobyte (KB), as used for memory sizes. :: 1,024
+The number of bits in 4 bytes. :: 32
+The number of different values one byte can hold. :: 256
+The largest unsigned whole number one byte can hold. :: 255
+The decimal value of the byte 01001010, the code for 'J'. :: 74
+The total number of pixels on a 1,024 by 768 screen. :: 786,432
+The speed of a DSL line in bits per second, using the CS1 slides' figures. :: 1,120,000 bps (20 x 56,000)
+The speed in megahertz of a 3-gigahertz processor. :: 3,000 MHz
+The number of pulses per second of a 3-gigahertz CPU. :: 3 billion
+In the CS1 slides, the sample high-level statement area = 5 * 5 * 3.1415; computes this. :: The area of a circle with radius 5
+The value computed by 5 * 5 * 3.1415. :: 78.5375
+The step between writing Java source code and running it on the JVM. :: Compiling it into bytecode with javac
+The full order of steps to create and run a Java program. :: Edit source (.java), compile (javac), run bytecode (java)
+The reason a C program compiled on Windows will not run on a Mac, but Java bytecode will. :: Object code is machine-specific; bytecode runs on any JVM
+The main difference between a compiler and an interpreter. :: Compiler: whole program first; interpreter: one statement at a time
+Java is described as both compiled and this, because the JVM runs the bytecode. :: Interpreted
+The OOP features that the CS1 slides say give flexibility and reusability: encapsulation, inheritance and this. :: Polymorphism
+The Java characteristic whose features include compile-time error checking and runtime exception handling. :: Robust
+The Java characteristic meaning it protects your system against harm from stray programs. :: Secure
+The Java characteristic meaning new code can be loaded on the fly without recompilation. :: Dynamic
+The type of program that application programs such as a Web browser cannot run without. :: An operating system
+The kind of language a programmer must use, since computers do not understand human languages. :: A computer (programming) language
+The difference between the JDK and the JRE. :: The JDK has tools to develop (javac); the JRE only runs programs
+The part of a program written for humans that the compiler ignores. :: Comments
+The category of words that cannot be used as names for classes or variables in Java. :: Reserved words (keywords)
+The number of top-level public classes a single Java source file may contain. :: At most one
+The output of System.out.println(""); in Java. :: An empty line
+The CS1 slides recommend that the opening comment of a program include a summary of what it does and these details about the author. :: Name, class section, instructor, date and a description
+The number of years between JDK 1.02 and JDK 1.8 in the CS1 slides. :: 19 (1995 to 2014)
+
+## 400
+The output of System.out.println("Line1\nLine2"); in Java. :: Line1 and Line2 on two lines
+The output of System.out.println("He said \"Hi\""); in Java. :: He said "Hi"
+The output of System.out.println("C:\\java"); in Java. :: C:\java
+The escape sequence that inserts a tab in a Java string. :: \t
+The escape sequence that prints one backslash in a Java string. :: \\
+The output of System.out.println(10 / 3); in Java. :: 3
+The output of System.out.println(10.0 / 4); in Java. :: 2.5
+The output of System.out.println(1.0 / 0); in Java, which does not crash. :: Infinity
+The output of a Java program that prints "before", then 1 / 0, then "after". :: before, then an ArithmeticException; after never prints
+The javac error for a string like "Welcome to Java with no closing quote. :: unclosed string literal
+The javac error for public static main(String[] args) with void left out. :: invalid method declaration; return type required
+The kind of Java error caused by reading index 2 of an array of length 2. :: Runtime error (ArrayIndexOutOfBoundsException)
+The kind of Java error caused by Integer.parseInt("abc") when the program runs. :: Runtime error (NumberFormatException)
+The kind of error a program has if it computes an average by dividing by 3 when there are 4 numbers. :: Logic error
+The kind of error that is usually hardest to find, because there is no error message. :: Logic error
+The error type that the Java compiler can never detect. :: Logic error
+The bit pattern of the character 'A', whose code is 65. :: 01000001
+The bit pattern of the number 3 stored in one byte. :: 00000011
+The number of bytes needed to store the text "Java" if each character takes one byte. :: 4
+The number of bits needed to store the text "Java" if each character takes one byte. :: 32
+The number of bytes in 1 megabyte, using powers of two. :: 1,048,576
+The time to send 112,000 bits through a 56,000 bps modem. :: 2 seconds
+The time to send 1,120,000 bits through a DSL line 20 times faster than a 56,000 bps modem. :: 1 second
+The number of bits a 10BaseT card can transfer in half a second. :: 5 million
+The resolution with more pixels: 1,024 by 768 or 1,280 by 1,024. :: 1,280 by 1,024
+The number of more pixels a 1,280 by 1,024 screen has than a 1,024 by 768 screen. :: 524,288
+The company that acquired Sun Microsystems and now owns Java. :: Oracle
+The year JDK 1.7 (Java 7) was released, per the CS1 slides. :: 2011
+The JDK version released in 2006 and also known as Java 6. :: JDK 1.6
+The output of System.out.println("Sum: " + 3 + 4); in Java. :: Sum: 34
+The output of System.out.println("Sum: " + (3 + 4)); in Java. :: Sum: 7
+The output of System.out.println(3 + 4 + " is sum"); in Java. :: 7 is sum
+The output of System.out.println(9 / 5); in Java. :: 1
+The output of System.out.println(2 + 3 * 4); in Java. :: 14
+The Java statement that would correctly print 95.0 for 35 degrees Celsius using 9 and 5 as in the slides. :: System.out.println((9.0 / 5) * 35 + 32);
+The name of the special symbol ( ) used in Java for method parameters, as listed in the slides' special symbols. :: Parentheses
+The name of the special symbol " " in Java's special symbols list. :: Quotation marks (enclose a string)
+The reason the CS1 slides say a source program must be recompiled to port it to another machine. :: The object program can only run on a specific machine
+Bytecode is described as this, meaning it does not depend on any particular machine. :: Machine-independent
+In the Welcome program, the method called on System.out to print the greeting. :: println
+In the Welcome program, the keyword that says main can be called without creating an object. :: static
+In the Welcome program, the keyword that says main returns no value. :: void
+In the Welcome program, the keyword that says main is visible to everything, including the JVM. :: public
+The type of the args parameter of Java's main method. :: String[] (an array of strings)
+What javac does when it finds a syntax error. :: Reports the error and produces no .class file
+In Java, the number of times main runs automatically when you start a program. :: Once
+The kind of translator that an assembler is, from assembly to this. :: Machine code
+The reason machine-language programs are hard to work with, per the CS1 slides. :: They are tedious to write and hard to read and modify
+A single high-level statement may be translated into how many machine instructions. :: Several (one or more)
+In the CS1 slides, the binary code 1101101010011010 is an example instruction in this language. :: Machine language
+
+## 500
+The output of System.out.println(1 + 2 + "3" + 4 + 5); in Java. :: 3345
+The output of System.out.println('a' + 'b'); in Java. :: 195
+The output of System.out.println("" + 'a' + 'b'); in Java. :: ab
+How many degrees below the correct 95 the CS1 slides' logic-error program prints for 35 Celsius. :: 28 (it prints 67)
+The output of System.out.println(9 / 5 * 35.0 + 32); in Java. :: 67.0
+The output of System.out.println(9 * 35 / 5 + 32); in Java. :: 95
+The output of System.out.println(5 * 5 * 3.1415); in Java, as printed by the JVM. :: 78.53750000000001
+The number of errors javac reports for the CS1 slides' ShowSyntaxErrors program. :: 2
+The line number of the first javac error in the slides' ShowSyntaxErrors program, counting public class as line 1. :: 2 (the main header with no void)
+Whether a Java program with a runtime error compiles successfully. :: Yes; the error only shows when it runs
+Whether javac compiles a class whose main is spelled Main. :: Yes; it fails only when you try to run it
+The output of a Java program whose main is public static void main(String[] args) { } with an empty body. :: Nothing; it runs and ends
+Whether public class Welcome { public static void main(String[] args) { System.out.println("Hi") } } compiles. :: No: a semicolon is missing after the println call
+Whether the Java statement System.out.println("Hi"); ; with two semicolons compiles. :: Yes (the extra ; is an empty statement)
+Whether int Class = 5; compiles in Java, with a capital C. :: Yes: Class is not a reserved word (Java is case-sensitive)
+Whether // System.out.println("A"); System.out.println("B"); on one Java line prints anything. :: No: the whole line is a comment
+The output of System.out.println(/* hidden */ "shown"); in Java. :: shown
+The number of bytes needed to store a number that needs 20 bits. :: 3
+The number of bits in 1 kilobyte (1,024 bytes). :: 8,192
+The binary pattern of 'J' plus one, the character 'K'. :: 01001011
+The decimal value of the byte 11111111. :: 255
+The number of different characters that a 7-bit code like ASCII can represent. :: 128
+The amount of memory needed for one screen image of 1,024 by 768 pixels at one byte per pixel, in bytes. :: 786,432 bytes (768 KB)
+The amount of memory needed for one 1,024 by 768 screen image at 3 bytes per pixel, in KB. :: 2,304 KB
+The number of seconds a 56,000 bps modem needs to send a 7,000-byte file. :: 1 second
+The number of seconds a 10 Mbps network card needs to send a 5 MB file, taking 1 MB as one million bytes. :: 4 seconds
+The number of clock pulses a 3 GHz CPU makes in one millisecond. :: 3 million
+The length of one clock pulse of a 2 GHz CPU. :: 0.5 nanoseconds
+The JVM tool, besides the interpreter, that speeds up Java by compiling hot bytecode to machine code at runtime. :: JIT (just-in-time) compiler
+The tool in the JDK that turns .class files back into readable bytecode instructions. :: javap
+The JDK tool that generates HTML documentation from /** */ comments. :: javadoc
+The name of the Java program that loads .class files into the JVM when a program runs. :: Class loader
+The part of the JVM that checks bytecode for safety before it runs, supporting Java's security. :: Bytecode verifier
+The Java characteristic described by "multithread programming is smoothly integrated, with no OS-specific procedures". :: Multithreaded
+The Java characteristic described by "networking is like sending and receiving data to and from a file". :: Distributed
+The Java characteristic described by "programs can be run on any platform without being recompiled". :: Architecture-neutral (portable)
+The Java characteristic described by "Java has eliminated certain types of error-prone programming constructs". :: Robust
+The exact argument you give the java command to run the compiled file Welcome.class. :: Welcome (no .class extension)
+The error the java command gives for java Welcome.class. :: Could not find or load main class Welcome.class
+The minimum number of classes every Java program must have. :: One
+The kind of error in a program that prints the area of a circle as 2 * 3.14 * r. :: Logic error (that is the circumference)
+The kind of error in a program that has an unmatched closing brace. :: Syntax error
+The kind of error in a program that runs out of memory while running. :: Runtime error
+The output of System.out.print("A\n"); System.out.print("B"); System.out.println("C"); in Java. :: A on one line, then BC
+The output of System.out.println("Tab\tEnd".length()); in Java. :: 7
+The output of System.out.println("C:\\java".length()); in Java. :: 7
+The number of lines printed by System.out.println("a\nb\n"); in Java, counting blank lines. :: 3 (a, b and an empty line)
+The output of System.out.println("Java" + 1 + 1); compared with System.out.println(1 + 1 + "Java");. :: Java11 versus 2Java
+The reason the CS1 slides call Java "interpreted" even though javac compiles it. :: The bytecode is run by the JVM's interpreter, not directly by the CPU
+The fewest whole bytes needed to store the number 300. :: 2 (one byte holds at most 255)
