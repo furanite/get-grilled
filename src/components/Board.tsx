@@ -21,6 +21,7 @@ import { BuzzOrder, type BuzzView, useBuzzRound } from './Buzzers'
 import { BackupSheet, LogSheet, usePrintJob } from './Sheets'
 import { loadFlags, saveFlags } from '../lib/store'
 import { speakClue, stopSpeaking } from '../lib/voice'
+import { arDir } from '../lib/textdir'
 
 interface Props {
   t: Strings
@@ -540,14 +541,14 @@ function ClueCard({ t, lang, game, open, onJudge, onSteal, onClose, onState, tim
             <TileIntro t={t} clue={clue} />
           ) : (
             <>
-            <p className="q" data-testid="question" dir="auto">{q}</p>
+            <p className="q" data-testid="question" dir={arDir(lang === 'ar' && clue.qAr)}>{q}</p>
             {clue.img && (
               <div className="q-fig">
                 <img className={`q-img${photoCredit(clue.img) ? ' photo' : ''}`} src={diagramSrc(clue.img)} alt={t.diagramAlt} data-testid="question-img" />
                 {photoCredit(clue.img) && <p className="q-credit" data-testid="photo-credit">{photoCredit(clue.img)}</p>}
               </div>
             )}
-            <div className={`answer${revealed ? ' show' : HOST_EDITION ? ' peek' : ''}`} dir="auto" id="answer" aria-hidden={!revealed && !HOST_EDITION} data-peek={t.hostOnly} data-testid="answer">
+            <div className={`answer${revealed ? ' show' : HOST_EDITION ? ' peek' : ''}`} dir={arDir(lang === 'ar' && clue.aAr)} id="answer" aria-hidden={!revealed && !HOST_EDITION} data-peek={t.hostOnly} data-testid="answer">
               {a}
             </div>
             {timerSecs > 0 && <TimerBar clock={clock} total={timerSecs} lang={lang} timeUpText={t.timeUp} onTick={(n) => (n === 0 ? (clockStop(), sfx.timeUp()) : sfx.tick(n === 1))} />}

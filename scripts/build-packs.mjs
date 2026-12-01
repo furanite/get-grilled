@@ -171,6 +171,37 @@ export function questionKey({ q, img }, code = false) {
 const digits = (s) => (s.replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x660)).match(/\d+/g) ?? []).sort().join(',')
 
 // Reads an Arabic file and pairs it with the parsed English levels.
+// Latin inside an Arabic line ("الوزن 100 N على", "الحرف A؟", "R = 10 kΩ وC = 100 µF") is wrapped in Unicode
+// isolates (LRI … PDI), so each run keeps its own left-to-right order and the Arabic punctuation around it
+// lands on the correct side. Runs of only digits ("عام 2016", "6 أيام") are left as they are.
+const LRI = '⁦', PDI = '⁩'
+const ARABIC_RUN_END = /[؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿]/
+const LATIN_LETTER = /[A-Za-zÀ-ɏͰ-Ͽₐ-ₜ]/
+export function isolateLatin(s) {
+  if (!ARABIC_RUN_END.test(s) || s.includes(LRI)) return s
+  let out = '', i = 0
+  while (i < s.length) {
+    const rest = s.slice(i)
+    const m = /^[−+-]?[A-Za-z0-9À-ɏͰ-Ͽ₀-ₜµ]/.exec(rest)
+    if (!m || (i > 0 && /[A-Za-z0-9]/.test(s[i - 1]))) { out += s[i++]; continue }
+    let j = i
+    while (j < s.length && !ARABIC_RUN_END.test(s[j])) j++
+    let run = s.slice(i, j)
+    // Trim spaces, sentence punctuation and unmatched brackets or quotes from the end of the run.
+    for (;;) {
+      const opens = (run.match(/\(/g) ?? []).length, closes = (run.match(/\)/g) ?? []).length
+      if (/[\s.,;:!?«»"'“”(\[-]$/.test(run) || (run.endsWith(')') && closes > opens)) run = run.slice(0, -1)
+      else if (opens > closes) run = run.slice(0, run.lastIndexOf('('))
+      else break
+    }
+    if (LATIN_LETTER.test(run)) out += LRI + run + PDI
+    else out += run
+    i += run.length || 1
+    if (!run.length) out += s[i - 1]
+  }
+  return out
+}
+
 export function mergeArabic(levels, text, file = 'ar') {
   const errors = []
   const ar = LEVELS.map(() => [])
@@ -201,7 +232,7 @@ export function mergeArabic(levels, text, file = 'ar') {
       const t = ar[li][qi]
       if (t.same) return qa
       if (digits(qa.a) !== digits(t.aAr)) errors.push(`${t.at} numbers in the answer differ from the English (${qa.a}), lines may be out of step`)
-      return { ...qa, qAr: t.qAr, aAr: t.aAr }
+      return { ...qa, qAr: isolateLatin(t.qAr), aAr: isolateLatin(t.aAr) }
     })
   })
   return { levels: out, errors }

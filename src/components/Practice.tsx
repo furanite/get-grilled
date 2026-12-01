@@ -8,6 +8,7 @@ import { loadPack } from '../lib/packs'
 import { diagramSrc } from '../lib/diagram'
 import { photoCredit } from '../lib/photos'
 import { speakClue, stopSpeaking } from '../lib/voice'
+import { arDir } from '../lib/textdir'
 
 interface Props {
   t: Strings
@@ -139,9 +140,9 @@ export default function Practice({ t, lang, index, custom, pools, onBack }: Prop
               <ol className="practice-review">
                 {missed.map((c, k) => (
                   <li key={k}>
-                    <span dir="auto">{lang === 'ar' && c.q.qAr ? c.q.qAr : c.q.q}</span>
+                    <span dir={arDir(lang === 'ar' && c.q.qAr)}>{lang === 'ar' && c.q.qAr ? c.q.qAr : c.q.q}</span>
                     <br />
-                    <i dir="auto">→ {lang === 'ar' && c.q.aAr ? c.q.aAr : c.q.a}</i>
+                    <i dir={arDir(lang === 'ar' && c.q.aAr)}>→ {lang === 'ar' && c.q.aAr ? c.q.aAr : c.q.a}</i>
                   </li>
                 ))}
               </ol>
@@ -171,7 +172,7 @@ export default function Practice({ t, lang, index, custom, pools, onBack }: Prop
           <span className="label">
             {num(i + 1, lang)} {t.ofTotal} {num(deck.length, lang)} · {card.cat} · {num(VALUES[card.level], lang)}
           </span>
-          <p className="q" dir="auto" data-testid="practice-q">
+          <p className="q" dir={arDir(lang === 'ar' && card.q.qAr)} data-testid="practice-q">
             {qText}
           </p>
           {card.q.img && (
@@ -182,7 +183,7 @@ export default function Practice({ t, lang, index, custom, pools, onBack }: Prop
           )}
           {shown ? (
             <>
-              <div className="answer show" dir="auto" data-testid="practice-a">
+              <div className="answer show" dir={arDir(lang === 'ar' && card.q.aAr)} data-testid="practice-a">
                 {a}
               </div>
               <div className="row">
