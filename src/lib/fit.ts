@@ -86,17 +86,36 @@ export function useFitText(box: RefObject<HTMLElement | null>, deps: DependencyL
       let cur = 1
       let n = 0
       let calm = 0
+      let first = true
+      let rounds = 0
+      // A step can also be read off a layout that had not caught up, and end on a size that is still too
+      // big: look once more after the last step, and go on down from there if so.
+      const verify = () => {
+        note('verify')
+        if (!over() || lo <= min + 0.01) return
+        hi = lo
+        lo = min
+        n = 0
+        cur = (lo + hi) / 2
+        set(cur)
+        timer = win.setTimeout(step, 120)
+      }
       const step = () => {
         const o = over()
         note('step' + n)
-        if (n === 0 && !o) {
+        if (first && !o) {
           // Such a window can still be showing its old layout here (a big picture not yet sized): look twice more.
           if (calm++ < 2) timer = win.setTimeout(step, 250)
           return
         }
+        first = false
         if (o) hi = cur
         else lo = cur
-        if (++n > 7) return set(lo)
+        if (++n > 7) {
+          set(lo)
+          if (rounds++ < 3) timer = win.setTimeout(verify, 250)
+          return
+        }
         cur = (lo + hi) / 2
         set(cur)
         timer = win.setTimeout(step, 120)
