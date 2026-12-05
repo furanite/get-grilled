@@ -71,7 +71,7 @@ const termsEn: LegalDoc = {
     { title: '19. Sound credits.', body: ['The recorded instrument notes in the title tunes and in some game sounds (such as the wrong-answer sound) come from three sources. Horn, trombone, tuba, violin, cello, timpani, and bass drum notes come from the Versilian Studios VSCO 2 Community Edition library, and woodblock and claves from the Versilian Community Sample Library (VCSL); both are public domain (CC0). Trumpet, harp, xylophone, and piano notes come from the tonejs-instruments collection by Nicholaus Brosowsky (nbrosowsky, github.com/nbrosowsky/tonejs-instruments), licensed under Creative Commons Attribution 3.0 (CC BY 3.0, creativecommons.org/licenses/by/3.0). We trimmed, faded, and converted these notes to MP3 and arranged them into new pieces. All other sounds are made by the Game itself.'] },
     {
       title: '20. Photo credits.',
-      body: ['The landmark photos come from Wikimedia Commons. Each is used under the licence shown, and was resized. Photos under a CC BY-SA licence stay under that licence. They are not owned by us and clause 12 does not apply to them.'],
+      body: ['The landmark photos and the portraits of famous people come from Wikimedia Commons. Each is used under the licence shown, and was resized or cropped. A portrait is shown only so that players can name the person; it does not mean that the person supports, or has any link with, the Game. Photos under a CC BY-SA licence stay under that licence. They are not owned by us and clause 12 does not apply to them.'],
       list: photoLines,
     },
   ],
@@ -112,7 +112,7 @@ const termsAr: LegalDoc = {
     { title: '19. مصادر الأصوات.', body: ['النغمات المسجّلة للآلات في ألحان الافتتاح وفي بعض أصوات اللعبة (مثل صوت الإجابة الخاطئة) مأخوذة من ثلاثة مصادر. فنغمات البوق الفرنسي والترومبون والتوبا والكمان والتشيلو والطبول التيمباني والطبل الكبير من مكتبة VSCO 2 Community Edition من Versilian Studios، ونغمات الكتلة الخشبية والكلافيس من مكتبة Versilian Community Sample Library (VCSL)، وكلتاهما ملكية عامة (CC0). ونغمات الترومبيت والقيثارة والإكسيليفون والبيانو من مجموعة tonejs-instruments من إعداد Nicholaus Brosowsky (nbrosowsky، github.com/nbrosowsky/tonejs-instruments) بموجب رخصة المشاع الإبداعي – نسب المصنف 3.0 (CC BY 3.0، creativecommons.org/licenses/by/3.0). وقد قصصنا هذه النغمات وخففناها تدريجيًا وحوّلناها إلى MP3 ورتبناها في مقطوعات جديدة. أما بقية الأصوات فتصنعها اللعبة بنفسها.'] },
     {
       title: '20. مصادر الصور.',
-      body: ['صور المعالم مأخوذة من ويكيميديا كومنز، وكل صورة مستخدمة بالترخيص المذكور بجانبها بعد تصغير حجمها. الصور المرخّصة بترخيص CC BY-SA تبقى بذلك الترخيص. هذه الصور ليست ملكًا لنا ولا ينطبق عليها البند 12.'],
+      body: ['صور المعالم وصور المشاهير مأخوذة من ويكيميديا كومنز، وكل صورة مستخدمة بالترخيص المذكور بجانبها بعد تصغير حجمها أو قصّها. تُعرض صورة الشخص فقط ليتعرّف عليه اللاعبون، ولا تعني أنه يؤيد اللعبة أو أن له أي صلة بها. الصور المرخّصة بترخيص CC BY-SA تبقى بذلك الترخيص. هذه الصور ليست ملكًا لنا ولا ينطبق عليها البند 12.'],
       list: photoLines,
     },
   ],
