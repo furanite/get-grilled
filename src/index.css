@@ -453,7 +453,7 @@ textarea.input{resize:vertical;min-height:44px}
 .board .cat .sub{font-weight:500;text-shadow:none}
 .board .cat{container-type:inline-size;overflow-wrap:normal;word-break:normal}
 /* Shrinks a title whose longest word would not fit, instead of breaking the word in two */
-.board .cat .main{font-size:min(1em,calc((100cqw - 4px) / (var(--w,8) * var(--cw,.84))))}
+.board .cat .main{font-size:min(1em,calc((100cqw - 4px) / (var(--w,8) * var(--cw,.88))))}
 /* Wide capitals with wide spacing need more room for each letter. */
 :root[data-theme="onyx"]{--cw:1}
 .aud-stage .board .cat{font-size:clamp(16px,2vw,44px);min-height:9vh;border-radius:1vw}
@@ -625,7 +625,7 @@ textarea.input{resize:vertical;min-height:44px}
 .aud-main.round .round-card{flex:1;min-height:0;min-width:0;justify-content:flex-start;gap:calc(2vh * var(--fit,1));padding:3vh 3vw}
 .aud-main.round .round-card>.label,.aud-main.round .mode-cat{font-size:clamp(11px,min(1.2vw,2vh),30px);text-align:center;flex:none}
 .aud-main.round .q{font-size:calc(clamp(24px,min(4.4vw,7vh),150px) * var(--fit,1));flex:0 0 auto;min-height:0;margin-block:auto}
-.aud-main.round .answer{font-size:calc(clamp(18px,min(3vw,5vh),100px) * var(--fit,1));align-self:center;text-align:center;flex:none}
+.aud-main.round .answer{padding:.22em .5em;font-size:calc(clamp(18px,min(3vw,5vh),100px) * var(--fit,1));align-self:center;text-align:center;flex:none}
 .aud-main.round .round-msg,.aud-main.round .final-cat{font-size:calc(clamp(18px,min(3vw,5vh),100px) * var(--fit,1));margin-block:auto}
 .aud-main.round .round-card>.muted{margin:0;text-align:center;font-size:clamp(13px,min(1.6vw,2.6vh),40px);flex:none}
 .aud-main.round .mode-item{flex:1;min-height:0;align-self:stretch;gap:calc(2vh * var(--fit,1))}
@@ -733,7 +733,7 @@ body{overflow-wrap:break-word}
 .q,.answer,.final-cat,.cat-pick b,.cat-pick small,.qrow>div,.round-card p,.vote-voters li,.legal-doc,.toast,.comeback{overflow-wrap:anywhere}
 .final-cat{flex-wrap:wrap;min-width:0}
 /* The second name under a board category shrinks to fit its longest word, like the main name. */
-.board .cat .sub{max-width:100%;font-size:min(.9em,calc((100cqw - 4px) / (var(--sw,8) * .7)))}
+.board .cat .sub{max-width:100%;font-size:min(.9em,calc((100cqw - 4px) / (var(--sw,8) * .8)))}
 /* iPhone Safari zooms the whole page in when a box with text smaller than 16px is tapped, and stays zoomed. */
 @media (pointer:coarse){input,select,textarea,select.input,textarea.input{font-size:max(16px,1em)}}
 /* Shiny gradient titles: leave room so tall letters and Arabic marks are not cut off. */
