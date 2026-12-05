@@ -630,9 +630,14 @@ textarea.input{resize:vertical;min-height:44px}
 .aud-main.round .round-card>.muted{margin:0;text-align:center;font-size:clamp(13px,min(1.6vw,2.6vh),40px);flex:none}
 .aud-main.round .mode-item{flex:1;min-height:0;align-self:stretch;gap:calc(2vh * var(--fit,1))}
 .aud-main.round .mode-item[data-mode="picture"] .q{margin-block:0;font-size:calc(clamp(20px,min(3.2vw,5vh),110px) * var(--fit,1))}
-.aud-main.round .mode-pic{flex:1 1 0;height:auto;min-height:32vh;align-self:stretch;display:grid;grid-template-rows:minmax(0,1fr) auto;justify-items:center;align-items:center}
-/* In a grid row the picture's height is the row's in every browser (Safari gave it its full size in a flex box). */
-.aud-main.round .mode-pic .q-img{height:100%;width:auto;max-width:100%;min-height:0;object-fit:contain}
+/* Pictures on the big screen get a height in screen units, scaled with the text (--fit). A height in per cent
+   of a flexible box is worked out differently by Firefox and Safari, which let the picture push the words
+   and the clock out of the card. */
+.aud-main.round .mode-pic{flex:none;height:auto;min-height:0}
+.aud-main.round .mode-pic .q-img,.aud-main.round .mode-pic .q-img.photo{flex:none;height:auto;width:auto;max-width:100%;height:calc(36vh * var(--fit,1));object-fit:contain}
+.aud-card .q-fig{flex:0 1 auto;min-height:0}
+.aud-card .q-fig:has(.q-credit){min-height:0}
+.aud-card .q-fig .q-img,.aud-card .q-fig .q-img.photo{flex:none;height:auto;width:auto;max-width:100%;height:calc(38vh * var(--fit,1));object-fit:contain}
 .aud-main.round .mode-ask{font-size:calc(clamp(15px,min(2vw,3.4vh),60px) * var(--fit,1));flex:none}
 .aud-main.round .mode-clues{margin-block:auto;gap:calc(1.2vh * var(--fit,1))}
 .aud-main.round .mode-clues li,.aud-main.round .mode-odd .chip{font-size:calc(clamp(16px,min(2.6vw,4.2vh),90px) * var(--fit,1));padding:.35em .7em}
@@ -845,7 +850,7 @@ body{overflow-wrap:break-word}
 /* On a team's own device the closing rounds are as tall as they need to be (the page scrolls), not one screen. */
 .audience.remote.seat-team .aud-main.round{height:auto;min-height:0}
 .audience.remote.seat-team .aud-main.round .round-card{flex:1 0 auto}
-.audience.remote.seat-team .aud-main.round .mode-pic{flex:none;height:min(40vh,420px)}
+.audience.remote.seat-team .aud-main.round .mode-pic{flex:none}
 
 /* Audience phones (Pi) */
 .live-aud{border:1px solid color-mix(in oklab,var(--edge) 60%,transparent);border-radius:12px;padding:10px 14px;display:grid;gap:8px;margin:6px 0 0}
