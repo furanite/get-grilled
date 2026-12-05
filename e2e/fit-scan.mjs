@@ -92,7 +92,7 @@ export function scan() {
       // Enough detail to see the cause from the log alone, for browsers that only run on GitHub.
       const R = (x) => [x.left, x.top, x.width, x.height].map(Math.round).join(',')
       const fitEl = el.closest('[style*="--fit"]')
-      const text = `side ${['left', 'right', 'top', 'bottom'][[br.left - r.left, r.right - br.right, br.top - r.top, r.bottom - br.bottom].indexOf(by)]} box ${R(r)} card ${R(br)} fit ${fitEl ? fitEl.style.getPropertyValue('--fit') : '-'} kids ${[...b.e.children].map((k) => (k.className || k.tagName).toString().split(' ')[0] + ':' + R(k.getBoundingClientRect())).join(' ')}`
+      const text = `side ${['left', 'right', 'top', 'bottom'][[br.left - r.left, r.right - br.right, br.top - r.top, r.bottom - br.bottom].indexOf(by)]} box ${R(r)} card ${R(br)} fit ${fitEl ? fitEl.style.getPropertyValue('--fit') : '-'} log [${fitEl ? fitEl.dataset.fitLog : ''}] now ${Math.round(performance.now())} kids ${[...b.e.children].map((k) => (k.className || k.tagName).toString().split(' ')[0] + ':' + R(k.getBoundingClientRect())).join(' ')}`
       out.push({ kind: 'box pokes out of its card', by: Math.round(by), where: path(el), box: path(b.e), text, y: Math.round(r.top + scrollY) })
     }
   }
@@ -154,7 +154,8 @@ export function scan() {
     // so up and down it gets most of a letter's height before it counts.
     if (side > Math.max(3, fs * 0.15) || upDown > Math.max(3, fs * (tall ? 0.8 : 0.15))) {
       seen.add(el)
-      out.push({ kind: b.clips ? 'cut off' : 'spills out', by: Math.round(by), where: path(el), box: path(b.e), text })
+      const fe = el.closest('[style*="--fit"]')
+      out.push({ kind: b.clips ? 'cut off' : 'spills out', by: Math.round(by), where: path(el), box: path(b.e), text: fe ? `${text} [${fe.dataset.fitLog}] now ${Math.round(performance.now())}` : text })
     }
   }
   // Two pieces of text must never be drawn on top of each other.

@@ -50,16 +50,23 @@ export function useFitText(box: RefObject<HTMLElement | null>, deps: DependencyL
     const size = () => (probe ? parseFloat(win.getComputedStyle(probe).fontSize) : 0)
     let timer = 0
 
+    // TEMP (fit check): what the last run saw, for browsers that can only be tried on GitHub.
+    let runs = 0
+    const note = (how: string) => {
+      el.dataset.fitLog = `${how} run${runs} t${Math.round(win.performance.now())} hid${doc.hidden ? 1 : 0} sp${spills(el) ? 1 : 0} out${outside(el) ? 1 : 0} h${el.clientHeight}/${el.scrollHeight} fit${el.style.getPropertyValue('--fit')}`
+    }
     const fit = () => {
       win.clearTimeout(timer)
+      runs++
       // A window in the background may not lay itself out; fit once it is shown. One that does lay itself
       // out (a projector tab behind the host's) is fitted all the same, so it is right when it comes forward.
-      if (doc.hidden && !el.offsetHeight) return
+      if (doc.hidden && !el.offsetHeight) return note('hidden')
       set(min)
       const small = size()
       set(1)
       if (!probe || size() !== small) {
         // The browser lays out at once when asked: find the size in one go.
+        note('sync1')
         if (!over()) return
         let lo = min
         let hi = 1
@@ -70,6 +77,7 @@ export function useFitText(box: RefObject<HTMLElement | null>, deps: DependencyL
           else lo = mid
         }
         set(lo)
+        note('syncEnd')
         return
       }
       // Some browsers only lay a second window out on its next frame: take one step per frame.
@@ -79,6 +87,7 @@ export function useFitText(box: RefObject<HTMLElement | null>, deps: DependencyL
       let n = 0
       const step = () => {
         const o = over()
+        note('step' + n)
         if (n === 0 && !o) return
         if (o) hi = cur
         else lo = cur
