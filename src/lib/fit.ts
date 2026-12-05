@@ -76,10 +76,13 @@ export function useFitText(box: RefObject<HTMLElement | null>, deps: DependencyL
     win.addEventListener('resize', later)
     doc.addEventListener('visibilitychange', later)
     doc.fonts?.ready.then(later).catch(() => {})
+    // A font that arrives later (Arabic or the honorific signs, fetched when first needed) changes the line heights.
+    doc.fonts?.addEventListener?.('loadingdone', later)
     return () => {
       ro.disconnect()
       win.removeEventListener('resize', later)
       doc.removeEventListener('visibilitychange', later)
+      doc.fonts?.removeEventListener?.('loadingdone', later)
       win.clearTimeout(wait)
       win.clearTimeout(timer)
     }

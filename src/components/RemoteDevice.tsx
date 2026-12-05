@@ -78,7 +78,7 @@ export default function RemoteDevice({ fallbackLang }: { fallbackLang: Lang }) {
   const finalQ = team !== null && game?.final && view.screen === 'final' && game.finalState?.step === 'q'
 
   return (
-    <div className={`audience remote ${seat.kind}`} data-testid={`device-${seat.kind}`}>
+    <div className={`audience remote seat-${seat.kind}`} data-testid={`device-${seat.kind}`}>
       {team !== null && game && (
         <header className={`remote-bar${myTurn ? ' turn' : ''}`} data-testid="team-bar">
           <span className="label">{t.live.yourTeam}</span>

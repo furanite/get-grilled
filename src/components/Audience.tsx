@@ -261,7 +261,7 @@ export function AudienceView({ t, lang, theme, screen, game, live, vote, win, no
         <h1 className="round-title">{t.modeNames[mode]}</h1>
         <section className="stage round-stage">
           {item ? (
-            <div className="round-card" key={st!.i}>
+            <FitBox className="round-card" key={st!.i} deps={[st!.i, st!.revealed, shown, lang]}>
               <span className="label">
                 {num(st!.i + 1, lang)} {t.ofTotal} {num(items.length, lang)} · {t.worth} {num(worth, lang)}
               </span>
@@ -273,7 +273,7 @@ export function AudienceView({ t, lang, theme, screen, game, live, vote, win, no
               ) : (
                 <div className="answer aud-hidden" aria-hidden="true" />
               )}
-            </div>
+            </FitBox>
           ) : (
             <p className="round-msg">{st?.done ? t.modeOut : t.modeHelps[mode]}</p>
           )}
@@ -292,7 +292,7 @@ export function AudienceView({ t, lang, theme, screen, game, live, vote, win, no
         <h1 className="round-title">⚡ {t.lightningTitle}</h1>
         <section className="stage round-stage">
           {st?.startedAt && !st.done && q ? (
-            <div className="round-card" key={st.i}>
+            <FitBox className="round-card" key={st.i} deps={[st.i, st.revealed, lang]}>
               <TimerBar clock={{ start: st.startedAt, total: LIGHTNING_SECS }} total={LIGHTNING_SECS} lang={lang} timeUpText={t.timeUp} big />
               <p className="q" dir="auto" data-testid="audience-lightning-q">
                 {lang === 'ar' && q.qAr ? q.qAr : q.q}
@@ -304,7 +304,7 @@ export function AudienceView({ t, lang, theme, screen, game, live, vote, win, no
               ) : (
                 <div className="answer aud-hidden" aria-hidden="true" />
               )}
-            </div>
+            </FitBox>
           ) : (
             <p className="round-msg">{st?.done ? t.lightningOver : t.lightningHelp}</p>
           )}
@@ -326,7 +326,7 @@ export function AudienceView({ t, lang, theme, screen, game, live, vote, win, no
           {num(FINAL_VALUE, lang)} {t.finalWorth}
         </p>
         <section className="stage round-stage">
-          <div className="round-card">
+          <FitBox className="round-card" deps={[st.step, lang]}>
             {st.step === 'cat' ? (
               <>
                 <p className="round-msg">{t.finalIntro}</p>
@@ -355,7 +355,7 @@ export function AudienceView({ t, lang, theme, screen, game, live, vote, win, no
                 {lang === 'ar' && f.q.aAr ? f.q.aAr : f.q.a}
               </div>
             )}
-          </div>
+          </FitBox>
           {teamChips(game)}
         </section>
       </main>
@@ -432,7 +432,7 @@ export function AudienceView({ t, lang, theme, screen, game, live, vote, win, no
       </section>
       {clue && cat && (
         <div className="aud-clue" data-testid="audience-clue" key={tileKey(live!.c, live!.l)}>
-          <FitBox className={`aud-card${clue.golden ? ' golden' : ''}`} deps={[live!.c, live!.l, live!.revealed, live!.intro, lang]}>
+          <FitBox className={`aud-card${clue.golden ? ' golden' : ''}`} deps={[live!.c, live!.l, live!.revealed, live!.intro, lang, live!.aud ? (live!.aud.counts ? 2 : 1) : 0, !!live!.buzz]}>
             <div className="meta">
               <span className="meta-cat"><CatIcon id={cat.id} />{lang === 'ar' && cat.nameAr ? cat.nameAr : cat.name}</span>
               <span className="row">

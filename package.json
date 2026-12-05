@@ -14,6 +14,7 @@
     "e2e": "vite build && node e2e/run.mjs",
     "build:host": "tsc -b && vite build --mode host --outDir dist-host",
     "fit": "vite build && node e2e/fit.mjs",
+    "fit:pi": "npm run build:pi && node e2e/fit-pi.mjs",
     "fit:host": "vite build --mode host --outDir dist-host && node e2e/fit-host.mjs",
     "e2e:extras": "vite build && node e2e/extras.mjs",
     "e2e:host": "vite build --mode host --outDir dist-host && node e2e/host.mjs",

@@ -108,6 +108,58 @@ async function run(lang, theme) {
     await page.keyboard.press('Digit1'); await aud.waitForSelector('[data-testid="audience-clue"]', { state: 'detached' })
     await page.getByTestId('end').click(); await page.getByTestId('end-confirm').click()
     await page.waitForSelector('[data-testid="winner"]'); await aud.waitForTimeout(1500); await check('results')
+
+    // A second game with the closing rounds on: each of their states is checked on the big screen too.
+    const has = async (id) => (await page.getByTestId(id).count()) > 0
+    const pickCats = async () => { for (const id of ['c-long', 'c-word', ...builtins]) if ((await page.locator(`[data-cat="${id}"]`).getAttribute('aria-pressed')) !== 'true') await page.click(`[data-cat="${id}"]`) }
+    const newGame = async () => { await page.locator('.brand').first().click(); await page.getByRole('button', { name: /new game|لعبة جديدة/i }).first().click(); await page.waitForSelector('.cat-pick') }
+    await newGame(); await pickCats()
+    for (let i = 0; i < 3; i++) if (await page.locator(`#team-${i}`).count()) await page.fill(`#team-${i}`, TEAMS[i])
+    if (!(await extras.isChecked())) await extras.check()
+    await page.getByTestId('start').click(); await page.waitForSelector('.tile')
+    await page.getByTestId('end').click(); await page.getByTestId('end-confirm').click()
+    for (let i = 0; i < 8 && !(await has('winner')); i++) {
+      await page.waitForTimeout(600)
+      if (await has('mode-go')) {
+        await check('mode round')
+        await page.getByTestId('mode-go').click(); await page.waitForSelector('[data-testid="mode-a"]'); await check('mode round question')
+        await page.getByTestId('mode-reveal').click(); await check('mode round answer')
+        for (let k = 0; k < 80 && (await has('mode-next')); k++) await page.getByTestId('mode-next').click()
+        await page.waitForSelector('[data-testid="mode-done"]'); await check('mode round over'); await page.getByTestId('mode-done').click()
+      } else if (await has('lightning-go')) {
+        await check('lightning round')
+        await page.getByTestId('lightning-go').click(); await aud.waitForSelector('[data-testid="audience-lightning-q"]'); await check('lightning question')
+        // The lightning card must fill its panel, as wide as the row of scores under it.
+        const gap = await aud.evaluate(() => { const c = document.querySelector('.round-card').getBoundingClientRect(), s = document.querySelector('.round-stage .scores').getBoundingClientRect(); return Math.round(Math.abs(c.width - s.width)) })
+        if (gap > 2) report.push({ browser: BROWSER, size: 'all', lang, theme, screen: 'audience lightning question', kind: 'card and scores differ in width', by: gap, where: '.round-card' })
+        for (let k = 0; k < 80 && (await has('lightning-next')); k++) await page.getByTestId('lightning-next').click()
+        await page.waitForSelector('[data-testid="lightning-done"]'); await check('lightning over'); await page.getByTestId('lightning-done').click()
+      } else if (await has('final-show')) {
+        await check('final category')
+        await page.getByTestId('final-show').click(); await aud.waitForSelector('[data-testid="audience-final-q"]'); await check('final question')
+        await page.getByTestId('final-reveal').click(); await page.waitForSelector('[data-testid="final-done"]'); await check('final answer')
+        await page.getByTestId('final-done').click()
+      }
+    }
+    await page.waitForSelector('[data-testid="winner"]')
+    if (await has('tie-start')) {
+      await page.getByTestId('tie-start').click(); await aud.waitForSelector('[data-testid="audience-tiebreak"]'); await check('tie-break')
+      if (await has('tie-show')) { await page.getByTestId('tie-show').click(); await aud.waitForSelector('[data-testid="audience-tie-q"]'); await check('tie-break question') }
+    }
+    // Tournament: the round title card and a special round.
+    {
+      await newGame()
+      if (await has('type-tour')) {
+        await pickCats()
+        await page.getByTestId('type-tour').click()
+        await page.getByTestId('start').click(); await aud.waitForSelector('[data-testid="audience-round"]'); await check('tournament title card')
+        await page.getByTestId('round-start').click(); await page.waitForSelector('.tile')
+        await page.getByTestId('end').click(); await page.getByTestId('end-confirm').click()
+        await aud.waitForSelector('[data-testid="audience-round"]'); await check('tournament standings')
+        await page.getByTestId('round-start').click(); await page.waitForTimeout(900)
+        if (await has('mode-go')) { await page.getByTestId('mode-go').click(); await page.waitForSelector('[data-testid="mode-a"]'); await check('picture round question') }
+      }
+    }
   } catch (e) {
     await page.screenshot({ path: `${SHOTS}/${BROWSER}-host-error-${lang}-${theme}.png` }).catch(() => {})
     throw e

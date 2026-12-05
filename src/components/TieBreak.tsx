@@ -1,3 +1,4 @@
+import FitBox from './FitBox'
 import { useCallback, useEffect } from 'react'
 import type { Game, Lang } from '../lib/types'
 import type { Strings } from '../lib/i18n'
@@ -183,7 +184,7 @@ export function TieBreakView({ t, lang, game }: { t: Strings; lang: Lang; game: 
       <h1 className="round-title">{t.tb.title}</h1>
       <p className="muted">{names(game, st.teams)}</p>
       <section className="stage round-stage">
-        <div className="round-card" key={st.i}>
+        <FitBox className="round-card" key={st.i} deps={[st.i, st.shown, st.revealed, st.winner, lang]}>
           <span className="label">
             <CatIcon id={item.cat.id} /> {cat}
           </span>
@@ -206,7 +207,7 @@ export function TieBreakView({ t, lang, game }: { t: Strings; lang: Lang; game: 
               {game.teams[st.winner]?.name} {t.tb.won}
             </p>
           )}
-        </div>
+        </FitBox>
       </section>
     </main>
   )

@@ -19,6 +19,8 @@ export function scan() {
       if (cs.display === 'none' || cs.visibility === 'hidden' || +cs.opacity === 0) return false
       if (e.getAttribute('aria-hidden') === 'true') return false
     }
+    // The inside of a closed <details> keeps its place in the layout in some browsers; it is not showing.
+    if (el.checkVisibility && !el.checkVisibility()) return false
     return true
   }
   // The nearest ancestor that draws a box (background, border, or clipping) is what the text must stay inside.
@@ -45,6 +47,50 @@ export function scan() {
       if (ox > 4 && oy > 4) { out.push({ kind: 'boxes overlap', by: Math.round(Math.min(ox, oy)), where: path(kids[i][0]) + ' / ' + path(kids[j][0]).split(' > ').pop() }); i = kids.length; break }
     }
   }
+  // A drawn box that is narrower than the room it has must sit in the middle of it or run from the
+  // starting edge; one left with a lopsided gap (the lightning card once stopped short of its panel while
+  // the score boxes under it ran the full width) is a layout slip.
+  for (const el of document.body.querySelectorAll('*')) {
+    const par = el.parentElement
+    if (!par || par === document.body) continue
+    const cs = getComputedStyle(el)
+    if (!/^(block|flex|grid|list-item)$/.test(cs.display) || ['absolute', 'fixed', 'sticky'].includes(cs.position) || cs.float !== 'none') continue
+    if (!(parseFloat(cs.borderTopWidth) > 0 && parseFloat(cs.borderLeftWidth) > 0)) continue
+    // A control set at the starting edge on purpose (a switch, a fold-out's heading) is not a slip.
+    if (el.tagName === 'SUMMARY' || /start|end|center/.test(cs.alignSelf) || /^(BUTTON|INPUT|SELECT|TEXTAREA|LABEL|A)$/.test(el.tagName)) continue
+    const pcs = getComputedStyle(par)
+    const column = pcs.display === 'block' || (/flex/.test(pcs.display) && pcs.flexDirection.startsWith('column'))
+    if (!column || !visible(el)) continue
+    const sibs = [...par.children].filter((k) => k !== el && !['absolute', 'fixed'].includes(getComputedStyle(k).position) && k.getBoundingClientRect().width > 2)
+    if (!sibs.length) continue
+    const r = el.getBoundingClientRect(), pr = par.getBoundingClientRect()
+    const left = r.left - (pr.left + parseFloat(pcs.borderLeftWidth) + parseFloat(pcs.paddingLeft))
+    const right = pr.right - parseFloat(pcs.borderRightWidth) - parseFloat(pcs.paddingRight) - r.right
+    const room = r.width + left + right
+    // Only a box next to a wider box in the same column is judged: that is where the eye sees the step.
+    const wider = sibs.some((k) => k.getBoundingClientRect().width > r.width + 24)
+    if (room < 300 || r.width < room * 0.5 || !wider) continue
+    const rtl = pcs.direction === 'rtl'
+    const start = rtl ? right : left, end = rtl ? left : right
+    if (end - start > 24 && start < 4) out.push({ kind: 'box stops short of its panel', by: Math.round(end), where: path(el), y: Math.round(r.top + scrollY) })
+    else if (Math.abs(left - right) > 24 && start >= 4) out.push({ kind: 'box off centre', by: Math.round(Math.abs(left - right)), where: path(el), y: Math.round(r.top + scrollY) })
+  }
+  // A drawn box (a button, a clock, a bar) must stay inside the card or panel that holds it.
+  for (const el of document.body.querySelectorAll('*')) {
+    const cs = getComputedStyle(el)
+    if (!(parseFloat(cs.borderTopWidth) > 0 && parseFloat(cs.borderLeftWidth) > 0) || cs.position !== 'static' || !el.parentElement || !visible(el)) continue
+    const b = boxOf(el.parentElement)
+    if (!b || b.e === document.body) continue
+    // Inside something that scrolls, or under a moved or fixed layer, a box may sit outside on purpose.
+    let skip = false
+    for (let e = el.parentElement; e && e !== b.e.parentElement; e = e.parentElement) { const c = getComputedStyle(e); if (/auto|scroll/.test(c.overflowX + c.overflowY) || c.transform !== 'none' && e !== b.e) skip = true }
+    if (skip) continue
+    const r = el.getBoundingClientRect(), br = b.e.getBoundingClientRect()
+    if (r.width < 3 || r.height < 3) continue
+    const by = Math.max(br.left - r.left, r.right - br.right, br.top - r.top, r.bottom - br.bottom)
+    if (by > 4) out.push({ kind: 'box pokes out of its card', by: Math.round(by), where: path(el), box: path(b.e), y: Math.round(r.top + scrollY) })
+  }
+  const texts = []
   const seen = new Set()
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
   const range = document.createRange()
@@ -62,6 +108,16 @@ export function scan() {
       top: Math.min(...rects.map((r) => r.top)), bottom: Math.max(...rects.map((r) => r.bottom)),
     }
     const text = n.textContent.trim().slice(0, 50)
+    // Remembered for the overlap check below, when this text is what is really showing at its middle
+    // (not something covered by a pop-up or scrolled out of view).
+    {
+      const m = rects[Math.floor(rects.length / 2)]
+      const hit = document.elementFromPoint((m.left + m.right) / 2, (m.top + m.bottom) / 2)
+      // A name cut short with "…" still measures its full length: only the part inside its box is drawn.
+      const cut = getComputedStyle(el).overflowX !== 'visible' ? el.getBoundingClientRect() : null
+      const drawn = cut ? rects.map((r) => ({ left: Math.max(r.left, cut.left), right: Math.min(r.right, cut.right), top: r.top, bottom: r.bottom, height: r.height })).filter((r) => r.right > r.left) : rects
+      if (hit && (hit === el || el.contains(hit)) && drawn.length) texts.push({ el, rects: drawn, text })
+    }
     // Text cut short with "…" on purpose is fine.
     if (getComputedStyle(el).textOverflow === 'ellipsis') continue
     if (t.right > vw + 1 || t.left < -1) {
@@ -83,6 +139,19 @@ export function scan() {
       out.push({ kind: b.clips ? 'cut off' : 'spills out', by: Math.round(by), where: path(el), box: path(b.e), text })
     }
   }
+  // Two pieces of text must never be drawn on top of each other.
+  const hitBy = new Set()
+  for (let i = 0; i < texts.length; i++) for (let j = i + 1; j < texts.length; j++) {
+    const a = texts[i], b = texts[j]
+    if (a.el === b.el || a.el.contains(b.el) || b.el.contains(a.el) || hitBy.has(a.el) || hitBy.has(b.el)) continue
+    let worst = 0
+    for (const x of a.rects) for (const y of b.rects) {
+      const ox = Math.min(x.right, y.right) - Math.max(x.left, y.left)
+      // Line boxes are taller than the letters in them, so lines may touch; only a real overlap counts.
+      const oy = Math.min(x.bottom, y.bottom) - Math.max(x.top, y.top) - Math.min(x.height, y.height) * 0.35
+      if (ox > 3 && oy > 2) worst = Math.max(worst, Math.min(ox, oy))
+    }
+    if (worst) { hitBy.add(a.el); hitBy.add(b.el); out.push({ kind: 'text overlaps', by: Math.round(worst), where: path(a.el) + ' / ' + path(b.el).split(' > ').pop(), text: a.text + ' | ' + b.text, y: Math.round(a.rects[0].top + scrollY) }) }
+  }
   return out
 }
-
