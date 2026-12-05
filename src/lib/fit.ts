@@ -22,7 +22,7 @@ export function useFitText(box: RefObject<HTMLElement | null>, deps: DependencyL
     // What the box reports as scrolling starts only past its padding, and browsers differ on it (Firefox
     // counted a clock hanging out of the card as inside), so the box's own children are measured as well:
     // none may reach below or beside the space inside the box's padding.
-    const outside = () => {
+    const outside = (el: HTMLElement) => {
       const cs = win.getComputedStyle(el)
       const r = el.getBoundingClientRect()
       // While the card is still growing into place its padding is scaled like the rest of it.
@@ -38,7 +38,8 @@ export function useFitText(box: RefObject<HTMLElement | null>, deps: DependencyL
       }
       return false
     }
-    const over = () => spills(el) || outside() || [...el.querySelectorAll('.q, .answer')].some(spills)
+    // A round's item fills its card exactly, so whatever hangs out of the item is measured the same way.
+    const over = () => spills(el) || outside(el) || [...el.querySelectorAll<HTMLElement>('.mode-item')].some(outside) || [...el.querySelectorAll('.q, .answer')].some(spills)
     const set = (v: number) => el.style.setProperty('--fit', String(Math.round(v * 1000) / 1000))
     const probe = el.querySelector('.q, .answer')
     const size = () => (probe ? parseFloat(win.getComputedStyle(probe).fontSize) : 0)

@@ -88,7 +88,13 @@ export function scan() {
     const r = el.getBoundingClientRect(), br = b.e.getBoundingClientRect()
     if (r.width < 3 || r.height < 3) continue
     const by = Math.max(br.left - r.left, r.right - br.right, br.top - r.top, r.bottom - br.bottom)
-    if (by > 4) out.push({ kind: 'box pokes out of its card', by: Math.round(by), where: path(el), box: path(b.e), y: Math.round(r.top + scrollY) })
+    if (by > 4) {
+      // Enough detail to see the cause from the log alone, for browsers that only run on GitHub.
+      const R = (x) => [x.left, x.top, x.width, x.height].map(Math.round).join(',')
+      const fitEl = el.closest('[style*="--fit"]')
+      const text = `side ${['left', 'right', 'top', 'bottom'][[br.left - r.left, r.right - br.right, br.top - r.top, r.bottom - br.bottom].indexOf(by)]} box ${R(r)} card ${R(br)} fit ${fitEl ? fitEl.style.getPropertyValue('--fit') : '-'} kids ${[...b.e.children].map((k) => (k.className || k.tagName).toString().split(' ')[0] + ':' + R(k.getBoundingClientRect())).join(' ')}`
+      out.push({ kind: 'box pokes out of its card', by: Math.round(by), where: path(el), box: path(b.e), text, y: Math.round(r.top + scrollY) })
+    }
   }
   const texts = []
   const tall = /^ur/.test(document.documentElement.lang || '')
