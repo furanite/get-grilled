@@ -85,10 +85,15 @@ export function useFitText(box: RefObject<HTMLElement | null>, deps: DependencyL
       let hi = 1
       let cur = 1
       let n = 0
+      let calm = 0
       const step = () => {
         const o = over()
         note('step' + n)
-        if (n === 0 && !o) return
+        if (n === 0 && !o) {
+          // Such a window can still be showing its old layout here (a big picture not yet sized): look twice more.
+          if (calm++ < 2) timer = win.setTimeout(step, 250)
+          return
+        }
         if (o) hi = cur
         else lo = cur
         if (++n > 7) return set(lo)
