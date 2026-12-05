@@ -11,6 +11,7 @@ import { TimerBar } from './Timer'
 import { CatIcon } from './Brand'
 import { sfx } from '../lib/sound'
 import { burstAt } from '../lib/fx'
+import { arDir } from '../lib/textdir'
 
 interface Props {
   t: Strings
@@ -133,10 +134,10 @@ export function Lightning({ t, lang, game, setGame, onDone, hasFinal }: Props) {
             <span className="label">
               {num(st.i + 1, lang)} {t.ofTotal} {num(list.length, lang)}
             </span>
-            <p className="q" dir="auto" data-testid="lightning-q">
+            <p className="q" dir={arDir(lang === 'ar' && q?.qAr)} data-testid="lightning-q">
               {text}
             </p>
-            <div className={`answer${st.revealed ? ' show' : HOST_EDITION ? ' peek' : ''}`} dir="auto" data-peek={t.hostOnly} data-testid="lightning-a">
+            <div className={`answer${st.revealed ? ' show' : HOST_EDITION ? ' peek' : ''}`} dir={arDir(lang === 'ar' && q?.aAr)} data-peek={t.hostOnly} data-testid="lightning-a">
               {ans}
             </div>
             <div className="row round-actions">
@@ -229,7 +230,7 @@ export function Final({ t, lang, game, setGame, onDone }: Props) {
               <span className="label">
                 <CatIcon id={f.cat.id} /> {cat}
               </span>
-              <p className="q" dir="auto" data-testid="final-q">
+              <p className="q" dir={arDir(lang === 'ar' && f.q.qAr)} data-testid="final-q">
                 {lang === 'ar' && f.q.qAr ? f.q.qAr : f.q.q}
               </p>
             </>
@@ -240,7 +241,7 @@ export function Final({ t, lang, game, setGame, onDone }: Props) {
               <p className="muted">{t.finalWrite}</p>
               <TypedFinalAnswers t={t} game={game} showText={false} />
               {HOST_EDITION && (
-                <div className="answer peek" dir="auto" data-peek={t.hostOnly}>
+                <div className="answer peek" dir={arDir(lang === 'ar' && f.q.aAr)} data-peek={t.hostOnly}>
                   {lang === 'ar' && f.q.aAr ? f.q.aAr : f.q.a}
                 </div>
               )}
@@ -258,7 +259,7 @@ export function Final({ t, lang, game, setGame, onDone }: Props) {
           )}
           {st.step === 'answer' && (
             <>
-              <div className="answer show" dir="auto" data-testid="final-a">
+              <div className="answer show" dir={arDir(lang === 'ar' && f.q.aAr)} data-testid="final-a">
                 {lang === 'ar' && f.q.aAr ? f.q.aAr : f.q.a}
               </div>
               <p className="muted">{t.finalMark}</p>

@@ -109,6 +109,8 @@ The logic gate that outputs 1 when any input is 1. :: OR
 The logic gate that inverts its input. :: NOT (inverter)
 The instrument that shows a voltage changing over time on a screen. :: Oscilloscope
 The component that stores energy in an electric field and blocks DC. :: Capacitor
+Which component's symbol is marked A? {img:circuits-symbols.svg} :: Capacitor
+What is the total resistance of this series circuit? {img:circuits-series.svg} :: 12 Ω
 
 ## 200
 A capacitor that must be connected the right way round, marked with a stripe. :: Electrolytic capacitor
@@ -215,6 +217,10 @@ The logic gate that outputs 1 only when its two inputs differ. :: XOR
 The inventor whose AC induction motor patents George Westinghouse bought in 1888. :: Nikola Tesla
 The 1965 prediction about chip complexity was published by this person. :: Gordon Moore
 The Saudi standards body that sets technical rules for electrical products. :: SASO
+Which component's symbol is marked C, the one that lets current flow in only one direction? {img:circuits-symbols.svg} :: Diode
+What current flows from the 12 V battery in this series circuit? {img:circuits-series.svg} :: 1 A
+What is the equivalent resistance of the 6 Ω and 3 Ω resistors in parallel here? {img:circuits-parallel.svg} :: 2 Ω
+Currents meet at this node as drawn. What is the current I? {img:circuits-kcl.svg} :: 6 A
 
 ## 300
 The complex number method for analysing AC circuits in steady state. :: Phasors
@@ -325,6 +331,9 @@ The American scientist who discovered self-inductance and gave his name to its u
 The GCC Interconnection links the grids of six countries. Its back-to-back converter in Saudi Arabia connects 60 Hz to this frequency. :: 50 Hz
 The relaxation oscillator built from two cross-coupled transistors. :: Astable multivibrator
 The unit 'mho', ohm spelled backwards, is now called this. :: Siemens
+What voltage is across the 6 Ω resistor in this series circuit? {img:circuits-series.svg} :: 6 V
+What total current does the 12 V battery supply to these two parallel resistors? {img:circuits-parallel.svg} :: 6 A
+With R = 10 kΩ and C = 100 µF as shown, what is the time constant of this charging circuit? {img:circuits-rc-charge.svg} :: 1 s (τ = RC)
 
 ## 400
 The common-mode voltage range of an op-amp limits these. :: The input voltages it can handle
@@ -427,6 +436,9 @@ The bus in a load-flow study that balances losses. :: Slack (swing) bus
 The small-signal voltage gain of a common-emitter stage with collector resistor RC, ignoring ro. :: −gm·RC
 In the hybrid-π model, the base input resistance rπ equals β divided by this. :: gm (transconductance)
 The buck converter mode in which the inductor current just reaches zero at the end of each cycle. :: Boundary (critical) conduction mode
+What is the equivalent resistance seen by the 24 V battery in this circuit? {img:circuits-mixed.svg} :: 8 Ω
+The two cells oppose each other in this loop. What current flows around it? {img:circuits-kvl.svg} :: 2 A
+About what voltage has the capacitor reached after one time constant on this charging curve? {img:circuits-rc-charge.svg} :: About 6.3 V (63% of 10 V)
 
 ## 500
 The first commercial transistor radio, sold in 1954. :: Regency TR-1
@@ -529,3 +541,5 @@ The number of comparators in an n-bit flash ADC. :: 2ⁿ − 1
 The quantisation noise power of an ideal ADC with step size Δ. :: Δ²/12
 Each doubling of the oversampling ratio in a first-order sigma-delta modulator improves SNR by about this. :: 9 dB (1.5 bits)
 Rectifiers with smoothing capacitors have a poor power factor mainly because of this, not phase shift. :: Current distortion (harmonics)
+What current flows through the 12 Ω resistor in this circuit? {img:circuits-mixed.svg} :: 1 A
+This Wheatstone bridge is balanced, so G reads zero. What is the unknown resistance Rₓ? {img:circuits-wheatstone.svg} :: 300 Ω
