@@ -91,6 +91,7 @@ export function scan() {
     if (by > 4) out.push({ kind: 'box pokes out of its card', by: Math.round(by), where: path(el), box: path(b.e), y: Math.round(r.top + scrollY) })
   }
   const texts = []
+  const tall = /^ur/.test(document.documentElement.lang || '')
   const seen = new Set()
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
   const range = document.createRange()
@@ -114,8 +115,14 @@ export function scan() {
       const m = rects[Math.floor(rects.length / 2)]
       const hit = document.elementFromPoint((m.left + m.right) / 2, (m.top + m.bottom) / 2)
       // A name cut short with "…" still measures its full length: only the part inside its box is drawn.
-      const cut = getComputedStyle(el).overflowX !== 'visible' ? el.getBoundingClientRect() : null
-      const drawn = cut ? rects.map((r) => ({ left: Math.max(r.left, cut.left), right: Math.min(r.right, cut.right), top: r.top, bottom: r.bottom, height: r.height })).filter((r) => r.right > r.left) : rects
+      // The same goes for text scrolled partly out of a box that scrolls (the Terms, a long list).
+      let drawn = rects.map((r) => ({ left: r.left, right: r.right, top: r.top, bottom: r.bottom, height: r.height }))
+      for (let e = el; e && e !== document.body; e = e.parentElement) {
+        const c = getComputedStyle(e)
+        if (c.overflowX === 'visible' && c.overflowY === 'visible') continue
+        const cut = e.getBoundingClientRect()
+        drawn = drawn.map((r) => ({ left: Math.max(r.left, cut.left), right: Math.min(r.right, cut.right), top: Math.max(r.top, cut.top), bottom: Math.min(r.bottom, cut.bottom), height: r.height })).filter((r) => r.right > r.left && r.bottom > r.top)
+      }
       if (hit && (hit === el || el.contains(hit)) && drawn.length) texts.push({ el, rects: drawn, text })
     }
     // Text cut short with "…" on purpose is fine.
@@ -132,9 +139,14 @@ export function scan() {
     // A box that scrolls on purpose (lists, the legal text) may hold more than it shows.
     if (b.clips && (b.cs.overflowY === 'auto' || b.cs.overflowY === 'scroll') && t.left >= br.left - 2 && t.right <= br.right + 2) continue
     if (b.clips && (b.cs.overflowX === 'auto' || b.cs.overflowX === 'scroll')) continue
-    const by = Math.max(br.left - t.left, t.right - br.right, br.top - t.top, t.bottom - br.bottom)
+    const fs = parseFloat(getComputedStyle(el).fontSize)
+    const side = Math.max(br.left - t.left, t.right - br.right)
+    const upDown = Math.max(br.top - t.top, t.bottom - br.bottom)
+    const by = Math.max(side, upDown)
     // Tall display fonts poke a little past their line box (more so in big sizes); that is not a spill.
-    if (by > Math.max(3, parseFloat(getComputedStyle(el).fontSize) * 0.15)) {
+    // Urdu's Nastaliq script is measured by Firefox at the font's full height, far taller than its line,
+    // so up and down it gets most of a letter's height before it counts.
+    if (side > Math.max(3, fs * 0.15) || upDown > Math.max(3, fs * (tall ? 0.8 : 0.15))) {
       seen.add(el)
       out.push({ kind: b.clips ? 'cut off' : 'spills out', by: Math.round(by), where: path(el), box: path(b.e), text })
     }
@@ -151,7 +163,7 @@ export function scan() {
     for (const x of a.rects) for (const y of b.rects) {
       const ox = Math.min(x.right, y.right) - Math.max(x.left, y.left)
       // Line boxes are taller than the letters in them, so lines may touch; only a real overlap counts.
-      const oy = Math.min(x.bottom, y.bottom) - Math.max(x.top, y.top) - Math.min(x.height, y.height) * 0.35
+      const oy = Math.min(x.bottom, y.bottom) - Math.max(x.top, y.top) - Math.min(x.height, y.height) * (tall ? 0.6 : 0.35)
       if (ox > 3 && oy > 2) worst = Math.max(worst, Math.min(ox, oy))
     }
     if (worst) { hitBy.add(a.el); hitBy.add(b.el); out.push({ kind: 'text overlaps', by: Math.round(worst), where: path(a.el) + ' / ' + path(b.el).split(' > ').pop(), text: a.text + ' | ' + b.text, y: Math.round(a.rects[0].top + scrollY) }) }

@@ -60,6 +60,8 @@ async function run(lang, theme) {
   try {
     await page.goto(URL)
     // Accept the Terms pop-up if this edition's Terms version is newer than the one we saved.
+    // (It can take a moment to appear; pressing on before it does leaves it covering the buttons.)
+    await page.waitForSelector('.legal-panel', { timeout: 4000 }).catch(() => {})
     if (await page.getByTestId('consent-agree').count()) { await page.getByTestId('consent-agree').check(); await page.getByTestId('consent-accept').click() }
     // Safari's engine now and then never reports the new window on the first try (the job then timed out).
     // Wait a short while for it, and if it hasn't come, close whatever half-opened and ask again.
@@ -170,7 +172,7 @@ async function run(lang, theme) {
 
 try {
   for (const lang of langs) for (const theme of themes) {
-    try { await run(lang, theme) } catch (e) { errors.push(`${lang}/${theme}: ${String(e.message || e).split('\n')[0]}`); console.log('ERROR', lang, theme, String(e.message || e).split('\n')[0]) }
+    try { await run(lang, theme) } catch (e) { errors.push(`${lang}/${theme}: ${String(e.message || e).split('\n')[0]}`); console.log('ERROR', lang, theme, String(e.message || e).split('\n').slice(0, 4).join(' ')) }
   }
 } finally {
   await browser.close()

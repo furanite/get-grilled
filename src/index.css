@@ -630,7 +630,9 @@ textarea.input{resize:vertical;min-height:44px}
 .aud-main.round .round-card>.muted{margin:0;text-align:center;font-size:clamp(13px,min(1.6vw,2.6vh),40px);flex:none}
 .aud-main.round .mode-item{flex:1;min-height:0;align-self:stretch;gap:calc(2vh * var(--fit,1))}
 .aud-main.round .mode-item[data-mode="picture"] .q{margin-block:0;font-size:calc(clamp(20px,min(3.2vw,5vh),110px) * var(--fit,1))}
-.aud-main.round .mode-pic{flex:1 1 0;height:auto;min-height:32vh;align-self:stretch}
+.aud-main.round .mode-pic{flex:1 1 0;height:auto;min-height:32vh;align-self:stretch;display:grid;grid-template-rows:minmax(0,1fr) auto;justify-items:center;align-items:center}
+/* In a grid row the picture's height is the row's in every browser (Safari gave it its full size in a flex box). */
+.aud-main.round .mode-pic .q-img{height:100%;width:auto;max-width:100%;min-height:0;object-fit:contain}
 .aud-main.round .mode-ask{font-size:calc(clamp(15px,min(2vw,3.4vh),60px) * var(--fit,1));flex:none}
 .aud-main.round .mode-clues{margin-block:auto;gap:calc(1.2vh * var(--fit,1))}
 .aud-main.round .mode-clues li,.aud-main.round .mode-odd .chip{font-size:calc(clamp(16px,min(2.6vw,4.2vh),90px) * var(--fit,1));padding:.35em .7em}
