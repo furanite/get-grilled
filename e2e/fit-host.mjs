@@ -82,7 +82,7 @@ async function run(lang, theme) {
     const check = async (stage) => {
       for (const size of screens) {
         await aud.bringToFront(); await aud.setViewportSize(SCREENS[size])
-        await aud.waitForTimeout(2300)
+        await aud.waitForTimeout(2300); await aud.waitForFunction(() => !document.querySelector('[data-fitting]'), null, { timeout: 20000 }).catch(() => {})
         const found = await aud.evaluate(scan)
         // The audience screen must fit without scrolling at all.
         const tall = await aud.evaluate(() => document.documentElement.scrollHeight - innerHeight)

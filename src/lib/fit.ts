@@ -52,6 +52,7 @@ export function useFitText(box: RefObject<HTMLElement | null>, deps: DependencyL
 
     const fit = () => {
       win.clearTimeout(timer)
+      delete el.dataset.fitting
       // A window in the background may not lay itself out; fit once it is shown. One that does lay itself
       // out (a projector tab behind the host's) is fitted all the same, so it is right when it comes forward.
       if (doc.hidden && !el.offsetHeight) return
@@ -79,11 +80,16 @@ export function useFitText(box: RefObject<HTMLElement | null>, deps: DependencyL
       let n = 0
       let calm = 0
       let first = true
+      // Marks the box while this is still under way, so a check can wait for the final size.
+      el.dataset.fitting = '1'
+      const done = () => {
+        delete el.dataset.fitting
+      }
       let rounds = 0
       // A step can also be read off a layout that had not caught up, and end on a size that is still too
       // big: look once more after the last step, and go on down from there if so.
       const verify = () => {
-        if (!over() || lo <= min + 0.01) return
+        if (!over() || lo <= min + 0.01) return done()
         hi = lo
         lo = min
         n = 0
@@ -96,6 +102,7 @@ export function useFitText(box: RefObject<HTMLElement | null>, deps: DependencyL
         if (first && !o) {
           // Such a window can still be showing its old layout here (a big picture not yet sized): look twice more.
           if (calm++ < 2) timer = win.setTimeout(step, 250)
+          else done()
           return
         }
         first = false
@@ -104,6 +111,7 @@ export function useFitText(box: RefObject<HTMLElement | null>, deps: DependencyL
         if (++n > 7) {
           set(lo)
           if (rounds++ < 3) timer = win.setTimeout(verify, 250)
+          else done()
           return
         }
         cur = (lo + hi) / 2

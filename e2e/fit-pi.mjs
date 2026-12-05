@@ -58,6 +58,7 @@ async function run(lang, theme) {
       await page.bringToFront(); await page.setViewportSize({ width, height })
       // Cards that shrink their text to fit take a moment to settle after a resize.
       await page.waitForTimeout(noScroll || device === 'team' ? 2300 : 500)
+      await page.waitForFunction(() => !document.querySelector('[data-fitting]'), null, { timeout: 20000 }).catch(() => {})
       const found = await page.evaluate(scan)
       if (noScroll) { const tall = await page.evaluate(() => document.documentElement.scrollHeight - innerHeight); if (tall > 1) found.push({ kind: 'screen scrolls down', by: tall, where: 'html' }) }
       for (const f of found) report.push({ browser: BROWSER, size, lang, theme, screen: `${device} ${screen}`, ...f })
