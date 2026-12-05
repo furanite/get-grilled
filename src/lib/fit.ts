@@ -19,7 +19,26 @@ export function useFitText(box: RefObject<HTMLElement | null>, deps: DependencyL
       const slack = Math.max(2, parseFloat(win.getComputedStyle(e).fontSize) * 0.33)
       return e.scrollHeight > e.clientHeight + slack || e.scrollWidth > e.clientWidth + slack
     }
-    const over = () => spills(el) || [...el.querySelectorAll('.q, .answer')].some(spills)
+    // What the box reports as scrolling starts only past its padding, and browsers differ on it (Firefox
+    // counted a clock hanging out of the card as inside), so the box's own children are measured as well:
+    // none may reach below or beside the space inside the box's padding.
+    const outside = () => {
+      const cs = win.getComputedStyle(el)
+      const r = el.getBoundingClientRect()
+      // While the card is still growing into place its padding is scaled like the rest of it.
+      const k0 = el.offsetHeight ? r.height / el.offsetHeight : 1
+      const bottom = r.bottom - (parseFloat(cs.borderBottomWidth) + parseFloat(cs.paddingBottom)) * k0 + 2
+      const left = r.left + (parseFloat(cs.borderLeftWidth) + parseFloat(cs.paddingLeft)) * k0 - 2
+      const right = r.right - (parseFloat(cs.borderRightWidth) + parseFloat(cs.paddingRight)) * k0 + 2
+      for (const k of el.children) {
+        const kc = win.getComputedStyle(k)
+        if (kc.position === 'absolute' || kc.position === 'fixed' || kc.display === 'none') continue
+        const b = k.getBoundingClientRect()
+        if (b.height > 0 && (b.bottom > bottom || b.left < left || b.right > right)) return true
+      }
+      return false
+    }
+    const over = () => spills(el) || outside() || [...el.querySelectorAll('.q, .answer')].some(spills)
     const set = (v: number) => el.style.setProperty('--fit', String(Math.round(v * 1000) / 1000))
     const probe = el.querySelector('.q, .answer')
     const size = () => (probe ? parseFloat(win.getComputedStyle(probe).fontSize) : 0)
@@ -73,6 +92,14 @@ export function useFitText(box: RefObject<HTMLElement | null>, deps: DependencyL
     }
     const ro = new win.ResizeObserver(later)
     ro.observe(el)
+    // Something added to the box later (the audience's results, the buzz order, a picture) changes what
+    // has to fit. The clock's own ticking does not.
+    const mo = new win.MutationObserver((recs) => {
+      if (recs.some((m) => !(m.target instanceof win.Element ? m.target : m.target.parentElement)?.closest('.timer'))) later()
+    })
+    mo.observe(el, { childList: true, subtree: true, characterData: true })
+    // A picture that finishes loading takes its real size only then.
+    el.addEventListener('load', later, true)
     win.addEventListener('resize', later)
     doc.addEventListener('visibilitychange', later)
     doc.fonts?.ready.then(later).catch(() => {})
@@ -80,6 +107,8 @@ export function useFitText(box: RefObject<HTMLElement | null>, deps: DependencyL
     doc.fonts?.addEventListener?.('loadingdone', later)
     return () => {
       ro.disconnect()
+      mo.disconnect()
+      el.removeEventListener('load', later, true)
       win.removeEventListener('resize', later)
       doc.removeEventListener('visibilitychange', later)
       doc.fonts?.removeEventListener?.('loadingdone', later)

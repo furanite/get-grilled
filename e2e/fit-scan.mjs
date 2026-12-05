@@ -140,10 +140,13 @@ export function scan() {
     }
   }
   // Two pieces of text must never be drawn on top of each other.
+  const pinned = (el) => { for (let e = el; e && e !== document.body; e = e.parentElement) if (/sticky|fixed/.test(getComputedStyle(e).position)) return e; return null }
   const hitBy = new Set()
   for (let i = 0; i < texts.length; i++) for (let j = i + 1; j < texts.length; j++) {
     const a = texts[i], b = texts[j]
     if (a.el === b.el || a.el.contains(b.el) || b.el.contains(a.el) || hitBy.has(a.el) || hitBy.has(b.el)) continue
+    // A bar pinned to the edge of the screen (a team's answer box) has the page scroll under it on purpose.
+    if (pinned(a.el) !== pinned(b.el)) continue
     let worst = 0
     for (const x of a.rects) for (const y of b.rects) {
       const ox = Math.min(x.right, y.right) - Math.max(x.left, y.left)
