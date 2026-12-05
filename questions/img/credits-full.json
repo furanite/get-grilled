@@ -299,6 +299,12 @@
   "license": "CC BY 2.0",
   "source": "https://commons.wikimedia.org/wiki/File:Jeff_Bezos_at_Amazon_Spheres_Grand_Opening_in_Seattle_-_2018_%2839074799225%29_%28cropped%29.jpg"
  },
+ "pp-biruni.jpg": {
+  "what": "al-Biruni's map of land and sea (1029)",
+  "author": "al-Biruni",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Al-Biruni%27s_world_map_of_the_distribution_of_land_and_sea_%281029%29%3B_the_south_is_at_the_top.jpg"
+ },
  "pp-bohr.jpg": {
   "what": "Portrait of Niels Bohr",
   "author": "Unknown author",
@@ -665,11 +671,23 @@
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper%2C_USN_%28covered%29.jpg"
  },
+ "pp-idrisi.jpg": {
+  "what": "Tabula Rogeriana (1929 copy)",
+  "author": "Konrad Miller (copy and transliteration)",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:TabulaRogeriana.jpg"
+ },
  "pp-jackie-chan.jpg": {
   "what": "Portrait of Jackie Chan",
   "author": "Eva Rinaldi",
   "license": "CC BY-SA 2.0",
   "source": "https://commons.wikimedia.org/wiki/File:Jackie_Chan_July_2016.jpg"
+ },
+ "pp-jazari.jpg": {
+  "what": "Castle water clock from the Book of Knowledge of Ingenious Mechanical Devices",
+  "author": "Unknown copyist (Google Art Project)",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Al-Jazari%27s_%22Book_of_Knowledge_of_Ingenious_Mechanical_Devices%22-_The_Castle_Water_Clock_-_Google_Art_Project.jpg"
  },
  "pp-jenner.jpg": {
   "what": "Portrait of Edward Jenner",
@@ -730,6 +748,12 @@
   "author": "Messrs. Dickinson, London",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Lord_Kelvin_photograph.jpg"
+ },
+ "pp-khwarizmi.jpg": {
+  "what": "Diagram from al-Mukhtasar fi hisab al-jabr wal-muqabala (1937 edition)",
+  "author": "al-Khwarizmi (1937 printed edition)",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D8%B5%D8%B1_%D9%81%D9%8A_%D8%AD%D8%B3%D8%A7%D8%A8_%D8%A7%D9%84%D8%AC%D8%A8%D8%B1_%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%A8%D9%84%D8%A9._66.jpg"
  },
  "pp-knuth.jpg": {
   "what": "Portrait of Donald Knuth",
@@ -1013,6 +1037,12 @@
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Pablo_picasso_1.jpg"
  },
+ "pp-piri.jpg": {
+  "what": "Piri Reis world map (1513)",
+  "author": "Piri Reis",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Piri_reis_world_map_01.jpg"
+ },
  "pp-planck.jpg": {
   "what": "Portrait of Max Planck",
   "author": "Transocean Berlin",
@@ -1096,12 +1126,6 @@
   "author": "Nobel foundation",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Erwin_Schr%C3%B6dinger_%281933%29.jpg"
- },
- "pp-senna.jpg": {
-  "what": "Portrait of Ayrton Senna",
-  "author": "Instituo Ayrton Senna",
-  "license": "CC BY 2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Ayrton_Senna_8.jpg"
  },
  "pp-shackleton.jpg": {
   "what": "Portrait of Ernest Shackleton",

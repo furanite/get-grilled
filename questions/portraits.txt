@@ -1,7 +1,7 @@
 id: portraits
 name: Famous Faces
 group: general
-# Every question is a portrait (who is this?). Photos and paintings come from Wikimedia Commons under free licences, credited in questions/img/credits.json.
+# Every question is a portrait (who is this?), or for medieval scholars, a page from their own work (no real portraits of them exist). Photos and paintings come from Wikimedia Commons under free licences, credited in questions/img/credits.json.
 # English only. Public figures only. Owner's rule (2026-12-05): Muslims appear only if they are scientists, and only after the owner approves each name.
 # Muslims from the last 80 years get no honorifics unless known for their piety (owner, 2026-12-05).
 
@@ -99,7 +99,6 @@ Who is this famous footballer? {img:pp-cruyff.jpg} :: Johan Cruyff
 Who is this famous radio pioneer? {img:pp-marconi.jpg} :: Guglielmo Marconi
 Who is this famous writer? {img:pp-tolkien.jpg} :: J. R. R. Tolkien
 Who is this famous chef? {img:pp-gordon-ramsay.jpg} :: Gordon Ramsay
-Who is this famous racing driver? {img:pp-senna.jpg} :: Ayrton Senna
 Who is this famous racing driver? {img:pp-verstappen.jpg} :: Max Verstappen
 Who is this famous footballer? {img:pp-haaland.jpg} :: Erling Haaland
 Who is this famous footballer? {img:pp-modric.jpg} :: Luka Modrić
@@ -115,6 +114,8 @@ Who is this boss of Google? {img:pp-sundar.jpg} :: Sundar Pichai
 Who is this boss of OpenAI? {img:pp-altman.jpg} :: Sam Altman
 Who is this Egyptian chemist who won the 1999 Nobel Prize? {img:pp-zewail.jpg} :: Ahmed Zewail
 Who is this Indian aerospace scientist? {img:pp-kalam.jpg} :: A. P. J. Abdul Kalam
+Which engineer drew this castle water clock in his 1206 book of ingenious machines? {img:pp-jazari.jpg} :: al-Jazari ﵀
+This diagram comes from the algebra book of which 9th-century Baghdad scholar? {img:pp-khwarizmi.jpg} :: al-Khwarizmi ﵀
 
 ## 400
 Who is this famous engineer? {img:pp-watt.jpg} :: James Watt
@@ -153,6 +154,8 @@ Who is this famous runner? {img:pp-bannister.jpg} :: Roger Bannister
 Who is this Turkish chemist who won the 2015 Nobel Prize? {img:pp-sancar.jpg} :: Aziz Sancar
 Who is this chemist who won the 2025 Nobel Prize? {img:pp-yaghi.jpg} :: Omar Yaghi
 Who is this Saudi biotechnologist? {img:pp-sindi.jpg} :: Hayat Sindi
+Which geographer made this world map for King Roger II of Sicily in 1154? {img:pp-idrisi.jpg} :: al-Idrisi ﵀
+Which Ottoman admiral drew this world map in 1513? {img:pp-piri.jpg} :: Piri Reis ﵀
 
 ## 500
 Who is this famous doctor? {img:pp-jenner.jpg} :: Edward Jenner
@@ -190,3 +193,4 @@ Who is this famous aviation pioneer? {img:pp-lilienthal.jpg} :: Otto Lilienthal
 Who is this Egyptian NASA geologist who helped choose the Apollo landing sites? {img:pp-el-baz.jpg} :: Farouk El-Baz
 Who is this Turkish mathematician, shown on a banknote? {img:pp-arf.jpg} :: Cahit Arf
 Who is this Egyptian physicist? {img:pp-mosharafa.jpg} :: Ali Moustafa Mosharafa
+Which scholar drew this map of land and sea in 1029, with south at the top? {img:pp-biruni.jpg} :: al-Biruni ﵀
