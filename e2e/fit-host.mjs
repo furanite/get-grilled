@@ -81,7 +81,7 @@ async function run(lang, theme) {
     aud.on('pageerror', (e) => errors.push(`audience ${lang}/${theme}: ${e.message}`))
     const check = async (stage) => {
       for (const size of screens) {
-        await aud.setViewportSize(SCREENS[size])
+        await aud.bringToFront(); await aud.setViewportSize(SCREENS[size])
         await aud.waitForTimeout(1600)
         const found = await aud.evaluate(scan)
         // The audience screen must fit without scrolling at all.

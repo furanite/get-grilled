@@ -55,7 +55,7 @@ async function run(lang, theme) {
   }
   const check = async (page, device, sizes, screen, { noScroll = false } = {}) => {
     for (const [size, [width, height]] of Object.entries(sizes)) {
-      await page.setViewportSize({ width, height })
+      await page.bringToFront(); await page.setViewportSize({ width, height })
       // Cards that shrink their text to fit take a moment to settle after a resize.
       await page.waitForTimeout(noScroll || device === 'team' ? 1600 : 500)
       const found = await page.evaluate(scan)
@@ -117,7 +117,10 @@ async function run(lang, theme) {
     await phone.locator('.phone-choice').first().click(); await phone.waitForSelector('.phone-choice.mine')
     await host.getByTestId('reveal').click(); await big.waitForSelector('[data-testid="audience-answer"]')
     await check(host, 'host', DESK, 'answer'); await check(big, 'projector', BIG, 'answer', { noScroll: true }); await check(team, 'team', HAND, 'answer'); await check(phone, 'audience', HAND, 'result')
-    await host.click('[data-judge="0-ok"]'); await host.waitForTimeout(800)
+    await host.click('[data-judge="0-ok"]'); await host.waitForTimeout(1200)
+    // A Steal tile keeps the clue open until the host picks a team: close it and move on.
+    if (await host.locator('.card.open').count()) await host.keyboard.press('Escape')
+    await host.waitForSelector('.card.open', { state: 'detached' })
     await host.getByTestId('end').click(); await host.getByTestId('end-confirm').click()
     // The closing rounds.
     for (let i = 0; i < 8 && !(await has(host, 'winner')); i++) {

@@ -40,15 +40,21 @@ export function useFitText(box: RefObject<HTMLElement | null>, deps: DependencyL
     }
     // A round's item fills its card exactly, so whatever hangs out of the item is measured the same way.
     const over = () => spills(el) || outside(el) || [...el.querySelectorAll<HTMLElement>('.mode-item')].some(outside) || [...el.querySelectorAll('.q, .answer')].some(spills)
-    const set = (v: number) => el.style.setProperty('--fit', String(Math.round(v * 1000) / 1000))
+    // Changing the size moves the parts of the box; `quiet` tells those moves from ones that come from outside.
+    let quiet = 0
+    const set = (v: number) => {
+      quiet = Date.now() + 300
+      el.style.setProperty('--fit', String(Math.round(v * 1000) / 1000))
+    }
     const probe = el.querySelector('.q, .answer')
     const size = () => (probe ? parseFloat(win.getComputedStyle(probe).fontSize) : 0)
     let timer = 0
 
     const fit = () => {
       win.clearTimeout(timer)
-      // A window in the background may not lay itself out; fit once it is shown.
-      if (doc.hidden) return
+      // A window in the background may not lay itself out; fit once it is shown. One that does lay itself
+      // out (a projector tab behind the host's) is fitted all the same, so it is right when it comes forward.
+      if (doc.hidden && !el.offsetHeight) return
       set(min)
       const small = size()
       set(1)
@@ -93,9 +99,19 @@ export function useFitText(box: RefObject<HTMLElement | null>, deps: DependencyL
     }
     const ro = new win.ResizeObserver(later)
     ro.observe(el)
+    // A part that grows on its own after it was added (results that unfold, a picture that arrives) is seen
+    // here: the box keeps its size, and Firefox and Safari report no change in the box itself.
+    const kids = new win.ResizeObserver(() => {
+      if (Date.now() > quiet) later()
+    })
+    const watch = () => {
+      for (const k of el.children) kids.observe(k)
+    }
+    watch()
     // Something added to the box later (the audience's results, the buzz order, a picture) changes what
     // has to fit. The clock's own ticking does not.
     const mo = new win.MutationObserver((recs) => {
+      watch()
       if (recs.some((m) => !(m.target instanceof win.Element ? m.target : m.target.parentElement)?.closest('.timer'))) later()
     })
     mo.observe(el, { childList: true, subtree: true, characterData: true })
@@ -108,6 +124,7 @@ export function useFitText(box: RefObject<HTMLElement | null>, deps: DependencyL
     doc.fonts?.addEventListener?.('loadingdone', later)
     return () => {
       ro.disconnect()
+      kids.disconnect()
       mo.disconnect()
       el.removeEventListener('load', later, true)
       win.removeEventListener('resize', later)

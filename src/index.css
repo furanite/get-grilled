@@ -453,9 +453,9 @@ textarea.input{resize:vertical;min-height:44px}
 .board .cat .sub{font-weight:500;text-shadow:none}
 .board .cat{container-type:inline-size;overflow-wrap:normal;word-break:normal}
 /* Shrinks a title whose longest word would not fit, instead of breaking the word in two */
-.board .cat .main{font-size:min(1em,calc((100cqw - 4px) / (var(--w,8) * var(--cw,.78))))}
+.board .cat .main{font-size:min(1em,calc((100cqw - 4px) / (var(--w,8) * var(--cw,.84))))}
 /* Wide capitals with wide spacing need more room for each letter. */
-:root[data-theme="onyx"]{--cw:.95}
+:root[data-theme="onyx"]{--cw:1}
 .aud-stage .board .cat{font-size:clamp(16px,2vw,44px);min-height:9vh;border-radius:1vw}
 :root[data-theme="heritage"] .board .cat{border:1px solid color-mix(in oklab,var(--accent) 45%,transparent);border-bottom-width:3px}
 
