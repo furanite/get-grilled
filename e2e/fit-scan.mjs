@@ -163,7 +163,8 @@ export function scan() {
     for (const x of a.rects) for (const y of b.rects) {
       const ox = Math.min(x.right, y.right) - Math.max(x.left, y.left)
       // Line boxes are taller than the letters in them, so lines may touch; only a real overlap counts.
-      const oy = Math.min(x.bottom, y.bottom) - Math.max(x.top, y.top) - Math.min(x.height, y.height) * (tall ? 0.6 : 0.35)
+      // (In Urdu the taller of the two is the one Firefox measures at the font's full height, so it sets the allowance.)
+      const oy = Math.min(x.bottom, y.bottom) - Math.max(x.top, y.top) - (tall ? Math.max(x.height, y.height) * 0.6 : Math.min(x.height, y.height) * 0.35)
       if (ox > 3 && oy > 2) worst = Math.max(worst, Math.min(ox, oy))
     }
     if (worst) { hitBy.add(a.el); hitBy.add(b.el); out.push({ kind: 'text overlaps', by: Math.round(worst), where: path(a.el) + ' / ' + path(b.el).split(' > ').pop(), text: a.text + ' | ' + b.text, y: Math.round(a.rects[0].top + scrollY) }) }
