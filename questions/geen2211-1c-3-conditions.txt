@@ -21,7 +21,7 @@ The two equality operators in C. :: == and !=
 The two logical connectives in C. :: && and ||
 The unary negation operator in C. :: !
 The operator ?: in C is called this. :: Conditional operator (ternary operator)
-The number of operands the conditional operator ?: takes. :: 3
+In C, the slides' interest example marks the ?: part with a brace and this note about what it does. :: Returns a value
 The operator that compares for equality, which beginners often mix up with =. :: ==
 The single = in C does this, not compare. :: Assigns a value
 The part of an if statement that is tested. :: The condition
@@ -46,12 +46,12 @@ The grade for 40 marks in the slides' grading scheme. :: P
 The grade for 20 marks in the slides' grading scheme. :: F
 The test for an even number using the remainder operator. :: n % 2 == 0
 The test for an odd number using the remainder operator. :: n % 2 != 0 (or == 1)
-A number divisible by 7 gives this remainder when divided by 7. :: 0
+In C, the slides' calculator program stores the operation (+, -, * or /) in a variable of this type. :: char
 The program that tells whether a sale made money or lost money. :: Profit/loss program
 The program that finds the solutions of ax² + bx + c = 0. :: Quadratic roots program
 The value b² − 4ac in the quadratic formula is called this. :: Discriminant
 If the discriminant is negative, the roots are this kind. :: Imaginary (complex)
-If the discriminant is zero, the quadratic has this. :: Two equal (repeated) roots
+In the slides' profit/loss flowchart, the two values read in at the start. :: Income and cost
 The function that converts a lowercase letter to uppercase, used in the switch examples. :: toupper
 In the colour switch, the letter 'R' prints this colour. :: Red
 In the colour switch, any other letter prints this. :: Black (or "Invalid choice")
@@ -102,14 +102,14 @@ In Method 1 for the largest of three, max first holds the larger of these two. :
 Method 2 for the largest of three uses this many separate if statements. :: 3
 The odd/even program prints this for 14. :: Even
 The odd/even program prints this for 9. :: Odd
-A profit happens when selling price is this compared with cost price. :: Greater
-A loss happens when selling price is this compared with cost price. :: Less
+In the slides' profit/loss flowchart, profit is calculated when this test is true. :: Income >= Cost
+In the slides' profit/loss flowchart, the loss is calculated as this. :: Cost - Income
 The relational operator that is true when two values are not equal. :: !=
 Using = instead of == in if (x = 5) makes the condition always this. :: True (because 5 is non-zero)
 Using = instead of == in if (x = 0) makes the condition always this. :: False
 The discriminant of x² − 5x + 6 = 0. :: 1
 The two roots of x² − 5x + 6 = 0. :: 2 and 3
-This flowchart puts one decision inside another. In C, what is that called? {img:fc-max3.svg} :: A nested if
+In C, the output of if (marks >= 40) { printf("Passed "); printf("Good luck "); } printf("End"); for marks = 30. :: End
 In C, which operator gives the remainder tested in this flowchart's diamond? {img:fc-evenodd.svg} :: % (modulus)
 
 ## 300
@@ -119,7 +119,7 @@ The output of the corrected, braced version for x = 150. :: Nothing
 The output of the corrected, braced version for x = −5. :: XYZ
 The output of either version for x = 50. :: ABC
 The problem with the unbraced ABC/XYZ code, as the slides put it: both answers are wrong because this is wrong. :: The code
-The "dangling else" problem is solved by adding these. :: Braces
+In C, the output of if (m >= 80) printf("A"); else if (m >= 70) printf("B"); else if (m >= 60) printf("C"); else printf("Failed"); printf(" End"); for m = 72. :: B End
 In a switch, the expression is compared with the cases in this way. :: For equality, in order
 In a switch, once a case matches, statements run from there to this point, unless there is a break. :: The end of the switch
 The output of switch (2) { case 1: printf("A"); case 2: printf("B"); case 3: printf("C"); }. :: BC
@@ -132,21 +132,21 @@ The value of y after x = 5; y = (x % 2 == 0) ? 1 : -1;. :: −1
 The value of max after a = 3; b = 8; max = (a > b) ? a : b;. :: 8
 The value of min after a = 3; b = 8; min = (a < b) ? a : b;. :: 3
 The absolute value written with ?: for x: (x < 0) ? ___ : x. :: −x
-The value of (x > 0) ? 1 : (x < 0) ? -1 : 0 for x = −4. :: −1
-The value of (x > 0) ? 1 : (x < 0) ? -1 : 0 for x = 0. :: 0
+In C, the output of the slides' grade program (A: Good Job! for >= 80, B for >= 70, C for >= 60, else Failed: Study Hard!) for marks 85. :: A: Good Job!
+In C, the output of if (marks >= 40) { printf("Passed "); printf("Good luck "); } printf("End"); for marks = 40. :: Passed Good luck End
 The grade for exactly 90 marks in the slides' scheme. :: EX
 The grade for exactly 80 marks in the slides' scheme. :: A
 The grade for exactly 50 marks in the slides' scheme. :: D
 The grade for exactly 35 marks in the slides' scheme. :: P
 The mark range that gets grade C in the slides. :: 60 to 69
 The mark range that gets grade P in the slides. :: 35 to 49
-The marks 30 to 34 are not covered by the slides' grade list, a gap called this kind of error. :: A logic error (a missing case)
+In C, the value payCode holds after if (payCode = 4) runs, when payCode was 9 before. :: 4
 The order to test grades in an else-if chain so each mark gets one grade. :: Highest grade first
-A point (x, y) is inside a circle of radius r centred at (a, b) when this is true. :: (x − a)² + (y − b)² < r²
-The point (1, 1) is inside or outside the circle of radius 2 at the origin. :: Inside
-The point (3, 0) is inside or outside the circle of radius 2 at the origin. :: Outside
-The slope m of the line through (1, 2) and (3, 6). :: 2
-The intercept c of the line through (1, 2) and (3, 6), in y = mx + c. :: 0
+In C, the slides' calculator program prints this for operand1 = 9, operation '-', operand2 = 4. :: The answer is 5
+In the slides' quadratic flowchart, the condition tested in the decision diamond. :: D >= 0
+In C, the slides' calculator program prints this when the operation typed is %, which has no case. :: Invalid operation
+In C, the test the slides' calculator makes inside case '/' before dividing. :: if (operand2 != 0)
+In the slides' profit/loss flowchart, income 500 and cost 650 give this result. :: A loss of 150
 Three numbers where one equals the sum of the other two: 3, 5 and this. :: 8 (or 2)
 For 4, 9 and 5, the practice program that checks "one equals the sum of the other two" prints this. :: A message (9 = 4 + 5)
 The roots of x² − 4 = 0. :: 2 and −2
@@ -157,15 +157,15 @@ The output of if (x > 0) if (y > 0) printf("Q1"); for x = 1, y = −1. :: Nothin
 The output of if (x > 0 && y > 0) printf("Q1"); else printf("other"); for x = −1, y = 1. :: other
 The value of !(a == b) is the same as this expression. :: a != b
 The value of !(a < b) is the same as this expression. :: a >= b
-By De Morgan's law, !(A && B) is the same as this. :: !A || !B
-By De Morgan's law, !(A || B) is the same as this. :: !A && !B
-In C, && stops early, without checking the right side, when the left side is this. :: False (0)
-In C, || stops early, without checking the right side, when the left side is this. :: True (non-zero)
-The name for && and || skipping the right side when the answer is already known. :: Short-circuit evaluation
+In C, the value of x = ((a > 10) && (b < 5)) ? a + b : 0 for a = 15, b = 5. :: 0
+In C, the value of interest = balance * ((balance > 5000) ? 0.2 : 0.1) for balance = 5000. :: 500
+In C, the slides' condition ((balance > 5000) || (no_of_trans > 25)) for balance 3000 and no_of_trans 30: true or false? :: True
+In C, the slides' condition ((gender == 'M') && (age >= 21)) for gender 'M' and age 19: true or false? :: False
+In C, the slides' condition ((math + phys + chem) / 3 >= 60) for marks 70, 50 and 66: true or false? :: True (186 / 3 = 62)
 
 The output of if (x >= 10) printf("two digits"); for x = 10. :: two digits
 Which C structure matches this flowchart: if / else if / else, or switch on a range? {img:fc-sign.svg} :: if / else if / else
-For an int, which C library function gives the same result as this flowchart? {img:fc-abs.svg} :: abs()
+In C, the slides' condition (!(grade == 'A')) when grade is 'A': true or false? :: False (zero)
 
 ## 400
 The output of int x = 5; if (x = 0) printf("zero"); else printf("not zero");. :: not zero
@@ -173,99 +173,99 @@ The value of x after int x = 5; if (x = 0) { } runs. :: 0
 The output of int x = 10; if (x > 5) printf("A"); if (x > 8) printf("B"); else printf("C");. :: AB
 The output of int x = 6; if (x > 5) printf("A"); if (x > 8) printf("B"); else printf("C");. :: AC
 The output of int x = 6; if (x > 5) printf("A"); else if (x > 8) printf("B"); else printf("C");. :: A
-The output of int x = 3; if (x > 5); printf("Hi");, with the stray semicolon. :: Hi
-The stray semicolon in if (x > 5); makes the if control this. :: An empty statement
-The output of int a = 0, b = 5; if (a != 0 && b / a > 1) printf("Y"); else printf("N");. :: N
-Why b / a never runs in that code. :: Short-circuit: a != 0 is false
-The value of i after int i = 0; if (i++ || i++) { }. :: 2
-The value of i after int i = 1; if (i++ || i++) { }. :: 2
-The value of i after int i = 0; if (i++ && i++) { }. :: 1
+In C, the slides' calculator program prints this for 12 / 0, since result keeps its starting value. :: Divide by 0 error, then The answer is 0
+In C, in the slides' calculator program, the default case ends with this statement instead of break. :: return
+In C, the output of int x = 4; if (x > 2) { if (x > 6) printf("P"); } else printf("Q");. :: Nothing
+In C, the output of int n = 9; if (n > 0) if (n % 2 == 0) printf("even"); else printf("odd");. :: odd
+In C, the output of int income = 900, cost = 1000; if (income >= cost) printf("Profit %d", income - cost); else printf("Loss %d", cost - income);. :: Loss 100
+In C, the slides' colour switch (case 'r': case 'R': Red ... default: Black) with every break removed prints this for 'b'. :: BlueGreenBlack
+In C, the slides' first/last letter switch prints this for 'Z' if the break after "Last letter" is deleted. :: Last letter, then Middle letter
 The output of switch ('b') { case 'a': printf("1"); case 'b': printf("2"); case 'c': printf("3"); break; default: printf("4"); }. :: 23
 The output of the rounding switch for digit 12, which has no case and no default. :: Nothing
 The output of switch (x % 3) { case 0: printf("zero"); break; case 1: printf("one"); break; default: printf("two"); } for x = 8. :: two
 The output of that x % 3 switch for x = 9. :: zero
 The reason case 1.5: is not allowed in a C switch. :: Case labels must be integer constants
 The reason case x: (a variable) is not allowed in a C switch. :: Case labels must be constant expressions
-Two cases with the same value in one switch cause this. :: A compile error
+In C, the slides' rounding switch prints this for digit 4 if the break after "Round down" is removed. :: Round down, then Round up
 The output of switch (n) { case 1: case 2: printf("small"); break; case 3: printf("three"); } for n = 2. :: small
 The value of z after int a = 5, b = 7; int z = (a > b) ? a - b : b - a;. :: 2
 The value of z after int a = 5, b = 7, c = 6; int z = (a > b) ? ((a > c) ? a : c) : ((b > c) ? b : c);. :: 7
-The tax on income 55,000 in the slides' itax example: 0.1 × (income − 50,000). :: 500
-The tax on income 100,000 in the slides' itax example: 0.2 × (income − 60,000) + 1,000. :: 9,000
-The tax on income 200,000 in the slides' itax example: 0.3 × (income − 150,000) + 19,000. :: 34,000
-The tax on income 40,000 in the slides' itax example. :: Nil
+Using the slides' formula (-b ± √D) / 2a, the roots of x² - 6x + 9 = 0. :: 3 and 3
+Using the slides' formula (-b ± √D) / 2a, the roots of x² + 3x - 10 = 0. :: 2 and -5
+The roots of x² - 4x + 8 = 0 in the slides' x + iy form. :: 2 + 2i and 2 - 2i
+Using -b / 2a from the slides' quadratic flowchart, the real part of the roots of 2x² + 4x + 10 = 0. :: -1
 The roots of 2x² − 8x + 6 = 0. :: 1 and 3
 The roots of x² − 2x + 5 = 0, in x + iy form. :: 1 + 2i and 1 − 2i
 The roots of x² + 4x + 13 = 0, in x + iy form. :: −2 + 3i and −2 − 3i
-The quadratic program must handle a = 0 because then the equation is this. :: Not quadratic (it is linear)
-The line through (0, 1) and (2, 5) in y = mx + c form. :: y = 2x + 1
-The line through (1, 4) and (3, 4) in y = mx + c form. :: y = 4
-Why the line program fails for (2, 1) and (2, 7). :: The line is vertical, so the slope divides by zero
-The point (3, 4) relative to a circle of radius 5 at the origin. :: On the circle
+In C, the output of the slides' largest-of-three Method 1 for x = 2, y = 9, z = 11. :: 11
+In C, the number of times the slides' Method 2 prints "The largest number is" for inputs 7, 7, 7. :: 3
+In C, the output of int payCode = 3; if (payCode == 4) printf("bonus "); printf("done");. :: done
+In C, the slides' calculator program prints this for 20 / 4. :: The answer is 5
+In C, the output of int x = 7; switch (x % 3) { case 0: printf("A"); case 1: printf("B"); default: printf("C"); }. :: BC
 For marks 85, an else-if chain testing >= 50 first would wrongly print this grade. :: D
-The grade for 89.5 marks, if marks is an int read from 89.5 by truncation. :: A (89)
-Year 2024: leap year or not. :: Leap year
-Year 1900: leap year or not. :: Not a leap year
-Year 2000: leap year or not. :: Leap year
-The C condition for a leap year. :: (y % 4 == 0 && y % 100 != 0) || y % 400 == 0
-Three side lengths form a triangle when each side is this compared with the sum of the other two. :: Smaller
-Do 3, 4 and 8 form a triangle? :: No (3 + 4 < 8)
-Do 3, 4 and 5 form a triangle? :: Yes
+In C, the output of int marks = 80; if (marks >= 80) printf("A"); else if (marks >= 70) printf("B"); else printf("C"); printf("End");. :: AEnd
+In C, the output of int m = 59; if (m >= 80) printf("A"); else if (m >= 70) printf("B"); else if (m >= 60) printf("C"); else printf("Failed");. :: Failed
+In C, the output of three separate ifs: if (m >= 80) printf("A"); if (m >= 70) printf("B"); if (m >= 60) printf("C"); for m = 85. :: ABC
+In C, the output of int payCode = 0; if (payCode = 4) printf("bonus"); else printf("none");. :: bonus
+In C, the value of x = ((a > 10) && (b < 5)) ? a + b : 0 for a = 11, b = -2. :: 9
+In C, the output of (marks >= 60) ? printf("Passed") : printf("Failed"); for marks = 60. :: Passed
+In C, the output of switch (2) { case 1: printf("one"); default: printf("other"); case 3: printf("three"); }. :: otherthree
+In C, the output of int d = 9; switch (d) { case 9: printf("nine"); case 8: printf("eight"); break; default: printf("other"); }. :: nineeight
 The output of if ('a' < 'b') printf("before");. :: before
-The output of if ('Z' < 'a') printf("upper first");. :: upper first
-The value of 'a' <= c && c <= 'z' for c = 'm'. :: 1 (true)
-The value of c >= 'A' && c <= 'Z' for c = 'm'. :: 0 (false)
+In C, after switch (choice = toupper(getchar())) reads the key g, the slides' program prints this. :: GREEN
+In C, is c1 >= 'a' && c1 <= 'z' true or false for c1 = 'z'? :: True (<= includes 'z')
+In C, the output of the slides' upper-case converter for 'A', which is already upper case. :: The letter is A
 The value of x after int x = 4; x = (x > 3) ? x * 2 : x / 2;. :: 8
-The output of printf("%d", 3 > 2 ? 10 : 20). :: 10
-The output of printf("%s", 0 ? "yes" : "no"). :: no
+In C, the output of int x = 3; if (x > 0) printf("pos"); else if (x == 3) printf("three");. :: pos
+In C, is the slides' test ((a >= b) && (a >= c)) true or false for a = 4, b = 4, c = 2? :: True
 
 ## 500
 The output of int x = 0; if (x == 0) if (x > 5) printf("A"); else printf("B");. :: B
 The output of int x = 1; if (x == 0) if (x > 5) printf("A"); else printf("B");. :: Nothing
 The output of int x = 1; if (x == 0) { if (x > 5) printf("A"); } else printf("B");. :: B
-The output of int x = 3, y = 0; if (x > 2 || (y = 5)) { } printf("%d", y);. :: 0
-The output of int x = 1, y = 0; if (x > 2 || (y = 5)) { } printf("%d", y);. :: 5
-The output of int x = 1, y = 0; if (x > 2 && (y = 5)) { } printf("%d", y);. :: 0
-The output of int a = 2; switch (a) { case 1: a++; case 2: a++; case 3: a++; } printf("%d", a);. :: 4
-The output of int a = 1; switch (a) { case 1: a++; case 2: a++; break; case 3: a++; } printf("%d", a);. :: 3
-The output of int a = 3; switch (a) { default: a = 0; case 1: a += 10; } printf("%d", a);. :: 10
+In C, the output of int x = -1; if (x >= 0) if (x <= 100) printf("ABC"); else printf("XYZ"); printf("END");. :: END
+In C, the slides' colour switch prints this for 'R' if the break right after printf("Red") is missing. :: RedBlue
+In C, the value of m = (a < b) ? ((a < c) ? a : c) : ((b < c) ? b : c); for a = 6, b = 3, c = 8. :: 3
+In C, the output of int a = 2; switch (a) { case 1: a = a + 1; case 2: a = a + 1; case 3: a = a + 1; } printf("%d", a);. :: 4
+In C, the output of int a = 1; switch (a) { case 1: a = a + 1; case 2: a = a + 1; break; case 3: a = a + 1; } printf("%d", a);. :: 3
+In C, the output of int a = 3; switch (a) { default: a = 0; case 1: a = a + 10; } printf("%d", a);. :: 10
 The output of int k = 2; switch (k * 2) { case 2: printf("two"); break; case 4: printf("four"); break; }. :: four
 The output of switch ('A' + 1) { case 'B': printf("B"); break; default: printf("?"); }. :: B
 The output of char c = 'r'; switch (toupper(c)) { case 'R': printf("RED"); break; default: printf("Invalid"); }. :: RED
 The output of the colour switch without toupper, case 'R' only, for input 'r'. :: The default (Black / Invalid choice)
-The value of (5 > 3) + (2 > 1) + (1 > 4). :: 2
-The value of 3 < 2 < 1 in C. :: 1 (3 < 2 is 0, and 0 < 1 is 1)
-The value of 10 > 5 > 2 in C. :: 0 (10 > 5 is 1, and 1 > 2 is 0)
-The value of x after int x = 5; x = x > 3 ? x > 4 ? 1 : 2 : 3;. :: 1
-The value of x after int x = 4; x = x > 3 ? x > 4 ? 1 : 2 : 3;. :: 2
-The value of x after int x = 2; x = x > 3 ? x > 4 ? 1 : 2 : 3;. :: 3
-The conditional operator groups this way when written a ? b : c ? d : e. :: Right to left: a ? b : (c ? d : e)
-The output of if (0.1 + 0.2 == 0.3) printf("eq"); else printf("ne"); with doubles. :: ne
-A safer way to compare two doubles for equality in an if. :: fabs(a − b) < a small tolerance
-The output of int x = 5; if (x > 3) { int x = 1; } printf("%d", x);. :: 5
-The output of int i = 5; if (i-- > 5) printf("A"); else printf("B%d", i);. :: B4
-The output of int i = 5; if (--i > 3) printf("A%d", i);. :: A4
-The output of unsigned int u = 1; int s = -1; if (s < u) printf("less"); else printf("not less");. :: not less (−1 becomes a huge unsigned number)
+In C, the output of int x = 120; if (x >= 0) { if (x <= 100) printf("ABC"); } else printf("XYZ"); printf("!");. :: !
+In C, the slides' rounding switch with both breaks removed (printf("down") after case 4, printf("up") after case 9) prints this for digit 2. :: downup
+In C, the output of switch (toupper('b')) { case 'R': printf("RED "); break; case 'G': printf("GREEN "); case 'B': printf("BLUE "); default: printf("Invalid"); }. :: BLUE Invalid
+In C, the output of int x = 5; if (x = 0) printf("A"); else if (x = 2) printf("B%d", x); else printf("C");. :: B2
+In C, the value of payCode after int payCode = 1; if (payCode = 4) payCode = payCode + 1;. :: 5
+In C, the output of int m = 75; if (m >= 60) printf("C"); else if (m >= 70) printf("B"); else if (m >= 80) printf("A");. :: C (tests are in the wrong order)
+In C, how much more interest = balance * ((balance > 5000) ? 0.2 : 0.1) gives for balance 5001 than for 5000. :: 500.2 (1000.2 - 500)
+In C, the value of x after int a = 11, b = 4; x = ((a > 10) && (b < 5)) ? a + b : 0; x = (x > 14) ? x - 14 : x;. :: 1
+Using the slides' formula (-b ± √D) / 2a, the roots of 2x² - 3x - 2 = 0. :: 2 and -0.5
+The roots of 3x² + 6x + 6 = 0 in the slides' x + iy form. :: -1 + 1i and -1 - 1i
+The discriminant D = b² - 4ac of 2x² + 3x + 5 = 0, and so the kind of roots. :: -31, so imaginary roots
+In the slides' profit/loss flowchart, income and cost both equal to 750 give this. :: A profit of 0 (Income >= Cost is true)
+Under the slides' grading list (>= 90 EX ... 35-49 P, < 30 F), the whole marks that get no grade. :: 30 to 34
 The output of if (-1) printf("true");. :: true
-The output of if ('\0') printf("T"); else printf("F");. :: F
-The output of if ("") printf("T"); else printf("F");, since a string literal's address is never null. :: T
-The tax on income 60,000 in the slides' itax example, where income < 60,000 is false. :: 1,000
-The tax on income 150,000 in the slides' itax example. :: 19,000
-The tax on income 50,000 in the slides' itax example. :: 0
-The number of return statements in the slides' compute_and_print_itax function. :: 3
+Does the slides' "one equals the sum of the other two" check print its message for 0, 7 and 7? :: Yes (7 = 0 + 7)
+In C, the output of int n = 15; if (n % 2 == 0) printf("Even"); else if (n % 3 == 0) printf("Three"); else printf("Odd");. :: Three
+In C, the output of char c1 = 'k'; if (c1 >= 'a' && c1 <= 'z') c1 = 'A' + (c1 - 'a'); printf("%c%c", c1, c1 + 1);. :: KL
+In C, after the slides' rounding switch runs for digit 5, it has printed this and set result to this. :: Round up; result = 10
+In C, the output of char g = 'B'; if (!(g == 'A')) printf("not A"); else printf("A");. :: not A
+In C, the output of int x = 50; x = (x > 40) ? x - 40 : x + 40; x = (x > 40) ? x - 40 : x + 40; printf("%d", x);. :: 50
 The real part of the roots of x² + 6x + 10 = 0. :: −3
 The imaginary parts of the roots of x² + 6x + 10 = 0. :: ±1
 The roots of 4x² + 4x + 1 = 0. :: −0.5 and −0.5
 The two roots of x² − x − 6 = 0. :: 3 and −2
-The quadratic with roots 4 and −1, with a = 1. :: x² − 3x − 4 = 0
-The circle check (x − a)² + (y − b)² < r² is used instead of a square root because it avoids this. :: Calling sqrt (slower, rounding)
-The output of the circle check for point (2, 2), centre (0, 0), radius 2.8. :: Outside (8 > 7.84)
-The point (2, 2) is inside a circle of radius 3 at the origin because 8 is less than this. :: 9
+In the slides' quadratic flowchart, for a = 1, b = 2, c = 5 the False branch computes -b / 2a and √(-D) / 2a. Their two values. :: -1 and 2
+In C, the output of char op = '*'; int r = 0; switch (op) { case '+': r = 2 + 3; break; case '*': r = 2 * 3; case '-': r = 2 - 3; break; } printf("%d", r);. :: -1
+In C, the output of int x = 3; if (x > 1) if (x > 2) if (x > 5) printf("A"); else printf("B"); else printf("C");. :: B
+In C, the output of int y = 0; if (y) printf("A"); else if (!y) printf("B"); else printf("C");. :: B
 The output of the "largest of three, Method 2" program for 5, 5, 3. :: The largest number is: 5 (printed twice)
 The output of the "largest of three, Method 1" program for 5, 5, 3. :: 5
-Year 2100: leap year or not. :: Not a leap year
-Year 2400: leap year or not. :: Leap year
-The number of leap years from 2001 to 2100, inclusive. :: 24
+In C, the output of int a = 10, b = 3; if (a > 5 && b > 5) printf("both"); else if (a > 5 || b > 5) printf("one"); else printf("none");. :: one
+In C, is (!(a > 5)) || (b > 5) true or false for a = 10, b = 3? :: False
+In C, the output of int t = 30; if (t > 25 || t < 0) if (t < 0) printf("cold"); else printf("hot");. :: hot
 The output of the case converter for 'z'. :: The letter is Z
 The value 'A' + ('m' − 'a') gives this letter. :: M
 The value 'a' + ('Q' − 'A') gives this letter. :: q

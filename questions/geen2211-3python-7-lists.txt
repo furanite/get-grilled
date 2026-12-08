@@ -41,21 +41,21 @@ In Python, the value of len(["Ada", 30, True]). :: 3
 A Python tuple suits fixed groups such as x-y coordinates or these three-number colour codes. :: RGB values
 In Python, the value of x after x, y = (3, 4). :: 3
 In Python, the value of (3, 4)[1]. :: 4
-In Python, the error from point = (3, 4); point[0] = 9. :: TypeError (tuples cannot be changed)
+In Python, the result of point = (3, 4) followed by point[0] = 9. :: An error (a tuple can't be changed)
 In Python, the value of [[1, 2, 3], [4, 5, 6]][0][2]. :: 3
 In Python, the number of indices needed to reach one cell in a list of lists. :: 2
-In Python, the value of 30 in [10, 20, 30]. :: True
-The Python built-in function that turns range(5) or a string into a list. :: list()
-The Python built-in function that turns a list into a tuple. :: tuple()
-The Python list method that empties a list completely. :: clear()
-The Python list method that reverses a list in place. :: reverse()
-The Python list method that adds every item of another list to the end. :: extend()
-The Python list method that gives the position of a value in the list. :: index()
-The Python list method that counts how many times a value appears in the list. :: count()
-The Python built-in that returns a new sorted list and leaves the original alone. :: sorted()
-The Python keyword that deletes a list item by index, as in ___ nums[0]. :: del
-In Python, the value of [1, 2] + [3]. :: [1, 2, 3]
-In Python, the word for a type such as list whose items can be changed in place. :: Mutable
+In Python, the value of [10, 20, 30, 40, 50][0]. :: 10
+In Python, the punctuation that separates the items written inside a list. :: Commas
+In Python, the value of ["Ada", 30, True][0]. :: 'Ada'
+In Python, the value of [88, 72, 95][-1]. :: 95
+In Python, the value of len([12, 7, 22, 5, 18]). :: 5
+In Python, the value of (3, 4)[0]. :: 3
+In Python, the value of y after x, y = (3, 4). :: 4
+In Python, the value of [n for n in range(3)]. :: [0, 1, 2]
+Of Python's list and tuple, the one whose items can be changed after it is made. :: List
+In Python, the value of [[1, 2, 3], [4, 5, 6]][0][0]. :: 1
+In Python, the value of max([88, 72, 95, 60]). :: 95
+In Python, unlike strings, lists can be ___ after they are made. :: Changed
 For the Python list drawn here, what is nums[-1]? {img:arr-py.svg} :: 5
 For the Python list drawn here, what is len(nums)? {img:arr-py.svg} :: 6
 
@@ -73,203 +73,203 @@ In Python, the output of x, y = (3, 4); print(x, y). :: 3 4
 In Python, the two lines printed by looping over grid = [[1, 2, 3], [4, 5, 6]], printing each value with end=" " and calling print() after each row. :: 1 2 3, then 4 5 6
 In Python, the value of [[1, 2, 3], [4, 5, 6]][1][0]. :: 4
 In Python, the value of len([[1, 2, 3], [4, 5, 6]]). :: 2
-In Python, the value of [1, 2] * 3. :: [1, 2, 1, 2, 1, 2]
-In Python, the value of list("abc"). :: ['a', 'b', 'c']
-In Python, the value of list(range(4)). :: [0, 1, 2, 3]
-In Python, the value of sorted([3, 1, 2]). :: [1, 2, 3]
-In Python, the value of sorted([3, 1, 2], reverse=True). :: [3, 2, 1]
-In Python, the value of [10, 20, 30].index(20). :: 1
-In Python, the value of [1, 2, 2, 3, 2].count(2). :: 3
+In Python, the value of fruit after fruit = ["kiwi", "fig"]; fruit.append("lime"). :: ['kiwi', 'fig', 'lime']
+In Python, the value of fruit after fruit = ["kiwi", "fig"]; fruit.insert(1, "lime"). :: ['kiwi', 'lime', 'fig']
+In Python, the value of fruit after fruit = ["kiwi", "fig", "lime"]; fruit.remove("fig"). :: ['kiwi', 'lime']
+In Python, the value of fruit.pop() for fruit = ["kiwi", "fig", "lime"]. :: 'lime'
+In Python, the value of nums after nums = [30, 10, 20]; nums.sort(). :: [10, 20, 30]
+In Python, the value of marks after marks = [88, 72, 95]; marks[0] = 90. :: [90, 72, 95]
+In Python, the value of [n * 10 for n in range(1, 4)]. :: [10, 20, 30]
 In Python, the value of [10, 20, 30, 40, 50][-2]. :: 40
 In Python, the value of [10, 20, 30, 40, 50][2:]. :: [30, 40, 50]
 In Python, the value of [10, 20, 30, 40, 50][::-1]. :: [50, 40, 30, 20, 10]
-In Python, the value of nums after nums = [1, 2, 3]; nums.extend([4, 5]). :: [1, 2, 3, 4, 5]
+In Python, the value of [n for n in range(6) if n % 2 == 1]. :: [1, 3, 5]
 In Python, the value of nums after nums = [1, 2, 3]; nums.append([4, 5]). :: [1, 2, 3, [4, 5]]
-In Python, the value of nums after nums = [5, 6, 7]; del nums[0]. :: [6, 7]
-In Python, the value of [5, 6, 7].pop(1). :: 6
-In Python, the error from [1, 2, 3].remove(9). :: ValueError
-In Python, the error from [1, 2, 3][3]. :: IndexError
+In Python, the output of for m in [88, 72]: print(m, end=" "). :: 88 72
+In Python, the value of sum([10, 20, 30, 40]). :: 100
+In Python, the value of max([10, 20, 30, 40, 50]) - min([10, 20, 30, 40, 50]). :: 40
+In Python, the value of point[0] + point[1] for point = (3, 4). :: 7
 In Python, the value of len([]). :: 0
-In Python, the value of tuple([1, 2]). :: (1, 2)
-In Python, the value of (1, 2) + (3,). :: (1, 2, 3)
-In Python, the way to write a tuple holding only the number 5. :: (5,)
-In Python, the type of the value (5). :: int
-In Python, the value of max(["pear", "fig", "kiwi"]). :: 'pear'
+In Python, the output of a, b = (5, 9); print(b, a). :: 9 5
+In Python, the value of [10, 20, 30, 40, 50][3]. :: 40
+In Python, the value of [10, 20, 30, 40, 50][-4]. :: 20
+In Python, the value of [10, 20, 30, 40, 50][:3]. :: [10, 20, 30]
+In Python, the value of len([10, 20, 30, 40, 50][1:4]). :: 3
 In Python, the value of min([3.5, -1, 2]). :: -1
 In Python, the value of sum([0.5, 0.25, 0.25]). :: 1.0
 In Python, the value of [x * 2 for x in [1, 2, 3]]. :: [2, 4, 6]
 In Python, the value of [len(w) for w in ["hi", "sun"]]. :: [2, 3]
-In Python, the value of [1, 2, 3] == [1, 2, 3]. :: True
-In Python, the value of [1, 2] == [2, 1]. :: False
-In Python, the value of nums after nums = [3, 1, 2]; nums.reverse(). :: [2, 1, 3]
-In Python, the value of nums after nums = [3, 1, 2]; nums.clear(). :: []
-In Python, the one-line swap of a and b using tuple unpacking. :: a, b = b, a
+In Python, the value of ["Ada", 30, True][-1]. :: True
+In Python, the value of [[1, 2], [3, 4]][1][1]. :: 4
+In Python, the value of sum([2, 4, 6]) / len([2, 4, 6]). :: 4.0
+In Python, the value of [n**2 for n in range(4)]. :: [0, 1, 4, 9]
+In Python, the value of [n for n in range(1, 10) if n % 3 == 0]. :: [3, 6, 9]
 In Python, the value of [1, 2, 3][-3]. :: 1
-In Python, the value of 4 not in [1, 2, 3], testing a list. :: True
+In Python, the output of for i, m in enumerate(["x", "y"]): print(i, end=" "). :: 0 1
 In Python, the number of passes of for row in grid when grid has 3 rows of 4 numbers. :: 3
 In Python, the total number of cells in a list of lists with 3 rows of 4 numbers. :: 12
-In Python, the value of [0] * 4. :: [0, 0, 0, 0]
-In Python, the value of list((1, 2, 3)). :: [1, 2, 3]
-In Python, the value returned by the call fruit.sort(). :: None
+In Python, the value of max([5, 12, 7]) + min([5, 12, 7]). :: 17
+In Python, the value of [x - 1 for x in [5, 6, 7]]. :: [4, 5, 6]
+In Python, the value of point after point = (3, 4); x, y = point; x = 9. :: (3, 4)
 For the Python list drawn here, what is nums[1:3]? {img:arr-py.svg} :: [3, 9]
 For the Python list drawn here, what is nums[-3]? {img:arr-py.svg} :: 4
 
 ## 300
 In Python, the value of nums after nums = [4, 2, 9]; nums.sort(). :: [2, 4, 9]
-In Python, the value of x after x = [4, 2, 9].sort(). :: None
+In Python, the value of fruit after fruit = ["kiwi", "apple", "fig"]; fruit.sort(). :: ['apple', 'fig', 'kiwi']
 In Python, the value of nums after nums = [1, 2, 3]; nums.insert(1, 9). :: [1, 9, 2, 3]
-In Python, the value of nums after nums = [1, 2, 3]; nums.insert(10, 4). :: [1, 2, 3, 4]
-In Python, the value of nums after nums = [1, 2, 1, 2]; nums.remove(2). :: [1, 1, 2]
+In Python, the value of nums after nums = [5, 6, 7]; nums.insert(2, 0). :: [5, 6, 0, 7]
+In Python, the value of nums after nums = [4, 8, 15]; nums.remove(8); nums.append(16). :: [4, 15, 16]
 In Python, the value of [10, 20, 30, 40, 50][1:-1]. :: [20, 30, 40]
-In Python, the value of [10, 20, 30, 40, 50][::2]. :: [10, 30, 50]
+In Python, the value of [10, 20, 30, 40, 50][-2:]. :: [40, 50]
 In Python, the value of [10, 20, 30, 40, 50][-3:]. :: [30, 40, 50]
-In Python, the value of [10, 20, 30][5:]. :: []
+In Python, the value of [10, 20, 30, 40, 50][1:4]. :: [20, 30, 40]
 In Python, the value of [n * n for n in range(4) if n % 2 == 1]. :: [1, 9]
 In Python, the value of [c.upper() for c in "abc"]. :: ['A', 'B', 'C']
-In Python, the value of [i for i in range(10, 0, -3)]. :: [10, 7, 4, 1]
+In Python, the value of [n for n in range(10, 20) if n % 5 == 0]. :: [10, 15]
 In Python, the value of [x for x in [5, -2, 8, -1] if x > 0]. :: [5, 8]
 In Python, the value of len([n for n in range(1, 21) if n % 3 == 0]). :: 6
 In Python, the value of sum([n for n in range(1, 11)]). :: 55
 In Python, the value of sum([n for n in range(1, 6)]) / 5. :: 3.0
 In Python, the value of len([m for m in [88, 55, 72, 60, 41] if m >= 60]). :: 3
-In Python, the value of [88, 55, 72, 60, 41].index(60). :: 3
-In Python, the output of for i, m in enumerate(["a", "b"], 1): print(i, m). :: 1 a, then 2 b
-In Python, the value of list(enumerate("ab")). :: [(0, 'a'), (1, 'b')]
+In Python, the value of [m for m in [88, 55, 72, 60, 41] if m < 60]. :: [55, 41]
+In Python, the output of for i, m in enumerate([88, 72, 95]): print(i + 1, m), as three lines. :: 1 88, then 2 72, then 3 95
+In Python, the value of total after total = 0; for i, m in enumerate([5, 6, 7]): total += i. :: 3
 In Python, the value of grid[1][2] for grid = [[1, 2, 3], [4, 5, 6]]. :: 6
 In Python, the value of grid[-1][0] for grid = [[1, 2, 3], [4, 5, 6]]. :: 4
 In Python, the sum of the main diagonal of [[1, 2, 3], [4, 5, 6], [7, 8, 9]]. :: 15
 In Python, the value of [row[0] for row in [[1, 2], [3, 4], [5, 6]]]. :: [1, 3, 5]
-In Python, the value of sum(sum(row) for row in [[1, 2], [3, 4]]). :: 10
-In Python, the value of b after a, b, c = "xyz". :: 'y'
-In Python, the error from x, y = (1, 2, 3). :: ValueError (too many values to unpack)
-In Python, the value of [3, 1, 2] + sorted([3, 1, 2]). :: [3, 1, 2, 1, 2, 3]
+In Python, the value of sum([sum(row) for row in [[1, 2], [3, 4]]]). :: 10
+In Python, the value of a + b after a, b = (6, 7). :: 13
+In Python, the value of x * y after x, y = (3, 4), the course's point. :: 12
+In Python, the value of [n**2 for n in range(1, 6)][2]. :: 9
 In Python, the value of max([3, 7, 7, 1]) - min([3, 7, 7, 1]). :: 6
-In Python, the value of sorted(["banana", "Apple", "cherry"]). :: ['Apple', 'banana', 'cherry']
-In Python, the value of sorted(["kiwi", "fig", "banana"], key=len). :: ['fig', 'kiwi', 'banana']
-In Python, the value of [1, 2, 3, 4][::-2]. :: [4, 2]
-In Python, the output of a = [1, 2]; b = a; b.append(3); print(a). :: [1, 2, 3]
-In Python, the output of a = [1, 2]; b = a[:]; b.append(3); print(a). :: [1, 2]
-In Python, the name for two variables that refer to the very same list object. :: Aliases (aliasing)
-The Python list method that makes a shallow copy, the same as nums[:]. :: copy()
-In Python, the value of [1, 2, 3] < [1, 3]. :: True
-In Python, the value of (1, 2) == [1, 2]. :: False
+In Python, the value of sum([88, 55, 72, 60, 41]) / len([88, 55, 72, 60, 41]). :: 63.2
+In Python, the value of fruit after fruit = ["fig", "kiwi"]; last = fruit.pop(); fruit.insert(0, last). :: ['kiwi', 'fig']
+In Python, the value of [10, 20, 30, 40, 50][::-1][0]. :: 50
+In Python, the largest value found by big = nums[0], then for x in nums: if x > big: big = x, with nums = [4, 9, 2]. :: 9
+In Python, the value of count after count = 0; for m in [60, 59, 61]: if m >= 60: count += 1. :: 2
+In Python, the value of grid[0][1] + grid[1][0] for grid = [[1, 2, 3], [4, 5, 6]]. :: 6
+In Python, the value of len(grid[0]) for grid = [[1, 2, 3], [4, 5, 6]]. :: 3
+In Python, the value of [row[-1] for row in [[1, 2, 3], [4, 5, 6]]]. :: [3, 6]
+In Python, the value of [10, 20, 30, 40, 50][-3:-1]. :: [30, 40]
 In Python, the value of len([[], [], []]). :: 3
 In Python, the value of len([[1, 2, 3]]). :: 1
 In Python, the value of [1, [2, 3], 4][1][0]. :: 2
-In Python, the value of list(range(2, 11, 4)). :: [2, 6, 10]
-In Python, the value of (3, 4)[::-1]. :: (4, 3)
-In Python, the value of (1, 2, 2, 3).count(2). :: 2
-In Python, the only two methods a tuple has. :: count() and index()
-In Python, the value of nums after nums = [1, 2, 3, 4]; nums[1:3] = [9]. :: [1, 9, 4]
+In Python, the value of fruit[0] after fruit = ["kiwi", "apple", "cherry"]; fruit.sort(). :: 'apple'
+In Python, the value of len(nums) after nums = [1, 2, 3]; nums.append(4); nums.pop(). :: 3
+In Python, the value of nums after nums = [3, 1, 2]; nums.sort(); nums.append(0). :: [1, 2, 3, 0]
+In Python, the value of [c for c in "python" if c in "aeiou"]. :: ['o']
+In Python, the value of [len(w) for w in "to be or not".split()]. :: [2, 2, 2, 3]
 In Python, the value of nums after nums = [1, 2, 3]; nums[0] += 10. :: [11, 2, 3]
 In Python, the value of total after a loop adds each mark of [88, 72, 95] to total, starting from 0. :: 255
-In Python, the value of round(sum(m) / len(m), 1) for m = [88, 72, 95]. :: 85.0
-In Python, the value of list(zip([1, 2], ["a", "b"])). :: [(1, 'a'), (2, 'b')]
+In Python, the output of for row in [[1, 2], [3, 4]]: print(sum(row)), as two lines. :: 3, then 7
+In Python, the value of [p[0] for p in [(3, 4), (5, 6)]]. :: [3, 5]
 In Python, the value of [x + y for x, y in [(1, 2), (3, 4)]]. :: [3, 7]
 
 ## 400
 In Python, the value of [n**2 for n in range(1, 11)][-1]. :: 100
 In Python, the value of sum([n**2 for n in range(1, 4)]). :: 14
-In Python, the value of [[0] * 2 for _ in range(2)]. :: [[0, 0], [0, 0]]
-In Python, the value of the list comprehension [i * j for i in range(1, 3) for j in range(1, 3)]. :: [1, 2, 2, 4]
-In Python, the value of [[i * j for j in range(1, 3)] for i in range(1, 3)]. :: [[1, 2], [2, 4]]
+In Python, the value of [n**2 for n in range(1, 11)][4]. :: 25
+In Python, the value of len([n**2 for n in range(1, 11) if n % 2 == 0]). :: 5
+In Python, the value of [n**2 for n in range(1, 11) if n**2 > 50]. :: [64, 81, 100]
 In Python, the value of [x if x > 0 else 0 for x in [3, -1, 2]]. :: [3, 0, 2]
-In Python, the output of nums = [1, 2, 3]; nums.append(nums.pop(0)); print(nums). :: [2, 3, 1]
-In Python, the output of nums = [5, 3, 8]; nums.insert(-1, 0); print(nums). :: [5, 3, 0, 8]
-In Python, the value of nums after nums = [1, 2, 3]; nums += [4]. :: [1, 2, 3, 4]
-In Python, the value of nums after nums = [1, 2]; nums += "ab". :: [1, 2, 'a', 'b']
-In Python, the error from [1, 2] + (3, 4). :: TypeError
-In Python, the value of [10, 20, 30, 40, 50][4:1:-1]. :: [50, 40, 30]
-In Python, the value of [10, 20, 30, 40, 50][-2::-2]. :: [40, 20]
+In Python, the value of fruit after fruit = ["apple", "banana"]; fruit.append("cherry"); fruit.insert(0, "kiwi"); fruit.sort(). :: ['apple', 'banana', 'cherry', 'kiwi']
+In Python, the output of nums = [7, 3, 9]; last = nums.pop(); nums.insert(0, last); print(nums). :: [9, 7, 3]
+In Python, the value of nums after nums = [5, 3, 8]; nums.remove(3); nums.insert(1, 4); nums.sort(). :: [4, 5, 8]
+In Python, the value of [10, 20, 30, 40, 50][:3][::-1]. :: [30, 20, 10]
+In Python, the value of [10, 20, 30, 40, 50][::-1][-2:]. :: [20, 10]
+In Python, the value of nums after nums = [1, 2, 3], then for i, v in enumerate(nums): nums[i] = v * 10. :: [10, 20, 30]
+In Python, the value of total after total = 0; for row in [[1, 2, 3], [4, 5, 6]]: for value in row: total += value. :: 21
 In Python, the value of [10, 20, 30, 40, 50][1:4][::-1]. :: [40, 30, 20]
-In Python, the output of a = [1, 2, 3]; b = a; a = a + [4]; print(b). :: [1, 2, 3]
-In Python, the output of a = [1, 2, 3]; b = a; a += [4]; print(b). :: [1, 2, 3, 4]
-In Python, the output of grid = [[0] * 2] * 2; grid[0][0] = 1; print(grid). :: [[1, 0], [1, 0]]
-In Python, the value of max([[1, 9], [2, 0]]). :: [2, 0]
-In Python, the value of sorted([(2, "b"), (1, "z"), (2, "a")]). :: [(1, 'z'), (2, 'a'), (2, 'b')]
-In Python, the value of max(["Sara", "Omar", "Lina"], key=len). :: 'Sara' (the first of the longest)
-In Python, the value of sorted([-3, 2, -1], key=abs). :: [-1, 2, -3]
+In Python, the smallest value found by small = data[0], then for x in data: if x < small: small = x, with data = [12, 7, 22, 5, 18]. :: 5
+In Python, the value of grid[2][0] + grid[0][2] for grid = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]. :: 10
+In Python, the two lines printed by for row in [[1, 2], [3, 4]]: for v in row: print(v * 2, end=" "), with print() after each row. :: 2 4, then 6 8
+In Python, the value of [[1, 2, 3], [4, 5, 6]][1][1:]. :: [5, 6]
+In Python, the value of [[1, 2, 3], [4, 5, 6]][-1][::-1]. :: [6, 5, 4]
+In Python, the value of [sum(row) for row in [[1, 2, 3], [4, 5, 6]]]. :: [6, 15]
+In Python, the value of [max(row) for row in [[3, 9], [8, 2]]]. :: [9, 8]
 In Python, the value of [1, 2, 3, 4, 5][::-1][1:3]. :: [4, 3]
 In Python, the value of len([1, [2, 3], [4, [5, 6]]]). :: 3
 In Python, the value of [1, [2, 3], [4, [5, 6]]][2][1][0]. :: 5
-In Python, the value of t after t = (1, [2, 3]); t[1].append(4). :: (1, [2, 3, 4])
-In Python, the value of rest after first, *rest = [1, 2, 3]. :: [2, 3]
-In Python, the value of start after *start, last = "abcd". :: ['a', 'b', 'c']
-In Python, the value of [1, 2, 3].index(3) + [3, 2, 1].index(3). :: 2
-In Python, the value of list(range(5))[-2:]. :: [3, 4]
+In Python, the value of sum([m for m in [88, 55, 72, 60, 41] if m >= 60]). :: 220
+In Python, the value of x after point = (3, 4); x, y = point; x = x * 2. :: 6
+In Python, the value of [x * 2 for x, y in [(1, 2), (3, 4)]]. :: [2, 6]
+In Python, the value of [i + m for i, m in enumerate([10, 20, 30])]. :: [10, 21, 32]
+In Python, the value of count after count = 0; for i, m in enumerate([60, 70, 50]): if m >= 60: count += i. :: 1
 In Python, the value of len([n for n in range(100) if n % 10 == 0]). :: 10
 In Python, the value of [n for n in range(1, 30) if n % 2 and n % 3 == 0]. :: [3, 9, 15, 21, 27]
-In Python, the value of sum(list(range(1, 101))). :: 5050
+In Python, the value of sum([n for n in range(1, 101) if n % 2 == 0]). :: 2550
 In Python, the value of [len(row) for row in [[1], [2, 3], []]]. :: [1, 2, 0]
-In Python, the value of sum([[1, 2], [3]], []). :: [1, 2, 3]
-In Python, the value of [a * b for a, b in zip([1, 2, 3], [4, 5, 6])]. :: [4, 10, 18]
+In Python, the value of len([n for n in range(50) if n % 7 == 0]). :: 8
+In Python, the value of [n * n for n in [3, -3, 2] if n > 0]. :: [9, 4]
 In Python, the sum of the main diagonal of [[2, 0, 1], [4, 3, 0], [1, 5, 6]]. :: 11
 In Python, the value of [row[1] for row in [[1, 2, 3], [4, 5, 6], [7, 8, 9]]]. :: [2, 5, 8]
-In Python, the value of [[r[i] for r in [[1, 2], [3, 4]]] for i in range(2)]. :: [[1, 3], [2, 4]]
+In Python, the value of sum(data) / len(data) for data = [88, 72, 95, 60]. :: 78.75
 In Python, how many times print runs in for row in g: for v in row: print(v), with g = [[1, 2, 3], [4, 5]]. :: 5
-In Python, the value of nums after nums = [1, 2, 3, 4]; del nums[::2]. :: [2, 4]
-In Python, the value of nums after nums = [1, 2, 3, 4, 5]; nums[1:4] = []. :: [1, 5]
-In Python, the output of nums = [3, 1, 2]; print(sorted(nums), nums). :: [1, 2, 3] [3, 1, 2]
-In Python, the output of nums = [3, 1, 2]; print(nums.sort(), nums). :: None [1, 2, 3]
+In Python, the value of marks after marks = [88, 72, 95, 60]; marks[1] = 75; marks.sort(). :: [60, 75, 88, 95]
+In Python, the value of last after marks = [88, 72, 95, 60]; marks.sort(); last = marks.pop(). :: 95
+In Python, the value of len(fruit) after fruit = ["apple"]; fruit.append("fig"); fruit.insert(0, "kiwi"); fruit.pop(). :: 2
+In Python, the value of [[1, 2], [3, 4], [5, 6]][1:][0][1]. :: 4
 In Python, the value of big after big = data[0], then for x in data: if x > big: big = x, with data = [-5, -2, -9]. :: -2
 In Python, the reason big = 0 is a bad start for a "find the largest without max()" loop. :: It gives 0 when every value is negative
-In Python, the value of [1, 2, 3] * 0. :: []
-In Python, the value of [[]] * 3. :: [[], [], []]
-In Python, the value of (1, 2) * 2. :: (1, 2, 1, 2)
-In Python, the type of the value (1,). :: tuple
-In Python, the value of list("hi") + list((1,)). :: ['h', 'i', 1]
+In Python, the value of [len(w) for w in ["Sara", "Omar", "Ada"]]. :: [4, 4, 3]
+In Python, the value of [w[0] for w in ["Sara", "Omar", "Lina"]]. :: ['S', 'O', 'L']
+In Python, the value of [n if n % 2 == 0 else -n for n in range(1, 5)]. :: [-1, 2, -3, 4]
+In Python, the value of ["a", "b", "c"][1:][0]. :: 'b'
+In Python, the value of nums[1:3] after nums = [10, 20, 30, 40, 50]; nums[2] = 99. :: [20, 99]
 In Python, the value of [2 ** i for i in range(5)]. :: [1, 2, 4, 8, 16]
-For the Python list drawn here, what is nums[::2]? {img:arr-py.svg} :: [7, 9, 12]
+In Python, the value of [n for n in range(1, 20) if n % 4 == 0 and n % 3 == 0]. :: [12]
 
 ## 500
-In Python, the output of a = [1, 2, 3]; b = a; b[0] = 9; print(a[0]). :: 9
-In Python, the output of a = [[1], [2]]; b = a[:]; b[0].append(5); print(a). :: [[1, 5], [2]]
-In Python, the output of a = [[1], [2]]; b = a[:]; b[0] = [7]; print(a). :: [[1], [2]]
-In Python, the output of grid = [[0] * 3 for _ in range(2)]; grid[0][1] = 5; print(grid). :: [[0, 5, 0], [0, 0, 0]]
-In Python, the output of row = [0] * 3; g = [row, row]; g[1][2] = 7; print(g). :: [[0, 0, 7], [0, 0, 7]]
-In Python, what happens with t = (1, [2]); t[1] += [3]. :: TypeError is raised, yet t becomes (1, [2, 3])
-In Python, the value of nums after nums = [1, 2, 3], then for x in nums: nums.remove(x). :: [2]
-In Python, the value of nums after nums = [1, 2, 3]; nums[1:2] = [7, 8, 9]. :: [1, 7, 8, 9, 3]
-In Python, the value of nums after nums = [1, 2, 3]; nums[3:] = [4, 5]. :: [1, 2, 3, 4, 5]
-In Python, the value of nums after nums = [1, 2, 3]; nums[:0] = [0]. :: [0, 1, 2, 3]
-In Python, the value of [x for x in range(5)][-1:-6:-2]. :: [4, 2, 0]
-In Python, the value of [[x, y] for x in "ab" for y in range(2)][-1]. :: ['b', 1]
-In Python, the value of len([(i, j) for i in range(4) for j in range(i)]). :: 6
-In Python, the value of [n for n in range(2, 20) if all(n % d for d in range(2, n))]. :: [2, 3, 5, 7, 11, 13, 17, 19]
-In Python, the value of sum([[1, 2], [3, 4]][i][i] for i in range(2)). :: 5
+In Python, the value of fruit after fruit = ["apple", "banana"]; fruit.append("cherry"); fruit.insert(0, "kiwi"); fruit.remove("banana"); last = fruit.pop(); fruit.sort(). :: ['apple', 'kiwi']
+In Python, the output of nums = [4, 1, 3]; nums.sort(); nums.insert(1, nums.pop()); print(nums). :: [1, 4, 3]
+In Python, the value of out after out = [], then for row in [[1, 2], [3, 4]]: out.append(row[0] * row[1]). :: [2, 12]
+In Python, the value of total after total = 0; for i, row in enumerate([[1, 2], [3, 4], [5, 6]]): total += row[i % 2]. :: 10
+In Python, the diagonal sum total += grid[i][i] for i in range(3), starting from 0, with grid = [[5, 1, 0], [2, 6, 1], [3, 4, 7]]. :: 18
+In Python, the value of [grid[i][i] for i in range(3)] for grid = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]. :: [1, 5, 9]
+In Python, the value of [[1, 2, 3], [4, 5, 6]][1][::-1][1:]. :: [5, 4]
+In Python, the value of [row[1:] for row in [[1, 2, 3], [4, 5, 6]]]. :: [[2, 3], [5, 6]]
+In Python, the value of [row[0] + row[-1] for row in [[1, 2, 3], [4, 5, 6]]]. :: [4, 10]
+In Python, the value of count after count = 0; for row in [[1, 2, 3], [4, 5, 6]]: for v in row: if v % 2 == 0: count += 1. :: 3
+In Python, the two lines printed by for row in [[1, 2, 3], [4, 5, 6]]: for v in row[::-1]: print(v, end=" "), with print() after each row. :: 3 2 1, then 6 5 4
+In Python, the value of pos after pos = 0, then for i, v in enumerate(data): if v > data[pos]: pos = i, with data = [12, 7, 22, 5, 18]. :: 2
+In Python, the value of max(data) - min(data) + len(data) for data = [12, 7, 22, 5, 18]. :: 22
+In Python, the average sum(data) / len(data) after data = [12, 7, 22, 5, 18]; data.remove(22). :: 10.5
+In Python, the average sum(data) / len(data) after data = [12, 7, 22, 5, 18]; data.pop(); data.append(4). :: 10.0
 In Python, the sum of grid[i][2 - i] for i in range(3), with grid = [[2, 0, 1], [4, 3, 0], [1, 5, 6]]. :: 5
-In Python, the value of max([3, 1, 4, 1, 5], key=lambda x: -x). :: 1
-In Python, the value of sorted("banana")[::-1][:3]. :: ['n', 'n', 'b']
-In Python, the value of [1, 2, 3, 4][1:3] * 2. :: [2, 3, 2, 3]
-In Python, the value of the list slice list(range(10))[2:8:3]. :: [2, 5]
-In Python, the value of [10, 20, 30][-4:2]. :: [10, 20]
-In Python, the value of [10, 20, 30][::-1].index(10). :: 2
+In Python, the value of [n**2 for n in range(1, 11) if n % 3 == 0][::-1]. :: [81, 36, 9]
+In Python, the value of [n for n in range(1, 31) if n % 2 == 0 and n % 5 == 0]. :: [10, 20, 30]
+In Python, the value of len([n for n in range(1, 101) if n**2 < 50]). :: 7
+In Python, the value of sum([n for n in range(1, 21) if n % 3 == 0 or n % 5 == 0]). :: 98
+In Python, the value of [w.upper() for w in "Sara,Omar,Lina".split(",") if "r" in w]. :: ['SARA', 'OMAR']
+In Python, the value of sum([len(w) for w in "to be or not to be".split()]). :: 13
 In Python, the output of nums = [4, 5, 6], then for i, v in enumerate(nums): nums[i] = v * i, then print(nums). :: [0, 5, 12]
-In Python, the value of sum(nums[i] * nums[-1 - i] for i in range(3)) with nums = [1, 2, 3]. :: 10
-In Python, the value of c after a, (b, c) = 1, (2, 3). :: 3
-In Python, the value of [*range(3), *"ab"]. :: [0, 1, 2, 'a', 'b']
-In Python, the value of the tuple comparison (1, 2, 3) < (1, 2). :: False
-In Python, the value of [2, 1] > [1, 9, 9]. :: True
-In Python, the value of sorted([[2, 1], [1, 9], [1, 2]]). :: [[1, 2], [1, 9], [2, 1]]
-In Python, the value of [len(x) for x in ["ab", [1, 2, 3], (4,)]]. :: [2, 3, 1]
-In Python, the value of [1, 2, 3].pop() + [1, 2, 3].pop(0). :: 4
-In Python, the output of nums = [1, 2, 3]; print(nums.pop(), nums.pop(), nums). :: 3 2 [1]
-In Python, the value of nums after nums = [5, 1, 4]; nums.append(nums.sort()). :: [1, 4, 5, None]
-In Python, what print(nums) shows after nums = [1, 2]; nums.append(nums). :: [1, 2, [...]] (the list contains itself)
-In Python, the value of [5, 6, 7][[0, 2, 1][1]]. :: 7
+In Python, the value of [m for m in [88, 72, 95, 60] if m > sum([88, 72, 95, 60]) / 4]. :: [88, 95]
+In Python, the two lines printed by for i, f in enumerate(["apple", "banana"]): print(i, f.upper()). :: 0 APPLE, then 1 BANANA
+In Python, the value of (x ** 2 + y ** 2) ** 0.5 after x, y = (3, 4). :: 5.0
+In Python, the value of [x for x, y in [(1, 5), (2, 3), (3, 8)] if y > 4]. :: [1, 3]
+In Python, the value of sum([x * y for x, y in [(1, 2), (3, 4), (5, 6)]]). :: 44
+In Python, the value of [p[1] for p in [(3, 4), (5, 6)]][::-1]. :: [6, 4]
+In Python, the value of nums after nums = [5, 3, 8, 1]; nums.sort(); nums[0] = nums[-1]. :: [8, 3, 5, 8]
+In Python, the value of nums after nums = [1, 2, 3]; nums.append(nums[0] + nums[-1]); nums.remove(2). :: [1, 3, 4]
+In Python, the value of nums after nums = [3, 3, 3]; nums.remove(3); nums.append(4). :: [3, 3, 4]
+In Python, the value of nums[-2] after nums = [], then for n in range(1, 6): nums.append(n * n). :: 16
+In Python, the output of nums = [], then for n in range(3): nums.insert(0, n), then print(nums). :: [2, 1, 0]
+In Python, the output of rev = [], then for x in [10, 20, 30]: rev.insert(0, x), then print(rev[1:]). :: [20, 10]
 In Python, the value of [[1, 2], [3, 4]][1][::-1][0]. :: 4
 In Python, the value of [x * y for x, y in enumerate([5, 6, 7])]. :: [0, 6, 14]
-In Python, the value of list(zip(*[[1, 2, 3], [4, 5, 6]])). :: [(1, 4), (2, 5), (3, 6)]
-In Python, the value of sum(x for row in [[1, 2], [3, 4]] for x in row if x % 2). :: 4
+In Python, the value of [10, 20, 30, 40, 50][1:-1][::-1][0]. :: 40
+In Python, the value of [[1, 2], [3, 4]][-1][-1] * [[1, 2], [3, 4]][0][0]. :: 4
 In Python, the value of [row[::-1] for row in [[1, 2], [3, 4]]][::-1]. :: [[4, 3], [2, 1]]
 In Python, the value of [i for i, v in enumerate([3, 8, 8, 1]) if v == 8]. :: [1, 2]
-In Python, the value of [n % 3 for n in range(7)].count(0). :: 3
-In Python, the value of len(list(range(3, 30, 3))). :: 9
-In Python, the value of nums after nums = [3, 1, 2]; nums = nums.sort(). :: None
-In Python, the value of sorted([3, 1, 2]).reverse(). :: None
-In Python, the value of [10, 20, 30, 40][True]. :: 20
-In Python, the error from [1, 2, 3][1.0]. :: TypeError (list indices must be integers)
-In Python, the value of 3 in [[1, 2, 3], [4]]. :: False
-In Python, the value of [1, 2, 3][::-1] == list(reversed([1, 2, 3])). :: True
+In Python, the value of len([[1, 2], [3]][0]) + len([[1, 2], [3]]). :: 4
+In Python, the output of grid = [[1, 2], [3, 4]]; grid[1][0] = 9; print(grid). :: [[1, 2], [9, 4]]
+In Python, the output of grid = [[1, 2], [3, 4]]; grid[0] = [0, 0]; print(grid[0][1] + grid[1][1]). :: 4
+In Python, the value of [n % 3 for n in range(7)]. :: [0, 1, 2, 0, 1, 2, 0]
+In Python, the value of [i for i in range(1, 6) if i % 2 == 1][1:]. :: [3, 5]
+In Python, the value of [m for i, m in enumerate([88, 72, 95, 60]) if i % 2 == 0]. :: [88, 95]
+In Python, the average of the marks 60 or above in [80, 55, 70, 60, 41], found with a comprehension, sum and len. :: 70.0
+In Python, the value of [m for m in [88, 72, 95, 60] if m >= 70][::-1]. :: [95, 72, 88]
 In Python, the average sum(data) / len(data) after data = [10, 20]; data.append(60). :: 30.0
 In Python, the value of [m for m in [88, 55, 72, 60, 41] if m >= 60][-1]. :: 60

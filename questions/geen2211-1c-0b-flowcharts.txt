@@ -96,16 +96,16 @@ In "Find out if a number is divisible by 5," the decision checks this. :: Whethe
 In "Display the largest of three numbers," the flowchart uses this many numeric variables. :: 4 (nNum1, nNum2, nNum3, nLargest)
 The variable naming prefix used in the slides' flowcharts, as in nNumber. :: n (for numeric)
 The variable in "Check if the age is negative." :: nAge
-In "Check if the age is negative," the decision tests this. :: Is nAge less than 0?
+In the slides' "Check if the Age is Negative" flowchart, the first decision asks this. :: Is nAge = 0?
 The example flowchart that shows a typical morning in this person's life. :: A student
 The example program whose flowchart and pseudocode double a number does this calculation. :: Multiplies the number by 2
 In "Display the product of 2 and a specified number," the process box does this. :: Multiplies the number by 2
 The formula for converting Fahrenheit to Celsius in the flowchart example. :: C = (F − 32) × 5/9
 The formula for the area of a circle in the flowchart example. :: Area = π × r²
 In "Display the sum of five numbers," the flowchart adds this many inputs. :: 5
-In "Count the number of odd and even numbers," the flowchart keeps this many counters. :: 2
+Besides nNumber, the slides' "Count the Number of Odd and Even Numbers" flowchart declares these three numeric counters. :: nOdd, nEven and nCounter
 In "Display the day of the week," the input is a number and the output is this. :: The name of the day
-The example that finds whether the first number divides the second uses this operation. :: The remainder (modulus)
+The slides' "Check if First Number is Divisible by the Second" decision uses this operator between nFirst and nSecond. :: % (remainder)
 In "Display the highest of any ten numbers," this is compared with each new number. :: The highest so far
 "Display the square of the first 100 natural numbers" repeats a step this many times. :: 100
 The kind of storage the slides list floppy drives under. :: External storage
@@ -134,7 +134,7 @@ In "Is the number divisible by 5?", the answer for 35. :: Yes
 In "Is the number divisible by 5?", the answer for 52. :: No
 In "Display the largest of three numbers," the output for 4, 9 and 2. :: 9
 In "Display the lowest of three numbers," the output for 4, 9 and 2. :: 2
-In "Check if the age is negative," the result for an age of −3. :: Negative (yes)
+In "Check if the age is negative," the result for an age of −3. :: It displays "Age cannot be Negative"
 In "Check if the first number is divisible by the second," the result for 20 and 4. :: Divisible (yes)
 In "Check if the first number is divisible by the second," the result for 20 and 6. :: Not divisible (no)
 Fahrenheit 212 converts to this in Celsius. :: 100
@@ -148,14 +148,14 @@ The sum of the first ten odd numbers. :: 100
 The first ten odd numbers end with this number. :: 19
 The square of the 100th natural number, the last value in that flowchart. :: 10,000
 For the inputs 3, 8, 5, 6 and 7, the odd-and-even counter flowchart reports this. :: 3 odd and 2 even
-The day-of-the-week flowchart needs this many decisions to cover all days from a number. :: 6 (or 7)
+The day-of-the-week flowchart needs this many decisions to cover all days from a number. :: 7 (nNum = 1 to 7)
 A flowchart decision gives "Yes" for 15 divided by 5 because the remainder is this. :: 0
 The product of ten even numbers flowchart starts nProduct at this value, not 0. :: 1
-The highest-of-ten flowchart should start the highest value as this. :: The first number entered
-A counter that counts ten numbers starts at this value. :: 0 (or 1)
+In the slides' "Display the Highest of any Ten Numbers" flowchart, nLargest starts at this value. :: 0
+In the slides' "Count the Number of Odd and Even Numbers" flowchart, nCounter starts at this value. :: 1
 In a flowchart, a loop is drawn as a flow line going back to this. :: An earlier step (above the decision)
 In a flowchart, the loop stops when this symbol's answer changes. :: Decision
-The average of students' marks is found by dividing the total by this. :: The number of students
+In the slides' "Calculate the Average Marks of Students" flowchart, nTotal is divided by this number to get nAverage. :: 500
 Two flow lines leave the "Is the age negative?" decision because there are this many answers. :: 2
 The symbol that a print step uses in the slides' symbol table: Display or Print or this. :: Output
 The symbol in a flowchart that cannot have a line going into it at the start. :: Start
@@ -188,14 +188,14 @@ To convert −40 °F to Celsius, the answer is this. :: −40
 The product of the first ten even numbers starts 2 × 4 × 6 and ends with this number. :: 20
 The product of the first three even numbers. :: 48
 The product of the first five even numbers. :: 3,840
-The average of 70, 80 and 90 in "Calculate the average marks." :: 80
-The sum of the squares of the first 3 natural numbers. :: 14
-The sum of the squares of the first 10 natural numbers. :: 385
-In "Count odd and even numbers," the test that decides odd. :: Remainder after dividing by 2 is 1
-A flowchart to find the highest of ten numbers needs this many comparisons. :: 9
+In the slides' average-marks flowchart, nAverage = nTotal / 500. A student whose 5 marks total 450 gets this nAverage. :: 0.9
+In the slides' squares flowchart, nNum = nNum + 1 runs before the test "Is nNum <= 100?"; nNum's value when the loop stops. :: 101
+In the slides' "Check if the Age is Negative" flowchart, the message displayed for an age of 0. :: Age cannot be zero
+In "Count odd and even numbers," the test that decides odd. :: The No branch of "Is nNumber %2 = 0?" (remainder not 0)
+In the slides' highest-of-ten flowchart, the decision "Is nNumber > nLargest?" is checked this many times. :: 10
 A flowchart that finds the largest of 3 distinct numbers needs at least this many comparisons. :: 2
-The "largest of three" flowchart for 5, 5 and 2 might fail if it uses this kind of comparison only. :: Strict greater-than (>)
-The flowchart error when a loop's decision never becomes false. :: Infinite loop
+The slides' largest-of-three flowchart displays this for the inputs 5, 5 and 2. :: 5
+In the slides' "Product of Ten Even Numbers" flowchart, nNumber's value after the loop ends. :: 22
 A flowchart for "Display the square of the first 100 natural numbers" needs a counter and this symbol to repeat. :: Decision (loop test)
 The flowchart variable used in "Display the product of ten even numbers" to count evens. :: nEven
 The flowchart variable that holds the running product in that same example. :: nProduct
@@ -210,14 +210,14 @@ The slides' guideline for a complex flowchart, to keep it readable. :: Use conne
 A good flowchart has a ___ start and finish. :: Logical
 Pseudocode for "If the number is divisible by 5, print 'Yes'" is written in this kind of language. :: English-like
 In "Calculate the average marks of students," these two values are kept as the loop runs. :: The total and the count
-In "Display the day of the week," input 1 commonly maps to this day. :: Sunday (or Monday)
+In "Display the day of the week," input 1 maps to this day in the slides. :: Sunday
 The temperature formula the flowchart uses can be rearranged to give Fahrenheit as this. :: F = C × 9/5 + 32
 37 °C converts to this in Fahrenheit. :: 98.6
 The area of a circle of radius 7, using π = 22/7. :: 154
 The circumference is not asked in the circle flowchart; the area uses radius this many times. :: Twice (r × r)
 The four major operations of a computer, in order, for a sum program: read numbers, add, ___, save. :: Print the result (output)
 The kind of storage where a program you just saved to disk sits. :: External (persistent) storage
-The kind of storage where a program runs. :: Internal storage (main memory)
+Besides drawing them, the slides' objectives say you should understand how to do this to flowcharts. :: Interpret them
 Translation software turns code into this language. :: Machine language
 A program that runs but prints wrong answers has a ___ error, not a syntax error. :: Logic
 The slides' name for checking each flowchart step with a pen and test values. :: Desk-checking (walking through)
@@ -251,44 +251,44 @@ The number of major computer operations in the slides. :: 4
 The guideline letter in the slides that says to test the flowchart with simple test data. :: j
 The phase that the flowcharting slides call "may be the most difficult." :: Understanding the problem
 The flowchart for "the product of ten even numbers" ends with nProduct equal to this. :: 3,715,891,200
-The sum of the squares of the first 100 natural numbers. :: 338,350
-The average of the first 100 natural numbers. :: 50.5
-The sum of the first 100 natural numbers. :: 5,050
-The number of times the decision is checked in a loop that runs 10 times. :: 11
-In a flowchart that counts down from 10 to 1, the decision usually tests this. :: Is the counter greater than 0 (or at least 1)?
+In the slides' "Average of First Ten Odd Numbers" flowchart, the value of nNumber when the loop ends. :: 21
+If the slides' "Average of First Ten Odd Numbers" flowchart tested "Is nOdd < 5?" instead, it would display this average. :: 5
+If the slides' "Product of Ten Even Numbers" flowchart tested "Is nEven < 4?" instead, it would display this. :: 384
+In the slides' "Product of Ten Even Numbers" flowchart, the decision "Is nEven < 10?" is checked this many times. :: 10
+The slides' highest-of-ten flowchart starts nLargest at 0. Its output when all ten numbers entered are negative. :: 0
 For the inputs 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, the odd-and-even counter reports this. :: 5 odd and 5 even
-The largest-of-three flowchart can be written with 3 comparisons by first finding this. :: The larger of the first two
+In the slides' lowest-of-three flowchart, for 6, 6 and 8: the answer to "Is nNum1 < nNum2?" and the number displayed. :: No; it displays 6
 In the Fahrenheit-to-Celsius flowchart, 0 °F gives this, to one decimal place. :: −17.8
 The Celsius value at which Celsius and Fahrenheit read the same number. :: −40
 The area of a circle of radius 0.5, using π = 3.14. :: 0.785
 If the radius doubles, the circle's area becomes this many times bigger. :: 4
 The flowchart symbol used for a "page-off" link. :: Off-page connector
 The flowchart verb Read belongs in the same symbol as this verb: Get or Display. :: Get
-The flowchart where an input of 0 for both numbers would cause a problem with division. :: Check if the first number is divisible by the second
-The kind of check that stops a "divisible by the second number" flowchart from crashing. :: Checking the second number is not zero
+The slides' temperature flowchart computes ((nTemp*9)/5)+32 when cScale is not "F". The result for nTemp = −10. :: 14
+In the slides' "Calculate the Average Marks of Students" flowcharts, the total number of marks accepted for all students. :: 100 (20 students × 5 marks)
 Internal storage is described in the slides by this pair of words. :: Volatile, inside the computer
 External storage is described in the slides by these words. :: Persistent, outside the computer
 The phase where the user finally starts using the program. :: Deploy the program into production
 The programming phases the flowcharting lesson leaves for later. :: Coding, translating, testing and deploying
-Software that translates and runs a program one line at a time. :: Interpreter
-The difference between a compiler and an interpreter: a compiler translates this. :: The whole program at once
+In the slides' average-marks example, the name of the separate chart called inside the main loop. :: CalculateAvg
+The word in the terminal symbol that ends the slides' CalculateAvg chart, instead of Stop. :: Return
 A flowchart that never reaches Stop for some inputs breaks this guideline. :: Logical start and finish
 The two ways the slides say flowcharts graphically represent problems. :: Sequential steps and decision choices
 The flowchart advantage closest to "a blueprint." :: Efficient coding
 The flowchart limitation closest to "redrawing completely." :: Alterations and modifications
 The variable list for "largest of three" written in the first box of the flowchart: numeric nNum1, nNum2, nNum3 and this. :: nLargest
-The variable list for "lowest of three" ends with this variable. :: nLowest
-The day-of-the-week flowchart gives this for an input of 8 if it has an error branch. :: Invalid day
+The note under the slides' "Display the Lowest of the Three Numbers" chart lists nNum1, nNum2, nNum3 and this variable as numeric. :: nLowest
+The day-of-the-week flowchart gives this for an input of 8 if it has an error branch. :: "Enter a number between 1 and 7. Try again."
 The output of the largest-of-three flowchart for −1, −5 and −3. :: −1
 The output of the lowest-of-three flowchart for −1, −5 and −3. :: −5
 The ten numbers 3, 9, 2, 14, 7, 1, 11, 6, 13, 8: the highest. :: 14
-In a pseudocode loop "repeat 5 times: total = total + 3" starting at 0, the final total. :: 15
-In a pseudocode loop that doubles x three times starting at 1, the final x. :: 8
-The pseudocode "if n mod 2 = 0 then print Even else print Odd" prints this for 0. :: Even
-The pseudocode "if n mod 5 = 0 then print Yes" prints nothing for this input among 25, 30, 33. :: 33
+The slides' "Count the Number of Odd and Even Numbers" flowchart accepts this many numbers before displaying nOdd and nEven. :: 50
+In the slides' day-of-week flowchart (1 = Sunday), an input of 5 gets this many No answers, then displays this day. :: 4; Thursday
+In the slides' odd/even counting flowchart, an input of 0 takes this branch of "Is nNumber %2 = 0?" and adds 1 to this counter. :: Yes; nEven
+Of 25, 30 and 33, the input for which the slides' divisible-by-5 flowchart displays "Not Divisible by 5". :: 33
 The best symbol to describe a calculation more clearly without changing the flow. :: Annotation
 In the slides, the flow line rule for terminals: only this many lines. :: One
-The pseudocode "set x to 10; while x > 0, subtract 3 from x" ends with x equal to this. :: −2
+In the slides' "Check if First Number is Divisible by the Second" flowchart, the output for nFirst = 4 and nSecond = 12. :: Not Divisible
 This flowchart reads B = 2 and E = 5. What does it print? {img:fc-power.svg} :: 32
 This flowchart reads 4071. What does it print? {img:fc-digits.svg} :: 4 (it counts the digits)
 What goes wrong when this flowchart runs? {img:fc-forever.svg} :: It never stops (I is never increased)

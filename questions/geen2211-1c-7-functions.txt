@@ -28,10 +28,10 @@ In C, the only parameter-passing method the C language directly supports. :: Cal
 In C, the related language the slides name as directly supporting call by reference. :: C++
 In C, files ending in .h that hold the prototypes of library functions. :: Header files
 In C, the directive that loads a header file. :: #include
-In C, the header file that declares sqrt and pow. :: math.h
+In C, the two standard header files the Functions slides list as examples of headers with library prototypes. :: <stdlib.h> and <math.h>
 In C, the tool that handles lines starting with # before the code is compiled. :: The preprocessor
 In C, the name for commands such as #include and #define. :: Preprocessor directives
-In C, the preprocessor directive used to define a constant or a macro. :: #define
+In C, the other preprocessor directive, besides #include, that the slides say will be studied. :: #define
 In C, the line that loads your own header file named my.h. :: #include "my.h"
 In C, the line that loads the standard header stdio.h. :: #include <stdio.h>
 In C, the math.h library function that computes a square root. :: sqrt
@@ -42,7 +42,7 @@ In C, the name for A calling B while B calls C. :: Nested function calls
 In C, the thing the function called last does first in a chain of nested calls. :: Returns
 In C, hiding the inner details of a function from the code that uses it. :: Abstraction
 In C, the word for a program built from separate functions, each doing one job. :: Modular
-In C, the keyword inside int main(___) that says main takes no arguments. :: void
+In C, where function prototypes are usually written in a program. :: At the beginning, ahead of all functions (including main)
 In C, the first item in a function definition, before the function's name. :: The return-value type
 In C, the kind of variable a function's parameter is inside that function. :: Local
 In C, the moment when a function's local variables stop existing. :: When the function returns
@@ -74,8 +74,8 @@ In C, the value an int parameter receives when the call passes 7.9. :: 7 (the fr
 In C, the output of void change(int x) { x = 99; } with int a = 5; change(a); printf("%d", a);. :: 5
 In C, the output of int change(int x) { x = x / 2; return x; } with int a = 10, b = change(a); printf("%d %d", a, b);. :: 10 5
 In C, the reason a function interchange(x, y) that swaps its two int parameters leaves the caller's x and y unchanged. :: Call by value: it swaps copies
-In C, the parameter list that lets a swap function really swap the caller's two ints. :: void swap(int *a, int *b)
-In C, the call that passes the addresses of x and y to swap. :: swap(&x, &y);
+In C, what the slides' void div7(int n) prints for div7(50). :: 50 not divisible by 7
+In C, the value returned by the slides' int div7(int n), which sets flag = 0 when n % 7 == 0 and 1 otherwise, for div7(42). :: 0
 In C, the output when global int A = 1; and void myProc(void) { A = 2; }, and main calls myProc() and then prints A. :: 2
 In C, the output when global int A = 1; and void myProc(void) { int A = 2; }, and main calls myProc() and then prints A. :: 1
 In C, the effect a local variable has on a global variable with the same name inside its block. :: It hides it
@@ -84,76 +84,76 @@ In C, the way an array argument is written in a function call. :: Just its name,
 In C, what the compiler does with the 100 in the parameter float x[100]. :: Ignores it
 In C, the value an array name stands for when it is passed to a function. :: The address of its first element
 In C, true or false: a function that changes elements of an array parameter changes the caller's array. :: True
-In C, the output of int max(int a, int b) { return a > b ? a : b; } with printf("%d", max(4, 9));. :: 9
+In C, what the slides' compute_and_print_itax prints for an income of 40000. :: Income tax = Nil
 In C, the output of int sign(int x) { if (x > 0) return 1; if (x < 0) return -1; return 0; } with printf("%d", sign(-8));. :: -1
 In C, the output of void div7(int n) { if (n % 7 == 0) printf("yes"); else printf("no"); } with div7(49);. :: yes
 In C, the prototype of a function gcd that takes two ints and returns an int. :: int gcd(int, int);
-In C, the compiler complaint when a function is called before it is defined and has no prototype. :: Implicit declaration of the function
+In C, the tax the slides' compute_and_print_itax computes with 0.1*(income-50000) for an income of 55000. :: 500
 In C, where main() usually goes in a file that uses no prototypes. :: Last, after the functions it calls
-In C, the return type of main. :: int
-In C, the value main returns to say the program ended successfully. :: 0
+In C, the value the slides' int prime(int x) returns in test for x = 9. :: 1 (not prime)
+In C, the value of circle_area(2.0) when circle_area sets radius = d/2.0 and returns 3.14*radius*radius. :: 3.14
 In C, the output of int cube(int n) { return n * n * n; } with printf("%d", cube(3));. :: 27
 In C, the output of double half(double x) { return x / 2; } with printf("%.1f", half(5));. :: 2.5
 In C, the output of int half(int x) { return x / 2; } with printf("%d", half(5));. :: 2
 In C, the output of int f(void) { return 1; printf("X"); return 2; } with printf("%d", f());. :: 1
-In C, the name for statements after a return that can never run. :: Unreachable (dead) code
+In C, the value returned by double area(double r) { return (3.14*r*r); } for area(10.0). :: 314.0
 In C, the output of int isEven(int n) { return n % 2 == 0; } with printf("%d", isEven(10));. :: 1
 In C, the value of sqrt(49.0). :: 7.0
-In C, the value of pow(2, 5). :: 32.0
-In C, the value of fabs(-3.5). :: 3.5
-In C, the math.h function that rounds up to a whole number, turning 3.2 into 4.0. :: ceil
-In C, the math.h function that rounds down to a whole number, turning 3.8 into 3.0. :: floor
-In C, the gcc option usually needed on Linux to link the math.h functions. :: -lm
+In C, the output of int sum(int a, int b) { return a + b; } with printf("Sum = %d", sum(sum(1, 2), 3));. :: Sum = 6
+In C, the value of ncr(7, 0) using the slides' fact, whose loop for (i=1; i<=n; i++) leaves temp = 1 when n is 0. :: 1
+In C, the value b gets from b = change(a) when a = 7 and the slides' int change(int x) does x = x / 2 and returns x. :: 3
+In C, how many times main calls ncr in the slides' loop for (i=1; i<=m; i+=2) when m = 5. :: 3 (i = 1, 3, 5)
+In C, the output of void show(int n) { printf("%d", n); n = n + 1; printf("%d", n); } with int a = 4; show(a); printf("%d", a);. :: 454
 In C, the output of int sum(int n) { int s = 0, i; for (i = 1; i <= n; i++) s += i; return s; } with printf("%d", sum(4));. :: 10
 In C, the output of void line(int n) { int i; for (i = 0; i < n; i++) printf("-"); } with line(3); line(2);. :: ----- (5 dashes)
-In C, the name for recursion where A calls B, B calls C, and C calls A again. :: Indirect (mutual) recursion
+In C, the output of float myfunc(float r) { float a; a = 3.14159 * r * r; return a; } with printf("%.2f", myfunc(3));. :: 28.27
 In C, the output of int f(int x) { return x * 10; } with printf("%d", f(2) + f(3));. :: 50
 
 ## 300
 In C, the output of int fact(int n) { int t = 1, i; for (i = 1; i <= n; i++) t *= i; return t; } with printf("%d", fact(6));. :: 720
 In C, the value of ncr(6, 3) computed with factorials. :: 20
 In C, the output of int isPrime(int x) { int i; for (i = 2; i * i <= x; i++) if (x % i == 0) return 0; return x > 1; } with printf("%d%d%d", isPrime(1), isPrime(9), isPrime(13));. :: 001
-In C, the reason the prime-test function only tries divisors up to sqrt(x). :: In any factor pair, one factor is at most sqrt(x)
+In C, the condition in the slides' int prime(int x) while loop that keeps it trying divisors. :: (i <= sqrt(x)) && (test == 0)
 In C, the output of int f(int n) { if (n == 0) return 0; return n + f(n - 1); } with printf("%d", f(5));. :: 15
-In C, the output of int p(int b, int e) { return e == 0 ? 1 : b * p(b, e - 1); } with printf("%d", p(3, 4));. :: 81
-In C, the part of a recursive function that stops the recursion. :: The base case
-In C, the runtime failure caused by recursion that never reaches a base case. :: Stack overflow
-In C, the output of int g(int a, int b) { return b == 0 ? a : g(b, a % b); } with printf("%d", g(48, 36));. :: 12
-In C, the output of void swap(int *a, int *b) { int t = *a; *a = *b; *b = t; } with int x = 10, y = 5; swap(&x, &y); printf("%d %d", x, y);. :: 5 10
+In C, the income tax the slides' compute_and_print_itax computes for an income of 100000. :: 9000 (0.2*(100000-60000)+1000)
+In C, the number of return; statements the slides' compute_and_print_itax uses to end the function early. :: 3
+In C, the numbers the slides' prime program (j from 3 while j <= numb) reports as prime when it reads numb = 10. :: 3, 5 and 7
+In C, the value test returned by the slides' prime(x) for x = 25. :: 1
+In C, how many times the while loop body in the slides' prime(x) runs for x = 7. :: 1 (only i = 2, since 3 > sqrt(7))
 In C, the output of void square(int x[], int n) { int i; for (i = 0; i < n; i++) x[i] *= x[i]; } with int A[] = {1, 2, 3}; square(A, 3); printf("%d", A[2]);. :: 9
 In C, the output of void f(int a[], int b) { a[2] = 10; b = 10; } with int A[] = {1, 2, 3}, B[] = {1, 2, 3}; f(A, B[2]); printf("%d %d", A[2], B[2]);. :: 10 3
 In C, the reason passing an array name to a function acts like call by reference. :: The function gets the array's starting address
 In C, the output of int minimum(int x[], int n) { int m = 99999, i; for (i = 0; i < n; i++) if (x[i] < m) m = x[i]; return m; } with int A[] = {7, 3, 9}; printf("%d", minimum(A, 3));. :: 3
 In C, the output of printf("%.1f", average(3, x)); where average returns the mean of the float array x = {2, 4, 9}. :: 5.0
-In C, the value of sizeof(a) inside void f(int a[]) on a typical 64-bit system. :: 8 (a is really a pointer)
+In C, the output of int f(int x) { return x * 2; } int g(int x) { return f(x) + 1; } with printf("%d", g(f(3)));. :: 13
 In C, the reason a function that works on an array usually also takes a size parameter. :: It cannot find the array's length from the pointer
-In C, the result of the third call to int counter(void) { static int c = 0; c++; return c; }. :: 3
+In C, the output of the slides' int fact(int n) with printf("%d", fact(3) + fact(4));. :: 30
 In C, the result of the third call to int counter(void) { int c = 0; c++; return c; }. :: 1
-In C, the keyword that makes a local variable keep its value from one call to the next. :: static
+In C, the result line the slides' ncr program prints when it reads m = 3 and n = 4, summing ncr(n, i) for i = 1, 3. :: Result: 8
 In C, the output with global int x = 5; and void f(void) { x++; } when main runs f(); f(); printf("%d", x);. :: 7
 In C, the output with global int x = 5; and void f(int x) { x++; } when main runs f(x); printf("%d", x);. :: 5
 In C, the output of int f(int a, int b) { return a - b; } with int x = 3, y = 8; printf("%d", f(y, x));. :: 5
 In C, the output of void p(int n) { if (n == 0) return; printf("%d", n); p(n - 1); } with p(3);. :: 321
 In C, the output of void p(int n) { if (n == 0) return; p(n - 1); printf("%d", n); } with p(3);. :: 123
-In C, the output of int fib(int n) { return n < 2 ? n : fib(n - 1) + fib(n - 2); } with printf("%d", fib(7));. :: 13
+In C, the output with global int A; and void myProc() { int A = 2; printf("%d", A); } when main runs A = 1; myProc(); printf("%d", A);. :: 21
 In C, the output of double area(double r) { return 3.14159 * r * r; } with printf("%.2f", area(2));. :: 12.57
-In C, the output of int ds(int n) { return n == 0 ? 0 : n % 10 + ds(n / 10); } with printf("%d", ds(2026));. :: 10
+In C, the F2 line printed by the slides' interchange(x, y) when main passes x = 10 and y = 5. :: F2: x = 5, y = 10
 In C, the effect of a bare return; in the middle of a void function. :: It ends the function early
 In C, the output of int f(int x) { if (x > 10) return 1; else if (x > 5) return 2; return 3; } with printf("%d%d%d", f(20), f(7), f(1));. :: 123
-In C, the output of void f(int *p) { *p = *p * 3; } with int a = 4; f(&a); printf("%d", a);. :: 12
-In C, the output of void f(int *p) { p = NULL; } with int a = 4, *q = &a; f(q); printf("%d", *q);. :: 4
+In C, the output of the slides' void square(int x[], int size) with int a[] = {2, 3, 4}; square(a, 2); printf("%d", a[1] + a[2]);. :: 13
+In C, the output of the slides' int minimum(int x[], int size), which starts from min = 99999, with int a[] = {40, 15, 8, 22}; printf("%d", minimum(a, 2));. :: 15
 In C, the output of int f(int x) { return x * x; } with printf("%d", f(2 + 3));. :: 25
-In C, the output of #define SQ(x) x * x with printf("%d", SQ(2 + 3));. :: 11 (it expands to 2 + 3 * 2 + 3)
-In C, the safe way to write a square macro named SQ. :: #define SQ(x) ((x) * (x))
+In C, the output of double circle_area(double d) { double radius, area; radius = d/2.0; area = 3.14*radius*radius; return (area); } with printf("%.2f", circle_area(4.0));. :: 12.56
+In C, the output of int f(int x) { return x * x; } int g(int x) { return x + 1; } with int x = 2, y = 3; printf("%d", f(g(x) + y));. :: 36
 In C, the output of int f(int a, int b) { return a * 10 + b; } with printf("%d", f(f(1, 2), 3));. :: 123
 In C, the number of times fact is called when ncr(5, 2) returns fact(n) / fact(r) / fact(n - r). :: 3
-In C (before C23), what the empty brackets in the prototype int f(); say about the parameters. :: Nothing: they are unspecified and not checked
-In C, the name for the block of memory on the call stack that holds one active call's locals and parameters. :: Stack frame (activation record)
+In C, the output of float average(int a, float x[]) { int i; float sum = 0; for (i = 0; i < a; i++) sum = sum + x[i]; return sum / a; } with float list[] = {2.0, 3.0, 7.0, 4.0}; printf("%.1f", average(3, list));. :: 4.0
+In C, the output of the slides' int div7(int n) (flag 0 if divisible by 7, else 1) with printf("%d%d%d", div7(14), div7(15), div7(70));. :: 010
 In C, the relationship between the n in ncr() and the n in fact() in the slides' example. :: They are different, separate local variables
 In C, the scope of a global variable. :: The whole program (from its declaration on)
 In C, the output of int A = 1; { int A = 3; } printf("%d", A);. :: 1
 In C, the output of int A = 1; { A = 3; } printf("%d", A);. :: 3
-In C, the output of int f(int n) { return n <= 1 ? 1 : n * f(n - 1); } with printf("%d", f(5) / f(3));. :: 20
+In C, the output of the slides' void f(int A[], int B) { A[2] = 10; B = 10; } with int A[] = {1, 2, 3, 4, 5}, B[] = {1, 2, 3, 4, 5}; f(B, A[2]); printf("%d %d", A[2], B[2]);. :: 3 10
 In C, the output of int max3(int a, int b, int c) { return max(max(a, b), c); } with max3(4, 11, 7), using a two-value max. :: 11
 In C, the output of void f(char s[]) { s[0] = 'X'; } with char t[] = "cat"; f(t); printf("%s", t);. :: Xat
 In C, the output of int len(char s[]) { int i = 0; while (s[i]) i++; return i; } with printf("%d", len("Engineering"));. :: 11
@@ -164,103 +164,103 @@ In C, the output of int f(double a) { return a * 2; } with printf("%d", f(2.7));
 ## 400
 In C, the output of int f(int n) { if (n <= 0) return 0; return n % 2 + f(n / 2); } with printf("%d", f(13));. :: 3
 In C, the output of void b(int n) { if (n > 1) b(n / 2); printf("%d", n % 2); } with b(10);. :: 1010
-In C, the output of int f(int n) { return n < 10 ? n : f(n / 10); } with printf("%d", f(4821));. :: 4
-In C, the output of int r(int n, int acc) { return n == 0 ? acc : r(n / 10, acc * 10 + n % 10); } with printf("%d", r(1234, 0));. :: 4321
-In C, the total number of calls made by fib(5), counting the first, when fib(n) returns n < 2 ? n : fib(n - 1) + fib(n - 2). :: 15
-In C, the output with global int count = 0; and int f(int n) { count++; return n < 2 ? n : f(n - 1) + f(n - 2); } after f(4); printf("%d", count);. :: 9
+In C, the output of int f(int n) { if (n < 10) return n; return f(n / 10); } with printf("%d", f(4821));. :: 4
+In C, the output of int r(int n, int acc) { if (n == 0) return acc; return r(n / 10, acc * 10 + n % 10); } with printf("%d", r(1234, 0));. :: 4321
+In C, the total number of calls made by fib(5), counting the first, when int fib(int n) { if (n < 2) return n; return fib(n - 1) + fib(n - 2); }. :: 15
+In C, the output with global int count = 0; and int f(int n) { count++; if (n < 2) return n; return f(n - 1) + f(n - 2); } after f(4); printf("%d", count);. :: 9
 In C, the output of void f(int n) { if (n == 0) return; printf("%d", n); f(n - 1); printf("%d", n); } with f(3);. :: 321123
 In C, the output of void f(int x, int y) { x = x + y; y = x - y; x = x - y; printf("%d%d", x, y); } with int a = 1, b = 2; f(a, b); printf("%d%d", a, b);. :: 2112
 In C, the output with global int x = 10; and int f(void) { return x++; } when main runs printf("%d ", f()); printf("%d", x);. :: 10 11
 In C, the output with global int x = 1; and void f(void) { int x = 5; x++; } void g(void) { x += 10; } when main runs f(); g(); printf("%d", x);. :: 11
-In C, the output of int t(void) { static int n = 10; return n--; } with printf("%d", t()); printf("%d", t()); printf("%d", t());. :: 1098
+In C, the output of int t() { int n = 10; n--; return n; } with printf("%d", t()); printf("%d", t()); printf("%d", t());. :: 999
 In C, the output of void f(int a[], int n) { int i; for (i = 0; i < n; i++) a[i] += i; } with int A[] = {5, 5, 5}; f(A, 3); f(A, 3); printf("%d%d%d", A[0], A[1], A[2]);. :: 579
-In C, the output of void inc(int *p) { (*p)++; } with int a = 0; inc(&a); inc(&a); inc(&a); printf("%d", a);. :: 3
-In C, the output of void f(int *a, int b) { *a += b; b += *a; } with int x = 2, y = 3; f(&x, y); printf("%d %d", x, y);. :: 5 3
-In C, the usual way a function hands back more than one result, such as both a minimum and a maximum. :: Through pointer parameters (output parameters)
-In C, the output of #define SQ(x) ((x) * (x)) with int i = 3; printf("%d", SQ(i + 1));. :: 16
-In C, the output of #define DOUBLE(x) x + x with printf("%d", 3 * DOUBLE(2));. :: 8 (it expands to 3 * 2 + 2)
-In C, the output of int f(int a, int b) { return b ? f(b, a % b) : a; } with printf("%d", f(17, 5));. :: 1
-In C, the least common multiple of 4 and 6 computed as a * b / gcd(a, b). :: 12
-In C, the output of int h(int n) { return n == 1 ? 0 : 1 + h(n % 2 ? 3 * n + 1 : n / 2); } with printf("%d", h(6));. :: 8
-In C, the output of int sum(int a[], int n) { return n == 0 ? 0 : a[n - 1] + sum(a, n - 1); } with int A[] = {3, 1, 4, 1, 5}; printf("%d", sum(A, 5));. :: 14
-In C, the output of int f(int n) { return n == 0 ? 1 : 2 * f(n - 1); } with printf("%d", f(10));. :: 1024
-In C, the largest number of calls active at once while a recursive fact(5) runs, with base case n == 0. :: 6
+In C, the output of int inc(int a) { a++; return a; } with int a = 0; a = inc(a); a = inc(a); inc(a); printf("%d", a);. :: 2
+In C, the output of int f(int a, int b) { a = a + b; b = b + a; return b; } with int x = 2, y = 3, z; z = f(x, y); printf("%d %d %d", x, y, z);. :: 2 3 8
+In C, the output of int grade(int m) { if (m >= 90) return 4; if (m >= 80) return 3; return 2; } with printf("%d%d%d", grade(95), grade(80), grade(79));. :: 432
+In C, the output with global int A; void myProc() { A = A * 3; } void other() { int A = 7; A = A + 1; } when main runs A = 2; other(); myProc(); printf("%d", A);. :: 6
+In C, the output of int sum(int, int); int main() { printf("%d", sum(sum(2, 3), sum(4, 5))); } int sum(int a, int b) { return a + b; }. :: 14
+In C, the output of int f(int a, int b) { if (b == 0) return a; return f(b, a % b); } with printf("%d", f(17, 5));. :: 1
+In C, the output of printf("%d", ncr(6, 2) - ncr(6, 4)); with the slides' ncr and fact. :: 0
+In C, the output of int h(int n) { if (n == 1) return 0; if (n % 2) return 1 + h(3 * n + 1); return 1 + h(n / 2); } with printf("%d", h(6));. :: 8
+In C, the output of int sum(int a[], int n) { if (n == 0) return 0; return a[n - 1] + sum(a, n - 1); } with int A[] = {3, 1, 4, 1, 5}; printf("%d", sum(A, 5));. :: 14
+In C, the output of int f(int n) { if (n == 0) return 1; return 2 * f(n - 1); } with printf("%d", f(10));. :: 1024
+In C, the number of functions that have been called but not yet returned at the deepest point when main calls ncr and ncr calls fact. :: 3 (main, ncr and fact)
 In C, the output of void f(int n) { if (n <= 0) return; f(n - 2); printf("%d", n); } with f(7);. :: 1357
 In C, the output of int sq(int x) { return x * x; } int f(int x) { return sq(x) - sq(x - 1); } with printf("%d", f(10));. :: 19
-In C, the output of void up(char s[]) { int i; for (i = 0; s[i]; i++) if (s[i] >= 'a' && s[i] <= 'z') s[i] -= 32; } with char t[] = "Sara 2"; up(t); printf("%s", t);. :: SARA 2
+In C, the output of void up(char s[]) { int i; for (i = 0; s[i] != '\0'; i++) if (s[i] == 'a') s[i] = 'A'; } with char t[] = "banana"; up(t); printf("%s", t);. :: bAnAnA
 In C, the output of int f(int x) { x *= 2; return x; } with int a = 3; a = f(a) + f(a); printf("%d", a);. :: 12
-In C, the output of int f(int *p) { *p *= 2; return *p; } with int a = 3; int b = f(&a); b += f(&a); printf("%d %d", a, b);. :: 12 18
+In C, the output of int f(int x) { x = x * 2; return x + 1; } with int a = 3; int b = f(a); b = b + f(b); printf("%d %d", a, b);. :: 3 22
 In C, the element that a[1] refers to inside int f(int a[]) when the call is f(B). :: B[1], the caller's own element
-In C, the prototype of a void function f taking a 2D int array with 4 columns and its number of rows. :: void f(int M[][4], int rows);
+In C, the output of void fill(int A[], int n, int v) { int i; for (i = 0; i < n; i++) A[i] = v * i; } with int B[5]; fill(B, 5, 3); printf("%d", B[4] - B[1]);. :: 9
 In C, the output of int f(int n) { int s = 0; while (n) { s = s * 10 + n % 10; n /= 10; } return s; } with printf("%d", f(120));. :: 21
-In C, the output of int f(int a, int b) { return a > b ? f(a - b, b) : a == b ? 0 : a; } with printf("%d%d", f(17, 5), f(15, 5));. :: 20
+In C, the output of int f(int a, int b) { if (a > b) return f(a - b, b); if (a == b) return 0; return a; } with printf("%d%d", f(17, 5), f(15, 5));. :: 20
 In C, the output with global int x = 2; and int f(int x) { return x * 3; } when main runs printf("%d", f(x + 1) + x);. :: 11
 In C, the value returned by int f(int n) { int i, c = 0; for (i = 1; i <= n; i++) if (n % i == 0) c++; return c; } for f(28). :: 6
 In C, the output of void show(int a[], int n) { if (n == 0) return; show(a, n - 1); printf("%d", a[n - 1]); } with int A[] = {7, 8, 9}; show(A, 3);. :: 789
 In C, the output of void show(int a[], int n) { if (n == 0) return; printf("%d", a[n - 1]); show(a, n - 1); } with int A[] = {7, 8, 9}; show(A, 3);. :: 987
-In C, the output of int f(int n) { return n ? n % 10 * f(n / 10) : 1; } with printf("%d", f(234));. :: 24
-In C, the danger of a function returning the address of one of its local variables. :: The variable is gone after the return (dangling pointer)
+In C, the output of int f(int n) { if (n == 0) return 1; return n % 10 * f(n / 10); } with printf("%d", f(234));. :: 24
+In C, the output of int acc(int n) { int total = 0; total = total + n; return total; } with int i, s = 0; for (i = 1; i <= 4; i++) s = acc(i); printf("%d", s);. :: 4
 In C, the output of int f(int a, int b) { if (a < b) return a; return b; } with printf("%d", f(f(5, 3), f(4, 8)));. :: 3
 In C, the output of void f(int n) { int i; for (i = 0; i < n; i++) printf("%d", n); if (n > 1) f(n - 1); } with f(3);. :: 333221
 In C, the output of int f(int n) { if (n == 1) return 1; return f(n - 1) + 2 * n - 1; } with printf("%d", f(6));. :: 36
 In C, the output of int count(char s[], char c) { int i, k = 0; for (i = 0; s[i]; i++) if (s[i] == c) k++; return k; } with printf("%d", count("mississippi", 's'));. :: 4
-In C, the starting value of a global int that is declared without an initial value. :: 0
-In C, the starting value of a static local int that is declared without an initial value. :: 0
+In C, the output with global int g = 4; and int f(int g) { g = g * 2; return g; } when main runs printf("%d ", f(g)); printf("%d", g);. :: 8 4
+In C, the output of void f(int a[], int n) { int i; for (i = 0; i < n; i++) a[i] = a[i] * a[i]; } with int A[] = {1, 2, 3}; f(A, 3); f(A, 2); printf("%d%d%d", A[0], A[1], A[2]);. :: 1169
 In C, what happens when void f(int a[10]) is called as f(B) with int B[3]. :: It compiles: the 10 is ignored
-In C, the output of int f(int x) { return x > 0 ? x : -x; } with printf("%d", f(-7) + f(7));. :: 14
+In C, the output of int f(int x) { if (x > 0) return x; return -x; } with printf("%d", f(-7) + f(7));. :: 14
 In C, the output of double avg(int a[], int n) { int s = 0, i; for (i = 0; i < n; i++) s += a[i]; return s / n; } with int A[] = {1, 2, 4}; printf("%.2f", avg(A, 3));. :: 2.00 (integer division happens first)
-In C, the change to return s / n; that makes the integer average of {1, 2, 4} come out as 2.33. :: Cast first: return (double) s / n;
+In C, the output of double half(int x) { return x / 2.0; } with printf("%.1f", half(7));. :: 3.5
 In C, the output of int f(int a) { return a++ + 1; } with printf("%d", f(5));. :: 6
 In C, the output of void f(int a, int b) { printf("%d", a - b); } with int i = 5; f(i, 2 * i);. :: -5
 
 ## 500
-In C, the output of int f(int n) { return n > 100 ? n - 10 : f(f(n + 11)); } with printf("%d", f(99));. :: 91
-In C, the output of int f(int m, int n) { return n == 0 ? m : f(n, m % n); } with printf("%d", f(1071, 462));. :: 21
-In C, the number of moves a recursive Tower of Hanoi function makes for 5 disks. :: 31
+In C, the output of int f(int n) { if (n > 100) return n - 10; return f(f(n + 11)); } with printf("%d", f(99));. :: 91
+In C, the output of int f(int m, int n) { if (n == 0) return m; return f(n, m % n); } with printf("%d", f(1071, 462));. :: 21
+In C, the output of int f(int n) { if (n <= 1) return 1; return f(n - 1) + f(n - 2); } with printf("%d", f(6));. :: 13
 In C, the output of void h(int n, char a, char b, char c) { if (n == 0) return; h(n - 1, a, c, b); printf("%c%c ", a, c); h(n - 1, b, a, c); } with h(2, 'A', 'B', 'C');. :: AB AC BC
-In C, the output of int f(int n) { static int s = 0; s += n; return s; } with int a = f(1); int b = f(2); int c = f(3); printf("%d", a + b + c);. :: 10
+In C, the output of int f(int n) { int s = 0; s = s + n; return s; } with int a = f(1); int b = f(2); int c = f(3); printf("%d", a + b + c);. :: 6
 In C, the output with global int x = 1; and int f(void) { x *= 2; return x; } when main runs int a = f(); a += f(); a += x; printf("%d", a);. :: 10
-In C, the output of void f(int *a, int *b) { *a = *a + *b; *b = *a - *b; *a = *a - *b; } with int x = 3; f(&x, &x); printf("%d", x);. :: 0 (both pointers alias x)
-In C, the output of int f(int a[], int n) { return n == 1 ? a[0] : (a[n-1] > f(a, n-1) ? a[n-1] : f(a, n-1)); } with int A[] = {3, 9, 2, 7}; printf("%d", f(A, 4));. :: 9
-In C, the output of int f(int n) { return n <= 2 ? 1 : f(n - 1) + f(n - 3); } with printf("%d", f(7));. :: 9
+In C, the output of void f(int x, int y) { x = x + y; y = x - y; x = x - y; } with int x = 3; f(x, x); printf("%d", x);. :: 3
+In C, the output of int f(int a[], int n) { int m; if (n == 1) return a[0]; m = f(a, n - 1); if (a[n - 1] > m) return a[n - 1]; return m; } with int A[] = {3, 9, 2, 7}; printf("%d", f(A, 4));. :: 9
+In C, the output of int f(int n) { if (n <= 2) return 1; return f(n - 1) + f(n - 3); } with printf("%d", f(7));. :: 9
 In C, the output of void f(int n) { if (n < 1) return; f(n - 1); printf("%d", n); f(n - 1); } with f(3);. :: 1213121
 In C, the number of digits printed by f(5) for void f(int n) { if (n < 1) return; f(n - 1); printf("%d", n); f(n - 1); }. :: 31
-In C, the output of int f(int n) { return n == 0 ? 0 : (n % 10 == 7) + f(n / 10); } with printf("%d", f(77177));. :: 4
-In C, the output of void rev(char *s) { if (*s) { rev(s + 1); printf("%c", *s); } } with rev("Omar");. :: ramO
-In C, the output of int pal(char s[], int i, int j) { return i >= j ? 1 : s[i] == s[j] && pal(s, i + 1, j - 1); } with printf("%d%d", pal("level", 0, 4), pal("lever", 0, 4));. :: 10
+In C, the output of int f(int n) { if (n == 0) return 0; return (n % 10 == 7) + f(n / 10); } with printf("%d", f(77177));. :: 4
+In C, the output of void rev(char s[], int i) { if (s[i] == '\0') return; rev(s, i + 1); printf("%c", s[i]); } with rev("Omar", 0);. :: ramO
+In C, the output of int pal(char s[], int i, int j) { if (i >= j) return 1; if (s[i] != s[j]) return 0; return pal(s, i + 1, j - 1); } with printf("%d%d", pal("level", 0, 4), pal("lever", 0, 4));. :: 10
 In C, the output of int f(int x) { if (x <= 1) return x; return f(x / 2) * 10 + x % 2; } with printf("%d", f(6));. :: 110
-In C, the output with global int a = 5; void f(int a) { a = 10; } void g(int *a) { *a = 20; } when main runs f(a); printf("%d", a); g(&a); printf("%d", a);. :: 520
-In C, the output of int f(int n, int *c) { (*c)++; return n < 2 ? n : f(n - 1, c) + f(n - 2, c); } with int k = 0; f(6, &k); printf("%d", k);. :: 25
-In C, the output of int sum(int *a, int n) { return n ? *a + sum(a + 1, n - 1) : 0; } with int A[] = {2, 4, 6, 8}; printf("%d", sum(A + 1, 2));. :: 10
-In C, the output of #define MAX(a, b) ((a) > (b) ? (a) : (b)) with int i = 5, j = 3; int m = MAX(i++, j); printf("%d %d", m, i);. :: 6 7 (i++ is evaluated twice)
+In C, the output with global int a = 5; void f(int a) { a = 10; } void g() { a = 20; } when main runs f(a); printf("%d", a); g(); printf("%d", a);. :: 520
+In C, the output with global int k = 0; and int f(int n) { k++; if (n < 2) return n; return f(n - 1) + f(n - 2); } when main runs f(6); printf("%d", k);. :: 25
+In C, the output of int prod(int a[], int n) { if (n == 0) return 1; return a[n - 1] * prod(a, n - 1); } with int A[] = {2, 4, 6, 8}; printf("%d", prod(A, 3));. :: 48
+In C, the output of int max(int a, int b) { if (a > b) return a; return b; } with int i = 5, j = 3; int m = max(i++, j); printf("%d %d", m, i);. :: 5 6
 In C, the output of int f(int n) { if (n == 0) return 1; return f(n / 2) + f(n / 2); } with printf("%d", f(5));. :: 8
-In C, the output of void f(int a[]) { a++; a[0] = 0; } with int A[] = {1, 2, 3}; f(A); printf("%d%d%d", A[0], A[1], A[2]);. :: 103
-In C, the reason a++ is legal on the parameter a in void f(int a[]) but A++ is illegal on an array A declared in main. :: The parameter is really a pointer variable; A is an array
+In C, the output of void f(int a[], int n) { int i; for (i = 1; i < n; i++) a[i] = a[i - 1] * 2; } with int A[] = {3, 0, 0, 0}; f(A, 3); printf("%d%d%d%d", A[0], A[1], A[2], A[3]);. :: 36120
+In C, the reason void f(int A[], int B) can change the caller's A[2] but not B[2] when called as f(A, B[2]). :: The array's address is passed, but a single element is passed by value (a copy)
 In C, the output with global int x = 5; and int f(int y) { return x + y; } when main declares int x = 100; then runs printf("%d", f(1));. :: 6
-In C, the output of int f(int *p, int q) { *p = q * 2; return q + *p; } with int a = 1; a = f(&a, a); printf("%d", a);. :: 3
+In C, the output of int f(int a, int b) { a = b * 2; return b + a; } with int a = 1; a = f(a, a); printf("%d", a);. :: 3
 In C, the output with global int g = 0; and int f(int n) { g += n; return g; } when main runs int a = f(2); int b = f(a); printf("%d %d", a, b);. :: 2 4
 In C, the output of void f(int n) { printf("%d", n); if (n < 3) { f(n + 1); f(n + 1); } } with f(1);. :: 1233233
-In C, the output of int f(int n) { return n < 3 ? n : f(n - 1) * f(n - 2); } with printf("%d", f(6));. :: 32
-In C, the output of int c(int n, int k) { return k == 0 || k == n ? 1 : c(n - 1, k - 1) + c(n - 1, k); } with printf("%d", c(6, 2));. :: 15
-In C, the largest n whose factorial n! still fits in a 32-bit signed int. :: 12
-In C, the output of int f(void) { static int n = 0; return ++n; } with int i, s = 0; for (i = 0; i < 4; i++) s += f(); printf("%d", s);. :: 10
-In C, the output of void f(int n) { static int d = 0; d++; if (n > 0) f(n - 1); else printf("%d", d); } with f(4);. :: 5
+In C, the output of int f(int n) { if (n < 3) return n; return f(n - 1) * f(n - 2); } with printf("%d", f(6));. :: 32
+In C, the output of int c(int n, int k) { if (k == 0 || k == n) return 1; return c(n - 1, k - 1) + c(n - 1, k); } with printf("%d", c(6, 2));. :: 15
+In C, the output of the slides' int fact(int n) (a loop with temp *= i) with printf("%d", fact(7) / fact(5));. :: 42
+In C, the output with global int n = 0; and int f() { n = n + 1; return n; } when main runs int i, s = 0; for (i = 0; i < 4; i++) s = s + f(); printf("%d", s);. :: 10
+In C, the output with global int d = 0; and void f(int n) { d++; if (n > 0) f(n - 1); else printf("%d", d); } when main runs f(4);. :: 5
 In C, the output of void f(int a[], int n) { int i, t; for (i = 0; i < n / 2; i++) { t = a[i]; a[i] = a[n-1-i]; a[n-1-i] = t; } } with int A[] = {1, 2, 3, 4, 5}; f(A, 4); then printing all five. :: 43215
 In C, the output of void f(int x[], int i) { x[i] = x[i - 1] + x[i + 1]; } with int A[] = {1, 2, 3, 4}; f(A, 1); f(A, 2); printf("%d%d", A[1], A[2]);. :: 48
-In C, the output of int f(int n) { return n == 0 ? 0 : n % 2 == 0 ? f(n / 2) : 1 + f(n - 1); } with printf("%d", f(15));. :: 4
-In C, the output of int f(int n) { return n < 10 ? n : f(n % 10 + f(n / 10)); } with printf("%d", f(9875));. :: 2
-In C, the output of int f(int a, int b) { return a == 0 ? b : f(a - 1, b + 2); } with printf("%d", f(4, 1));. :: 9
-In C, the output of int f(int n) { return n <= 0 ? 0 : n + f(n - 3); } with printf("%d", f(10));. :: 22
-In C, the output of void f(char *p) { if (!*p) return; f(p + 1); *p = *p + 1; } with char s[] = "abc"; f(s); printf("%s", s);. :: bcd
-In C, the output of int f(int n) { if (n == 1) return 1; return n % 2 ? f(3 * n + 1) + 1 : f(n / 2) + 1; } with printf("%d", f(3));. :: 8
+In C, the output of int f(int n) { if (n == 0) return 0; if (n % 2 == 0) return f(n / 2); return 1 + f(n - 1); } with printf("%d", f(15));. :: 4
+In C, the output of int f(int n) { if (n < 10) return n; return f(n % 10 + f(n / 10)); } with printf("%d", f(9875));. :: 2
+In C, the output of int f(int a, int b) { if (a == 0) return b; return f(a - 1, b + 2); } with printf("%d", f(4, 1));. :: 9
+In C, the output of int f(int n) { if (n <= 0) return 0; return n + f(n - 3); } with printf("%d", f(10));. :: 22
+In C, the output of void f(char s[], int i) { if (s[i] == '\0') return; f(s, i + 1); if (s[i] == 'a') s[i] = 'o'; } with char t[] = "banana"; f(t, 0); printf("%s", t);. :: bonono
+In C, the output of int f(int n) { if (n == 1) return 1; if (n % 2) return f(3 * n + 1) + 1; return f(n / 2) + 1; } with printf("%d", f(3));. :: 8
 In C, the output of void p(int n) { if (n > 0) { p(n / 3); printf("%d", n % 3); } } with p(17);. :: 122
-In C, the output of int m(int a[], int lo, int hi) { if (lo == hi) return a[lo]; int mid = (lo + hi) / 2, x = m(a, lo, mid), y = m(a, mid + 1, hi); return x < y ? x : y; } with {5, 2, 8, 1, 9}, 0, 4. :: 1
+In C, the output of int m(int a[], int lo, int hi) { int mid, x, y; if (lo == hi) return a[lo]; mid = (lo + hi) / 2; x = m(a, lo, mid); y = m(a, mid + 1, hi); if (x < y) return x; return y; } with {5, 2, 8, 1, 9}, 0, 4. :: 1
 In C, the total number of calls, counting the first, that a divide-and-conquer minimum m(a, 0, 4) makes when it splits at mid and stops at lo == hi. :: 9
 In C, the output of int f(int n) { int i, s = 0; for (i = 1; i < n; i++) if (n % i == 0) s += i; return s; } with printf("%d %d", f(28), f(12));. :: 28 16
-In C, the output of void f(int *p, int n) { while (n--) *p++ *= 2; } with int A[] = {1, 2, 3}; f(A + 1, 2); printf("%d%d%d", A[0], A[1], A[2]);. :: 146
-In C, the output of int *f(int *a, int *b) { return *a > *b ? a : b; } with int x = 3, y = 8; *f(&x, &y) = 0; printf("%d %d", x, y);. :: 3 0
+In C, the output of void dbl(int x[], int n) { int i; for (i = 0; i < n; i++) x[i] = x[i] * 2; } with int A[] = {1, 2, 3}; dbl(A, 2); dbl(A, 1); printf("%d%d%d", A[0], A[1], A[2]);. :: 443
+In C, the output of int f(int a, int b) { if (a == 0) return b; return f(b % a, a); } with printf("%d", f(12, 18));. :: 6
 In C, the output of int f(int n) { if (n < 2) return n; return f(n - 1) + f(n - 2) * 2; } with printf("%d", f(5));. :: 11
-In C, the output with global int x = 2; and void f(int *p) { *p += x; x *= 3; } when main runs f(&x); printf("%d", x);. :: 12
+In C, the output with global int x = 2; and int f(int y) { x = x * 3; return y + x; } when main runs int r = f(x); printf("%d %d", r, x);. :: 8 6
 In C, the output of int A(int m, int n) { if (m == 0) return n + 1; if (n == 0) return A(m - 1, 1); return A(m - 1, A(m, n - 1)); } with printf("%d", A(2, 2));. :: 7
 In C, the output of void f(int n) { if (n == 0) return; f(n / 10); printf("%d", n % 10 * 2); } with f(345);. :: 6810
-In C, the output of int f(int a[], int n, int x) { return n == 0 ? -1 : a[n - 1] == x ? n - 1 : f(a, n - 1, x); } with int A[] = {4, 7, 1, 7, 2}; printf("%d", f(A, 5, 7));. :: 3
+In C, the output of int f(int a[], int n, int x) { if (n == 0) return -1; if (a[n - 1] == x) return n - 1; return f(a, n - 1, x); } with int A[] = {4, 7, 1, 7, 2}; printf("%d", f(A, 5, 7));. :: 3
