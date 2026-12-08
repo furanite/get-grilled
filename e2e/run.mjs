@@ -222,7 +222,7 @@ try {
       else await page.keyboard.press('Escape')
       await box.waitFor({ state: 'detached' })
     }
-    await page.getByRole('button', { name: 'العربية' }).click()
+    await page.getByTestId('lang-select').selectOption('ar')
     await page.getByTestId('host-link').click()
     assert((await page.getByTestId('host-info').textContent()).includes('نسخة المقدّم'), 'arabic explainer')
     await page.screenshot({ path: `${SHOTS}/host-info.png` })
@@ -244,7 +244,7 @@ try {
   await test('an English-only CCES category plays in Arabic mode with left-to-right clues', async () => {
     const page = await newPage()
     await page.goto(URL)
-    await page.getByRole('button', { name: 'العربية' }).click()
+    await page.getByTestId('lang-select').selectOption('ar')
     await page.getByRole('button', { name: 'لعبة جديدة' }).click()
     await page.waitForSelector('.cat-group[data-group="cces"]')
     const titles = await page.$$eval('.group-title > span:first-child', (els) => els.map((e) => e.textContent))
@@ -619,7 +619,7 @@ try {
   await test('Arabic switches the layout to right to left with Arabic numerals', async () => {
     const page = await newPage()
     await page.goto(URL)
-    await page.getByRole('button', { name: 'العربية' }).click()
+    await page.getByTestId('lang-select').selectOption('ar')
     assert((await page.getAttribute('html', 'dir')) === 'rtl', 'not rtl')
     await page.getByRole('button', { name: 'لعبة جديدة' }).click()
     await page.waitForSelector('.cat-pick')
@@ -1430,10 +1430,42 @@ try {
     await page.context().close()
   })
 
+  await test('Urdu reads right to left in Nastaliq, Turkish left to right, each with its own words', async () => {
+    const page = await newPage()
+    await page.goto(URL)
+    await page.getByTestId('lang-select').selectOption('ur')
+    assert((await page.getAttribute('html', 'dir')) === 'rtl', 'urdu not rtl')
+    assert((await page.getAttribute('html', 'lang')) === 'ur', 'urdu lang attribute')
+    assert((await page.locator('#gg-urdu-font').count()) === 1, 'nastaliq face not added')
+    await page.getByRole('button', { name: 'نیا کھیل' }).click()
+    await page.waitForSelector('.cat-pick')
+    await page.getByTestId('lang-select').selectOption('tr')
+    assert((await page.getAttribute('html', 'dir')) === 'ltr', 'turkish not ltr')
+    assert((await page.locator('#gg-urdu-font').count()) === 0, 'nastaliq face left on')
+    assert((await page.textContent('body')).includes('Oyunu kur'), 'turkish setup title missing')
+    assert(page.errors.length === 0, page.errors.join('; '))
+    await page.context().close()
+  })
+
+  await test('terms pop-up works in Urdu and Turkish, saying the Arabic prevails', async () => {
+    for (const [l, title, prevails] of [['ur', 'Get Grilled میں خوش آمدید', 'عربی نسخہ معتبر'], ['tr', "Get Grilled'a hoş geldiniz", 'Arapça metin geçerlidir']]) {
+      const page = await newPage({ noConsent: true })
+      await page.goto(URL)
+      await page.getByTestId('consent-lang').selectOption(l)
+      const dlg = page.getByTestId('consent')
+      assert((await dlg.getAttribute('dir')) === (l === 'ur' ? 'rtl' : 'ltr'), l + ' pop-up direction')
+      assert((await dlg.textContent()).includes(title), l + ' title missing')
+      await page.getByTestId('open-terms').click()
+      const t = await page.getByTestId('legal-doc').textContent()
+      assert(t.includes(prevails), l + ' Terms do not say the Arabic prevails')
+      await page.context().close()
+    }
+  })
+
   await test('terms pop-up and Terms work in Arabic, with Arabic stated as prevailing', async () => {
     const page = await newPage({ noConsent: true })
     await page.goto(URL)
-    await page.getByTestId('consent-lang').click()
+    await page.getByTestId('consent-lang').selectOption('ar')
     const dlg = page.getByTestId('consent')
     assert((await dlg.getAttribute('dir')) === 'rtl', 'pop-up not right-to-left')
     assert((await dlg.textContent()).includes('أهلًا بك في Get Grilled'), 'Arabic title missing')

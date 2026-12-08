@@ -11,6 +11,7 @@ import { roundTitle } from './Tournament'
 import { sfx } from '../lib/sound'
 import { loadNights, loadPack, type Night } from '../lib/packs'
 import { loadUsed, saveUsed } from '../lib/store'
+import { nameOf, namePair, subLang } from '../lib/lang'
 
 interface Props {
   t: Strings
@@ -53,7 +54,8 @@ const keyStep = (k: string): TourStep => (k.startsWith('mode:') ? { kind: 'mode'
 
 const GROUP_ORDER: PackGroup[] = ['engineering', 'cces', 'finance', 'law', 'design', 'humanities', 'general']
 
-const DEFAULT_TEAMS = { en: ['Team 1', 'Team 2', 'Team 3'], ar: ['الفريق ١', 'الفريق ٢', 'الفريق ٣'] }
+const TEAM_WORD: Record<Lang, string> = { en: 'Team', ar: 'الفريق', ur: 'ٹیم', tr: 'Takım' }
+const DEFAULT_TEAMS: Record<Lang, string[]> = { en: ['Team 1', 'Team 2', 'Team 3'], ar: ['الفريق ١', 'الفريق ٢', 'الفريق ٣'], ur: ['ٹیم 1', 'ٹیم 2', 'ٹیم 3'], tr: ['Takım 1', 'Takım 2', 'Takım 3'] }
 
 
 const blankDetails = (): TeamDetails => ({ members: Array.from({ length: 4 }, () => ({ name: '', role: '' })), captain: null, fact: '' })
@@ -109,7 +111,7 @@ export default function Setup({ t, lang, index, indexError, custom, pools, onBac
     const cats = n.cats.filter((id) => have.has(id)).slice(0, 6)
     setPicked(cats)
     setNightNote(cats.length < n.cats.length ? t.nightMissing : '')
-    const names = lang === 'ar' && n.teamsAr ? n.teamsAr : n.teams
+    const names = (lang === 'ar' && n.teamsAr) || (lang === 'ur' && n.teamsUr) || (lang === 'tr' && n.teamsTr) || n.teams
     if (names) {
       setTeams(names.slice(0, 4))
       setDetails((all) => names.slice(0, 4).map((_, i) => all[i] ?? blankDetails()))
@@ -247,8 +249,8 @@ export default function Setup({ t, lang, index, indexError, custom, pools, onBac
     return (
       <button key={c.id} className="cat-pick" aria-pressed={order >= 0} disabled={!playable || (order < 0 && picked.length >= limit)} onClick={() => toggle(c.id)} style={{ ['--d' as string]: `${Math.min(i, 15) * 40}ms` }} data-cat={c.id}>
         <CatIcon id={c.builtIn ? c.id : 'custom'} />
-        <b>{lang === 'ar' && c.nameAr ? c.nameAr : c.name}</b>
-        {c.nameAr && <small lang={lang === 'ar' ? 'en' : 'ar'}>{lang === 'ar' ? c.name : c.nameAr}</small>}
+        <b>{nameOf(c, lang)}</b>
+        {namePair(c, lang)[1] && <small lang={subLang(lang)}>{namePair(c, lang)[1]}</small>}
         <small>
           {playable ? qCount(total({ counts }), lang) : t.incomplete}
         </small>
@@ -276,7 +278,7 @@ export default function Setup({ t, lang, index, indexError, custom, pools, onBac
               <CatIcon id={chosenNight ? nightIconId(chosenNight.id) : 'nights'} />
               <b>{t.nights}</b>
               <small>
-                {chosenNight ? (lang === 'ar' && chosenNight.nameAr ? chosenNight.nameAr : chosenNight.name) : `${num(nights.length, lang)} ${t.nightsCount}`}
+                {chosenNight ? (nameOf(chosenNight, lang)) : `${num(nights.length, lang)} ${t.nightsCount}`}
               </small>
             </summary>
             <p className="muted nights-help">{t.nightsHelp}</p>
@@ -284,8 +286,8 @@ export default function Setup({ t, lang, index, indexError, custom, pools, onBac
               {nights.map((n) => (
                 <button key={n.id} className="night" aria-pressed={night === n.id} onClick={() => applyNight(n)} data-night={n.id}>
                   <CatIcon id={nightIconId(n.id)} />
-                  <b>{lang === 'ar' && n.nameAr ? n.nameAr : n.name}</b>
-                  <small>{lang === 'ar' && n.aboutAr ? n.aboutAr : n.about}</small>
+                  <b>{nameOf(n, lang)}</b>
+                  <small>{(lang === 'ar' && n.aboutAr) || (lang === 'ur' && n.aboutUr) || (lang === 'tr' && n.aboutTr) || n.about}</small>
                 </button>
               ))}
             </div>
@@ -366,7 +368,7 @@ export default function Setup({ t, lang, index, indexError, custom, pools, onBac
         ))}
         {teams.length < 4 && (
           <button className="ghost" style={{ alignSelf: 'start' }} onClick={() => {
-            setTeams([...teams, `${lang === 'ar' ? 'الفريق' : 'Team'} ${num(teams.length + 1, lang)}`])
+            setTeams([...teams, `${TEAM_WORD[lang]} ${num(teams.length + 1, lang)}`])
             setDetails([...details, blankDetails()])
           }}>
             + {t.addTeam}

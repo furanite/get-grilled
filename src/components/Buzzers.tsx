@@ -7,6 +7,7 @@ import { type Place, type Press, MAX_BUTTONS, answering, buzzOrder } from '../li
 import { getBox, serialSupported, setBuzzSettings, useBoxEvents, useBoxState, useBuzzSettings } from '../lib/buzzer'
 import { sfx } from '../lib/sound'
 import { useDialog } from './Legal'
+import { dirOf } from '../lib/lang'
 
 /** What the clue card and the big screen show about the buzzers. */
 export interface BuzzView {
@@ -106,6 +107,8 @@ export function useBuzzRound({ live, wrong, teams }: { live: boolean; wrong: num
 
 const ordinal = (n: number, lang: Lang) => {
   if (lang === 'ar') return num(n, lang)
+  if (lang === 'ur') return `${n}`
+  if (lang === 'tr') return `${n}.`
   const s = n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] ?? 'th'
   return `${n}${s}`
 }
@@ -217,7 +220,7 @@ export function BuzzPanel({ t, lang, teams, onClose }: { t: Strings; lang: Lang;
 
   return (
     <div className="legal-backdrop" onClick={(e) => e.target === e.currentTarget && onClose()}>
-      <div className="legal-panel buzz-panel" role="dialog" aria-modal="true" aria-labelledby="buzz-title" ref={ref} data-testid="buzz-panel" dir={lang === 'ar' ? 'rtl' : 'ltr'} lang={lang}>
+      <div className="legal-panel buzz-panel" role="dialog" aria-modal="true" aria-labelledby="buzz-title" ref={ref} data-testid="buzz-panel" dir={dirOf(lang)} lang={lang}>
         <div className="legal-head">
           <h1 id="buzz-title">{t.buzz.title}</h1>
         </div>

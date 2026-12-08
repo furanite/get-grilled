@@ -11,6 +11,7 @@ import { TimerBar } from './Timer'
 import { CatIcon } from './Brand'
 import { sfx } from '../lib/sound'
 import { burstAt } from '../lib/fx'
+import { aOf, nameOf, qOf, itemIn } from '../lib/lang'
 
 interface Props {
   t: Strings
@@ -61,8 +62,8 @@ export function Lightning({ t, lang, game, setGame, onDone, hasFinal }: Props) {
   }, [timeOut, setGame])
 
   const q = list[st.i]
-  const text = q ? (lang === 'ar' && q.qAr ? q.qAr : q.q) : ''
-  const ans = q ? (lang === 'ar' && q.aAr ? q.aAr : q.a) : ''
+  const text = q ? (qOf(q, lang)) : ''
+  const ans = q ? (aOf(q, lang)) : ''
 
   const next = useCallback(
     (g: Game): Game => {
@@ -176,7 +177,7 @@ export function Final({ t, lang, game, setGame, onDone }: Props) {
   const st = game.finalState ?? { step: 'cat' as const, marks: game.teams.map(() => null) }
   const set = (patch: Partial<typeof st>) => setGame((g) => ({ ...g, finalState: { ...(g.finalState ?? st), ...patch } }))
   if (!f) return null
-  const cat = lang === 'ar' && f.cat.nameAr ? f.cat.nameAr : f.cat.name
+  const cat = nameOf(f.cat, lang)
 
   const mark = (team: number, right: boolean) => {
     const prev = st.marks[team] ?? null
@@ -230,7 +231,7 @@ export function Final({ t, lang, game, setGame, onDone }: Props) {
                 <CatIcon id={f.cat.id} /> {cat}
               </span>
               <p className="q" dir="auto" data-testid="final-q">
-                {lang === 'ar' && f.q.qAr ? f.q.qAr : f.q.q}
+                {qOf(f.q, lang)}
               </p>
             </>
           )}
@@ -241,7 +242,7 @@ export function Final({ t, lang, game, setGame, onDone }: Props) {
               <TypedFinalAnswers t={t} game={game} showText={false} />
               {HOST_EDITION && (
                 <div className="answer peek" dir="auto" data-peek={t.hostOnly}>
-                  {lang === 'ar' && f.q.aAr ? f.q.aAr : f.q.a}
+                  {aOf(f.q, lang)}
                 </div>
               )}
               <button
@@ -259,7 +260,7 @@ export function Final({ t, lang, game, setGame, onDone }: Props) {
           {st.step === 'answer' && (
             <>
               <div className="answer show" dir="auto" data-testid="final-a">
-                {lang === 'ar' && f.q.aAr ? f.q.aAr : f.q.a}
+                {aOf(f.q, lang)}
               </div>
               <p className="muted">{t.finalMark}</p>
               <TypedFinalAnswers t={t} game={game} showText />
@@ -337,7 +338,7 @@ export function ModeRound({ t, lang, game, setGame, onDone, hasFinal }: Props) {
   const items = round?.items ?? []
   const mode = round?.mode ?? 'tf'
   const st = game.modeState
-  const item = st ? items[st.i] : undefined
+  const item = st && items[st.i] ? itemIn(items[st.i], lang) : undefined
   const done = !!st && (st.done || st.i >= items.length)
   const shown = st?.shown ?? 1
   const worth = item ? (mode === 'clues' ? cluePoints(item, st?.revealed ? cluesOf(item).length : shown) : MODE_VALUE) : 0

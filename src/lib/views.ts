@@ -46,9 +46,7 @@ const NO_CAT = { id: '', name: '' }
 
 function blankQ<T extends Question | ModeItem>(q: T): T {
   const out = { ...q, q: HIDDEN, a: HIDDEN } as T
-  delete (out as ModeItem).cat
-  delete (out as Question).qAr
-  delete (out as Question).aAr
+  for (const k of ['cat', 'catAr', 'catUr', 'catTr', 'qAr', 'aAr', 'qUr', 'aUr', 'qTr', 'aTr'] as const) delete (out as ModeItem)[k]
   delete out.img
   delete (out as ModeItem).v
   delete (out as ModeItem).k
@@ -57,7 +55,7 @@ function blankQ<T extends Question | ModeItem>(q: T): T {
 
 function noAnswer<T extends Question | ModeItem>(q: T): T {
   const out = { ...q, a: HIDDEN } as T
-  delete (out as Question).aAr
+  for (const k of ['aAr', 'aUr', 'aTr'] as const) delete (out as Question)[k]
   delete (out as ModeItem).v
   return out
 }
@@ -109,10 +107,16 @@ export function publicGame(game: Game, screen: Screen, live: Live | null): Game 
         // Clue by clue: only the clues shown so far; the rest stay as blanks so the count still reads right.
         if (mode === 'clues') {
           const shown = st.shown ?? 1
-          open.q = item.q
-            .split(' | ')
-            .map((s, k) => (k < shown ? s : '…'))
-            .join(' | ')
+          const cut = (text: string) =>
+            text
+              .split(' | ')
+              .map((s, k) => (k < shown ? s : '…'))
+              .join(' | ')
+          open.q = cut(item.q)
+          for (const k of ['qAr', 'qUr', 'qTr'] as const) {
+            const text = item[k]
+            if (text) open[k] = cut(text)
+          }
         }
         return open
       }),

@@ -25,6 +25,7 @@ import { Ambient, CatIcon, Flourish, FlourishAbove, Mark } from './Brand'
 import { diagramSrc } from '../lib/diagram'
 import { photoCredit } from '../lib/photos'
 import { GameClock, TimerBar } from './Timer'
+import { aOf, itemIn, nameOf, namePair, qOf, setDocLang } from '../lib/lang'
 
 /**
  * Opens a second browser window that the host drags onto the projector.
@@ -124,8 +125,7 @@ export function AudienceScreen({ win, root, t, lang, theme, reduceFx, screen, ga
   html.dataset.cb = display?.cb ? 'on' : 'off'
   setFavicon(win.document, theme)
   html.dataset.reduceFx = reduceFx ? 'on' : 'off'
-  html.lang = lang
-  html.dir = lang === 'ar' ? 'rtl' : 'ltr'
+  setDocLang(html, lang)
 
   return createPortal(<AudienceView t={t} lang={lang} theme={theme} screen={screen} game={game} live={live} vote={vote ?? null} win={win} lobby={lobby} bracket={bracket} />, root)
 }
@@ -251,7 +251,7 @@ export function AudienceView({ t, lang, theme, screen, game, live, vote, win, no
   if (screen === 'mode' && game?.modeRound) {
     const { mode, items } = game.modeRound
     const st = game.modeState
-    const item = st && !st.done ? items[st.i] : undefined
+    const item = st && !st.done && items[st.i] ? itemIn(items[st.i], lang) : undefined
     const n = item && mode === 'clues' ? cluesOf(item).length : 0
     const shown = st?.revealed ? n : (st?.shown ?? 1)
     const worth = item ? (mode === 'clues' ? cluePoints(item, shown) : MODE_VALUE) : 0
@@ -295,11 +295,11 @@ export function AudienceView({ t, lang, theme, screen, game, live, vote, win, no
             <FitBox className="round-card" key={st.i} deps={[st.i, st.revealed, lang]}>
               <TimerBar clock={{ start: st.startedAt, total: LIGHTNING_SECS }} total={LIGHTNING_SECS} lang={lang} timeUpText={t.timeUp} big />
               <p className="q" dir="auto" data-testid="audience-lightning-q">
-                {lang === 'ar' && q.qAr ? q.qAr : q.q}
+                {qOf(q, lang)}
               </p>
               {st.revealed ? (
                 <div className="answer show" dir="auto">
-                  {lang === 'ar' && q.aAr ? q.aAr : q.a}
+                  {aOf(q, lang)}
                 </div>
               ) : (
                 <div className="answer aud-hidden" aria-hidden="true" />
@@ -317,7 +317,7 @@ export function AudienceView({ t, lang, theme, screen, game, live, vote, win, no
   if (screen === 'final' && game?.final) {
     const st = game.finalState ?? { step: 'cat', marks: [] }
     const f = game.final
-    const cat = lang === 'ar' && f.cat.nameAr ? f.cat.nameAr : f.cat.name
+    const cat = nameOf(f.cat, lang)
     return (
       <main className="aud-main round" data-testid="audience-final">
         {help}
@@ -340,7 +340,7 @@ export function AudienceView({ t, lang, theme, screen, game, live, vote, win, no
                   <CatIcon id={f.cat.id} /> {cat}
                 </span>
                 <p className="q" dir="auto" data-testid="audience-final-q">
-                  {lang === 'ar' && f.q.qAr ? f.q.qAr : f.q.q}
+                  {qOf(f.q, lang)}
                 </p>
               </>
             )}
@@ -352,7 +352,7 @@ export function AudienceView({ t, lang, theme, screen, game, live, vote, win, no
             )}
             {st.step === 'answer' && (
               <div className="answer show" dir="auto" data-testid="audience-final-a">
-                {lang === 'ar' && f.q.aAr ? f.q.aAr : f.q.a}
+                {aOf(f.q, lang)}
               </div>
             )}
           </FitBox>
@@ -394,7 +394,7 @@ export function AudienceView({ t, lang, theme, screen, game, live, vote, win, no
         )}
         <div className="board" style={{ gridTemplateColumns: `repeat(${game.cats.length},minmax(0,var(--colmax)))`, ['--cols' as string]: game.cats.length, minWidth: 0 }}>
           {game.cats.map((c, i) => {
-            const [main, sub] = lang === 'ar' && c.nameAr ? [c.nameAr, c.name] : [c.name, c.nameAr]
+            const [main, sub] = namePair(c, lang)
             return (
               <div className="cat" key={'h' + i}>
                 <CatIcon id={c.id} />
@@ -434,7 +434,7 @@ export function AudienceView({ t, lang, theme, screen, game, live, vote, win, no
         <div className="aud-clue" data-testid="audience-clue" key={tileKey(live!.c, live!.l)}>
           <FitBox className={`aud-card${clue.golden ? ' golden' : ''}`} deps={[live!.c, live!.l, live!.revealed, live!.intro, lang, live!.aud ? (live!.aud.counts ? 2 : 1) : 0, !!live!.buzz]}>
             <div className="meta">
-              <span className="meta-cat"><CatIcon id={cat.id} />{lang === 'ar' && cat.nameAr ? cat.nameAr : cat.name}</span>
+              <span className="meta-cat"><CatIcon id={cat.id} />{nameOf(cat, lang)}</span>
               <span className="row">
                 {clue.golden && <span className="pill g">{t.golden}</span>}
                 {clue.special === 'steal' && <span className="pill steal">{t.steal}</span>}
@@ -446,8 +446,8 @@ export function AudienceView({ t, lang, theme, screen, game, live, vote, win, no
               <TileIntro t={t} clue={clue} big />
             ) : (
               <>
-                <p className="q" dir="auto" data-len={qLen(lang === 'ar' && clue.qAr ? clue.qAr : clue.q)} data-testid="audience-question">
-                  {lang === 'ar' && clue.qAr ? clue.qAr : clue.q}
+                <p className="q" dir="auto" data-len={qLen(qOf(clue, lang))} data-testid="audience-question">
+                  {qOf(clue, lang)}
                 </p>
                 {clue.img && (
                 <div className="q-fig">
@@ -457,7 +457,7 @@ export function AudienceView({ t, lang, theme, screen, game, live, vote, win, no
               )}
                 {live!.revealed ? (
                   <div className="answer show" dir="auto" data-testid="audience-answer">
-                    {lang === 'ar' && clue.aAr ? clue.aAr : clue.a}
+                    {aOf(clue, lang)}
                   </div>
                 ) : (
                   <div className="answer aud-hidden" aria-hidden="true" />

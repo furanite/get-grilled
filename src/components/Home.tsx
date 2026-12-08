@@ -3,6 +3,7 @@ import type { Lang, ThemeId } from '../lib/types'
 import type { Strings } from '../lib/i18n'
 import { THEMES, formatCountdown, heritageOpen, msUntilHeritage } from '../lib/themes'
 import { burstAt } from '../lib/fx'
+import { nameOf } from '../lib/lang'
 import { Ambient, Flourish, FlourishAbove, Mark } from './Brand'
 import { prepareTitleTune, stopTune, titleTune } from '../lib/sound'
 
@@ -95,8 +96,8 @@ export default function Home({ t, lang, theme, setTheme, hasGame, onNew, onResum
               <button key={th.id} className="theme" aria-pressed={theme === th.id} disabled={locked} onClick={(e) => setTheme(th.id, e)} data-theme-id={th.id}>
                 <span className="sw" style={{ background: th.swatch }} />
                 <span style={{ minWidth: 0 }}>
-                  <b>{lang === 'ar' ? th.nameAr : th.name}</b>
-                  <small>{th.blurb}</small>
+                  <b>{nameOf(th, lang)}</b>
+                  <small>{(lang === 'ar' && th.blurbAr) || (lang === 'ur' && th.blurbUr) || (lang === 'tr' && th.blurbTr) || th.blurb}</small>
                   {locked && (
                     <span className="lock" style={{ display: 'block' }}>
                       🔒 {t.lockedUntil} {formatCountdown(msUntilHeritage(), lang)}

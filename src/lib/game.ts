@@ -1,5 +1,6 @@
 import { DIFFICULTIES, ROUND_MODES, TOUR_KINDS, VALUES, type Category, type Difficulty, type Clue, type Game, type GameSettings, type LogEntry, type ModeItem, type PoolEdit, type Question, type RoundMode, type Special, type Stage, type TileCounts, type TourRound, type TourStep } from './types'
 import { isDiagram } from './diagram'
+import { namesOf } from './lang'
 
 export type Rng = () => number
 
@@ -160,9 +161,12 @@ export const cluesOf = (item: ModeItem) => item.q.split(' | ').map((s) => s.trim
 export const oddItems = (item: ModeItem) => item.q.split(' | ').map((s) => s.trim())
 
 /** Every item a category can give a special round. Picture rounds use its picture questions. */
+/** The category names a special-round item carries. */
+const modeCat = (c: Category) => ({ cat: c.name, ...(c.nameAr ? { catAr: c.nameAr } : {}), ...(c.nameUr ? { catUr: c.nameUr } : {}), ...(c.nameTr ? { catTr: c.nameTr } : {}) })
+
 export function modeItemsOf(cat: Category, mode: RoundMode): ModeItem[] {
-  if (mode === 'picture') return cat.levels.flat().filter((q) => q.img).map(({ id, q, a, img }) => ({ id, q, a, img, cat: cat.name, from: cat.id }))
-  return (cat.modes?.[mode] ?? []).map((x) => ({ ...x, cat: cat.name, from: cat.id }))
+  if (mode === 'picture') return cat.levels.flat().filter((q) => q.img).map(({ id, q, a, qAr, aAr, qUr, aUr, qTr, aTr, img }) => ({ id, q, a, qAr, aAr, qUr, aUr, qTr, aTr, img, ...modeCat(cat), from: cat.id }))
+  return (cat.modes?.[mode] ?? []).map((x) => ({ ...x, ...modeCat(cat), from: cat.id }))
 }
 
 /**
@@ -220,7 +224,7 @@ export function createGame(
   const rows = rowLevels(settings.difficulty)
   const clues = drawBoard(cats, settings, nextUsed, rng, 1, taken)
   const game: Game = {
-    cats: cats.map(({ id, name, nameAr }) => ({ id, name, nameAr })),
+    cats: cats.map(namesOf),
     clues,
     teams: teamNames.map((name) => ({ name: name.trim() || 'Team', score: 0 })),
     used: [],
@@ -264,8 +268,7 @@ export function createGame(
       if (!pool.length) continue
       const q = pick(pool, rng)
       take(q, cats[ci].id)
-      const { id, name, nameAr } = cats[ci]
-      game.final = { cat: { id, name, nameAr }, q: { ...q } }
+      game.final = { cat: namesOf(cats[ci]), q: { ...q } }
       break
     }
     if (!game.final) game.settings.final = false
@@ -290,8 +293,7 @@ export function createGame(
   for (let round = 0; tie.length < TIE_MAX && tiePools.some((p) => p.length > round); round++)
     tiePools.forEach((p, ci) => {
       if (tie.length < TIE_MAX && p[round]) {
-        const { id, name, nameAr } = cats[ci]
-        tie.push({ cat: { id, name, nameAr }, q: { ...p[round] } })
+        tie.push({ cat: namesOf(cats[ci]), q: { ...p[round] } })
         // Kept back, not marked as played: most games never need them.
         onBoard.add(p[round].id)
         taken.add(clueKey(p[round]))
@@ -388,7 +390,7 @@ export function createTournament(
       const cats = groups[b % groups.length]
       const mult = st.kind === 'double' ? 2 : 1
       const clues = b === 0 ? game.clues.map((col) => col.map((q) => ({ ...q, value: q.value * mult }))) : drawBoard(cats, settings, used, rng, mult, taken)
-      rounds.push({ kind: st.kind, cats: cats.map(({ id, name, nameAr }) => ({ id, name, nameAr })), clues })
+      rounds.push({ kind: st.kind, cats: cats.map(namesOf), clues })
       b++
     } else if (st.kind === 'mode') {
       let items: ModeItem[] | null = null
@@ -633,15 +635,20 @@ export function parseImportedCategory(raw: unknown, newId: () => string): Catego
       if (!q || !a) throw new Error(`Level ${VALUES[li]}, question ${qi + 1} needs both a clue and an answer`)
       if (q.length > LIMITS.clue || a.length > LIMITS.answer) throw new Error(`Level ${VALUES[li]}, question ${qi + 1} is too long (clue up to ${LIMITS.clue} characters, answer up to ${LIMITS.answer})`)
       const out: Question = { id: `${id}-${li}-${qi}`, q, a }
-      if (typeof pair.qAr === 'string' && pair.qAr.trim()) out.qAr = pair.qAr.trim().slice(0, LIMITS.clue)
-      if (typeof pair.aAr === 'string' && pair.aAr.trim()) out.aAr = pair.aAr.trim().slice(0, LIMITS.answer)
+      for (const k of ['qAr', 'aAr', 'qUr', 'aUr', 'qTr', 'aTr'] as const) {
+        const v = pair[k]
+        if (typeof v === 'string' && v.trim()) out[k] = v.trim().slice(0, k[0] === 'q' ? LIMITS.clue : LIMITS.answer)
+      }
       if (isDiagram(pair.img)) out.img = pair.img
       if (okSecs(pair.secs)) out.secs = pair.secs
       return out
     })
   })
   const cat: Category = { id, name, builtIn: false, levels }
-  if (typeof r.nameAr === 'string' && r.nameAr.trim()) cat.nameAr = r.nameAr.trim().slice(0, LIMITS.name)
+  for (const k of ['nameAr', 'nameUr', 'nameTr'] as const) {
+    const v = r[k]
+    if (typeof v === 'string' && v.trim()) cat[k] = v.trim().slice(0, LIMITS.name)
+  }
   return cat
 }
 
@@ -651,7 +658,9 @@ export function exportCategory(cat: Category) {
     version: 1,
     name: cat.name,
     nameAr: cat.nameAr,
-    levels: cat.levels.map((l) => l.map(({ q, a, qAr, aAr, img, secs }) => ({ q, a, qAr, aAr, img, secs }))),
+    nameUr: cat.nameUr,
+    nameTr: cat.nameTr,
+    levels: cat.levels.map((l) => l.map(({ q, a, qAr, aAr, qUr, aUr, qTr, aTr, img, secs }) => ({ q, a, qAr, aAr, qUr, aUr, qTr, aTr, img, secs }))),
   }
 }
 
