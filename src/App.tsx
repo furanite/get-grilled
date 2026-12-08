@@ -5,7 +5,7 @@ import { INTRO_MS, enterRound, finishIntro, isEmptyPool, nextRound, nextStage, s
 import { introSound, prepareIntros, setSoundEnabled, sfx, stopTune, titleTune, unlockAudio } from './lib/sound'
 import { CONSENT_TEXT, LEGAL } from './lib/legal'
 import { ConsentDialog, Footer, LegalViewer } from './components/Legal'
-import { RulesDialog, TipsDialog } from './components/Guide'
+import { RulesDialog, TipsDialog, rulesWord } from './components/Guide'
 import { heritageOpen } from './lib/themes'
 import { loadIndex } from './lib/packs'
 import { reducedMotion, startBackground } from './lib/fx'
@@ -256,7 +256,7 @@ export default function App() {
             <div className="row">
               {screen === 'home' && (
                 <button className="btn" onClick={() => setGuide('rules')} data-testid="rules-btn">
-                  Rules
+                  {rulesWord(lang)}
                 </button>
               )}
               {HOST_EDITION && (
@@ -420,6 +420,7 @@ export default function App() {
       {!consented && <ConsentDialog lang={lang} setLang={setLang} reduceFx={reduceFx} setReduceFx={setReduceFx} onAccept={() => setConsented(true)} />}
       {consented && !legalView && screen === 'home' && guide === 'tips' && (
         <TipsDialog
+          lang={lang}
           onClose={closeGuide}
           onOpenFiles={() => {
             closeGuide()
@@ -427,7 +428,7 @@ export default function App() {
           }}
         />
       )}
-      {consented && !legalView && guide === 'rules' && <RulesDialog onClose={closeGuide} onTips={() => setGuide('tips')} />}
+      {consented && !legalView && guide === 'rules' && <RulesDialog lang={lang} onClose={closeGuide} onTips={() => setGuide('tips')} />}
       {consented && !legalView && dialog === 'view' && <ViewDialog t={t} lang={lang} view={view} setView={setView} onClose={() => setDialog(null)} />}
       {consented && !legalView && dialog === 'news' && <NewsDialog t={t} lang={lang} offline={offline} onClose={() => setDialog(null)} />}
       {consented && !legalView && dialog === 'flags' && <FlagsDialog t={t} lang={lang} pools={pools} setPool={setPool} onClose={() => setDialog(null)} />}

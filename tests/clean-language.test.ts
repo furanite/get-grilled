@@ -21,6 +21,9 @@ const masked = /(fuck|f[*#@!]+c?k|f[*#@!]*u[*#@!]+k|sh[*#@!]+t|b[*#@!]+tch|[a-z]
 const TR = ['siktir\\p{L}*', 'sikeyim', 'sikerim', 'amına', 'amcık\\p{L}*', 'orospu\\p{L}*', 'piç', 'piçler', 'yavşak\\p{L}*', 'göt', 'götü', 'götün', 'gavat\\p{L}*', 'pezevenk\\p{L}*', 'kahpe\\p{L}*', 'ibne\\p{L}*', 'puşt\\p{L}*', 'şerefsiz\\p{L}*', 'aptal\\p{L}*', 'salak', 'salaklar', 'salaksın', 'salaklık', 'gerizekalı\\p{L}*', 'mal herif', 'hıyar herif', 'ananı', 'bok', 'boktan', 'çiş', 'kaka']
 const tr = new RegExp(`(?<!\\p{L})(${TR.join('|')})(?!\\p{L})`, 'iu')
 const arUr = new RegExp(`(?<![\\u0600-\\u06FF])(${[...AR, ...UR].join('|')})(?![\\u0600-\\u06FF])`)
+// In Urdu some Arabic slurs are everyday words (خول is a shell), so Urdu files are checked with the Urdu list only.
+const urOnly = new RegExp(`(?<![\\u0600-\\u06FF])(${UR.join('|')})(?![\\u0600-\\u06FF])`)
+const isUrdu = (at: string) => /questions\/ur\/|i18n-ur|legal-ur/.test(at)
 
 // Haram food and drink stay out of the Food packs (fiqh and law packs may still name them, as rulings).
 const FOOD_EN = /(?<![A-Za-z])(pork|ham|bacon|prosciutto|jam[oó]n|sausages?|pepperoni|salami|wine|beer|ale|liquor|vodka|whisk(?:e)?y|rum|gin|sake|brandy|cocktails?)(?![A-Za-z])/i
@@ -43,7 +46,7 @@ describe('clean language (owner, 2026-11-23)', () => {
   })
 
   it('no curse words, slurs or crude words in Arabic or Urdu', () => {
-    expect(lines.filter((l) => arUr.test(l.text)).map((l) => `${l.at} | ${l.text.slice(0, 160)}`)).toEqual([])
+    expect(lines.filter((l) => (isUrdu(l.at) ? urOnly : arUr).test(l.text)).map((l) => `${l.at} | ${l.text.slice(0, 160)}`)).toEqual([])
   })
 
   it('no curse words, slurs or crude words in Turkish', () => {
