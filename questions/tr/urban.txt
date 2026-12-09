@@ -1,0 +1,525 @@
+# Turkish for urban.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Şehir Planlama
+## 100
+Kasaba ve şehirlerin nasıl büyüyeceğini ve düzenleneceğini planlamak. :: Şehir planlama
+Kasaba ve şehirleri planlayan kişi. :: Şehir plancısı
+Çok sayıda insanın yaşadığı büyük yerleşim. :: Şehir
+10 milyondan fazla insanın yaşadığı çok büyük şehir. :: Megakent
+Şehrin çevresinde insanların yaşadığı bölge. :: Banliyöler (kenar semtler)
+Şehrin merkezî iş bölgesi. :: Şehir merkezi (MİA)
+Şehirlerin dışındaki kırsal alan. :: Kırsal alan
+Düz yolların dik açılarla kesiştiği sokak düzeni. :: Izgara plan
+Bu sokak düzeninin adı nedir? {img:city-grid.svg} :: Izgara plan
+Yolların bir merkezden yayıldığı bu sokak düzeninin adı nedir? {img:city-radial.svg} :: Işınsal (halka ve ışın) plan
+Dönüş cepli çıkmaz yollardan oluşan bu sokak düzeninin adı nedir? {img:city-culdesac.svg} :: Çıkmaz sokaklar (cul-de-sac)
+Bu yol kavşağının adı nedir? {img:roundabout.svg} :: Döner kavşak (göbekli kavşak)
+Sonunda dönüş alanı olan çıkmaz sokak. :: Çıkmaz sokak (cul-de-sac)
+Trafiğin bir merkez etrafında döndüğü dairesel kavşak. :: Döner kavşak
+Yol kenarında yayaların yürüdüğü yol. :: Kaldırım
+Yalnızca bisikletlere ayrılmış şerit. :: Bisiklet yolu
+Araba girmeyen, yalnızca yayalara ait sokak. :: Yaya sokağı
+İnsanların yolu geçmesi için işaretlenmiş yer. :: Yaya geçidi
+Kavşaklarda trafiği yöneten ışıklar. :: Trafik ışıkları
+Hemzemin geçidi olmayan, hızlı trafik için büyük yol. :: Otoyol
+Şehrin etrafını dolaşan yol. :: Çevre yolu
+Halkın kullandığı otobüs, tren ve tramvaylar. :: Toplu taşıma
+Şehirdeki yer altı demiryolu. :: Metro
+Şehir caddelerinde raylar üzerinde giden tren. :: Tramvay
+Yolda metro gibi çalışan, kendi şeridi olan otobüsler. :: Metrobüs (BRT)
+Altı metro hattı olan Riyad toplu taşıma ağı. :: Riyad Metrosu
+Mekke ile Medine arasındaki hızlı tren hattı. :: Harameyn Hızlı Treni
+Her şeyi yavaşlatan yoğun trafik. :: Trafik sıkışıklığı
+Arabaların bırakıldığı yer. :: Otopark
+Şehirde halka açık büyük yeşil alan. :: Park
+New York'taki büyük ve ünlü park. :: Central Park
+Londra'nın merkezindeki büyük park. :: Hyde Park
+Şehirde, çoğu zaman taş döşeli, halka açık alan. :: Meydan
+Nereye ne yapılabileceğini belirleyen kurallar. :: İmar (bölgeleme)
+Konutlara ayrılmış alan. :: Konut alanı
+Dükkân ve ofislere ayrılmış alan. :: Ticaret alanı
+Fabrikalara ayrılmış alan. :: Sanayi alanı
+Konut, dükkân ve ofislerin aynı bölgede bir arada olması. :: Karma kullanım
+Şehirlerin düşük yoğunluklu konutlarla dışa doğru yayılması. :: Kentsel yayılma
+Bir alanda yaşayan insan sayısı. :: Nüfus yoğunluğu
+Hizmetlerden yoksun, yoksul ve kalabalık konut alanları. :: Gecekondu bölgeleri (kayıt dışı yerleşimler)
+Eski bir bölgeyi yeni binalar ve insanlarla iyileştirmek. :: Kentsel dönüşüm (yenileme)
+Varlıklı kişilerin yoksul bir bölgeye taşınıp fiyatları artırması. :: Soylulaştırma
+Şehrin yayılmasını önlemek için etrafında korunan kırsal kuşak. :: Yeşil kuşak
+Su boruları, yollar ve elektrik hatları. :: Altyapı
+Atık suyu uzaklaştıran yer altı boruları. :: Kanalizasyon
+Yağmur suyunu sokaklardan uzaklaştıran borular. :: Yağmur suyu kanalları
+Şehrin gelecek planlarını gösteren harita. :: Nazım plan (master plan)
+Planlanan şehrin küçük maketi veya resmi. :: Şehir maketi
+Kendiliğinden büyümek yerine bir plana göre kurulan şehir. :: Planlı şehir
+Planlı bir şehir olan Avustralya'nın başkenti. :: Canberra
+Planlı bir şehir olan Brezilya'nın başkenti. :: Brasília
+L'Enfant'ın planladığı ABD'nin başkenti. :: Washington, D.C.
+Mısır'ın yeni planlı başkenti. :: Yeni İdari Başkent
+NEOM'da planlanan Suudi doğrusal şehri. :: The Line
+Kızıldeniz kıyısında turizm için yapılan Suudi şehir projesi. :: Kızıldeniz Projesi
+Suudi Arabistan'ın başkenti. :: Riyad
+Birinci Suudi Devleti'nin başkenti olan eski kerpiç kasaba. :: Diriyye
+Cidde'nin tarihî semti. :: el-Beled
+Doğu Bölgesi'nin en büyük şehri. :: Dammam
+Suudi Arabistan'ın iki mukaddes şehri. :: Mekke ve Medine
+Körfez kıyısındaki Suudi sanayi şehri. :: Cubeyl
+Kızıldeniz kıyısındaki Suudi sanayi şehri. :: Yanbu
+Rabiğ yakınında deniz kenarında kurulan Suudi şehri. :: Kral Abdullah Ekonomik Şehri
+İtalya'daki ünlü kanallar şehri. :: Venedik
+Hollanda'da kanallarıyla ünlü şehir. :: Amsterdam
+Uzun süre dünyanın en büyük metropol alanı sayılan Japonya'nın başkenti. :: Tokyo
+Bombay olarak da bilinen Hindistan megakenti. :: Mumbai
+Şehirler ve konut için BM kuruluşu. :: BM-Habitat
+İki yanı ağaçlı cadde. :: Bulvar
+Deniz kenarında uzanan yürüyüş yolu. :: Sahil yolu (kornîş)
+Cidde'nin sahil yolu ve yürüyüş alanı. :: Kornîş
+Arap şehirlerindeki geleneksel çarşı. :: Suk (çarşı)
+Şehir merkezindeki çok yüksek binalar. :: Yüksek binalar (gökdelenler)
+Yüksek binaların gökyüzüne karşı oluşturduğu siluet. :: Şehir silueti
+Burj Khalifa'lı silueti ile ünlü şehir. :: Dubai
+Konutlara yakın küçük yerel dükkânlar. :: Mahalle dükkânları
+Okul, cami ve dükkânların yürüme mesafesinde olduğu konut bölgesi. :: Mahalle
+Şehrin finans gibi özel bir kullanıma ayrılmış bölgesi. :: Bölge (semt)
+Kral Abdullah Finans Bölgesi bu şehirdedir. :: Riyad
+Günlük ihtiyaçların yürüyerek veya bisikletle 15 dakikada karşılandığı şehir fikri. :: 15 dakikalık şehir
+Hizmetleri yönetmek için teknoloji ve veri kullanan şehir. :: Akıllı şehir
+Yeşil olan ve daha az enerji kullanan şehir. :: Sürdürülebilir şehir
+Yaşaması kolay ve keyifli şehir. :: Yaşanabilir şehir
+Hız kasisi gibi önlemlerle sokakları yavaşlatıp güvenli kılmak. :: Trafik sakinleştirme
+Arabaları yavaşlatan yükseltilmiş şerit. :: Hız kasisi
+Sokağın karşılıklı binaları arasındaki mesafe. :: Sokak genişliği
+Binaların ne kadar yüksek olabileceğine dair kurallar. :: Yükseklik sınırları
+Parselin önünde binaların geçemeyeceği çizgi. :: Yapı yaklaşma sınırı (bina çizgisi)
+Yapı yapılacak arazi parçası. :: Parsel
+Araziyi konut parsellerine bölmek. :: Parselasyon
+Kapılı ve güvenlikli konut bölgesi. :: Kapalı site
+Düşük gelirli kişilerin karşılayabileceği konutlar. :: Uygun fiyatlı konut
+Vatandaşların ev sahibi olmasına yardım eden Suudi programı. :: Sakani
+2030'a kadar ev sahipliği için Suudi hedefi. :: %70
+Geceleri sokakları aydınlatan lambalar. :: Sokak aydınlatması
+Sokaklardaki oturma bankları, çöp kutuları ve lambalar. :: Kent mobilyası
+İnsanların yolunu bulmasına yardım eden levhalar. :: Yön bulma levhaları
+Şehrin metro hatlarını gösteren harita. :: Ulaşım (metro) haritası
+Nüfusça en büyük Arap şehri. :: Kahire
+Cemerat Köprüsü bu yerdedir. :: Mina
+"Copenhagenize" bisiklet planlamasıyla bilinen Danimarka'nın başkenti. :: Kopenhag
+Mekke'deki "el-Meşâir" hafif raylı sistemi Arafat'ı, Müzdelife'yi ve burayı bağlar. :: Mina
+Diriyye'deki Turayf semti bu ailenin merkeziydi. :: Suud Hanedanı (Âl-i Suud)
+Dünya Kentsel Forumu'nu bu BM kuruluşu düzenler. :: BM-Habitat
+GIS'in açılımı. :: Coğrafi bilgi sistemi (CBS)
+Körfez'deki geleneksel "ferîc" budur. :: Mahalle
+Göl veya nehir çevresinde kurulan şehir için planlama terimi. :: Kıyı (su kenarı) şehri
+Bir şehir ve banliyölerini tek alan olarak ele alan planlama terimi. :: Metropoliten alan
+Suudi "Masmak" kalesi bu şehirdedir. :: Riyad
+"Kızıldeniz'in Gelini" olarak ünlü Suudi şehri. :: Cidde
+Katar'daki Lusail şehri bu etkinlik için planlandı. :: 2022 FIFA Dünya Kupası
+## 200
+Izgara planlamanın babası sayılan Antik Yunan plancısı. :: Miletli Hippodamos
+Roma ordugâh planında iki ana cadde vardı: cardo ve bu. :: Decumanus
+Roma kasabasında kuzey-güney yönlü ana cadde. :: Cardo
+Roma kasabasında doğu-batı yönlü ana cadde. :: Decumanus
+Izgara planı ve kanalizasyonu olan antik İndus Vadisi şehri. :: Mohenjo-daro
+Washington, D.C.'nin Fransız plancısı. :: Pierre Charles L'Enfant
+1850'ler ve 1860'larda Paris'i geniş bulvarlarla yeniden inşa eden vali. :: Baron Haussmann
+Haussmann Paris'i bu imparatorun döneminde yeniden inşa etti. :: III. Napolyon
+Barselona'nın Eixample semtini planlayan İspanyol mühendis. :: Ildefons Cerdà
+Eixample'ın yapı adalarının köşeleri bu biçimdedir. :: Pahlı (kesik) köşeler
+Bahçe Şehir hareketini başlatan İngiliz plancı. :: Ebenezer Howard
+İngiltere'deki ilk bahçe şehir. :: Letchworth
+İngiltere'deki ikinci bahçe şehir. :: Welwyn Garden City
+"Evrimdeki Şehirler" kitabını yazan İskoç biyolog ve plancı. :: Patrick Geddes
+Geddes'in planlama sloganı: "___ önce araştır." :: Planlamadan
+Le Corbusier'nin üç milyon kişi için parklar içinde kuleler öngören vizyonu. :: Çağdaş Şehir (Ville Contemporaine)
+Le Corbusier'nin "Işıyan Şehir"i. :: Ville Radieuse
+Brasília'nın pilot planını hazırlayan Brezilyalı plancı. :: Lúcio Costa
+Brasília'nın planı bu biçimdedir. :: Uçak (veya kuş)
+"Büyük Amerikan Şehirlerinin Ölümü ve Yaşamı" kitabının Amerikalı yazarı. :: Jane Jacobs
+Jane Jacobs'a göre güvenli sokakların buna ihtiyacı vardır. :: "Sokaktaki gözler"
+Jacobs'ın karşı çıktığı, otoyollar ve köprüler yapan New Yorklu plancı. :: Robert Moses
+Jacobs'ın Manhattan'da durdurulmasına yardım ettiği otoyol. :: Lower Manhattan Expressway
+"Kent İmgesi" kitabını yazan Amerikalı plancı. :: Kevin Lynch
+Lynch'in kent imgesinin beş öğesi: yollar, kenarlar, bölgeler, düğümler ve bu. :: Simge yapılar (işaret öğeleri)
+Binalar arasındaki yaşamı inceleyen Danimarkalı mimar. :: Jan Gehl
+Jan Gehl'in kamusal yaşam üzerine kitabı. :: Binalar Arasındaki Yaşam
+Sokakları tüm kullanıcılar için tasarlama fikri. :: Bütünleşik (tam) sokaklar
+Arabaların yürüme hızında gittiği paylaşımlı sokak için Hollanda fikri. :: Woonerf
+Tren ve metro istasyonlarının yakınında yapılaşma fikri. :: Toplu taşıma odaklı gelişme (TOD)
+Geleneksel kasabalardan esinlenen, yürünebilir ve karma kullanımlı kasaba fikri. :: Yeni Şehircilik
+Yeni Şehircilik'in ünlü örneği olan Florida kasabası. :: Seaside
+Şehirlerin yayılmayı bırakıp içeride büyümesi gerektiği fikri. :: Akıllı büyüme (kompakt şehir)
+Şehir içindeki boş parsellerde yapılaşma. :: Boşluk doldurma (infill) yapılaşması
+Sanayi için kullanılmış ve kirlenmiş olabilecek arazi. :: Kahverengi alan
+Daha önce üzerinde yapı olmayan arazi. :: Yeşil alan (bakir arazi)
+Bir binanın kat alanının parsel alanına oranı. :: Kat alanı katsayısı (KAKS, emsal)
+Parselin bina tarafından kaplanan payı. :: Taban alanı katsayısı (TAKS)
+Hektar başına konut sayısı. :: Konut yoğunluğu
+Şehrin arazi kullanımlarını ve kurallarını belirleyen planlama aracı. :: İmar yönetmeliği
+Kullanıma değil bina biçimine dayanan imar düzenlemesi. :: Biçime dayalı imar kuralları
+Yeni projelerde belirli sayıda uygun fiyatlı konut şartı koyan imar düzenlemesi. :: Kapsayıcı imar
+Yapılaşma hakkını bir parselden diğerine aktarmak. :: İmar hakkı transferi
+ABD'de şehir çapındaki ilk imar düzenlemesini getiren ünlü 1916 yasası. :: New York imar kararı
+New York imar düzenlemesindeki geri çekilme kuralı gökdelenlere bu biçimi verdi. :: Düğün pastası (kademeli) biçim
+Devletin tazminat karşılığında kamu yararı için arazi alabilmesi fikri. :: Kamulaştırma
+Kentlerdeki boş arsalara uygulanan Suudi vergisi. :: Beyaz Arazi Vergisi
+Şehirler ve konuttan sorumlu Suudi bakanlığı. :: Belediyeler ve Konut Bakanlığı
+Riyad Şehri Kraliyet Komisyonu bu park gibi projeleri yürütür. :: Kral Selman Parkı
+Kral Selman Parkı bu eski havalimanının yerine yapılıyor. :: Riyad'ın eski havalimanı (el-Matar)
+Riyad'da eski Necd üslubuyla yapılan, devlet binalarına ayrılmış bölge. :: Kasr el-Hükm Bölgesi
+Riyad'da büyükelçiliklerin bulunduğu semt. :: Diplomatik Bölge
+Küp biçimli bir kule etrafındaki Suudi şehir projesi. :: Yeni Murabba (Mukaab)
+Riyad'da büyük yeni bir uluslararası havalimanı projesi. :: Kral Selman Uluslararası Havalimanı
+Diriyye Kapısı projesi bunu restore ediyor. :: Turayf ve eski Diriyye
+Cidde sahili ve merkezi için Suudi planı. :: Cidde Merkez (Jeddah Central)
+NEOM'daki The Line'da hiç bulunmaması planlanan şeyler. :: Arabalar ve caddeler
+The Line kaç metre genişliğinde planlanıyor? :: 200
+The Line 2022'de kaç kilometre uzunluğunda olacağı açıklandı? :: 170
+"Zamanda Yolculuk" ana planıyla planlanan, Hegra'ya ev sahipliği yapan kuzeybatı Suudi Arabistan'daki kadim vaha. :: el-Ula
+Riyad yakınındaki Suudi eğlence şehri. :: Kıddiye
+Suudi sanayi şehirleri kurumu. :: MODON
+Bir şehrin çevresinde hizmet verdiği alanın adı. :: Hinterland (art bölge)
+Büyüyerek birleşen şehirler grubunun adı. :: Konurbasyon (megalopolis)
+Şehirlerin bir merkezî yeri ve çevresinde daha küçük yerleri olduğu fikri. :: Merkezî yerler teorisi
+Merkezî yerler teorisinin Alman coğrafyacısı. :: Walter Christaller
+Şehirleri merkezden halkalar olarak gören Chicago kaynaklı model. :: Eş merkezli halkalar modeli
+Eş merkezli halkalar modelinin sosyoloğu. :: Ernest Burgess
+Şehrin kırsalla buluştuğu kenarının adı. :: Kent saçağı (kent çeperi)
+İnsanların yasal plan olmadan hızla kurduğu yerleşimler. :: Kayıt dışı yerleşimler
+Kayıt dışı yerleşimler için Brezilya'daki kelime. :: Favela
+Kayıt dışı alanları yıkmak yerine onlara temel hizmet götürmenin adı. :: Gecekondu iyileştirme
+İnsanların kırsaldan şehirlere taşınmasının adı. :: Kentleşme
+Dünya nüfusunun şehirlerde yaşayan payı bugün yaklaşık budur. :: Yarıdan fazlası (yaklaşık %57)
+Suudilerin şehirlerde yaşayan payı yaklaşık budur. :: %80'in üzerinde
+Bir şehrin geçmişteki düzenini ve binalarını inceleyen alan. :: Kentsel morfoloji
+Sokakların, parsellerin ve binaların oluşturduğu desen. :: Kent dokusu
+Binaları siyah, boşlukları beyaz gösteren harita. :: Doluluk-boşluk (figure-ground) haritası
+Yüksek binalardan arındırılarak korunan önemli manzaraların adı. :: Manzara koridorları (korunan bakış açıları)
+Londra'da bu katedralin manzarasını koruyan kural vardır. :: St Paul Katedrali
+Özel mülkiyetteki kamusal alanların adı. :: POPS (özel mülkiyetli kamusal alanlar)
+New York'ta eski bir demiryolu üzerine yapılan ünlü yükseltilmiş park. :: High Line
+Bir otoyol kaldırılarak yeniden canlandırılan Seul deresi. :: Cheonggyecheon
+Boston'da bir otoyolu yer altına alan proje. :: Big Dig
+İnsanların her gün ev ile iş arasında gidip gelmesinin adı. :: İşe gidiş-geliş
+Yolculukların ulaşım türlerine göre dağılımı. :: Ulaşım türü dağılımı (modal split)
+Sürücülerin şehir merkezine girmek için ödeme yapmasının adı. :: Trafik sıkışıklığı ücreti
+Londra trafik sıkışıklığı ücretini bu yıl başlattı. :: 2003
+Singapur'un yol fiyatlandırma sistemi. :: Elektronik Yol Fiyatlandırması (ERP)
+Daha çok yol yapmanın daha çok trafik doğurduğu fikri. :: Uyarılmış talep
+Ulaşımdaki "son kilometre" sorunu bununla ilgilidir. :: İstasyondan son varış noktasına ulaşmak
+Riyad Şehri Kraliyet Komisyonu'nun eski adı. :: Riyad Kalkınma Kurumu
+Mina, çok sayıdaki çadırı nedeniyle böyle anılır. :: Çadırlar şehri
+Yeni bir şehir olarak planlanan Nijerya'nın başkenti. :: Abuja
+1930'lar ve 1940'larda Aramco'nun petrol işçileri için kurduğu Suudi şehri. :: Zahran
+"Arabasız şehir merkezi" planlama kavramı. :: Yayalaştırma
+Sürücüsüz araçlar buna olan ihtiyacı azaltarak şehirleri değiştirebilir. :: Otopark
+MS 79'da Vezüv'ün altında kalan Roma kenti. :: Pompeii
+1703'te "Batı'ya açılan pencere" olarak kurulan Rus şehri. :: St. Petersburg
+Masmak kalesi bu yıl Kral Abdülaziz tarafından ele geçirildi. :: 1902
+Tenochtitlan'ın yerine kurulan modern şehir. :: Mexico City
+İstanbul'daki en eski kapalı çarşılardan biri olan Osmanlı çarşısı. :: Kapalıçarşı
+Kuzey Afrika'daki surlu İslam şehrinin adı. :: Medine
+Mezquita'sı ve dar beyaz sokaklarıyla ünlü Endülüs şehri. :: Kurtuba (Córdoba)
+1906 depremi bu ABD şehrinin büyük kısmını yıktı. :: San Francisco
+Tokyo 20. yüzyılda iki kez yeniden inşa edildi: 1923 depreminden ve bundan sonra. :: İkinci Dünya Savaşı bombardımanı
+## 300
+1573 tarihli Hint Kanunları bu imparatorluğun kurduğu kasabalar için kurallar koydu. :: İspanyol İmparatorluğu
+Hint Kanunları bu adla anılan merkezî bir meydan şart koşuyordu. :: Plaza mayor
+İslam şehrinin geleneksel ana camisinin adı. :: Cuma camii (ulu cami)
+Geleneksel İslam şehirlerinde çarşılar çoğu zaman bunlara göre düzenlenirdi. :: Meslekler (zanaatlar)
+Geleneksel İslam şehirlerinde en gürültülü ve kirli meslekler buraya yerleştirilirdi. :: Kenarlara (şehir kapılarına yakın)
+Geleneksel İslam şehirlerinde ulu camiye en yakın meslekler çoğu zaman bu temiz olanlardı. :: Kitapçılar, attarlar (koku satıcıları) ve kumaşçılar
+İslam şehrinde değerli mallar için kapalı çarşı. :: Kayseriyye (bedesten)
+İslam şehirlerinde tüccarlar ve hayvanları için konaklama yeri. :: Kervansaray (han)
+Osmanlı ve Arap kasabalarında şehir semti. :: Mahalle (hâre)
+Eski İslam şehirlerinin dar ve dolambaçlı sokakları mahremiyet ve bunu sağlar. :: Gölge
+Komşunun evine bakmamakla ilgili İslam hukuku kuralı. :: Mahremiyet (komşunun evine pencere açmamak)
+Geçiş hakkı ve komşuya zarar gibi yapılaşmayla ilgili İslam hukuku kuralları bunun parçasıdır. :: Fıkhu'l-bünyân (yapı fıkhı)
+Tunuslu âlim İbnü'r-Râmî ﵀ bu konuda ünlü bir kitap yazdı. :: Yapı hukuku (komşular arası anlaşmazlıklar)
+İbnü'r-Râmî'nin ﵀ kitabı bu şehirdeki mahkeme davalarına dayanıyordu. :: Tunus
+Komşu anlaşmazlıklarında kullanılan İslam hukuku kaidesi: "Zarar vermek de yoktur, ___ de." :: Zarara zararla karşılık vermek
+Abbâsî halifesi Mansûr'un kusursuz bir daire biçiminde kurduğu şehir. :: Bağdat (Yuvarlak Şehir)
+Bağdat'ın Yuvarlak Şehri'nin kaç kapısı vardı? :: Dört
+Bağdat'ın Yuvarlak Şehri bu yıl kuruldu. :: 762
+Emevî halifesi III. Abdurrahman'ın Kurtuba yakınında kurduğu şehir. :: Medînetü'z-Zehrâ
+Hz. Sa'd bin Ebû Vakkâs ﵁ tarafından 638'de Irak'ta kurulan ordugâh şehri. :: Kûfe
+Hz. Utbe bin Gazvân ﵁ tarafından yaklaşık 636'da Irak'ta kurulan ordugâh şehri. :: Basra
+Hz. Amr bin Âs ﵁ tarafından Mısır'da kurulan şehir. :: Fustat
+Hz. Ukbe bin Nâfi ﵁ tarafından 670'te Tunus'ta kurulan şehir. :: Kayrevan
+Fâtımîlerin 969'da Fustat'ın yanında kurduğu şehir. :: Kahire (el-Kâhire)
+İsfahan'daki Safevî planlı meydanı. :: Nakş-ı Cihan Meydanı
+İsfahan'ı yeniden inşa eden Safevî şahı. :: I. Şah Abbas
+İsfahan'ın bahçeli ünlü bulvarı. :: Çahar Bağ
+Dört parçaya bölünmüş İran bahçe planı. :: Çahar bağ
+Ekber Şah'ın Agra yakınında kurduğu Babür başkenti. :: Fatehpur Sikri
+Şah Cihan'ın Delhi'de kurduğu Babür şehri. :: Şahcihanabad
+Fas'taki, arabasız sokaklarıyla UNESCO mirası eski Fes şehri. :: Fes el-Bali
+Mekke'nin merkez bölgesi projeleri bu tünel ve çevre yolu sistemini içerir. :: Mekke çevre yolları
+Mina'nın yanmaz çadırları bu malzemeden yapılmıştır. :: Teflon kaplı cam elyafı
+1970'lerde bir Yunan firmasının çizdiği Riyad planı. :: Doksiadis planı
+Riyad'ın ilk nazım planını hazırlayan Yunan plancı. :: Konstantinos Doksiadis
+Doksiadis'in insan yerleşimleri teorisi. :: Ekistik
+Doksiadis bu Pakistan başkentini de planladı. :: İslamabad
+Riyad banliyölerinin ızgarası bu birimlere bölünmüştür. :: Süper bloklar (mahalle birimleri)
+Bir okul etrafında kurulan mahalle birimi fikrini öneren Amerikalı. :: Clarence Perry
+1929'da süper bloklar ve çıkmaz sokaklarla planlanan Amerikan kasabası. :: Radburn
+Radburn fikri bunları birbirinden ayırır. :: Arabalar ve yayalar
+İkinci Dünya Savaşı'ndan sonra insanları yeniden barındırmak için kurulan İngiliz kasabaları. :: Yeni kasabalar (new towns)
+En büyük İngiliz yeni kasabası. :: Milton Keynes
+Milton Keynes bu düzende yapılmış yollarıyla ünlüdür. :: Döner kavşaklı ızgara
+Bu plancının 1944 tarihli Londra planı. :: Patrick Abercrombie
+Abercrombie'nin planı Londra çevresinde bu kuşağı oluşturdu. :: Yeşil Kuşak
+Herbert Baker ile birlikte Yeni Delhi'nin plancısı. :: Edwin Lutyens
+Le Corbusier'nin planladığı Hindistan şehri. :: Chandigarh
+Chandigarh'ın sektörleri bunlar olarak tasarlanmıştır. :: Kendi kendine yeten mahalleler
+Canberra'yı Walter Burley Griffin ve bu ortağı planladı. :: Marion Mahony Griffin
+Brasília ve Rio'da çalışan Brezilyalı peyzaj mimarı. :: Roberto Burle Marx
+Burle Marx bu Rio plajının dalgalı kaldırımını tasarladı. :: Copacabana
+1909 Chicago planına bu mimar önderlik etti. :: Daniel Burnham
+1893 Chicago fuarından sonra görkemli kamusal şehirler için doğan hareket. :: Güzel Şehir (City Beautiful) hareketi
+Calvert Vaux ile birlikte Central Park'ın Amerikalı peyzaj mimarı. :: Frederick Law Olmsted
+Olmsted'in Boston'daki park zinciri. :: Zümrüt Gerdanlık (Emerald Necklace)
+Singapur'un 1822 tarihli ilk şehir planının İngiliz plancısı. :: Stamford Raffles (Jackson Planı)
+Singapur'un planlama kurumu. :: Kentsel Yeniden Geliştirme Kurumu (URA)
+Halkının çoğunun yaşadığı Singapur toplu konutları. :: HDB daireleri
+HDB dairelerinde yaşayan Singapurluların payı. :: Yaklaşık %80
+Singapur'un 1971 "Konsept Planı" bu biçimdeydi. :: Halka (halka konsept planı)
+Yolculukların çoğu bisikletle yapılan, bisikletiyle ünlü Hollanda şehri. :: Utrecht (veya Amsterdam, Groningen)
+Kopenhag'ın 1947 "Parmak Planı" büyümeyi bunlar boyunca yönlendirir. :: Raylı sistem hatları (parmaklar)
+Yamaç mahallelerini bağlayan teleferikleriyle ünlü Kolombiya şehri. :: Medellín
+İlk metrobüs sistemiyle bilinen Brezilya şehri. :: Curitiba
+Planlamasıyla ünlü Curitiba belediye başkanı. :: Jaime Lerner
+Bogota'nın metrobüs sistemi. :: TransMilenio
+Bisiklet yollarını ve TransMilenio'yu destekleyen Bogota belediye başkanı. :: Enrique Peñalosa
+"15 dakikalık şehir"i destekleyen Paris belediye başkanı. :: Anne Hidalgo
+"15 dakikalık şehir" kavramını ortaya atan Kolombiyalı-Fransız profesör. :: Carlos Moreno
+Dokuz yapı adasının iç sokaklarını trafiğe kapatan Barselona planı. :: Süper bloklar (superilles)
+1990'larda merkezinden arabaları kaldıran İspanyol şehri. :: Pontevedra
+Suudi Belediyeler Bakanlığı'nın "şehirleri insanileştirme" programı sokakları böyle yapmayı amaçlar. :: Yürünebilir ve insan dostu
+Zaha Hadid Architects'in tasarladığı Riyad Metro istasyonu. :: KAFD Metro İstasyonu
+Snøhetta'nın Riyad'ın tarihî kalbinde, Masmak yakınında tasarladığı metro istasyonu. :: Kasr el-Hükm İstasyonu
+Başkentin yeni metrosunu besleyen, 2023'te başlatılan otobüs ağı. :: Riyad Otobüsü (Riyadh Bus)
+2022'de başlatılan Mekke toplu otobüs hizmeti. :: Mekke Otobüsü (Makkah Bus)
+Meşâir treni bu yıl açıldı. :: 2010
+Harameyn Hızlı Treni bu yıl açıldı. :: 2018
+Harameyn trenleri bu hıza kadar çıkar. :: Saatte 300 km
+Riyad'dan kuzeye uzanan Suudi demiryolu hattı. :: Kuzey-Güney Demiryolu
+Riyad ile Cidde'yi ülke boyunca bağlaması planlanan demiryolu. :: Suudi Kara Köprüsü (Saudi Landbridge)
+Riyad'daki yeni Suudi havalimanı dünyanın en büyükleri arasında olacak. Adı nedir? :: Kral Selman Uluslararası Havalimanı
+Suudi Sakani konut programı bu yıl başladı. :: 2017
+Geleneksel Necd kasaba merkezinde Cuma camii, yöneticinin sarayı ve bu bulunurdu. :: Ana çarşı (meydan)
+Riyad'ın eski surlu kasabası bu sarayın etrafında kuruluydu. :: Kasr el-Hükm (yakınında Masmak)
+Turayf bu yıl UNESCO Dünya Mirası oldu. :: 2010
+Tarihî Cidde'nin doğu tarafında Mekke'ye açılan eski kapısı. :: Bâb-ı Mekke
+Tarihî Cidde'de Bâb-ı Mekke'den uzanan çarşı caddesi. :: Suk el-Alevî
+Barselona'nın dokuz yapı adasını birleştirip transit trafiği kenarlarda tutma fikri. :: Süper bloklar (superilles)
+Bir şehrin sokak yapı adalarının boyutu için terim; küçük adalar yürünebilirliği artırır. :: Yapı adası boyutu (doku)
+Manhattan ızgarasının yapı adaları doğu-batı yönünde yaklaşık bu uzunluktadır. :: Yaklaşık 250 metre
+Portland'ın onu yürünebilir kılan küçük yapı adaları yaklaşık bu boyuttadır. :: Yaklaşık 60 metre (200 feet)
+Sokakların çıkmaz yerine birbirine bağlı bir ağ oluşturması gerektiği planlama fikri. :: Bağlantılılık
+Bir şehrin kaynaklarını sağlamak için ihtiyaç duyduğu arazi alanının adı. :: Ekolojik ayak izi
+İstanbul'daki ünlü Süleymaniye Külliyesi'ni bu mimar tasarladı. :: Mimar Sinan
+1666 Büyük Yangını'ndan sonra Londra ahşap yerine bu malzemeyle yeniden inşa edildi. :: Tuğla ve taş
+Homer Hoyt'un 1939 modeli; şehir merkezden ulaşım yolları boyunca dilimler hâlinde büyür. :: Sektör modeli
+Harris ve Ullman'ın 1945 modeli; şehir birkaç ayrı merkez etrafında büyür. :: Çok çekirdekli model
+Bangkok veya Kahire gibi, ülkesindeki ikinci büyük şehirden çok daha büyük şehir. :: Ana şehir (primat şehir)
+## 400
+Kitabında sur ve sokakların rüzgâr yönüne göre planlanmasını tartışan Romalı yazar. :: Vitruvius
+Vitruvius sokakları bunlardan kaçınacak şekilde yönlendirmeyi önerdi. :: Sert rüzgârlar
+"Mukaddime"de şehirler ve medeniyet üzerine yazan İslam âlimi. :: İbn Haldun ﵀
+İslam'daki "finâ" kavramı bu alanı ifade eder. :: Evin önündeki alan (ortak cephe önü)
+Bir ortak veya komşunun önce satın alma hakkına dair İslam hukuku hakkı. :: Şuf'a
+Geleneksel İslam şehirlerinde çıkmaz sokak ortaklaşa bunlara aitti. :: Sokağın sakinlerine
+İslam hukukunda bir hadise göre umumi yol bu genişlikte olmalıdır. :: Yedi zira (arşın)
+Çarşıları ve sokakları denetleyen İslam kurumu. :: Hisbe (muhtesip)
+Muhtesip bunları kapatan şeylerin kaldırılmasını emredebilirdi. :: Umumi yollar
+Fransız plancı Michel Écochard bu Fas şehrinin genişleme alanlarını planladı. :: Kazablanka
+Écochard'ın Kazablanka'daki küçük avlulu evlerden oluşan ızgarası. :: 8×8 ızgara (trame Écochard)
+Lyautey döneminde Rabat'ın yeni şehrini planlayan Fransız mimar. :: Henri Prost
+Doksiadis'in planladığı Pakistan'ın başkenti. :: İslamabad
+Norman Foster'ın binalarının bulunduğu Kazakistan'ın yeni başkenti. :: Astana
+Kazak başkentinin nazım planını yapan Japon mimar. :: Kisho Kurokawa
+Borneo'da yapımı süren Endonezya'nın yeni başkenti. :: Nusantara
+Kore'nin yeni idari şehri. :: Sejong
+1980'den sonra balıkçı köyünden megakente dönüşen Çin şehri. :: Shenzhen
+Çin'de hızlı kentleşmeyi yönlendiren özel bölgelerin adı. :: Özel Ekonomik Bölgeler
+Incheon yakınında denizden kazanılmış arazide kurulan Güney Kore akıllı şehri. :: Songdo
+Abu Dabi'de arabasız ve düşük karbonlu olarak planlanan şehir. :: Masdar Şehri
+2005'te başlatılan, bir sanayi limanı etrafında planlanan Kızıldeniz kıyısındaki Suudi şehri. :: Kral Abdullah Ekonomik Şehri
+2005-2006'da Suudi Arabistan'da açıklanan dört ekonomik şehir. :: KAEC, Prens Abdülaziz bin Müsaid (Hail), Bilgi (Medine) ve Cizan
+Zahran'daki Aramco kampı bu tür bir kasaba gibi planlandı. :: Amerikan banliyösü
+Doğu Bölgesi'nde silahlı kuvvetler için kurulan Suudi yeni şehri. :: Kral Halid Askerî Şehri
+Kral Halid Askerî Şehri bu şehrin yakınındadır. :: Hafr el-Bâtın
+Suudi Ulusal Konut Şirketi'nin kısaltması. :: NHC
+BM "Yeni Kentsel Gündem" bu şehirdeki Habitat III'te kabul edildi. :: Quito
+Habitat III bu yıl düzenlendi. :: 2016
+İlk BM Habitat konferansı bu yıl Vancouver'da yapıldı. :: 1976
+Dünya Şehirler Günü bu tarihte kutlanır. :: 31 Ekim
+2024 Dünya Kentsel Forumu bu şehirde yapıldı. :: Kahire
+Economist'in şehirleri yaşanabilirliğe göre sıralayan endeksi. :: Küresel Yaşanabilirlik Endeksi
+İnsanların gelirlerinden konuta harcadıkları payın adı. :: Konut karşılanabilirlik oranı
+Konut, gelirin bu payından fazlasına mal olduğunda genellikle karşılanamaz sayılır. :: %30
+Arazi değer artışının devlet tarafından geri alınmasının adı. :: Arazi değer artışının geri kazanımı
+Hong Kong MTR'nin demiryollarını gayrimenkul geliştirerek finanse etme modelinin adı. :: Raylı sistem artı gayrimenkul (Rail plus property)
+Vergi artışı finansmanı projeleri bununla finanse eder. :: Emlak vergisindeki gelecekteki artışlar
+Kentsel projelerde kamu-özel ortaklığının kısaltması. :: PPP (KÖİ)
+Zemin kattaki küçük işletmelerin sokakları canlandırdığı fikri. :: Aktif cepheler
+"Savunulabilir alan" planlama fikrini geliştiren mimar. :: Oscar Newman
+"Çevresel tasarımla suç önleme"nin kısaltması. :: CPTED
+"Townscape" (1961) kitabını yazan İngiliz şehirci. :: Gordon Cullen
+Gordon Cullen bir kasabada ilerleme deneyimini böyle tanımladı. :: Ardışık görüş (serial vision)
+"Sanatsal İlkelere Göre Şehir Planlaması" (1889) kitabını yazan Avusturyalı şehirci. :: Camillo Sitte
+Ev ile iş arasındaki "üçüncü yer"i tanımlayan Amerikalı sosyolog. :: Ray Oldenburg
+Danimarkalı şehircinin saatte 4 km mimarisi için kullandığı terim. :: İnsan ölçeği (yürüme hızına göre tasarım)
+William H. Whyte 1970'lerde New York'ta bunu inceledi. :: Küçük kentsel mekânların toplumsal yaşamı
+"Walkable City" kitabını yazan Amerikalı şehirci. :: Jeff Speck
+"Taktik şehircilik" kavramı bunu ifade eder. :: Sokaklarda hızlı, ucuz ve geçici değişiklikler
+Otopark yerlerinin küçük parklara dönüştüğü yıllık etkinlik. :: PARK(ing) Day
+"Vizyon Sıfır" kavramı bunu hedefler. :: Sıfır trafik ölümü
+Vizyon Sıfır bu ülkede başladı. :: İsveç
+Ünlü "İnsan İçin Kentler" kitabını bu kişi yazdı. :: Jan Gehl
+Jan Gehl bu New York meydanının yayalar için yeniden düzenlenmesine yardım etti. :: Times Meydanı
+Strøget bu yıl arabalara kapatıldı. :: 1962
+Binaların ve sokakların yürümeyi nasıl etkilediğinin incelenmesi. :: Yürünebilirlik
+Walk Score bunu ölçer. :: Bir adresin ne kadar yürünebilir olduğunu
+Kısa ve çok kavşaklı yapı adaları için kentsel biçim terimi. :: Geçirgenlik (bağlantılılık)
+Zeminin sokaklara ayrılan payı için kentsel biçim terimi. :: Sokak oranı (sokaklara ayrılan arazi)
+BM-Habitat sokaklar için yaklaşık bu kadar arazi önerir. :: Yaklaşık %30
+Şehirlerde kaplamalı yüzeylerin sıcaklık etkisinin adı. :: Kentsel ısı adası
+Şehirlerde ısıyı haritalamak için kullanılan planlama aracı. :: Isı kırılganlığı (termal) haritalama
+Esri'nin popüler CBS yazılımı. :: ArcGIS
+Ücretsiz CBS yazılımı. :: QGIS
+Planlamada kullanılan, gerçek verileri kopyalayan şehir modeli. :: Dijital ikiz
+1925'te Tel Aviv için plan çizen İskoç plancı. :: Patrick Geddes
+1952 Kuveyt nazım planını bu İngiliz firması çizdi. :: Minoprio, Spencely and Macfarlane
+Kopenhag'daki Strøget bununla ünlüdür. :: Avrupa'nın en uzun yaya sokaklarından biri
+Ofislerin çoğunu tek bir yüksek merkez alanda toplayan planlama modeli. :: Tek merkezli şehir
+Bir metropol alanında birkaç merkez bulunan planlama modeli. :: Çok merkezli şehir
+Büyük bir şehrin çevresinde toplu taşımayla bağlı küçük kasabaların adı. :: Uydu kentler
+Riyad'ın 1970'lerdeki ızgarasında "süper blok" kavramı yaklaşık bu boyuttadır. :: Yaklaşık 2 km'ye 2 km
+1970'lerin planında Riyad'ın sokakları esas olarak bu ulaşım türü için planlandı. :: Arabalar
+Metrodan önce Riyad'da arabayla yapılan yolculukların payı yaklaşık buydu. :: %90'ın üzerinde
+Suudi Arabistan'daki "şehirleri insanileştirme" kavramı bunların genişletilmesini içerir. :: Kaldırımlar
+1940'larda Aramco tarafından düz sokaklarla planlanan Doğu Bölgesi'ndeki Suudi şehri. :: Hubar (el-Hubar)
+Körfez kasabalarındaki geleneksel "sikke" budur. :: Dar sokak
+Körfez kasabalarındaki "baraha" budur. :: Mahalledeki küçük açık meydan
+Bir ulaşım hattı boyunca uzanan uzun ve dar şehir için planlama terimi. :: Doğrusal şehir
+UNESCO'nun tarihî kent peyzajları programı bu yıl kabul edildi. :: 2011
+İnsanların bir meydanı nasıl kullandığını sayarak ve haritalayarak inceleme yöntemi. :: Kamusal yaşam araştırması
+Plancıların sakinlerden bölgelerini tasarlamaya yardım etmelerini istediği yöntem. :: Katılımcı (toplumsal) planlama
+Bir şehrin uzun vadeli vizyonunu belirleyen planlama belgesi. :: Kapsamlı (genel) plan
+ABD'de plancıların başlıca meslek kuruluşu, kısaca APA. :: Amerikan Planlama Derneği (American Planning Association)
+İngiltere'de plancıların meslek kuruluşu. :: Kraliyet Şehir Planlama Enstitüsü (RTPI)
+Şehir plancılarının uluslararası kuruluşu. :: ISOCARP
+"Park et ve devam et" planlama kavramı. :: Arabayı şehir kenarında bırakıp toplu taşımayla içeri girmek
+"Son kilometre teslimat merkezleri" planlama kavramı. :: Müşterilere yakın küçük depolar
+Dronlar, e-scooterlar ve paylaşımlı bisikletler bu tür hareketlilik olarak anılır. :: Mikromobilite
+Bir şehrin yasal sınırı için planlama terimi. :: Belediye (şehir) sınırları
+Ünlü Londra metro haritasını bu kişi tasarladı. :: Harry Beck
+Manhattan ızgarasını belirleyen 1811 planı. :: Komisyon Üyeleri Planı (Commissioners' Plan)
+Cerdà'nın bu kelimeyi ilk kullandığı söylenir. :: Kentleşme (urbanización)
+Ebenezer Howard'ın 1898 tarihli kitabı. :: To-morrow: A Peaceful Path to Real Reform (Garden Cities of To-morrow)
+İmar düzenlemesini onaylayan 1926 tarihli ABD Yüksek Mahkemesi davası. :: Village of Euclid v. Ambler Realty
+Cubeyl ve Yanbu Kraliyet Komisyonu bu yıl kuruldu. :: 1975
+ABD'nin kuzeydoğusu için "megalopolis" kelimesini kullanan Fransız coğrafyacı. :: Jean Gottmann
+Kamusal alanları gösteren 1748 tarihli Roma haritasıyla ünlü İtalyan mimar. :: Giambattista Nolli
+1964 teklif-kira teorisi, arazi fiyatlarının merkezden uzaklaştıkça neden düştüğünü açıklayan Amerikalı ekonomist. :: William Alonso
+## 500
+Çoğu zaman ilk şehirlerden biri sayılan Mezopotamya şehri. :: Uruk
+Antik Çatalhöyük'te evlere buradan girilirdi. :: Çatı
+Krallar Vadisi yakınındaki Mısırlı işçi kasabası. :: Deyr el-Medine
+Yunan şehri Priene bu planıyla ünlüdür. :: Yamaçta ızgara plan
+Pompeii sokaklarındaki Roma basamak taşları, insanların buna basmadan karşıya geçmesini sağlardı. :: Su ve atıklar
+Güneybatı Fransa'daki ızgara planlı Orta Çağ yeni kasabaları. :: Bastidler (bastides)
+Filarete'nin yıldız biçiminde çizdiği ideal şehir. :: Sforzinda
+1593'te dokuz köşeli yıldız biçiminde kurulan Venedik kale kenti. :: Palmanova
+Rönesans mimarı Vincenzo Scamozzi bu yıldız kentin tasarımına katkıda bulundu. :: Palmanova
+Piazza del Campo'su deniz kabuğu biçiminde olan İtalyan şehri. :: Siena
+Siena'daki Palazzo Pubblico'nun kulesinin adı. :: Torre del Mangia
+1755 depreminden sonra Lizbon'un yeniden inşasına bu bakan önderlik etti. :: Pombal Markisi
+Pombal binalarında bu adla anılan erken bir depreme dayanıklı iskelet vardı. :: Gaiola (kafes)
+Edinburgh'un İskoç Yeni Şehri'ni bu genç mimar planladı. :: James Craig
+Yangından sonra Londra'yı yeniden inşa etmek için hazırlanıp hiç uygulanmayan 17. yüzyıl planı. :: Wren'in Londra planı
+Cadbury'nin işçileri için kurduğu örnek köy. :: Bournville
+Lever Brothers'ın kurduğu örnek köy. :: Port Sunlight
+İngiltere'nin ilk şehir planlama yasası olan 1909 yasası. :: Housing, Town Planning, etc. Act 1909
+1882'de "doğrusal şehir"i öneren İspanyol mühendis. :: Arturo Soria y Mata
+Soria y Mata'nın doğrusal şehri kısmen bu şehirde yapıldı. :: Madrid
+Stalingrad için 1930 doğrusal şehir planını hazırlayan Sovyet plancı. :: Nikolay Milyutin
+Frank Lloyd Wright'ın arabaya dayalı, yayılmış şehir vizyonu. :: Broadacre City
+General Motors'un 1939 New York Dünya Fuarı'nda otoyolları gösteren sergisi. :: Futurama
+Futurama'nın tasarımcısı. :: Norman Bel Geddes
+Archigram'ın yürüyen şehir projesi. :: Walking City (Yürüyen Şehir)
+Archigram'ın bir çerçeveye takılan modüllerden oluşan projesi. :: Plug-in City
+Tokyo Körfezi'nde yüzen bir şehir için Japon Metabolist planı. :: 1960 Tokyo Planı
+1960 Tokyo Planı'nın mimarı. :: Kenzo Tange
+İtalyan mimar Paolo Soleri'nin mimarlık ve ekolojiyi birleştiren kavramı. :: Arkoloji
+Paolo Soleri'nin Arizona'daki deneysel kasabası. :: Arcosanti
+"Yeni Babil" şehir vizyonunu ortaya koyan Hollandalı sanatçı. :: Constant Nieuwenhuys
+Şehirlerde başıboş dolaşmaya dair fikirleri şehirciliği etkileyen Fransız grup. :: Situasyonistler
+Situasyonistlerin şehirde amaçsızca dolaşma fikri. :: Dérive (sürüklenme)
+"Şehir hakkı" üzerine yazan Fransız sosyolog. :: Henri Lefebvre
+"Sosyal Adalet ve Şehir" kitabını yazan Amerikalı coğrafyacı. :: David Harvey
+Londra, New York ve Tokyo gibi "küresel şehirler" üzerine yazan Amerikalı akademisyen. :: Saskia Sassen
+"Cities in Civilization" kitabını yazan İngiliz coğrafyacı. :: Peter Hall
+"Tarih Boyunca Kent" kitabını yazan Amerikalı tarihçi. :: Lewis Mumford
+"Kenar şehirler"i (edge cities) tanımlayan şehirci. :: Joel Garreau
+"Akışlar uzamı" üzerine yazan İspanyol sosyolog. :: Manuel Castells
+"Kentin Zaferi" kitabını yazan Amerikalı ekonomist. :: Edward Glaeser
+"Yaratıcı sınıf" üzerine yazan şehirci. :: Richard Florida
+Şehir büyüklüğü ile sıralamasının bir kuvvet yasasına uyduğunu söyleyen kural. :: Zipf yasası
+Geoffrey West'in araştırmasına göre şehirlerin ekonomik çıktısı büyüklükle böyle artar. :: Doğrusaldan hızlı (yaklaşık 1.15 kuvvetiyle)
+Şehirlerdeki büyüme yasalarını anlatan "Scale" kitabını bu fizikçi yazdı. :: Geoffrey West
+Suudi kent gözlemevleri ağı şehirleri bu tür verilerle izler. :: Kentsel göstergeler
+Ebha yakınında taş kule evleriyle Asir'deki tarihî Suudi kasabası. :: Ricâl Elma
+Necd'in eski kasabası Uşeykır bu bölgededir. :: el-Veşm (Riyad bölgesi)
+Vaha yakınındaki el-Ula eski kasabası bununla bilinir. :: Kayalık bir tepedeki yüzlerce kerpiç ev
+UNESCO mirası Tarihî Zebid Kasabası bu ülkededir. :: Yemen
+"Çölün Manhattan'ı" denen, yüksek kerpiç kulelerden oluşan surlu Yemen şehri. :: Şibam
+San'a'nın geleneksel yüksek evleri bununla yapılır. :: Altta taş katlar, üstte tuğla ve beyaz alçı süslemeler
+Nizva yakınındaki kerpiç evleriyle eski Umman kasabası. :: Misfat el-Abriyyin (veya el-Hamra)
+Abu Dabi nazım planı "Plan Abu Dhabi" bu yılı hedefler. :: 2030
+Dubai 2040 Kentsel Nazım Planı hizmetlerin çoğunu bu sürede ulaşılabilir kılmayı amaçlar. :: 20 dakika (20 dakikalık şehir)
+Titus Salt'ın Yorkshire'da kurduğu sanayi köyü. :: Saltaire
+Bir göl üzerine kurulan Aztek başkenti. :: Tenochtitlan
+Tenochtitlan kıyıya bunlarla bağlanıyordu. :: Set yollar
+Tang Hanedanı döneminde saray etrafında ızgara planlı Çin başkenti. :: Chang'an
+Japon başkentleri Nara ve Kyoto bu Çin şehrinin planını örnek aldı. :: Chang'an
+Kyoto'nun ızgara sokaklarının adı. :: Jo-bo
+"Zhou Ayinleri"nde yer alan, şehir planlamasına dair kadim Çin metni. :: Kaogongji
+Kaogongji'ye göre başkent, her kenarında bu kadar kapısı olan bir kare olmalıdır. :: Üç
+Puma biçiminde olduğu söylenen İnka başkenti. :: Cusco
+Babür bahçe şehri Srinagar bahçeleri ve bu gölüyle ünlüdür. :: Dal Gölü
+Osmanlı başkentinin geleneksel mahalleleri bunların etrafında düzenlenirdi. :: Camiler (mahalle)
+Cami, medrese, imaret ve hamamdan oluşan Osmanlı yapı topluluğu. :: Külliye
+Anıtlarıyla ünlü Memlük Kahiresi caddesi. :: Muiz Caddesi (Şâriu'l-Muiz)
+Vakıf sistemi çeşmeler, okullar ve bunlar gibi şehir hizmetlerini finanse ederdi. :: Hastaneler (darüşşifalar, bimarhaneler)
+Osmanlı ve Memlük şehirlerindeki umumi su çeşmeleri. :: Sebiller
+Altında sebil, üstünde mektep bulunan ünlü Memlük yapısı. :: Sebil-mektep
+Rif Dağları'nda sokakları maviye boyalı Fas şehri. :: Şefşavan
+Bir şehrin üstündeki İslam kalesinin adı. :: Kasaba (kasbah)
+Kamboçya'da geniş bir kanal ağına sahip kadim Khmer başkent bölgesi. :: Angkor
+Memlük şehrinin mahalleleri geceleri bunlarla kapatılırdı. :: Kapılar
+Eski Müslüman mahallesi Albaicín'in Elhamra'ya baktığı İspanyol şehri. :: Gırnata (Granada)
+Medînetü'z-Zehrâ gibi, eski şehrin dışında bir hükümdarın planladığı saray kenti için terim. :: Saray kenti
+Samarra'yı 836'da kuran Abbâsî halifesi. :: Mu'tasım
+Samarra'nın ulu camisinin bu ünlü minaresi vardır. :: Sarmal minare (Melviye)
+Abbâsî saray kenti Samarra, Dicle boyunca yaklaşık bu uzunlukta uzanıyordu. :: Yaklaşık 40 kilometre
+Mansûr döneminde kurulan Abbâsî şehri Râfika'nın (Rakka) biçimi. :: At nalı
+Osmanlı İstanbul'unda Boğaz kıyısındaki konaklar. :: Yalılar
+1871 yangını Chicago'nun yeni kurallar ve bu yeni bina türüyle yeniden inşa edilmesine yol açtı. :: Gökdelenler (yanmaz çelik iskeletler)
+Merkezi 1940'ta bombalandıktan sonra modern üslupla yeniden inşa edilen Hollanda şehri. :: Rotterdam
+Rotterdam'ın, Avrupa'da türünün ilk yaya caddesi olan ünlü alışveriş caddesi. :: Lijnbaan
+Eski merkezi 1945'te yıkıldıktan sonra yeniden inşa edilen, Frauenkirche'siyle ünlü Alman şehri. :: Dresden
+"Yeni Şehircilik Bildirgesi" bu yıl kabul edildi. :: 1996
+1826 tarihli "Yalıtılmış Devlet" kitabında bir pazar kasabası çevresinde arazi kullanım halkalarını modelleyen Alman toprak sahibi. :: Johann Heinrich von Thünen
+1956 modeline göre insanların yerel yönetimler arasında seçim yaparak "ayaklarıyla oy verdiği"ni söyleyen ekonomist. :: Charles Tiebout
+Hippodamos'un MÖ 5. yüzyılda ızgara planla düzenlediği Atina limanı. :: Pire
+Tuğla tersanesiyle ünlü, Gucerat'taki İndus Vadisi şehri. :: Lothal
+William Penn'in 1682 planında beş kamusal meydanlı bir ızgara bulunan ABD şehri. :: Philadelphia
+1733 Oglethorpe Planı'nın kasabayı her biri küçük bir meydan etrafında mahallelere ayırdığı ABD şehri. :: Savannah
+Kendi okulları ve dükkânları olan apartman bloklarından oluşan Sovyet planlama birimi. :: Mikrorayon (mikro bölge)
+Le Corbusier'nin yayımladığı; konut, iş, dinlenme ve ulaşımı ayıran 1933 CIAM belgesi. :: Atina Bildirgesi
+Peru'da imzalanan, katı işlevsel bölgelemeyi eleştiren 1977 planlama bildirgesi. :: Machu Picchu Bildirgesi
+Ebenezer Howard için ilk bahçe şehir Letchworth'ü tasarlayan iki mimar. :: Raymond Unwin ve Barry Parker
+1950'lerde şehrin ilk modern planlı, ızgara düzeninde villalardan oluşan mahallesi olarak kurulan Riyad semti. :: el-Melez
+Bill Hillier'ın sokak düzeninin hareketi nasıl biçimlendirdiğini analiz etmek için geliştirdiği yöntem. :: Mekân dizimi (space syntax)
+Christopher Alexander'ın, yaşayan bir şehrin hiyerarşi değil yarı kafes olduğunu savunan 1965 makalesi. :: A City Is Not a Tree (Şehir Bir Ağaç Değildir)

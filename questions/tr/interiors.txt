@@ -1,0 +1,536 @@
+# Turkish for interiors.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: İç Mekân Planlama ve Mobilya
+## 100
+Binaların iç mekânlarını tasarlamak. :: İç mimarlık (iç tasarım)
+Binaların içini tasarlayan kişi. :: İç mimar
+Bir odayı yukarıdan duvarları ve mobilyalarıyla gösteren çizim. :: Kat planı
+Bu plan sembolünün adı nedir? {img:plan-door.svg} :: Kapı (açılma yönüyle)
+Duvardaki bu plan sembolünün adı nedir? {img:plan-window.svg} :: Pencere
+Oklu bu plan sembolünün adı nedir? {img:plan-stairs.svg} :: Merdiven (yukarı çıkan)
+Bir odanın bir duvarını tam karşıdan gösteren çizim. :: Görünüş
+Bir tasarımın renklerini, kumaşlarını ve numunelerini gösteren pano. :: Mood board (numune panosu)
+Mobilyaların bir odada yerleşimi. :: Yerleşim düzeni
+İnsanların bir odada yürüdüğü yol. :: Sirkülasyon (dolaşım)
+Evde oturup dinlenmek için oda. :: Oturma odası
+Yemek pişirmek için oda. :: Mutfak
+Uyumak için oda. :: Yatak odası
+Yıkanmak için oda. :: Banyo
+Misafirler için geleneksel Arap oturma odası. :: Meclis
+Bir meclisin duvarları boyunca dizilen alçak minderler. :: Yer minderleri (cilse)
+Birkaç kişilik uzun, yumuşak oturak. :: Kanepe
+Kollu, yumuşak sandalye. :: Koltuk (berjer)
+Kanepenin önündeki alçak masa. :: Orta sehpa
+Kanepe ya da yatağın yanındaki küçük masa. :: Yan sehpa (komodin)
+Giysiler için çekmeceli mobilya. :: Şifonyer
+Giysi asmak için uzun dolap. :: Gardırop
+Kitaplar için raflar. :: Kitaplık
+Yemek yemek için masa. :: Yemek masası
+Sırtı ve kolu olmayan oturak. :: Tabure
+İki kişilik yatak. :: Çift kişilik yatak
+Üst üste iki yataktan oluşan yatak. :: Ranza
+Açılınca yatağa dönüşen kanepe. :: Çekyat (yataklı kanepe)
+Duvarlara gömülü mobilya. :: Gömme (ankastre) mobilya
+Yeri değiştirilebilen mobilya. :: Serbest (hareketli) mobilya
+Bir odanın bir kısmını örten yumuşak yer kaplaması. :: Kilim (halı)
+Bütün odayı kaplayan yer kaplaması. :: Duvardan duvara halı
+Ahşap şeritlerden yapılan sert zemin. :: Parke (ahşap döşeme)
+Zemin ve duvarlarda kullanılan pişmiş kil parçaları. :: Fayans (seramik karo)
+Yüksek ısıda pişirilmiş ince kilden yapılan karolar. :: Porselen karolar
+Pencerelere asılan kumaş. :: Perde
+Pencerede açısı değiştirilebilen çıtalar. :: Jaluzi (stor)
+Büyük bir ayna odayı böyle gösterir. :: Daha büyük
+Açık renkler küçük bir odayı böyle gösterir. :: Daha geniş
+Koyu renkler büyük bir odayı böyle hissettirir. :: Daha sıcak (daha küçük)
+Mutfak, yemek ve oturma alanları arasında duvar olmayan düzen. :: Açık plan
+Bir odayı bölen ama binayı taşımayan duvar. :: Bölme duvar
+Asıl tavanın altına asılan yalancı tavan. :: Asma tavan
+Şöminenin üzerindeki çıkıntı. :: Şömine rafı
+Odalar arasındaki uzun, dar alan. :: Koridor
+Ön kapının hemen içindeki alan. :: Giriş (antre, fuaye)
+Yiyecek saklamak için küçük oda. :: Kiler
+Çamaşırların yıkandığı oda. :: Çamaşır odası
+Lavabonun üstünde banyo eşyaları için dolap. :: Lavabo üstü (ecza) dolabı
+Mutfaktaki düz çalışma yüzeyi. :: Tezgâh
+Mutfak tezgâhının üstündeki, sıklıkla karo kaplı duvar alanı. :: Tezgâh arası
+Mutfağın ortasında tek başına duran çalışma tezgâhı. :: Mutfak adası
+Mutfaktaki "çalışma üçgeni" lavaboyu, ocağı ve bunu birleştirir. :: Buzdolabı
+Tezgâhları iki paralel duvarda olan mutfak. :: Koridor (galley) mutfak
+L harfi biçiminde mutfak. :: L tipi mutfak
+U harfi biçiminde mutfak. :: U tipi mutfak
+Az eşyalı, sade, dağınıklıktan arınmış odalar üslubu. :: Minimalizm
+Danimarka ve Norveç'ten gelen sıcak, sade odalar üslubu. :: İskandinav üslubu
+Sıcaklık ve rahatlık anlamındaki Danca sözcük. :: Hygge
+Fabrika gibi çıplak tuğla, metal ve borular üslubu. :: Endüstriyel üslup
+Ahşap ve yumuşak renklerle eski kır evleri üslubu. :: Rustik (çiftlik evi) üslubu
+Geçmişten oymalı zengin ahşap ve altın yaldız üslubu. :: Klasik (geleneksel) üslup
+Günümüz odalarının üslubu. :: Çağdaş üslup
+Sade ahşap mobilyalarıyla 1950'ler ve 1960'lar üslubu. :: Yüzyıl ortası modern (mid-century modern)
+Demonte (kutulu) mobilyalarıyla ünlü İsveç şirketi. :: IKEA
+Evde kurulmak üzere parçalar halinde satılan mobilya. :: Demonte (flat-pack) mobilya
+Mobilyayı insan bedenine uydurmayı inceleyen bilim. :: Ergonomi
+Masa başında doğru duruşu destekleyen sandalye. :: Ergonomik sandalye
+Ayakta çalışmak için yükseltilebilen masa. :: Ayakta çalışma masası
+Bina içindeki bitkiler. :: İç mekân bitkileri
+Doğayı içeri getiren tasarım. :: Biyofilik tasarım
+Duvarlara asılan sanat eserleri. :: Duvar sanatı
+Duvarlara yapıştırılan desenli kâğıt. :: Duvar kâğıdı
+Diğerlerinden daha güçlü bir renge boyanan duvar. :: Vurgu duvarı
+Renk çemberi bunu seçmeye yardımcı olur. :: Renk şemaları
+Tek bir rengin tonlarından oluşan renk şeması. :: Monokromatik
+Çemberde birbirinin karşısındaki renkler. :: Tamamlayıcı (komplementer) renkler
+Çemberde yan yana duran renkler. :: Analog (komşu) renkler
+Bej, gri ve beyaz gibi renkler. :: Nötr renkler
+Kanepedeki yumuşak yastıklar. :: Kırlent
+Tavandan sarkan, çok kollu aydınlatma. :: Avize
+Tavandan bir kabloyla sarkan aydınlatma. :: Sarkıt lamba
+Yerde duran lamba. :: Lambader
+Duvara sabitlenen aydınlatma. :: Aplik
+Tavana gömülü lambalar. :: Gömme spotlar (downlight)
+Ahşapla çalışan mobilya ustası. :: Marangoz (doğramacı)
+Mobilyadaki kumaş ve dolgu. :: Döşeme
+Kanepelerde kullanılan çok dayanıklı kaplama. :: Deri (ya da döşemelik kumaş)
+Daha ucuz bir levhaya yapıştırılan ince, kaliteli ahşap tabakası. :: Kaplama (ahşap kaplama)
+Tutkalla preslenmiş ahşap liflerinden yapılan levha. :: MDF
+Mutfak tezgâhlarında kullanılan sert plastik levha. :: Laminat
+Mutfak tezgâhları için mühendislik taşı. :: Kuvars
+Arap odalarındaki geleneksel oymalı ahşap kafes. :: Meşrebiye
+Desen halinde dizilen küçük renkli taşlar. :: Mozaik
+Merdiven altı alan bunun için kullanılabilir. :: Depolama
+Çatının altındaki oda. :: Çatı katı
+Zemin seviyesinin altındaki oda. :: Bodrum
+Bir ev ya da ofiste namaz için oda. :: Mescit (namaz odası)
+Cami iç mimarlarının bulması gereken namaz yönü. :: Kıble
+Yatak odası içinde giysiler için küçük oda. :: Giyinme odası
+Yatak odasına bağlı banyo. :: Ebeveyn banyosu
+Yangına belirli bir süre dayanan kapı. :: Yangın kapısı
+Işıklı ve çıkış yolunu gösteren levhalar. :: Çıkış levhaları (acil durum işaretleri)
+Mutfak kapaklarını yavaşça kapatan menteşeler. :: Frenli (yavaş kapanan) menteşeler
+İç mekânlarda kullanılan Arapça süsleme yazısı. :: Hat sanatı
+İnsanlara soğuk hissettirebilen renk. :: Mavi
+Girişteki ana kamusal salon için otel tasarımı terimi. :: Lobi
+Bir dükkânın ana teşhir penceresi için kullanılan terim. :: Vitrin (görsel mağazacılık)
+Müzelerdeki sergilerin tasarımı. :: Sergi tasarımı
+Yatların iç mekânlarını tasarlama terimi. :: Yat iç tasarımı
+Kanepelerde kullanılan kısa, sık tüylü yumuşak kumaş. :: Kadife
+Koyundan elde edilen doğal lif. :: Yün
+İpekböceklerinden elde edilen pürüzsüz, parlak kumaş. :: İpek
+Riyad Front, Boulevard City ve diğer eğlence bölgeleri bu etkinlik kapsamında işletilir. :: Riyad Sezonu
+## 200
+Bir evde koridorun olağan en az genişliği yaklaşık budur. :: Yaklaşık 90 santimetre ile 1 metre
+Bir yemek masasının olağan yüksekliği. :: Yaklaşık 75 santimetre
+Bir mutfak tezgâhının olağan yüksekliği. :: Yaklaşık 90 santimetre
+Bir yemek sandalyesinin olağan oturma yüksekliği. :: Yaklaşık 45 santimetre
+Bir çalışma masasının olağan yüksekliği. :: Yaklaşık 72 ile 75 santimetre
+Bir evde tek kanatlı kapının olağan genişliği. :: Yaklaşık 80 ile 90 santimetre
+Bir kapının olağan yüksekliği. :: Yaklaşık 2,1 metre
+Sandalyeler için yemek masasının çevresinde bırakılacak boşluk. :: Yaklaşık 90 santimetre
+Kanepe ile orta sehpa arasındaki en iyi mesafe. :: Yaklaşık 40 ile 45 santimetre
+Evlerin olağan tavan yüksekliği. :: Yaklaşık 2,7 ile 3 metre
+Merdivenlerin "altın kuralı": iki rıht artı bir basamak yaklaşık buna eşittir. :: 60 ile 64 santimetre
+Merdiven basamağının dikey kısmı. :: Rıht
+Merdiven basamağının düz kısmı. :: Basamak (ayak basılan yüzey)
+Merdivende tutunulan parmaklık. :: Küpeşte (tırabzan)
+Merdiven kolları arasındaki düz alan. :: Sahanlık
+Ortadaki bir direğin çevresinde dönen merdiven. :: Döner (helezon) merdiven
+Tekerlekli sandalye rampasının eğimi en fazla yaklaşık bu olmalıdır. :: 1/12
+Her yaştan ve her yetenekten insan için işleyen tasarım. :: Evrensel (kapsayıcı) tasarım
+Tekerlekli sandalyenin dönmesi için gereken en az serbest alan. :: 1,5 metre çaplı daire
+Tekerlekli sandalye için kapının en az genişliği. :: Yaklaşık 80 ile 90 santimetre net
+Banyodaki tutunma barları bu insanlara yardım eder. :: Yaşlılar ve engelliler
+Tasarım için beden ölçülerini inceleyen bilim. :: Antropometri
+"The Measure of Man" (İnsanın Ölçüsü) kitabını yazan tasarımcı. :: Henry Dreyfuss
+Standart oda ve mobilya ölçülerini veren Alman kitabı. :: Neufert (Yapı Tasarımı)
+ABD'de mekân planlaması için standart başvuru kitabı. :: Time-Saver Standards
+Mekânların birbiriyle ilişkisine göre gruplanması için terim. :: Komşuluk (balon) diyagramı
+Erken tasarımda mekânları ve bağlantıları gösteren dairelerden oluşan diyagram. :: Balon diyagramı
+Müşterinin ihtiyaç duyduğu tüm mekânları listeleyen tablo. :: İhtiyaç programı (brief)
+Bir mekânın ziyaretçilere açık bölümü. :: Kamusal bölge
+Bir mekânın yalnızca personele ya da aileye ayrılmış bölümü. :: Özel bölge
+Bir evin mutfak ve çamaşırhane bölümü. :: Servis bölgesi
+Geleneksel Arap evi misafir odalarını bunun odalarından ayırır. :: Aile (mahremiyet)
+Suudi evlerindeki ayrı erkek misafir odası. :: Erkekler meclisi
+Suudi evinin ön kapısının hemen içinde içerinin görünmesini engelleyen alan. :: Perde duvar (giriş paravanı)
+Özel odaları olmayan ofis düzeni. :: Açık ofis
+Action Office daha sonra bu ofis mobilyasına yol açtı. :: Bölmeli çalışma alanı (kübik)
+Çalışanların sabit masası olmayan ofisler. :: Esnek masa (hot desking)
+Farklı işler için farklı bölgeleri olan ofisler. :: Etkinlik tabanlı çalışma
+Açık ofiste görüşmeler için küçük, sessiz oda. :: Telefon kabini (odaklanma odası)
+Birden fazla işe yarayan mobilya. :: Çok işlevli mobilya
+Duvara katlanan yatak. :: Murphy yatak (duvar yatağı)
+Birleştirilebilen modüller halinde yapılan mobilya. :: Modüler mobilya
+Eames Lounge Chair ile ünlü mobilya şirketi. :: Herman Miller
+Eames Lounge Chair'in evli tasarımcıları. :: Charles ve Ray Eames
+Egg Chair'in (Yumurta Koltuk) Danimarkalı tasarımcısı. :: Arne Jacobsen
+Wishbone Chair'in Danimarkalı tasarımcısı. :: Hans Wegner
+PH lambasının Danimarkalı tasarımcısı. :: Poul Henningsen
+Tulip Chair'in (Lale Sandalye) Finli tasarımcısı. :: Eero Saarinen
+Marcel Breuer'in bükme çelik borulu ve deri kayışlı, adını bir Bauhaus ressamından alan koltuğu. :: Wassily Koltuğu
+Marcel Breuer bunun gidonundan esinlendi. :: Bisiklet
+Le Corbusier'nin Charlotte Perriand ile tasarladığı uzanma koltuğu. :: LC4 şezlong
+14 numaralı bükme ahşap kafe sandalyesinin Avusturyalı yapımcısı. :: Michael Thonet
+Thonet sandalyeleri bu bükülerek yapılır. :: Buharlanmış ahşap (kayın)
+Kırmızı ve Mavi Sandalye'nin Hollandalı tasarımcısı. :: Gerrit Rietveld
+Tek parça plastikten Panton Chair'in Danimarkalı tasarımcısı. :: Verner Panton
+Şeffaf plastikten Ghost Chair'in Fransız tasarımcısı. :: Philippe Starck
+Akışkan biçimli mobilyalar da tasarlayan Iraklı-İngiliz mimar. :: Zaha Hadid
+Ünlü bir cam orta sehpa tasarlayan Japon asıllı Amerikalı heykeltıraş. :: Isamu Noguchi
+Ettore Sottsass'ın kurduğu, cesur renkli 1980'ler İtalyan tasarım hareketi. :: Memphis
+Adını bir mobilya ustasından alan 18. yüzyıl İngiliz mobilya üslubu. :: Chippendale
+XV. Louis dönemindeki kavisli ayaklı Fransız mobilya üslubu. :: Rokoko (XV. Louis üslubu)
+18. yüzyılın kavisli mobilya ayağı biçimi. :: Kabriyol ayak
+Sade ahşap mobilyalarıyla ünlü Amerikan dinî topluluğu. :: Shakerlar
+Geometrik biçimler ve zengin malzemelerle 1920'lerin süsleme üslubu. :: Art Deco
+Sanat ve Zanaat tasarımcısı William Morris bunlarla tanınır. :: Duvar kâğıtları ve tekstiller
+Sırtı ayarlanabilen Sanat ve Zanaat koltuğu. :: Morris koltuğu
+Yüksek sırtlı sandalyelerin İskoç tasarımcısı. :: Charles Rennie Mackintosh
+Mobilyaları kıvrımlı organik biçimli İspanyol mimar. :: Antoni Gaudí
+Japon çiçek düzenleme sanatı. :: Ikebana
+Tatami hasırlı ve kâğıt paravanlı Japon oda üslubu. :: Washitsu
+Japon sürgülü kâğıt paravanlar. :: Shoji
+Dokuma samandan Japon yer hasırları. :: Tatami
+Kusurlu ve sade şeylerdeki güzelliğe dair Japon anlayışı. :: Wabi-sabi
+Mekânları iyi enerji için düzenleme Çin geleneği. :: Feng shui
+Ev yerleşimine dair geleneksel Hint kuralları. :: Vastu shastra
+Fas riyad evleri bunun çevresinde kurulur. :: Avlu bahçesi
+Fas'ın renkli çini işçiliği. :: Zellige
+Banyolarda kullanılan Fas'ın cilalı kireç sıvası. :: Tadelakt
+Duvarlar boyunca uzanan alçak Türk sedirine verilen ad. :: Divan (sedir)
+Kesik desenli Fas pirinç feneri. :: Fas feneri (fanus)
+Suudi meclis tasarımlarında sıkça görülen Arap kahve ibriği. :: Della
+Geleneksel Suudi tütsü buhurdanı. :: Mebhara (buhurdan)
+Modern iç mekânlarda kullanılan, Asir'den gelen geleneksel Suudi duvar resmi. :: El-Katt El-Asîrî
+Çizgili ve desenli geleneksel Bedevi dokuması. :: Es-Sadu
+Es-Sadu dokuması bu UNESCO listesindedir. :: Somut Olmayan Kültürel Miras listesi
+El düğümlü İran yer halısı. :: İran halısı
+Bir halıda inç kare başına düğüm sayısı bunu ölçer. :: Kalite (sıklık)
+Havsız, düz dokuma halı. :: Kilim
+Bir odada gözü ilk çeken tasarım öğesi. :: Odak noktası
+Uyum yaratmak için öğeleri tekrarlama fikri. :: Ritim
+Her iki yanda eşit görsel ağırlık fikri. :: Denge
+İki yanın birbirinin ayna görüntüsü olduğu denge. :: Simetrik denge
+Farklı ama eşit ağırlıktaki öğelerle denge. :: Asimetrik denge
+Nesnelerin birbirine göre büyüklüğü. :: Oran
+Nesnelerin insan bedenine ya da odaya göre büyüklüğü. :: Ölçek
+Dekorasyondaki "üç kuralı" öğeleri bu şekilde gruplamaktır. :: Tek sayılar (üçlüler)
+60-30-10 kuralı bununla ilgilidir. :: Bir odada renklerin paylaştırılması
+60-30-10 kuralında %60 bu renktir. :: Ana (baskın) renk
+Arslanlı Avlu'suyla ünlü Endülüs sarayı. :: Elhamra
+Kırmızı ya da mavi gibi bir rengin adı için renk kuramı terimi. :: Ton (hue, renk özü)
+Tasarımda kullanılan yaklaşık 1:1,618 oranı. :: Altın oran
+"Fibonacci dizisi" bu oranla bağlantılıdır. :: Altın oran
+Yapraklarını döken meşe ve ceviz gibi ağaçlardan elde edilen ahşap. :: Sert ağaç
+Çam ve sedir gibi ağaçlardan elde edilen ahşap. :: Yumuşak ağaç
+Kafes paravanlarda tornalanmış ahşap parçalardan yapılan İslam ahşap işçiliği. :: Meşrebiye (tornalanmış ahşap)
+Faysaliye Kulesi'nin tepesindeki cam kürede bulunan Riyad restoranı. :: The Globe (Küre)
+Ürün ve mekânları her yetenekten insan için tasarlama anlayışı. :: Evrensel tasarım
+Beyazla karıştırılmış renk. :: Açık ton (tint)
+Siyahla karıştırılmış renk. :: Koyu ton (shade)
+## 300
+Kat planları için sık kullanılan uluslararası standart kâğıt boyutu. :: A1 ya da A3
+Oda planları için yaygın bir ölçek. :: 1:50
+Mobilya detayları için yaygın bir ölçek. :: 1:5 ya da 1:10
+Bina planları için yaygın bir ölçek. :: 1:100
+Tavan aydınlatmalarını ve yüksekliklerini gösteren çizim. :: Yansıtılmış tavan planı
+Yansıtılmış tavan planı, buna bakıyormuş gibi çizilir. :: Yerdeki bir aynaya yansıyan tavan
+Her oda için tüm kaplamaların listesi. :: Kaplama (malzeme) listesi
+Ölçüleri ve donanımlarıyla tüm kapıların listesi. :: Kapı listesi
+Yükleniciler için malzemelerin ve işçilik kalitesinin ayrıntılı listesi. :: Teknik şartname
+Fiyatlandırma için çizimleri ve şartnameleri içeren belge. :: İhale dosyası
+Mobilyanın nasıl yapılacağını gösteren çizim. :: İmalat (detay) çizimi
+Onay için sunulan bir malzemenin fiziksel örneği. :: Numune (mock-up)
+Bir odanın ya da bina parçasının tam boyutlu denemesi. :: Mock-up (gerçek boyutlu örnek)
+İç mekânların 3B modelleri için kullanılan yazılım. :: SketchUp (ya da 3ds Max)
+Bilgisayarın bir 3B modelden ürettiği gerçekçi görüntüler. :: Render (görselleştirme)
+Popüler bir render motoru. :: V-Ray (ya da Lumion, Enscape)
+İç mimarların uluslararası kuruluşu. :: IFI (Uluslararası İç Mimarlar/Tasarımcılar Federasyonu)
+İç mimarların yeterlilik için girdiği ABD sınavı. :: NCIDQ
+Otel projelerinde "sabit donanım, mobilya ve ekipman" için terim. :: FF&E
+Bir kiracı için yeni, boş bir kabukta yapılan iç mekân işi terimi. :: Fit-out (iç donatım)
+"Shell and core" (kabuk ve çekirdek) bunun tamamlandığını gösterir. :: Taşıyıcı sistem, cephe ve ana tesisat
+"Anahtar teslim" proje bu şekilde teslim edilir. :: Kullanıma hazır, tamamen bitmiş
+Bir odadaki gürültü düzeyi bununla ölçülür. :: Desibel (dB)
+Bir odada sesin sönümlenmesi için geçen süre. :: Çınlama (yankılanma) süresi
+Halı ve perde gibi yumuşak malzemeler bunu azaltır. :: Yankı (çınlama)
+Duvarlarda sesi emen paneller. :: Akustik paneller
+Bir malzemenin sesi ne kadar iyi emdiğinin ölçüsü. :: NRC (gürültü azaltma katsayısı)
+Bir duvarın sesi ne kadar iyi engellediğinin ölçüsü. :: STC (ses iletim sınıfı)
+Ayak seslerinden döşemeler yoluyla iletilen ses. :: Darbe sesi
+Konuşmaları örtmek için ofislere eklenen arka plan sesi. :: Ses maskeleme (beyaz gürültü)
+Mobilya kumaşının yangın sınıfı bu tür bir testi geçmelidir. :: Alev alma (tutuşma) testi
+İngiliz mobilya yangın kuralı bir sigara ve bununla test eder. :: Kibrit alevi
+Kolay tutuşmayan malzeme için terim. :: Yanmayı geciktirici (alev geciktirici)
+Yangın kapıları bununla kendiliğinden kapanmalıdır. :: Kapı kapatıcı (otomatik kapatma düzeneği)
+Elektrik kesildiğinde kaçış yollarında gereken en az aydınlatma. :: Acil durum aydınlatması
+Bir odanın kaç kişi alabileceğine dair kurallar. :: Kullanıcı yükü
+Zemin karolarının kaymazlık ölçüsü. :: Kaymazlık (R değeri)
+Islak alanlar bu özellikte zemin karosu gerektirir. :: Yüksek kaymazlık
+Tekerlekli sandalye kullanıcıları için en küçük tuvalet kabini yaklaşık bu boyuttadır. :: Yaklaşık 1,5 m'ye 2,2 m
+Erişilebilirlik için ideal elektrik anahtarı yüksekliği. :: Yaklaşık 90 ile 110 santimetre
+Duvar ile zemin arasındaki renk kontrastı bu sorunu olanlara yardım eder. :: Az görme
+Ana çalışma noktalarını kolay erişimde tutan mutfak tasarımı. :: Çalışma üçgeni
+Çalışma üçgeninin kenarlarının toplam uzunluğu yaklaşık bu olmalıdır. :: 4 ile 8 metre
+Tezgâh ile üst dolaplar arasındaki olağan boşluk. :: Yaklaşık 45 ile 60 santimetre
+Mutfak tezgâhının en iyi derinliği. :: Yaklaşık 60 santimetre
+Üst dolapların en iyi derinliği. :: Yaklaşık 30 ile 35 santimetre
+Köşe dolaplar için dönen mutfak rafı. :: Döner köşe rafı (karusel)
+Davlumbaz ocağın bu kadar yukarısında olmalıdır. :: Yaklaşık 65 ile 75 santimetre
+Zemin seviyesinde duşu olan, duş teknesi olmayan banyo. :: Islak oda (wet room)
+Bir duşun en küçük boyutu yaklaşık budur. :: 80 × 80 santimetre (90 × 90 tercih edilir)
+Bir lavabonun yüksekliği yaklaşık budur. :: Yaklaşık 85 santimetre
+Klozetin önündeki serbest alan yaklaşık bu olmalıdır. :: Yaklaşık 60 santimetre
+Bir yatağın en iyi yüksekliği. :: Yaklaşık 45 ile 60 santimetre (yatak üstüne kadar)
+İngiltere'de king size yatağın standart ölçüsü. :: 150 × 200 cm
+Tek kişilik yatağın standart ölçüsü. :: Yaklaşık 90 × 190 cm
+Askılar için gardırobun standart derinliği. :: Yaklaşık 60 santimetre
+Otururken televizyon merkezinin yerden en iyi yüksekliği. :: Yaklaşık 1 metre (göz hizası)
+Televizyon izleme mesafesi ekran boyutunun yaklaşık bu kadar katıdır. :: Yaklaşık 1,5 ile 2,5
+Geleneksel meclis oturma düzeni bunların çevresine yerleştirilir. :: Odanın duvarları
+Geleneksel Necid meclisinde bunu yapmak için bir ocak bulunur. :: Kahve
+Necid kapılarındaki süslü üçgen desenler bu malzemeye boyanır. :: Ahşap
+Necid evlerinin ünlü boyalı ahşap kapıları. :: Necid kapıları
+Çıkma ahşap pencereli Hicaz odası. :: Revşanlı oda
+Eski Hicaz duvarlarının tepesindeki yüksek pencereler bunu dışarı atar. :: Sıcak hava
+İran saraylarında ve türbelerinde kullanılan aynalı cam mozaik. :: Ayine-kâri
+Renkli camlı kafes ahşap pencerelerin İran geleneği. :: Orosi
+Hint oymalı taş paravanları. :: Jali
+Adını bir kasabadan alan Osmanlı çini üslubu. :: İznik çinileri
+İznik çinileri bu renkle ünlüdür. :: Mavi (ve domates kırmızısı)
+Mudejar iç mekânlarındaki süslü alçı oymacılığı. :: Yesería
+İspanyol çini panoları. :: Azulejos
+Elhamra'nın Abencerrajes Salonu'nun tavanlarında bunlar kullanılır. :: Mukarnaslar
+İslam tavanlarındaki bal peteğine benzer süsleme. :: Mukarnas
+İslam sanatında kıvrımlı yaprak ve dal desenleri. :: Arabesk (rûmî)
+İslam sanatında geometrik yıldız desenleri. :: Girih
+İslam sanatının birbirine geçen geometrik yıldız karoları. :: Girih karoları
+Farsça "girih" sözcüğü bu anlama gelir. :: Düğüm
+İslam desenlerindeki 8 köşeli yıldız bu kadar kareden oluşur. :: İki
+İki kareden oluşan sekiz köşeli yıldızın Arapça adı. :: Hâtem (Rub'ul-hizb biçimi)
+Bir rengin ne kadar açık ya da koyu olduğu için renk kuramı terimi. :: Değer (valör)
+Bir rengin ne kadar güçlü ya da saf olduğu için renk kuramı terimi. :: Doygunluk (kroma)
+Griyle karıştırılmış renk. :: Ara ton (tone)
+Pantone Yılın Rengi bu ayda açıklanır. :: Aralık
+2025 Pantone Yılın Rengi. :: Mocha Mousse
+Avrupa'da boya mağazalarında kullanılan renk sistemi. :: NCS (ya da RAL)
+Sanayide dört haneli kodlarla kullanılan renk sistemi. :: RAL
+Bir boya renginin ne kadar ışık yansıttığının ölçüsü. :: LRV (ışık yansıtma değeri)
+Matdan parlağa boya yüzeyleri: mat, yumurta kabuğu, saten, yarı parlak ve bu. :: Parlak
+Yıkanabildiği için banyolarda sık kullanılan boya yüzeyi. :: Saten (ya da yarı parlak)
+Zararlı buharı az olan boya. :: Düşük VOC'li boya
+Cilalı, mermer görünümlü duvar kaplaması. :: Venedik sıvası (stucco)
+Duvarın tepesi boyunca süslü bant. :: Kartonpiyer (tavan pervazı)
+Duvarın altı boyunca ahşap şerit. :: Süpürgelik
+Duvarı korumak için sandalye hizasında duvar boyunca şerit. :: Lambri bandı (sandalye pervazı)
+Duvarın alt kısmındaki ahşap kaplama. :: Lambri
+Gömme panolu süslü tavan. :: Kasetli tavan
+Tavanda bir lambanın çevresindeki süslü halka. :: Tavan göbeği
+Ahşap parçalarını resim oluşturacak şekilde kakma tekniği. :: Marketri (ahşap kakma)
+İç mekânları ve hareminiyle ünlü İstanbul'daki Osmanlı sarayı. :: Topkapı Sarayı
+Rams'ın ilkesi: "İyi tasarım, ___ olduğunca az tasarımdır." :: Mümkün
+Bir cephedeki pencerelerin düzeni için terim. :: Fenestrasyon (pencere düzeni)
+Ébéniste'ye adını veren siyah ağaç. :: Abanoz
+Y biçimli sırtlı sandalyesine Wishbone denen Danimarkalı sandalye tasarımcısı. :: Hans Wegner
+İslam desenlerinde yaygın olan bu yıldız biçiminin adı nedir? {img:pattern-star8.svg} :: Sekiz köşeli yıldız
+Bir ışığın gerçek renkleri ne kadar iyi gösterdiğinin ölçüsü. :: CRI (renksel geriverim indeksi)
+## 400
+Amerika'nın ilk profesyonel dekoratörü olarak bilinen ünlü iç mimar. :: Elsie de Wolfe
+Elsie de Wolfe'un 1913 tarihli kitabı. :: The House in Good Taste (Zevkli Ev)
+"Hollywood Regency" üslubuyla tanınan Amerikalı tasarımcı. :: Dorothy Draper
+Le Corbusier ile mobilyalarda ve "Bibliothèque nuage" üzerinde çalışan Fransız tasarımcı. :: Charlotte Perriand
+Bibendum Koltuğu'nun ve E-1027 evinin İrlandalı tasarımcısı. :: Eileen Gray
+Bowl Chair'in (Kâse Koltuk) Brezilyalı-İtalyan mimarı. :: Lina Bo Bardi
+Paimio Koltuğu'nun Finli tasarımcısı. :: Alvar Aalto
+Aalto, Paimio Koltuğu'nu bu hastalığa yakalanmış hastalar için tasarladı. :: Verem (tüberküloz)
+Aalto'nun ve eşinin mobilya satmak için kurduğu Fin şirketi. :: Artek
+Superleggera sandalyesinin İtalyan tasarımcısı. :: Gio Ponti
+Gio Ponti'nin 1928'de kurduğu tasarım dergisi. :: Domus
+Arco lambaderinin İtalyan tasarımcıları. :: Achille ve Pier Giacomo Castiglioni
+Anglepoise masa lambasının İngiliz tasarımcısı. :: George Carwardine
+Swan Chair'in (Kuğu Koltuk) Danimarkalı tasarımcısı. :: Arne Jacobsen
+Ant Chair'in (Karınca Sandalye) Danimarkalı tasarımcısı. :: Arne Jacobsen
+500'den fazla sandalye yapan, "sandalyenin ustası" denen Danimarkalı tasarımcı. :: Hans Wegner
+Wegner'in "The Chair" (Sandalye) denen sandalyesi. :: Round Chair (JH501)
+Chieftain Chair'in (Reis Koltuğu) Danimarkalı tasarımcısı. :: Finn Juhl
+Safari Chair'in tasarımcısı ve modern Danimarka mobilyasının hocası. :: Kaare Klint
+Landi Chair'in İsviçreli tasarımcısı. :: Hans Coray
+Platner sandalyesinin Amerikalı tasarımcısı. :: Warren Platner
+Kaynaklı telden Diamond Chair'in (Elmas Koltuk) Amerikalı tasarımcısı. :: Harry Bertoia
+Eames ve Bertoia sandalyelerini üreten Amerikan şirketleri. :: Knoll (Bertoia) ve Herman Miller (Eames)
+Herman Miller'ın 1994 tarihli ünlü ergonomik ofis koltuğu. :: Aeron Koltuğu
+Aeron Koltuğu'nun tasarımcıları. :: Bill Stumpf ve Don Chadwick
+Louis Ghost gibi renkli plastik mobilyalarıyla ünlü İtalyan tasarım şirketi. :: Kartell
+Louis Ghost sandalyesini üreten şirket. :: Kartell
+"Knotted Chair" (Düğümlü Sandalye) ile ünlü Hollandalı tasarım grubu. :: Droog
+Knotted Chair'in tasarımcısı. :: Marcel Wanders
+Minimal ürünleri ve Muji marka üslubuyla tanınan Japon tasarımcı. :: Naoto Fukasawa
+Oki Sato'nun yönettiği Japon tasarım stüdyosu. :: Nendo
+Favela Chair ile tanınan Brezilyalı tasarımcı kardeşler. :: Fernando ve Humberto Campana
+Lockheed Lounge'un Avustralyalı tasarımcısı. :: Marc Newson
+Lockheed Lounge bu metalden yapılmıştır. :: Alüminyum (perçinli levhalar)
+Vitra Tasarım Müzesi'ni tasarlayan mimar. :: Frank Gehry
+Vitra itfaiye istasyonunu tasarlayan mimar. :: Zaha Hadid
+Terence Conran'ın kurduğu Londra tasarım müzesi. :: Design Museum (Tasarım Müzesi)
+Terence Conran'ın 1964'te kurduğu İngiliz mağazası. :: Habitat
+IKEA'nın İsveçli kurucusu. :: Ingvar Kamprad
+IKEA bu yılda kuruldu. :: 1943
+IKEA'nın adı kurucusunun baş harflerinden ve bu iki yerden gelir. :: Elmtaryd ve Agunnaryd
+IKEA'nın en çok satan kitaplığı. :: Billy
+Bir oda düzeninin görsel ağırlığı için terim. :: Kompozisyon
+Birbirine yakın şeylerin bir grup gibi görüldüğü Gestalt ilkesi. :: Yakınlık
+Benzer şeylerin bir grup gibi görüldüğü Gestalt ilkesi. :: Benzerlik
+Zihnin bir biçimi tamamladığı Gestalt ilkesi. :: Kapanma (tamamlama)
+Biçim ve mekân ilkesi: nesnelerin çevresindeki boş alan. :: Negatif alan
+Le Corbusier'nin insan bedenine ve altın orana dayanan oran sistemi. :: Modulor
+Sistemde Modulor insanı bu boydadır. :: 1,83 metre
+Hasırlara dayanan Japon oda ölçü birimi. :: Tatami (jō)
+Bir tatami hasırı yaklaşık bu boyuttadır. :: Yaklaşık 0,9 × 1,8 metre
+Mekânların davranışı nasıl etkilediğini inceleyen alan. :: Çevre psikolojisi
+Edward Hall'un incelediği, insanların kişisel alanı nasıl kullandığına dair terim. :: Proksemik (yakınlık bilimi)
+Edward Hall'a göre yakın arkadaşlar arasındaki mesafe. :: Kişisel mesafe (yaklaşık 45 ile 120 cm)
+İnsanların görülmeden görebildikleri mekânları sevdiğini söyleyen kuram. :: Manzara-sığınak kuramı (prospect-refuge)
+Manzara-sığınak kuramını ortaya atan coğrafyacı. :: Jay Appleton
+Roger Ulrich'in hastane çalışması bu manzarayı gören hastaların daha hızlı iyileştiğini gösterdi. :: Ağaç (doğa) manzarası
+Hastanelerde hastaları sakinleştirmek için sık kullanılan renk. :: Yeşil (ve yumuşak maviler)
+İştahı artırdığı söylenen, restoranlarda kullanılan renk. :: Kırmızı (ve turuncu)
+Sıcak beyaz ışığın renk sıcaklığı. :: Yaklaşık 2700 ile 3000 kelvin
+Serin gün ışığının renk sıcaklığı. :: Yaklaşık 5000 ile 6500 kelvin
+Sıcaktan soğuk ışığa giden bu ölçeğin adı nedir? {img:colour-temperature.svg} :: Renk sıcaklığı (kelvin)
+Evler ve mağazalar için bunun üzerindeki bir CRI iyidir. :: 90
+Bir yüzeye düşen ışığın birimi. :: Lüks
+Bir kaynaktan çıkan ışığın birimi. :: Lümen
+Bir otelin görünümünü özgün kılan şey için otelcilik terimi. :: Tasarım konsepti (marka kimliği)
+Mağazalarda kokudan müziğe bütün bir deneyimi tasarlama terimi. :: Deneyimsel (duyusal) tasarım
+İnsanların yollarını bulmalarına yardım eden işaretlerin tasarımı. :: Yön bulma (wayfinding) tasarımı
+Uçak ve gemilerin içindeki tasarımlar için terim. :: Ulaşım araçları iç tasarımı
+Mevcut mobilyalarla bir iç mekânı yeniden tasarlama terimi. :: Yeniden düzenleme (restyling)
+Bir evi satışa hazırlama terimi. :: Home staging (satışa hazırlık dekorasyonu)
+Kennedy dönemi Beyaz Saray'ı "Amerikan kır evi" üslubuyla dekore eden Amerikalı tasarımcı. :: Sister Parish
+Bookworm kitaplığının İsrail asıllı İngiliz tasarımcısı. :: Ron Arad
+Chandigarh için mobilya tasarlayan, Le Corbusier'nin kuzeni İsviçreli mimar. :: Pierre Jeanneret
+Almanya'nın Weil am Rhein kentindeki mobilya tasarımı müzesi. :: Vitra Tasarım Müzesi
+IKEA'nın Suudi Arabistan'daki ilk mağazası bu şehirde açıldı. :: Cidde
+Demans hastaları için tasarım, yollarını bulmalarına yardım etmek için bunu kullanır. :: Güçlü renk kontrastı ve açık ipuçları
+Dokuma tezgâhında boyuna uzanan iplikler için terim. :: Çözgü
+Dokuma tezgâhında enine dokunan iplikler için terim. :: Atkı
+Döşemeliklerde aşınmayı ölçmek için kumaşı sürten test. :: Martindale (sürtünme) testi
+Ağır ticari kullanım için döşemelik kumaş en az bu kadar Martindale sürtünmesine dayanmalıdır. :: Yaklaşık 30.000 ya da daha fazla
+Kabartma dokuma desenli kumaş. :: Jakar (damask)
+Keten bitkisinden elde edilen doğal lif. :: Keten
+Kot pantolon ve kanepelerde kullanılan, çapraz çizgili sağlam dokuma kumaş. :: Denim (dimi)
+Doğal yüzeyi koruyan deri işleme. :: Tam tahıl (full-grain) deri
+Eski Arap kapılarında ve sandıklarında kullanılan güzel kokulu ağaç. :: Sedir (ya da tik)
+Henry Dreyfuss'un standart ölçülerle insan figürü çizimi. :: Joe ve Josephine
+1960'ların hareketli paravanlı açık ofisleri. :: Bürolandschaft (ofis peyzajı)
+Robert Propst'un 1968'de ofisler için tasarladığı mobilya sistemi. :: Action Office
+Eames Lounge Chair bu yılda piyasaya çıktı. :: 1956
+Arne Jacobsen, Egg Chair'i bu otel için tasarladı. :: Kopenhag'daki SAS Royal Hotel
+Barcelona Koltuğu'nu Mies van der Rohe ve bu ortağı tasarladı. :: Lilly Reich
+Hafif Neoklasik parçaların İngiliz mobilya tasarımcısı. :: George Hepplewhite (ve Sheraton)
+Fransız Art Deco mobilya tasarımcısı. :: Jacques-Émile Ruhlmann
+Kapalı gökyüzü altında iç ve dış aydınlık düzeyi oranı, yüzde olarak verilir. :: Gün ışığı faktörü
+Bir odadaki armatürlerden gelen rahatsız edici kamaşmayı derecelendiren, düşük olanın daha iyi olduğu CIE indeksi. :: UGR (Birleşik Kamaşma Derecesi)
+Bir yüzeyin gözün gördüğü parlaklığı, metrekare başına kandela ile ölçülür. :: Parıltı (luminans)
+Genel ofis masa çalışması için olağan önerilen aydınlık düzeyi, lüks olarak. :: Yaklaşık 500 lüks
+Kullanılabilir kat alanını toplam kat alanıyla karşılaştıran mekân planlama ölçüsü. :: Net/brüt (verimlilik) oranı
+Kareler ve bir sarmalla gösterilen bu oranın adı nedir? {img:golden-spiral.svg} :: Altın oran (altın sarmal)
+Itten'in renk çemberinde bu kadar renk vardır. :: 12
+## 500
+Kitabında duvar resimleri ve süsleme üzerine bir bölüm olan Romalı mimar. :: Vitruvius
+Pompeii duvar resimleri bu kadar üsluba ayrılır. :: Dört
+"İskender mozaiği" ile ünlü Pompeii evi. :: Faun'un Evi
+Adını Neron'un saray odalarından alan, hayalî figürlü Roma süsleme üslubu. :: Grotesk
+XIV. Louis döneminde Versay Sarayı'nın iç mekân dekoratörü. :: Charles Le Brun
+1600'lerde Paris'te kurulan Fransız kraliyet mobilya atölyesi. :: Gobelins
+Gobelins bunlarla ünlüdür. :: Duvar halıları (goblenler)
+18. yüzyılın Çin esinli Avrupa süsleme üslubu. :: Chinoiserie (Çin üslubu)
+Türk esinli Avrupa süsleme üslubu. :: Turquerie (Türk üslubu)
+Desen kitaplarıyla ünlü İngiliz Regency dönemi mobilya ustası. :: Thomas Sheraton
+"Gentleman and Cabinet-Maker's Director" 1754'te yayımlanan mobilya ustası. :: Thomas Chippendale
+Boulle kakmacılığıyla ünlü Fransız mobilya ustası. :: André-Charles Boulle
+Boulle kakması pirinç ve bu malzemeyi kullanır. :: Bağa (kaplumbağa kabuğu)
+Geometrik ahşap biçimleri kakma tekniği. :: Parketri
+Şam'da ünlü, ahşap, kemik ve sedef kakmalı İslam işi. :: Sedef kakma (mozaik ahşap işi)
+Boyalı ve verniklenmiş kalemdan ve kutuların Fars sanatı. :: Lake işi (İran laki)
+İran ayna mozaiği tekniği bu şehirdeki Gülistan Sarayı'nda kullanıldı. :: Tahran
+İstanbul'da dev avizesiyle 19. yüzyıl Osmanlı sarayı. :: Dolmabahçe Sarayı
+Dolmabahçe avizesi bu kraliçenin hediyesiydi. :: Kraliçe Victoria
+Delhi'deki Kızıl Kale'de "Yeryüzünde cennet varsa" yazıtı bulunan Babür sarayı. :: Divan-ı Has
+Tac Mahal'in taş kakmasına bu ad verilir. :: Pietra dura (parchin kari)
+Caypur'da ayna işçiliğiyle ünlü Hint sarayı salonu. :: Şiş Mahal (Sheesh Mahal)
+Zellige ve sedir tavanlarıyla ünlü Marakeş'teki Fas sarayı. :: Bahia Sarayı
+Avluları ve boyalı ahşap odalarıyla ünlü Şam'daki Suriye sarayı. :: Azm Sarayı
+Şimdi New York'taki Metropolitan Müzesi'nde bulunan boyalı ahşap Şam odası. :: Şam Odası (Nûreddin Odası)
+Bir Alman müzesindeki Halep'ten gelen boyalı oda. :: Halep Odası
+Bir binadaki her şeyi tek bir sanat eseri olarak tasarlamayı amaçlayan 19. yüzyıl hareketi. :: Gesamtkunstwerk
+Hoffmann ve Moser'in 1903'te kurduğu Avusturyalı tasarımcılar grubu. :: Wiener Werkstätte
+Sanatla sanayiyi bağlayan 1907 tarihli Alman birliği. :: Deutscher Werkbund
+Marianne Brandt'ın metal çaydanlıklar ve lambalar yaptığı Bauhaus atölyesi. :: Metal atölyesi
+Tekstilleriyle ünlü, tanınmış bir sanatçıya dönüşen Bauhaus dokumacısı. :: Anni Albers
+Ünlü renk dersinin Bauhaus hocası. :: Johannes Itten
+1810'da bir "Renk Kuramı" yazan Alman şair. :: Johann Wolfgang von Goethe
+Eşzamanlı kontrast yasası ressamları ve tasarımcıları etkileyen Fransız kimyager. :: Michel Eugène Chevreul
+"Renklerin Etkileşimi"ni yazan Bauhaus sanatçısı. :: Josef Albers
+Herman Miller için ilk modern ofis mobilya sistemlerini yaratan Amerikalı tasarımcı. :: George Nelson
+George Nelson'ın toplu ünlü saati. :: Ball Clock (Toplu Saat)
+Çelik ağdan "How High the Moon" koltuğunun Japon tasarımcısı. :: Shiro Kuramata
+Suudi iç mimarlık lisans programları, Cidde'deki bunun gibi üniversitelerde verilir. :: Effat Üniversitesi (ya da Dâru'l-Hikme)
+Suudi Mimarlık ve Tasarım Komisyonu'nun Riyad'da düzenlediği yıllık tasarım sergisi. :: Riyad Tasarım Haftası (Suudi Tasarım Haftası)
+2025 yılı Suudi Arabistan'da bunun yılı ilan edildi. :: El sanatları
+Riyad Dir'iyye'deki Suudi zanaat enstitüsü. :: Kraliyet Geleneksel Sanatlar Enstitüsü (Wrth)
+"Sürekli Anıt" ile tanınan 1960'ların İtalyan radikal tasarım grubu. :: Superstudio
+Art Deco'ya adını veren 1925 Fransız sergisi. :: Exposition des Arts Décoratifs (Paris)
+Marimekko'nun ünlü gelincik baskısı. :: Unikko
+Unikko baskısının tasarımcısı. :: Maija Isola
+Svenskt Tenn için renkli baskılar tasarlayan İsveçli tekstil tasarımcısı. :: Josef Frank
+PH lambalarını üreten Danimarkalı aydınlatma şirketi. :: Louis Poulsen
+Arco lambasını üreten İtalyan aydınlatma şirketi. :: Flos
+Tizio masa lambasını üreten İtalyan şirketi. :: Artemide
+Tizio lambasının tasarımcısı. :: Richard Sapper
+George Carwardine'in 1932'de tasarladığı, Herbert Terry & Sons'un ürettiği yaylı dengeli masa lambası. :: Anglepoise
+"Juicy Salif" gibi renkli mutfak eşyalarıyla tanınan İtalyan tasarım markası. :: Alessi
+Juicy Salif limon sıkacağının tasarımcısı. :: Philippe Starck
+"İyi Tasarımın On İlkesi" Apple'ı etkileyen Alman tasarımcı. :: Dieter Rams
+Dieter Rams'ın çalıştığı Alman şirketi. :: Braun
+Dieter Rams'ın Vitsœ için tasarladığı mobilya sistemi. :: 606 Universal Shelving System
+Amerikalı tasarımcı çiftin "Case Study House No. 8"i. :: Eames Evi
+Case Study House programını yürüten dergi. :: Arts & Architecture
+"Standard" sandalyenin ve prefabrik evlerin Fransız tasarımcısı. :: Jean Prouvé
+Bilerek yakılmış "Smoke" mobilyalarıyla tanınan Hollandalı tasarımcı. :: Maarten Baas
+S-chair'in ve Beat lambalarının İngiliz tasarımcısı. :: Tom Dixon
+Burj Al Arab'ın renkli lobisinin iç mimarı. :: Khuan Chew
+Burj Al Arab'ın iç mekânında yaklaşık bu kadar metrekare altın varak kullanılmıştır. :: Yaklaşık 1.790 (24 ayar altın varak)
+Abu Dabi'deki Emirates Palace'ın merkezî kubbesi bununla süslenmiştir. :: Altın varak ve mozaik (altın ve gümüş)
+Riyad'daki geleneksel Necid iç mekânlı Suudi saray müzesi. :: Murabba Sarayı
+Geleneksel Necid oda süslemeleri bu adla anılan beyaz alçı oymalarını kullanır. :: Cis (alçı) oymacılığı
+Çoğu Necid iç duvarının rengi. :: Beyaz alçı ayrıntılarla toprak bej
+Cidde'deki Beyt Nasîf müzesi bir zamanlar bu yılda yapılmış bir tüccar eviydi. :: 1881
+Suudi İsra binasında kütüphane, sinema ve müze vardır. İç mekânını bu firma tasarladı. :: Snøhetta
+Otel projelerinde iç mimarın rolü genellikle FF&E ve bunu kapsar. :: OS&E (işletme malzemeleri ve ekipmanı)
+Maliyeti düşürmek için önerilen daha ucuz alternatif için terim. :: Değer mühendisliği
+Teslimden önceki son eksikler listesi için terim. :: Eksik iş listesi (punch list)
+Bir proje teslim edildikten sonraki kusur süresi için terim. :: Kusur sorumluluk süresi
+Kusur sorumluluk süresinin olağan uzunluğu. :: Bir yıl
+RIBA Çalışma Planı bu kadar aşamadan oluşur. :: Sekiz (0 ile 7 arası)
+Tasarım hizmetleri için ABD AIA belgesi. :: AIA B101
+Amerikan İç Tasarımcılar Derneği bu kısaltmayla bilinir. :: ASID
+İngiliz İç Tasarım Enstitüsü bu kısaltmayla bilinir. :: BIID
+Tekrarlanan pencere ya da sütunların görsel ritmi için terim. :: Pencere ritmi (fenestrasyon ritmi)
+Açık renkli yüzeylerin koyu yüzeylere oranının parlaklığı etkilemesi için terim. :: Yüzey yansıtma oranı
+Yaşlıların evlerinde kalabilmesi için tasarlanan odalar için terim. :: Yerinde yaşlanma (ageing in place)
+Evrensel tasarımın yedi ilkesi 1997'de bu üniversitede belirlendi. :: Kuzey Carolina Eyalet Üniversitesi
+Evrensel tasarım ekibini yöneten, kendisi de tekerlekli sandalye kullanan mimar. :: Ronald Mace
+Gelincik baskılı kumaşlarıyla tanınan Fin şirketi. :: Marimekko
+Palm Springs'teki Kaufmann Çöl Evi'nin mimarı. :: Richard Neutra
+"Polar Bear" (Kutup Ayısı) kanepesinin Fransız tasarımcısı. :: Jean Royère
+Karton tüp yapıları ve mobilyalarıyla tanınan Japon mimar. :: Shigeru Ban
+İngiltere'nin ihtiyaç programından kullanıma kadar standart tasarım aşamaları çerçevesi. :: RIBA Çalışma Planı (Plan of Work)
+Geleneksel ince mobilya ustası için Fransızca terim. :: Ébéniste
+1968'de armut koltuğu (Sacco) ilk satan İtalyan markası. :: Zanotta
+2007'de Orta Çağ girih karolarının yarı kristal desenler oluşturduğunu gösteren çalışmanın araştırmacıları. :: Peter Lu ve Paul Steinhardt
+Çınlama formülü T = 0.161 V / A olan fizikçi. :: Wallace Clement Sabine
+Bir metrekare tam yutucu yüzeye eşit ses yutma birimi. :: Sabin (metrik sabin)
+Avrupa'da STC yerine kullanılan, bir duvarın hava yoluyla gelen sese karşı yalıtımının ISO 717 tek sayılı değeri. :: Rw (ağırlıklı ses azaltma indeksi)
+Bir ışık kaynağı altında eşleşen ama diğerinde eşleşmeyen iki renk bu etkiyi gösterir. :: Metamerizm
+İnsanların hoş bulduğu renk sıcaklığı ve aydınlık düzeylerini bağlayan eğri. :: Kruithof eğrisi
+Işığın sirkadiyen etkisi için, gözün ipRGC hücrelerine dayanan WELL Bina Standardı ölçütü. :: Eşdeğer melanopik lüks (EML)
+Renk farklarını ölçmek için kullanılan L*, a* ve b* eksenli CIE renk uzayı. :: CIELAB
+Renk şemaları seçmek için kullanılan bu aracın adı nedir? {img:colour-wheel.svg} :: Renk çemberi

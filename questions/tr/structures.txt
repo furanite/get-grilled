@@ -1,0 +1,525 @@
+# Turkish for structures.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Yapı Sistemleri ve Malzemeleri
+## 100
+Binanın ağırlığını zemine kadar ileten bölüm. :: Taşıyıcı sistem (strüktür)
+Binanın yer altındaki, ağırlığını zemine yayan bölümü. :: Temel
+Bir açıklık boyunca yük taşıyan yatay taşıyıcı eleman. :: Kiriş
+Yükleri aşağıya ileten düşey taşıyıcı eleman. :: Kolon
+Döşemeyi oluşturan düz, yatay beton yüzey. :: Döşeme plağı
+Üstündeki katların ve çatının ağırlığını taşıyan duvar. :: Taşıyıcı duvar
+Yalnızca mekânı bölen, yük taşımayan duvar. :: Bölme duvar
+Binanın kendi ağırlığı. :: Ölü yük (sabit yük)
+İnsanların, eşyaların ve hareket eden şeylerin ağırlığı. :: Hareketli yük
+Rüzgârın binaya uyguladığı itme kuvveti. :: Rüzgâr yükü
+Çimento, kum, çakıl ve su karışımı. :: Beton
+Betonu bağlayan gri toz. :: Çimento
+Tuğlaları birbirine tutturan macun. :: Harç
+Çekmeye dayanması için içine çelik çubuk konmuş beton. :: Betonarme
+Betonun içine konan çelik çubuklar. :: İnşaat demiri (donatı)
+Demir ve biraz karbondan yapılan, iskelet sistemlerde kullanılan metal. :: Çelik
+Ağaçtan elde edilen yapı malzemesi. :: Ahşap (kereste)
+Duvar yapımında kullanılan pişmiş kil blok. :: Tuğla
+Duvar yapımında kullanılan betondan blok. :: Beton blok (briket)
+Pencerelerde kullanılan malzeme. :: Cam
+Pencere doğramalarında kullanılan hafif metal. :: Alüminyum
+Tac Mahal'de kullanılan beyaz taş. :: Mermer
+Mutfak tezgâhı ve döşemede sık kullanılan sert, gri taş. :: Granit
+Kalsiyum karbonattan oluşan, birçok eski binada kullanılan yumuşak taş. :: Kireçtaşı
+Isıtılmış alçıtaşından yapılan sıva malzemesi. :: Alçı (Paris alçısı)
+Kâğıtla kaplanmış alçı levhalar. :: Alçıpan (kartonpiyer levha)
+Isıyı içeride veya dışarıda tutmak için duvarlara konan malzeme. :: Yalıtım malzemesi
+Pembe veya sarı renkli yaygın bir lifli yalıtım malzemesi. :: Cam yünü
+Çatının üstünde yağmuru dışarıda tutan kaplama. :: Çatı örtüsü
+Eğimli çatıyı örten kil veya beton parçalar. :: Kiremit
+Eğimli bir çatının en yüksek çizgisi. :: Mahya
+Çatının duvardan dışarı taşan kısmı. :: Saçak
+Çatıyı taşıyan, kirişlerden oluşan eğimli çerçeve. :: Makas (kafes kiriş)
+Taze betonu biçiminde tutan geçici kalıp sistemi. :: Kalıp
+İşçilerin bina üzerinde kullandığı geçici platform. :: İskele
+Şantiyelerde ağır yükleri kaldıran yüksek makine. :: Vinç (kule vinç)
+Binayı taşımak için zemine derin çakılan uzun direk. :: Kazık
+Bir açıklık üzerinde yük taşıyan kavisli yapı. :: Kemer
+Yalnızca bir ucundan tutturulmuş kiriş. :: Konsol
+Yalnızca bir ucundan tutulan bu kiriş türünün adı nedir? {img:beam-cantilever.svg} :: Konsol kiriş
+Kesitte görülen bu çelik kiriş biçiminin adı nedir? {img:section-i-beam.svg} :: I profil (I kiriş)
+L harfine benzeyen bu çelik profilin adı nedir? {img:section-angle.svg} :: Köşebent (L profil)
+C harfine benzeyen bu çelik profilin adı nedir? {img:section-channel.svg} :: U profil (C profil)
+İçi boş kutu biçimindeki bu çelik profilin adı nedir? {img:section-hollow.svg} :: Kutu profil (kapalı profil)
+Kirişin dönmesine izin verip yer değiştirmesini önleyen bu mesnet türü nedir? {img:support-pin.svg} :: Sabit mafsallı mesnet
+Kirişin yana kaymasına izin veren bu mesnet türü nedir? {img:support-roller.svg} :: Kayıcı (hareketli) mesnet
+Tüm hareketi ve dönmeyi engelleyen bu mesnet türü nedir? {img:support-fixed.svg} :: Ankastre mesnet
+Eşit üçgenlerden oluşan bu kafes kiriş türünün adı nedir? {img:truss-warren.svg} :: Warren kafes kirişi
+Çekme yönündeki kuvvet. :: Çekme
+İten ya da sıkıştıran kuvvet. :: Basınç
+Bir parçayı diğerinin üzerinden kaydırmaya çalışan kuvvet. :: Kesme
+Kirişteki eğilmeye bu neden olur. :: Eğilme momenti
+Beton bu kuvvete karşı dayanıklıdır. :: Basınç
+Beton bu kuvvete karşı zayıftır. :: Çekme
+Çelik hem basınca hem de buna karşı dayanıklıdır. :: Çekme
+Demirin hava ve suyla tepkimeye girip kızıl kahverengiye dönmesi. :: Pas (korozyon)
+Betonun nemle dayanım kazanması için gereken süreç. :: Kür (bakım)
+Beton tasarım dayanımına yaklaşık kaç günde ulaşır? :: 28
+Betonu şantiyeye giderken karıştıran araç. :: Transmikser
+Fabrikada dökülüp şantiyeye getirilen beton. :: Prefabrik beton
+Kalacağı yerde, şantiyede dökülen beton. :: Yerinde dökme beton
+Taze betonun çökmesini ölçerek işlenebilirliği kontrol eden deney. :: Çökme (slump) deneyi
+Binanın genleşip büzülmesi için bırakılan boşluk. :: Dilatasyon derzi
+Zeminden duvarlara nem yükselmesini önleyen tabaka. :: Nem yalıtım tabakası
+Çatıdan veya bodrumdan su geçişini önleyen dayanıklı örtü. :: Su yalıtım membranı
+Binanın dış duvar kaplaması. :: Cephe kaplaması
+Bina iskeletinin dışına asılan cam duvar. :: Giydirme cephe
+İki cam ve arasında hava veya gaz boşluğu bulunan cam. :: Çift cam (ısıcam)
+Kırıldığında küçük, keskin olmayan parçalara ayrılan cam. :: Temperli cam
+Kırıldığında parçaları bir arada tutan plastik katmanlı cam. :: Lamine cam
+Yüksek bir binanın çelik veya betondan iskeleti. :: Çerçeve (iskelet)
+Yüksek binada asansör ve merdivenleri barındıran rijit orta bölüm. :: Çekirdek
+Çerçevenin rüzgâra direnmesine yardım eden çapraz elemanlar. :: Çaprazlar (rüzgâr bağları)
+Binanın taşıyıcı sistemini tasarlayan mühendis. :: İnşaat (yapı) mühendisi
+Temeli taşıyan zemin. :: Zemin (taban zemini)
+Zeminin ne kadar yük taşıyabileceğini görmek için yapılan inceleme. :: Zemin etüdü
+Binanın tamamının altına yayılan geniş, düz temel. :: Radye temel
+Tek bir kolonun altındaki temel. :: Tekil temel
+Bir duvarın altı boyunca uzanan temel. :: Şerit (sürekli) temel
+Kalıplara sıkıştırılmış topraktan yapı yapma tekniği. :: Sıkıştırılmış toprak (kerpiç duvar, rammed earth)
+Güneşte kurutulmuş çamur tuğlalar. :: Kerpiç
+Yarım küre biçiminde çatı. :: Kubbe
+Kemerlerden oluşan kavisli tavan. :: Tonoz
+Kemerin tepesinde onu kilitleyen taş. :: Kilit taşı
+Gergin kumaşla kaplı bir çerçeveden oluşan yapı. :: Gergi (çadır) yapı
+Buckminster Fuller'ın ünlü yaptığı, üçgenlerden oluşan kubbe. :: Jeodezik kubbe
+"Payandalı çekirdek" ile ayakta duran dünyanın en yüksek binası. :: Burj Khalifa (Burç Halife)
+Binaların dayanması gereken yer sarsıntısı. :: Deprem
+Binaların depreme nasıl dayandığını inceleyen alan. :: Depreme dayanıklı tasarım
+Yangın, su ve deprem bu kurallarda ele alınır. :: Yapı yönetmelikleri
+Suudi Arabistan'ın ulusal yapı yönetmeliği. :: Suudi Yapı Yönetmeliği (SBC)
+Binanın çöktüğü büyük taşıyıcı sistem hasarı. :: Göçme (çökme)
+Bir bina için gereken tüm malzemelerin ve miktarlarının listesi. :: Metraj cetveli (keşif)
+Yapı maliyetlerini hesaplayan kişi. :: Metraj ve maliyet uzmanı
+Kuzey Amerika'da yaygın, ahşap iskeletli küçük ev. :: Ahşap karkas ev
+Birbirine dik yapıştırılmış katmanlardan oluşan mühendislik ahşabı. :: Çapraz lamine ahşap (CLT)
+Ahşap yongalarının tutkalla preslenmesiyle yapılan levha. :: Yonga levha (sunta)
+İnce ahşap katmanların yapıştırılmasıyla yapılan levha. :: Kontrplak
+Eşit olmayan oturma yüzünden eğilen ünlü kule. :: Pisa Kulesi
+2B'de üç denge denklemi: x yönünde kuvvetlerin toplamı, y yönünde kuvvetlerin toplamı ve bu. :: Momentlerin toplamı
+Çimento üretimi bu gazdan çok miktarda salar. :: Karbondioksit
+1982'den beri 2B çizimde kullanılan yazılım. :: AutoCAD
+Yüksek bir direk üzerinde yatay bomu olan vinç türü. :: Kule vinç
+Suudi Arabistan'da şimdiye kadar tamamlanan en yüksek bina. :: Abraj el-Beyt Saat Kulesi
+Çelik çubuğu kopana kadar çeken deney. :: Çekme deneyi
+Çaprazları ortaya doğru aşağı eğimli bu kafes kiriş türü nedir? {img:truss-pratt.svg} :: Pratt kafes kirişi
+Çaprazları ortaya doğru yukarı eğimli bu kafes kiriş türü nedir? {img:truss-howe.svg} :: Howe kafes kirişi
+## 200
+Betonun dayanımı genellikle bu biçimlerdeki numunelerde test edilir. :: Küp veya silindir
+Beton dayanımı bu birimle ölçülür. :: Megapaskal (MPa)
+"C30" beton sınıfı bu küp veya silindir dayanımını ifade eder. :: Yaklaşık 30 MPa (silindir dayanımı)
+Beton karışımında suyun çimentoya oranı. :: Su/çimento oranı
+Betona fazla su eklemek işlenebilirliği artırır ama dayanımı ne yapar? :: Düşürür
+Betonun davranışını değiştirmek için eklenen kimyasallar. :: Katkı maddeleri
+Betonun daha az suyla akmasını sağlayan katkı. :: Süperakışkanlaştırıcı
+Sıcak havada prizi geciktiren katkı. :: Priz geciktirici
+Prizi hızlandıran katkı. :: Priz hızlandırıcı
+Çeliğin dökümden önce veya sonra gerildiği beton. :: Öngerilmeli beton
+Çeliğin beton dökülmeden önce gerildiği öngerme. :: Ön germe (pre-tensioning)
+Çeliğin beton sertleştikten sonra gerildiği öngerme. :: Ard germe (post-tensioning)
+Joseph Aspdin'in 1824'te patentini aldığı modern çimento. :: Portland çimentosu
+Portland çimentosu adını bu İngiliz yerindeki taştan alır. :: Portland Adası
+Çimentonun ana hammaddeleri. :: Kireçtaşı ve kil
+Çimento, hammaddeler bunun içinde ısıtılarak yapılır. :: Döner fırın
+Çimento fırınından çıkan topaklar. :: Klinker
+Prizi kontrol etmek için klinkere eklenen mineral. :: Alçıtaşı
+Eski Romalıların betonda kullandığı volkanik kül. :: Puzolan
+Titreşim olmadan yerine akan beton. :: Kendiliğinden yerleşen beton
+Donatının dışındaki beton örtüsü onu bundan korur. :: Korozyondan (ve yangından)
+Beton kuruyup küçülürken oluşan çatlaklar. :: Rötre (büzülme) çatlakları
+Betonun uzun süreli yük altında yavaş yavaş devam eden şekil değiştirmesi. :: Sünme
+Çimentodaki alkaliler ile bazı agregalar arasında çatlamaya yol açan tepkime. :: Alkali-silika reaksiyonu (ASR)
+Körfez bölgesinin tuzlu zeminleri betona bunlarla saldırır. :: Klorürler ve sülfatlar
+Karbondioksitin betonla tepkimeye girip çeliğin korunmasını azaltması. :: Karbonatlaşma
+Çeliğin kopmadan önce uzayabilme özelliği. :: Süneklik
+Çeliğin kalıcı şekil değiştirmeye başladığı nokta. :: Akma noktası
+Bir malzemenin dayanabileceği en yüksek gerilme. :: Kopma (nihai) dayanımı
+Elastik bölgede gerilmenin birim şekil değiştirmeye oranı. :: Young (elastisite) modülü
+Çeliğin tekrarlanan yükler altında zayıflaması. :: Yorulma
+Çelik bu sıcaklık civarında dayanımının yaklaşık yarısını kaybeder. :: 550 ile 600°C arası
+Koruyucu bir pas tabakasıyla paslanmaya direnen çelik. :: Patinalı çelik (Corten)
+Çinkoyla kaplanmış çelik. :: Galvanizli çelik
+Paslanmaya direnen kromlu çelik. :: Paslanmaz çelik
+Hafif iskeletler için şekillere bükülen ince çelik sac. :: Soğuk şekillendirilmiş çelik
+Gövdesinde yuvarlak delikler açılmış çelik kirişler. :: Petek (dairesel boşluklu) kirişler
+I profilin üst ve alt yatay kısımları. :: Başlıklar
+I profilin düşey orta kısmı. :: Gövde
+Çelik parçaları eriterek birleştirme. :: Kaynak
+Çelik parçaları cıvatayla birleştirme. :: Cıvatalı birleşim
+Eyfel Kulesi gibi eski yapılarda çeliği birleştirmek için kullanılan sıcak metal pimler. :: Perçinler
+Kafes kiriş elemanlarını birleştiren levha. :: Düğüm levhası (bayrak levha)
+Kolonlar arasında uzanıp başka kirişleri taşıyan kiriş. :: Ana kiriş
+Döşeme veya tavanı taşıyan küçük paralel kirişler. :: Döşeme kirişleri (kirişlemeler)
+Makaslar arasında çatı örtüsünü taşıyan yatay kirişler. :: Aşıklar
+Mahyadan saçağa uzanan eğimli kirişler. :: Mertekler
+Beşik çatının üçgen biçimli duvar ucu. :: Kalkan duvarı (alınlık)
+Her iki yönde nervürleri olan beton döşeme. :: Kaset (waffle) döşeme
+Kiriş olmadan doğrudan kolonlara oturan döşeme. :: Kirişsiz döşeme (mantar döşeme)
+Kirişsiz döşemenin kolon başı çevresindeki kalınlaştırılmış kısmı. :: Tabla (drop panel)
+Kolonun kirişsiz döşemeyi delip geçtiği göçme türü. :: Zımbalama
+Üzerine beton dökülen çelik trapez saclar. :: Kompozit döşeme
+Uzun bir kolonun yana eğilerek göçmesinin adı. :: Burkulma
+Burkulma yükü formülünü bulan İsviçreli matematikçi. :: Leonhard Euler
+Kolonun boyunun kalınlığına oranı; burkulmayla ilişkilidir. :: Narinlik oranı
+Kirişin yük altında aşağı doğru eğilme miktarı. :: Sehim
+Ortasından tekil yük alan basit kirişte eğilme momentinin en büyük olduğu nokta. :: Orta nokta (açıklık ortası)
+İki mesnete oturan kiriş. :: Basit kiriş
+Bu kiriş düzeninin adı nedir? {img:beam-simple.svg} :: Basit mesnetli kiriş
+Üç veya daha fazla mesnet üzerinden geçen kiriş. :: Sürekli kiriş
+Sidney Opera Binası kabuklarının mühendisi. :: Ove Arup
+1946'da Londra'da Sir Ove ___ tarafından kurulan küresel mühendislik firması. :: Arup
+Burj Khalifa'nın taşıyıcı sistemi. :: Payandalı çekirdek
+Tüp sistemini geliştiren Bangladeş asıllı Amerikalı mühendis. :: Fazlur Rahman Khan
+"Demet tüp" sistemi ilk kez bu kulede kullanıldı. :: Sears (Willis) Kulesi
+Kulenin yüksek bir yerine konan, salınımı azaltan büyük ağırlık. :: Ayarlı kütle sönümleyici
+660 tonluk ünlü sönümleyici küresi olan Tayvan'daki kule. :: Taipei 101
+İçinde dev bir sönümleyici bulunan bu kulenin adı nedir? {img:lm-taipei-101.jpg} :: Taipei 101
+Binayı depremden korumak için altına konan kauçuk yastıklar sistemi. :: Sismik taban izolasyonu
+Deprem büyüklüğü için kullanılan ölçek. :: Moment büyüklüğü ölçeği
+Yapı için zemin ve kayaları inceleyen alan. :: Geoteknik mühendisliği
+Zeminin göçmeden yük taşıyabilme yeteneği. :: Taşıma gücü
+Binanın zamanla zemine gömülmesi. :: Oturma
+Islanınca şişen, kuruyunca büzülen, Suudi Arabistan'ın bazı bölgelerinde sorun olan zemin. :: Şişen kil
+Suudi Arabistan kıyılarında çökebilen tuz kabuklu zemin. :: Sebha (sabkha)
+Depremde sıvı gibi davranan zemin olayı. :: Sıvılaşma
+Yükü yan yüzeyleri boyunca sürtünmeyle taşıyan kazık. :: Sürtünme kazığı
+Yükü ucuyla sert kayaya aktaran kazık. :: Uç kazığı
+Toprağı tutan duvar. :: İstinat duvarı
+Bentonit çamuruyla doldurulmuş bir hendekte yapılan beton duvar. :: Diyafram duvar
+Toprağı tutmak için zemine çakılan çelik levhalar. :: Palplanş
+Şantiyede zemindeki suyun çekilmesi. :: Yeraltı suyu drenajı (susuzlaştırma)
+Bir duvarın yangın dayanımı bununla ölçülür. :: Dakika veya saat (yangın dayanım süresi)
+Bir kişinin çıkışa kadar yürümesi gereken mesafeyi sınırlayan kural. :: Kaçış mesafesi
+Alevin malzeme yüzeyinde ne kadar hızlı yayıldığını ölçen deney. :: Yüzeyde alev yayılımı
+2017'de Londra'da yaşanan alüminyum kaplama yangını. :: Grenfell Kulesi yangını
+Işığı geçirip ısıyı yansıtan cam. :: Düşük yayımlı (low-E) cam
+Bir duvardan ne kadar ısı geçtiğinin ölçüsü. :: U-değeri
+Daha düşük U-değeri bunu gösterir. :: Daha iyi yalıtım
+Bir malzemenin ısı akışına direncinin ölçüsü. :: R-değeri
+İki katmanı arasında boşluk bırakılan duvar. :: Boşluklu (sandviç) duvar
+Balkon döşemesi gibi, yalıtımda ısının kaçtığı kesinti noktası. :: Isı köprüsü
+Genellikle döşeme altında kullanılan mavi veya pembe sert köpük yalıtım levhaları. :: Ekstrüde polistiren (XPS)
+Boncuklardan oluşan beyaz köpük yalıtım. :: Genleştirilmiş polistiren (EPS)
+Hava kabarcıklı, hafif ve yalıtkan beton bloklar. :: Gazbeton (AAC)
+Yüklere uygulanan güvenlik katsayısı. :: Yük katsayısı
+Boyu L olan konsolun ucuna P tekil yükü etkirken ankastre uçtaki eğilme momenti. :: P × L
+Kiriş boyunca eğilme momentini gösteren diyagram. :: Eğilme momenti diyagramı
+Yapıları küçük elemanlara bölerek analiz eden modern bilgisayar yöntemi. :: Sonlu elemanlar yöntemi
+Cidde'de planlanan dünyanın en yüksek kulesinin adı. :: Cidde Kulesi
+Çelik veya plastik lifli beton. :: Lifli beton
+ABD'nin yeşil bina sertifika sistemi. :: LEED
+Mekke-Medine Harameyn hızlı treni Mekke, Medine ve bu şehri birbirine bağlar. :: Cidde
+Riyad Metrosu bu yıl açıldı. :: 2024
+Burj Khalifa'dan önce dünyanın en yüksek binası. :: Taipei 101
+Akashi Kaikyō Köprüsü bu ülkededir. :: Japonya
+Çeliğin kopmadan önce enerji sönümleyebilme yeteneğinin malzeme bilimindeki adı. :: Tokluk
+Düşük sıcaklıklarda bazı çelikler bu hâle gelir. :: Gevrek
+X ışınlarıyla yapılan kaynak muayenesi. :: Radyografik muayene
+Çelik deney numunesinin kopmadan önce incelmesine verilen ad. :: Boyun verme (büzülme)
+## 300
+Betonarme tasarımda çelik, kirişin bu yüzüne yakın yerleştirilir. :: Çekme yüzü (pozitif momentte alt yüz)
+Kirişte kesmeye direnen bükülmüş çubuklar. :: Etriyeler
+Kolonun boyuna donatılarını saran çubuklar. :: Etriyeler (enine donatı)
+Spiral donatılı kolon. :: Fretli (spiral) kolon
+Donatının kavrama sağlaması için betona girmesi gereken en kısa uzunluk. :: Kenetlenme (aderans) boyu
+İki donatıyı üst üste bindirerek eklemek. :: Bindirmeli ek
+Yüklere ve dayanımlara katsayılar uygulayan tasarım yöntemi. :: Taşıma gücü / sınır durum tasarımı (LRFD)
+Yapının göçmeyeceğini kontrol eden tasarım durumu. :: Taşıma gücü sınır durumu
+Kullanım sırasında sehim ve çatlakları kontrol eden tasarım durumu. :: Kullanılabilirlik sınır durumu
+Amerikan betonarme yönetmeliği. :: ACI 318
+Avrupa yapı standartları. :: Eurocode'lar
+Beton için Eurocode. :: Eurocode 2
+Çelik için Eurocode. :: Eurocode 3
+Suudi Yapı Yönetmeliği'nin taşıyıcı sistem bölümü esas olarak bu ABD standartlarına dayanır. :: IBC ve ACI (ve ASCE 7)
+Asgari tasarım yükleri için Amerikan standardı. :: ASCE 7
+Rüzgârın birim alana yaptığı kuvvet, hızın bu kuvvetiyle artar. :: Karesi
+Girdapların yüksek binayı yana doğru sallandırdığı rüzgâr etkisi. :: Girdap kopması (vorteks oluşumu)
+1940'ta rüzgârda burulup çöken köprü. :: Tacoma Narrows Köprüsü
+2000'de açılışında sallanan Londra köprüsü. :: Millennium Köprüsü
+Millennium Köprüsü bu etki yüzünden sallandı. :: Eşzamanlı yanal uyarım (insanların adım uydurarak yürümesi)
+1981'de bir birleşim değişikliği yüzünden ABD'de çöken otel yaya geçidi. :: Hyatt Regency yaya geçidi çöküşü
+2018'de Cenova'da çöken İtalyan köprüsü. :: Morandi Köprüsü (Ponte Morandi)
+1968'de gaz patlamasından sonra kısmen çöken İngiltere'deki apartman kulesi. :: Ronan Point
+Ronan Point, bu tür göçmeye karşı kurallar getirilmesine yol açtı. :: İlerleyen (orantısız) göçme
+Hiperstatik (yedekli) bir yapının bu özelliği vardır. :: Gerekenden fazla yük aktarım yolu
+Kuvvetleri yalnızca denge denklemleriyle bulunabilen yapı. :: İzostatik (statikçe belirli) yapı
+Bilinmeyen sayısı denge denklemlerinden fazla olan yapı. :: Hiperstatik (statikçe belirsiz) yapı
+Kafes kirişleri her düğümü ayrı ayrı inceleyerek çözme yöntemi. :: Düğüm noktaları yöntemi
+Kafes kirişleri elemanları keserek çözme yöntemi. :: Kesim (Ritter) yöntemi
+Ortasında P tekil yükü olan, açıklığı L basit kirişte en büyük moment. :: PL/4
+w düzgün yayılı yüklü, açıklığı L basit kirişte en büyük moment. :: wL²/8
+Kafes kirişte hiç kuvvet taşımayan elemanın adı. :: Sıfır çubuk
+Asılı bir zincirin aldığı biçim. :: Katener (zincir eğrisi)
+Ters çevrilmiş asılı zincir biçimindeki kemerde yalnızca bu kuvvet vardır. :: Basınç
+Sagrada Família'yı tasarlamak için asılı zincir modelleri kullanan mimar. :: Antoni Gaudí
+Félix Candela'nın ince kavisli beton çatıları bu biçimdedir. :: Hiperbolik paraboloit
+TWA terminali ile Sidney Opera Binası'nın kabuk çatıları bu malzemedendir. :: Beton
+Düz elemanların üçgenlerden oluşan 3B bir ızgara meydana getirdiği yapı. :: Uzay kafes
+Cidde'deki Hac Terminali'nin çatısı bu malzemeden yapılmıştır. :: Teflon kaplı cam elyafı kumaş
+Kumaş yapılar iki yönde bu adla anılan eğriliğe ihtiyaç duyar. :: Antiklastik (eyer) eğrilik
+Hava basıncıyla ayakta duran yapı. :: Hava destekli (şişirme) yapı
+Açılıp kapanabilen stadyum çatısı. :: Hareketli (açılır-kapanır) çatı
+Kulelerden doğrudan tabliyeye uzanan kablolarla taşınan köprü. :: Eğik askılı köprü
+Kuleler arasındaki ana kablolardan sarkıtılan köprü. :: Asma köprü
+Kalkan bölümleri olan bu Londra köprüsünün türü nedir? {img:lm-tower-bridge.jpg} :: Basküllü (kalkan) köprü (Tower Bridge)
+Ayaklardan her iki yöne doğru ilerletilip ortada birleşen köprü. :: Dengeli konsol köprü
+İskoçya'daki Forth Köprüsü'nün mühendisleri. :: John Fowler ve Benjamin Baker
+Suudi Arabistan ile Bahreyn arasındaki Kral Fahd Geçidi yaklaşık bu uzunluktadır. :: 25 kilometre
+Eyfel Kulesi'nin yapımında kullanılan demir türü. :: Pudlaj (dövme) demir
+Eyfel Kulesi bugün yaklaşık kaç metre yüksekliktedir? :: 330
+Eyfel Kulesi yazın yaklaşık bu kadar uzar. :: 15 santimetre
+Ahşap en çok bu yönde büzülür. :: Liflere dik (teğet) yönde
+Ahşap en çok bu yönde dayanıklıdır. :: Lif yönünde
+Katmanların yapıştırılmasıyla büyük kirişler hâline getirilen ahşap ürünler. :: Glulam (tutkallı lamine ahşap)
+İnce ahşap kaplamaların tek yönde dizilmesiyle yapılan mühendislik ahşabı. :: LVL (lamine kaplama kereste)
+Yönlendirilmiş ahşap yongalarından yapılan levha. :: OSB (yönlendirilmiş yonga levha)
+Sıcak bölgelerde ahşaba zarar veren böcek. :: Termitler
+Islak ahşabı çürüten mantar. :: Kuru çürüklük (ve ıslak çürüklük)
+Ahşabın basınç altında kimyasallarla korunması. :: Basınçlı emprenye
+Geleneksel Necd çatılarında ılgın veya hurma gövdesi kirişlerin üstü bununla örtülür. :: Hurma yaprakları ve çamur
+Geleneksel Necd duvarları bu nedenle altta daha kalındır. :: Stabilite (ve ısı)
+Eski binalarda kullanılan kireçli sıva. :: Kireç sıva
+İslam mimarisinde desenlerle oyulan alçı sıva. :: Oyma alçı (cis, stuko)
+Ağır duvarlarda depolanan ısıya verilen ad. :: Isıl kütle
+Geleneksel kerpiç duvarlar bu nedenle sıcak ve kuru iklimlerde iyidir. :: Yüksek ısıl kütle
+"Yeşil çatı" bununla kaplıdır. :: Bitkiler (bitki örtüsü)
+Çimento üretimi dünya CO₂ salımının yaklaşık bu payını oluşturur. :: Yaklaşık %8
+Çimentonun bir kısmının yerine uçucu kül veya cüruf kullanmak. :: Mineral katkılar (puzolanik bağlayıcılar)
+Uçucu kül buradan gelir. :: Kömür santralleri
+Cüruf bu sektörden gelir. :: Çelik üretimi (yüksek fırınlar)
+Çakıl olarak kullanılmak üzere kırılan geri dönüştürülmüş beton. :: Geri dönüştürülmüş agrega
+Evlerin 3B yazıcıyla basılmasında genellikle bu malzeme kullanılır. :: Beton (harç)
+Fabrikada üretilip şantiyede birleştirilen yapı parçaları. :: Prefabrikasyon (modüler yapım)
+Binanın tüm verilerini içeren yazılım modelleri. :: BIM (Yapı Bilgi Modellemesi)
+Autodesk'in popüler BIM programı. :: Revit
+1779'da İngiltere'de yapılan dünyanın ilk demir köprüsü. :: Iron Bridge (Coalbrookdale)
+Prefabrik boşluklu plakların kirişler arasında uzandığı döşeme sistemi. :: Boşluklu (hollow-core) döşeme
+Uzun yüzleri görünecek şekilde dizilen tuğlalar. :: Sıra (uzunlamasına) tuğlalar
+Uçları görünecek şekilde dizilen tuğlalar. :: Başlık (enine) tuğlalar
+Başlık ve sıra tuğla dizilerinin sırayla değiştiği tuğla örgüsü. :: İngiliz örgüsü
+Her dizide başlık ve sıra tuğlaların dönüşümlü olduğu örgü. :: Flaman örgüsü
+Tuğla sıraları arasındaki yatay harç derzi. :: Yatay derz
+Tuğlalar arasındaki düşey harç derzi. :: Düşey derz
+Tuğla duvardaki bir açıklığın üstündeki sağlam kiriş. :: Lento
+Boşluklu duvarın dış etkilere bakan dış katmanı. :: Dış duvar katmanı
+Boşluklu duvarın iki katmanını birbirine bağlayan metal bağlantılar. :: Duvar bağlantı elemanları (ankrajlar)
+Binanın köşesine konan, çoğu zaman üzerinde tarih bulunan taş. :: Temel taşı (köşe taşı)
+Binanın tepesine son kirişin yerleştirilmesi töreni. :: Çatı katı töreni (topping out)
+Kum ve taş eklenmeden önceki ıslak çimento-su karışımının adı. :: Çimento hamuru
+Şişerek çeliği yangından koruyan boya. :: Yangın geciktirici (intümesan) boya
+"İki Yeni Bilim" eserinde kiriş dayanımını inceleyen İtalyan bilgin. :: Galileo Galilei
+Kısa ve kalın olduğu için burkulmadan değil ezilerek göçen kolon. :: Kısa (tıknaz) kolon
+Her gözünde dikmeleri ve çaprazları K biçimi oluşturan kafes kiriş. :: K kafes kirişi
+Köprünün uç mesnedi; tabliyeyi taşır ve dolguyu tutar. :: Kenar ayak (köprü ayağı)
+Rötre çatlaklarının boyunca oluşması için beton döşemede açılan oluk. :: Kontrol (büzülme) derzi
+Kemerin veya tonozun dışa itkisine karşı duvara dayalı yapılan yığma kütle. :: Payanda (destek ayağı)
+Bu köprünün türü nedir? {img:lm-golden-gate.jpg} :: Asma köprü (Golden Gate)
+Kiriş-kolon birleşimleri rijit olup yanal yüklere eğilerek direnen çerçeve. :: Moment aktaran (rijit) çerçeve
+2021 Surfside apartman çöküşü bu ABD eyaletindeydi. :: Florida
+Yarım kubbeler üzerinde daha büyük ve hafif kubbeler yapan Osmanlı mimarı. :: Mimar Sinan
+## 400
+Çeliğin elastisite modülü yaklaşık budur. :: 200 GPa
+Normal betonun elastisite modülü yaklaşık budur. :: 25 ile 35 GPa arası
+Çeliğin yoğunluğu yaklaşık budur. :: Metreküp başına 7,850 kg
+Normal betonun yoğunluğu yaklaşık budur. :: Metreküp başına 2,400 kg
+Çelik ve beton ısıyla yaklaşık aynı oranda genleştiği için bunu yapabilirler. :: Çatlayıp ayrılmadan birlikte çalışmak
+Yaygın grade 60 inşaat demirinin akma dayanımı. :: 420 MPa (60,000 psi)
+Yaygın S355 yapı çeliğinin akma dayanımı. :: 355 MPa
+Betonun çekme dayanımı, basınç dayanımının yaklaşık bu kesridir. :: Onda biri
+Çelik I profilde eğilme gerilmesinin çoğunu bu kısım taşır. :: Başlıklar
+Çelik I profilde kesmenin çoğunu bu kısım taşır. :: Gövde
+Bir kesitin eğilmeye direncini ölçen özelliği. :: Atalet momenti (I)
+Kirişte eğilme gerilmesi formülü. :: σ = My/I
+Mukavemet momenti, I'nın buna bölünmesiyle bulunur. :: En dış life uzaklık (y)
+Düzgün yayılı yüklü basit kirişin sehimi 5wL⁴'ün buna bölümüdür. :: 384EI
+Euler burkulma yükü π²EI'nın buna bölümüdür. :: (KL)²
+İki ucu ankastre kolon için etkili boy katsayısı K (teorik). :: 0.5
+İki ucu mafsallı kolon için etkili boy katsayısı K. :: 1.0
+Konsol kolon (ankastre-serbest) için etkili boy katsayısı K. :: 2.0
+Hardy Cross'un, momentleri dağıtarak hiperstatik çerçeveleri çözme yöntemi. :: Moment dağıtma (Cross) yöntemi
+Bir noktadaki yükün başka bir noktada oluşturduğu sehimin tersine eşit olduğunu söyleyen teorem. :: Maxwell karşıtlık teoremi
+Sehimleri bulmak için şekil değiştirme enerjisini kullanan teorem. :: Castigliano teoremi
+Virtüel iş yöntemi bu hayalî büyüklüğü kullanır. :: Virtüel (birim) yük
+Kesme kuvvetinin sıfır olduğu yerde eğilme momenti budur. :: En büyük (veya en küçük)
+Eğilme momentinin işaret değiştirdiği nokta. :: Dönüm (büküm) noktası
+Basınç çubuğu-çekme bağı modeli beton yapıların bu bölgelerinde kullanılır. :: Süreksizlik bölgeleri (yüksek kirişler, konsol çıkmalar)
+Kolondan çıkan ve bir kirişi taşıyan kısa konsol. :: Kısa konsol (korbel)
+Normalden çok daha yüksek kiriş; örneğin transfer kirişi. :: Yüksek kiriş
+Kolon yüklerini alttaki farklı bir akslara aktaran kalın döşeme veya kiriş. :: Transfer yapısı
+Yüksek binalarda çekirdeği dış kolonlara kafes kirişlerle bağlayan sistem. :: Outrigger (dış kol) sistemi
+Abraj el-Beyt Saat Kulesi yaklaşık bu yüksekliktedir. :: 601 metre
+Cidde Kulesi'nin mimarı. :: Adrian Smith + Gordon Gill
+Burj Khalifa'da betonun rekor yüksekliğe pompalandığı seviye yaklaşık budur. :: 600 metre
+Yüksek binalardaki yüksek dayanımlı betonun dayanımı bunun üzerindedir. :: 60 MPa (bazıları 80'in üzerinde)
+150 MPa'nın üzerinde, lifli, çok yüksek dayanımlı beton. :: Ultra yüksek performanslı beton (UHPC)
+Korozyona dayanması için kaplanmış inşaat demiri. :: Epoksi kaplı donatı
+Cam veya karbon lifinden yapılan metal olmayan donatı çubukları. :: FRP (lif takviyeli polimer) çubuklar
+Eski kolonları güçlendirmek için karbon lifle sarmak. :: FRP sargı (mantolama)
+Donatının paslanmasını durdurmak için elektrik akımı vermek. :: Katodik koruma
+Betona çekiç sektirerek dayanımını ölçen deney. :: Schmidt çekici (geri sıçrama) deneyi
+Beton kalitesini ses dalgalarıyla kontrol eden deney. :: Ultrases geçiş hızı deneyi
+Dayanımı test etmek için betondan delinerek çıkarılan silindir. :: Karot
+Zemin dayanımını bulmak için zemine koni iten deney. :: Konik penetrasyon deneyi (CPT)
+Numune alıcıyı 300 mm sürmek için gereken tokmak darbelerini sayan deney. :: Standart penetrasyon deneyi (SPT)
+Çelik plakayla zeminin taşıma gücünü ölçen deney. :: Plaka yükleme deneyi
+Delik açılıp betonla doldurularak yapılan kazıklar. :: Fore kazıklar (yerinde dökme kazık)
+Kalın bir beton blokla başlıklanmış kazık grubu. :: Kazık başlığı
+Radye ve kazıklı temelin birleşimi. :: Kazıklı radye
+Burj Khalifa bu tür temel üzerinde durur. :: Kazıklı radye
+Öngermede kullanılan kablo. :: Kablo (halat, tendon)
+Öngerme kaybı; çelik gevşemesi, sünme ve bundan zamanla oluşur. :: Rötre (ve sürtünme, ankraj kayması)
+Suudi iklimi yazın dökülen betonun soğutulmasını gerektirir. Yaygın yöntem bunu eklemektir. :: Buz (soğutulmuş su)
+Suudi Yapı Yönetmeliği'ni bu komite yayımlar. :: Suudi Yapı Yönetmeliği Ulusal Komitesi
+Yapı malzemeleri için Suudi standartlar kurumu. :: SASO
+Enerji verimliliği için Suudi yeşil bina programının adı. :: Mostadam
+İngiliz yeşil bina değerlendirme sistemi. :: BREEAM
+Abu Dabi'nin yeşil bina değerlendirme sistemi. :: Estidama (Pearl Rating)
+Kirişleri dışarıdan görünen Alman ahşap karkas üslubu. :: Fachwerk
+Ahşabı çivisiz birleştirme Japon tekniği. :: Japon ahşap birleşim tekniği (sashimono, tsugite)
+Nara'daki, en büyük ahşap yapılardan biri olan ünlü tapınak. :: Tōdai-ji
+Japonya'nın en yüksek ahşap pagodası bu tapınaktadır. :: Tō-ji (Kyoto)
+Duvarları harçsız taşları üst üste dizerek yapma kadim yöntemi. :: Kuru taş duvar
+İnkaların harçsız olarak birbirine oturttuğu dev taşlar. :: Poligonal kesme taş duvar
+Kalıpsız yapılan, İran'da ve Hassan Fathy ﵀ tarafından kullanılan ince tuğla tonoz. :: Nübye tonozu
+İran'da yazın buz saklayan kadim yapı. :: Yahçal (buzhane)
+İspanya'da Tagus (Tajo) Nehri üzerindeki Roma köprüsü. :: Alcántara Köprüsü
+Brooklyn Köprüsü'nün mimar-mühendisi. :: John A. Roebling
+Brooklyn Köprüsü bu yıl açıldı. :: 1883
+Brooklyn Köprüsü'nde görülen, kesonlardan hızla yukarı çıkan işçilerin hastalığı. :: Vurgun (dekompresyon hastalığı)
+Münih 1972'nin hafif gergi yapılarını geliştiren Alman mühendis. :: Frei Otto (Jörg Schlaich ile)
+Kablo ağı yapılarıyla ünlü Alman mühendislik firması. :: Schlaich Bergermann Partner
+İngiltere ve Suudi Arabistan'da yaygın kullanılan beton deney küpü boyutu. :: 150 mm
+ABD'de standart beton deney silindiri boyutu. :: 150 × 300 mm (6 × 12 in)
+Betonun silindir dayanımı, küp dayanımının yaklaşık bu oranıdır. :: Yaklaşık 0.8
+İnşaat demiri boyutları bununla belirtilir. :: Milimetre cinsinden çapları (veya çubuk numarası)
+Kuru bir bina içindeki kirişler için asgari beton örtüsü genellikle yaklaşık budur. :: 25 ile 40 mm
+Körfez'in sıcak ve agresif koşullarında donatı örtüsü çoğu zaman yaklaşık buna çıkarılır. :: 50 ile 75 mm
+Basit mesnetli betonarme kirişte açıklık/yükseklik oranı için pratik kural. :: Yaklaşık 12 ile 16
+Çelik kirişte açıklık/yükseklik oranı için pratik kural. :: Yaklaşık 20
+Yalnızca bir tarafından kiriş yükü alan kolonun taşıdığı yük. :: Eksantrik (dışmerkez) yük
+Hem eksenel yük hem eğilme taşıyan kolon bu diyagramla tasarlanır. :: Etkileşim diyagramı
+Yanal yüklere direnmek için düğümleri dönmeye direnen çerçeve. :: Moment aktaran (rijit) çerçeve
+Yanal yüklere çapraz elemanlarla direnen çerçeve. :: Çaprazlı çerçeve
+Binada yanal yüklere direnen betonarme duvar. :: Perde duvar
+Rüzgârı duvarlara aktarmak için yatay kiriş gibi çalışan döşeme. :: Diyafram
+Bir katın alttaki kata göre yanal yer değiştirmesi. :: Göreli kat ötelemesi
+Yüksek bir bina için tipik rüzgâr ötelemesi sınırı, yüksekliğin buna bölümüdür. :: 500 (H/500)
+Düşey yükler altında yanal yer değiştirmeden kolonlarda oluşan ek momentler. :: P-delta etkileri
+Yüksek binalarda insanları rahatsız eden ivme düzeyi bu birimle ölçülür. :: milli-g
+Yüksek binalar için rüzgâr tüneli deneyinde bu kullanılır. :: Basınç sensörlü ölçekli model
+Engebeli arazinin rüzgârı yavaşlattığı, yere yakın katmanın adı. :: Atmosferik sınır tabaka
+Burj Khalifa'nın biçimi "rüzgârı şaşırtmak" için bunu yaparak ayarlandı. :: Yükseldikçe biçim değiştirerek (kademeli geri çekilmeler)
+Şanghay Kulesi rüzgâr yükünü azaltmak için yaklaşık kaç derece burulur? :: 120
+Öngerilmeli betonu geliştiren Fransız mühendis. :: Eugène Freyssinet
+1867'de betonarme saksıların patentini alan bahçıvan. :: Joseph Monier
+Büyük X çaprazlı "kafesli tüp" bu Chicago kulesinde kullanıldı. :: John Hancock Center
+Dünyanın en uzun köprüsü. :: Danyang-Kunshan Büyük Köprüsü
+İki ucu ankastre, açıklığı L, düzgün yayılı yük w taşıyan kirişin her ucundaki moment. :: wL²/12
+Tip III çimento bunun için kullanılır. :: Yüksek erken dayanım
+Yapı için bloklar hâlinde kesilmiş taş. :: Kesme taş (yontma taş)
+Eski Cidde evlerinde kullanılan Suudi taşı. :: Mercan taşı (mankabi)
+## 500
+Pantheon kubbesinin Roma betonunda tepeye yakın kısımlarda bunun gibi daha hafif taşlar kullanılır. :: Pomza (sünger taşı)
+Pantheon'un kubbesi donatısızdır ve hâlâ türünün en büyüğüdür. :: En büyük donatısız beton kubbe
+Floransa Katedrali'nin kubbesi, bu tuğla örgüsü sayesinde iskelesiz (merkez kalıbı olmadan) yapıldı. :: Balıksırtı tuğla örgüsü
+Brunelleschi'nin kubbesi iç ve dış iki kabuktan oluşur; bunlar bu elemanlarla birleştirilir. :: Nervürler (kaburgalar)
+Ayasofya'nın kubbesi bir depremden sonra bu yıl kısmen çöktü. :: 558
+Mimar Sinan bu camiyi ustalık eseri olarak nitelendirdi. :: Edirne'deki Selimiye Camii
+Hindistan'daki Gol Gumbaz en büyük kubbelerden birine sahiptir ve bu yapısal çözüme dayanır. :: Kesişen kemerler (pandantifler)
+Ünlü "fısıltı galerisi" bu Londra katedralindedir. :: St Paul Katedrali
+St Paul'ün kubbesi üç katmanlıdır; ortadaki katman budur. :: Feneri taşıyan tuğla koni
+"Esnek çizgi nasıl asılırsa, ters çevrildiğinde rijit kemer de öyle durur" diyen İngiliz bilim insanı. :: Robert Hooke
+1826'da eğilme teorisini ortaya koyan Fransız mühendis. :: Claude-Louis Navier
+Grafik statiği geliştiren, ETH Zürih'te profesörlük yapmış Alman mühendis. :: Karl Culmann
+İlk demir köprü bu nehrin üzerindedir. :: Severn Nehri
+Garabit viyadüğünün Fransız mühendisi. :: Gustave Eiffel
+Plougastel gibi ince beton köprülerin Fransız mühendisi. :: Eugène Freyssinet
+Salginatobel Köprüsü'nü tasarlayan İsviçreli mühendis. :: Robert Maillart
+George Washington Köprüsü'nün Amerikalı mühendisi. :: Othmar Ammann
+Münih Olimpiyat Stadı çatısını Frei Otto ile tasarlayan Alman mühendis. :: Jörg Schlaich
+Birbirine değmeyen basınç çubuklarının kablolarla tutulduğu yapı. :: Tensegrity (gergin bütünlük)
+Xochimilco'daki restoranı yapan Meksikalı mühendis. :: Félix Candela
+Peter Rice, Sidney Opera Binası'nda ve bu Paris merkezinde çalıştı. :: Pompidou Merkezi
+Pompidou Merkezi'nin çelik konsol parçalarının adı. :: Gerberette'ler
+Rem Koolhaas'ın "halka" biçimli Çin binası. :: CCTV Genel Merkezi
+CCTV binasının cephesindeki çapraz ızgara taşıyıcı sistemin adı. :: Diagrid
+Londra'daki Gherkin'in taşıyıcı sistemi. :: Diagrid
+Hac Terminali bu yıl Ağa Han Ödülü'nü kazandı. :: 1983
+Kral Fahd Uluslararası Stadı'nın çatısı bunlarla taşınan bir membrandır. :: Direkler ve kablolar
+Mina'daki Cemerat Köprüsü'nün çatısı bu kalabalıkların yönetimine yardım eder. :: Cemerat'ta taş atan hacılar
+Riyad Metrosu'nun kaç hattı vardır? :: Altı
+Riyad Metrosu'nun Kasr el-Hükm istasyonunu bu firma tasarladı. :: Snøhetta
+KAFD Metro İstasyonu'nu bu firma tasarladı. :: Zaha Hadid Architects
+Öngerme halatı için çelik kablo deney standardı. :: ASTM A416
+Portland çimentosu için ASTM standardı. :: ASTM C150
+Körfez'de sık kullanılan, sülfat etkisine dayanıklı çimento türü. :: Sülfata dayanıklı çimento (Tip V)
+Tip I Portland çimentosunun adı. :: Normal Portland çimentosu
+Çimentoda erken dayanımı sağlayan kimyasal bileşik. :: Trikalsiyum silikat (C3S)
+Çimentoda sülfat etkisiyle ilişkili bileşik. :: Trikalsiyum alüminat (C3A)
+Çimento hidratasyonunun dayanım veren ana ürünü. :: Kalsiyum silikat hidrat (C-S-H)
+Betonu alkali yapan hidratasyon yan ürünü. :: Kalsiyum hidroksit
+Taze betonun pH değeri yaklaşık budur. :: 12.5 ile 13
+Silis dumanı bunun üretiminden çıkar. :: Silisyum metali (ferrosilisyum)
+Betonun nasıl aktığını inceleyen bilim dalı. :: Reoloji
+Bingham modeli betonu akma gerilmesi ve bununla tanımlar. :: Plastik viskozite
+Kendiliğinden yerleşen betonun geçiş yeteneğini çubuklu bir halkayla kontrol eden deney. :: J-halkası deneyi
+Kendiliğinden yerleşen betonun akışı için ASTM deneyi. :: Çökme-yayılma deneyi
+Betonun katılaşmaya başladığı an. :: Priz başlangıcı
+Çimentonun priz süresini ölçmek için kullanılan alet. :: Vicat aleti
+Beton dayanımını sıcaklık ve zamana göre tahmin eden yöntem. :: Olgunluk yöntemi
+Romalı mühendis Apollodoros bu nehir üzerine bir köprü yaptı. :: Tuna (Trajan Köprüsü)
+Gotik usta inşaatçılar payandaları boyutlandırmak için bunu kullanırdı. :: Geometrik pratik kurallar
+Menai Asma Köprüsü'nü yapan İskoç mühendis. :: Thomas Telford
+Clifton Asma Köprüsü'nün İngiliz mühendisi. :: Isambard Kingdom Brunel
+Tay Köprüsü bu yıl bir fırtınada çöktü. :: 1879
+Quebec Köprüsü yapım sırasında bu yıl çöktü. :: 1907
+Kanadalı mühendislerin taktığı yüzüğün hatırlattığı söylenen köprü çöküşü. :: Quebec Köprüsü
+ABD'deki Silver Köprüsü 1967'de bu parçadaki bir çatlak yüzünden çöktü. :: Gözlü çubuk (eyebar)
+Sampoong Mağazası 1995'te bu şehirde çöktü. :: Seul
+2013'teki Rana Plaza çöküşü bu ülkedeydi. :: Bangladeş
+Kansas City Hyatt yaya geçidi çöküşünde askı çubukları ve bu değişiklik söz konusuydu. :: Tek sürekli çubuktan iki çubuğa geçilmesi
+Citicorp Center'ın rüzgâra karşı zayıflığını açığa vuran mühendis. :: William LeMessurier
+Citicorp Center'ın kolonları bu alışılmadık konumdadır. :: Her kenarın ortasında
+Taipei 101'den önce dünyanın en yüksek binası. :: Petronas Kuleleri
+Home Insurance Building, iskeleti bu malzemeden olan ilk yüksek binaydı. :: Metal (demir ve çelik)
+Monadnock Binası'nın duvarları tabanda yaklaşık bu kalınlıktadır. :: 1.8 metre
+Cincinnati'deki 1903 tarihli Ingalls Binası bu malzemeden yapılan ilk gökdelendi. :: Betonarme
+Hennebique sistemi bunun için alınmış erken bir patentti. :: Betonarme çerçeveler
+Rue Franklin apartmanında betonarme kullanan Fransız mimar. :: Auguste Perret
+Beton iskeletin planı özgürleştirdiğini yazan İsviçreli mimar. :: Le Corbusier (Dom-ino evi)
+Dom-ino Evi döşemeleri, kolonları ve bunu gösterir. :: Merdivenler (duvar yok)
+Gio Ponti ile Pirelli Kulesi'ni tasarlayan İtalyan mühendis. :: Pier Luigi Nervi
+"Yapıların Felsefesi" kitabını yazan İspanyol mühendis. :: Eduardo Torroja
+MIT'deki Kresge Oditoryumu'nun beton kabuğu bu biçimin sekizde biridir. :: Küre
+Pekin'deki Su Küpü'nün taşıyıcı sistemi bunlara dayanır. :: Sabun köpükleri (Weaire-Phelan köpüğü)
+Weaire-Phelan yapısı, uzayı eşit hacimli hücrelere bu önceki yapıdan daha az yüzeyle böler. :: Kelvin yapısı
+Su Küpü'nde ve Eden Projesi'nde kullanılan plastik yastık malzemesi. :: ETFE
+Cornwall'daki Eden Projesi bu biçimleri kullanır. :: Jeodezik kubbeler (biyomlar)
+Fransa'daki Millau Viyadüğü bu tür bir köprüdür. :: Eğik askılı
+Millau Viyadüğü'nü Michel Virlogeux ve bu mimar tasarladı. :: Norman Foster
+Millau Viyadüğü'nün en yüksek ayağı yaklaşık bu yüksekliktedir. :: 245 metre
+2022'de Türkiye'de açılan, en uzun açıklıklı asma köprü. :: 1915 Çanakkale Köprüsü
+1915 Çanakkale Köprüsü bu boğazı geçer. :: Çanakkale Boğazı
+Çeliğin tokluğunu sallanan bir çekiçle ölçen deney. :: Charpy darbe deneyi
+İkinci Dünya Savaşı'nın Liberty gemileri bu yüzden çatladı. :: Gevrek kırılma
+Hidrojenin çatlamaya yol açtığı kaynak kusuru. :: Hidrojen çatlağı
+Kaynakların ses dalgalarıyla muayenesi. :: Ultrasonik muayene
+Yüzey çatlaklarını gösteren renkli sıvı deneyi. :: Sıvı penetrant muayenesi
+Çelikte yüzeye yakın çatlakları bulan manyetik deney. :: Manyetik parçacık muayenesi
+SOM'da Burj Khalifa'nın mühendisi. :: Bill Baker
+2020'ler itibarıyla en yüksek ahşap bina bu ABD şehrindedir. :: Milwaukee (Ascent)
+Norveç'teki ahşap kule Mjøstårnet yaklaşık bu yüksekliktedir. :: 85 metre
+Bir kesitin plastik mukavemet momentinin elastik mukavemet momentine oranı; dolu dikdörtgen için 1.5'tir. :: Şekil faktörü
+Yanal olarak tutulmamış kirişin basınç başlığının yana burkulup kesitin burulduğu göçme. :: Yanal burulmalı burkulma
+U profili burulmadan eğmek için yükün geçmesi gereken kesit noktası. :: Kayma merkezi
+İçine etkiyen basınç yükünün hiçbir yerde çekme oluşturmadığı kesit bölgesi; dikdörtgende orta üçte bir. :: Çekirdek bölgesi (kern)
+Beton ezilmeden önce çeliğin aktığı, göçmeden önce uyarı veren betonarme kiriş. :: Az donatılı (dengeli altı) kiriş
+Beton 28 MPa'ya kadar 0.85 olan, gerilme bloğu derinliğini tarafsız eksen derinliğine bağlayan ACI katsayısı. :: β₁ (beta bir)
+Her uç momentini düğüm dönmeleri ve ötelenme cinsinden yazan klasik çerçeve analiz yöntemi. :: Açı yöntemi (eğim-sehim yöntemi)
+Japon pagodaları depremlerden kısmen bu orta direk sayesinde sağ çıkar. :: Shinbashira
+Roma'daki Palazzetto dello Sport'un İtalyan mühendisi. :: Pier Luigi Nervi
+Mekke saat kulesinin kadranları yaklaşık bu genişliktedir. :: 43 metre
