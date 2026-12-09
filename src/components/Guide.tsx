@@ -170,6 +170,16 @@ export function RulesDialog({ onClose, onTips }: { onClose: () => void; onTips: 
     >
       <Sections list={RULES} />
       <section>
+        <h2>Competition rules</h2>
+        <p>
+          Entering the PMU competition?{' '}
+          <a href="rules.html" target="_blank" rel="noopener" data-testid="rules-competition">
+            Read the official competition rules
+          </a>{' '}
+          (teams, divisions, judges, prizes and privacy).
+        </p>
+      </section>
+      <section>
         <h2>Buzzers</h2>
         <p>
           Using a buzzer box or the Raspberry Pi?{' '}
