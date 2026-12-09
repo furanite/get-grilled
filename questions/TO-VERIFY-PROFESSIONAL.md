@@ -50,7 +50,7 @@ Who should check what:
 ## Urdu (urdu.txt)
 - Romanised spellings and meanings of words, proverbs and idioms.
 - Share of Pakistanis with Urdu as a first language (about 7–9%); the Supreme Court order of 2015.
-- Ghalib's 1954 film award; Iqbal Day (9 November); the Noori Nastaliq designer, Ahmed Mirza Jamil ﵀.
+- Ghalib's 1954 film award; Iqbal Day (9 November); the Noori Nastaliq designer, Ahmed Mirza Jamil.
 - Word origins (Portuguese: kamra, chabi, mez, almari; Turkish: chaku, qainchi, top, baji).
 
 ## Turkish (turkish.txt)
