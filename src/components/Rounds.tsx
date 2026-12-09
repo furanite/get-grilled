@@ -84,7 +84,7 @@ export function Lightning({ t, lang, game, setGame, onDone, hasFinal }: Props) {
     sfx.lightning()
     setGame((g) => ({ ...g, lightningState: { i: 0, revealed: false, startedAt: Date.now() } }))
   }
-  // A second tap within half a second is a double tap: it must not score or skip the next, unseen question.
+  // A second tap within half a second is a double tap: it must not also score the next, unseen question.
   const lastTap = useRef(0)
   const right = useCallback(
     (team: number) => {
@@ -98,7 +98,7 @@ export function Lightning({ t, lang, game, setGame, onDone, hasFinal }: Props) {
     },
     [running, game.teams.length, setGame, next],
   )
-  const skip = useCallback(() => running && tapOnce(lastTap) && setGame(next), [running, setGame, next])
+  const skip = useCallback(() => running && setGame(next), [running, setGame, next])
   const reveal = useCallback(() => {
     if (!running) return
     sfx.reveal()
@@ -364,7 +364,7 @@ export function ModeRound({ t, lang, game, setGame, onDone, hasFinal }: Props) {
     sfx.start()
     setGame((g) => ({ ...g, modeState: { i: 0, revealed: false, shown: 1 } }))
   }
-  // A second tap within half a second is a double tap: it must not score or skip the next, unseen item.
+  // A second tap within half a second is a double tap: it must not also score the next, unseen item.
   const lastTap = useRef(0)
   const right = useCallback(
     (team: number) => {
@@ -376,7 +376,7 @@ export function ModeRound({ t, lang, game, setGame, onDone, hasFinal }: Props) {
     [item, done, game.teams.length, setGame, step, worth],
   )
   const skip = useCallback(() => {
-    if (item && !done && tapOnce(lastTap)) setGame(step)
+    if (item && !done) setGame(step)
   }, [item, done, setGame, step])
   const reveal = useCallback(() => {
     if (!item || done) return
