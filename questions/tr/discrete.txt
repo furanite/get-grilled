@@ -1,0 +1,526 @@
+# Turkish for discrete.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Ayrık Matematik
+## 100
+Sürekli nesneler yerine ayrı, sayılabilir nesneleri inceleyen matematik dalı. :: Ayrık matematik
+Birbirinden farklı nesnelerin topluluğu. :: Küme
+Bir kümeye ait olan nesne. :: Eleman (öğe)
+Hiç elemanı olmayan küme. :: Boş küme
+Yalnızca boş kümeyi içeren {∅} kümesinin eleman sayısı. :: 1
+Bir kümenin eleman sayısı. :: Kardinalite (eleman sayısı)
+Söz konusu olan her şeyin kümesi. :: Evrensel küme
+Tüm elemanları başka bir kümeye ait olan küme. :: Alt küme
+A'da veya B'de ya da her ikisinde olan elemanların kümesi. :: Birleşim
+Hem A'da hem B'de olan elemanların kümesi. :: Kesişim
+A'nın B'de olmayan elemanları. :: Küme farkı
+Evrensel küme içinde A'da olmayan elemanlar. :: Tümleyen
+{1, 2, 3} ∪ {3, 4} kümesinin eleman sayısı. :: 4
+{1, 2, 3} ∩ {2, 3, 4} kümesinin eleman sayısı. :: 2
+Kümeleri göstermek için kullanılan, iç içe geçen dairelerden oluşan şema. :: Venn şeması
+Venn şemasına adını veren İngiliz mantıkçı. :: John Venn
+Yaygın bir tanıma göre 0, 1, 2, 3 diye devam eden tam sayılar kümesi. :: Doğal sayılar
+Tüm pozitif ve negatif tam sayılar ile sıfırın kümesi. :: Tam sayılar
+Tam sayılar kümesi için kullanılan harf. :: Z
+Rasyonel sayılar kümesi için kullanılan harf. :: Q
+Ya doğru ya yanlış olan ifade. :: Önerme
+"Ve" anlamına gelen mantık bağlacı. :: Birleşme (konjonksiyon)
+"Veya" anlamına gelen mantık bağlacı. :: Ayrılma (disjonksiyon)
+Doğruyu yanlışa çeviren mantık işlemi. :: Değilleme (olumsuzlama)
+"p ise q" ifadesi. :: Koşullu önerme (gerektirme)
+"p ise q" ifadesinin yanlış olduğu tek durum. :: p doğru ve q yanlış
+"p ancak ve ancak q" ifadesi. :: İki yönlü koşullu önerme
+Her zaman doğru olan ifade. :: Totoloji
+Her zaman yanlış olan ifade. :: Çelişki
+"Doğru VEYA yanlış" ifadesinin doğruluk değeri. :: Doğru
+"Doğru VE yanlış" ifadesinin doğruluk değeri. :: Yanlış
+3 önerme için doğruluk tablosundaki satır sayısı. :: 8
+"p ise q" ifadesinin karşıtı. :: q ise p
+"p ise q" ifadesinin karşıt tersi. :: q değil ise p değil
+"p ise q" ile mantıksal olarak denk olan ifade: Karşıtı mı, karşıt tersi mi? :: Karşıt tersi
+Mantıkta ters A sembolü (∀) bu anlama gelir. :: Her (tüm) için
+Mantıkta ters E sembolü (∃) bu anlama gelir. :: Vardır (en az bir)
+"Her" ve "vardır" niceleyicilerini kullanan mantık türü. :: Yüklem mantığı
+Bir ifadenin 1 için, sonra n için doğruysa n + 1 için de doğru olduğunu gösteren ispat. :: Tümevarım
+Tümevarım ispatının ilk adımı. :: Temel durum
+Tersini varsayıp imkânsız bir sonuca ulaşan ispat. :: Olmayana ergi (çelişkiyle ispat)
+Genel bir ifadenin yanlış olduğunu gösteren örnek. :: Karşı örnek
+Sonsuz sayıda asal sayı olduğunu kanıtlayan Antik Yunanlı. :: Öklid
+Tek bölenleri 1 ve kendisi olan, 1'den büyük tam sayı. :: Asal sayı
+En küçük asal sayı. :: 2
+Tek çift asal sayı. :: 2
+20'den küçük asal sayıların adedi. :: 8
+İki sayıyı birden bölen en büyük sayının dört harfli kısaltması. :: EBOB (GCD)
+İki sayının da tam böldüğü en küçük sayının dört harfli kısaltması. :: EKOK (LCM)
+12 ile 18'in EBOB'u. :: 6
+4 ile 6'nın EKOK'u. :: 12
+17'nin 5'e bölümünden kalan. :: 2
+Bölmeden sonra kalanı veren işlem. :: Mod alma (modulo)
+EBOB'u 1 olan iki sayıya bu denir. :: Aralarında asal
+1'den büyük her tam sayının asal çarpanlarına tek bir şekilde ayrıldığını söyleyen teorem. :: Aritmetiğin temel teoremi
+12'nin asal çarpanlarına ayrılışı. :: 2² × 3
+İki sayının EBOB'unu bulan antik algoritma. :: Öklid algoritması
+5! (beş faktöriyel) değeri. :: 120
+0! değeri. :: 1
+3 farklı kitabın bir rafa dizilme sayısı. :: 6
+4 kişiden 2 kişi seçmenin yolu sayısı. :: 6
+Sıranın önemli olduğu diziliş. :: Permütasyon
+Sıranın önemli olmadığı seçim. :: Kombinasyon
+Her sayının üstündeki iki sayının toplamı olduğu sayı üçgeni. :: Pascal üçgeni
+Pascal üçgeninin en tepesindeki sayı. :: 1
+5 güvercin 4 yuvaya girerse bir yuvada en az 2 güvercin olacağını söyleyen ilke. :: Güvercin yuvası ilkesi
+Bir iş m yolla, diğeri n yolla yapılabiliyorsa ikisini yapmanın m × n yolu olduğunu söyleyen kural. :: Çarpma kuralı
+Bir parayı 3 kez atınca olası sonuç sayısı. :: 8
+3 elemanlı bir kümenin alt küme sayısı. :: 8
+Bir kümenin tüm alt kümelerinin kümesi. :: Kuvvet kümesi
+Adını bir İtalyandan alan 1, 1, 2, 3, 5, 8 dizisi. :: Fibonacci dizisi
+Fibonacci dizisinde 13'ten sonraki sayı. :: 21
+Her seferinde aynı miktarda artan sayı dizisi. :: Aritmetik dizi
+Her seferinde aynı sayıyla çarpılan sayı dizisi. :: Geometrik dizi
+1'den 10'a kadar sayıların toplamı. :: 55
+Her terimi önceki terimlerden tanımlayan formül. :: Yineleme bağıntısı
+Her girdiyi tam olarak bir çıktıyla eşleyen kural. :: Fonksiyon
+Bir fonksiyonun izin verilen girdilerinin kümesi. :: Tanım kümesi
+Bir fonksiyonun çıktılarının hedeflenebileceği küme. :: Değer kümesi
+Farklı girdilerin her zaman farklı çıktılar verdiği fonksiyon. :: Bire bir (injektif)
+Her çıktıya ulaşılan fonksiyon. :: Örten (sürjektif)
+Hem bire bir hem örten olan fonksiyon. :: Eşleme (bijeksiyon)
+İki kümenin elemanlarını bağlayan sıralı ikililer kümesi. :: Bağıntı
+Yansıyan, simetrik ve geçişken bağıntı. :: Denklik bağıntısı
+Ayrık matematikte çizgilerle birleştirilmiş noktalar kümesi. :: Graf (çizge)
+Bir graftaki nokta. :: Köşe (düğüm)
+Bir graftaki iki noktayı birleştiren çizgi. :: Kenar
+Bir köşedeki kenar sayısı. :: Derece
+Her köşe çifti arasında bir kenar olan graf. :: Tam graf
+Döngüsü olmayan bağlı graf. :: Ağaç
+Aynı köşede başlayıp biten yol. :: Döngü
+Yedi köprüsü graf kuramını başlatan Prusya şehri. :: Königsberg
+Köprüler problemini 1736'da çözen İsviçreli matematikçi. :: Leonhard Euler
+10 köşeli bir ağaçtaki kenar sayısı. :: 9
+Kenarları yönlü olan graf. :: Yönlü graf
+Kenarlarında mesafe gibi sayılar olan graf. :: Ağırlıklı graf
+1976 teoremine göre her düz harita, komşular farklı olacak şekilde en fazla bu kadar renkle boyanabilir. :: 4
+Bilgisayarların kullandığı 2 tabanlı sayı sistemi. :: İkilik sistem
+2'nin 10. kuvvetinin değeri. :: 1,024
+Herhangi bir grafta tüm köşe derecelerinin toplamı bunun iki katına eşittir. :: Kenar sayısı
+Taralı bölge A ve B üzerinde hangi küme işlemini gösteriyor? {img:venn-intersection.svg} :: Kesişim (A ∩ B)
+Taralı bölge A ve B üzerinde hangi küme işlemini gösteriyor? {img:venn-union.svg} :: Birleşim (A ∪ B)
+Bu grafta C köşesinin derecesi nedir? {img:discrete-graph.svg} :: 4
+## 200
+4 elemanlı bir kümenin boş olmayan öz alt küme sayısı. :: 14
+A'nın 3, B'nin 4 elemanı varken A × B'nin eleman sayısı. :: 12
+Tüm sıralı ikililerden oluşan A × B kümesinin adı. :: Kartezyen çarpım
+A ∪ B'nin tümleyeninin, A'nın tümleyeni ile B'nin tümleyeninin kesişimi olduğunu söyleyen yasa. :: De Morgan yasası
+|A ∪ B| = |A| + |B| − |A ∩ B| ilkesi. :: İçerme–dışlama ilkesi
+1'den 100'e kadar 3'e veya 5'e bölünebilen tam sayıların adedi. :: 47
+A ve B'den yalnızca birinde olan elemanları tutan küme farkı. :: Simetrik fark
+Kendini içermeyen tüm kümelerin kümesiyle ilgili paradoks. :: Russell paradoksu
+Ortak elemanı olmayan iki kümeye bu denir. :: Ayrık kümeler
+"Her x için P(x)" ifadesinin değillemesi. :: P(x) olmayan bir x vardır
+De Morgan yasasına göre "p ve q" ifadesinin değillemesi. :: p değil veya q değil
+"p ise q" ifadesinin değillemesi. :: p ve q değil
+Yalnızca "değil" ve "veya" kullanarak "p ise q"ya denk olan ifade. :: p değil veya q
+Çıkarım kuralı: p'den ve "p ise q"dan q sonucuna var. :: Modus ponens
+Çıkarım kuralı: "q değil"den ve "p ise q"dan "p değil" sonucuna var. :: Modus tollens
+Kural: "p ise q" ve "q ise r"den "p ise r" sonucuna var. :: Varsayımsal tasım (hipotetik kıyas)
+Kural: "p veya q" ve "p değil"den q sonucuna var. :: Ayırıcı tasım (disjonktif kıyas)
+Her doğruluk fonksiyonunu ifade edebilen bağlaçlar kümesi. :: Fonksiyonel olarak tam küme
+Sheffer çizgisi de denen, tek başına fonksiyonel olarak tam olan bağlaç. :: NAND
+VEYA'ların VE'si olarak yazılan normal formun üç harfli kısaltması. :: CNF
+VE'lerin VEYA'sı olarak yazılan normal formun üç harfli kısaltması. :: DNF
+"p ise q"yu ispatlamak için "q değil ise p değil"i gösteren ispat. :: Karşıt tersle ispat (kontrapozisyon)
+İfadeyi daha küçük tüm değerler için varsayan tümevarım türü. :: Güçlü tümevarım
+Pozitif tam sayılardan oluşan boş olmayan her kümenin bir en küçük elemanı olduğu ilkesi. :: İyi sıralama ilkesi
+√2'nin irrasyonel olduğunun ispatı bu türün klasik bir örneğidir. :: Olmayana ergi (çelişkiyle ispat)
+Cantor'un gerçel sayıların sayılamaz olduğunu göstermek için kullandığı yöntem. :: Köşegen yöntemi
+Doğal sayılarla bire bir eşlenebilen küme. :: Sayılabilir sonsuz
+Doğal sayıların İbrani harfiyle yazılan kardinalitesi. :: Alef sıfır (ℵ₀)
+1 + 2 + … + n toplamının formülü. :: n(n + 1)/2
+İlk n tek sayının toplamı. :: n²
+1 + 2 + 4 + … + 2^n toplamı. :: 2^(n+1) − 1
+C(5, 2)'nin değeri. :: 10
+C(6, 3)'ün değeri. :: 20
+P(5, 2)'nin değeri. :: 20
+"LEVEL" kelimesinin harflerinin farklı diziliş sayısı. :: 30
+5 kişinin yuvarlak bir masaya oturma sayısı. :: 24
+Tekrara izin verilerek 0'dan 9'a rakamlarla yapılabilecek 4 haneli PIN sayısı. :: 10,000
+Tekrara izin verilerek 5 türden 3 öğe seçmenin yolu sayısı. :: 35
+Nesnelerin arasına ayraçlar yerleştiren sayma yöntemi. :: Yıldızlar ve çubuklar
+(x + y)^n'yi kombinasyonlarla açan teorem. :: Binom teoremi
+(1 + x)^5 açılımında x²'nin katsayısı. :: 10
+Pascal üçgeninin n'inci satırındaki sayıların toplamı. :: 2^n
+C(n, k) = C(n−1, k−1) + C(n−1, k) özdeşliği. :: Pascal özdeşliği
+İkisinin aynı ayda doğduğundan emin olmak için gereken en az kişi sayısı. :: 13
+Hiçbir elemanın kendi yerinde kalmadığı permütasyon. :: Düzensiz permütasyon (derangement)
+3 öğenin düzensiz permütasyon sayısı. :: 2
+Fibonacci sayılarının yineleme bağıntısı. :: F(n) = F(n−1) + F(n−2)
+Ardışık Fibonacci sayılarının oranının yaklaştığı değer. :: Altın oran
+a(0) = 1 iken a(n) = 2a(n−1) bağıntısının çözümü. :: 2^n
+Üç çubuk üzerindeki diskleriyle 2^n − 1 hamle gerektiren bulmaca. :: Hanoi Kulesi
+4 diskli Hanoi Kulesi'ni çözmek için gereken hamle sayısı. :: 15
+Adını Belçikalı bir matematikçiden alan 1, 1, 2, 5, 14, 42 dizisi. :: Catalan sayıları
+48 ile 180'in EBOB'u. :: 12
+12 ile 15'in EKOK'u. :: 60
+a ile b'nin EBOB'unun ax + by şeklinde yazılabileceğini söyleyen özdeşlik. :: Bézout özdeşliği
+23 mod 7'nin değeri. :: 2
+−1 mod 5'in değeri. :: 4
+7'nin 4. kuvvetinin son basamağı. :: 1
+3'ün mod 7'ye göre çarpımsal tersi. :: 5
+p asal olup a'yı bölmediğinde a^(p−1) ≡ 1 mod p olduğunu söyleyen teorem. :: Fermat'nın küçük teoremi
+Modülleri aralarında asal olan denklik sistemlerini çözen teorem. :: Çin kalan teoremi
+n'ye kadar olup n ile aralarında asal olan tam sayıları sayan fonksiyon. :: Euler'in totient (phi) fonksiyonu
+φ(10)'un değeri. :: 4
+φ(13)'ün değeri. :: 12
+Asal sayıları bulmak için Antik Yunan kalburu. :: Eratosthenes kalburu
+100'ün altındaki asal sayıların adedi. :: 25
+11 ve 13 gibi aralarında 2 fark olan asal sayılar. :: İkiz asallar
+2'den büyük her çift sayının iki asalın toplamı olduğuna dair kanıtlanmamış iddia. :: Goldbach sanısı
+6 veya 28 gibi, öz bölenlerinin toplamına eşit sayı. :: Mükemmel sayı
+2^p − 1 biçimindeki asal sayılar. :: Mersenne asalları
+Her elemanın kendisiyle bağıntılı olduğu bağıntı. :: Yansıyan
+a R b'nin b R a'yı gerektirdiği bağıntı. :: Simetrik
+a R b ve b R c'nin a R c'yi gerektirdiği bağıntı. :: Geçişken
+Yansıyan, ters simetrik ve geçişken bağıntı. :: Kısmi sıralama
+Kısmi sıralamalı kümenin İngilizce beş harfli kısaltması. :: Poset
+Kısmi sıralamayı döngüler ve çıkarılabilen kenarlar olmadan çizen şema. :: Hasse şeması
+Bir denklik bağıntısının kümeyi ayırdığı gruplar. :: Denklik sınıfları
+Tam sayıların mod 5'e göre denklik sınıfı sayısı. :: 5
+(g ∘ f)(x) bileşkesi önce f'yi, sonra bunu uygulamak demektir. :: g
+Başka bir fonksiyonun yaptığını geri alan fonksiyon. :: Ters fonksiyon
+En yakın tam sayıya aşağı yuvarlayan fonksiyon. :: Taban fonksiyonu (floor)
+⌈2.1⌉'in değeri. :: 3
+3 elemanlı bir kümeden 2 elemanlı bir kümeye fonksiyon sayısı. :: 8
+2 elemanlı bir kümeden 4 elemanlı bir kümeye bire bir fonksiyon sayısı. :: 12
+5 köşeli tam bir graftaki kenar sayısı. :: 10
+Köşeleri iki gruba ayrılan ve kenarları yalnızca gruplar arasında olan graf. :: İki parçalı graf
+Her kenarı tam bir kez kullanan yürüyüş. :: Euler yolu
+Bağlı bir grafın Euler devresine sahip olma koşulu. :: Her köşenin derecesi çifttir
+Her köşeyi tam bir kez ziyaret eden döngü. :: Hamilton döngüsü
+Kenarları kesişmeden çizilebilen graf. :: Düzlemsel graf
+Bağlı düzlemsel graflar için Euler formülü: V − E + F buna eşittir. :: 2
+Komşular farklı olacak şekilde bir grafın köşelerini boyamak için gereken en az renk sayısı. :: Kromatik sayı
+En az bir kenarı olan iki parçalı bir grafın kromatik sayısı. :: 2
+Bir grafın tüm köşelerini içeren ağaç. :: Kapsayan ağaç
+7 iç düğümlü dolu bir ikili ağaçtaki yaprak sayısı. :: 8
+Kök 0 yüksekliğindeyken, yüksekliği 3 olan bir ikili ağaçtaki en fazla düğüm sayısı. :: 15
+Hangi köşelerin bağlı olduğunu 0 ve 1'lerle gösteren tablo. :: Komşuluk matrisi
+6 kenarlı bir graftaki tüm köşe derecelerinin toplamı. :: 12
+Taralı bölge A ve B üzerinde hangi küme işlemini gösteriyor? {img:venn-difference.svg} :: Küme farkı (A − B)
+10 elemanlı bir kümenin 2 elemanlı alt küme sayısı. :: 45
+a(0) = 0 iken a(n) = a(n−1) + n bağıntısının kapalı biçimi. :: n(n + 1)/2
+n köşeli bağlı bir graf için gereken en az kenar sayısı. :: n − 1
+Euler formülüyle kanıtlanan düzgün dışbükey çokyüzlü sayısı. :: 5
+Bilinen en büyük asal sayılar genellikle bu türdendir. :: Mersenne asalları
+2^2^n + 1 biçimindeki asallar bu matematikçinin adını taşır. :: Pierre de Fermat
+K₅'teki her köşenin derecesi; K₅'in Euler devresi olmasının nedeni. :: 4
+Bu graftaki tüm köşelerin derecelerinin toplamı nedir? {img:discrete-graph.svg} :: 14
+## 300
+3 elemanlı bir küme üzerindeki bağıntı sayısı. :: 512
+3 elemanlı bir küme üzerindeki yansıyan bağıntı sayısı. :: 64
+3 elemanlı bir küme üzerindeki simetrik bağıntı sayısı. :: 64
+3 elemanlı bir küme üzerindeki denklik bağıntısı sayısı. :: 5
+Bir kümenin parçalanışlarını sayan, adını Eric Temple Bell'den alan sayılar. :: Bell sayıları
+4 elemanlı bir kümenin parçalanış sayısı olan B4 Bell sayısı. :: 15
+n öğeyi k boş olmayan gruba ayırma yollarını sayan sayılar. :: İkinci tür Stirling sayıları
+S(4, 2) Stirling sayısı. :: 7
+4 elemanlı bir kümeden 2 elemanlı bir kümeye örten fonksiyon sayısı. :: 14
+4 elemanlı bir kümeden 3 elemanlı bir kümeye örten fonksiyon sayısı. :: 36
+4 öğenin düzensiz permütasyon sayısı. :: 9
+n büyüdükçe düzensiz permütasyonların tüm permütasyonlara oranının yaklaştığı değer. :: 1/e
+C0 = 1'den sayıldığında C5 Catalan sayısı. :: 42
+n'inci Catalan sayısının formülü. :: C(2n, n)/(n + 1)
+3 düğümlü farklı ikili ağaç sayısı. :: 5
+Dışbükey bir altıgeni üçgenlere ayırmanın yolu sayısı. :: 14
+Yalnızca sağa veya yukarı giderek (0, 0)'dan (3, 3)'e giden kafes yolu sayısı. :: 20
+x + y + z = 5 denkleminin negatif olmayan tam sayı çözüm sayısı. :: 21
+x + y + z = 5 denkleminin pozitif tam sayı çözüm sayısı. :: 6
+Tam olarak üç tane 1 içeren 8 uzunluğundaki bit dizgisi sayısı. :: 56
+Art arda iki 1 içermeyen 5 uzunluğundaki bit dizgisi sayısı. :: 13
+Sıra farkı sayılmadan 1, 2 ve 5'lik paralarla 10'u bozmanın yolu sayısı. :: 10
+(x + y)^5 açılımında x³y²'nin katsayısı. :: 10
+(x + y + z)^5 açılımında x²y²z'nin katsayısı. :: 30
+Binom teoreminin ikiden fazla terime genellemesi. :: Multinom teoremi
+1, 1, 1, 1, … dizisinin üreteç fonksiyonu. :: 1/(1 − x)
+1, 1, 1, … dizisinin üstel üreteç fonksiyonu. :: e^x
+a(n) = 5a(n−1) − 6a(n−2) bağıntısının karakteristik denklemi. :: r² − 5r + 6 = 0
+a(n) = 5a(n−1) − 6a(n−2) bağıntısının genel çözümü. :: a(n) = A·2^n + B·3^n
+a(0) = 1 iken a(n) = a(n−1) + 2 bağıntısının çözümü. :: a(n) = 2n + 1
+T(n) = aT(n/b) + f(n) gibi böl ve fethet yinelemelerini çözmek için kullanılan teorem. :: Master teoremi (ana teorem)
+T(n) = 2T(n/2) + n'nin Θ gösterimiyle çözümü. :: Θ(n log n)
+T(n) = T(n/2) + 1'in Θ gösterimiyle çözümü. :: Θ(log n)
+T(n) = 4T(n/2) + n'nin Θ gösterimiyle çözümü. :: Θ(n²)
+Herhangi 5 tam sayıdan ikisi bu sayıya bölündüğünde aynı kalanı vermek zorundadır. :: 4
+Petersen grafındaki kenar sayısı. :: 15
+R(3, 3) Ramsey sayısı. :: 6
+Genelleştirilmiş güvercin yuvası ilkesi: k kutuya konan N nesneden bir kutuda en az bu kadar olur. :: ⌈N/k⌉
+Erdős ve Szekeres'in teoremine göre n² + 1 farklı sayıdan oluşan her dizi bu uzunlukta monoton bir alt dizi içerir. :: n + 1
+3^100 mod 7'nin değeri. :: 4
+2^10 mod 11'in değeri. :: 1
+3^20'nin son iki basamağı. :: 01
+7'nin mod 26'ya göre çarpımsal tersi. :: 15
+x ≡ 2 mod 3 ve x ≡ 3 mod 5 denkliklerinin 0 ile 14 arasındaki çözümü x. :: 8
+φ(36)'nın değeri. :: 12
+Euler teoremi: a ile n böyle olduğunda a^φ(n) ≡ 1 mod n olur. :: Aralarında asal
+Öklid algoritmasının adım sayısı, girdiler bu türden ardışık sayılar olduğunda en büyüktür. :: Fibonacci sayıları
+72'nin pozitif bölen sayısı. :: 12
+12'nin pozitif bölenlerinin toplamı. :: 28
+En küçük dost sayı çifti: 220 ve bu. :: 284
+Asal sayma fonksiyonu π(n) yaklaşık olarak n'nin buna bölümüdür. :: ln n
+π(n) ~ n / ln n olduğunu söyleyen teorem. :: Asal sayı teoremi
+Fermat asallık testini yanıltan en küçük Carmichael sayısı. :: 561
+Pratikte kullanılan, adını iki matematikçiden alan olasılıksal hızlı asallık testi. :: Miller–Rabin testi
+Hindistan çıkışlı 2002 tarihli deterministik polinom zamanlı asallık testi. :: AKS asallık testi
+Güvenliği büyük sayıları çarpanlara ayırmanın zorluğuna dayanan açık anahtar sistemi. :: RSA
+p = 3 ve q = 11 olan RSA'da n'nin değeri. :: 33
+p = 3 ve q = 11 olan RSA'da φ(n)'nin değeri. :: 20
+φ(n) = 20 ve e = 3 olan RSA'da özel anahtar d. :: 7
+Mod 7'de 4'ün 2 tabanındaki ayrık logaritmasının değeri. :: 2
+Toplama işlemi altında Z₈ grubundaki mertebesi 2 olan eleman sayısı. :: 1
+Birleşmeli bir işlemi, birim elemanı ve tersleri olan küme. :: Grup
+İşlemi değişmeli olan grup. :: Abel grubu (değişmeli grup)
+Bir gruptaki eleman sayısı. :: Mertebe
+Lagrange teoremi: Bir alt grubun mertebesi bunu böler. :: Grubun mertebesi
+Tek bir elemanla üretilen grup. :: Devirli grup
+Z₁₂ devirli grubunun üreteç sayısı. :: 4
+Toplama ve çarpması olan ve sıfır olmayan her elemanının tersi bulunan yapı. :: Cisim
+Sonlu bir cismin eleman sayısı böyle olmak zorundadır. :: Bir asalın kuvveti
+Her iki elemanın karşılaştırılabildiği kısmi sıralama bağıntısı. :: Tam (doğrusal) sıralama
+Kısmi sıralı bir kümede üstünde hiçbir şey olmayan elemana bu denir. :: Maksimal eleman
+Her çiftin en küçük üst sınırı ve en büyük alt sınırı olan kısmi sıralı küme. :: Kafes (latis)
+4 elemanlı bir küme üzerindeki tam sıralama sayısı. :: 24
+Bir bağıntının geçişli kapanışı, Warshall'ın adını taşıyan bu algoritmayla hesaplanabilir. :: Warshall algoritması
+Cayley formülüne göre n köşe üzerindeki etiketli ağaç sayısı. :: n^(n−2)
+4 köşe üzerindeki etiketli ağaç sayısı. :: 16
+5 köşeli bir döngünün kapsayan ağaç sayısı. :: 5
+5 köşesinin hepsi birbirine bağlı olan, düzlemsel olmayan graf. :: K₅
+Kamu hizmetleri bulmacasından gelen, düzlemsel olmayan tam iki parçalı graf. :: K₃,₃
+Bir grafın ancak ve ancak K₅ veya K₃,₃'ün bir alt bölümünü içermiyorsa düzlemsel olduğunu söyleyen teorem. :: Kuratowski teoremi
+6 köşeli basit düzlemsel bir graftaki en fazla kenar sayısı. :: 12
+K₇ tam grafının kromatik sayısı. :: 7
+5 köşeli bir döngünün kromatik sayısı. :: 3
+Petersen grafının kromatik sayısı. :: 3
+Petersen grafının köşe sayısı. :: 10
+Bir graf ancak ve ancak bu türden döngüleri yoksa iki parçalıdır. :: Tek uzunluklu döngüler
+Komşuluklarla ilgili belli bir koşul altında iki parçalı bir grafın mükemmel eşlemesi olduğunu söyleyen teorem. :: Hall evlilik teoremi
+Dirac'ın Hamilton döngüleriyle ilgili teoremi, her köşenin derecesinin en az bu olmasını ister. :: n/2
+Her kenarı en az bir kez kullanan en kısa rotayı bulma problemi. :: Çinli postacı problemi
+İki parçalı graflarda maksimum eşlemenin minimum köşe örtüsüne eşit olduğunu söyleyen teorem. :: Kőnig teoremi
+Çıkarılınca grafın bağlantısını koparan köşe. :: Kesme köşesi (eklem noktası)
+Çıkarılınca grafın bağlantısını koparan kenar. :: Köprü
+Köşeleri arasında yapıyı koruyan bir eşleme bulunan iki graf böyledir. :: İzomorf (eşyapılı)
+K₃,₄ tam iki parçalı grafındaki kenar sayısı. :: 12
+K₄'teki mükemmel eşleme sayısı. :: 3
+Başlangıç noktası ve yön dikkate alınmadan K₄'teki Hamilton döngüsü sayısı. :: 3
+Taralı bölge A ve B üzerinde hangi küme işlemini gösteriyor? {img:venn-symmetric.svg} :: Simetrik fark (A △ B)
+Fibonacci sayıları için, adını Fransız bir matematikçiden alan kapalı formül. :: Binet formülü
+Königsberg köprüleri probleminde tek sayıda köprüye değen kara parçası sayısı. :: 4
+20 öğeden 5 öğe seçmenin yolu sayısı. :: 15,504
+5 elemanlı bir kümenin alt küme sayısı. :: 32
+Bu doğruluk tablosunun X sütununu p ve q'nun hangi mantık bağlacı verir? {img:discrete-truth-table.svg} :: Gerektirme (p → q)
+Bu Venn şemasındaki sayılar her bölgedeki eleman sayısını gösterir. A kümesinde kaç eleman vardır? {img:discrete-venn3.svg} :: 12
+Bu yönlü graftaki her köşedeki döngüler bağıntının hangi özelliğini gösterir? {img:discrete-relation.svg} :: Yansıma
+## 400
+3 elemanlı bir küme üzerindeki ters simetrik bağıntı sayısı. :: 216
+3 elemanlı bir küme üzerinde hem yansıyan hem simetrik olan bağıntı sayısı. :: 8
+3 elemanlı bir küme üzerindeki kısmi sıralama sayısı. :: 19
+5 elemanlı bir küme üzerindeki denklik bağıntısı sayısı. :: 52
+İkinci tür Stirling sayısı S(5, 3). :: 25
+Birinci tür Stirling sayıları permütasyonları buna göre sayar. :: Döngü sayısı
+Tam olarak 2 döngüsü olan 4 elemanlı permütasyon sayısı. :: 11
+5 öğenin düzensiz permütasyon sayısı. :: 44
+Düzensiz permütasyonlar için yineleme: D(n) = (n − 1)(D(n−1) + bu). :: D(n−2)
+Her çift yan yana oturacak şekilde 4 çifti bir sıraya oturtmanın yolu sayısı. :: 384
+5 elemanlı bir kümeden 3 elemanlı bir kümeye örten fonksiyon sayısı. :: 150
+5'in tam sayı parçalanışı sayısı. :: 7
+10'un tam sayı parçalanışı sayısı. :: 42
+Tek parçalara ayırma sayısının farklı parçalara ayırma sayısına eşit olduğunu söyleyen teorem. :: Euler parçalanış teoremi
+Tam sayı parçalanışlarını göstermek için kullanılan nokta şeması. :: Ferrers (Young) şeması
+Dönmeler aynı sayıldığında bir karenin 4 köşesini 2 renkle boyamanın yolu sayısı. :: 6
+Yörüngeleri sabit noktaların ortalama sayısı olarak sayan lemma. :: Burnside lemması
+Burnside lemmasının döngü indeksi polinomlarıyla genellemesi. :: Pólya sayma teoremi
+Dönmeye göre 2 renkte 6 boncuklu farklı kolye sayısı. :: 14
+Kale polinomu, birbirini tehdit etmeyen bu taşların yerleşimlerini saymak için kullanılır. :: Kaleler
+3 parantez çiftinden oluşan dengeli dizgi sayısı. :: 5
+8 uzunluğundaki Dyck yolu sayısı. :: 14
+5 çarpanlı bir çarpımı tamamen parantezlemenin yolu sayısı. :: 14
+C(n) Catalan sayılarının asimptotik büyümesi yaklaşık 4^n'nin buna bölümüdür. :: n^(3/2)√π
+n!'i √(2πn)(n/e)^n ile yaklaşık veren formül. :: Stirling yaklaşımı
+100!'in sonundaki sıfır sayısı. :: 24
+20!'i bölen en büyük 2 kuvveti. :: 18
+n!'deki bir p asalının üssünü veren, adını Fransız bir matematikçiden alan formül. :: Legendre formülü
+p tabanındaki basamakları kullanarak binom katsayılarını bir asala göre mod alan teorem. :: Lucas teoremi
+C(10, 3) mod 3'ün değeri. :: 0
+0. satırdan sayılarak Pascal üçgeninin 7. satırındaki tek sayı adedi. :: 8
+Pascal üçgenindeki tek sayıların deseni bu fraktalı oluşturur. :: Sierpiński üçgeni
+Σ C(m, k) C(n, r − k) = C(m + n, r) özdeşliği. :: Vandermonde özdeşliği
+i = r'den n'ye Σ C(i, r) = C(n + 1, r + 1) özdeşliği. :: Hokey sopası özdeşliği
+k = 0'dan n'ye Σ k·C(n, k) toplamı. :: n·2^(n−1)
+Pascal üçgeninin n'inci satırındaki sayıların karelerinin toplamı. :: C(2n, n)
+a(n) = 4a(n−1) − 4a(n−2) bağıntısının çözümü, tekrarlı kök 2 yüzünden bu biçimdedir. :: (A + Bn)·2^n
+a(0) = 0 iken a(n) = 2a(n−1) + 1 bağıntısının kapalı biçimi. :: 2^n − 1
+T(n) = 2T(n/2) + n log n'nin Θ gösterimiyle çözümü. :: Θ(n log² n)
+T(n) = T(n − 1) + n'nin Θ gösterimiyle çözümü. :: Θ(n²)
+T(n) = 3T(n/2) + n'nin Θ gösterimiyle çözümü. :: Θ(n^(log₂3))
+Eşit olmayan bölmeleri de işleyen, adını 1998'de iki araştırmacıdan alan böl ve fethet yineleme yöntemi. :: Akra–Bazzi yöntemi
+1/1·2 + 1/2·3 + … + 1/99·100 toplamının değeri. :: 99/100
+H(n) harmonik sayısı bu şekilde büyür. :: ln n
+Bir grafın kenarlarının Δ veya Δ + 1 renkle boyanabileceğini söyleyen teorem. :: Vizing teoremi
+K₄'ün kenar kromatik sayısı. :: 3
+K₅'in kenar kromatik sayısı. :: 5
+Her düzlemsel grafın 5 renkle boyanabileceği teoreminin kolay bir ispatı vardır; 4 renk ise 1976'da Appel ve bu kişi tarafından kanıtlandı. :: Wolfgang Haken
+Tam graf veya tek döngü olmayan graflar için Brooks teoremine göre kromatik sayının üst sınırı. :: Δ (en büyük derece)
+n köşeli bir ağacın kromatik polinomu. :: k(k − 1)^(n−1)
+K₃ tam grafının kromatik polinomu. :: k(k − 1)(k − 2)
+4 köşeli bir yolu 3 renkle düzgün boyamanın yolu sayısı. :: 24
+Maksimum akışın minimum kesimin kapasitesine eşit olduğunu söyleyen teorem. :: Maksimum akış minimum kesim teoremi
+İki köşeyi ayıran en az köşe sayısının aralarındaki en fazla ayrık yol sayısına eşit olduğunu söyleyen teorem. :: Menger teoremi
+Kısmi sıralı bir kümedeki en büyük antizincirin boyutunun onu örten en az zincir sayısına eşit olduğunu söyleyen teorem. :: Dilworth teoremi
+Hiçbiri diğerini içermeyen en büyük alt küme ailesiyle ilgili teorem. :: Sperner teoremi
+4 elemanlı bir kümenin alt kümelerinden oluşan en büyük antizincirin boyutu. :: 6
+Mantel teoremine göre n köşeli üçgensiz bir grafın en fazla kenar sayısı. :: ⌊n²/4⌋
+Mantel teoreminin Kr tam alt grafı içermeyen graflara genellemesi. :: Turán teoremi
+10 köşeli 3-düzenli bir graftaki kenar sayısı. :: 15
+3 köşe üzerindeki izomorf olmayan basit graf sayısı. :: 4
+4 köşe üzerindeki izomorf olmayan basit graf sayısı. :: 11
+5 köşeli izomorf olmayan ağaç sayısı. :: 3
+6 köşeli izomorf olmayan ağaç sayısı. :: 6
+n köşe üzerindeki bağlı olmayan basit bir grafın en fazla kenar sayısı. :: (n − 1)(n − 2)/2
+Düzlemsel graf teoremine göre her basit düzlemsel grafta derecesi en fazla bu olan bir köşe vardır. :: 5
+Küp gibi 8 köşeli ve 12 kenarlı bağlı düzlemsel bir grafın yüz sayısı. :: 6
+Düzlemsel bir grafın düz çizgi kenarlarla düzlemde çizilebileceğini söyleyen teorem. :: Fáry teoremi
+K₅'in kesişmeden gömülebildiği en küçük cinsli yüzey. :: Simit (torus)
+K₅'in kesişim sayısı. :: 1
+K₃,₃'ün kesişim sayısı. :: 1
+Ore'nin Hamilton döngüleriyle ilgili sonucu, komşu olmayan köşelerin derece toplamının en az bu olmasını kullanır. :: n
+Bir grafın Hamilton döngüsü olup olmadığına karar verme problemi bu karmaşıklık sınıfındadır. :: NP-tam
+Kürenin Euler karakteristiği. :: 2
+Simitin (torusun) Euler karakteristiği. :: 0
+A^k komşuluk matrisi kuvvetinin (i, j) elemanı bunu verir. :: i'den j'ye k uzunluğundaki yürüyüş sayısı
+Matris ağaç teoremi, kapsayan ağaçları bu matrisin indirgenmiş bir sürümünün determinantıyla sayar. :: Laplace matrisi
+Kirchhoff'un kapsayan ağaçları sayan teoremi. :: Matris ağaç teoremi
+d-düzenli bir grafın komşuluk matrisinin en büyük özdeğeri. :: d
+K₆'daki mükemmel eşleme sayısı. :: 15
+3 boyutlu küp grafı Q₃'teki mükemmel eşleme sayısı. :: 9
+Q₄ hiperküp grafının köşe sayısı. :: 16
+Q₄ hiperküp grafının kenar sayısı. :: 32
+S₄ simetrik grubunun mertebesi. :: 24
+Bir karenin dihedral grubunun mertebesi. :: 8
+S₃'te mertebesi 2 olan eleman sayısı. :: 3
+En küçük değişmeli olmayan grubun mertebesi. :: 6
+Z₁₂ devirli grubunun alt grup sayısı. :: 6
+Mod 13'e göre ilkel kök sayısı. :: 4
+Mod 7'ye göre en küçük ilkel kök. :: 3
+(2/7) Legendre sembolünün değeri. :: 1
+(p/q) ve (q/p) Legendre sembollerini ilişkilendiren, Gauss'un "altın teorem" dediği yasa. :: Karesel karşılıklılık
+3x ≡ 4 mod 7 denkliğinin çözümü. :: 6
+2^(2^5) + 1 sayısının Euler'in bulduğu bu asal çarpanı vardır. :: 641
+Wilson teoremi: p asal ise (p − 1)! ≡ bu mod p. :: −1
+4 köşe üzerindeki etiketli basit graf sayısı. :: 64
+Öklid algoritmasının en kötü durumunu Fransız bir matematikçinin adıyla anan 1844 teoremi. :: Lamé teoremi
+1'den 1000'e kadar 3, 5 veya 7'ye bölünebilen tam sayıların adedi. :: 543
+(2x + y)⁵ açılımında x²y³'ün katsayısı. :: 40
+0, 1 diye başlayan Fibonacci sayılarının üreteç fonksiyonu. :: x/(1 − x − x²)
+Bu graftaki bir Euler yolu hangi iki köşeden birinde başlayıp diğerinde bitmek zorundadır? {img:discrete-graph.svg} :: B ve D
+Bu doğruluk tablosunun Y sütununu p ve q'nun hangi mantık bağlacı verir? {img:discrete-truth-table.svg} :: İki yönlü koşullu (p ↔ q)
+Bu Venn şemasındaki sayılar her bölgedeki eleman sayısını gösterir. A ∪ B'de kaç eleman vardır? {img:discrete-venn3.svg} :: 17
+Bu yönlü graftaki bağıntıyı geçişken yapmak için hangi sıralı ikili eklenmelidir? {img:discrete-relation.svg} :: (a, c)
+## 500
+4 elemanlı bir küme üzerindeki kısmi sıralama sayısı. :: 219
+4 eleman üzerindeki izomorf olmayan kısmi sıralı küme sayısı. :: 16
+2 elemanlı bir küme üzerindeki geçişken bağıntı sayısı. :: 13
+3 elemanlı bir küme üzerindeki topoloji sayısı. :: 29
+B6 Bell sayısı. :: 203
+Dobiński'nin Bell sayılarını sonsuz bir seri olarak ifade eden formülü. :: B(n) = (1/e) Σ k^n / k!
+Karesi birim permütasyon olan (involüsyon) 6 elemanlı permütasyon sayısı. :: 76
+Sabit noktası olmayan ve mertebesi 2 olan 5 elemanlı permütasyon sayısı. :: 0
+1'den 6'ya kadar olan ve tam 3 döngüsü bulunan permütasyon sayısı. :: 225
+E5 Euler zikzak sayısıyla sayılan 5 elemanlı alternatif (zikzak) permütasyon sayısı. :: 16
+Permütasyonları yükseliş sayısına göre sayan sayılar. :: Euler sayıları (Eulerian numbers)
+Tam bir yükselişi olan 4 elemanlı permütasyon sayısı. :: 11
+(3, 2) biçimindeki standart Young tablosu sayısı. :: 5
+Hücre kanca uzunluklarını kullanarak standart Young tablolarını sayan formül. :: Kanca uzunluğu formülü
+2 × 10'luk bir şeridi 1 × 2'lik dominolarla döşemenin yolu sayısı. :: 89
+Standart 8 × 8 satranç tahtasının domino döşeme sayısı. :: 12,988,816
+Q₃ hiperküp grafının kapsayan ağaç sayısı. :: 384
+5 köşeli tekerlek grafı W₄'ün (bir 4-döngü artı merkez) kapsayan ağaç sayısı. :: 45
+K₂,₃'ün kapsayan ağaç sayısı. :: 12
+Km,n tam iki parçalı grafının kapsayan ağaç sayısının formülü. :: m^(n−1) n^(m−1)
+3 köşe üzerindeki etiketli orman sayısı. :: 7
+4 köşeli etiketsiz köklü ağaç sayısı. :: 4
+5 köşe üzerindeki izomorf olmayan basit graf sayısı. :: 34
+8 köşeli izomorf olmayan ağaç sayısı. :: 23
+R(3, 4) Ramsey sayısı. :: 9
+R(3, 5) Ramsey sayısı. :: 14
+2024 itibarıyla R(5, 5) için bilinen alt ve üst sınırlar 43 ve bu. :: 46
+Erdős'in 1947'de R(k, k) için verdiği alt sınır bu yeni yöntemi kullandı. :: Olasılıksal yöntem
+1'den n'ye her 2-renklendirmede aynı renkli 3 terimli bir aritmetik dizi bulunmasını sağlayan en küçük n, yani W(2, 3) van der Waerden sayısı. :: 9
+Boolean Pisagor üçlüleri probleminin 2016'daki bilgisayar ispatı, tek renkli üçlü olmadan 2 renkle boyanabilen en büyük n'yi bu olarak buldu. :: 7,824
+1'den n'ye tek renkli x + y = z olmadan 3 renkle boyanabilen en büyük n, yani S(3) Schur sayısı. :: 13
+K6'nın kenarlarının her 2-renklendirmesinde en az bu kadar tek renkli üçgen olduğunu söyleyen teorem. :: 2
+Kővári, Sós ve Turán'ın Zarankiewicz tarzı teoremi, bu alt grafı içermeyen graflardaki kenarları sınırlar. :: Tam iki parçalı alt graf K(s,t)
+Erdős–Stone teoremi, Turán yoğunluğunun bu graf parametresine bağlı olduğunu söyler. :: Kromatik sayı
+Yeterince yoğun grafların rastgele davranan parçalara ayrılabileceğini söyleyen teorem. :: Szemerédi düzenlilik lemması
+Asal sayıların keyfî uzunlukta aritmetik diziler içerdiğini söyleyen 2004 teoremi. :: Green–Tao teoremi
+Dostluk teoremi: Her iki kişinin tam olarak bir ortak arkadaşı varsa graf budur. :: Yel değirmeni (dostluk) grafı
+Petersen grafının tümleyenindeki kenar sayısı. :: 30
+Petersen grafının çevresi (girth). :: 5
+Petersen grafı 3-düzenli ve köprüsüz olmasına rağmen böyle olmayan ünlü bir graf örneğidir. :: Kenarları 3 renkle boyanabilir (o bir snark'tır)
+Kenarları için 4 renk gereken köprüsüz kübik graflara verilen ad. :: Snark'lar
+(3, 6)-kafesi olan Heawood grafının köşe sayısı. :: 14
+K₇ tam grafının cinsi. :: 1
+Ringel ve Youngs'ın kanıtladığı Kn'nin cins formülü. :: ⌈(n − 3)(n − 4)/12⌉
+Simidin (torusun) kromatik sayısını veren Heawood sayısı. :: 7
+K₆'nın kesişim sayısı. :: 3
+Zarankiewicz sanısı bu graf ailesinin kesişim sayısını verir. :: Tam iki parçalı graflar Km,n
+Bir grafın ancak ve ancak K₅ veya K₃,₃ minörü yoksa düzlemsel olduğunu söyleyen teorem. :: Wagner teoremi
+Robertson ve Seymour'un, minöre göre kapalı her ailenin sonlu sayıda yasak minörü olduğunu söyleyen teoremi. :: Graf minör teoremi
+Bir grafın ne kadar ağaca benzediğini ölçen parametre. :: Ağaç genişliği (treewidth)
+En az bir kenarı olan bir ağacın ağaç genişliği. :: 1
+Kn tam grafının ağaç genişliği. :: n − 1
+Bir grafın ancak ve ancak tek deliği ve tek anti-deliği yoksa mükemmel olduğunu söyleyen 2002 teoremi. :: Güçlü mükemmel graf teoremi
+Lovász'ın 1978 topolojik ispatında kullanılan, köşeleri kümeler olan ve ayrık kümeleri birleştiren graf. :: Kneser grafı
+Petersen grafı olan KG(5, 2) Kneser grafının kromatik sayısı. :: 3
+5-döngünün Shannon kapasitesini sınırlayan Lovász sayısı. :: √5
+Tutte'nin herhangi bir grafta mükemmel eşleme için koşul veren teoremi. :: Tutte teoremi
+Jack Edmonds'ın genel graflarda maksimum eşleme algoritması. :: Çiçek (blossom) algoritması
+3-bağlı düzlemsel grafların tam olarak dışbükey çokyüzlülerin grafları olduğunu söyleyen teorem. :: Steinitz teoremi
+6 köşe üzerindeki izomorf olmayan 3-düzenli graf sayısı. :: 2
+Yönlü graflarda Euler devrelerini ağaçsılar ve çıkış derecelerinin faktöriyelleriyle sayan teorem. :: BEST teoremi
+Rastgele bir G(n, 1/2) grafının belirli bir etiketli kenar kümesine sahip olma olasılığı. :: 2^(−n(n−1)/2)
+G(n, p) rastgele grafında bağlılık eşiği, p'nin buna eşit olduğu yerdedir. :: ln n / n
+G(n, p)'nin dev bileşen kazandığı eşik, p'nin buna eşit olduğu yerdir. :: 1/n
+Erdős ve bu matematikçinin rastgele graflar üzerine 1959 makalesi. :: Alfréd Rényi
+Olasılıksal yöntemde kullanılan P(X ≥ a) ≤ E[X]/a eşitsizliği. :: Markov eşitsizliği
+Nadir bağımlı olayların hepsinden kaçınılabileceğini gösteren Lovász'ın lemması. :: Lovász yerel lemması
+GL(2, 2) genel doğrusal grubunun mertebesi. :: 6
+A₅ alterne grubunun mertebesi. :: 60
+Değişmeli olmayan en küçük basit grup. :: A₅
+İzomorfizm farkıyla 8. mertebeden grup sayısı. :: 5
+İzomorfizm farkıyla 72. mertebeden Abel grubu sayısı. :: 6
+Bir küpün dönme grubunun mertebesi. :: 24
+Dönme farkıyla bir küpün yüzlerini 2 renkle boyamanın farklı yolu sayısı. :: 10
+Dönme farkıyla bir küpün yüzlerini 3 renkle boyamanın farklı yolu sayısı. :: 57
+Sylow teoremi, Sylow p-alt gruplarının sayısının mod p'de buna denk olduğunu söyler. :: 1
+A₅'in Sylow 5-alt grubu sayısı. :: 6
+GF(16) sonlu cisminde ilkel olan eleman sayısı. :: 8
+GF(2) üzerindeki x² + x + 1 indirgenemez polinomu bu cismi kurmak için kullanılır. :: GF(4)
+GF(2) üzerinde 3. dereceden monik indirgenemez polinom sayısı. :: 2
+AES'te GF(2^8)'i kurmak için kullanılan polinom. :: x^8 + x^4 + x^3 + x + 1
+Carmichael fonksiyonu λ(15). :: 4
+φ(1000)'in değeri. :: 400
+0 hariç, mod 11'e göre karesel kalan sayısı. :: 5
+2^1000 mod 13'ün değeri. :: 3
+7^100'ün son üç basamağı. :: 001
+x ≡ 1 mod 2, 2 mod 3, 3 mod 4, 4 mod 5, 5 mod 6 koşullarını sağlayan en küçük pozitif x. :: 59
+Bilinen Fermat asalı sayısı. :: 5
+Bilinen en büyük Fermat asalı. :: 65,537
+M136279841'in keşfinden sonra 2024 sonu itibarıyla bilinen Mersenne asalı sayısı. :: 52
+Her köprüden bir kez geçip eve dönen bir yürüyüş için Königsberg'in ihtiyaç duyduğu en az ek köprü sayısı. :: 2
+Durma probleminin karar verilemez olduğu, Cantor'un da kullandığı bu teknikle gösterildi. :: Köşegenleme
+Doğal sayıların kuvvet kümesinin kardinalitesi. :: Süreklilik (continuum, 2^ℵ₀)
+ℵ₀ ile süreklilik arasında kesin olarak bir küme büyüklüğü olmadığını öne süren hipotez. :: Süreklilik hipotezi
+Sonuçları süreklilik hipotezinin ZFC'den bağımsız olduğunu gösteren iki matematikçi. :: Gödel ve Cohen
+Zorn lemması ve iyi sıralama teoremine denk olan aksiyom. :: Seçim aksiyomu
+Seçim aksiyomunu kullanarak bir topun parçalanıp iki özdeş topa yeniden birleştirilebildiği paradoks. :: Banach–Tarski paradoksu
+R(4, 4) Ramsey sayısı. :: 18
+C₁₀ Catalan sayısı. :: 16,796
+7 öğenin düzensiz permütasyon sayısı. :: 1,854
+Bu bölünebilirlik Hasse şemasında ? ile işaretli en üst düğüme hangi sayı gelir? {img:discrete-hasse.svg} :: 12
