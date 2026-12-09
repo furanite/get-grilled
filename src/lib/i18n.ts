@@ -1,5 +1,8 @@
 import type { Lang } from './types'
 import { EXTRA_AR, EXTRA_EN } from './i18n-extra'
+import { overlay } from './i18n-overlay'
+import { UR } from './i18n-ur'
+import { TR } from './i18n-tr'
 
 const en = {
   tagline: 'What does it mean to get questioned?',
@@ -752,11 +755,13 @@ const ar: typeof en = {
   ...EXTRA_AR,
 }
 
-export const STRINGS = { en, ar }
 export type Strings = typeof en
+export const STRINGS: Record<Lang, Strings> = { en, ar, ur: overlay(en, UR), tr: overlay(en, TR) }
 
 export function qCount(n: number, lang: Lang) {
   if (lang === 'ar') return `${num(n, lang)} سؤال`
+  if (lang === 'ur') return `${n} سوالات`
+  if (lang === 'tr') return `${n} soru`
   return `${n} ${n === 1 ? 'question' : 'questions'}`
 }
 

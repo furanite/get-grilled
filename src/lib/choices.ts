@@ -4,7 +4,8 @@
  * preferring the same level. Answers of any question drawn for this game are never used, so the
  * phones can't give away the answers to tiles still on the board.
  */
-import type { Category, Game } from './types'
+import type { Category, Game, Lang } from './types'
+import { aOf, hasLang, qOf } from './lang'
 import { loadPack } from './packs'
 import { loadCustom } from './store'
 
@@ -75,13 +76,14 @@ async function categoryPool(id: string): Promise<Category | null> {
 }
 
 /** The options for clue (c, l) of the game, with which one is right. */
-export async function clueChoices(g: Game, c: number, l: number, lang: 'en' | 'ar'): Promise<{ q: string; choices: string[]; correct: number } | null> {
+export async function clueChoices(g: Game, c: number, l: number, lang: Lang): Promise<{ q: string; choices: string[]; correct: number } | null> {
   const clue = g.clues[c]?.[l]
   if (!clue) return null
-  const ar = lang === 'ar' && !!clue.aAr
-  const right = ar ? clue.aAr! : clue.a
+  // Choices in the chosen language only when this clue has its own wording there; else all in English.
+  const ar = hasLang(clue, lang)
+  const right = ar ? aOf(clue, lang) : clue.a
   const cat = await categoryPool(g.cats[c].id)
-  const pool = cat ? cat.levels.map((lv) => lv.map((q) => (ar ? q.aAr ?? '' : q.a))) : [[], [], [], [], []]
+  const pool = cat ? cat.levels.map((lv) => lv.map((q) => (ar ? (hasLang(q, lang) ? aOf(q, lang) : '') : q.a))) : [[], [], [], [], []]
   // A small category may not have enough: fall back to the other categories' pools.
   let made = makeChoices(right, pool, l, gameAnswers(g), clue.id)
   if (made.choices.length < 4) {
@@ -89,10 +91,10 @@ export async function clueChoices(g: Game, c: number, l: number, lang: 'en' | 'a
       if (other.id === g.cats[c].id || made.choices.length >= 4) continue
       const o = await categoryPool(other.id)
       if (!o) continue
-      const merged = pool.map((lv, i) => [...lv, ...o.levels[i].map((q) => (ar ? q.aAr ?? '' : q.a))])
+      const merged = pool.map((lv, i) => [...lv, ...o.levels[i].map((q) => (ar ? (hasLang(q, lang) ? aOf(q, lang) : '') : q.a))])
       made = makeChoices(right, merged, l, gameAnswers(g), clue.id)
     }
   }
   if (made.choices.length < 2) return null
-  return { q: ar && clue.qAr ? clue.qAr : clue.q, ...made }
+  return { q: ar ? qOf(clue, lang) : clue.q, ...made }
 }

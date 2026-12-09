@@ -1,0 +1,548 @@
+# Turkish for os.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: İşletim Sistemleri
+## 100
+Bilgisayarın donanımını yöneten ve diğer tüm programları çalıştıran yazılım. :: İşletim sistemi
+İşletim sisteminin her zaman bellekte bulunan çekirdek kısmı. :: Çekirdek (kernel)
+Şu anda çalışmakta olan program. :: Süreç (process)
+Apple'ın Mac bilgisayarlar için yaptığı işletim sistemi. :: macOS
+Linus Torvalds'ın yazdığı çekirdeğe dayanan ücretsiz işletim sistemleri ailesi. :: Linux
+Linux'un penguen maskotu. :: Tux
+Windows'tan önce çoğu IBM PC'de çalışan, Microsoft'un yaptığı işletim sistemi. :: MS-DOS
+Linux ve macOS'a ilham veren, Bell Labs'in 1969 tarihli işletim sistemi. :: Unix
+Komut yazdığınız metin penceresi. :: Komut satırı (terminal)
+Kullanıcının yazdığı komutları okuyup çalıştıran program. :: Kabuk (shell)
+Çoğu Linux sistemindeki varsayılan kabuk. :: Bash
+Pencereler, simgeler ve fare işaretçisi olan arayüz türünün üç harfli kısaltması. :: GUI
+Windows'ta çalışan programları gösteren ve onları sonlandırmanızı sağlayan araç. :: Görev Yöneticisi
+Windows'ta güvenlik ekranını açan klavye kısayolu. :: Ctrl+Alt+Delete
+Bilgisayarı başlatıp işletim sistemini yüklemek. :: Önyükleme (booting)
+Bilgisayar açılırken işletim sistemini yükleyen küçük program. :: Önyükleyici (bootloader)
+Modern PC'lerde BIOS'un yerini alan ürün yazılımı. :: UEFI
+İşletim sisteminin bir donanım parçasıyla konuşmasını sağlayan küçük program. :: Aygıt sürücüsü
+İşletim sisteminin dosyaları diskte düzenleme biçimi. :: Dosya sistemi
+Modern Windows'un varsayılan dosya sistemi. :: NTFS
+Birçok USB bellekte hâlâ kullanılan eski dosya sistemi. :: FAT32
+Dosyaları ve başka klasörleri barındıran kap. :: Dizin (klasör)
+Linux dosya sisteminin tek bir eğik çizgiyle yazılan en üst klasörü. :: Kök dizin
+C:\Users\Ali\notes.txt gibi bir dosyanın tam konumu. :: Yol (path)
+Windows'ta ana sürücüye genellikle verilen harf. :: C
+Dosya adında noktadan sonra gelen ve türünü gösteren kısım. :: Uzantı
+Bir klasördeki dosyaları listeleyen Linux komutu. :: ls
+Geçerli klasörü değiştiren Linux komutu. :: cd
+Geçerli klasörü gösteren Linux komutu. :: pwd
+Dosya kopyalayan Linux komutu. :: cp
+Dosya taşıyan veya yeniden adlandıran Linux komutu. :: mv
+Dosya silen Linux komutu. :: rm
+Yeni klasör oluşturan Linux komutu. :: mkdir
+Bir dosyanın içeriğini ekrana yazdıran Linux komutu. :: cat
+Başka bir komutu süper kullanıcı olarak çalıştıran Linux komutu. :: sudo
+Linux'taki her şeye yetkili yönetici hesabı. :: root
+Bir komutun kılavuz sayfasını gösteren Linux komutu. :: man
+Çalışan süreçleri listeleyen Linux komutu. :: ps
+Çalışan süreçlerin ve kaynak kullanımının canlı görünümünü veren Linux komutu. :: top
+Metinde bir kalıbı arayan Linux komutu. :: grep
+Bir dosyanın izinlerini değiştiren Linux komutu. :: chmod
+Üç temel Linux dosya izni: okuma, yazma ve bu. :: Çalıştırma (execute)
+Birçok sürümde varsayılan olarak Komut İstemi'nin yerini alan Windows komut satırı programı. :: PowerShell
+Bir sürecin, aynı süreçteki diğerleriyle aynı anda çalışabilen daha küçük birimi. :: İş parçacığı (thread)
+Birkaç programı görünüşte aynı anda çalıştırmak. :: Çoklu görev (multitasking)
+Birkaç bağımsız işlem birimine sahip işlemci yongası. :: Çok çekirdekli işlemci
+İşletim sisteminin sırada hangi sürecin çalışacağına karar veren kısmı. :: Zamanlayıcı (scheduler)
+Çalışan programları ve verilerini tutan geçici bellek. :: RAM (ana bellek)
+RAM dolduğunda ek bellek olarak kullanılan disk alanı. :: Sanal bellek
+Windows'ta sanal bellek için kullanılan disk dosyası. :: Sayfa dosyası (pagefile.sys)
+RAM dolduğunda Linux'un kullandığı disk alanı. :: Takas alanı (swap)
+Bir program kendisine verilmemiş belleği kullandığında oluşan hata. :: Bölütleme hatası (segmentation fault)
+Mavi arka planlı ünlü Windows hata ekranı. :: Mavi Ölüm Ekranı
+Ölümcül sistem çökmesinin Linux'taki karşılığı. :: Çekirdek paniği (kernel panic)
+Linux'ta kullanıcı arayüzü olmadan arka planda çalışan program. :: Daemon (artalan süreci)
+Linux daemon'u gibi arka plan programının Windows'taki adı. :: Hizmet (service)
+Linux çekirdeğinin başlattığı ilk süreç. :: init (systemd)
+Her süreci tanımlayan numara. :: Süreç kimliği (PID)
+Bir süreci sonlandırmak için sinyal gönderen Linux komutu. :: kill
+Ne kadar boş disk alanı olduğunu gösteren Linux komutu. :: df
+Hataları ve güvenlik açıklarını gideren yeni yazılım sürümleri. :: Güncellemeler (yamalar)
+Linux'ta apt veya dnf gibi yazılım yükleme aracı. :: Paket yöneticisi
+Ubuntu'nun ve birçok Linux sisteminin snap'leri kullanan uygulama mağazası. :: Snap Store
+Canonical'ın yaptığı en popüler masaüstü Linux dağıtımı. :: Ubuntu
+Red Hat'in meraklılar için desteklediği Linux dağıtımı. :: Fedora
+Google'ın Linux üzerine kurduğu telefon işletim sistemi. :: Android
+Apple iPhone'un işletim sistemi. :: iOS
+Google'ın dizüstü bilgisayarlar için yaptığı hafif işletim sistemi. :: ChromeOS
+Microsoft'un 2021'de çıkardığı, Başlat düğmesi ortada olan işletim sistemi. :: Windows 11
+2015'te çıkan ve ardından Windows 11'in geldiği Windows sürümü. :: Windows 10
+1995'te Başlat düğmesini getiren Windows sürümü. :: Windows 95
+Arabalar ve uçaklardaki gibi katı zaman sınırları içinde yanıt vermesi gereken işletim sistemi. :: Gerçek zamanlı işletim sistemi (RTOS)
+Bir bilgisayarın aynı anda birkaç işletim sistemi çalıştırmasını sağlayan yazılım. :: Sanal makine yazılımı (hipervizör)
+Yazılımla benzetimi yapılan eksiksiz bir bilgisayar. :: Sanal makine
+Bir uygulamayı kendi kütüphaneleriyle çalıştıran ama ana makinenin çekirdeğini paylaşan hafif paket. :: Konteyner (container)
+Logosu balina olan, konteyner oluşturmak ve çalıştırmak için popüler araç. :: Docker
+Windows'ta sistem ayarlarını değiştirebilen hesap türü. :: Yönetici (Administrator)
+Bir kişiye ait kullanıcı ayarları ve dosyaları topluluğu. :: Kullanıcı profili
+İşletim sisteminin sorun giderme için tuttuğu olay kaydı. :: Günlük (log)
+Durumunu diske kaydederek bilgisayarı kapatmak. :: Hazırda bekletme
+Bilgisayarın hızla uyanması için belleği beslemeye devam eden düşük güç durumu. :: Uyku
+Metni taşıyan pano işlemleri: kesme ve bu. :: Yapıştırma
+Windows'ta silinen dosyalar klasörü. :: Geri Dönüşüm Kutusu
+macOS'ta silinen dosyalar klasörü. :: Çöp Sepeti (Trash)
+Command+Boşluk ile açılan macOS arama aracı. :: Spotlight
+macOS dosya yöneticisi. :: Finder
+Windows dosya yöneticisi. :: Dosya Gezgini
+Bir programı klasörüne gitmeden açan küçük bağlantı dosyası. :: Kısayol (alias)
+Parçaları yan yana gelsin diye sabit diskteki dosyaları yeniden düzenleme işlemi. :: Birleştirme (defragmentation)
+Yeni bir dosya sistemi oluşturarak diski kullanıma hazırlamak. :: Biçimlendirme
+Diskin ayrı bir sürücü gibi davranılan bölümü. :: Bölüm (partition)
+Bilgisayarın son başlatılmasından beri çalıştığı süre. :: Çalışma süresi (uptime)
+Bir programın kullandığı, yüzde olarak gösterilen işlemci süresi. :: CPU kullanımı
+Takılıp kalan ve yanıt vermeyen program. :: Yanıt vermiyor (donmuş)
+Linux'ta SIGKILL gibi bir sürece iletilen mesaj. :: Sinyal
+Ctrl+C'ye bastığınızda gönderilen Linux sinyali. :: SIGINT
+Dünyadaki web sunucularının ve süper bilgisayarların çoğunun işletim sistemi. :: Linux
+Microsoft'un 2001'de çıkardığı ve 2014'e kadar desteklediği işletim sistemi. :: Windows XP
+Windows ekranının altında açık programları ve Başlat düğmesini gösteren çubuk. :: Görev çubuğu
+Ekranda bir dosyayı, klasörü veya programı temsil eden küçük resim. :: Simge
+Bu beş durumlu süreç şemasında B durumunun adı nedir? {img:os-process-states.svg} :: Hazır (ready)
+## 200
+Bir sürecin geçtiği durumlar: yeni, hazır, çalışıyor, bekliyor ve bu. :: Sonlandırılmış (terminated)
+Çekirdeğin her süreç için tuttuğu veri yapısının üç harfli kısaltması. :: PCB (süreç denetim bloğu)
+Bir sürecin durumunu kaydedip başka bir sürecinkini yüklemek. :: Bağlam değiştirme (context switch)
+Geçerli sürecin bir kopyasını oluşturan Unix sistem çağrısı. :: fork
+Bir sürecin programını yenisiyle değiştiren Unix sistem çağrısı. :: exec
+Ebeveyn sürecin, çocuk süreçlerinden biri bitene kadar beklemek için yaptığı POSIX çağrısı. :: wait() (veya waitpid())
+Ebeveyni henüz çıkış durumunu toplamamış, bitmiş süreç. :: Zombi süreç
+Ebeveyni kendisinden önce sonlanmış süreç. :: Yetim süreç (orphan)
+Bir programın dosya okumak gibi bir hizmeti çekirdekten isteme yolu. :: Sistem çağrısı
+Çekirdeğin çalıştığı ayrıcalıklı işlemci modu. :: Çekirdek modu
+Sıradan programların çalıştığı kısıtlı işlemci modu. :: Kullanıcı modu
+İşlemciyi durdurup bir olayı ele almaya zorlayan donanım sinyali. :: Kesme (interrupt)
+Süreçleri geliş sırasına göre çalıştıran zamanlama algoritması. :: İlk gelen ilk hizmet alır (FCFS)
+Sırada en az işi olan görevi çalıştıran zamanlama algoritması. :: En kısa iş önce (SJF)
+Her sürece sırayla sabit bir zaman dilimi veren zamanlama algoritması. :: Round robin (döngüsel)
+Round robin zamanlamadaki sabit zaman dilimi. :: Zaman kuantumu
+Çalışan bir süreçten işlemciyi geri alabilen zamanlama. :: Kesintili zamanlama (preemptive)
+Hiçbir zaman çalışma fırsatı bulamayan düşük öncelikli süreç durumu. :: Açlık (starvation)
+Açlığı önlemek için bekleyen süreçlerin önceliğini kademeli olarak artırmak. :: Yaşlandırma (aging)
+Konvoy sorunu bu zamanlama algoritmasının bir zayıflığıdır. :: FCFS
+Bir sürecin gelişinden tamamlanmasına kadar geçen süre. :: Tamamlanma süresi (turnaround time)
+Bir sürecin hazır kuyruğunda geçirdiği süre. :: Bekleme süresi
+Birim zamanda tamamlanan süreç sayısı. :: Üretilen iş (throughput)
+Paylaşılan veriye dokunan ve iki iş parçacığında aynı anda çalışmaması gereken kod kısmı. :: Kritik bölge
+Sonucun iş parçacıklarının zamanlamasına bağlı olduğu hata. :: Yarış durumu (race condition)
+Kritik bölgede aynı anda yalnızca bir iş parçacığının bulunması güvencesi. :: Karşılıklı dışlama (mutual exclusion)
+Aynı anda yalnızca bir iş parçacığına izin veren kilit. :: Mutex
+Dijkstra'nın icat ettiği, wait ve signal işlemleri olan tamsayı değişkeni. :: Semafor
+Değeri yalnızca 0 veya 1 olan semafor. :: İkili semafor
+Süreçlerin birbirini sonsuza kadar beklediği durum. :: Kilitlenme (deadlock)
+Kilitlenme için gereken dört koşul: karşılıklı dışlama, tut ve bekle, kesintisizlik ve bu. :: Döngüsel bekleme
+Dijkstra'nın güvenli durumu denetleyerek kilitlenmeden kaçınan algoritması. :: Bankacı algoritması
+Beş forku paylaşan beş düşünürün klasik problemi. :: Yemek yiyen filozoflar problemi
+Öğe üreten ile tüketen arasında paylaşılan tamponun klasik problemi. :: Üretici–tüketici problemi (sınırlı tampon)
+Döngü içinde tekrar tekrar denetleyerek bekleyen kilit. :: Spinlock (dönen kilit)
+Kilit ve koşul değişkenleri içeren üst düzey eşzamanlama yapısı. :: Monitör
+Süreçler arası iletişimin üç harfli kısaltması. :: IPC
+Kabukta | simgesiyle kurulan, süreçler arasında tek yönlü kanal. :: Boru (pipe)
+Birkaç sürecin okuyup yazabildiği bellek bölgesi. :: Paylaşılan bellek
+Belleği sabit boyutlu bloklara bölmek. :: Sayfalama (paging)
+Fiziksel belleğin sabit boyutlu bloğu. :: Çerçeve (frame)
+Sanal belleğin sabit boyutlu bloğu. :: Sayfa
+Sanal sayfaları fiziksel çerçevelere eşleyen tablo. :: Sayfa tablosu
+Gereken sayfa bellekte olmadığında oluşan hata. :: Sayfa hatası (page fault)
+Son sayfa tablosu aramalarını saklayan önbelleğin üç harfli kısaltması. :: TLB
+Sanal adresleri fiziksel adreslere çeviren donanım biriminin üç harfli kısaltması. :: MMU
+x86 işlemcilerde yaygın sayfa boyutu, kilobayt cinsinden. :: 4
+Sayfaları yalnızca ilk kullanıldıklarında yüklemek. :: İsteğe bağlı sayfalama (demand paging)
+En eski yüklenen sayfayı çıkaran sayfa değiştirme algoritması. :: FIFO
+En uzun süredir kullanılmayan sayfayı çıkaran sayfa değiştirme algoritması. :: LRU (en az son kullanılan)
+Gelecekte en geç kullanılacak sayfayı çıkaran ideal sayfa değiştirme algoritması. :: Optimal (Belady) algoritması
+FIFO'da çerçeve eklemenin daha fazla sayfa hatasına yol açtığı garip durum. :: Belady anomalisi
+Gerçek işe zaman bırakmayan sürekli sayfa takası. :: Bocalama (thrashing)
+Bir sürecin etkin olarak kullandığı sayfalar kümesi. :: Çalışma kümesi (working set)
+Belleği kod, veri ve yığın gibi değişken boyutlu parçalara bölmek. :: Bölütleme (segmentation)
+Ayrılmış bir bloğun içinde boşa giden alan. :: İç parçalanma
+Küçük, dağınık parçalara bölünmüş boş bellek. :: Dış parçalanma
+Dış parçalanmayı gidermek için ayrılmış blokları bir araya toplamak. :: Sıkıştırma (compaction)
+Yeterince büyük ilk boş bloğu kullanan ayırma stratejisi. :: İlk uygun (first fit)
+Yeterince büyük en küçük boş bloğu kullanan ayırma stratejisi. :: En uygun (best fit)
+Yerel değişkenler ve fonksiyon çağrıları için bellek alanı. :: Yığın (stack)
+malloc veya new ile çalışma zamanında ayrılan bellek alanı. :: Öbek (heap)
+malloc'tan alınan belleği serbest bırakan C fonksiyonu. :: free
+Bir programın ayırıp hiç serbest bırakmadığı bellek. :: Bellek sızıntısı
+Ebeveyn ve çocuğun, biri yazana kadar sayfaları paylaşmasını sağlayan hile. :: Yazınca kopyala (copy-on-write)
+Unix'te bir dosyanın adı dışındaki bilgilerini saklayan yapı. :: Inode (indeks düğümü)
+Aynı inode'u gösteren ikinci bir ad. :: Sabit bağlantı (hard link)
+Başka bir dosyanın yolunu gösteren küçük dosya. :: Sembolik bağlantı
+755 olarak yazılan Linux dosya izinleri sahibine bu hakları verir. :: Okuma, yazma ve çalıştırma
+Linux sekizlik izinlerinde okuma için kullanılan sayı. :: 4
+Bir dosyanın sahibini değiştiren Linux komutu. :: chown
+Çökme güvenliği için değişiklikleri yapmadan önce kaydeden dosya sistemi özelliği. :: Günlükleme (journaling)
+Çoğu Linux sisteminin varsayılan dosya sistemi. :: ext4
+Apple'ın 2017'de tanıttığı dosya sistemi. :: APFS
+Bağlama (mount), bir dosya sistemini klasör ağacında bu noktaya eklemek demektir. :: Bağlama noktası (mount point)
+Yapılandırma dosyalarını tutan Linux klasörü. :: /etc
+Kullanıcıların ev klasörlerini tutan Linux klasörü. :: /home
+Aygıt dosyalarını tutan Linux klasörü. :: /dev
+Linux'ta süreç bilgilerini gösteren sanal klasör. :: /proc
+Bir sürecin üç standart akışı: standart girdi, standart çıktı ve bu. :: Standart hata
+Çıktıyı bir dosyaya, dosyanın yerine yazarak gönderen kabuk simgesi. :: >
+Çıktıyı bir dosyanın sonuna ekleyen kabuk simgesi. :: >>
+2007'den beri varsayılan olan ve 2023'te yerini EEVDF'ye bırakan Linux zamanlayıcısı. :: Completely Fair Scheduler (CFS)
+Komutları belirli zamanlarda çalıştıran Linux aracı. :: cron
+Çoğu dağıtımın artık kullandığı Linux sistem ve hizmet yöneticisi. :: systemd
+Sürücüler gibi hizmetlerin çoğunu kullanıcı alanında tutan çekirdek. :: Mikroçekirdek
+Hizmetlerin çoğunu tek büyük bir program olarak çekirdek modunda çalıştıran çekirdek. :: Monolitik çekirdek
+Linux'un kullandığı çekirdek türü. :: Monolitik (modüler)
+Modern Windows'un kullandığı çekirdek. :: Windows NT çekirdeği
+Windows'un sistem ve program ayarları veritabanı. :: Kayıt Defteri (Registry)
+VMware ESXi gibi doğrudan donanım üzerinde çalışan hipervizör. :: Tip 1 hipervizör
+VirtualBox gibi sıradan bir işletim sisteminin üzerinde çalışan hipervizör. :: Tip 2 hipervizör
+Google'ın oluşturduğu, konteynerleri birçok makinede çalıştıran ve yöneten araç. :: Kubernetes
+Bir süreç grubunun CPU ve bellek kullanımını sınırlayan Linux çekirdek özelliği. :: cgroups
+Süreçlere sistemin kendine ait bir görünümünü veren, konteynerlerin kullandığı Linux çekirdek özelliği. :: Ad alanları (namespaces)
+Windows içinde gerçek bir Linux çekirdeği çalıştıran Windows özelliğinin üç harfli kısaltması. :: WSL
+Farklı önceliklerde birkaç kuyruk kullanıp işleri bunlar arasında taşıyan zamanlama yöntemi. :: Çok düzeyli geri beslemeli kuyruk
+Bir sürecin zamanlama önceliğini değiştiren, adı nezaketi çağrıştıran Linux komutu. :: nice
+Bir sürecin bittiğinde döndürdüğü, 0'ın genellikle başarı anlamına geldiği sayı. :: Çıkış durumu (çıkış kodu)
+Unix ile birlikte geliştirilen ve 1973'te onu yeniden yazmak için kullanılan programlama dili. :: C
+Torvalds'ın Linux çekirdeğini yönetmek için 2005'te yazdığı sürüm denetim sistemi. :: Git
+Huawei'nin 2019'da çıkardığı işletim sistemi. :: HarmonyOS
+Android'in çekirdeği. :: Linux
+Unix felsefesi kuralı: tek bir iş yapan ve onu bu şekilde yapan programlar yazın. :: İyi
+1985'te çıkan Windows'un ilk sürümü. :: Windows 1.0
+Apple'ın Vision Pro başlığı için işletim sistemi. :: visionOS
+Microsoft'un 2017'de sonlandırılan telefon işletim sistemi. :: Windows Phone (Windows 10 Mobile)
+Offensive Security'nin bakımını yaptığı, güvenlik testi için yapılmış Linux dağıtımı. :: Kali Linux
+FAT32'de gigabayt cinsinden yaklaşık en büyük dosya boyutu. :: 4
+Yemek yiyen filozoflar problemindeki süreç sayısı. :: 5
+Coffman'ın listelediği, kilitlenme için gerekli koşulların sayısı. :: 4
+Y2K38 sorununun 32 bitlik işaretli Unix zamanını taşıracağı yıl. :: 2038
+İki adet 8 TB diskten kurulan RAID 1'in terabayt cinsinden kullanılabilir kapasitesi. :: 8
+Bu beş durumlu süreç şemasında D durumunun adı nedir? {img:os-process-states.svg} :: Bekliyor (bloke)
+Bu round robin Gantt şeması hangi zaman kuantumunu kullanıyor? {img:os-gantt-rr.svg} :: 2
+Buradaki her kaynağın tek bir örneği var. Bu kaynak ayırma grafiği bir kilitlenme gösteriyor mu? {img:os-rag.svg} :: Evet (P1, R2, P2, R1 döngüsü bir kilitlenmedir)
+## 300
+24, 3 ve 3 ms'lik işler bu sırayla geldiğinde FCFS altında milisaniye cinsinden ortalama bekleme süresi. :: 17
+24, 3 ve 3 ms'lik işlerin hepsi 0 anında geldiğinde SJF altında milisaniye cinsinden ortalama bekleme süresi. :: 3
+Ortalama bekleme süresini en aza indirmede optimal olduğu kanıtlanmış zamanlama algoritması. :: En kısa iş önce (SJF)
+En kısa iş önce algoritmasının kesintili (preemptive) sürümü. :: En kısa kalan süre önce (SRTF)
+SJF'nin bir sonraki CPU patlamasını tahmin etmek için kullandığı, geçmiş patlamaların ağırlıklı ortalaması olan formül. :: Üstel ortalama (exponential averaging)
+Düşük öncelikli bir görevin yüksek öncelikli bir görevin ihtiyaç duyduğu kilidi tuttuğu sorun. :: Öncelik tersinmesi (priority inversion)
+Bilgisayarı öncelik tersinmesi yüzünden sürekli yeniden başlayan 1997 uzay görevi. :: Mars Pathfinder
+Kilidi tutanın geçici olarak en yüksek öncelikli bekleyenin önceliğini aldığı çözüm. :: Öncelik kalıtımı (priority inheritance)
+Periyodu daha kısa olan görevlere daha yüksek öncelik veren gerçek zamanlı zamanlama algoritması. :: Hız monotonik zamanlama (rate-monotonic)
+Son tarihi en yakın olan görevi çalıştıran gerçek zamanlı zamanlama algoritması. :: En erken son tarih önce (EDF)
+Görev sayısı çok büyüdükçe hız monotonik zamanlamanın yaklaşık yüzde 69 olan CPU kullanım sınırı buna eşittir. :: ln 2
+EDF'nin tek işlemcide tüm son tarihleri her zaman karşılayabildiği kullanım sınırı, yüzde olarak. :: 100
+İki iş parçacığı için bir bayrak dizisi ve bir sıra (turn) değişkeni kullanan, yalnızca yazılıma dayalı karşılıklı dışlama algoritması. :: Peterson algoritması
+Dijkstra'nın atfettiği, iki süreç için karşılıklı dışlamanın bilinen ilk doğru yazılım çözümü. :: Dekker algoritması
+Bir değeri okuyup tek adımda 1 yapan atomik donanım komutu. :: Test-and-set
+Yeni bir değeri yalnızca mevcut değer beklenenle eşleşirse yazan atomik komut. :: Compare-and-swap (CAS)
+Bir değer A'dan B'ye ve tekrar A'ya döndüğünde compare-and-swap'ta ortaya çıkan sorun. :: ABA problemi
+Kilit kullanmadan bir iş parçacığının her zaman ilerleme kaydetmesini garanti eden veri yapıları. :: Kilitsiz (lock-free)
+Aynı anda çok sayıda okuyucu veya tek bir yazar ile ilgili eşzamanlama problemi. :: Okuyucular–yazarlar problemi
+Bir berber, sandalyeler ve bekleyen müşterilerden oluşan klasik problem. :: Uyuyan berber problemi
+Sinyal verilen iş parçacığının hemen çalıştığı, adını mucidinden alan monitör stili. :: Hoare semantiği
+Sinyal verilen iş parçacığının sinyal veren çıkana kadar beklediği, adını bir programlama dilinden alan monitör stili. :: Mesa semantiği
+Koşul değişkeni beklemelerinin if yerine while döngüsünde olmasının nedeni. :: Sahte uyanmalar (spurious wakeups, Mesa semantiği)
+Süreçler ve kaynaklar arasındaki kilitlenmeleri tespit etmek için kullanılan grafik. :: Kaynak ayırma grafiği
+Sistemin her sürece en büyük ihtiyacını bir sırayla verebildiği durum. :: Güvenli durum
+Çoğu işletim sisteminin kullandığı, sorunu görmezden gelme kilitlenme stratejisi. :: Devekuşu algoritması
+Süreçlerin birbirine tepki olarak sürekli durum değiştirdiği ama ilerleyemediği durum. :: Canlı kilitlenme (livelock)
+FIFO ve 3 çerçeveyle 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 başvuru dizisi için sayfa hatası sayısı. :: 9
+Aynı dizi için FIFO ve 4 çerçeveyle Belady anomalisini gösteren sayfa hatası sayısı. :: 10
+LRU gibi, Belady anomalisinden hiç etkilenmeyen sayfa değiştirme algoritmaları sınıfı. :: Yığın algoritmaları (stack algorithms)
+Bir başvuru biti kullanarak sayfalara ikinci şans veren sayfa değiştirme algoritması. :: Saat (ikinci şans) algoritması
+Sanal sayfa başına değil fiziksel çerçeve başına bir girdi kullanan sayfa tablosu tasarımı. :: Ters sayfa tablosu (inverted page table)
+x86-64'ün kullandığı, birkaç düzeyli sayfa tablosu tasarımı. :: Çok düzeyli (hiyerarşik) sayfa tablosu
+Standart x86-64 sayfalamadaki sayfa tablosu düzeyi sayısı. :: 4
+Standart x86-64 dört düzeyli sayfalamanın kullandığı sanal adres biti sayısı. :: 48
+x86-64'te 1 GB dışındaki büyük sayfanın (huge page) megabayt cinsinden boyutu. :: 2
+Yüzde 80 TLB isabet oranı, 20 ns TLB, 100 ns bellek ve tek düzeyli sayfa tablosuyla nanosaniye cinsinden etkin bellek erişim süresi. :: 140
+Değişmiş bir sayfayı yalnızca bellekten çıkarıldığında diske yazma politikası. :: Geri yazma (write-back)
+Bir sayfanın yüklendiğinden beri değiştiğini işaretleyen bit. :: Kirli bit (değişiklik biti)
+Bir sayfanın yakın zamanda kullanıldığını işaretleyen bit. :: Başvuru biti (erişim biti)
+Belleği yarılara bölen ve serbest kalınca "kanka" (buddy) blokları birleştiren ayırıcı. :: Buddy sistemi (ikiz blok sistemi)
+Aynı boyuttaki hazır nesnelerin önbelleklerini tutan çekirdek ayırıcısı. :: Slab ayırıcı
+Bellek bittiğinde bir süreci öldüren Linux çekirdek özelliği. :: OOM killer
+Bir dosyayı belleğe eşleyen Linux sistem çağrısı. :: mmap
+Program parçalarını rastgele adreslere yerleştiren güvenlik tekniği. :: ASLR
+Bellek sayfalarını çalıştırılamaz olarak işaretleyen işlemci özelliği. :: NX biti
+Programların çekirdek belleğini okumasına izin veren, sayfa tablosu yalıtımıyla düzeltilen 2018 işlemci açığı. :: Meltdown
+Birçok işlemci üreticisinde spekülatif yürütmeyi kötüye kullanan 2018 işlemci açığı. :: Spectre
+Kafaya en yakın isteğe hizmet veren disk zamanlama algoritması. :: En kısa arama süresi önce (SSTF)
+Kafayı asansör gibi ileri geri hareket ettiren disk zamanlama algoritması. :: SCAN (asansör algoritması)
+Geri dönmek yerine başa atlayan SCAN çeşidi. :: C-SCAN
+Diskin doğru sektörü kafanın altına döndürmesi için geçen süre. :: Dönüş gecikmesi (rotational latency)
+7.200 RPM bir diskin milisaniye cinsinden yaklaşık ortalama dönüş gecikmesi. :: 4,17
+Veriyi yedeklilik olmadan şeritleyen RAID düzeyi. :: RAID 0
+Veriyi iki diske yansıtan RAID düzeyi. :: RAID 1
+Veriyi disklere dağıtılmış tek bir eşlik bloğuyla şeritleyen RAID düzeyi. :: RAID 5
+Çift eşlikle iki disk arızasına dayanabilen RAID düzeyi. :: RAID 6
+RAID 5 için en az disk sayısı. :: 3
+Sürücüye hangi blokların artık kullanılmadığını bildiren SSD komutu. :: TRIM
+SSD'lerin ömrü uzatmak için yazmaları eşit dağıtmakta kullandığı teknik. :: Aşınma dengeleme (wear levelling)
+FAT'teki gibi her bloğun bir sonrakini gösterdiği dosya ayırma yöntemi. :: Bağlı ayırma (linked allocation)
+Tüm blok işaretçilerini tek bir indeks bloğunda saklayan dosya ayırma yöntemi. :: İndeksli ayırma (indexed allocation)
+Klasik bir ext2 inode'undaki doğrudan blok işaretçisi sayısı. :: 12
+Bir dosya sisteminin genel yerleşimini tanımlayan bloğu. :: Süper blok (superblock)
+Bir dosya sistemini denetleyip onaran Linux aracı. :: fsck
+ZFS ve Btrfs'in kullandığı, veriyi hiçbir zaman yerinde üzerine yazmayan dosya sistemi tekniği. :: Yazınca kopyala (copy-on-write)
+Sun Microsystems'in oluşturduğu, yerleşik sağlama toplamları ve anlık görüntüleri olan dosya sistemi. :: ZFS
+Birçok dosya sisteminin tek bir arayüzü paylaşmasını sağlayan Linux katmanının üç harfli kısaltması. :: VFS
+Bir sürecin dosyalardaki değişiklikleri izlemesini sağlayan Linux mekanizması. :: inotify
+İşlemcinin bir aygıtın durumunu sürekli denetlediği G/Ç yöntemi. :: Yoklama (polling, programlı G/Ç)
+Aygıtların işlemci olmadan belleğe veri aktarmasını sağlayan yöntemin üç harfli kısaltması. :: DMA
+Aygıtlar arasında yolda olan veriyi tutan bellek alanı. :: Tampon (buffer)
+Yazıcı gibi yavaş bir aygıt için çıktıyı disk üzerinde bir kuyrukta tutmak. :: Biriktirme (spooling)
+Ölçeklenebilir G/Ç olay bildirimi için Linux sistem çağrısı arayüzü. :: epoll
+2019'da eklenen, paylaşılan halkalar kullanan yeni Linux asenkron G/Ç arayüzü. :: io_uring
+Bir süreçten diğerine sinyal göndermek için Unix çekirdek arayüzü. :: kill
+Yakalanamayan veya yok sayılamayan Unix sinyali. :: SIGKILL
+SIGKILL'in Unix sinyal numarası. :: 9
+Çocuğu sonlandığında ebeveyne gönderilen Unix sinyali. :: SIGCHLD
+Her kullanıcı iş parçacığının kendi çekirdek iş parçacığına eşlendiği iş parçacığı modeli. :: Bire bir (one-to-one)
+Çok sayıda kullanıcı iş parçacığını daha az sayıda çekirdek iş parçacığına eşleyen model. :: Çoka çok (many-to-many)
+Unix'te POSIX threads'in kısaltması olan standart C iş parçacığı kütüphanesi. :: pthreads
+Bir iş parçacığının bitmesini bekleyen pthreads fonksiyonu. :: pthread_join
+Ortak adres alanı olağan olsa da her iş parçacığına özel bellek. :: İş parçacığına yerel depolama (thread-local storage)
+Çekirdek yerine programın yönettiği iş birlikçi, hafif iş parçacıkları. :: Yeşil iş parçacıkları (eşyordamlar)
+Paralel işlemcilerden elde edilen hızlanmayı programın seri kısmıyla sınırlayan yasa. :: Amdahl yasası
+Bir programın yüzde 10'u seri olduğunda, kaç işlemci kullanılırsa kullanılsın en büyük hızlanma. :: 10
+Her işlemcinin tek bir belleği ve işletim sisteminin tek bir kopyasını paylaştığı düzenlemenin üç harfli kısaltması. :: SMP
+Erişim süresinin hangi işlemcinin belleğinin kullanıldığına bağlı olduğu bellek tasarımı. :: NUMA
+Unix uyumlu işletim sistemi arayüzlerini tanımlayan standart. :: POSIX
+GNU Projesi'ni 1983'te başlatan kurucu. :: Richard Stallman
+Linux çekirdeğinin lisansı. :: GPL sürüm 2
+Linus Torvalds'ın Linux'u yayımladığı yıl. :: 1991
+Torvalds'ın Linux'u yarattığı sırada okuduğu Finlandiya'daki üniversite. :: Helsinki Üniversitesi
+Linux'a ilham veren, Andrew Tanenbaum'un öğretim amaçlı işletim sistemi. :: MINIX
+Tek yönlü bir kanal oluşturup biri okuma biri yazma için iki dosya tanımlayıcısı döndüren Unix sistem çağrısı. :: pipe()
+Standart hatanın dosya tanımlayıcı numarası. :: 2
+Yönlendirme için bir dosya tanımlayıcısını seçilen bir numaraya çoğaltan Unix sistem çağrısı. :: dup2
+Sistemi kapatan Linux çalışma düzeyinin (runlevel) numarası. :: 0
+Linux çalıştıran dünyanın en iyi 500 süper bilgisayarının yüzde oranı. :: 100
+Adını Ian Murdock ve eşi Debra'dan alan Linux dağıtımı. :: Debian
+macOS ve iOS'un çekirdeği. :: XNU
+Linus Torvalds'ın Linux'u duyuran "sadece bir hobi" mesajını paylaştığı yıl. :: 1991
+Unix'i 1969'da yaratan iki Bell Labs araştırmacısı: Ken Thompson ve bu kişi. :: Dennis Ritchie
+fork()'un çocuk süreçte döndürdüğü değer. :: 0
+Çağrı başarısız olursa fork()'un ebeveynde döndürdüğü değer. :: −1
+rw-r--r-- için sekizlik izin numarası. :: 644
+rwx------ için sekizlik izin numarası. :: 700
+4 baytlık işaretçilerle 4 KB'lık bir bloğa sığan blok işaretçisi sayısı. :: 1.024
+4 KB'lık bir sayfa içindeki konum (offset) için kullanılan sanal adres biti sayısı. :: 12
+10 yuvalı sınırlı tamponda "empty" semaforunun başlangıç değeri. :: 10
+Sınırlı tampon çözümünde "mutex" semaforunun başlangıç değeri. :: 1
+Çekirdeğin çalıştığı x86 halkası. :: Ring 0
+Kullanıcı programlarının çalıştığı x86 halkası. :: Ring 3
+Julian Seward'ın oluşturduğu bellek hatası dedektörü. :: Valgrind
+Sun'ın 1984'te çıkardığı ağ dosya sisteminin üç harfli kısaltması. :: NFS
+Bu beş durumlu süreç şemasında bir süreci C'den B'ye geri götüren olay nedir? {img:os-process-states.svg} :: Bir kesme (zaman dilimi dolar)
+Bu round robin Gantt şemasındaki üç sürecin hepsi 0 anında gelir. P3'ün bekleme süresi nedir? {img:os-gantt-rr.svg} :: 4
+Bu süreçlerin ilk gelen ilk hizmet alır zamanlaması altında ms cinsinden ortalama bekleme süresi nedir? {img:os-sched-table.svg} :: 13/3 ms (yaklaşık 4,33)
+Bu kaynak ayırma grafiğinde R1'den P1'e giden ok ne tür bir kenardır? {img:os-rag.svg} :: Atama kenarı
+## 400
+Thompson ve Ritchie'nin Turing Ödülü'nü aldığı yıl. :: 1983
+Unix adının kelime oyunuyla göndermede bulunduğu, MIT, Bell Labs ve GE'nin iddialı zaman paylaşımlı projesi. :: Multics
+Unix'in ilk yazıldığı bilgisayar. :: PDP-7
+TCP/IP soketlerini getiren, Kaliforniya Üniversitesi kaynaklı Unix çeşidi. :: BSD
+Rakip Unix sürümleri "Unix savaşları"na yol açan iki grup: AT&T System V ve bu. :: BSD
+Unix System Laboratories'in BSD'nin yayılmasını yavaşlatan 1992 tarihli davası. :: USL v. BSDi
+Torvalds'ın Linux'u duyurduğu Usenet haber grubu. :: comp.os.minix
+1992'de "Linux is obsolete" (Linux artık eskidi) diyerek Torvalds ile tartışan bilgisayar bilimci. :: Andrew Tanenbaum
+Linux çekirdeğinin Git'ten önce kullandığı tescilli araç. :: BitKeeper
+DEC'te VMS üzerinde çalıştıktan sonra Windows NT'nin tasarımını yöneten mühendis. :: Dave Cutler
+Windows NT 3.1'in çıktığı yıl. :: 1993
+Fikirleri Windows NT'yi şekillendiren Digital Equipment Corporation işletim sistemi. :: VMS
+Birçok işletim sistemi fikrine öncülük eden, 1960'ların başındaki MIT zaman paylaşımlı sistemi. :: CTSS
+CTSS'yi yöneten ve 1990 Turing Ödülü'nü kazanan bilgisayar bilimci. :: Fernando Corbató
+Sayfalamalı sanal belleği ilk kullanan 1962 tarihli İngiliz bilgisayarı. :: Atlas
+Atlas bilgisayarını Ferranti ile birlikte yapan üniversite. :: Manchester Üniversitesi
+1964'te duyurulan IBM System/360 işletim sistemi. :: OS/360
+"The Mythical Man-Month" kitabını yazan OS/360 yöneticisi. :: Fred Brooks
+Dijkstra'nın 1968'de katmanlar hâlinde kurduğu, adını üniversitesinden alan işletim sistemi. :: THE çoklu programlama sistemi
+Per Brinch Hansen'in geliştirdiği, 1969'da mikroçekirdek fikrini getiren işletim sistemi. :: RC 4000 Multiprogramming System
+Carnegie Mellon'da geliştirilen ve macOS'un XNU'sunun parçası olan mikroçekirdek. :: Mach
+Jochen Liedtke'nin başlattığı, hızlı IPC'siyle bilinen mikroçekirdek ailesi. :: L4
+2009'da doğruluğu biçimsel olarak kanıtlanan ilk genel amaçlı işletim sistemi çekirdeği olan mikroçekirdek. :: seL4
+Birçok otomobilde kullanılan, mikroçekirdek tabanlı, şimdi BlackBerry'ye ait gerçek zamanlı işletim sistemi. :: QNX
+MIT'nin Exokernel'inde olduğu gibi uygulamaların işletim sistemini bir kütüphane olarak bağladığı tasarım. :: Kütüphane işletim sistemi (library OS)
+Nest Hub cihazlarında kullanılan, Zircon mikroçekirdeğine dayalı Google işletim sistemi. :: Fuchsia
+NASA'nın Mars keşif araçlarında kullanılan gerçek zamanlı işletim sistemi. :: VxWorks
+Mikrodenetleyiciler için popüler, ücretsiz, şimdi Amazon'un bakımını yaptığı gerçek zamanlı işletim sistemi. :: FreeRTOS
+Birçok PC'deki Intel Management Engine üzerinde çalışan işletim sistemi. :: MINIX
+Macintosh işletim sisteminin atası NeXTSTEP'i yapan şirket. :: NeXT
+Apple'ın NeXT'i satın alıp Steve Jobs'u geri getirdiği yıl. :: 1996
+Mac OS X'in halka ilk kez sunulduğu yıl. :: 2001
+macOS'un açık kaynak çekirdek kısmı. :: Darwin
+İlk Android telefon HTC Dream'in satışa çıktığı yıl. :: 2008
+Google 2005'te satın almadan önce Android'i yaratan şirket. :: Android Inc.
+Android Inc.'in kurucu ortağı olan ve onu Google'da yöneten kişi. :: Andy Rubin
+2014'te Dalvik'in yerini alan Android çalışma ortamı. :: ART (Android Runtime)
+Bir dosyanın birden çok veri akışına sahip olmasını sağlayan Windows dosya sistemi özelliği. :: Alternatif veri akışları (ADS)
+Linux çekirdeğinin 1.0 sürümüne ulaştığı yıl. :: 1994
+2011'de 2.6.39'un ardından çıkan Linux çekirdek sürümü. :: 3.0
+2022'de Linux çekirdeğine kabul edilen ikinci programlama dili. :: Rust
+Linux çekirdeğinin, korumalı alandaki programları çekirdek içinde güvenle çalıştırma sistemi. :: eBPF
+Çekirdek 6.6'da CFS'nin yerini alan Linux zamanlayıcısı. :: EEVDF
+2024'te ana çekirdeğe birleştirilen Linux gerçek zamanlı yama seti. :: PREEMPT_RT
+Paylaşılan veriyi kilitsiz okuyup belleği ertelenmiş biçimde serbest bırakan Linux çekirdeği mekanizması. :: RCU (read-copy-update)
+RCU'nun ortak mucidi olan ve onun Linux'taki bakımını yapan araştırmacı. :: Paul McKenney
+NSA'nın geliştirdiği, zorunlu erişim denetimi uygulayan Linux güvenlik modülü. :: SELinux
+Ubuntu'nun kullandığı, programları yola göre sınırlayan Linux güvenlik modülü. :: AppArmor
+Bir sürecin hangi sistem çağrılarını yapabileceğini kısıtlayan Linux özelliği. :: seccomp
+root'un gücünü ayrı ayrı ayrıcalıklara bölen Linux özelliği. :: Yetenekler (capabilities)
+Bir sürecin görünen kök dizinini değiştiren, 1979'dan kalma Unix komutu. :: chroot
+Konteynerlerin erken bir biçimi olan, 2000 tarihli FreeBSD özelliği. :: Jails
+2005'te çıkan, işletim sistemi düzeyinde sanallaştırma sağlayan Solaris özelliği. :: Zones
+Docker'ın çıktığı yıl. :: 2013
+Docker'ın ilk kullandığı Linux konteyner teknolojisi. :: LXC
+Kubernetes'e ilham veren Google'ın şirket içi küme yöneticisi. :: Borg
+AWS Lambda'nın kullandığı, Amazon'un hafif sanal makine izleyicisi. :: Firecracker
+Sanallaştırmayı destekleyen Intel donanım özellikleri, iki harfle kısaltılır. :: VT-x
+Sanal makineler için adres çevirisini hızlandıran, Intel'de EPT adı verilen donanım özelliği. :: İkinci düzey adres çevirisi (SLAT)
+Konuk işletim sisteminin hipervizörü doğrudan çağıracak şekilde değiştirildiği sanallaştırma tekniği. :: Paravirtualizasyon
+2003'te paravirtualizasyonu yaygınlaştıran Cambridge hipervizörü. :: Xen
+2007'den beri çekirdeğe yerleşik Linux hipervizörü. :: KVM
+Sanallaştırılabilir mimarilerin gereksinimlerini belirleyen 1974 makalesi: Popek ve bu kişi. :: Robert Goldberg
+Her kullanıcıya CMS çalıştıran bir sanal makine veren 1972 tarihli IBM işletim sistemi. :: VM/370
+Ritchie ve Thompson'ın Unix'i anlatan 1974 makalesinin yayımlandığı dergi. :: Communications of the ACM
+Dijkstra'nın kritik bölge problemini ortaya koyan 1965 makalesi. :: Solution of a Problem in Concurrent Programming Control
+Monitörleri tanımlayan iki bilgisayar bilimci: Per Brinch Hansen ve bu kişi. :: Tony Hoare
+Kilitlenmenin dört koşulunu ortaya koyan 1971 makalesi: Coffman ve diğerleri. :: System Deadlocks
+1968'de çalışma kümesi modelini öneren bilgisayar bilimci. :: Peter Denning
+1969'da FIFO'nun daha fazla çerçeveyle kötüleşebileceğini gösteren IBM araştırmacısı. :: László Bélády
+1991'de günlük yapılı dosya sistemi LFS'nin iki mucidi: Rosenblum ve bu kişi. :: John Ousterhout
+2003'te yayımlanan Google dağıtık dosya sistemi makalesi. :: Google File System (GFS)
+Plan 9'un daha da ileri taşıdığı, aygıtlara, süreçlere ve hatta ağa dosya sistemi üzerinden erişilen Unix tasarım fikri. :: Her şey bir dosyadır (everything is a file)
+Unix'in ardından gelen, adını bir filmden alan Bell Labs işletim sistemi. :: Plan 9
+Ken Thompson ve Rob Pike'ın 1992'de Plan 9 için icat ettiği metin kodlaması. :: UTF-8
+Unix zamanının saymaya başladığı başlangıç anı (epoch). :: 1 Ocak 1970
+Stephen Bourne'un Bell Labs'te yazdığı Unix kabuğu. :: Bourne kabuğu (sh)
+2019'dan beri macOS'ta varsayılan olan kabuk. :: Zsh
+Bash'in ilk çıktığı yıl. :: 1989
+Saldırganların ortam değişkenleri üzerinden komut çalıştırmasını sağlayan 2014 tarihli Bash güvenlik açığı. :: Shellshock
+Kullanıcıların root yetkisi kazanmasını sağlayan, adını bir inekten (cow) alan 2016 tarihli Linux yazınca kopyala hatası. :: Dirty COW
+Bir sıkıştırma kütüphanesinde keşfedilen ve birçok Linux dağıtımına ulaşmak üzere olan 2024 arka kapısı. :: XZ Utils arka kapısı
+Yavaş SSH girişlerini fark ederek XZ arka kapısını bulan Microsoft mühendisi. :: Andres Freund
+Dünya genelinde yaklaşık 8.5 milyon Windows bilgisayarını çökerten 2024 tarihli hatalı güncelleme. :: CrowdStrike güncellemesi
+2012'de Dosya Gezgini'ne Şerit'i (Ribbon) ve Başlangıç ekranına kutucukları getiren Windows sürümü. :: Windows 8
+macOS sürüm adları, Kaliforniya'daki bir yerin adını taşıyan bu 2013 sürümüne kadar büyük kedilerden geliyordu. :: OS X Mavericks
+Microsoft'un Windows 10 desteğini sonlandırdığı yıl. :: 2025
+BlackBerry telefonların 2013'ten itibaren kullandığı, QNX tabanlı işletim sistemi. :: BlackBerry 10
+Linux kesme işlemenin, hızlı üst yarıdan sonra kesmeler açıkken çalışan ertelenmiş kısmı. :: Alt yarı (bottom half)
+Görevleri EDF ve sabit bant genişlikli sunucu kullanarak son tarihlere göre zamanlayan Linux zamanlama sınıfı. :: SCHED_DEADLINE
+Yazmalar yeniden sıralanabildiği için bellek bariyerleri olmadan bozulan tembel başlatma kilit kalıbı. :: Çift denetimli kilitleme (double-checked locking)
+Okuyucuların hiç bloklanmadığı, ancak okurken sıra sayacı değiştiyse yeniden denediği Linux kilidi. :: Seqlock
+Çekişme olmayan kilitlerin çekirdeğe girmeden çalışmasını sağlayan, "fast userspace mutex" kısaltması Linux sistem çağrısı. :: futex
+Örneğin birçok sanal makine arasında aynı bellek sayfalarını birleştiren Linux özelliği. :: KSM (Kernel Samepage Merging)
+Konuk sanal makinedeki bir sürücünün, hipervizör geri alabilsin diye bellek ayırdığı teknik. :: Bellek balonlama (memory ballooning)
+Günlükleme yerine disk yazmalarını sıralayarak üst veriyi tutarlı tutan BSD dosya sistemi tekniği. :: Soft updates
+BSD Fast File System'de bir dosyanın inode'unu ve veri bloklarını diskte yakın bölgelerde tutma fikri. :: Silindir grupları
+Sanal sayfa numarasının bir tabloya özetlendiği (hash), büyük adres uzayları için sayfa tablosu tasarımı. :: Özetlenmiş (hashed) sayfa tablosu
+Birçok sürecin tek bir olay için uyandığı ama yalnızca birinin ilerleyebildiği sorun. :: Gürleyen sürü sorunu (thundering herd)
+Numaralı bilet almak gibi çalışan, çok süreçli karşılıklı dışlama algoritması. :: Lamport'un fırıncı algoritması
+Bu round-robin Gantt şemasındaki üç sürecin hepsi 0 anında geliyor. Ortalama tamamlanma süreleri nedir? {img:os-gantt-rr.svg} :: 28/3 (yaklaşık 9.33)
+Kesintisiz en kısa iş önce zamanlamasında bu süreçlerin ms cinsinden ortalama bekleme süresi nedir? {img:os-sched-table.svg} :: 11/3 ms (yaklaşık 3.67)
+1 KB'lık sayfalarla bu sayfa tablosuna göre 2100 sanal adresi hangi fiziksel adrese eşlenir? {img:os-page-table.svg} :: 7220
+## 500
+Sırasıyla 0 anında gelen 24, 3 ve 3 ms'lik işler için kuantumu 4 olan round robin altında milisaniye cinsinden ortalama tamamlanma süresi. :: 15.67
+Aynı round-robin örneği için milisaniye cinsinden ortalama bekleme süresi. :: 5.67
+Özgün süreç ve çocuklarında art arda üç kez fork() çağrıldığında, özgün süreç dâhil oluşturulan en fazla süreç sayısı. :: 8
+Bir program fork()'u iki kez çağırıp ardından bir kez "hello" yazdırırsa "hello" kaç kez yazdırılır? :: 4
+fork(); fork(); fork(); çalıştıktan sonra özgün sürecin çocuk sayısı. :: 3
+Bash kuralına göre, 9 numaralı sinyalle öldürülen bir süreç için kabuğun bildirdiği çıkış durumu. :: 137
+SIGTERM'in sinyal numarası. :: 15
+Linux x86'da SIGSEGV'nin sinyal numarası. :: 11
+SIGINT'in sinyal numarası. :: 2
+rwxr-x--- için sekizlik izin numarası. :: 750
+rwsr-xr-x izinleri, çalıştırılabilir bir dosyada bu özel bitin ayarlı olduğunu gösterir. :: Setuid
+/tmp'deki gibi yapışkan bitin (sticky bit) sekizlik değeri. :: 1000
+Birçok Linux sisteminde yeni dosyalara 644 veren varsayılan umask. :: 022
+4 KB bloklu ext4'te bir dosya sisteminin en büyük boyutu, eksbibayt cinsinden. :: 1
+ext4'te bir dosya adının bayt cinsinden en fazla uzunluğu. :: 255
+12 doğrudan işaretçi, bir tekli ve bir çiftli dolaylı blok, 4 KB blok ve 4 baytlık işaretçilerle ulaşılabilen en büyük dosya, yaklaşık bu kadar gigabayt. :: 4
+x86-64 sayfa tablosunun her düzeyindeki girdi sayısı. :: 512
+x86-64 sayfalamasında her düzeyi indekslemek için kullanılan sanal adres bit sayısı. :: 9
+x86-64'te beş düzeyli sayfalamayla kullanılan sanal adres bit sayısı. :: 57
+48 bitlik adreslemeyle sanal adres uzayının boyutu, tebibayt cinsinden. :: 256
+4 KB sayfalı ve 4 baytlık girdili 32 bitlik bir adres uzayı için tek düzeyli sayfa tablosunun megabayt cinsinden boyutu. :: 4
+4 KB sayfalı 32 bitlik bir adres uzayındaki sayfa sayısı. :: 1,048,576
+100 ns bellek ve 8 ms sayfa hatası hizmet süresinde etkin erişim süresini ikiye katlayan sayfa hatası oranı: kabaca bu kadar erişimde bir hata. :: 80,000
+LRU ve 3 çerçeveyle 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2 dizisi için sayfa hatası sayısı. :: 9
+Aynı dizi için optimal algoritma ve 3 çerçeveyle sayfa hatası sayısı. :: 7
+LRU ve 3 çerçeveyle 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 için sayfa hatası sayısı. :: 10
+LRU ve 4 çerçeveyle 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 için sayfa hatası sayısı. :: 8
+53'ten başlayıp 98, 183, 37, 122, 14, 124, 65 ve 67'ye FCFS ile giderken silindir cinsinden toplam kafa hareketi. :: 640
+53'ten başlayan aynı istek kuyruğu için SSTF ile silindir cinsinden toplam kafa hareketi. :: 236
+15,000 RPM'lik bir diskin bir tam dönüşünün milisaniye cinsinden süresi. :: 4
+Beş adet 4 TB diskten kurulan RAID 5'in terabayt cinsinden kullanılabilir kapasitesi. :: 16
+Altı adet 4 TB diskten kurulan RAID 6'nın terabayt cinsinden kullanılabilir kapasitesi. :: 16
+Sekiz adet 2 TB diskten kurulan RAID 10'un terabayt cinsinden kullanılabilir kapasitesi. :: 8
+Her disk yüzde 10 olasılıkla bozulursa, iki diskli RAID 0'ın bir yıl ayakta kalma olasılığı, yüzde olarak. :: 81
+Klasik sınırlı tampon (bounded-buffer) çözümündeki semafor sayısı. :: 3
+Her biri en fazla 2 kaynak isteyen 3 süreç için kilitlenmeyi garanti olarak önleyen, tek türden en az kaynak sayısı. :: 4
+Her biri en fazla 3 kaynak isteyen süreçlerin, kilitlenme olasılığı olmadan 6 özdeş kaynağı paylaşabileceği en fazla süreç sayısı. :: 2
+m kaynak türü ve n süreçle Bankacı algoritmasının her güvenlik denetimi için zaman karmaşıklığı. :: O(m × n²)
+Amdahl yasasına göre yüzde 80'i paralel olan bir programın 4 işlemcideki kuramsal en yüksek hızlanması. :: 2.5
+Yüzde 95'i paralel olan bir programın sınırsız işlemcideki kuramsal en yüksek hızlanması. :: 20
+Amdahl'a yanıt olarak hızlanmanın problem boyutuyla arttığını söyleyen yasa. :: Gustafson yasası
+Linux'taki klasik varsayılan en büyük süreç kimliği 32,768, 2'nin bu kuvvetidir. :: 15
+systemd yükselttikten sonra 64 bitlik Linux sistemlerindeki varsayılan en büyük PID değeri, 2'nin 22. kuvveti. :: 4,194,304
+Klasik Linux CFS'deki varsayılan zaman dilimi bu kadar milisaniyelik hedef gecikmeye dayanıyordu. :: 6
+Linux'ta −20'den 19'a kadar nice düzeyi sayısı. :: 40
+Linux CFS'de komşu nice düzeyleri arasındaki ağırlık oranı, kabaca. :: 1.25
+Linux'taki 1'den 99'a gerçek zamanlı öncelik düzeyi sayısı. :: 99
+32 bitlik Unix zamanının taştığı tam tarih ve UTC saati: 19 Ocak 2038, bu saatte. :: 03:14:07
+x86-64'te read'in Linux sistem çağrısı numarası. :: 0
+x86-64'te write'ın Linux sistem çağrısı numarası. :: 1
+Sistem çağrısı yapmak için kullanılan x86-64 komutu. :: syscall
+x86-64 Linux'ta sistem çağrısı numarasını tutan yazmaç. :: RAX
+32 bitlik Linux'ta sistem çağrıları için kullanılan kesme numarası. :: 0x80
+x86 işlemcilerdeki koruma halkası sayısı. :: 4
+Hipervizörün ring 0'ın altındaki ayrıcalık düzeyine gayriresmî olarak verilen ad. :: Ring −1
+Bir hipervizörün çalıştığı ARM ayrıcalık düzeyi. :: EL2
+Bir ARM işlemcide güvenilir kodu çalıştıran güvenli bölge. :: TrustZone
+Korumalı bellek alanları (enclave) oluşturan Intel özelliği. :: SGX
+Meltdown için çekirdek sayfa tablosu yalıtımı yaması bu dört harfle bilinir. :: KPTI
+Dal hedef tamponunu kandıran Spectre çeşidi. :: Varyant 2 (dal hedef enjeksiyonu)
+L1 önbelleği üzerinden SGX enclave'lerini hedef alan 2018 tarihli Intel açığı. :: Foreshadow (L1TF)
+Yakındaki satırlara tekrar tekrar erişerek DRAM'deki bitleri çeviren 2014 tarihli açık. :: Rowhammer
+Veriyi kullanıcı alanı tamponları olmadan çekirdek içinde bir dosyadan bir sokete kopyalayan Linux sistem çağrısı. :: sendfile
+Bir iş parçacığının hazır olma bildirimleriyle birçok bağlantıyı yönettiği G/Ç modeli. :: Olay güdümlü (reactor)
+Dan Kegel'in 1999'da adlandırdığı, aynı anda on bin bağlantıya hizmet etme sorunu. :: C10k sorunu
+epoll'un BSD'deki karşılığı. :: kqueue
+Windows 11 ile gelen, io_uring'in Windows'taki karşılığı. :: IoRing
+Tamamlama portlarına dayalı Windows G/Ç modeli. :: IOCP
+Bir sürecin yaptığı sistem çağrılarını izleyen Linux aracı. :: strace
+CPU yığınlarını ve donanım sayaçlarını örnekleyen Linux performans aracı. :: perf
+Brendan Gregg'in icat ettiği yığın örnekleri grafiği. :: Alev grafiği (flame graph)
+Çökme dökümlerini incelemek için kullanılan Windows hata ayıklama aracı. :: WinDbg
+Bellek hatalarını hızla bulan, Google'ın derleyici tabanlı aracı, dört harfle kısaltılır. :: ASan (AddressSanitizer)
+x86-64'te tipik bir Linux çekirdek yığınının bayt sayısı. :: 16,384
+Birçok Linux sisteminde ana iş parçacığının megabayt cinsinden varsayılan yığın boyutu. :: 8
+Birçok modern çekirdeğin birinci düzey veri TLB'sindeki girdi sayısı, kabaca. :: 64
+Dört düzeyli sayfalamalı x86-64'te, önbellekler devreye girmeden bir TLB ıskasının bellek başvurusu cinsinden maliyeti. :: 4
+Klasik Unix'te bir sürecin daha fazla öbek (heap) belleği ayırmak için kullandığı sistem çağrısı. :: brk (sbrk)
+Yüzde 50 kuralına göre first fit ile belleğin yaklaşık bu kesri dış parçalanmaya gidebilir. :: Üçte bir
+Lampson ve Redell'in Mesa dilindeki monitörleri anlatan makalesi bu yıl yayımlandı. :: 1980
+QNX'in yaratıldığı ülke. :: Kanada
+FIFO ve 3 çerçeveyle 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2 için sayfa hatası sayısı. :: 10
+SIGHUP'ın sinyal numarası. :: 1
+Standart bir Linux kullanıcı kimliğindeki bit sayısı. :: 32
+0, 1, 2 ve 3 ms'de gelen, çalışma süreleri 8, 4, 9 ve 5 ms olan işler için SRTF altında ms cinsinden ortalama bekleme süresi. :: 6.5
+Hepsi 0 anında gelen, çalışma süreleri 10, 1, 2, 1, 5 ve öncelikleri 3, 1, 4, 5, 2 (1 en yüksek) olan işler için kesintisiz öncelik zamanlamasında ms cinsinden ortalama bekleme süresi. :: 8.2
+Tam olarak iki görev için hız monotonik kullanım sınırı, bir ondalık basamaklı yüzde olarak. :: 82.8
+Yüzde 98 TLB isabet oranı, 20 ns TLB, 100 ns bellek ve iki düzeyli sayfa tablosuyla ns cinsinden etkin erişim süresi. :: 124
+4 KB sayfalı klasik 32 bitlik x86 iki düzeyli sayfalamada sayfa dizini indeksi için kullanılan bit sayısı. :: 10
+98, 183, 37, 122, 14, 124, 65 ve 67 istekleri için 53'ten 0'a doğru hareket eden LOOK ile silindir cinsinden toplam kafa hareketi. :: 208
+Optimal algoritma ve 3 çerçeveyle 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 için sayfa hatası sayısı. :: 7
+Bir program fork() && fork() || fork(); çalıştırıp ardından bir kez "X" yazdırırsa "X" kaç kez yazdırılır? :: 5
+Bellek çitleri (fence) eklenmezse Peterson algoritmasının modern çok çekirdekli işlemcilerde başarısız olabilmesinin nedeni. :: Bellek yeniden sıralaması (store-load)
+Linux CFS'nin görevin ağırlığıyla ters orantılı olarak ilerlettiği ve sıradaki görevi seçmek için kullandığı görev başına değer. :: vruntime (sanal çalışma süresi)
+Linux CFS'nin nice değeri 0 olan bir göreve verdiği yük ağırlığı. :: 1024
+Üst düzey sayfa tablosunun fiziksel adresini tutan x86-64 denetim yazmacı. :: CR3
+Bir sayfa hatasından sonra hataya yol açan adresi tutan x86 denetim yazmacı. :: CR2
+Bir extent ağacı gerekmeden önce bir ext4 inode'unun 60 baytlık blok alanına doğrudan sığan extent sayısı. :: 4
+Bir TLB'nin birden çok adres uzayının girdilerini aynı anda tutmasını sağlayan, x86'da PCID denen etiket. :: ASID (adres uzayı kimliği)
+ps'nin, genellikle G/Ç bekleyen kesintisiz uykudaki bir görev için gösterdiği süreç durum kodu. :: D
+En kısa kalan süre önce (kesintili SJF) zamanlamasında bu süreçlerin ms cinsinden ortalama bekleme süresi nedir? {img:os-sched-table.svg} :: 8/3 ms (yaklaşık 2.67)

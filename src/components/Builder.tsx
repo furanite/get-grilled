@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Category, CategorySummary, Lang, PackGroup, PoolEdit, Question } from '../lib/types'
-import { LEVEL_NAMES, LEVEL_NAMES_AR, VALUES } from '../lib/types'
+import { VALUES, levelNamesOf } from '../lib/types'
 import type { Strings } from '../lib/i18n'
 import { num, qCount } from '../lib/i18n'
 import { CLUE_SECS, LIMITS, applyPool, emptyPool, exportCategory, poolCounts } from '../lib/game'
@@ -9,6 +9,9 @@ import { uid } from '../lib/store'
 import { burstAt } from '../lib/fx'
 import { diagramSrc, fileToDiagram } from '../lib/diagram'
 import { mergeOpened, parseQuestionFile } from '../lib/studyset'
+import { isRtl, nameOf } from '../lib/lang'
+
+const COPY_WORD: Record<Lang, string> = { en: 'copy', ar: 'نسخة', ur: 'نقل', tr: 'kopya' }
 
 interface Props {
   t: Strings
@@ -56,7 +59,7 @@ export default function Builder({ t, lang, index, custom, setCustom, pools, setP
   const update = (cat: Category) => setCustom(custom.map((c) => (c.id === cat.id ? cat : c)))
 
   const create = () => {
-    const cat: Category = { id: uid(), name: lang === 'ar' ? 'فئة جديدة' : 'New category', builtIn: false, levels: [[], [], [], [], []] }
+    const cat: Category = { id: uid(), name: t.newCategory, builtIn: false, levels: [[], [], [], [], []] }
     setCustom([...custom, cat])
     setSelected(cat.id)
     setOpenGroups((g) => (g.includes('custom') ? g : [...g, 'custom']))
@@ -67,7 +70,7 @@ export default function Builder({ t, lang, index, custom, setCustom, pools, setP
     const played = applyPool(src, pools[src.id])
     const cat: Category = {
       id,
-      name: `${src.name} (${lang === 'ar' ? 'نسخة' : 'copy'})`,
+      name: `${src.name} (${COPY_WORD[lang]})`,
       nameAr: src.nameAr,
       builtIn: false,
       levels: played.levels.map((l, li) => l.map((q, qi) => ({ ...q, id: `${id}-${li}-${qi}` }))),
@@ -116,7 +119,7 @@ export default function Builder({ t, lang, index, custom, setCustom, pools, setP
     const inPlay = sum(poolCounts(counts, edit))
     return (
       <button key={c.id} className="cat-item" aria-current={selected === c.id} onClick={() => setSelected(c.id)} data-cat-item={c.id}>
-        <b>{lang === 'ar' && c.nameAr ? c.nameAr : c.name}</b>
+        <b>{nameOf(c, lang)}</b>
         <small>{edit ? `${num(inPlay, lang)} ${t.inPlay}` : qCount(sum(counts), lang)}</small>
       </button>
     )
@@ -148,7 +151,7 @@ export default function Builder({ t, lang, index, custom, setCustom, pools, setP
       <div className="builder-top">
         <button className="btn alt back-btn" onClick={onBack} data-testid="builder-back">
           <span aria-hidden="true" className="back-arrow">
-            {lang === 'ar' ? '→' : '←'}
+            {isRtl(lang) ? '→' : '←'}
           </span>{' '}
           {t.back}
         </button>
@@ -250,7 +253,7 @@ function Editor({ t, lang, cat, index, pool, onPool, onChange, onDuplicate, onEx
   const [openLevels, setOpenLevels] = useState<number[]>([0])
   const [confirmReset, setConfirmReset] = useState(false)
   const imgRef = useRef<HTMLInputElement>(null)
-  const levelNames = lang === 'ar' ? LEVEL_NAMES_AR : LEVEL_NAMES
+  const levelNames = levelNamesOf(lang)
   const builtIn = cat.builtIn
   const edit = pool ?? emptyPool()
   const LIMIT = 60
@@ -354,7 +357,7 @@ function Editor({ t, lang, cat, index, pool, onPool, onChange, onDuplicate, onEx
     <div className="stack">
       <div className="row" style={{ justifyContent: 'space-between' }}>
         {builtIn ? (
-          <h2>{lang === 'ar' && cat.nameAr ? cat.nameAr : cat.name}</h2>
+          <h2>{nameOf(cat, lang)}</h2>
         ) : (
           <div className="stack" style={{ gap: 8, flex: 1, minWidth: 0 }}>
             <input className="input" id="cat-name" value={cat.name} maxLength={40} aria-label={t.catName} onChange={(e) => onChange({ ...cat, name: e.target.value })} style={{ fontFamily: 'var(--fd)', fontSize: 22 }} />
@@ -590,7 +593,7 @@ function Borrow({ t, lang, index, target, level, setLevel, existing, onAdd }: Bo
   const [src, setSrc] = useState<Category | null>(null)
   const [ticked, setTicked] = useState<string[]>([])
   const [find, setFind] = useState('')
-  const levelNames = lang === 'ar' ? LEVEL_NAMES_AR : LEVEL_NAMES
+  const levelNames = levelNamesOf(lang)
 
   useEffect(() => {
     setSrc(null)
@@ -622,7 +625,7 @@ function Borrow({ t, lang, index, target, level, setLevel, existing, onAdd }: Bo
               <option value="">{t.borrowPick}</option>
               {sources.map((c) => (
                 <option key={c.id} value={c.id}>
-                  {lang === 'ar' && c.nameAr ? c.nameAr : c.name}
+                  {nameOf(c, lang)}
                 </option>
               ))}
             </select>

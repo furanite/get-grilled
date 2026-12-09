@@ -1,0 +1,259 @@
+# Arabic for geen2211-2matlab-7-functions.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: MATLAB: الدوال
+## 100
+في MATLAB، الكلمة المحجوزة التي يبدأ بها تعريف الدالة. :: function
+في MATLAB، امتداد الملف المستخدم لملفات الدوال وملفات السكربت معًا. :: .m
+في MATLAB، اسم الملف الذي يجب حفظ الدالة squareNum فيه. :: squareNum.m
+في MATLAB، الكلمة المحجوزة التي تُغلق تعريف الدالة squareNum. :: end
+في MATLAB، متغير الإخراج في function result = squareNum(x). :: result
+في MATLAB، وسيط الإدخال في function result = squareNum(x). :: x
+في MATLAB، اسم الدالة في function result = squareNum(x). :: squareNum
+في MATLAB، القيمة المخزنة بواسطة result = squareNum(4)، حيث تُرجع squareNum القيمة x^2. :: 16
+في MATLAB، السطر في squareNum.m الذي يحتوي على عملية الحساب. :: result = x^2;
+في MATLAB، الكلمة المحجوزة التي يبدأ بها السطر الأول من squareNum.m. :: function
+في MATLAB، متغير الشريحة الذي يستقبل قيمة squareNum(4). :: result
+في MATLAB، لماذا تكتب الشريحة شيفرة squareNum بعد علامات % في السكربت؟ :: لأنها تعليقات: الشيفرة مكانها ملف مستقل هو squareNum.m
+في MATLAB، متغير الإخراج في السطر function result = cubeNum(x). :: result
+في MATLAB، قيمة squareNum(27)، حيث تُرجع squareNum القيمة x^2. :: 729
+في MATLAB، اسم الملف الذي يجب حفظ function result = cubeVolume(r) فيه. :: cubeVolume.m
+في MATLAB، وسيط الإدخال في السطر function p = cubeVolume(len). :: len
+في MATLAB، قيمة squareNum(5)، حيث تُرجع squareNum القيمة x^2. :: 25
+في MATLAB، الدالة المدمجة التي تُرجع الجذر التربيعي. :: sqrt
+في MATLAB، الدالة المدمجة التي تُرجع القيمة المطلقة. :: abs
+في MATLAB، اسم الملف الذي يجب حفظ function value = toKelvin(w) فيه. :: toKelvin.m
+في MATLAB، وسيط الإدخال في السطر function y = sumTo(r). :: r
+في MATLAB، قيمة squareNum(20)، حيث تُرجع squareNum القيمة x^2. :: 400
+في MATLAB، اسم الملف الذي يجب حفظ function value = scoreBonus(a) فيه. :: scoreBonus.m
+في MATLAB، وسيط الإدخال في السطر function v = plusOne(r). :: r
+في MATLAB، الرمز الذي يبدأ به سطر التعليق في ملف الدالة. :: % (علامة النسبة المئوية)
+في MATLAB، قيمة squareNum(14)، حيث تُرجع squareNum القيمة x^2. :: 196
+في MATLAB، اسم الملف الذي يجب حفظ function answer = doubleIt(w) فيه. :: doubleIt.m
+في MATLAB، وسيط الإدخال في السطر function y = kineticE(a). :: a
+في MATLAB، الأقواس التي تحيط بالمدخلات عند استدعاء دالة، كما في squareNum(4). :: الأقواس الهلالية ( )
+في MATLAB، القيم التي تمررها إلى الدالة عند استدعائها. :: وسائط الإدخال (Input arguments)
+في MATLAB، القيم التي تُعيدها الدالة إلى الجهة التي استدعتها. :: وسائط الإخراج (Output arguments)
+في MATLAB، قيمة squareNum(23)، حيث تُرجع squareNum القيمة x^2. :: 529
+في MATLAB، اسم الملف الذي يجب حفظ function answer = areaRect(a) فيه. :: areaRect.m
+في MATLAB، متغير الإخراج في السطر function result = plusOne(n). :: result
+في MATLAB، قيمة squareNum(3)، حيث تُرجع squareNum القيمة x^2. :: 9
+في MATLAB، اسم الملف الذي يجب حفظ function p = magnitudeOf(r) فيه. :: magnitudeOf.m
+في MATLAB، متغير الإخراج في السطر function result = countUp(k). :: result
+في MATLAB، قيمة squareNum(29)، حيث تُرجع squareNum القيمة x^2. :: 841
+في MATLAB، اسم الملف الذي يجب حفظ function result = plusOne(n) فيه. :: plusOne.m
+في MATLAB، وسيط الإدخال في السطر function p = getMax(n). :: n
+في MATLAB، قيمة squareNum(9)، حيث تُرجع squareNum القيمة x^2. :: 81
+في MATLAB، اسم الملف الذي يجب حفظ function v = countUp(a) فيه. :: countUp.m
+في MATLAB، اسم الدالة في السطر function r = toKelvin(k). :: toKelvin
+في MATLAB، اسم الملف الذي يجب حفظ function answer = circleArea(d) فيه. :: circleArea.m
+في MATLAB، اسم الدالة في السطر function answer = magnitudeOf(k). :: magnitudeOf
+في MATLAB، اسم الملف الذي يجب حفظ function answer = countUp(t) فيه. :: countUp.m
+في MATLAB، وسيط الإدخال في السطر function v = stepCount(w). :: w
+في MATLAB، قيمة squareNum(6)، حيث تُرجع squareNum القيمة x^2. :: 36
+في MATLAB، اسم الملف الذي يجب حفظ function answer = lineValue(x) فيه. :: lineValue.m
+في MATLAB، متغير الإخراج في السطر function result = doubleIt(x). :: result
+في MATLAB، اسم الملف الذي يجب حفظ function area = speedCalc(w) فيه. :: speedCalc.m
+## 200
+في MATLAB، السطر الأول لدالة اسمها area تستقبل r وتُرجع A. :: function A = area(r)
+في MATLAB، قيمة plus4(8) للدالة function y = plus4(x), y = x + 4; end :: 12
+في MATLAB، السطر الأول لدالة اسمها netForce تستقبل t وتُرجع p. :: function p = netForce(t)
+في MATLAB، قيمة cube(2) للدالة function y = cube(x) y = x^3; end. :: 8
+في MATLAB، قيمة y بعد تنفيذ y = squareNum(14) + 6;، حيث تُرجع squareNum القيمة x^2. :: 202
+في MATLAB، قيمة cubeNum(4) للدالة function v = cubeNum(s), v = s^3; end :: 64
+في MATLAB، قيمة plus7(7) للدالة function y = plus7(x), y = x + 7; end :: 14
+في MATLAB، السطر الأول لدالة اسمها magnitudeOf تستقبل x وتُرجع r. :: function r = magnitudeOf(x)
+في MATLAB، قيمة y بعد تنفيذ y = squareNum(8) + 6;، حيث تُرجع squareNum القيمة x^2. :: 70
+في MATLAB، قيمة cubeNum(9) للدالة function v = cubeNum(s), v = s^3; end :: 729
+في MATLAB، قيمة times2(18) للدالة function y = times2(x), y = x * 2; end :: 36
+في MATLAB، السطر الأول لدالة اسمها halfPlus تستقبل w وتُرجع result. :: function result = halfPlus(w)
+في MATLAB، قيمة y بعد تنفيذ y = squareNum(6) + 7;، حيث تُرجع squareNum القيمة x^2. :: 43
+في MATLAB، قيمة cubeNum(5) للدالة function v = cubeNum(s), v = s^3; end :: 125
+في MATLAB، قيمة plus4(4) للدالة function y = plus4(x), y = x + 4; end :: 8
+في MATLAB، السطر الأول لدالة اسمها tripleSum تستقبل n وتُرجع r. :: function r = tripleSum(n)
+في MATLAB، قيمة y بعد تنفيذ y = squareNum(15) + 6;، حيث تُرجع squareNum القيمة x^2. :: 231
+في MATLAB، قيمة cubeVolume(9) للدالة function v = cubeVolume(s), v = s^3; end :: 729
+في MATLAB، قيمة plus6(7) للدالة function y = plus6(x), y = x + 6; end :: 13
+في MATLAB، السطر الأول لدالة اسمها cubeNum تستقبل k وتُرجع value. :: function value = cubeNum(k)
+في MATLAB، قيمة y بعد تنفيذ y = squareNum(6) + 4;، حيث تُرجع squareNum القيمة x^2. :: 40
+في MATLAB، قيمة times8(3) للدالة function y = times8(x), y = x * 8; end :: 24
+في MATLAB، السطر الأول لدالة اسمها scoreBonus تستقبل x وتُرجع answer. :: function answer = scoreBonus(x)
+في MATLAB، قيمة y بعد تنفيذ y = squareNum(2) + 1;، حيث تُرجع squareNum القيمة x^2. :: 5
+في MATLAB، قيمة cubeNum(3) للدالة function v = cubeNum(s), v = s^3; end :: 27
+في MATLAB، قيمة plus6(17) للدالة function y = plus6(x), y = x + 6; end :: 23
+في MATLAB، السطر الأول لدالة اسمها doubleIt تستقبل w وتُرجع result. :: function result = doubleIt(w)
+في MATLAB، قيمة y بعد تنفيذ y = squareNum(4) + 5;، حيث تُرجع squareNum القيمة x^2. :: 21
+في MATLAB، قيمة cubeNum(2) للدالة function v = cubeNum(s), v = s^3; end :: 8
+في MATLAB، القاعدة التي تربط اسم ملف الدالة باسم دالته الرئيسية. :: يجب أن يتطابقا (squareNum.m يحتوي squareNum)
+في MATLAB، قيمة plus7(3) للدالة function y = plus7(x), y = x + 7; end :: 10
+في MATLAB، السطر الأول لدالة اسمها speedCalc تستقبل a وتُرجع v. :: function v = speedCalc(a)
+في MATLAB، قيمة y بعد تنفيذ y = squareNum(10) + 4;، حيث تُرجع squareNum القيمة x^2. :: 104
+في MATLAB، قيمة times6(13) للدالة function y = times6(x), y = x * 6; end :: 78
+في MATLAB، السطر الأول لدالة اسمها countUp تستقبل k وتُرجع p. :: function p = countUp(k)
+في MATLAB، قيمة y بعد تنفيذ y = squareNum(14) + 4;، حيث تُرجع squareNum القيمة x^2. :: 200
+في MATLAB، قيمة cubeNum(6) للدالة function v = cubeNum(s), v = s^3; end :: 216
+في MATLAB، قيمة times5(7) للدالة function y = times5(x), y = x * 5; end :: 35
+في MATLAB، السطر الأول لدالة اسمها boxVolume تستقبل t وتُرجع r. :: function r = boxVolume(t)
+في MATLAB، قيمة y بعد تنفيذ y = squareNum(7) + 6;، حيث تُرجع squareNum القيمة x^2. :: 55
+في MATLAB، قيمة cubeVolume(3) للدالة function v = cubeVolume(s), v = s^3; end :: 27
+في MATLAB، قيمة times12(13) للدالة function y = times12(x), y = x * 12; end :: 156
+في MATLAB، السطر الأول لدالة اسمها magnitudeOf تستقبل len وتُرجع result. :: function result = magnitudeOf(len)
+في MATLAB، قيمة y بعد تنفيذ y = squareNum(3) + 7;، حيث تُرجع squareNum القيمة x^2. :: 16
+في MATLAB، قيمة times4(4) للدالة function y = times4(x), y = x * 4; end :: 16
+في MATLAB، السطر الأول لدالة اسمها plusOne تستقبل k وتُرجع y. :: function y = plusOne(k)
+في MATLAB، قيمة y بعد تنفيذ y = squareNum(8) + 3;، حيث تُرجع squareNum القيمة x^2. :: 67
+في MATLAB، قيمة plus4(6) للدالة function y = plus4(x), y = x + 4; end :: 10
+في MATLAB، السطر الأول لدالة اسمها getMax تستقبل w وتُرجع p. :: function p = getMax(w)
+في MATLAB، قيمة y بعد تنفيذ y = squareNum(12) + 3;، حيث تُرجع squareNum القيمة x^2. :: 147
+## 300
+في MATLAB، قيمة squareNum(7) + squareNum(10)، حيث تُرجع squareNum القيمة x^2. :: 149
+في MATLAB، قيمة squareNum(squareNum(5))، حيث تُرجع squareNum القيمة x^2. :: 625
+في MATLAB، قيمة magnitudeOf(9 + 12i) للدالة function m = magnitudeOf(z), m = abs(z); end :: 15
+في MATLAB، قيمة rootOf(256) للدالة function r = rootOf(x), r = sqrt(x) * 2; end :: 32
+في MATLAB، قيمة isAbove(7) للدالة function t = isAbove(x), t = (x > 24); end :: 0 (خطأ)
+في MATLAB، قيمة gradeOf(94) للدالة function p = gradeOf(g), if (g >= 94), p = 3; elseif (g >= 61), p = 2; else, p = 1; end end :: 3
+في MATLAB، قيمة clampVal(21) للدالة function r = clampVal(x), if (x > 16), r = 16; else, r = x; end end :: 16
+في MATLAB، قيمة squareNum(10) + squareNum(7)، حيث تُرجع squareNum القيمة x^2. :: 149
+في MATLAB، قيمة squareNum(squareNum(3))، حيث تُرجع squareNum القيمة x^2. :: 81
+في MATLAB، قيمة rootOf(4) للدالة function r = rootOf(x), r = sqrt(x) * 3; end :: 6
+في MATLAB، قيمة isAbove(30) للدالة function t = isAbove(x), t = (x > 10); end :: 1 (صحيح)
+في MATLAB، قيمة gradeOf(78) للدالة function p = gradeOf(g), if (g >= 93), p = 3; elseif (g >= 55), p = 2; else, p = 1; end end :: 2
+في MATLAB، قيمة clampVal(20) للدالة function r = clampVal(x), if (x > 6), r = 6; else, r = x; end end :: 6
+في MATLAB، قيمة squareNum(10) + squareNum(3)، حيث تُرجع squareNum القيمة x^2. :: 109
+في MATLAB، قيمة squareNum(squareNum(4))، حيث تُرجع squareNum القيمة x^2. :: 256
+في MATLAB، قيمة magnitudeOf(8 + 15i) للدالة function m = magnitudeOf(z), m = abs(z); end :: 17
+في MATLAB، قيمة isAbove(17) للدالة function t = isAbove(x), t = (x > 16); end :: 1 (صحيح)
+في MATLAB، قيمة gradeOf(50) للدالة function p = gradeOf(g), if (g >= 91), p = 3; elseif (g >= 73), p = 2; else, p = 1; end end :: 1
+في MATLAB، قيمة clampVal(21) للدالة function r = clampVal(x), if (x > 15), r = 15; else, r = x; end end :: 15
+في MATLAB، قيمة f(4) للدالة function r = f(n) r = 0; for k = 1:n r = r + k; end end. :: 10
+في MATLAB، قيمة squareNum(12) + squareNum(6)، حيث تُرجع squareNum القيمة x^2. :: 180
+في MATLAB، قيمة squareNum(squareNum(2))، حيث تُرجع squareNum القيمة x^2. :: 16
+في MATLAB، قيمة magnitudeOf(6 + 8i) للدالة function m = magnitudeOf(z), m = abs(z); end :: 10
+في MATLAB، قيمة rootOf(64) للدالة function r = rootOf(x), r = sqrt(x) * 4; end :: 32
+في MATLAB، قيمة isAbove(14) للدالة function t = isAbove(x), t = (x > 14); end :: 0 (خطأ)
+في MATLAB، قيمة gradeOf(44) للدالة function p = gradeOf(g), if (g >= 93), p = 3; elseif (g >= 58), p = 2; else, p = 1; end end :: 1
+في MATLAB، قيمة clampVal(15) للدالة function r = clampVal(x), if (x > 7), r = 7; else, r = x; end end :: 7
+في MATLAB، قيمة squareNum(5) + squareNum(2)، حيث تُرجع squareNum القيمة x^2. :: 29
+في MATLAB، قيمة rootOf(121) للدالة function r = rootOf(x), r = sqrt(x) * 3; end :: 33
+في MATLAB، قيمة isAbove(25) للدالة function t = isAbove(x), t = (x > 18); end :: 1 (صحيح)
+في MATLAB، قيمة gradeOf(40) للدالة function p = gradeOf(g), if (g >= 93), p = 3; elseif (g >= 73), p = 2; else, p = 1; end end :: 1
+في MATLAB، قيمة clampVal(3) للدالة function r = clampVal(x), if (x > 17), r = 17; else, r = x; end end :: 3
+في MATLAB، قيمة squareNum(2) + squareNum(7)، حيث تُرجع squareNum القيمة x^2. :: 53
+في MATLAB، قيمة magnitudeOf(20 + 21i) للدالة function m = magnitudeOf(z), m = abs(z); end :: 29
+في MATLAB، قيمة rootOf(64) للدالة function r = rootOf(x), r = sqrt(x) * 2; end :: 16
+في MATLAB، قيمة isAbove(15) للدالة function t = isAbove(x), t = (x > 9); end :: 1 (صحيح)
+في MATLAB، قيمة gradeOf(73) للدالة function p = gradeOf(g), if (g >= 84), p = 3; elseif (g >= 64), p = 2; else, p = 1; end end :: 2
+في MATLAB، قيمة clampVal(26) للدالة function r = clampVal(x), if (x > 14), r = 14; else, r = x; end end :: 14
+في MATLAB، قيمة squareNum(6) + squareNum(10)، حيث تُرجع squareNum القيمة x^2. :: 136
+في MATLAB، قيمة rootOf(81) للدالة function r = rootOf(x), r = sqrt(x) * 5; end :: 45
+في MATLAB، قيمة isAbove(6) للدالة function t = isAbove(x), t = (x > 15); end :: 0 (خطأ)
+في MATLAB، قيمة gradeOf(70) للدالة function p = gradeOf(g), if (g >= 92), p = 3; elseif (g >= 62), p = 2; else, p = 1; end end :: 2
+في MATLAB، قيمة clampVal(2) للدالة function r = clampVal(x), if (x > 5), r = 5; else, r = x; end end :: 2
+في MATLAB، قيمة squareNum(4) + squareNum(2)، حيث تُرجع squareNum القيمة x^2. :: 20
+في MATLAB، قيمة rootOf(289) للدالة function r = rootOf(x), r = sqrt(x) * 4; end :: 68
+في MATLAB، قيمة isAbove(26) للدالة function t = isAbove(x), t = (x > 24); end :: 1 (صحيح)
+في MATLAB، قيمة gradeOf(89) للدالة function p = gradeOf(g), if (g >= 92), p = 3; elseif (g >= 69), p = 2; else, p = 1; end end :: 2
+في MATLAB، قيمة clampVal(29) للدالة function r = clampVal(x), if (x > 20), r = 20; else, r = x; end end :: 20
+في MATLAB، قيمة squareNum(4) + squareNum(7)، حيث تُرجع squareNum القيمة x^2. :: 65
+في MATLAB، قيمة rootOf(100) للدالة function r = rootOf(x), r = sqrt(x) * 2; end :: 20
+في MATLAB، قيمة isAbove(23) للدالة function t = isAbove(x), t = (x > 9); end :: 1 (صحيح)
+## 400
+في MATLAB، قيمة stepCount(4) للدالة function n = stepCount(x), n = 0; while (x < 283), x = x * 2; n = n + 1; end end :: 7
+في MATLAB، قيمة addC(addC(9)) للدالة function y = addC(x), y = x + 5; end :: 19
+في MATLAB، قيمة powerOf(4) للدالة function p = powerOf(n), p = 1; for k = 1:n, p = p * 4; end end :: 256
+في MATLAB، قيمة countBig([4 3 24 5 12]) للدالة function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 8), c = c + 1; end, end end :: 2
+في MATLAB، ماذا يعرض if (squareNum(12) > 50), disp('over'), else, disp('under'), end، حيث تُرجع squareNum القيمة x^2؟ :: over
+في MATLAB، قيمة sumTo(8) للدالة function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 36
+في MATLAB، قيمة prodTo(6) للدالة function p = prodTo(n), p = 1; for k = 1:n, p = p * k; end end :: 720
+في MATLAB، قيمة stepCount(1) للدالة function n = stepCount(x), n = 0; while (x < 230), x = x * 2; n = n + 1; end end :: 8
+في MATLAB، قيمة addC(addC(7)) للدالة function y = addC(x), y = x + 5; end :: 17
+في MATLAB، قيمة powerOf(6) للدالة function p = powerOf(n), p = 1; for k = 1:n, p = p * 2; end end :: 64
+في MATLAB، قيمة countBig([27 8 20 9 23]) للدالة function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 12), c = c + 1; end, end end :: 3
+في MATLAB، ماذا يعرض if (squareNum(2) > 44), disp('big'), else, disp('small'), end، حيث تُرجع squareNum القيمة x^2؟ :: small
+في MATLAB، قيمة sumTo(12) للدالة function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 78
+في MATLAB، قيمة prodTo(5) للدالة function p = prodTo(n), p = 1; for k = 1:n, p = p * k; end end :: 120
+في MATLAB، قيمة stepCount(2) للدالة function n = stepCount(x), n = 0; while (x < 101), x = x * 2; n = n + 1; end end :: 6
+في MATLAB، قيمة addC(addC(6)) للدالة function y = addC(x), y = x + 5; end :: 16
+في MATLAB، قيمة powerOf(2) للدالة function p = powerOf(n), p = 1; for k = 1:n, p = p * 2; end end :: 4
+في MATLAB، قيمة countBig([8 28 29 5 18]) للدالة function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 21), c = c + 1; end, end end :: 2
+في MATLAB، ماذا يعرض if (squareNum(10) > 26), disp('high'), else, disp('low'), end، حيث تُرجع squareNum القيمة x^2؟ :: high
+في MATLAB، قيمة sumTo(5) للدالة function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 15
+في MATLAB، قيمة stepCount(2) للدالة function n = stepCount(x), n = 0; while (x < 141), x = x * 2; n = n + 1; end end :: 7
+في MATLAB، قيمة addC(addC(8)) للدالة function y = addC(x), y = x + 5; end :: 18
+في MATLAB، قيمة powerOf(3) للدالة function p = powerOf(n), p = 1; for k = 1:n, p = p * 3; end end :: 27
+في MATLAB، قيمة countBig([9 9 19 23 26]) للدالة function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 9), c = c + 1; end, end end :: 3
+في MATLAB، ماذا يعرض if (squareNum(9) > 116), disp('big'), else, disp('small'), end، حيث تُرجع squareNum القيمة x^2؟ :: small
+في MATLAB، قيمة sumTo(9) للدالة function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 45
+في MATLAB، قيمة prodTo(4) للدالة function p = prodTo(n), p = 1; for k = 1:n, p = p * k; end end :: 24
+في MATLAB، قيمة stepCount(2) للدالة function n = stepCount(x), n = 0; while (x < 320), x = x * 2; n = n + 1; end end :: 8
+في MATLAB، قيمة addC(addC(2)) للدالة function y = addC(x), y = x + 7; end :: 16
+في MATLAB، قيمة countBig([7 12 14 30 16]) للدالة function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 12), c = c + 1; end, end end :: 3
+في MATLAB، ماذا يعرض if (squareNum(4) > 52), disp('over'), else, disp('under'), end، حيث تُرجع squareNum القيمة x^2؟ :: under
+في MATLAB، قيمة prodTo(3) للدالة function p = prodTo(n), p = 1; for k = 1:n, p = p * k; end end :: 6
+في MATLAB، قيمة stepCount(3) للدالة function n = stepCount(x), n = 0; while (x < 224), x = x * 2; n = n + 1; end end :: 7
+في MATLAB، قيمة addC(addC(5)) للدالة function y = addC(x), y = x + 5; end :: 15
+في MATLAB، قيمة powerOf(4) للدالة function p = powerOf(n), p = 1; for k = 1:n, p = p * 3; end end :: 81
+في MATLAB، قيمة countBig([6 30 23 22 1]) للدالة function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 11), c = c + 1; end, end end :: 3
+في MATLAB، قيمة y بعد أن ينفذ سكربت الأوامر x = 4; y = squareNum(x) + x;، حيث تُرجع squareNum القيمة x^2. :: 20
+في MATLAB، ماذا يعرض if (squareNum(4) > 40), disp('high'), else, disp('low'), end، حيث تُرجع squareNum القيمة x^2؟ :: low
+في MATLAB، قيمة sumTo(4) للدالة function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 10
+في MATLAB، قيمة prodTo(7) للدالة function p = prodTo(n), p = 1; for k = 1:n, p = p * k; end end :: 5040
+في MATLAB، قيمة stepCount(5) للدالة function n = stepCount(x), n = 0; while (x < 356), x = x * 2; n = n + 1; end end :: 7
+في MATLAB، قيمة addC(addC(8)) للدالة function y = addC(x), y = x + 4; end :: 16
+في MATLAB، قيمة countBig([19 6 22 3 28]) للدالة function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 15), c = c + 1; end, end end :: 3
+في MATLAB، ماذا يعرض if (squareNum(7) > 42), disp('big'), else, disp('small'), end، حيث تُرجع squareNum القيمة x^2؟ :: big
+في MATLAB، قيمة sumTo(10) للدالة function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 55
+في MATLAB، قيمة stepCount(2) للدالة function n = stepCount(x), n = 0; while (x < 362), x = x * 2; n = n + 1; end end :: 8
+في MATLAB، قيمة powerOf(2) للدالة function p = powerOf(n), p = 1; for k = 1:n, p = p * 3; end end :: 9
+في MATLAB، قيمة countBig([15 27 10 12 15]) للدالة function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 15), c = c + 1; end, end end :: 1
+في MATLAB، ماذا يعرض if (squareNum(6) > 110), disp('over'), else, disp('under'), end، حيث تُرجع squareNum القيمة x^2؟ :: under
+في MATLAB، قيمة sumTo(11) للدالة function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 66
+## 500
+في MATLAB، قيمة t بعد تنفيذ t = 0; for k = 1:4, t = t + times4(k); end، مع الدالة function y = times4(x), y = x * 4; end :: 40
+في MATLAB، قيمة cmp(8 + 18i) للدالة function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 3
+في MATLAB، قيمة k بعد تنفيذ k = 0; while (squareNum(k + 1) <= 792), k = k + 1; end، حيث تُرجع squareNum القيمة x^2. :: 28
+في MATLAB، قيمة fibStep(4) للدالة function b = fibStep(n), a = 1; b = 1; for k = 1:n, t = a + b; a = b; b = t; end end :: 8
+في MATLAB، قيمة squareNum(scale(3)) للدالة function y = scale(x), y = x * 4; end، مع squareNum التي تُرجع x^2. :: 144
+في MATLAB، قيمة scale(squareNum(4)) للدالة function y = scale(x), y = x + 5; end، مع squareNum التي تُرجع x^2. :: 21
+في MATLAB، قيمة sumSq(6) للدالة function s = sumSq(n), s = 0; for k = 1:n, s = s + squareNum(k); end end، مع squareNum التي تُرجع x^2. :: 91
+في MATLAB، قيمة getMax([39 16 35 80 50]) للدالة function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 80
+في MATLAB، قيمة firstOver(40) للدالة function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 9
+في MATLAB، قيمة t بعد تنفيذ t = 0; for k = 3:6, t = t + times2(k); end، مع الدالة function y = times2(x), y = x * 2; end :: 36
+في MATLAB، قيمة cmp(13 + 5i) للدالة function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 1
+في MATLAB، قيمة k بعد تنفيذ k = 0; while (squareNum(k + 1) <= 650), k = k + 1; end، حيث تُرجع squareNum القيمة x^2. :: 25
+في MATLAB، قيمة fibStep(6) للدالة function b = fibStep(n), a = 1; b = 1; for k = 1:n, t = a + b; a = b; b = t; end end :: 21
+في MATLAB، قيمة squareNum(scale(1)) للدالة function y = scale(x), y = x * 5; end، مع squareNum التي تُرجع x^2. :: 25
+في MATLAB، قيمة scale(squareNum(2)) للدالة function y = scale(x), y = x + 5; end، مع squareNum التي تُرجع x^2. :: 9
+في MATLAB، قيمة sumSq(4) للدالة function s = sumSq(n), s = 0; for k = 1:n, s = s + squareNum(k); end end، مع squareNum التي تُرجع x^2. :: 30
+في MATLAB، قيمة getMax([66 63 37 41 29]) للدالة function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 66
+في MATLAB، قيمة firstOver(65) للدالة function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 11
+في MATLAB، قيمة t بعد تنفيذ t = 0; for k = 1:5, t = t + times4(k); end، مع الدالة function y = times4(x), y = x * 4; end :: 60
+في MATLAB، قيمة cmp(9 + 14i) للدالة function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 3
+في MATLAB، قيمة k بعد تنفيذ k = 0; while (squareNum(k + 1) <= 171), k = k + 1; end، حيث تُرجع squareNum القيمة x^2. :: 13
+في MATLAB، قيمة fibStep(8) للدالة function b = fibStep(n), a = 1; b = 1; for k = 1:n, t = a + b; a = b; b = t; end end :: 55
+في MATLAB، قيمة squareNum(scale(5)) للدالة function y = scale(x), y = x * 2; end، مع squareNum التي تُرجع x^2. :: 100
+في MATLAB، قيمة scale(squareNum(4)) للدالة function y = scale(x), y = x + 2; end، مع squareNum التي تُرجع x^2. :: 18
+في MATLAB، قيمة getMax([51 64 64 19 65]) للدالة function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 65
+في MATLAB، قيمة firstOver(51) للدالة function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 10
+في MATLAB، قيمة t بعد تنفيذ t = 0; for k = 1:3, t = t + times3(k); end، مع الدالة function y = times3(x), y = x * 3; end :: 18
+في MATLAB، قيمة cmp(12 + 10i) للدالة function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 1
+في MATLAB، قيمة k بعد تنفيذ k = 0; while (squareNum(k + 1) <= 235), k = k + 1; end، حيث تُرجع squareNum القيمة x^2. :: 15
+في MATLAB، قيمة squareNum(scale(2)) للدالة function y = scale(x), y = x * 5; end، مع squareNum التي تُرجع x^2. :: 100
+في MATLAB، قيمة scale(squareNum(3)) للدالة function y = scale(x), y = x + 6; end، مع squareNum التي تُرجع x^2. :: 15
+في MATLAB، قيمة getMax([25 69 30 63 48]) للدالة function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 69
+في MATLAB، قيمة firstOver(55) للدالة function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 10
+في MATLAB، قيمة t بعد تنفيذ t = 0; for k = 2:5, t = t + times3(k); end، مع الدالة function y = times3(x), y = x * 3; end :: 42
+في MATLAB، قيمة cmp(13 + 1i) للدالة function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 1
+في MATLAB، قيمة k بعد تنفيذ k = 0; while (squareNum(k + 1) <= 513), k = k + 1; end، حيث تُرجع squareNum القيمة x^2. :: 22
+في MATLAB، قيمة squareNum(scale(2)) للدالة function y = scale(x), y = x * 2; end، مع squareNum التي تُرجع x^2. :: 16
+في MATLAB، قيمة scale(squareNum(3)) للدالة function y = scale(x), y = x + 4; end، مع squareNum التي تُرجع x^2. :: 13
+في MATLAB، قيمة sumSq(3) للدالة function s = sumSq(n), s = 0; for k = 1:n, s = s + squareNum(k); end end، مع squareNum التي تُرجع x^2. :: 14
+في MATLAB، قيمة getMax([34 77 33 19 64]) للدالة function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 77
+في MATLAB، قيمة firstOver(52) للدالة function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 10
+في MATLAB، قيمة t بعد تنفيذ t = 0; for k = 2:5, t = t + times2(k); end، مع الدالة function y = times2(x), y = x * 2; end :: 28
+في MATLAB، قيمة cmp(3 + 15i) للدالة function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 3
+في MATLAB، قيمة k بعد تنفيذ k = 0; while (squareNum(k + 1) <= 519), k = k + 1; end، حيث تُرجع squareNum القيمة x^2. :: 22
+في MATLAB، قيمة c بعد تنفيذ c = 0; for k = 1:3 c = c + squareNum(k); end، حيث تُرجع squareNum القيمة x^2. :: 14
+في MATLAB، قيمة fibStep(7) للدالة function b = fibStep(n), a = 1; b = 1; for k = 1:n, t = a + b; a = b; b = t; end end :: 34
+في MATLAB، قيمة scale(squareNum(3)) للدالة function y = scale(x), y = x + 7; end، مع squareNum التي تُرجع x^2. :: 16
+في MATLAB، قيمة getMax([49 25 28 47 35]) للدالة function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 49
+في MATLAB، قيمة firstOver(49) للدالة function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 10
+في MATLAB، قيمة cmp(14 + 5i) للدالة function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 1

@@ -1,0 +1,524 @@
+# Turkish for dsa.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Veri Yapıları ve Algoritmalar
+## 100
+Öğeleri bellekte yan yana, numaralı yuvalarda saklayan veri yapısı. :: Dizi (array)
+Dizideki bir öğeye ulaşmak için kullanılan konum numarası. :: İndeks
+Çoğu programlama dilinde dizinin ilk öğesinin indeksi. :: 0
+Bağlı listede bir değer ve bir bağlantı tutan parça. :: Düğüm (node)
+Bağlı liste düğümünde bir sonraki düğümü gösteren bağlantı. :: Next işaretçisi
+Bağlı listenin ilk düğümü. :: Baş (head)
+Bağlı listenin son düğümü. :: Kuyruk (tail)
+Son konanın ilk alındığı yemekhane tabak yığını bu veri yapısı gibi çalışır. :: Yığın (stack)
+Bankada sırada bekleyen insanlar bu veri yapısı gibi çalışır. :: Kuyruk (queue)
+Kuyruğun sonuna öğe ekleme. :: Enqueue (kuyruğa ekleme)
+Kuyruğun önünden öğe çıkarma. :: Dequeue (kuyruktan çıkarma)
+Yığının en üstteki öğesine onu çıkarmadan bakma. :: Peek
+Ağacın ebeveyni olmayan en üst düğümü. :: Kök
+Çocuğu olmayan ağaç düğümü. :: Yaprak
+Her düğümün en fazla iki çocuğu olduğu ağaç. :: İkili ağaç
+Yol haritalarını modellemekte kullanılan, çizgilerle bağlanmış noktalar topluluğu. :: Graf (çizge)
+Bir grafın noktaları. :: Köşeler (düğümler)
+Bir grafın noktalarını birleştiren çizgiler. :: Kenarlar
+Kenarları tek yönlü sokaklar gibi bir yöne sahip olan graf. :: Yönlü graf
+Kenarları mesafe gibi sayılar taşıyan graf. :: Ağırlıklı graf
+Baştan başlayarak her öğeyi tek tek kontrol eden arama. :: Doğrusal arama
+Sıralı bir listeyi her adımda ikiye bölen arama. :: İkili arama
+Öğeleri küçükten büyüğe gibi bir düzene koyma. :: Sıralama
+Küçükten büyüğe sıra. :: Artan
+Büyükten küçüğe sıra. :: Azalan
+Bir algoritmanın çalışma süresinin nasıl büyüdüğünü anlatan gösterim. :: Büyük O gösterimi
+Girdi boyutu ne olursa olsun aynı sürede çalışan algoritmanın Büyük O'su. :: O(1)
+Listedeki her öğeye bir kez bakmanın Büyük O'su. :: O(n)
+Aynı liste üzerinde iç içe iki döngünün Büyük O'su. :: O(n²)
+Bir algoritmanın ne kadar bellek kullandığını ölçen karmaşıklık türü. :: Alan karmaşıklığı
+Bir algoritmanın ne kadar sürdüğünü ölçen karmaşıklık türü. :: Zaman karmaşıklığı
+Özyinelemede fonksiyonun kendini çağırmasını durduran durum. :: Temel durum (base case)
+Özyinelemeli olarak sıkça n × f(n − 1) şeklinde yazılan matematiksel fonksiyon. :: Faktöriyel
+Özyineleme öğretmekte sıkça kullanılan 0, 1, 1, 2, 3, 5, 8 sayı dizisi. :: Fibonacci dizisi
+Fibonacci dizisinde 0, 1, 1, 2, 3, 5, 8'den sonraki sayı. :: 13
+5 faktöriyelin değeri. :: 120
+Özyineleme öğretmekte kullanılan, bir disk yığınını üç çubuk arasında taşıma bulmacası. :: Hanoi Kulesi
+Python'da sözlük denilen anahtar–değer çiftleri veri yapısı. :: Map (sözlük)
+Anahtar–değer çiftinde değeri bulmak için kullanılan kısım. :: Anahtar
+Tekrarlı öğe barındırmayan topluluk. :: Küme (set)
+Python'un list'i veya Java'nın ArrayList'i gibi büyüyüp küçülebilen liste. :: Dinamik dizi
+Dizilerden oluşan bir dizi olarak saklanan satır ve sütun tablosu. :: 2B dizi (matris)
+Bir kelime veya cümle gibi karakterler dizisi. :: String (karakter dizisi)
+Bir listedeki öğe veya bir dizgideki karakter sayısı. :: Uzunluk
+"İlk giren ilk çıkar" kuralının İngilizce dört harfli kısaltması. :: FIFO
+"Son giren ilk çıkar" kuralının İngilizce dört harfli kısaltması. :: LIFO
+Bir düzenleyicideki Geri Al düğmesi genellikle bu veri yapısıyla yapılır. :: Yığın (stack)
+İşleri geliş sırasına göre basan bir yazıcı bu veri yapısını kullanır. :: Kuyruk (queue)
+Tarayıcının Geri düğmesi genellikle bu veri yapısıyla yapılır. :: Yığın (stack)
+Her düğümün hem ileri hem geri bağlandığı bağlı liste. :: Çift yönlü bağlı liste
+Son düğümü tekrar ilk düğüme bağlanan bağlı liste. :: Dairesel bağlı liste
+Hiçbir şeyi göstermeyen işaretçinin değeri. :: Null
+Ağaçta bir düğüm ile hemen üstündeki düğüm arasındaki ilişki. :: Ebeveyn
+Ağaçta aynı ebeveyni paylaşan düğümler. :: Kardeşler
+Kökten bir yaprağa en uzun yoldaki kenar sayısı. :: Yükseklik (ağacın)
+Sol alt ağaç, düğüm, sonra sağ alt ağaç sırasıyla gezen ağaç dolaşımı. :: In-order (ortada) dolaşım
+Düğümü alt ağaçlarından önce ziyaret eden ağaç dolaşımı. :: Pre-order (önce) dolaşım
+Düğümü alt ağaçlarından sonra ziyaret eden ağaç dolaşımı. :: Post-order (sonra) dolaşım
+Düğümleri seviye seviye ziyaret eden ağaç dolaşımı. :: Seviye sıralı dolaşım
+İkili arama ağacının in-order dolaşımı değerleri bu sırada verir. :: Sıralı düzen
+Bir ailenin kuşaklarını gösteren soy ağacı bu veri yapısına bir örnektir. :: Ağaç
+Grafta aynı köşede başlayıp biten yol. :: Döngü (cycle)
+Her köşeden diğer her köşeye ulaşılabilen graf. :: Bağlı graf
+Bir köşeye dokunan kenar sayısı. :: Derece
+Hangi köşelerin bağlı olduğunu gösteren 0 ve 1'lerden oluşan tablo. :: Komşuluk matrisi
+Her köşe için bağlı olduğu köşelerin listesi. :: Komşuluk listesi
+Tekrar tekrar en küçük öğeyi bulup başa taşıyan sıralama. :: Seçmeli sıralama (selection sort)
+Takas gerekmeyene kadar komşu öğeleri yer değiştiren sıralama. :: Kabarcık sıralaması (bubble sort)
+Listeyi ikiye bölüp her yarıyı sıralayan ve birleştiren sıralama. :: Birleştirmeli sıralama (merge sort)
+Hızlı sıralamanın listeyi etrafında böldüğü öğe. :: Pivot
+Eşit öğeleri ilk sıralarında tutan sıralamaya bu denir. :: Kararlı (stable)
+Girdinin ötesinde ek bellek gerektirmeyen sıralamaya bu denir. :: Yerinde (in-place)
+Bir problemi küçük parçalara bölüp çözme ve birleştirme stratejisi. :: Böl ve fethet
+Her zaman o an en iyi görünen seçimi yapma stratejisi. :: Açgözlü algoritma (greedy)
+Olası her cevabı deneme stratejisi. :: Kaba kuvvet (brute force)
+Alt problemlerin cevaplarını iki kez çözülmesinler diye saklama stratejisi. :: Dinamik programlama
+Fonksiyon çağrılarının sonuçlarını yeniden kullanmak için saklama. :: Memoization (not alma)
+Bir algoritmanın sade, koda benzer dille adım adım anlatımı. :: Sözde kod (pseudocode)
+Kutu ve oklarla çizilmiş algoritma şeması. :: Akış şeması
+Akış şemasında evet/hayır kararı için kullanılan şekil. :: Eşkenar dörtgen (baklava)
+Akış şemasında başlangıç ve bitiş için kullanılan şekil. :: Oval (sonlandırıcı)
+İkili aramanın Büyük O'su. :: O(log n)
+İkili aramanın 1'den 100'e kadar bir sayıyı bulmak için gereken en fazla tahmin sayısı. :: 7
+Başka bir döngünün içindeki döngü. :: İç içe döngü
+Koşulu hep doğru kaldığı için hiç durmayan döngü. :: Sonsuz döngü
+İndeks dizinin aralığı dışında olduğunda oluşan hata. :: Index out of bounds (dizi sınırı aşımı)
+Adı "algoritma" kelimesine kaynak olan İranlı matematikçi. :: Harezmî
+İki sayının en büyük ortak bölenini bulan Antik Yunan yöntemi. :: Öklid algoritması
+12 ile 18'in en büyük ortak böleni. :: 6
+Katları üstünü çizerek bir sınıra kadar tüm asal sayıları bulan antik yöntem. :: Eratosthenes kalburu
+En küçük asal sayı. :: 2
+Bir GPS uygulamasının yolları ve kavşakları modellemek için kullandığı veri yapısı. :: Graf
+Haritada iki yer arasındaki en hızlı rotayı bulma problemi. :: En kısa yol problemi
+Bir anahtarı tablodaki bir indekse çeviren fonksiyon. :: Hash fonksiyonu
+Aynı indekse hash'lenen iki anahtar buna yol açar. :: Çakışma (collision)
+Her değişkeni yazarak bir algoritmayı elle adım adım kontrol etme. :: Kuru çalıştırma (izleme tablosu)
+Büyük O gösteriminde girdi boyutunun adı. :: n
+Bir algoritmanın her zaman sonlu sayıda adımdan sonra bitmesi özelliği. :: Sonluluk
+Burada çizilen veri yapısının adı. {img:linked-list.svg} :: Tek yönlü bağlı liste
+Öğelerin aynı uçtan girip çıktığı bu veri yapısının adı. {img:ds-stack.svg} :: Yığın (stack)
+Öğelerin bir uçtan girip diğer uçtan çıktığı bu veri yapısının adı. {img:ds-queue.svg} :: Kuyruk (queue)
+1, 2, 3 sırasıyla eklenen öğeleri bir yığının geri verdiği sıra. :: 3, 2, 1
+## 200
+Dengeli bir ikili arama ağacında öğe bulmanın Büyük O'su. :: O(log n)
+Liste gibi tamamen dengesiz bir ikili arama ağacında öğe bulmanın Büyük O'su. :: O(n)
+Dinamik dizinin sonuna öğe eklemenin ortalama Büyük O'su. :: O(1) (amortize)
+Bir dizinin başına ekleme yapmanın Büyük O'su. :: O(n)
+Bağlı listenin başına ekleme yapmanın Büyük O'su. :: O(1)
+Bağlı listenin k'ıncı öğesine ulaşmanın Büyük O'su. :: O(k) (doğrusal)
+Bir dizide indeksle herhangi bir öğeye ulaşmanın Büyük O'su. :: O(1)
+Birçok dilde dinamik dizinin yeri dolunca kullanılan olağan büyüme çarpanı. :: 2 (iki katına çıkarma)
+En küçük öğeyi çıkarılmaya hazır olarak en üstte tutan veri yapısı. :: Min-heap (en küçük yığın)
+En büyük öğeyi en üstte tutan veri yapısı. :: Max-heap (en büyük yığın)
+İkili heap'in şekil kuralı: Belki sonuncusu hariç her seviye dolu, soldan sağa doldurulmuş. :: Tam ikili ağaç
+1. indeksten başlayan dizi tabanlı bir heap'te i düğümünün sol çocuğunun indeksi. :: 2i
+1. indeksten başlayan dizi tabanlı bir heap'te i düğümünün ebeveyninin indeksi. :: i/2 (aşağı yuvarlanmış)
+İkili heap'ten en üstteki öğeyi çıkarmanın Büyük O'su. :: O(log n)
+n öğeden aşağıdan yukarı yöntemle heap kurmanın Büyük O'su. :: O(n)
+Her düğümün sol alt ağacında daha küçük, sağ alt ağacında daha büyük anahtarlar olan ağaç. :: İkili arama ağacı
+AVL ağaçlarının kullandığı, bir düğümün alt ağaçları arasındaki yükseklik farkı. :: Denge faktörü
+Bir AVL ağacının izin verdiği en büyük denge faktörü. :: 1
+Dengeyi geri getirmek için ağacı yeniden düzenleyen işlem. :: Döndürme (rotation)
+Kırmızı–siyah ağacın düğümlerini işaretlemek için kullanılan renkler. :: Kırmızı ve siyah
+Kırmızı–siyah ağacın kökünün rengi. :: Siyah
+Veritabanları ve dosya sistemlerinin kullandığı, her düğümde çok sayıda anahtar tutan ağaç. :: B-ağacı
+Tüm verileri birbirine bağlı yapraklarında tutan B-ağacı çeşidi. :: B+ ağacı
+Aralık toplamlarını hızla yanıtlamak için bir dizinin aralıklarını saklayan ağaç. :: Segment ağacı
+Çakışan anahtarları her yuvada bir bağlı listede tutan hash tablosu yöntemi. :: Ayrı zincirleme (separate chaining)
+Çakışmada başka boş bir yuva arayan hash tablosu yöntemi. :: Açık adresleme
+Bir sonraki yuvayı, sonra bir sonrakini deneyen açık adresleme yöntemi. :: Doğrusal yoklama (linear probing)
+Doğrusal yoklamanın sıkıntısını çektiği dolu yuvaların öbeklenmesi. :: Birincil kümelenme
+Hash tablosunda saklanan öğe sayısının yuva sayısına oranı. :: Doluluk oranı (load factor)
+Her anahtar çakıştığında hash tablosu aramasının en kötü durum Büyük O'su. :: O(n)
+Kuyruk kullanan graf araması. :: Genişlik öncelikli arama (BFS)
+Yığın veya özyineleme kullanan graf araması. :: Derinlik öncelikli arama (DFS)
+BFS, kenarları bu şekilde olan graflarda en kısa yolları bulur. :: Ağırlıksız
+Hiçbir kenar ağırlığı negatif değilken bir köşeden en kısa yolları bulan algoritma. :: Dijkstra algoritması
+En kısa yol algoritmasını 1959'da yayımlayan Hollandalı bilgisayar bilimci. :: Edsger Dijkstra
+Negatif kenar ağırlıklarını da işleyen en kısa yol algoritması. :: Bellman–Ford
+İç içe üç döngüyle her köşe çifti arasındaki en kısa yolları bulan algoritma. :: Floyd–Warshall
+Dijkstra'nın fikrine sezgisel fonksiyon ekleyen, oyun ve haritalarda kullanılan arama algoritması. :: A* araması
+Ağırlıklı bir grafın tüm köşelerini en az toplam ağırlıkla bağlayan ağaç. :: Minimum kapsayan ağaç
+Döngü oluşturmayan en ucuz kenarı ekleyen minimum kapsayan ağaç algoritması. :: Kruskal algoritması
+Bir başlangıç köşesinden tek bir ağaç büyüten minimum kapsayan ağaç algoritması. :: Prim algoritması
+Kruskal algoritmasının iki köşenin zaten bağlı olup olmadığını kontrol etmek için kullandığı veri yapısı. :: Union–find (ayrık küme)
+Union–find'ı neredeyse sabit zamanlı yapan iki hile: Sıraya göre birleştirme ve bu. :: Yol sıkıştırma
+Döngüsüz yönlü grafın İngilizce üç harfli kısaltması. :: DAG
+Her kenarın önceden sonraya gittiği DAG sıralaması. :: Topolojik sıralama
+n köşeli bir ağaçtaki kenar sayısı. :: n − 1
+n köşeli basit yönsüz bir grafta olabilecek en fazla kenar sayısı. :: n(n − 1)/2
+Kenar sayısı en fazla olabilecek sayıya göre çok az olan graf. :: Seyrek graf
+Seyrek graflar için daha az bellek kullanan graf gösterimi. :: Komşuluk listesi
+Köşeleri iki gruba ayrılan ve kenarları yalnızca gruplar arasında olan graf. :: İki parçalı graf
+Graf kuramını başlatan, yedi köprüyle ilgili ünlü 1736 problemi. :: Königsberg'in Yedi Köprüsü
+Königsberg köprü problemini çözen matematikçi. :: Leonhard Euler
+Bir grafın her kenarını tam bir kez kullanan yol. :: Euler yolu
+Her köşeyi tam bir kez ziyaret eden döngü. :: Hamilton döngüsü
+Her şehirden bir kez geçen en kısa tam turu bulma problemi. :: Gezgin satıcı problemi
+Birleştirmeli sıralamanın en kötü durumdaki Büyük O'su. :: O(n log n)
+Hızlı sıralamanın en kötü durumdaki Büyük O'su. :: O(n²)
+Hızlı sıralamanın ortalama Büyük O'su. :: O(n log n)
+Zaten sıralı bir listede eklemeli sıralamanın Büyük O'su. :: O(n)
+Neredeyse sıralı veride hızlı olan ve karma sıralamalarda küçük parçalar için kullanılan sıralama. :: Eklemeli sıralama (insertion sort)
+Python ve Java'nın nesneler için kullandığı, birleştirmeli ve eklemeli sıralamanın karması. :: Timsort
+C++ standart kütüphanesinin sort fonksiyonunun kullandığı; hızlı, heap ve eklemeli sıralamayı karıştıran karma sıralama. :: Introsort
+1959'da icat edilen, öğeleri önce uzak, sonra daha yakın aralıklarla karşılaştıran sıralama. :: Shell sıralaması
+Sayıları aralıklara bırakıp her aralığı sıralayan sıralama. :: Kova sıralaması (bucket sort)
+Birleştirmeli sıralama kararlıdır; bu hızlı yerinde sıralama genellikle değildir. :: Hızlı sıralama (quicksort)
+Birleştirmeli sıralamanın bir dizide ihtiyaç duyduğu ek bellek. :: O(n)
+Ağırlığı ve değeri olan eşyaları bir çantanın kapasitesine sığdırma problemi. :: Sırt çantası problemi
+Bir tutarı en az sayıda madeni parayla oluşturma dinamik programlama problemi. :: Bozuk para problemi (coin change)
+İki dizginin sırayla paylaştığı en uzun diziyi bulan dinamik programlama problemi. :: En uzun ortak alt dizi
+Yazım denetleyicilerde kullanılan, bir kelimeyi diğerine çevirmek için gereken düzenleme sayısı. :: Düzenleme uzaklığı (Levenshtein uzaklığı)
+"cat" ile "cut" arasındaki düzenleme uzaklığı. :: 1
+Çözümü adım adım kuran ve kötü seçimleri geri alan algoritma tasarım yöntemi. :: Geri izleme (backtracking)
+Vezirleri birbirini tehdit etmeyecek şekilde yerleştiren klasik geri izleme bulmacası. :: Sekiz vezir bulmacası
+4 farklı kitabın bir rafa dizilme sayısı. :: 24
+n öğeli bir kümenin alt küme sayısı. :: 2ⁿ
+Saf özyinelemeli Fibonacci fonksiyonunun Büyük O'su. :: O(2ⁿ) (üstel)
+Memoization'lı Fibonacci'nin Büyük O'su. :: O(n)
+Tabloyu en küçük alt problemlerden başlayarak dolduran dinamik programlama yaklaşımı. :: Aşağıdan yukarı (tablolama)
+Yavaş ve hızlı işaretçiyle bağlı listede döngü olup olmadığını kontrol eden iki işaretçi hilesi. :: Floyd döngü tespiti (kaplumbağa ve tavşan)
+Problemleri tek geçişte çözmek için dizi üzerinde hareketli bir aralık tutma tekniği. :: Kayan pencere (sliding window)
+Toplamı en büyük olan bitişik alt diziyi bulma problemi. :: Maksimum alt dizi problemi
+Maksimum alt dizi problemi için doğrusal zamanlı algoritma. :: Kadane algoritması
+İki ucunda da ekleme ve çıkarmaya izin veren kuyruk. :: Deque (çift uçlu kuyruk)
+Sabit bir dizide son yuvası başa dolanan kuyruk. :: Dairesel kuyruk (halka tampon)
+Bir ifadede bunların dengeli olup olmadığını kontrol etmek için yığın kullanılabilir. :: Parantezler
+Operatörleri işlenenlerden sonra koyan, yığınla hesaplanan 3 4 + gösterimi. :: Sonek gösterimi (ters Leh gösterimi)
+Dijkstra'nın araek ifadeleri sonek ifadelere çeviren algoritması. :: Shunting-yard algoritması
+Fonksiyon çağrılarını ve yerel değişkenleri saklayan bellek alanı. :: Çağrı yığını (call stack)
+İşlemlerin maliyetinin uzun bir dizi boyunca ortalamasını alan analiz türü. :: Amortize analiz
+Büyümenin alt sınırını gösteren, Yunan omega harfli gösterim. :: Büyük Omega (Ω)
+Sıkı sınırı gösteren, Yunan teta harfli gösterim. :: Büyük Teta (Θ)
+Birleştirmeli sıralama için T(n) = 2T(n/2) + n veren denklemin adı. :: Yineleme bağıntısı
+Böl ve fethet yinelemelerini çözmek için kullanılan teorem. :: Master teoremi (ana teorem)
+Rastgele hızlı sıralama gibi rastgele seçimler kullanan algoritma. :: Rastgele algoritma
+Değerleri düzgün dağılmış sıralı bir dizide konumu tahmin ederek arayan en hızlı yöntem. :: Enterpolasyon araması
+Çoğu kütüphanede öncelik kuyruğunun arkasındaki veri yapısı. :: İkili heap
+Cevapları hızla doğrulanabilen problemler sınıfı. :: NP
+Bu yığının en üstünde 42 var. İki pop işleminden sonra en üstte hangi değer olur? {img:ds-stack.svg} :: 8
+Otomatik tamamlamada kullanılan, kelimeleri harf harf bir ağaçta saklayan veri yapısı. :: Trie
+Her düzlemsel haritanın komşular aynı renk olmayacak şekilde bu kadar renkle boyanabileceğini söyleyen teorem. :: 4 (Dört renk teoremi)
+Alan Turing'in 1936'da karar verilemez olduğunu kanıtladığı problem. :: Durma problemi
+"Bilgisayar biliminin Nobel'i" olarak bilinen ödül. :: Turing Ödülü
+Hans Peter Luhn'un icat ettiği kredi kartı numaraları için sağlama formülü. :: Luhn algoritması
+Fenwick ağacını 1994'te tanımlayan kişi. :: Peter Fenwick
+Shell sıralamasını 1959'da yayımlayan bilgisayar bilimci. :: Donald Shell
+2¹⁰'un değeri. :: 1,024
+5 öğenin permütasyon sayısı. :: 120
+10 öğeden 3 öğe seçmenin yolu sayısı. :: 120
+## 300
+Bağlı liste kuleleri ve yazı-tura ile O(log n) arama, ekleme ve silme sağlayan veri yapısı. :: Atlamalı liste (skip list)
+Erişilen her düğümü köke taşıyan ikili arama ağacı. :: Splay ağacı
+Anahtarlarda ikili arama ağacını rastgele önceliklerde heap ile birleştiren ağaç. :: Treap
+Bir öğe için "kesinlikle yok" ya da "belki var" diyebilen olasılıksal veri yapısı. :: Bloom filtresi
+Bloom filtresi bu tür hatayı yapabilir ama diğer türü asla yapmaz. :: Yanlış pozitif
+Bloom filtresini 1970'te öneren kişi. :: Burton Howard Bloom
+Bir veri akışında kaç farklı öğe olduğunu tahmin eden olasılıksal yapı. :: HyperLogLog
+Birkaç hash satırı kullanarak öğelerin bir akışta ne sıklıkla geçtiğini tahmin eden yapı. :: Count–min sketch
+İki tablo ve iki hash fonksiyonu kullanan, anahtarları diğer tabloya iten hash'leme şeması. :: Guguk kuşu hash'leme (cuckoo hashing)
+Yoklama uzunluklarını azaltmak için "zengin" anahtarlardan yuva çalan açık adresleme çeşidi. :: Robin Hood hash'leme
+1, 4, 9, 16 yuva ileri atlayan hash tablosu yoklaması. :: Karesel yoklama (quadratic probing)
+Adım boyunu belirlemek için ikinci bir hash fonksiyonu kullanan yoklama. :: Çift hash'leme
+Sabit bir anahtar kümesi için hiç çakışma olmayan ideal hash fonksiyonu. :: Mükemmel hash fonksiyonu
+Hızlı alt dizgi araması için bir dizginin tüm soneklerini saklayan ağaç. :: Sonek ağacı (suffix tree)
+Sonek ağacına yer tasarruflu bir alternatif olan, bir dizginin tüm soneklerinin sıralı dizisi. :: Sonek dizisi (suffix array)
+Yeniden kontrolden kaçınmak için hata tablosu kullanan doğrusal zamanlı dizgi arama algoritması. :: Knuth–Morris–Pratt (KMP)
+Kalıbın sonundan karşılaştıran ve ileri atlayan dizgi arama algoritması. :: Boyer–Moore
+Hata bağlantılı bir trie ile birçok kalıbı aynı anda arayan algoritma. :: Aho–Corasick
+Decrease-key işlemini O(1) amortize sürede yapıp Dijkstra algoritmasını hızlandıran heap. :: Fibonacci heap
+Fibonacci heap kullanan Dijkstra algoritmasının Büyük O'su. :: O(E + V log V)
+İkili heap kullanan Dijkstra algoritmasının Büyük O'su. :: O((V + E) log V)
+Floyd–Warshall algoritmasının Büyük O'su. :: O(V³)
+Bellman–Ford algoritmasının Büyük O'su. :: O(VE)
+Bir döngünün toplam ağırlığı sıfırın altındaysa Bellman–Ford bunu bildirir. :: Negatif döngü
+Tek bir derinlik öncelikli arama ve bir yığınla güçlü bağlı bileşenleri bulan algoritma. :: Tarjan algoritması
+İki derinlik öncelikli aramayla güçlü bağlı bileşenleri bulan algoritma. :: Kosaraju algoritması
+Çıkarılınca grafın bağlantısını koparan köşe. :: Kesme köşesi (eklem noktası)
+Çıkarılınca grafın bağlantısını koparan kenar. :: Köprü
+Kaynaktan hedefe maksimum akış bunun kapasitesine eşittir. :: Minimum kesim
+Artırma yolları boyunca tekrar tekrar akış iterek maksimum akışı bulma yöntemi. :: Ford–Fulkerson yöntemi
+En kısa artırma yolunu seçmek için BFS kullanan Ford–Fulkerson sürümü. :: Edmonds–Karp algoritması
+İki parçalı graflarda O(E√V) sürede maksimum eşleme bulan algoritma. :: Hopcroft–Karp algoritması
+Atama problemini polinom zamanda çözen, adını bir milletten alan algoritma. :: Macar algoritması
+Gale ve Shapley'nin algoritması kişileri, hiçbir ikili birbirini kendi eşine tercih etmeyecek şekilde eşler. :: Kararlı eşleşme algoritması (stable marriage)
+1926'da bir elektrik şebekesi için yayımlanan, bilinen en eski minimum kapsayan ağaç algoritması. :: Borůvka algoritması
+Kenarları sıralamanın belirlediği Kruskal algoritmasının Büyük O'su. :: O(E log E)
+Dört renk teoreminin bilgisayarla kanıtlandığı yıl. :: 1976
+Bir grafın köşelerinin k renkle boyanıp boyanamayacağına karar verme problemi bu tür bir problemdir. :: NP-tam
+Doğru/yanlış formüllerle ilgili, NP-tam olduğu kanıtlanan ilk problem. :: Boolean sağlanabilirlik (SAT)
+SAT'ın NP-tam olduğunu kanıtlayan 1971 teoremi. :: Cook–Levin teoremi
+Hızla doğrulanabilen her problemin hızla çözülebilir olup olmadığı açık sorusu. :: P ve NP problemi
+Clay Enstitüsü'nün P ve NP'yi çözene önerdiği ABD doları cinsinden ödül. :: 1,000,000
+1972'de 21 NP-tam problemi listeleyen bilim insanı. :: Richard Karp
+NP'deki her problem kadar zor olan problem. :: NP-zor
+Cevabı en iyinin sabit bir katı içinde olmayı garanti eden algoritma. :: Yaklaşım algoritması
+Köşe örtüsü için basit 2-yaklaşım, bu yapıdaki örtülmemiş her kenarın iki ucunu da alır. :: Maksimal eşleme
+Yerel minimumlardan kaçmak için "sıcaklığı" yavaşça düşüren üst sezgisel yöntem. :: Benzetimli tavlama (simulated annealing)
+Çaprazlama ve mutasyon kullanan, evrimden esinlenen üst sezgisel yöntem. :: Genetik algoritma
+Her adımda yalnızca en iyi k kısmi çözümü tutan arama. :: Işın araması (beam search)
+Sonucu değiştiremeyecek dalları atlayan oyun ağacı araması. :: Alfa–beta budama
+Bir oyuncunun puanı en büyüklediği, diğerinin en küçüklediği oyun ağacı kuralı. :: Minimax
+AlphaGo'nun kullandığı, hamleleri tahmin etmek için rastgele oyunlar oynayan arama yöntemi. :: Monte Carlo ağaç araması
+Her zaman doğru cevabı veren ama çalışma süresi rastgele olan rastgele algoritma. :: Las Vegas algoritması
+Sabit sürede çalışan ama küçük bir olasılıkla yanlış cevap verebilen rastgele algoritma. :: Monte Carlo algoritması
+Kriptografide yaygın kullanılan rastgele asallık testi. :: Miller–Rabin testi
+Asallığın polinom zamanda test edilebileceğini kanıtlayan 2002 algoritması. :: AKS asallık testi
+Beşli gruplar kullanarak k'ıncı en küçük öğeyi en kötü durumda doğrusal zamanda seçen algoritma. :: Medyanların medyanı
+k'ıncı en küçük öğeyi bulmak için hızlı sıralamaya benzeyen algoritma. :: Quickselect
+Quicksort ve quickselect'in mucidi. :: Tony Hoare
+Hızlı sıralamanın, soldan sağa giden tek işaretçi kullanan, adını bir bilgisayar bilimciden alan bölme şeması. :: Lomuto bölmesi
+Pivottan küçük, eşit ve büyük olarak üç parçaya bölen hızlı sıralama çeşidi. :: Üç yollu bölme (Hollanda bayrağı)
+Dijkstra'nın ortaya attığı, kırmızı, beyaz ve mavi öğeleri tek geçişte sıralama problemi. :: Hollanda bayrağı problemi
+En kötü durumda O(n log n) karşılaştırma ve O(1) ek alan kullanan sıralama algoritması. :: Heapsort (yığın sıralaması)
+Büyük sayıları ikiye bölerek okul yönteminden daha hızlı çarpan algoritma. :: Karatsuba algoritması
+Her bölmede 8 yerine 7 çarpmayla matris çarpan algoritma. :: Strassen algoritması
+Ayrık Fourier dönüşümünü O(n log n)'de hesaplayan algoritma. :: Hızlı Fourier dönüşümü (FFT)
+FFT'yi 1965'te yayımlayan iki matematikçi. :: Cooley ve Tukey
+Büyük bir kuvveti tekrarlı kare alarak hesaplama hilesi. :: Kare alarak üs alma
+ax + by = gcd(a, b) eşitliğini sağlayan x ve y tam sayılarını bulan algoritma. :: Genişletilmiş Öklid algoritması
+Noktaları açıya göre sıralayarak dışbükey zarfı bulan algoritma. :: Graham taraması
+Hediye paketleme algoritması da denen dışbükey zarf algoritması. :: Jarvis yürüyüşü
+Geometri problemlerini çözmek için düzlem boyunca bir çizgi süpürme tekniği. :: Süpürme doğrusu algoritması
+Uzayı sırayla eksenlere göre bölen, en yakın komşu araması için veri yapısı. :: k-d ağacı
+Her düğümde 2B uzayı dört parçaya bölen ağaç. :: Dörtlü ağaç (quadtree)
+Veritabanlarında dikdörtgenleri ve haritaları indekslemek için kullanılan ağaç. :: R-ağacı
+Bir ağaç kullanarak sık sembollere daha kısa kodlar veren sıkıştırma algoritması. :: Huffman kodlaması
+Huffman kodlamasını 1952'de dönem ödevi olarak icat eden öğrenci. :: David Huffman
+Tekrarları geri referanslarla değiştiren, ZIP dosyalarının arkasındaki sıkıştırma yöntemi. :: LZ77 (DEFLATE)
+Hash map ve bağlı listeyle kurulan, en uzun süredir kullanılmayan öğeyi çıkaran önbellek politikası. :: LRU önbelleği
+Güncellemelerden sonra geçmiş sürümleri sorgulamaya izin veren veri yapısı. :: Kalıcı veri yapısı (persistent)
+Sonraki pahalı adımları ödemek için veri yapısında "kredi" biriktiren analiz yöntemi. :: Potansiyel yöntemi
+Union–find analizinden gelen, pratikteki her girdi için 5'in altında kalacak kadar yavaş büyüyen fonksiyon. :: Ters Ackermann fonksiyonu
+Karşılaştırmalı sıralamada alt sınırları kanıtlamak için kullanılan hesaplama modeli. :: Karar ağacı
+n öğeyi sıralayan bir karar ağacının en küçük yüksekliği yaklaşık bunun log₂'sidir. :: n!
+Bir akışın güncel medyanını tutmak için kullanılan yapı ikilisi. :: İki heap (bir max-heap ve bir min-heap)
+k hash fonksiyonu kullanan bir Bloom filtresinde öğe kontrolünün Büyük O'su. :: O(k)
+Önce artıp sonra azalan bir fonksiyonda değeri üçte birleri keserek bulan arama. :: Üçlü arama (ternary search)
+3 anahtarla kurulabilecek farklı ikili arama ağacı sayısı. :: 5
+İkili ağaçları sayan, adını Belçikalı bir matematikçiden alan sayı dizisi. :: Catalan sayıları
+Bir polinomu en az çarpmayla hesaplayan algoritma. :: Horner yöntemi
+O(n log n) ön işlemden sonra aralık minimum sorgularını O(1)'de yanıtlayan teknik. :: Seyrek tablo (sparse table)
+Sorguları yanıtlamak için diziyi √n bloğa bölen teknik. :: Karekök ayrıştırması
+Bu ikili ağacın pre-order dolaşımı nedir? {img:binary-tree.svg} :: 4, 2, 1, 3, 6, 5, 7
+Binary Indexed Tree da denen ağaç. :: Fenwick ağacı
+3, 1, 2 listesindeki ters çevrim (inversion) sayısı. :: 2
+10 köşeli tam bir graftaki kenar sayısı. :: 45
+4 seviyeli mükemmel bir ikili ağaçtaki düğüm sayısı. :: 15
+T(n) = 2T(n/2) + n yinelemesinin çözümü. :: Θ(n log n)
+(2 + 3) × 4 ifadesinin sonek (postfix) biçimi. :: 2 3 + 4 ×
+Düzlemsel graflar için V − E + F = 2 formülü bu matematikçinin adını taşır. :: Leonhard Euler
+Geçici değişken olmadan iki tam sayıyı takas eden, üç kez kullanılan bit işlemi. :: XOR
+100'ün altındaki asal sayı adedi. :: 25
+8 uzunluğundaki ikilik dizgilerin sayısı. :: 256
+3 diskli Hanoi Kulesi'ni çözmek için gereken en az hamle sayısı. :: 7
+## 400
+İlk cildi 1968'de yayımlanan "The Art of Computer Programming"in yazarı. :: Donald Knuth
+Donald Knuth'un basılı kitaplarının görünüşünü beğenmediği için yarattığı dizgi sistemi. :: TeX
+"Introduction to Algorithms" ders kitabının dört yazarı bu baş harflerle bilinir. :: CLRS
+1976'da "Algorithms + Data Structures = Programs" kitabını yazan bilgisayar bilimci. :: Niklaus Wirth
+Algoritma ve veri yapılarının tasarımı ve analizi için 1986 Turing Ödülü'nü kazananlar: Tarjan ve bu kişi. :: John Hopcroft
+1966'da Turing Ödülü'nü alan ilk kişi. :: Alan Perlis
+A* arama algoritmasını 1968'de SRI'da Nils Nilsson ve Bertram Raphael ile birlikte icat eden bilgisayar bilimci. :: Peter Hart
+A* aramasının ilk kez geliştirildiği robot. :: Shakey
+Dijkstra'nın en kısa yol makalesinin yayımlandığı yıl. :: 1959
+Dijkstra, algoritmasını Amsterdam'da bir kafede yaklaşık bu kadar dakikada tasarladığını söyledi. :: 20
+Birleştirmeli sıralamayı 1945'te icat eden bilim insanı. :: John von Neumann
+"Erken optimizasyon tüm kötülüklerin anasıdır" sözüyle bilinen bilgisayar bilimci. :: Donald Knuth
+1950'lerde "dinamik programlama" terimini ortaya atan bilim insanı. :: Richard Bellman
+1962 makalesiyle AVL ağaçlarını tanıtan Rus matematikçiler: Adelson-Velsky ve bu kişi. :: Evgenii Landis
+B-ağacını 1970'te Boeing'de Edward McCreight ile icat eden bilgisayar bilimci. :: Rudolf Bayer
+Kırmızı–siyah ağacın atası olan "simetrik ikili B-ağacı"nı 1972'de icat eden bilgisayar bilimci. :: Rudolf Bayer
+Kırmızı–siyah ağaçlara 1978'de bu adı veren bilgisayar bilimciler: Guibas ve bu kişi. :: Robert Sedgewick
+Sola yatık kırmızı–siyah ağacı 2008'de tanıtan bilgisayar bilimci. :: Robert Sedgewick
+Ortalama maliyetini Donald Knuth'un ilk kez 1963'te analiz ettiği hash'leme yöntemi. :: Doğrusal yoklama (linear probing)
+Her girdiye karşı iyi ortalama davranış için rastgele seçilen hash fonksiyonu ailesi. :: Evrensel hash'leme (universal hashing)
+Evrensel hash'lemeyi 1977'de tanıtan bilgisayar bilimciler: Carter ve bu kişi. :: Mark Wegman
+Adı "multiply, rotate" (çarp, döndür) anlamına gelen hızlı, kriptografik olmayan hash fonksiyonu ailesi. :: MurmurHash
+Bir sunucuyu yavaşlatmak için aynı hash'e sahip çok sayıda anahtar gönderen hash tablosu saldırısı. :: Hash flooding (HashDoS)
+Python ve Rust'ın sözlüklerde hash flooding'e karşı koymak için kullandığı anahtarlı hash fonksiyonu. :: SipHash
+Python'un 3.7 sürümüyle sözlüklerin ekleme sırasını korumasını dil garantisi yaptığı yıl. :: 2018
+Python sözlüğünün çakışmalar için kullandığı yaklaşım: Zincirleme mi açık adresleme mi? :: Açık adresleme
+Java 8'den sonra Java'nın HashMap'inin uzun zincirleri O(log n) ile sınırlamak için sakladığı yapı. :: Kırmızı–siyah ağaç (ağaçlaştırılmış kovalar)
+Java 8'in HashMap'inde bir kovayı ağaca çeviren en küçük zincir uzunluğu. :: 8
+Java'nın HashMap'inin yeniden boyutlanmadan önceki varsayılan doluluk oranı. :: 0.75
+Java'nın HashMap'inin varsayılan başlangıç kapasitesi. :: 16
+Java 7'den beri Java'nın Arrays.sort'unun ilkel tipler için kullandığı sıralama algoritması. :: Çift pivotlu hızlı sıralama
+Çift pivotlu hızlı sıralamayı icat eden Rus programcı. :: Vladimir Yaroslavskiy
+Timsort'un birleştirmeden önce hedeflediği yaklaşık en küçük dizi (run) uzunluğu. :: 32 ile 64
+Bir dizi sürekli kazandığında birleştirmeleri hızlandıran Timsort tekniği. :: Galloping (dörtnala)
+Ken Batcher'ın 1968'de icat ettiği, O(log² n) paralel adımda sıralayan sıralama ağı. :: Bitonik sıralayıcı
+Adını üç mucidinden alan, O(log n) derinlikte sıralayan 1983 sıralama ağı. :: AKS sıralama ağı
+Chazelle'in minimum kapsayan ağaç algoritmasının süresi bu yavaş büyüyen fonksiyonu içerir. :: Ters Ackermann fonksiyonu
+Beklenen doğrusal zamanda minimum kapsayan ağaç bulan 1995 rastgele algoritması: Karger, Klein ve bu kişi. :: Robert Tarjan
+Kenarları rastgele birleştirerek bir grafta minimum kesim bulan algoritma. :: Karger algoritması
+Hopcroft–Tarjan düzlemsellik testinin Büyük O'su. :: O(n)
+Bellman–Ford ile yeniden ağırlıklandırıp sonra Dijkstra çalıştırarak seyrek graflarda tüm çiftler en kısa yollarını daha hızlı bulan algoritma. :: Johnson algoritması
+2022'deki atılım, çalışma süresi bu şekilde tanımlanan bir maksimum akış algoritması verdi. :: Neredeyse doğrusal zaman
+Semaforu icat eden Hollandalı bilgisayar bilimci. :: Edsger Dijkstra
+Hash tablosu fikrini 1953'te bir IBM notunda icat eden bilgisayar bilimci. :: Hans Peter Luhn
+Uzun dizileri birleştirerek teyp sürücülerinden yüklenen veride en iyi çalışan sıralama algoritması. :: Harici birleştirmeli sıralama (çok fazlı birleştirme)
+Hızlı ve yavaş bellek arasındaki aktarımları sayan hesaplama modeli. :: Harici bellek modeli (G/Ç modeli)
+Önbellek boyutunu bilmeden her önbellek boyutunda iyi çalışan algoritmalara bu denir. :: Önbellekten habersiz (cache-oblivious) algoritmalar
+1999'da Leiserson, Prokop ve Ramachandran ile önbellekten habersiz algoritmaları tanıtan araştırmacı. :: Matteo Frigo
+Önbellek verimliliği için ikili ağacı bellekte özyinelemeli bloklarla saklayan yerleşim. :: Van Emde Boas yerleşimi
+Öncül sorgularını O(log log U) sürede destekleyen ağaç. :: Van Emde Boas ağacı
+Öncül sorgularını hash'lemeyle O(log log U)'da yanıtlayan trie tabanlı yapı: X-fast ve bu. :: Y-fast trie
+Tek çocuklu düğümlerin birleştirildiği sıkıştırılmış trie. :: Radix ağacı (Patricia trie)
+PATRICIA, "Practical Algorithm to Retrieve Information Coded in ___" demektir. :: Alphanumeric
+En düşük set bitini kullanarak herhangi bir aralığın toplamını tutan ve O(log n)'de güncellemeye izin veren veri yapısı. :: Fenwick ağacı
+i & (−i) bit hilesi i'nin bu kısmını verir. :: En düşük set biti
+Euler turu ve aralık minimum sorgularıyla en düşük ortak ata sorgularını yanıtlayan veri yapısı. :: Seyrek tablo (Euler turu tekniği)
+İkinin kuvvetleri kadar yukarı zıplayarak LCA sorgularını yanıtlayan teknik. :: İkili kaldırma (binary lifting)
+Yol sorguları O(log² n) sürsün diye bir ağacı zincirlere bölen teknik. :: Ağır–hafif ayrıştırma
+Sleator ve Tarjan'ın, link ve cut işlemli dinamik ağaçlar için ağaç veri yapısı. :: Link–cut ağacı
+Daha kısa sağ omurgayı tercih ederek iki heap'i O(log n)'de birleştirmeyi destekleyen veri yapısı. :: Sola yatık heap (leftist heap)
+Binom ağaçlarından oluşan ormandan yapılan heap. :: Binom heap
+k mertebeli bir binom ağacındaki düğüm sayısı. :: 2ᵏ
+Kökleri "eşleyerek" kurulan, kodlaması kolay ve pratikte Fibonacci heap'lere denk heap. :: Pairing heap (eşleme yığını)
+Fibonacci heap'te decrease-key işleminin amortize Büyük O'su. :: O(1)
+Bazı sayıların toplamının bir hedefi verip vermediğine karar vermek bu karmaşıklık sınıfına aittir. :: NP-tam (alt küme toplamı)
+0/1 sırt çantası probleminin dinamik programlama çözümünün sözde polinom süresi. :: O(nW)
+Sırt çantası problemini polinom zamanda en iyinin (1 − ε) katı içinde çözen şema. :: FPTAS (tamamen polinom zamanlı yaklaşım şeması)
+Christofides'in 1976 algoritmasından gelen, metrik gezgin satıcı için onlarca yıl bilinen en iyi yaklaşım oranı. :: 1.5
+Küme örtüsü için açgözlü algoritma yaklaşık ln n olan bu yaklaşım oranını verir. :: H(n) (harmonik sayı)
+Polinom bellekle çözülebilen problemlerin karmaşıklık sınıfı. :: PSPACE
+Üçte birden küçük olasılıkla yanılan hızlı rastgele algoritmaları olan problemlerin karmaşıklık sınıfı. :: BPP
+Doğrusal programlamanın polinom zamanda çözülebileceğini ilk gösteren 1979 algoritması. :: Elipsoid yöntemi
+Doğrusal programlama için elipsoid yöntemini geliştiren kişi. :: Leonid Khachiyan
+Narendra Karmarkar'ın 1984 tarihli doğrusal programlama iç nokta yöntemi. :: Karmarkar algoritması
+George Dantzig'in 1947'de icat ettiği doğrusal programlama algoritması. :: Simpleks yöntemi
+Klee ve Minty'nin gösterdiği, simpleks yönteminin en kötü durum zaman karmaşıklığı. :: Üstel
+Spielman ve Teng'in, simpleksin pratikte neden hızlı olduğunu açıklayan fikri. :: Düzgünleştirilmiş analiz (smoothed analysis)
+Tüm problemler üzerinden ortalama alındığında hiçbir algoritmanın diğerlerini geçemeyeceğini söyleyen teorem. :: Bedava öğle yemeği yoktur teoremi (no free lunch)
+3SUM sanısı, hiçbir algoritmanın 3SUM'u bundan çok daha hızlı çözemeyeceğini söyler. :: O(n²)
+SAT'ın 2ⁿ'nin çok altında bir sürede çözülemeyeceğini öne süren hipotez. :: Güçlü üstel zaman hipotezi (SETH)
+2015'te graf izomorfizminin yarı polinom zamanda olduğunu duyuran bilgisayar bilimci. :: László Babai
+AKS sonucu asallık testinin P'de olduğunu kanıtladı; yazarları Agrawal, Kayal ve bu kişiydi. :: Nitin Saxena
+AKS asallık testinin geliştirildiği ülke. :: Hindistan
+Agrawal, Kayal ve Saxena'nın çalıştığı enstitü. :: IIT Kanpur
+Kuantum bilgisayarda tam sayıları polinom zamanda çarpanlarına ayıran algoritma. :: Shor algoritması
+n öğe arasından birini yaklaşık √n adımda bulan kuantum arama algoritması. :: Grover algoritması
+Peter Shor'un çarpanlara ayırma algoritmasını yayımladığı yıl. :: 1994
+Sırasız bir listeyi kuantum bilgisayarla aramanın Büyük O alt sınırı. :: Ω(√n)
+2010'da kanıtlanan, her Rubik Küpü konumunu çözmeye her zaman yeten en az hamle sayısı. :: 20
+Rubik Küpü kanıtında 20 sayısına verilen ad. :: Tanrı'nın sayısı (God's number)
+Heapsort'u 1964'te icat eden bilgisayar bilimci. :: J. W. J. Williams
+"Retrieval" kelimesinden "trie" adını türeten bilgisayar bilimci. :: Edward Fredkin
+Paul Bachmann'ın tanıttığı Büyük O gösterimini yaygınlaştıran Alman sayılar kuramcısı. :: Edmund Landau
+Fibonacci heap'i 1984'te icat edenler: Fredman ve bu kişi. :: Robert Tarjan
+Gösterilen kenar ağırlıklarına göre A'dan F'ye en kısa yolun uzunluğu nedir? {img:weighted-graph.svg} :: 6 (A, C, B, D, E, F)
+Timsort'u 2002'de yaratan yazılım mühendisi. :: Tim Peters
+Sekiz vezir bulmacasının çözüm sayısı. :: 92
+Atlamalı listeyi 1989'da tanımlayan bilgisayar bilimci. :: William Pugh
+Adını Çinli bir yarışmacı programcıdan alan, aralık sorguları için çevrimdışı sorgu sıralama hilesi. :: Mo algoritması
+Kalıbın ve metindeki her pencerenin kayan hash'lerini karşılaştıran dizgi arama algoritması. :: Rabin–Karp algoritması
+En uzun palindrom alt dizgiyi doğrusal zamanda bulan algoritma. :: Manacher algoritması
+## 500
+Tek düğüm yükseklik 0 sayıldığında, yüksekliği 4 olan bir AVL ağacının sahip olabileceği en az düğüm sayısı. :: 12
+4 farklı anahtardan kurulabilecek farklı ikili arama ağacı sayısı. :: 14
+5 farklı anahtardan kurulabilecek farklı ikili arama ağacı sayısı. :: 42
+Tek düğüm yükseklik 0 sayıldığında, yüksekliği 5 olan bir ikili ağaçtaki en fazla düğüm sayısı. :: 63
+15 iç düğümlü dolu bir ikili ağaçtaki yaprak sayısı. :: 16
+Birleştirmeli sıralamanın 8 öğeyi sıralarken en kötü durumda yaptığı karşılaştırma sayısı. :: 17
+En kötü durumda 5 öğeyi sıralamak için gereken en az karşılaştırma sayısı. :: 7
+8 öğenin hem en küçüğünü hem en büyüğünü bulmak için gereken en az karşılaştırma sayısı. :: 10
+8 öğenin ikinci en büyüğünü bulmak için gereken en az karşılaştırma sayısı. :: 9
+1,000 öğeli sıralı bir dizide ikili aramanın en kötü durumda ihtiyaç duyduğu karşılaştırma sayısı. :: 10
+5 farklı sayıdan oluşan bir listedeki en fazla ters çevrim (inversion) sayısı. :: 10
+Kabarcık sıralamasının bir listede yaptığı takas sayısı, listedeki bunların sayısına eşittir. :: Ters çevrimler (inversions)
+10 diskli Hanoi Kulesi'ni çözmek için gereken hamle sayısı. :: 1,023
+4 köşeli tam bir grafın kapsayan ağaç sayısı. :: 16
+Tam bir grafın kapsayan ağaç sayısını veren n^(n−2) formülü bu matematikçinin adını taşır. :: Arthur Cayley
+Kapsayan ağaçları graftan kurulan bir matrisin determinantıyla sayan teorem. :: Kirchhoff matris ağaç teoremi
+5 köşeli bir döngünün köşelerini boyamak için gereken renk sayısı. :: 3
+4 boyutlu bir hiperküp grafındaki kenar sayısı. :: 32
+Bir B-ağacının olası en küçük yüksekliğine her düğüm böyle olduğunda ulaşılır. :: Dolu
+Mertebenin en fazla çocuk sayısı anlamına geldiği 5. mertebe bir B-ağacının düğümündeki en fazla anahtar sayısı. :: 4
+Öğe başına 10 bit kullanan bir Bloom filtresi için yuvarlanmış en uygun hash fonksiyonu sayısı. :: 7
+Öğe başına 10 bit ve en uygun hash'lemeyle bir Bloom filtresinin yüzde olarak yaklaşık yanlış pozitif oranı. :: 1
+Ortak doğum günü olasılığının yüzde 50 olması için gereken beklenen kişi sayısı; hash çakışmalarını açıklar. :: 23
+Doluluk oranı 1 olan ayrı zincirlemede başarılı bir arama için beklenen yaklaşık yoklama sayısı. :: 1.5
+İki katına çıkan dinamik dizinin amortize maliyet analizi, her eklemenin en fazla yaklaşık bu kadar kopyalamaya mal olduğunu gösterir. :: 3
+CPython listesinin iki katına çıkma yerine kullandığı yaklaşık büyüme çarpanı. :: 1.125
+Microsoft'un C++ vector uygulamasının yaygın olarak kullandığı büyüme çarpanı. :: 1.5
+Altın oran, bu dengeli ağacın yaklaşık 1.44 log₂ n olan en kötü durum yüksekliğiyle bağlantılıdır. :: AVL ağacı
+n düğümlü bir kırmızı–siyah ağacın yüksekliği en fazla log₂(n + 1)'in bu katıdır. :: 2
+T(n) = T(n/2) + 1 yinelemesinin çözümü. :: Θ(log n)
+T(n) = 2T(n/2) + 1 yinelemesinin çözümü. :: Θ(n)
+T(n) = 4T(n/2) + n yinelemesinin çözümü. :: Θ(n²)
+Karatsuba çarpımından gelen T(n) = 3T(n/2) + n yinelemesi, n'nin bu kuvvetine çözülür (iki ondalık basamakla). :: 1.58
+Strassen matris çarpımının çalışma süresindeki üs (iki ondalık basamakla). :: 2.81
+T(n) = T(n − 1) + n yinelemesinin çözümü. :: Θ(n²)
+Hanoi Kulesi'nden gelen T(n) = 2T(n − 1) + 1 yinelemesinin çözümü. :: Θ(2ⁿ)
+Medyanların medyanından gelen T(n) = T(n/5) + T(7n/10) + n yinelemesinin çözümü. :: Θ(n)
+Klasik medyanların medyanı algoritmasında kullanılan grup boyutu. :: 5
+1 + 2 + 4 + … + 2ᵏ toplamı, 2'nin bu kuvvetinin bir eksiğine eşittir. :: k + 1
+1 + 1/2 + 1/3 + … + 1/n toplamı bu fonksiyon gibi büyür. :: ln n (harmonik seri)
+Rastgele hızlı sıralamanın yaptığı beklenen karşılaştırma sayısı yaklaşık n ln n'nin bu katıdır. :: 2
+Rastgele bir pivotun 1'e 3'ten kötü olmayan bir bölme verme olasılığı. :: 1/2
+Rastgele bir ikili arama ağacının beklenen yüksekliğinin mertebesi. :: O(log n)
+n öğeli bir atlamalı listedeki beklenen seviye sayısı. :: O(log n)
+Standart bir atlamalı listede bir düğümü bir üst seviyeye yükseltme olasılığı. :: 1/2
+Çift döndürme iki sayıldığında, bir AVL ağacına tek bir eklemenin gerektirdiği en fazla döndürme sayısı. :: 2
+Bir kırmızı–siyah ağaca tek bir eklemenin gerektirdiği en fazla döndürme sayısı. :: 2
+Bir kırmızı–siyah ağaçtan tek bir silmenin gerektirdiği en fazla döndürme sayısı. :: 3
+5 1 2 + 4 × + 3 − sonek ifadesinin değeri. :: 14
+a + b × c ifadesinin önek (prefix) biçimi. :: + a × b c
+Bu sırayla eklenen 1, 2, 3'ü bir yığının çıkarabileceği farklı sıra sayısı. :: 5
+Pre-order'ı A B C ve post-order'ı B C A olan bir ağacın in-order dolaşımı. :: B A C
+In-order ile birlikte bir ikili ağacı yeniden kurmaya yeten dolaşım. :: Pre-order (veya post-order)
+Dört sembolün frekansları 1, 1, 2 ve 4 olduğunda en nadir sembolün Huffman kod uzunluğu. :: 3
+Frekanslar 1, 1, 2 ve 4 iken Huffman kodlamasının toplamda gerektirdiği bit sayısı. :: 14
+Her önek kodunun ortalama kod uzunluğunun, adını bilgi kuramının kurucusundan alan alt sınırı. :: Shannon entropisi
+"kitten" ile "sitting" arasındaki düzenleme uzaklığı. :: 3
+"ABCBDAB" ile "BDCABA"nın en uzun ortak alt dizisinin uzunluğu. :: 4
+10, 9, 2, 5, 3, 7, 101, 18 dizisinin en uzun artan alt dizisinin uzunluğu. :: 4
+1, 3 ve 4'lük madeni paralarla 6 yapmak için gereken en az para sayısı. :: 2
+Her seferinde 1 veya 2 basamak çıkarak 5 basamaklı merdiveni çıkmanın yolu sayısı. :: 8
+Yalnızca sağa veya aşağı giderek 3'e 3 karelik bir ızgaranın bir köşesinden karşı köşesine giden yol sayısı. :: 20
+Sabır sıralamasıyla (patience sorting) en uzun artan alt dizi için bilinen en iyi süre. :: O(n log n)
+En uzun artan alt dizi için bir algoritmaya adını veren kart oyunu. :: Patience (sabır)
+−2, 1, −3, 4, −1, 2, 1, −5, 4 dizisinin maksimum alt dizi toplamı. :: 6
+1,071 ile 462'nin en büyük ortak böleni. :: 21
+Öklid algoritmasının ardışık Fibonacci sayılarında en kötü duruma ulaştığını 1844'te kanıtlayan Fransız matematikçi. :: Gabriel Lamé
+Eratosthenes kalburunun Büyük O'su. :: O(n log log n)
+Bir milyonun log₂'sinin en yakın tam sayıya yuvarlanmış değeri. :: 20
+Bir küp grafında köşeden karşı köşeye kenar cinsinden en kısa yol uzunluğu. :: 3
+Bitmiş köşeleri bir daha ziyaret etmediği için negatif ağırlıklı kenar olunca yanlış cevap verebilen en kısa yol algoritması. :: Dijkstra algoritması
+Bellman–Ford'un V köşeli bir grafta tüm kenarlar üzerinden yapması gereken geçiş sayısı. :: V − 1
+(i, j) elemanı i'den j'ye k uzunluğundaki yürüyüşleri sayan matris kuvveti. :: Komşuluk matrisinin k'ıncı kuvveti
+Bir grafın Euler devresine sahip olması için bağlı olması ve her köşenin buna sahip olması gerektiğini söyleyen teorem. :: Çift derece
+Herhangi bir graftaki tek dereceli köşe sayısı her zaman böyledir. :: Çift
+Bir grafın iki parçalı olması için bu türden bir döngüsü olmaması gerektiğini söyleyen teorem. :: Tek uzunluklu
+İki parçalı graflarda maksimum eşleme boyutunun minimum köşe örtüsü boyutuna eşit olduğunu söyleyen teorem. :: Kőnig teoremi
+İki parçalı grafta mükemmel eşleme koşulunu veren, adını bir İngiliz matematikçiden alan teorem. :: Hall evlilik teoremi
+Maksimum akışın minimum kesime eşit olduğu teoremi 1956'da Ford ve bu kişi kanıtladı. :: Delbert Fulkerson
+10 köşeli düzlemsel bir grafın en fazla kenar sayısı. :: 24
+Kuratowski teoremine göre düzlemsel olmayan her grafın içerdiği iki graf: K₃,₃ ve bu. :: K₅
+6 köşeli tam bir grafın kromatik sayısı. :: 6
+Girdideki küçük bir değişikliğin çıktı bitlerinin yaklaşık yarısını çevirmesi şeklindeki hash fonksiyonu özelliği. :: Çığ etkisi
+FNV hash fonksiyonu Fowler, Noll ve bu kişinin adını taşır. :: Kiem-Phong Vo
+Pozitif bir n tam sayısının ikinin kuvveti olup olmadığını test eden bit işlemi: n AND bu, sıfıra eşittir. :: n − 1
+En düşük set bitini tekrar tekrar temizleyerek set bitlerini sayan algoritma bu bilgisayar bilimcinin adını taşır. :: Brian Kernighan
+"find" ve "union" işlemli veri yapısının, her iki optimizasyonla işlem başına Yunan alfa harfiyle yazılan amortize maliyeti. :: O(α(n))
+Splay ağacının mucitleri: Tarjan ve bu kişi. :: Daniel Sleator
+Gale ve Shapley'nin kararlı eşleşme algoritmasını yayımladığı yıl. :: 1962
+Karatsuba'nın çarpma algoritmasını bulduğu yıl. :: 1960
+Orlin'in O(VE) maksimum akış algoritmasını yayımladığı yıl. :: 2013
+1950'lerde bağlı listeyi icat eden ekibin Newell ve Simon'la birlikte üçüncü üyesi. :: Cliff Shaw
+Siyah yüksekliği 3 olan bir kırmızı–siyah ağaçtaki en az iç düğüm sayısı. :: 7
+Eklemeli sıralamanın 6 öğede en kötü durumda yaptığı karşılaştırma sayısı. :: 15
+İkilik bir sayacın her artışında amortize bit çevirme sayısı en fazla budur. :: 2
+Açık adreslemede doluluk oranı 0.5 iken düzgün hash'leme altında başarısız bir arama için beklenen yoklama sayısı. :: 2
+1, 2, 3 ve 4 anahtarlarından kurulabilecek farklı max-heap sayısı. :: 3
+Her konum için dizginin bir önekiyle eşleşen en uzun alt dizgiyi bulan doğrusal zamanlı algoritma. :: Z-algoritması
+Bir dizginin her sonekini kabul eden, en fazla 2n − 1 durumlu en küçük otomat. :: Sonek otomatı (DAWG)
+Bu AVL ağacını hangi tek döndürme dengeler? {img:avl-left-left.svg} :: 30'da (kökte) sağa döndürme, 20 yeni kök olur
+Bu kendini dengeleyen arama ağacındaki her düğüm kırmızı veya siyaha boyanmıştır. Bu ne tür bir ağaçtır? {img:red-black-tree.svg} :: Kırmızı–siyah ağaç
+Bu yönlü grafın bir topolojik sırasını verin. {img:dag.svg} :: A, B, C, D, E (B ile C yer değiştirebilir)

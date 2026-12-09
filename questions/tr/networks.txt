@@ -1,0 +1,539 @@
+# Turkish for networks.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Bilgisayar Ağları
+## 100
+Veri paylaşabilmek için birbirine bağlanmış iki veya daha fazla bilgisayar. :: Ağ
+Ağların oluşturduğu küresel ağ. :: İnternet
+Dizüstü bilgisayarları ve telefonları yerel ağa bağlayan kablosuz teknoloji. :: Wi-Fi
+Kablolu yerel ağların çoğunda kullanılan kablo standardı. :: Ethernet
+Farklı ağlar arasında veri ileten ve evi internete bağlayan cihaz. :: Yönlendirici (router)
+Tek bir yerel ağdaki bilgisayarları bağlayan ve veriyi yalnızca doğru porta gönderen cihaz. :: Anahtar (switch)
+Ev ağı ile internet sağlayıcısının hattı arasında sinyalleri dönüştüren cihaz. :: Modem
+Ev veya ofis gibi küçük bir alanı kapsayan ağın üç harfli kısaltması. :: LAN
+Bir ülke gibi geniş bir alanı kapsayan ağın üç harfli kısaltması. :: WAN
+Bir cihazı ağ üzerinde tanımlayan benzersiz numara. :: IP adresi
+Bir IPv4 adresinde noktalarla ayrılmış bölüm sayısı. :: 4
+Bir IPv4 adresinin herhangi bir bölümünün alabileceği en büyük değer. :: 255
+Web sitesi adlarını IP adreslerine çeviren sistem. :: DNS
+DNS'in açılımı. :: Domain Name System (Alan Adı Sistemi)
+Bir web sayfasının adresinin üç harfli kısaltması. :: URL
+Web sayfalarını yüklemek için kullanılan protokol. :: HTTP
+HTTP'nin güvenli sürümü. :: HTTPS
+Tarayıcının adres çubuğunda bağlantının güvenli olduğunu gösteren küçük simge. :: Asma kilit
+İnternet bağlantınızı sağlayan şirketin üç harfli kısaltması. :: ISP
+Diğer bilgisayarlara hizmet sunan bilgisayar. :: Sunucu
+Bir sunucudan hizmet isteyen bilgisayar. :: İstemci
+Web sitelerini görüntülemek için kullanılan program. :: Web tarayıcısı
+Bir bağlantının saniyede taşıyabildiği veri miktarı. :: Bant genişliği
+İnternet hızını ölçmek için genellikle kullanılan birim. :: Saniyede megabit (Mbps)
+Bir dosyayı internetten bilgisayarınıza almak. :: İndirme
+Bir dosyayı bilgisayarınızdan internete göndermek. :: Yükleme
+Verinin gelmeye başlamasından önceki gecikme; çevrimiçi oyunlarda önemlidir. :: Gecikme (ping)
+Kulaklık ve klavyeler için kullanılan kısa menzilli kablosuz teknoloji. :: Bluetooth
+Listede gördüğünüz Wi-Fi ağının adı. :: SSID
+İstenmeyen ağ trafiğini engelleyen güvenlik sistemi. :: Güvenlik duvarı (firewall)
+İnternet üzerinden kurulan özel, şifreli tünelin üç harfli kısaltması. :: VPN
+Ağ üzerinden gönderilmek için verinin bölündüğü küçük birim. :: Paket
+Her ağ kartına yerleşik donanım adresi. :: MAC adresi
+Ethernet kablosunun ucundaki konnektör. :: RJ45
+Veriyi ışık darbeleri olarak taşıyan kablo. :: Fiber optik kablo
+Fiber optik kablonun içindeki ince cam lifler bunu taşır. :: Işık
+Tel çiftlerinin birbirine sarıldığı bakır kablo. :: Bükümlü çift (twisted pair)
+Bir ağda cihazların düzenlenme ve bağlanma biçimi. :: Topoloji
+Her cihazın tek bir merkezî cihaza bağlandığı topoloji. :: Yıldız
+Cihazların kapalı bir döngü şeklinde bağlandığı topoloji. :: Halka
+Tüm cihazların tek bir ana kabloyu paylaştığı topoloji. :: Yol (bus)
+Cihazların birbirleriyle çok sayıda bağlantısı olduğu topoloji. :: Örgü (mesh)
+Cihazların nasıl iletişim kuracağını belirleyen kurallar bütünü. :: Protokol
+İnternetin üzerine kurulduğu protokol ikilisi. :: TCP/IP
+E-posta göndermek için kullanılan protokol. :: SMTP
+Bilgisayarlar arasında dosya aktarmak için kullanılan eski protokol. :: FTP
+Cihazlara otomatik olarak IP adresi veren hizmet. :: DHCP
+Başka bir bilgisayara erişilip erişilemediğini test eden komut. :: ping
+Bir e-posta adresinde @ işaretinden sonraki kısım. :: Alan adı (domain)
+.com veya .sa gibi bir web adresinin son eki. :: Üst düzey alan adı (TLD)
+Suudi Arabistan'ın üst düzey alan adı. :: .sa
+Eğitim kurumları için ayrılmış üst düzey alan adı. :: .edu
+Başlangıçta kâr amacı gütmeyen kuruluşlar için düşünülmüş üst düzey alan adı. :: .org
+Bir web adresindeki "www" bunun kısaltmasıdır. :: World Wide Web
+World Wide Web'in mucidi. :: Tim Berners-Lee
+Web sayfalarını yazmak için kullanılan dil. :: HTML
+Bir web sayfasında sizi başka bir sayfaya götüren bağlantı. :: Köprü (hyperlink)
+Bir web sitesinin sizi hatırlamak için tarayıcınıza kaydettiği küçük dosya. :: Çerez (cookie)
+Tarayıcının sayfaları bir dahaki sefere daha hızlı yüklemek için kopyalarını tuttuğu yer. :: Önbellek (cache)
+Telefon gibi bir cihazın mobil internetini başka cihazlarla paylaşması. :: Hotspot (internet paylaşımı)
+4G'den sonra gelen mobil ağ nesli. :: 5G
+LTE olarak da bilinen mobil ağ nesli. :: 4G
+Telefonda sizi mobil ağa tanıtan kart. :: SIM kart
+Telefon görüşmelerini internet üzerinden taşıyan teknolojinin dört harfli kısaltması. :: VoIP
+Videonun tamamını önce indirmeden internet üzerinden izlemek. :: Akış (streaming)
+Dosyaları internet üzerinden erişilen uzak sunucularda saklamak. :: Bulut
+Sunucularla dolu bir bina. :: Veri merkezi
+Bilgisayarların merkezî bir sunucu olmadan dosyaları doğrudan birbirleriyle paylaştığı ağ. :: Eşler arası (P2P)
+127.0.0.1 adresi bunu ifade eder. :: Localhost (kendi bilgisayarınız)
+Çok daha uzun adreslere sahip yeni IP sürümü. :: IPv6
+En yaygın kullanılan eski IP sürümü. :: IPv4
+Bir IPv4 adresindeki bit sayısı. :: 32
+Bir bilgisayardaki belirli bir hizmeti tanımlayan numara; örneğin web için 80. :: Port
+HTTP'nin standart portu. :: 80
+HTTPS'nin standart portu. :: 443
+Akıllı lambalar ve sensörler gibi birbirine bağlı fiziksel nesnelerin üç harfli kısaltması. :: IoT
+Wi-Fi cihazlarının kablolu ağa katılmasını sağlayan kablosuz ağ cihazı. :: Erişim noktası (access point)
+Bugün çoğu ev Wi-Fi'sinde kullanılan, parolaya dayalı güvenlik standardı. :: WPA2 (veya WPA3)
+Çoğu ev Wi-Fi'sinin kullandığı iki radyo bandı, gigahertz cinsinden. :: 2,4 ve 5
+Wi-Fi sinyalini tekrarlayarak menzilini genişleten cihaz. :: Tekrarlayıcı (menzil genişletici)
+İnternete telefon araması yoluyla bağlanmanın eski ve yavaş yolu. :: Çevirmeli bağlantı (dial-up)
+Sürekli açık, yüksek hızlı internet bağlantısı türü. :: Geniş bant
+Sıradan telefon hatlarını yüksek hızda kullanan internet teknolojisinin üç harfli kısaltması. :: DSL
+Starlink gibi şirketlerin uzaydan sağladığı internet. :: Uydu interneti
+Bir kurumun içinde web teknolojisini kullanan özel ağ. :: İntranet
+Aynı veriyi ağdaki her cihaza göndermek. :: Yayın (broadcast)
+Kaybolan veya bozulan verinin yeniden gönderilmesi. :: Yeniden iletim
+Bir sunucuyu kullanılamaz hâle getirmek için trafikle boğan saldırı. :: Hizmet reddi (DoS)
+İstenmeyen toplu e-posta. :: Spam
+1969'da ABD'de kurulan ve internete dönüşen ilk ağ. :: ARPANET
+Web standartlarını yöneten kuruluşun üç karakterli kısaltması. :: W3C
+Uluslararası internet trafiğinin çoğunu taşıyan deniz altı bağlantıları. :: Deniz altı kabloları
+Her e-posta adresinde kullanılan simge. :: @ (et işareti)
+Bir web sitesinin ilk sayfası. :: Ana sayfa
+Evde genellikle yönlendirici, anahtar, erişim noktası ve modemi bir araya getiren cihaz. :: Ev ağ geçidi (Wi-Fi modem-router)
+Rakamlar yerine google.com gibi bir ad yazmanızı sağlayan hizmet. :: DNS
+Arama dizini oluşturmak için web'i tarayan program. :: Web tarayıcı robotu (örümcek)
+İki cihazın veri gönderilmeden önce nasıl iletişim kuracaklarında anlaşması. :: El sıkışma (handshake)
+Saniyede bin megabite eşit birim. :: Saniyede gigabit (Gbps)
+Burada çizilen ağ topolojisinin adını söyleyin. {img:topology-star.svg} :: Yıldız topolojisi
+Burada çizilen ağ topolojisinin adını söyleyin. {img:topology-ring.svg} :: Halka topolojisi
+"Not Found" (Bulunamadı) için HTTP durum kodu. :: 404
+Krallığın en büyük telekom operatörü olan Suudi şirket. :: stc
+A en üstte olmak üzere bu OSI yığınında D hangi katmandır? {img:networks-osi.svg} :: Taşıma katmanı
+Bu TCP üçlü el sıkışmasında istemciden gelen A mesajı nedir? {img:networks-handshake.svg} :: SYN
+## 200
+OSI modelindeki katman sayısı. :: 7
+OSI modelinin kablolar ve sinyallerle ilgilenen en alt katmanı. :: Fiziksel katman
+OSI modelinde çerçeveleri ve MAC adreslerini işleyen katman. :: Veri bağı katmanı
+OSI modelinde IP adreslerini ve yönlendirmeyi işleyen katman. :: Ağ katmanı
+OSI modelinde TCP ve UDP'yi işleyen katman. :: Taşıma katmanı
+HTTP ve e-postanın bulunduğu OSI modelinin en üst katmanı. :: Uygulama katmanı
+Taşıma ve sunum katmanları arasındaki OSI katmanı. :: Oturum katmanı
+Şifreleme ve veri biçimlerini işleyen OSI katmanı. :: Sunum katmanı
+Genellikle öğretildiği şekliyle TCP/IP modelindeki katman sayısı. :: 4
+Veri bağı katmanındaki veri biriminin adı. :: Çerçeve (frame)
+Ağ katmanındaki veri biriminin adı. :: Paket
+TCP'deki veri biriminin adı. :: Segment
+UDP'deki veri biriminin adı. :: Datagram
+Aşağı inerken her katmanda veriyi bir başlıkla sarmak. :: Kapsülleme (encapsulation)
+Güvenilir, bağlantı yönelimli taşıma protokolü. :: TCP
+Teslim garantisi olmayan hızlı, bağlantısız taşıma protokolü. :: UDP
+TCP el sıkışmasının üç mesajı, sırasıyla. :: SYN, SYN-ACK, ACK
+Bir bağlantıyı düzgünce kapatmak için kullanılan TCP bayrağı. :: FIN
+Bir bağlantıyı aniden sıfırlayan TCP bayrağı. :: RST
+TCP'nin baytları yeniden sıraya koymak için kullandığı numara. :: Sıra numarası (sequence number)
+Verinin alındığını onaylayan mesaj. :: Onay (ACK)
+Göndericinin yavaş bir alıcıyı boğmasını engelleyen TCP mekanizması. :: Akış denetimi (flow control)
+Ağ aşırı yüklendiğinde gönderimi yavaşlatan TCP mekanizması. :: Tıkanıklık denetimi (congestion control)
+Göndericinin onay beklemeden önce gönderebileceği hareketli bayt aralığı. :: Kayan pencere (sliding window)
+Bir MAC adresindeki bit sayısı. :: 48
+Bir port numarasındaki bit sayısı. :: 16
+Mümkün olan en yüksek port numarası. :: 65.535
+"İyi bilinen" (well-known) portların aralığı. :: 0 ile 1023 arası
+SSH'nin standart portu. :: 22
+DNS'in standart portu. :: 53
+SMTP'nin standart portu. :: 25
+Telnet'in standart portu. :: 23
+FTP denetim bağlantısının standart portu. :: 21
+Uzak Masaüstü'nün (RDP) standart portu. :: 3389
+Bilinen bir IP adresi için MAC adresini bulan protokol. :: ARP
+ping'in kullandığı protokol. :: ICMP
+Bir hedefe giden yoldaki her yönlendiriciyi gösteren komut. :: traceroute (tracert)
+Sonsuz döngüleri önlemek için her yönlendiricide bir azaltılan IP paket alanı. :: TTL (yaşam süresi)
+Birçok özel adresin tek bir genel adresi paylaşmasını sağlayan teknik. :: NAT
+Çoğu ev yönlendiricisinin kullandığı, bu iki sayıyla başlayan özel IPv4 aralığı. :: 192.168
+10 ile başlayan özel IPv4 aralığının ağ önekinde bu kadar bit vardır. :: 8
+255.255.255.0 maskesinin eğik çizgi gösterimi. :: /24
+Bir /24 ağındaki kullanılabilir ana bilgisayar adresi sayısı. :: 254
+Bir /30 ağındaki kullanılabilir ana bilgisayar adresi sayısı. :: 2
+Alt ağın kendisini tanımlayan, alt ağın ilk adresi. :: Ağ adresi
+Alt ağdaki her ana bilgisayara ulaşan, alt ağın son adresi. :: Yayın adresi (broadcast)
+Hedef kendi ağının dışındaysa bir cihazın paket gönderdiği yönlendirici adresi. :: Varsayılan ağ geçidi
+Hiçbir DHCP sunucusu yanıt vermediğinde cihazın kendine verdiği, 169.254 ile başlayan IPv4 adresleri. :: Bağlantı yerel (APIPA)
+DHCP'nin dört adımı bu dört harfli sözcükle bilinir. :: DORA
+Bir adı IPv4 adresine eşleyen DNS kaydı. :: A kaydı
+Bir adı IPv6 adresine eşleyen DNS kaydı. :: AAAA kaydı
+Bir alan adının posta sunucularını belirten DNS kaydı. :: MX kaydı
+Bir adı başka bir adın takma adı yapan DNS kaydı. :: CNAME kaydı
+Adresten ada ters sorgu için kullanılan DNS kaydı. :: PTR kaydı
+DNS'te A'dan M'ye harflerle adlandırılan kök sunucu adı sayısı. :: 13
+Bir DNS yanıtının önbellekte tutulabileceği süre. :: TTL
+Mesajları sunucuda tutan ve klasörleri eşitleyen e-posta protokolü. :: IMAP
+Mesajları genellikle indirip sunucudan silen e-posta protokolü. :: POP3
+Telnet'in güvenli yerine geçeni. :: SSH
+HTTPS'yi güvenli kılan, SSL'in ardılı protokol. :: TLS
+HTTPS'de bir web sitesinin kimliğini kanıtlayan dijital belge. :: Sertifika
+Bir sayfa isteyen HTTP yöntemi. :: GET
+Form verilerini sunucuya gönderen HTTP yöntemi. :: POST
+"OK" için HTTP durum kodu. :: 200
+"Internal Server Error" (İç Sunucu Hatası) için HTTP durum kodu. :: 500
+"Moved Permanently" (Kalıcı Olarak Taşındı) için HTTP durum kodu. :: 301
+"Forbidden" (Yasak) için HTTP durum kodu. :: 403
+Bilgisayar saatlerini eşzamanlı tutan protokol. :: NTP
+Ağ cihazlarını izlemek ve yönetmek için kullanılan protokol. :: SNMP
+Bir anahtarı ayrı gruplara bölen mantıksal ağ. :: VLAN
+VLAN etiketleme için IEEE standardı. :: 802.1Q
+Wi-Fi için IEEE standartlar ailesi. :: 802.11
+Ethernet için IEEE standardı. :: 802.3
+Anahtarlamalı ağlarda döngüleri önleyen protokol. :: Yayılan Ağaç Protokolü (STP)
+Bir anahtarın hangi MAC adresinin hangi portta olduğunu hatırlamak için kullandığı tablo. :: MAC adres tablosu (CAM tablosu)
+Bir yönlendiricinin paketleri nereye göndereceğine karar vermek için kullandığı tablo. :: Yönlendirme tablosu
+Bir yönetici tarafından elle girilen rota. :: Statik rota
+Atlama sayan ve sınırı 15 olan basit yönlendirme protokolü. :: RIP
+Kurumların içinde yaygın kullanılan bağlantı durumu (link-state) yönlendirme protokolü. :: OSPF
+İnternetin ağlarını birbirine bağlayan yönlendirme protokolü. :: BGP
+Tek bir kurumun tek bir yönlendirme politikasıyla işlettiği, bir numarayla tanımlanan ağ. :: Otonom sistem (AS)
+Bağlantı durumu yönlendirme protokollerinin en kısa yolları bulmak için kullandığı algoritma. :: Dijkstra algoritması
+100 metreye kadar saniyede 10 gigabiti destekleyen Ethernet kablo kategorisi. :: Cat 6a
+Bükümlü çift Ethernet kablosunun metre cinsinden en uzun döşeme mesafesi. :: 100
+Çok ince çekirdekli, uzun mesafeler için kullanılan fiber türü. :: Tek modlu fiber
+Verinin aynı anda iki yönde aktığı mod. :: Tam çift yönlü (full duplex)
+Verinin iki yönde ama bir seferde yalnızca bir yönde aktığı mod. :: Yarı çift yönlü (half duplex)
+Klasik Ethernet'in göndermeden önce dinleyen ve çarpışmaları algılayan erişim yöntemi. :: CSMA/CD
+Wi-Fi'nin çarpışmalardan kaçınmaya çalışan erişim yöntemi. :: CSMA/CA
+802.11ax olarak da bilinen Wi-Fi nesli. :: Wi-Fi 6
+1997'den kalma, zayıf ve kırılmış Wi-Fi güvenlik standardı. :: WEP
+Bir bağlantının bölmeden taşıyabildiği en büyük paket boyutu; Ethernet'te 1.500 bayt. :: MTU
+Ethernet çerçevesinin sonuna eklenen hata denetimi. :: CRC (çerçeve denetim dizisi, FCS)
+1'lerin sayısını çift veya tek yapmak için bir bit ekleyen basit hata denetimi. :: Eşlik biti (parity)
+Sesli aramalara zarar veren paket gecikmesindeki değişkenliğin ölçüsü. :: Seğirme (jitter)
+Bazı trafiğe öncelik veren tekniklerin üç harfli kısaltması. :: QoS
+İstemciler ile internet arasında durup isteklerini ileten sunucu. :: Vekil sunucu (proxy)
+Gelen istekleri birkaç sunucuya dağıtan cihaz. :: Yük dengeleyici
+İçeriği kullanıcıya yakın bir konumdan sunan, dünyaya yayılmış sunucu ağı. :: CDN
+Her cihazın tek bir ortak kabloda olduğu, burada çizilen ağ topolojisinin adını söyleyin. {img:topology-bus.svg} :: Yol (bus) topolojisi
+Her cihazın diğer her cihaza doğrudan bağlı olduğu, burada çizilen ağ topolojisinin adını söyleyin. {img:topology-mesh.svg} :: Tam örgü (full mesh) topolojisi
+Paketleri yakalamak ve incelemek için kullanılan popüler ücretsiz araç. :: Wireshark
+ARPANET'in ilk mesajını gönderdiği yıl. :: 1969
+İnternet standartlarını tanımlayan belgelerin adı. :: RFC'ler (Requests for Comments)
+Kendi BGP rotalarını geri çektikten sonra Ekim 2021'de hizmetleri yaklaşık altı saat kaybolan şirket. :: Facebook (Meta)
+Bir bilgisayarın IP yapılandırmasını gösteren Windows komutu. :: ipconfig
+1985'te kaydedilen ilk alan adı, symbolics ve ardından bu uzantıydı. :: .com
+Lakabı Bluetooth'a adını veren Danimarka kralı. :: Harald Bluetooth (Mavi Diş Harald)
+Toplam IPv4 adresi sayısı, yaklaşık 4,3 milyar, 2'nin bu kuvvetidir. :: 32
+RIP'in bir rotayı ulaşılamaz saymadan önce izin verdiği en fazla atlama sayısı. :: 15
+Bir /29 ağındaki kullanılabilir ana bilgisayar sayısı. :: 6
+A en üstte olmak üzere bu OSI yığınında B hangi katmandır? {img:networks-osi.svg} :: Sunum katmanı
+Bu TCP üçlü el sıkışmasında sunucudan gelen B mesajı nedir? {img:networks-handshake.svg} :: SYN-ACK
+## 300
+Bir /26 ağının alt ağ maskesi. :: 255.255.255.192
+Bir /26 ağındaki kullanılabilir ana bilgisayar sayısı. :: 62
+Bir /28 ağındaki kullanılabilir ana bilgisayar sayısı. :: 14
+Bir /24 ağına sığan /26 alt ağı sayısı. :: 4
+192.168.1.130/25 ana bilgisayarının ağ adresi. :: 192.168.1.128
+10.0.0.0/8 ağının yayın adresi. :: 10.255.255.255
+172 bloğundaki özel IPv4 aralığının eğik çizgi gösterimi. :: 172.16.0.0/12
+B sınıfı bir adresin varsayılan alt ağ maskesi. :: 255.255.0.0
+C sınıfı adreslerin ilk oktet aralığı. :: 192 ile 223 arası
+IPv4'te çok noktaya yayın (multicast) için ayrılmış adres aralığının bilinen sınıfı. :: D sınıfı
+1993'te tanıtılan ve adres sınıflarının yerine esnek önekleri getiren yöntem. :: CIDR
+Tek bir ağ içinde farklı boyutlarda alt ağlar kullanma uygulaması. :: VLSM
+Birkaç rotayı daha kısa tek bir önekte birleştirmek. :: Rota özetleme (supernetting)
+Birden fazla rota eşleştiğinde yönlendiricinin en özel olanı seçme kuralı. :: En uzun önek eşleşmesi
+Tam bir IPv6 adresindeki onaltılık basamak sayısı. :: 32
+IPv6 geri döngü (loopback) adresi. :: ::1
+IPv6 bağlantı yerel adreslerinin öneki. :: fe80::/10
+Bir ana bilgisayarın DHCP olmadan kendi adresini yapılandırmasını sağlayan IPv6 mekanizması. :: SLAAC
+ARP'nin yerini alan IPv6 protokolü. :: Komşu Keşif Protokolü (NDP)
+IPv4'ün tüm ana bilgisayarlara ulaşmak için kullandığı, IPv6'da olmayan adres türü. :: Yayın (broadcast)
+Tek bir adresi paylaşan birkaç sunucudan en yakınına teslim eden adres türü. :: Anycast
+Seçeneksiz bir IPv4 başlığının bayt cinsinden boyutu. :: 20
+Bir IPv6 başlığının bayt cinsinden boyutu. :: 40
+Bir UDP başlığının bayt cinsinden boyutu. :: 8
+Seçeneksiz bir TCP başlığının bayt cinsinden boyutu. :: 20
+Bir Ethernet MAC adresinin bayt cinsinden boyutu. :: 6
+Bir Ethernet çerçevesinin bayt cinsinden en küçük boyutu. :: 64
+TCP'nin IP protokol numarası. :: 6
+UDP'nin IP protokol numarası. :: 17
+IPv4 için EtherType değeri, onaltılık olarak. :: 0x0800
+Ethernet yayını için kullanılan MAC adresi. :: FF:FF:FF:FF:FF:FF
+Bir MAC adresinin ilk yarısı bunu tanımlar. :: Üretici (OUI)
+TCP tıkanıklık denetiminin, pencerenin her gidiş-dönüşte iki katına çıktığı ilk evresi. :: Yavaş başlangıç (slow start)
+TCP tıkanıklık denetiminin, pencerenin her gidiş-dönüşte bir segment büyüdüğü evresi. :: Tıkanıklıktan kaçınma
+"Additive increase, multiplicative decrease" (toplamsal artış, çarpımsal azalış) şemasının kısaltması. :: AIMD
+TCP hızlı yeniden iletimini tetikleyen yinelenen ACK sayısı. :: 3
+Alıcının aldığı bitişik olmayan blokları bildirmesini sağlayan TCP seçeneği. :: Seçici onay (SACK)
+Küçük paketleri birleştirmek için geciktiren TCP algoritması. :: Nagle algoritması
+2006'dan beri Linux'un varsayılan tıkanıklık denetimi algoritması; adını bir polinomdan alır. :: CUBIC
+Google'ın darboğaz bant genişliğini ve gidiş-dönüş süresini modelleyen tıkanıklık denetimi algoritması. :: BBR
+Bir sunucu soketinin bağlantı beklerken bulunduğu TCP durumu. :: LISTEN
+Kapanıştan sonra en uzun segment ömrünün iki katı süren TCP durumu. :: TIME_WAIT
+Çok sayıda SYN paketi gönderip el sıkışmayı hiç tamamlamayan saldırı. :: SYN seli (SYN flood)
+Durumu sıra numarasına kodlayan, SYN sellerine karşı savunma. :: SYN çerezleri (SYN cookies)
+Google'ın geliştirdiği, UDP üzerinde çalışan ve HTTP/3'ü taşıyan taşıma protokolü. :: QUIC
+Tek bir TCP bağlantısı üzerinde çoklanmış akışları getiren HTTP sürümü. :: HTTP/2
+Kaybolan tek bir paketin TCP bağlantısındaki tüm akışları geciktirdiği sorun. :: Satır başı engellemesi (head-of-line blocking)
+Sunucuya hangi site adının istendiğini söyleyen HTTP başlığı. :: Host
+"Too Many Requests" (Çok Fazla İstek) için HTTP durum kodu. :: 429
+"Service Unavailable" (Hizmet Kullanılamıyor) için HTTP durum kodu. :: 503
+Önbellekleme ile kullanılan "Not Modified" (Değiştirilmedi) için HTTP durum kodu. :: 304
+"Unauthorized" (Yetkisiz) için HTTP durum kodu. :: 401
+Tarayıcı ile sunucu arasında HTTP yükseltmesiyle başlayan, iki yönlü, uzun ömürlü bağlantılar için protokol. :: WebSocket
+Roy Fielding'in 2000'de tanımladığı web API mimari stili. :: REST
+Şifreleme başlamadan önce istemcinin hangi ana bilgisayar adını istediğini sunucuya bildiren TLS uzantısı. :: SNI
+Tam bir TLS 1.3 el sıkışmasındaki gidiş-dönüş sayısı. :: 1
+TLS'de ileri gizlilik (forward secrecy) sağlayan anahtar değişim yöntemi. :: Diffie–Hellman (geçici, ephemeral)
+Web sitesi sertifikalarını imzalayan kuruluş türü. :: Sertifika otoritesi (CA)
+2015'te kurulan ücretsiz, otomatik sertifika otoritesi. :: Let's Encrypt
+Web sertifikalarının standart biçimi. :: X.509
+DNS yanıtlarına imza ekleyen uzantı. :: DNSSEC
+DNS sorgularını HTTPS içinde gönderen protokol. :: HTTPS üzerinden DNS (DoH)
+Önbellekten değil kendi bölge verilerinden yanıt veren DNS sunucusu türü. :: Yetkili sunucu (authoritative)
+Çözümleyicinin istemci için tüm işi yaptığı DNS sorgusu türü. :: Özyinelemeli sorgu (recursive)
+DNS önbelleğine sahte kayıtlar yerleştiren saldırı. :: DNS önbellek zehirlenmesi
+Bir alan adı adına hangi sunucuların posta gönderebileceğini listeleyen e-posta kimlik doğrulama kaydı. :: SPF
+Mesajları bir alan adı anahtarıyla imzalayan e-posta kimlik doğrulama yöntemi. :: DKIM
+Diğer tüm alanların bağlanması gereken OSPF alanı. :: Alan 0 (omurga)
+OSPF yönlendiricilerinin komşularını keşfetmek için gönderdiği mesajlar. :: Hello paketleri
+OSPF'nin kullandığı, bağlantı bant genişliğine dayalı ölçüt. :: Maliyet (cost)
+DUAL algoritmasını kullanan Cisco yönlendirme protokolü. :: EIGRP
+Birçok büyük internet sağlayıcısının içinde kullanılan, OSPF'ye alternatif bağlantı durumu protokolü. :: IS-IS
+Uzaklık vektörü (distance-vector) yönlendirme protokollerinin kullandığı algoritma. :: Bellman–Ford
+Uzaklık vektörü yönlendirmede kötü haberlerin yavaş yayıldığı sorun. :: Sonsuza kadar sayma (count to infinity)
+Bir yönlendiricinin bir rotayı öğrendiği arayüzden geri duyurmaması kuralı. :: Bölünmüş ufuk (split horizon)
+Bir rotanın geçtiği otonom sistemleri listeleyen BGP özniteliği. :: AS yolu (AS path)
+BGP'nin kullandığı TCP portu. :: 179
+Cisco yönlendiricilerinin rota kaynaklarının güvenilirliğini sıralamak için kullandığı değer. :: Yönetimsel uzaklık (administrative distance)
+Cisco cihazlarında doğrudan bağlı bir rotanın yönetimsel uzaklığı. :: 0
+Paketleri IP aramaları yerine kısa etiketlerle ileten teknik. :: MPLS
+Cisco'nun geliştirdiği, paketleri basit bir başlıkla saran tünelleme protokolü. :: GRE
+Siteden siteye VPN'ler için IP paketlerini şifreleyen protokol takımı. :: IPsec
+2020'de Linux çekirdeğine eklenen modern, hafif VPN protokolü. :: WireGuard
+Birkaç bağlantıyı tek bir bağlantıda birleştiren, LACP olarak standartlaştırılan Cisco protokolü. :: EtherChannel (bağlantı birleştirme)
+Ana bilgisayarlara iki yönlendiricinin paylaştığı sanal bir varsayılan ağ geçidi veren açık standart protokol. :: VRRP
+Trafiği bir izleme portuna kopyalayan anahtar özelliği. :: Port yansıtma (SPAN)
+Anahtarın hub gibi davranması için MAC tablosunu dolduran anahtar saldırısı. :: MAC seli (MAC flooding)
+Trafiği ele geçirmek için sahte ARP yanıtları gönderen saldırı. :: ARP sahteciliği (ARP spoofing)
+Port tabanlı ağ erişim denetimi için IEEE standardı. :: 802.1X
+Wi-Fi ve VPN kullanıcılarının kimliğini doğrulamak için yaygın kullanılan sunucu protokolü. :: RADIUS
+Birkaç veri akışı göndermek için birkaç anten kullanan Wi-Fi tekniği. :: MIMO
+Wi-Fi 6'nın bir kanalı birkaç kullanıcı arasında bölen modülasyon şeması. :: OFDMA
+2,4 GHz Wi-Fi bandındaki üç örtüşmeyen kanal. :: 1, 6 ve 11
+WPA2'de şifreleme anahtarlarını kuran el sıkışma. :: Dört yönlü el sıkışma
+WPA2'yi el sıkışma mesajlarını yeniden oynatarak kıran 2017 saldırısı. :: KRACK
+Ağ cihazlarını merkezî bir yazılımdan denetleme yaklaşımının üç harfli kısaltması. :: SDN
+SDN'de denetleyicilerin anahtar akış tablolarını programlamasını ilk sağlayan protokol. :: OpenFlow
+Üç katmanlı modelin yerini alan, iki anahtar katmanlı veri merkezi ağ tasarımı. :: Spine–leaf (omurga-yaprak)
+E-posta programlarının giden postayı sunucuya teslim etmek için kullandığı port. :: 587
+Bir /24 ağındaki /27 alt ağı sayısı. :: 8
+Ana bilgisayarlar için bir IPv6 alt ağının olağan önek uzunluğu. :: /64
+Yayın ağında komşuluk sayısını azaltan OSPF yönlendiricisi. :: Belirlenmiş yönlendirici (DR)
+256-QAM'de sembol başına bit sayısı. :: 8
+Wi-Fi 6'nın kullandığı 1024-QAM'de sembol başına bit sayısı. :: 10
+Wi-Fi 7'nin kullandığı 4096-QAM'de sembol başına bit sayısı. :: 12
+OpenSSL'in heartbeat uzantısındaki 2014 hatasının adını taşıyan saldırı. :: Heartbleed
+ABD ile İspanya'yı bağlayan, Google'a ait ve adını Amerikalı bir bilgisayar öncüsünden alan deniz altı kablosu. :: Grace Hopper
+Bir IPv6 adresindeki bit sayısı. :: 128
+A en üstte olmak üzere bu OSI yığınında C hangi katmandır? {img:networks-osi.svg} :: Oturum katmanı
+Bu ağdaki LAN 1'in kaç kullanılabilir ana bilgisayar adresi vardır? {img:networks-subnets.svg} :: 62
+Bu Ethernet çerçevesinde A başlığı hangi tür adresleri taşır? {img:networks-frame.svg} :: MAC adresleri
+Bu Ethernet çerçevesinde B başlığı IP adreslerini taşır. C başlığını hangi OSI katmanı ekler? {img:networks-frame.svg} :: Taşıma katmanı (TCP veya UDP başlığı)
+## 400
+ARPANET üzerinden gönderilen ilk mesajın "LOGIN" olması amaçlanmıştı ama yalnızca bu iki harf ulaştı. :: LO
+İlk ARPANET mesajını gönderen üniversite. :: UCLA
+1969 sonunda ARPANET'in sahip olduğu düğüm sayısı. :: 4
+TCP/IP'yi tasarlayan iki "internetin babası": Vint Cerf ve bu kişi. :: Bob Kahn
+Cerf ve Kahn'ın TCP üzerine makalelerini yayımladıkları yıl. :: 1974
+ARPANET'in TCP/IP'ye geçtiği, "flag day" olarak bilinen tarih. :: 1 Ocak 1983
+1973'te Xerox PARC'ta Ethernet'i icat eden mühendis. :: Robert Metcalfe
+Bir ağın değerinin kullanıcı sayısının karesiyle arttığını söyleyen yasa. :: Metcalfe yasası
+Ethernet'in tasarımına ilham veren Hawaii radyo ağı. :: ALOHAnet
+İlk ağ e-postasını gönderen ve @ işaretini seçen mühendis. :: Ray Tomlinson
+Ray Tomlinson'ın ilk ağ e-postasını gönderdiği yıl. :: 1971
+Paket anahtarlamayı RAND'da tasarlayan mühendis ve ona adını veren İngiliz bilim insanı: Paul Baran ve bu kişi. :: Donald Davies
+Yayılan Ağaç Protokolü'nü icat eden ve onun hakkında bir şiir yazan mühendis. :: Radia Perlman
+Tim Berners-Lee'nin CERN'de World Wide Web'i önerdiği yıl. :: 1989
+Tim Berners-Lee'nin yazdığı ilk web tarayıcısının adı. :: WorldWideWeb (sonra Nexus)
+Web'i popüler hâle getiren 1993 tarihli grafik tarayıcı. :: Mosaic
+On yıllarca IANA'yı yöneten ve RFC dizisinin editörlüğünü yapan bilgisayar bilimci. :: Jon Postel
+İnternet standartlarını çalışma grupları aracılığıyla geliştiren kuruluş. :: IETF
+Dünya çapında alan adlarını ve IP adreslerini koordine eden kuruluş. :: ICANN
+Suudi Arabistan dâhil Avrupa ve Orta Doğu'ya hizmet veren bölgesel internet kayıt kuruluşu. :: RIPE NCC
+Bölgesel internet kayıt kuruluşlarının sayısı. :: 5
+IANA'nın son IPv4 adres bloklarını bölgesel kayıt kuruluşlarına dağıttığı yıl. :: 2011
+Telekomünikasyonu düzenleyen ve .sa alan adlarını yöneten Suudi kurum. :: CST (İletişim, Uzay ve Teknoloji Komisyonu)
+Suudi Arabistan'ın Arap alfabesiyle yazılan üst düzey alan adı. :: .السعودية
+Latin olmayan alan adlarını "xn--" ile başlayarak ASCII'ye kodlayan sistem. :: Punycode
+Arapça olanlar dâhil ilk uluslararasılaştırılmış ülke alan adlarının DNS köküne girdiği yıl. :: 2010
+Özel adres aralıklarını tanımlayan RFC'nin numarası. :: 1918
+Kaybolan segmentlere ve boşta kalan bağlantılara karşı koruyan iki TCP zamanlayıcısı: yeniden iletim ve bu. :: Keepalive (canlı tutma)
+TCP zaman aşımı formülü, düzleştirilmiş gidiş-dönüş süresini ve varyansını kullanır; bu 1988 makalesinin yazarından gelir. :: Van Jacobson
+İnternet veri hızının bin kat düştüğü ve TCP tıkanıklık denetimine yol açan 1986 olayı. :: Tıkanıklık çöküşü (congestion collapse)
+Tıkanıklığı bildirmek için paketleri erkenden rastgele düşüren kuyruk yönetimi şeması. :: RED (rastgele erken algılama)
+Tıkanıklığı bildirmek için paketleri düşürmek yerine işaretleyen mekanizma. :: ECN
+Devasa yönlendirici tamponlarının yüksek gecikmeye yol açtığı sorun. :: Bufferbloat (tampon şişmesi)
+Nichols ve Jacobson'ın bufferbloat ile mücadele için tasarladığı kuyruk yönetimi algoritması. :: CoDel
+TCP veri hızını yaklaşık olarak MSS bölü RTT çarpı kayıp oranının karekökü ile sınırlayan formül. :: Mathis formülü
+Ne kadar verinin yolda olması gerektiğini belirleyen, bant genişliği ile gidiş-dönüş süresinin çarpımı. :: Bant genişliği–gecikme çarpımı
+65.535 bayttan büyük pencerelere izin veren TCP seçeneği. :: Pencere ölçekleme (window scaling)
+Bir ana bilgisayarın alabileceği en büyük segmenti belirleyen TCP seçeneği. :: MSS (en büyük segment boyutu)
+IPv4 ile bir Ethernet bağlantısındaki olağan MSS. :: 1.460
+Bir yoldaki en küçük MTU'yu keşfetme süreci. :: Yol MTU keşfi (Path MTU discovery)
+Ayarlandığında yönlendiricilerin paketi parçalamasını yasaklayan IPv4 başlık alanı. :: Don't Fragment (DF, Parçalama)
+IPv4 başlığında kullanılan hata denetim yöntemi. :: Birler tümleyeni sağlama toplamı
+Bağlantı katmanları zaten hata denetimi yaptığı için IPv6'nın IP başlığından kaldırdığı alan. :: Başlık sağlama toplamı (header checksum)
+IPv6'da IPv4'ün TTL alanının yerini alan alan. :: Atlama sınırı (hop limit)
+IPv4 başlığında önceliği ve tıkanıklığı işaretleyen, eskiden hizmet türü (type of service) denen alan. :: DSCP (farklılaştırılmış hizmetler)
+Ses trafiği için kullanılan, "expedited forwarding" (hızlandırılmış iletim) adlı DSCP sınıfı. :: EF
+224.0.0.0 ile başlayan adresleri kullanarak tek bir paketi katılmış bir alıcı grubuna gönderen teknik. :: Çok noktaya yayın (multicast)
+Ana bilgisayarların IPv4 çok noktaya yayın gruplarına katılmak için kullandığı protokol. :: IGMP
+Yönlendiriciler arasında çok noktaya yayın ağaçları kuran protokol. :: PIM
+Bir AS içinde bir çıkışı diğerine tercih etmek için yerel olarak ayarlanan BGP özniteliği. :: Local preference (yerel tercih)
+Komşuya hangi giriş noktasını kullanmasını öneren BGP özniteliği. :: MED (multi-exit discriminator)
+Pakistan Telekom'un 2008'de yanlışlıkla YouTube'u dünya çapında erişilemez hâle getirdiği olay. :: BGP ele geçirme (BGP hijack)
+Hangi AS'nin hangi önekleri duyurabileceğini imzalayan güvenlik sistemi. :: RPKI
+Trafiği çalmak için daha özel bir önek duyurma tekniği. :: Önek ele geçirme (daha özel önek duyurusu)
+Ağların trafik alışverişi için buluştuğu yerlerin üç harfli kısaltması. :: IXP (internet değişim noktası)
+İki ağın ücret ödemeden trafik alışverişi yaptığı düzenleme. :: Eşleşme (peering)
+Bir ağın tüm internete erişim için başka bir ağa ödeme yaptığı düzenleme. :: Transit
+Transit satın almadan tüm internete ulaşan en büyük sağlayıcıların ağ kademesi. :: Tier 1 (birinci kademe)
+Cidde'de karaya çıkışı olan, Güneydoğu Asya'yı Mısır üzerinden Avrupa'ya bağlayan deniz altı kablo sistemi. :: AAE-1 (Asya–Afrika–Avrupa 1)
+Linux komut satırı paket yakalama aracı. :: tcpdump
+Ağlarda açık portları taramak için kullanılan araç. :: Nmap
+İki ana bilgisayar arasındaki bant genişliğini ölçen araç. :: iperf
+Açık bağlantıları ve dinleyen portları gösteren komut. :: netstat (veya ss)
+Tam yanıtı gösteren, adı "domain information groper" kısaltması olan DNS sorgulama aracı. :: dig
+Çalışan yapılandırmayı kaydeden Cisco komutu. :: copy running-config startup-config
+"enable" komutuyla ulaşılan Cisco modu. :: Ayrıcalıklı EXEC modu (Privileged EXEC)
+Komşuları keşfetmek için Cisco'nun CDP'sinin yerini alan açık standart. :: LLDP
+IETF tarafından yayımlanan NetFlow standardı. :: IPFIX
+Anahtarların çerçeveleri tamamen almadan iletmeye başladığı teknik. :: Cut-through anahtarlama
+Anahtarların çerçevelerin tamamını alıp denetledikten sonra ilettiği teknik. :: Store-and-forward (sakla ve ilet)
+Ethernet kabloları üzerinden cihazlara güç gönderen standart. :: PoE
+2010'da 802.3ba ile ulaşılan Ethernet hızı. :: 100 Gbps
+Tek bir fiber üzerinde birkaç ışık dalga boyu taşıyan teknik. :: WDM (dalga boyu bölmeli çoğullama)
+Fiber optik iletişim üzerine çalışmasıyla 2009 Nobel Ödülü'nü paylaşan bilim insanı. :: Charles Kao
+Gürültülü bir kanalın en yüksek veri hızını veren teorem. :: Shannon–Hartley teoremi
+Nyquist formülü, gürültüsüz bir kanalın en yüksek hızını bant genişliğinin iki katı çarpı bunun log₂'si olarak verir. :: Sinyal seviyesi sayısı
+Fast Ethernet'te kullanılan, 4 biti 5 bite eşleyen kodlama. :: 4B/5B
+Orijinal 10 Mbps Ethernet'in kullandığı hat kodlaması. :: Manchester kodlaması
+Tek bitlik hataları düzeltmek için gereken Hamming uzaklığı. :: 3
+Ethernet'in kullandığı CRC uzunluğu, bit cinsinden. :: 32
+Birçok ülkede kullanılan, kod bölmeye dayalı 3G hücresel teknolojisi. :: CDMA (WCDMA/UMTS)
+Tek bir fiziksel ağı yalıtılmış sanal ağlara bölen 5G tekniği. :: Ağ dilimleme (network slicing)
+Çok yüksek hızlı ama kısa menzilli, 24 GHz üzerindeki 5G frekans aralığı. :: Milimetre dalga
+4G ve 5G standartlarını yazan kuruluş. :: 3GPP
+6 GHz bandını ekleyen Wi-Fi nesli. :: Wi-Fi 6E
+802.11be'ye dayanan Wi-Fi nesli. :: Wi-Fi 7
+CERN'in World Wide Web yazılımını kamu malı yaptığı yıl. :: 1993
+Wi-Fi ve Bluetooth'un atası olan frekans atlamanın ortak mucidi Hollywood oyuncusu. :: Hedy Lamarr
+FIN almış ama kendi ucunu henüz kapatmamış tarafın TCP durumu. :: CLOSE_WAIT
+Bir veya daha fazla alanı omurga alanına bağlayan OSPF yönlendiricisi. :: Alan sınır yönlendiricisi (ABR)
+Başka bir yönlendirme protokolünden veya alandan rotalar getiren OSPF yönlendiricisi. :: ASBR (AS sınır yönlendiricisi)
+Aynı otonom sistem içindeki yönlendiriciler arasındaki BGP oturumları. :: iBGP
+Rotaları istemcilerine yeniden duyurarak iBGP oturumlarının tam örgüsünden kaçınan BGP özelliği. :: Rota yansıtıcı (route reflector)
+Bir portun MAC tablosunu doldurduğu ama henüz çerçeve iletmediği yayılan ağaç port durumu. :: Learning (öğrenme)
+Yayılan ağacın merkezi olan, en düşük köprü kimliğine sahip anahtar. :: Kök köprü (root bridge)
+IEEE 802.1w olarak standartlaştırılan, yayılan ağacın daha hızlı sürümü. :: RSTP (Hızlı Yayılan Ağaç)
+Çerçeveleri bir 802.1Q trunk'ı üzerinden etiketsiz geçen VLAN. :: Yerel VLAN (native VLAN)
+Başka bir VLAN'a ulaşmak için çerçeveye iki 802.1Q etiketi koyan saldırı. :: VLAN atlama (çift etiketleme)
+Yalnızca seçilen portlara güvenerek sahte DHCP sunucularını engelleyen anahtar güvenlik özelliği. :: DHCP snooping
+DNS64 ile birlikte yalnızca IPv6 kullanan istemcilerin IPv4 sunucularına ulaşmasını sağlayan çeviri mekanizması. :: NAT64
+Bu ağdaki LAN 1'in yayın adresi nedir? {img:networks-subnets.svg} :: 192.168.10.63
+## 500
+Bir /22 ağındaki kullanılabilir ana bilgisayar sayısı. :: 1.022
+En az 500 kullanılabilir ana bilgisayar adresi veren en küçük önek uzunluğu. :: /23
+Bir Cisco erişim listesinde /20 ağıyla eşleşen joker (wildcard) maske. :: 0.0.15.255
+172.20.37.200/20 ana bilgisayarının ağ adresi. :: 172.20.32.0
+192.168.10.64/27 ağının yayın adresi. :: 192.168.10.95
+10.1.4.0/24, 10.1.5.0/24, 10.1.6.0/24 ve 10.1.7.0/24 için özet rota. :: 10.1.4.0/22
+Bir IPv6 /48 tahsisindeki /64 alt ağı sayısı. :: 65.536
+2001:0db8:0000:0000:0000:0000:0000:0001 IPv6 adresinin kısaltılmış biçimi. :: 2001:db8::1
+Örnekler için ayrılmış IPv6 belgeleme öneki. :: 2001:db8::/32
+Bir bağlantıdaki tüm düğümlere ulaşan IPv6 çok noktaya yayın adresi. :: ff02::1
+48 bitlik MAC adresinin ortasına FFFE eklenerek oluşturulan 64 bitlik arayüz tanımlayıcısı. :: Modified EUI-64
+Operatör düzeyinde NAT (carrier-grade NAT) için ayrılmış IPv4 aralığı. :: 100.64.0.0/10
+Belgeleme için "TEST-NET-1" olarak ayrılmış IPv4 bloğu. :: 192.0.2.0/24
+RIP'in tüm yönlendirme tablosunu gönderdiği saniye cinsinden aralık. :: 30
+Yayın bağlantılarında saniye cinsinden varsayılan OSPF hello aralığı. :: 10
+Tüm hızlı bağlantıların maliyetini 1 yapan, megabit/saniye cinsinden varsayılan OSPF referans bant genişliği. :: 100
+Varsayılan referans bant genişliğiyle 10 Mbps bir bağlantının OSPF maliyeti. :: 10
+OSPF yönlendiricilerinin tüm OSPF yönlendiricilerine ulaşmak için kullandığı çok noktaya yayın adresi. :: 224.0.0.5
+Bir yönlendiricinin kendi bağlantılarını tanımlamak için ürettiği OSPF LSA türü. :: Tip 1 (router LSA)
+Cisco'nun BGP yol seçiminde ilk denetlediği, yönlendiriciye yerel öznitelik. :: Weight (ağırlık)
+16 bitlik aralıktaki 65.536 ile karşılaştırıldığında, kullanılabilir 32 bitlik AS numarası sayısı. :: Yaklaşık 4,3 milyar
+16 bitlik alandaki özel AS numarası aralığı bu sayıdan başlar. :: 64.512
+TCP sıra numarası alanının bit sayısı. :: 32
+TCP başlığındaki alma penceresi alanının bit sayısı. :: 16
+TCP pencere ölçeklemesiyle mümkün olan yaklaşık 1 gigabaytlık en büyük pencere bu ölçek çarpanını kullanır. :: 14
+TCP'nin genellikle varsaydığı en uzun segment ömrü, saniye cinsinden. :: 120
+100 ms gidiş-dönüşte 64 kilobaytlık pencerenin yaklaşık TCP veri hızı sınırı, megabit/saniye cinsinden. :: 5
+40 ms gidiş-dönüşlü 1 Gbps bir bağlantının megabayt cinsinden bant genişliği–gecikme çarpımı. :: 5
+Işığın 1.000 km fiberi geçmesi için gereken yaklaşık süre, milisaniye cinsinden. :: 5
+Işığın fiberdeki hızının boşluktaki hızına yaklaşık oranı. :: Üçte iki
+Saf ALOHA'nın en iyi durumdaki yaklaşık verimi, yüzde olarak. :: 18
+Dilimli (slotted) ALOHA'nın en iyi durumdaki yaklaşık verimi, yüzde olarak. :: 37
+Ethernet'teki ikili üstel geri çekilme (binary exponential backoff) bu kadar denemeden sonra vazgeçer. :: 16
+10 Mbps Ethernet'in bit cinsinden dilim süresi (slot time). :: 512
+Bir Ethernet çerçevesinin önsöz (preamble) ve başlangıç sınırlayıcısının birlikte bayt cinsinden boyutu. :: 8
+Ethernet çerçeveleri arasındaki boşluk, bit süresi cinsinden. :: 96
+3 bitlik sıra numaralarıyla Go-Back-N'in en büyük gönderme penceresi. :: 7
+3 bitlik sıra numaralarıyla Selective Repeat'in (seçici tekrar) en büyük gönderme penceresi. :: 4
+Sinyal-gürültü oranı 30 dB olan 3 kHz bir kanalın kilobit/saniye cinsinden yaklaşık en yüksek veri hızı. :: 30
+8 sinyal seviyeli 4 kHz gürültüsüz bir kanalın kilobit/saniye cinsinden Nyquist en yüksek veri hızı. :: 24
+Wi-Fi 7'deki en geniş kanalın megahertz cinsinden genişliği. :: 320
+Tek hata düzeltme için 7 veri bitini korumak üzere bir Hamming kodunun gerektirdiği denetim biti sayısı. :: 4
+x³ + x + 1 üreteç polinomunun kod sözcüğündeki 1 bitlerinin sayısı. :: 3
+CRC bölmesinde 1101'in 101'e bölümünden kalan. :: 10
+0x0001 ve 0xFFFE 16 bitlik iki sözcüğün İnternet sağlama toplamı. :: 0x0000
+İnternet sağlama toplamının dayandığı, 16 bitlik sözcükleri uçtan dönen eldeyle toplayan algoritma. :: Birler tümleyeni toplamı
+Tam bir alan adının karakter cinsinden en büyük uzunluğu. :: 253
+Tek bir DNS etiketinin karakter cinsinden en büyük uzunluğu. :: 63
+EDNS'ten önce UDP üzerinden bir DNS mesajının bayt cinsinden geleneksel en büyük boyutu. :: 512
+DNSSEC'te bir alan adının açık imzalama anahtarını tutan DNS kayıt türü. :: DNSKEY
+Dan Kaminsky'nin 2008'de bulduğu DNS açığı bu tür bir saldırıyla ilgiliydi. :: Önbellek zehirlenmesi
+Morris solucanının internetin yaklaşık onda birine bulaştığı yıl. :: 1988
+Dyn'ın DNS'ini çökerten, güvensiz kameralar ve yönlendiricilerden oluşan 2016 botneti. :: Mirai
+2018'deki memcached yansıtma saldırılarının yaklaşık büyütme katsayısı. :: 50.000
+Bağlantıları SSL 3.0'a düşmeye zorlayan 2014 saldırısı. :: POODLE
+TLS 1.3'teki şifre takımı adlandırması anahtar değişimini ve bu kısmı çıkardı. :: Kimlik doğrulama (imza) algoritması
+Geri dönen bir istemcinin ilk mesajında veri göndermesini sağlayan TLS 1.3 özelliği. :: 0-RTT (erken veri)
+Bir sertifikanın kapsadığı tüm ana bilgisayar adlarını listeleyen sertifika alanı. :: Subject Alternative Name (SAN)
+Verilen her sertifikayı kaydeden herkese açık günlükler. :: Certificate Transparency (Sertifika Şeffaflığı)
+Tarayıcıların 2020'den itibaren uyguladığı herkese açık TLS sertifikalarının en uzun geçerlilik süresi. :: 398 gün
+Tarayıcılara bir site için yalnızca HTTPS kullanmalarını söyleyen HTTP başlığı. :: Strict-Transport-Security (HSTS)
+HTTP/2'nin kullandığı başlık sıkıştırma şeması. :: HPACK
+HTTP/3'ün kullandığı başlık sıkıştırma şeması. :: QPACK
+HTTP/3'ün RFC 9114 olarak yayımlandığı yıl. :: 2022
+Telefon Wi-Fi'den mobil veriye geçtiğinde bağlantıyı canlı tutan QUIC özelliği. :: Bağlantı göçü (connection migration)
+QUIC'in yeni bir güvenli bağlantı kurmak için gerektirdiği gidiş-dönüş sayısı. :: 1
+Sürücü düzeyinde hızlı paket işleme için Linux çekirdek çerçevesinin üç harfli kısaltması. :: XDP
+Linux'ta programlanabilir ağ için kullanılan çekirdek içi sanal makine. :: eBPF
+Intel'in, çekirdeği atlayarak kullanıcı alanında paket işleme kütüphanesi. :: DPDK
+Veri merkezlerinde birçok eşit maliyetli yolu aynı anda kullanan yönlendirme yaklaşımı. :: ECMP
+24 bitlik ağ tanımlayıcısı kullanarak veri merkezlerinde Katman 2 ağlarını Katman 3 üzerinden genişleten protokol. :: VXLAN
+VXLAN'ın 24 bitlik tanımlayıcısının yaklaşık 16 milyona çıkardığı kullanılabilir VLAN kimliği sayısı. :: 4.094
+Uzak doğrudan bellek erişimini (RDMA) Ethernet üzerinden taşıyan protokol. :: RoCE
+Süper bilgisayarlarda ve yapay zekâ kümelerinde yaygın kullanılan, Ethernet'e alternatif ara bağlantı. :: InfiniBand
+Ethernet'in 400 Gbps standardı 802.3bs'nin onaylandığı yıl. :: 2017
+IEEE 802.3df'nin 2024'te tanımladığı Ethernet hızı. :: 800 Gbps
+Meta ve ortaklarının kurduğu, Afrika çevresinde 30'dan fazla ülkeyi bağlayan en uzun deniz altı kablo sistemi. :: 2Africa
+10.0.0.0/8 özel bloğunun tamamındaki adres sayısı. :: 16.777.216
+RFC 3021'e göre /31 noktadan noktaya bağlantıdaki kullanılabilir ana bilgisayar sayısı. :: 2
+Bir /21 ağının alt ağ maskesi. :: 255.255.248.0
+IPv6 başlığındaki akış etiketi (flow label) alanının bit sayısı. :: 20
+DSCP alanındaki bit sayısı. :: 6
+Bir VLAN kimliğindeki bit sayısı. :: 12
+VLAN etiketindeki 802.1p alanının izin verdiği öncelik seviyesi sayısı. :: 8
+Cisco yönlendiricilerinde OSPF'nin varsayılan yönetimsel uzaklığı. :: 110
+Cisco yönlendiricilerinde harici BGP'nin varsayılan yönetimsel uzaklığı. :: 20
+Cisco yönlendiricilerinde RIP'in varsayılan yönetimsel uzaklığı. :: 120
+Tarayıcı HTTP isteğini göndermeden önce yeni bir TCP bağlantısı ve tam bir TLS 1.2 el sıkışması için harcanan gidiş-dönüş sayısı. :: 3
+IPv4'ü tanımlayan RFC'nin numarası. :: 791
+1981'de TCP'yi tanımlayan RFC'nin numarası. :: 793
+UDP'yi tanımlayan RFC'nin numarası. :: 768
+IPv6'yı 2017'de internet standardı olarak tanımlayan RFC'nin numarası. :: 8200
+1990'da web'i Tim Berners-Lee ile birlikte öneren CERN'li bilim insanı. :: Robert Cailliau
+Bluetooth'u icat eden Ericsson mühendisi. :: Jaap Haartsen
+Belirlenmiş yönlendiricinin çok erişimli bir ağdaki yönlendiricileri listelemek için ürettiği OSPF LSA türü. :: Tip 2 (network LSA)
+Yönlendiricilerin birbirine veritabanı tanım paketleri gönderdiği OSPF komşu durumu. :: Exchange
+Yayılan ağaç çalıştıran çoğu anahtardaki varsayılan köprü önceliği. :: 32.768
+TCP Reno'da bir yeniden iletim zaman aşımından sonra tıkanıklık penceresinin düştüğü boyut. :: Bir segment (1 MSS)
+TCP Reno'da hızlı yeniden iletimden sonra pencereyi yarıya indiren ve yavaş başlangıcı atlayan evre. :: Hızlı kurtarma (fast recovery)
+Bir eşe rotayı kendi AS'sinin dışına duyurmamasını söyleyen iyi bilinen BGP topluluğu. :: NO_EXPORT
+Bu ağdaki LAN 2'nin son kullanılabilir ana bilgisayar adresi nedir? {img:networks-subnets.svg} :: 192.168.10.94

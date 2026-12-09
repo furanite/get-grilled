@@ -1,0 +1,259 @@
+# Turkish for geen2211-3python-5-functions.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Python: Fonksiyonlar
+## 100
+Python'da bir fonksiyon tanımını başlatan anahtar kelime. :: def
+Python'da bir fonksiyondan çağırana değer geri veren anahtar kelime. :: return
+Python'da return deyimi olmayan bir fonksiyonun geri verdiği değer. :: None
+Python'da bir fonksiyonun def satırını bitiren noktalama işareti. :: İki nokta üst üste (:)
+Python'da bir fonksiyonu çağırmak için adından sonra eklemeniz gereken şey. :: Parantezler ()
+Python'da def satırında bir girdiyi alan, adı olan değişken. :: Parametre
+Python'da bir fonksiyonu çağırırken ona geçirdiğiniz gerçek değer. :: Argüman
+Python'da bir fonksiyonun içinde oluşturulan ve dışarıdan görülemeyen değişken. :: Yerel değişken (local variable)
+Python'da şu kodun çıktısı: def greet(name): print("Hello,", name); greet("Omar"). :: Hello, Omar
+Python'da bir değişkenin görülebildiği ve kullanılabildiği program kısmı. :: Kapsam (scope)
+Python'da bir fonksiyon gövdesinin ilk satırında, fonksiyonun ne yaptığını açıklayan string. :: Docstring (belge dizgisi)
+Python'da bir fonksiyonun docstring'ini gösteren yerleşik fonksiyon. :: help()
+Python'da bir docstring yazmak için genellikle kullanılan tırnaklar. :: Üçlü tırnak """ """
+Python'da çağıran o argümanı vermediğinde kullanılan parametre değeri. :: Varsayılan değer (default argument)
+Python'da power(base=3, exp=4) örneğindeki gibi adıyla geçirilen argüman. :: Anahtar kelimeli argüman (keyword argument)
+Python'da def greet(): print("Hi") yazıp greet() fonksiyonunu hiç çağırmazsanız ne yazdırılır? :: Hiçbir şey
+Python'da Python tanımı okuduğunda def içindeki kod çalışır mı? Evet ya da hayır. :: Hayır (yalnızca fonksiyon çağrıldığında)
+Python'da şu kodun çıktısı: def greet(): print("Hello, engineers!"); greet(); greet(). :: Hello, engineers! (iki kez)
+Python'da şu kodun çıktısı: def greet(name): print("Hello,", name); greet("Sara"). :: Hello, Sara
+Python'da şu kodun çıktısı: def square(x): return x * x; print(square(6)). :: 36
+Python'da şu kodun çıktısı: def square(x): return x * x; print(square(9)). :: 81
+Python'da bir fonksiyon gövdesi kodun geri kalanından nasıl ayrılır? :: Girintiyle
+Python'da greet() gibi bir fonksiyonu çalıştıran kod satırı. :: Fonksiyon çağrısı
+Python'da bir fonksiyonu çağıran ve dönüş değerini alan kodun adı. :: Çağıran (caller)
+Python'da kodu bir fonksiyona koymanın ana nedeni. :: Kodu tekrarlamadan yeniden kullanmak
+Python'da şu kodun çıktısı: def square(x): return x * x; print(square(4)). :: 16
+Python'da şu kodun çıktısı: def power(base, exp=2): return base ** exp; print(power(3)). :: 9
+Python'da varsayılan değerli parametrelerin def satırında nereye konacağına dair kural. :: Varsayılanı olmayan parametrelerden sonra
+Python'da bir fonksiyonun içinde oluşturulan değişken nerede kullanılabilir? :: Yalnızca o fonksiyonun içinde, fonksiyon çalışırken
+Python'da bir docstring'in tanımlaması gereken üç şey. :: Fonksiyonun ne yaptığı, girdileri ve sonucu
+Python'da şu kodun çıktısı: def stats(a, b): return a + b, a * b; s, p = stats(2, 3); print(s, p). :: 5 6
+Python'da şu kodun çıktısı: def is_even(n): return n % 2 == 0; print(is_even(10)). :: True
+Python'da ___ math örneğindeki gibi başka bir modülden fonksiyon getiren anahtar kelime. :: import
+Python'da şu kodun çıktısı: def celsius_to_f(c): return c * 9 / 5 + 32; print(celsius_to_f(0)). :: 32.0
+Python'da bir fonksiyon birden çok parametre alabilir mi? Evet ya da hayır. :: Evet
+Python'da bir fonksiyon birden fazla değer döndürebilir mi? Evet ya da hayır. :: Evet (açılabilen bir grup olarak döner)
+Python'da def greet(name): gibi bir def satırında fonksiyon adından sonra ne gelir? :: Varsa parametrelerle parantezler, sonra iki nokta üst üste
+Python'da fonksiyondan hemen çıkıp bir değer geri gönderen deyim. :: return
+Python'da power(base=3, exp=4) örneğindeki gibi argümanları adlandırmak için dersin verdiği neden. :: Çağrıları daha anlaşılır kılar
+Python'da def stats(a, b): return a + b, a * b fonksiyonunun döndürdüğü değer sayısı. :: 2
+Python'da def square(x): return x * x tanımından sonra square(6) çağrısının dönüştüğü değer. :: 36
+Python'da def altındaki girintili satırlar. :: Fonksiyon gövdesi
+Python'da kapsam slaytındaki gibi def f(): x = 10 tanımından sonra fonksiyonun dışındaki print(x) satırında ne olur? :: Hata: x tanımlı değil
+Python'da bir fonksiyon tanımlandıktan sonra kaç kez çağrılabilir? :: İstediğiniz kadar
+Python'da kapsam slaytına göre yerel değişkenler fonksiyonlar için ne sağlar? :: Onları bağımsız ve anlaşılması kolay tutar
+Python'da def stats(a, b): kaç parametre kabul eder? :: 2
+Python'da şu kodun çıktısı: def is_even(n): return n % 2 == 0; print(is_even(7)). :: False
+Python'da şu kodun çıktısı: def celsius_to_f(c): return c * 9 / 5 + 32; print(celsius_to_f(100)). :: 212.0
+Python'da fonksiyonlar içinde çıktı oluşturmak için sık kullanılan f"{x}" içindeki f öneki bu tür string yapar. :: f-string (biçimlendirilmiş string)
+Python'da derse göre küçük fonksiyonlardan oluşan bir araç kutusunun iki faydası. :: Her yerde yeniden kullanılabilir ve tek tek test edilebilirler
+## 200
+Python'da şu kodun çıktısı: def power(base, exp=2): return base ** exp; print(power(5)). :: 25
+Python'da şu kodun çıktısı: def power(base, exp=2): return base ** exp; print(power(2, 10)). :: 1024
+Python'da şu kodun çıktısı: def power(base, exp=2): return base ** exp; print(power(base=3, exp=4)). :: 81
+Python'da şu kodun çıktısı: def power(base, exp=2): return base ** exp; print(power(exp=3, base=2)). :: 8
+Python'da şu kodun çıktısı: def stats(a, b): return a + b, a * b; total, product = stats(3, 4); print(total, product). :: 7 12
+Python'da şu kodun çıktısı: def stats(a, b): return a + b, a * b; t, p = stats(5, 6); print(t + p). :: 41
+Python'da şu kodun çıktısı: def f(): x = 10; print(x); f(). :: 10
+Python'da şu kodun çıktısı: def hello(): print("hi"); print(hello()). :: hi None (iki satırda)
+Python'da şu kodun çıktısı: def add(a, b): return a + b; print(add("3", "4")). :: 34
+Python'da şu kodun çıktısı: def add(a, b): return a + b; print(add(3, 4) * 2). :: 14
+Python'da şu kodun çıktısı: def maximum(a, b): return a if a > b else b; print(maximum(7, 12)). :: 12
+Python'da şu kodun çıktısı: def rectangle(width, height=1): return width * height; print(rectangle(5)). :: 5
+Python'da şu kodun çıktısı: def rectangle(width, height=1): return width * height; print(rectangle(5, 3)). :: 15
+Python'da şu kodun çıktısı: def power(base, exp=2): return base ** exp; print(power(10, 3)). :: 1000
+Python'da şu kodun çıktısı: def greet(name): print("Hello,", name); greet("Lina"); greet("Ada"). :: Hello, Lina, sonra Hello, Ada
+Python'da şu kodun çıktısı: def square(x): return x * x; print(square(3) + square(4)). :: 25
+Python'da şu kodun çıktısı: def is_even(n): return n % 2 == 0; print(is_even(0)). :: True
+Python'da şu kodun çıktısı: def celsius_to_f(c): return c * 9 / 5 + 32; print(celsius_to_f(25)). :: 77.0
+Python'da şu kodun çıktısı: def maximum(a, b): return a if a > b else b; print(maximum(4, 4)). :: 4
+Python'da şu kodun çıktısı: def f(x): return x * 2; print(f(f(3))). :: 12
+Python'da şu kodun çıktısı: def f(): return 1; print("after"); burada print("after") return'ün altında girintili, ardından girintisiz bir print(f()) gelir. :: 1 (return'den sonraki kod hiç çalışmaz)
+Python'da şu kodun çıktısı: def sign(n): if n < 0: return -1; return 1; print(sign(-5), sign(5)). :: -1 1
+Python'da şu kodun çıktısı: def greet(name="friend"): print("Hi", name); greet(). :: Hi friend
+Python'da şu kodun çıktısı: def show(a, b): print(a, b); show(b=1, a=2). :: 2 1
+Python'da şu kodun çıktısı: def area(r): return 3 * r ** 2; print(area(2)). :: 12
+Python'da şu kodun çıktısı: def show(): print("in"); x = show(); print(x). :: in, sonra None
+Python'da şu kodun çıktısı: def rectangle(width, height=1): return width * height; print(rectangle(height=4, width=2)). :: 8
+Python'da şu kodun çıktısı: def area(r): """Return the area of a circle of radius r."""; return 3.14159 * r ** 2; print(area(1)). :: 3.14159
+Python'da bir fonksiyon bittiğinde yerel değişkenlerine ne olur? :: Atılırlar (silinirler)
+Python'da şu kodun çıktısı: def factorial(n): result = 1; for k in range(1, n + 1): result *= k; ardından döngüden sonra return result; print(factorial(6)). :: 720
+Python'da şu kodun çıktısı: def f(a, b, c): return a - b - c; print(f(10, 3, 2)). :: 5
+Python'da şu kodun çıktısı: def f(a, b, c): return a - b - c; print(f(c=10, a=3, b=2)). :: -9
+Python'da şu kodun çıktısı: def add(a, b): return a + b; print(add(2.5, 2.5)). :: 5.0
+Python'da şu kodun çıktısı: def twice(s): return s + s; print(twice("ab")). :: abab
+Python'da şu kodun çıktısı: def f(n): return n * 10; print(f(2) + f(3)). :: 50
+Python'da şu kodun çıktısı: def describe(name, age): print(name, "is", age); describe("Sara", 20). :: Sara is 20
+Python'da şu kodun çıktısı: def describe(name, age): print(name, "is", age); describe(age=19, name="Omar"). :: Omar is 19
+Python'da şu kodun çıktısı: def f(): y = 3; return y * 2; print(f()). :: 6
+Python'da şu kodun çıktısı: def half(x): return x / 2; print(half(9)). :: 4.5
+Python'da şu kodun çıktısı: def f(x): return x > 0; print(f(3) and f(-1)). :: False
+Python'da şu kodun çıktısı: def f(a, b=5): return a - b; print(f(8)). :: 3
+Python'da şu kodun çıktısı: def label(text, mark="!"): return text + mark; print(label("Go")). :: Go!
+Python'da şu kodun çıktısı: def first_two(a, b, c): return a, b; x, y = first_two(1, 2, 3); print(x + y). :: 3
+Python'da şu kodun çıktısı: def avg(a, b): return (a + b) / 2; print(avg(3, 4)). :: 3.5
+Python'da şu kodun çıktısı: def cube(n): return n ** 3; print(cube(cube(2))). :: 512
+Python'da şu kodun çıktısı: def f(x): return x > 10; print(f(5), f(50)). :: False True
+Python'da şu kodun çıktısı: def avg(a, b, c): return (a + b + c) / 3; print(avg(3, 4, 8)). :: 5.0
+Python'da şu kodun çıktısı: def factorial(n): result = 1; for k in range(1, n + 1): result *= k; ardından döngüden sonra return result; print(factorial(4)). :: 24
+Python'da şu kodun çıktısı: def f(): print("A"); print("B"), ardından f() iki kez çağrılıyor. :: Dört satırda A, B, A, B
+Python'da şu kodun çıktısı: def sign_word(n): return "pos" if n > 0 else "not pos"; print(sign_word(-3)). :: not pos
+## 300
+Python'da şu kodun çıktısı: x = 5; def f(): x = 10; f(); print(x). :: 5 (f içindeki x yereldir)
+Python'da başka hiçbir x yokken şu kodda ne olur: def f(): x = 10; ardından f(); ardından print(x). :: Hata: x tanımlı değil
+Python'da şu kodun çıktısı: def circle(r): return 3.14 * r * r, 2 * 3.14 * r; a, c = circle(10); print(f"{a:.1f} {c:.1f}"). :: 314.0 62.8
+Python'da şu kodun çıktısı: def is_prime(n): if n < 2: return False; for d in range(2, n): if n % d == 0: return False; ardından döngüden sonra return True; print(is_prime(29)). :: True
+Python'da şu kodun çıktısı: def maximum(a, b): return a if a > b else b; print(maximum(maximum(3, 9), 5)). :: 9
+Python'da şu kodun çıktısı: def factorial(n): result = 1; for k in range(2, n + 1): result *= k; ardından döngüden sonra return result; print(factorial(5) // factorial(3)). :: 20
+Python'da şu kodun çıktısı: def power(base, exp=2): return base ** exp; print(power(2) + power(2, 3)). :: 12
+Python'da şu kodun çıktısı: def f(a, b, c=0): return a + b + c; print(f(1, 2), f(1, 2, 3)). :: 3 6
+Python'da şu kodun çıktısı: def stats(a, b): return a + b, a * b; s, p = stats(4, 5); print(p - s). :: 11
+Python'da şu kodun çıktısı: def count_e(s): n = 0; for ch in s: if ch == "e": n += 1; ardından döngüden sonra return n; print(count_e("engineer")). :: 3
+Python'da şu kodun çıktısı: def greet(name, greeting="Hello"): print(greeting + ",", name); greet("Sara"). :: Hello, Sara
+Python'da şu kodun çıktısı: def total(price, qty=1, tax=0): return price * qty + tax; print(total(10, tax=5)). :: 15
+Python'da şu kodun çıktısı: def scale(x, factor=10): return x * factor; print(scale(scale(2), 2)). :: 40
+Python'da şu kodun çıktısı: def f(n): if n % 2 == 0: return "even"; return "odd"; print(f(7), f(8)). :: odd even
+Python'da şu kodun çıktısı: def sum_to(n): total = 0; for i in range(1, n + 1): total += i; ardından döngüden sonra return total; print(sum_to(100)). :: 5050
+Python'da şu kodun çıktısı: def f(x): y = x * 2; return y; y = 5; print(f(3), y). :: 6 5
+Python'da şu kodun çıktısı: def area(w, h): return w * h; def perimeter(w, h): return 2 * (w + h); print(area(3, 4), perimeter(3, 4)). :: 12 14
+Python'da şu kodun çıktısı: def f(): return 5; print(f() * f()). :: 25
+Python'da şu kodun çıktısı: def f(x): print(x * 2); y = f(4); print(y). :: 8, sonra None
+Python'da şu kodun çıktısı: def f(n): if n > 0: return "pos"; print(f(-2)). :: None (hiçbir return'e ulaşılmadı)
+Python'da şu kodun çıktısı: def f(x, y=10): return x + y; print(f(y=1, x=2)). :: 3
+Python'da şu kodun çıktısı: def f(a, b): return a * 10 + b; print(f(b=1, a=2)). :: 21
+Python'da şu kodun çıktısı: def mix(a, b=2, c=3): return a * b * c; print(mix(1), mix(1, c=1)). :: 6 2
+Python'da şu kodun çıktısı: def counter(): count = 0; count += 1; return count; counter(); print(counter()). :: 1 (count her çağrıda sıfırdan başlar)
+Python'da şu kodun çıktısı: def minmax(a, b): if a < b: return a, b; return b, a; lo, hi = minmax(9, 4); print(lo, hi). :: 4 9
+Python'da şu kodun çıktısı: def is_even(n): return n % 2 == 0; print(is_even(3) or is_even(4)). :: True
+Python'da şu kodun çıktısı: def celsius_to_f(c): return c * 9 / 5 + 32; print(celsius_to_f(-40)). :: -40.0
+Python'da şu kodun çıktısı: def f(n): return n + 1; x = 1; x = f(x); x = f(x); print(x). :: 3
+Python'da şu kodun çıktısı: def f(s): return len(s) * 2; print(f("Ada") + f("")). :: 6
+Python'da şu kodun çıktısı: def count_down(n): while n > 0: print(n, end=" "); n -= 1; ardından count_down(3). :: 3 2 1
+Python'da şu kodun çıktısı: def show(x): print("x is", x); show(show(1)). :: x is 1, sonra x is None
+Python'da şu kodun çıktısı: def f(x): x = x + 100; return x; x = 1; f(x); print(x). :: 1
+Python'da şu kodun çıktısı: def g(n): return n * n; def h(n): return g(n) + 1; print(h(3)). :: 10
+Python'da şu kodun çıktısı: def is_prime(n): if n < 2: return False; for d in range(2, n): if n % d == 0: return False; ardından döngüden sonra return True; print(is_prime(21)). :: False
+Python'da şu kodun çıktısı: def is_prime(n): if n < 2: return False; for d in range(2, n): if n % d == 0: return False; ardından döngüden sonra return True; print(is_prime(1), is_prime(2)). :: False True
+Python'da şu kodun çıktısı: def circle(r): return 3 * r * r, 2 * 3 * r; a, c = circle(2); print(a, c). :: 12 12
+Python'da şu kodun çıktısı: def f(x): print(x, end=" "); return x; f(1) + f(2). :: 1 2
+Python'da şu kodun çıktısı: def f(x): print(x, end=" "); return x; print(f(1) + f(2)). :: 1 2 3
+Python'da şu kodun çıktısı: def total(amount, tax=0.1): return amount * (1 + tax); print(f"{total(30):.2f}"). :: 33.00
+Python'da şu kodun çıktısı: def table(n): for i in range(1, 4): print(n * i, end=" "); ardından table(7). :: 7 14 21
+Python'da şu kodun çıktısı: def stars(n): for i in range(n): print("*", end=""); ardından print(); ardından stars(3); stars(1). :: Önce ***, sonra * (iki satır)
+Python'da şu kodun çıktısı: def greet(name, greeting="Hello"): return f"{greeting}, {name}!"; print(greet("Ada", "Hi")). :: Hi, Ada!
+Python'da şu kodun çıktısı: def f(a, b=1): return a ** b; print(f(5), f(5, 0)). :: 5 1
+Python'da şu kodun çıktısı: def f(): return "done"; print(f() + "!"). :: done!
+Python'da şu kodun çıktısı: def power(base, exp=2): return base ** exp; print(power(exp=0, base=7)). :: 1
+Python'da şu kodun çıktısı: def grade(m): if m >= 90: return "A" elif m >= 80: return "B"; return "F"; print(grade(85), grade(95), grade(10)). :: B A F
+Python'da şu kodun çıktısı: def add(a, b): return a + b; print(add("Py", "thon")). :: Python
+Python'da şu kodun çıktısı: def f(n): result = 1; for k in range(n): result *= 2; ardından döngüden sonra return result; print(f(5)). :: 32
+Python'da şu kodun çıktısı: def ratio(a, b): return a / b, a // b; q, w = ratio(7, 2); print(q, w). :: 3.5 3
+Python'da şu kodun çıktısı: def four(): return 4; def double(n): return n * 2; print(double(four())). :: 8
+Python'da şu kodun çıktısı: def f(a, b=2): return a - b; print(f(b=10, a=3)). :: -7
+## 400
+Python'da şu kodun çıktısı: def is_prime(n) (2'nin altında ya da range(2, n) içinde bir bölen bulunca False, yoksa True döndürür); count = 0; for n in range(1, 20): if is_prime(n): count += 1; ardından döngüden sonra print(count). :: 8
+Python'da şu kodun çıktısı: def factorial(n): r = 1; for k in range(1, n + 1): r *= k; ardından döngüden sonra return r; print(factorial(0), factorial(1)). :: 1 1
+Python'da şu kodun çıktısı: def f(x): print(x, end=" "); return x * 2; print(f(f(3))). :: 3 6 12
+Python'da şu kodun çıktısı: def stats(a, b): return a + b, a * b; t, p = stats(2, 3); t, p = stats(t, p); print(t, p). :: 11 30
+Python'da şu kodun çıktısı: def power(base, exp=2): return base ** exp; print(power(power(3), power(1, 5))). :: 9
+Python'da şu kodun çıktısı: def f(a, b=2, c=3): return a * b + c; print(f(1), f(1, c=0), f(1, 0)). :: 5 2 3
+Python'da şu kodun çıktısı: def sum_digits(n): s = 0; while n > 0: s += n % 10; n = n // 10; ardından döngüden sonra return s; print(sum_digits(9875)). :: 29
+Python'da şu kodun çıktısı: def count_digits(n): c = 0; while n > 0: n = n // 10; c += 1; ardından döngüden sonra return c; print(count_digits(1000)). :: 4
+Python'da şu kodun çıktısı: def f(n): return n * 2 if n < 10 else n; x = 1; for i in range(5): x = f(x); ardından döngüden sonra print(x). :: 16
+Python'da şu kodun çıktısı: def maximum(a, b): return a if a > b else b; m = 0; for v in [4, 11, 7]: m = maximum(m, v); ardından döngüden sonra print(m). :: 11
+Python'da şu kodun çıktısı: def rev(s): out = ""; for ch in s: out = ch + out; ardından döngüden sonra return out; print(rev("code")). :: edoc
+Python'da şu kodun çıktısı: def common(a, b): g = 1; for d in range(1, a + 1): if a % d == 0 and b % d == 0: g = d; ardından döngüden sonra return g; print(common(84, 36)). :: 12
+Python'da şu kodun çıktısı: def f(n): total = 0; for i in range(n): total += i; ardından döngüden sonra return total; print(f(f(4))). :: 15
+Python'da şu kodun çıktısı: def f(n): for i in range(n): if i * i > n: return i; ardından döngüden sonra return -1; print(f(10), f(0)). :: 4 -1
+Python'da şu kodun çıktısı: def area(r): """Return the area of a circle of radius r."""; return 3.14159 * r ** 2; print(f"{area(3):.2f}"). :: 28.27
+Python'da şu kodun çıktısı: def circle(r): return 3.14159 * r ** 2, 2 * 3.14159 * r; a, c = circle(1); print(f"{a:.2f} {c:.2f}"). :: 3.14 6.28
+Python'da şu kodun çıktısı: def show(a, b=1, c=2): print(a, b, c); show(0, c=9). :: 0 1 9
+Python'da şu kodun çıktısı: def f(n): if n > 5: return "big"; if n > 2: return "mid"; return "small"; print(f(6), f(3), f(1)). :: big mid small
+Python'da şu kodun çıktısı: def f(n): if n > 2: return "mid"; if n > 5: return "big"; return "small"; print(f(6)). :: mid
+Python'da şu kodun çıktısı: def is_even(n): return n % 2 == 0; c = 0; for k in range(1, 11): if not is_even(k): c += k; ardından döngüden sonra print(c). :: 25
+Python'da şu kodun çıktısı: def row(n): for i in range(1, 4): print(n * i, end=" "); ardından print(); ardından for n in range(1, 3): row(n). :: Önce 1 2 3, sonra 2 4 6 (iki satır)
+Python'da şu kodun çıktısı: def f(): x = 1; x += 1; return x; print(f() + f() + f()). :: 6
+Python'da şu kodun çıktısı: def f(a, b): return b, a; x, y = f(1, 2); x, y = f(x, y); print(x, y). :: 1 2
+Python'da şu kodun çıktısı: def avg(a, b): return (a + b) / 2; print(avg(avg(2, 4), avg(6, 8))). :: 5.0
+Python'da şu kodun çıktısı: def tri(n): total = 0; for i in range(1, n + 1): total += i; ardından döngüden sonra return total; print(tri(3) + tri(4)). :: 16
+Python'da şu kodun çıktısı: def f(a, b=2, c=3): return a + b * c; print(f(1, c=10)). :: 21
+Python'da şu kodun çıktısı: def f(n): return n % 3 == 0 or n % 5 == 0; c = 0; for i in range(1, 16): if f(i): c += 1; ardından döngüden sonra print(c). :: 7
+Python'da şu kodun çıktısı: def f(a, b=10): return a + b; print(f(f(1)), f(1, f(1))). :: 21 12
+Python'da şu kodun çıktısı: def pair(): return 3, 4; a, b = pair(); print(a ** 2 + b ** 2). :: 25
+Python'da şu kodun çıktısı: def f(n): count = 0; while n != 1: if n % 2 == 0: n = n // 2 else: n = 3 * n + 1; ardından if/else'ten sonra, döngünün içinde count += 1; ardından döngüden sonra return count; print(f(3)). :: 7
+Python'da şu kodun çıktısı: def f(x): return x * x; def g(x): return x + 1; print(f(g(2)), g(f(2))). :: 9 5
+Python'da şu kodun çıktısı: def f(n): result = ""; for i in range(n): result = result + str(i); ardından döngüden sonra return result; print(f(4)). :: 0123
+Python'da şu kodun çıktısı: def f(a, b): if b == 0: return "no"; return a / b; print(f(6, 0), f(6, 4)). :: no 1.5
+Python'da şu kodun çıktısı: def f(): return 1, 2; a, b = f(); print(b, a, a + b). :: 2 1 3
+Python'da şu kodun çıktısı: def f(): print("A", end=""); return "B"; x = f(); print(x). :: AB
+Python'da şu kodun çıktısı: def f(x): if x: return "yes"; else: return "no"; print(f([]), f([0])). :: no yes
+Python'da şu kodun çıktısı: def swap(a, b): return b, a; x, y = 1, 2; x, y = swap(x, y); print(x, y). :: 2 1
+Python'da şu kodun çıktısı: def squares(n): total = 0; for i in range(n): total += i * i; ardından döngüden sonra return total; print(squares(4)). :: 14
+Python'da şu kodun çıktısı: def f(x, y): return x // y, x % y; q, r = f(17, 5); print(q, r). :: 3 2
+Python'da şu kodun çıktısı: def to_seconds(h, m=0, s=0): return h * 3600 + m * 60 + s; print(to_seconds(1, s=5)). :: 3605
+Python'da şu kodun çıktısı: def f(n): if n % 2 == 0: return n // 2; return n * 3; x = 4; x = f(x); x = f(x); x = f(x); print(x). :: 3
+Python'da şu kodun çıktısı: def power(b, e=2): return b ** e; print(power(power(2), 3)). :: 64
+Python'da şu kodun çıktısı: x = 10; def f(x): x = x + 1; return x; print(f(x), x). :: 11 10
+Python'da şu kodun çıktısı: def f(x): x = x * 2; print(x, end=" "); ardından x = 5; f(x); print(x). :: 10 5
+Python'da şu kodun çıktısı: def show(): msg = "local"; print(msg); ardından msg = "outside"; show(); print(msg). :: local, sonra outside
+Python'da şu kodun çıktısı: def bits(n): b = ""; while n > 0: b = str(n % 2) + b; n = n // 2; ardından döngüden sonra return b; print(bits(10)). :: 1010
+Python'da şu kodun çıktısı: def f(a, b=3, c=4): print(a, b, c); f(1, 2). :: 1 2 4
+Python'da şu kodun çıktısı: def biggest(a, b, c): m = a; if b > m: m = b; if c > m: m = c; return m; print(biggest(4, 9, 2)). :: 9
+Python'da şu kodun çıktısı: def f(n): if n > 0: return n; print(f(3), f(-3)). :: 3 None
+Python'da şu kodun çıktısı: def f(s): out = ""; for ch in s: out = out + ch + ch; ardından döngüden sonra return out; print(f("ab")). :: aabb
+## 500
+Python'da is_prime(n) True olan, range(1, 30) içindeki tüm n'lerin toplamı; is_prime 2'nin altında ya da range(2, n) içinde bir bölen bulunca False döndürür. :: 129
+Python'da şu kodun çıktısı: def f(n): r = 1; for k in range(1, n + 1): r *= k; ardından döngüden sonra return r; print(f(5) // f(4) + f(3)). :: 11
+Python'da şu kodun çıktısı: def f(a, b=2): return a ** b; print(f(f(2), f(1, 5))). :: 4
+Python'da şu kodun çıktısı: def stats(a, b): return a + b, a * b; s, p = stats(1, 2); for i in range(3): s, p = stats(s, p); ardından print(s, p). :: 41 330
+Python'da şu kodun çıktısı: def fib(n): a = 0; b = 1; for i in range(n): c = a + b; a = b; b = c; ardından döngüden sonra return a; print(fib(12)). :: 144
+Python'da şu kodun çıktısı: def count(n): c = 0; for a in range(1, n): for b in range(a + 1, n): if a + b == n: c += 1; ardından döngüden sonra return c; print(count(10)). :: 4
+Python'da şu kodun çıktısı: def h(n): moves = 0; for i in range(n): moves = moves * 2 + 1; ardından döngüden sonra return moves; print(h(10)). :: 1023
+Python'da şu kodun çıktısı: def f(x): return x // 2 if x % 2 == 0 else 3 * x + 1; n = 9; steps = 0; while n != 1: n = f(n); steps += 1; ardından döngüden sonra print(steps). :: 19
+Python'da şu kodun çıktısı: def is_pal(s): rev = ""; for ch in s: rev = ch + rev; ardından döngüden sonra return s == rev; print(is_pal("racecar"), is_pal("abca")). :: True False
+Python'da şu kodun çıktısı: def f(n): print(n, end=""); return n + 1; x = f(f(f(1))); print(x). :: 1234
+Python'da şu kodun çıktısı: def digit_sum(n): s = 0; while n > 0: s += n % 10; n = n // 10; ardından döngüden sonra return s; n = 9875; while n >= 10: n = digit_sum(n); ardından döngüden sonra print(n). :: 2
+Python'da şu kodun çıktısı: def f(a, b): return a + b, a - b; x, y = f(10, 4); x, y = f(x, y); print(x, y). :: 20 8
+Python'da şu kodun çıktısı: def count_calls(n): calls = 0; calls += n; return calls; print(count_calls(2) + count_calls(3)). :: 5
+Python'da şu kodun çıktısı: def f(a, b): while b > 0: a += 1; b -= 1; ardından döngüden sonra return a; print(f(3, 4)). :: 7
+Python'da şu kodun çıktısı: def m(a, b): total = 0; for i in range(b): total += a; ardından döngüden sonra return total; print(m(6, 7)). :: 42
+Python'da şu kodun çıktısı: def f(n): s = ""; for i in range(1, n + 1): s = s + str(i); ardından döngüden sonra return s; print(f(3) + f(2)). :: 12312
+Python'da şu kodun çıktısı: def lcm(a, b): m = a; while m % b != 0: m += a; ardından döngüden sonra return m; print(lcm(4, 6)). :: 12
+Python'da şu kodun çıktısı: x = "g"; def f(): x = "e"; return x; print(f(), x). :: e g
+Python'da şu kodun çıktısı: def f(): total = 0; for i in range(3): total += i; ardından döngüden sonra return total; ardından total = 100; print(f() + total). :: 103
+Python'da şu kodun çıktısı: def f(n, step=1): out = ""; for i in range(0, n, step): out = out + str(i); ardından döngüden sonra return out; print(f(10, step=3)). :: 0369
+Python'da şu kodun çıktısı: def f(a, b=1, c=2): return a + b * c; print(f(1, c=10), f(c=1, a=2, b=3)). :: 11 5
+Python'da şu kodun çıktısı: def mx(a, b): return a if a > b else b; print(mx(mx(3, 8), mx(10, 2))). :: 10
+Python'da şu kodun çıktısı: def classify(n): if n > 0: return "Positive" elif n < 0: return "Negative" else: return "Zero"; print(classify(3 - 3), classify(-2 * -2)). :: Zero Positive
+Python'da şu kodun çıktısı: def f(): print("call", end=" "); return 1; print(f() + f()). :: call call 2
+Python'da şu kodun çıktısı: def f(x): return x * 2; def g(x): return f(x) + f(x + 1); print(g(3)). :: 14
+Python'da şu kodun çıktısı: def sq_sum(n): return n * (n + 1) * (2 * n + 1) // 6; print(sq_sum(10)). :: 385
+Python'da şu kodun çıktısı: def f(n): count = 0; for d in range(1, n + 1): if n % d == 0: count += 1; ardından döngüden sonra return count; print(f(36)). :: 9
+Python'da şu kodun çıktısı: def f(n): return n * n; total = 0; for i in range(1, 5): total += f(i); ardından döngüden sonra print(total). :: 30
+Python'da şu kodun çıktısı: def f(): print("run", end=" "); return 1; ardından print("made", end=" "); x = f(); print(x). :: made run 1
+Python'da şu kodun çıktısı: def f(a, b): return a * b, a + b; p, s = f(2, 2); print(p == s, p, s). :: True 4 4
+Python'da şu kodun çıktısı: def twice(n): return n * 2; def inc(n): return n + 1; print(twice(inc(5)), inc(twice(5))). :: 12 11
+Python'da şu kodun çıktısı: def tri(n): return n * (n + 1) // 2; print(tri(tri(3))). :: 21
+Python'da şu kodun çıktısı: def prod(a, b, c): return a * b * c; r = 1; for i in range(1, 4): r = prod(r, i, 1); ardından döngüden sonra print(r). :: 6
+Python'da şu kodun çıktısı: def root(n): while n >= 10: s = 0; while n > 0: s += n % 10; n = n // 10; ardından iç döngüden sonra n = s; ardından dış döngüden sonra return n; print(root(99999)). :: 9
+Python'da şu kodun çıktısı: def steps(n): c = 0; while n != 1: if n % 2 == 0: n = n // 2 else: n = 3 * n + 1; ardından if/else'ten sonra, döngünün içinde c += 1; ardından döngüden sonra return c; print(steps(7)). :: 16
+Python'da şu kodun çıktısı: def f(n): if n < 2: return n; a = 0; b = 1; for i in range(n - 1): c = a + b; a = b; b = c; return b; print(f(30)). :: 832040
+Python'da şu kodun çıktısı: def f(x): print("f", x); return x + 1; def g(x): print("g", x); return x * 2; print(g(f(1))). :: f 1, g 2, 4 (üç satır)
+Python'da şu kodun çıktısı: def f(n=3): s = 0; for i in range(n): s += i; ardından döngüden sonra return s; print(f(), f(5)). :: 3 10
+Python'da şu kodun çıktısı: def f(a, b=4): return a * b; print(f(b=f(2), a=3)). :: 24
+Python'da şu kodun çıktısı: def f(a, b=2): return a * b; print(f(3, b=4) + f(b=1, a=5)). :: 17
+Python'da şu kodun çıktısı: def total(a, b=0, c=100): return a + b + c; print(total(1, 2, 3), total(1)). :: 6 101
+Python'da şu kodun çıktısı: def f(n): r = 0; for i in range(n): for j in range(i): r += 1; ardından döngüden sonra return r; print(f(5)). :: 10
+Python'da şu kodun çıktısı: n = 3; def f(m): return m * 2; n = 10; print(f(n)). :: 20
+Python'da şu kodun çıktısı: def f(k): return k + 1; out = ""; for i in range(3): out = out + str(f(i)); ardından döngüden sonra print(out). :: 123
+Python'da şu kodun çıktısı: def fact(n): r = 1; for k in range(2, n + 1): r *= k; ardından döngüden sonra return r; def choose(n, k): return fact(n) // (fact(k) * fact(n - k)); print(choose(6, 2)). :: 15
+Python'da print(is_prime(97), is_prime(91)) kodunun çıktısı; is_prime 2'nin altında ya da range(2, n) içinde bir bölen bulunca False, yoksa True döndürür. :: True False
+Python'da şu kodun çıktısı: def pattern(n): out = ""; for i in range(1, n + 1): for j in range(i): out = out + str(i); ardından döngüden sonra return out; print(pattern(4)). :: 1223334444
+Python'da şu kodun çıktısı: def f(n): x = 1; for i in range(n): x = x * 3 - 1; ardından döngüden sonra return x; print(f(4)). :: 41
+Python'da şu kodun çıktısı: def pw(b, e): r = 1; for i in range(e): r *= b; ardından döngüden sonra return r; print(pw(3, 5), pw(5, 0)). :: 243 1
+Python'da şu kodun çıktısı: def f(a, b): if a > b: return a - b; return b - a; print(f(3, 10) + f(10, 3)). :: 14
+Python'da şu kodun çıktısı: def f(a, b=0, c=0): return a * 100 + b * 10 + c; print(f(1, c=2), f(c=1, a=2)). :: 102 201

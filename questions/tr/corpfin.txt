@@ -1,0 +1,526 @@
+# Turkish for corpfin.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Kurumsal Finansman
+## 100
+Bir şirketin sahiplik payları satarak topladığı para. :: Özkaynak (özkaynak finansmanı)
+Bir şirketin borçlanarak topladığı para. :: Borç (borç finansmanı)
+Bir şirketteki bir sahiplik parçası. :: Hisse (pay senedi)
+Bir şirketin hisselerine sahip olan kişi. :: Hissedar (pay sahibi)
+Bir şirketin hisselerini ilk kez halka satması. :: Halka arz (IPO)
+Bir şirketin borsadaki toplam hisse değeri: hisse fiyatı çarpı hisse sayısı. :: Piyasa değeri
+Kârın hissedarlara ödenen kısmı. :: Temettü (kâr payı)
+Bugünkü bir riyalin gelecek yılki bir riyalden daha değerli olduğu fikri. :: Paranın zaman değeri
+Gelecekte alınacak paranın bugünkü değeri. :: Bugünkü değer
+Bugün yatırılan paranın gelecekteki değeri. :: Gelecekteki değer
+Hem asıl tutara hem de geçmiş faize işleyen faiz. :: Bileşik faiz
+Yalnızca asıl tutara işleyen faiz. :: Basit faiz
+Bir kredinin asıl tutarı. :: Anapara
+Bir şirket veya devletin yatırımcılara sattığı uzun vadeli borç senedi. :: Tahvil
+Bir tahvilin düzenli faiz ödemesi. :: Kupon
+Bir tahvilin anaparasının geri ödendiği tarih. :: Vade tarihi
+Finans direktörü bu üç harfle bilinir. :: CFO
+Genel müdür (icra kurulu başkanı) bu üç harfle bilinir. :: CEO
+Şirket yöneticilerini denetlemek için hissedarlarca seçilen grup. :: Yönetim kurulu
+Hissedarların oy kullandığı yıllık toplantı. :: Olağan genel kurul
+Bir şirketin başka bir şirketi satın alması. :: Satın alma (devralma)
+İki şirketin birleşerek tek şirket oluşturması. :: Birleşme
+M&A harflerinin açılımı. :: Mergers and acquisitions (birleşme ve satın almalar)
+Bir şirketin günlük işletme giderleri için ihtiyaç duyduğu nakit. :: İşletme sermayesi
+Gelecek yıl için beklenen gelir ve harcamaların planı. :: Bütçe
+Toplam gelirin toplam maliyete eşit olduğu, kâr ya da zararın olmadığı nokta. :: Başabaş noktası
+Kira gibi üretimle değişmeyen maliyetler. :: Sabit maliyetler
+Hammadde gibi üretimle artan maliyetler. :: Değişken maliyetler
+Fabrika ve makine gibi uzun vadeli varlıklara yapılan harcama. :: Yatırım harcaması (capex)
+Günlük işletme giderleri. :: Faaliyet giderleri (opex)
+Bir yatırımın getirisinin beklenenden farklı olma ihtimali. :: Risk
+Risk almanın ödülü. :: Getiri
+Genel kural: daha yüksek beklenen getiri bundan daha fazlasıyla gelir. :: Risk
+Yatırımcıların bir sonraki en iyi seçenekte kazanabilecekleri getiri. :: Fırsat maliyeti
+Borçlarını ödeyecek parası kalmamış şirket budur. :: Aciz hâlinde (iflas etmiş)
+Potansiyel getiriyi artırmak için borç para kullanmak. :: Kaldıraç
+Yenilikçi bir fikri olan, çoğu kez yatırımcılarca finanse edilen yeni şirket. :: Girişim (start-up)
+Genç ve hızlı büyüyen girişimleri hisse karşılığında finanse eden yatırımcılar. :: Risk sermayedarları
+Bir girişime en erken aşamada yatırım yapan varlıklı kişi. :: Melek yatırımcı
+Değeri bir milyar doları aşan girişim. :: Unicorn (tek boynuzlu at)
+İnternet üzerinden birçok kişiden küçük miktarlarda para toplamak. :: Kitle fonlaması
+Bir şirketin halkın alıp satabildiği hisselerinin toplamı. :: Halka açıklık oranı (fiili dolaşım)
+Hesapları içeren, hissedarlara sunulan yıllık rapor. :: Faaliyet raporu (yıllık rapor)
+Hisse fiyatının hisse başına kâra bölümü. :: F/K oranı (fiyat/kazanç)
+Daha sonra daha fazla kazanmak için şimdi para harcamak. :: Yatırım
+Gelecekteki nakit akışlarını bugünkü değere indirmek için kullanılan faiz oranı. :: İskonto oranı
+Net bugünkü değer pozitif: proje genellikle kabul mü edilmeli, reddedilmeli mi? :: Kabul edilmeli
+Bir projenin ilk maliyetini geri kazanması için geçen süre. :: Geri ödeme süresi
+Maliyeti 1,000 olan ve yılda 250 kazandıran bir proje kendini bu kadar yılda öder. :: 4
+Kârı paylaşan iki veya daha fazla kişinin sahip olduğu işletme. :: Ortaklık
+Sahiplerinin zararlarının yatırdıklarıyla sınırlı olduğu şirket. :: Limited şirket (sınırlı sorumlu şirket)
+2019'dan beri Tadawul'da işlem gören Suudi Arabistan'ın ulusal petrol şirketi. :: Saudi Aramco
+PIF harfleriyle bilinen Suudi Arabistan'ın ulusal varlık fonu. :: Kamu Yatırım Fonu
+Suudi Arabistan'ın ekonomiyi çeşitlendirmek için 2016'da başlattığı ulusal plan. :: Vizyon 2030
+Suudi Arabistan'ın menkul kıymetler borsası. :: Suudi Borsası (Tadawul)
+TASI harfleriyle bilinen Suudi borsasının ana endeksi. :: Tadawul Tüm Hisseler Endeksi
+Bankanın şirkete hesabında olandan fazlasını harcayarak almasına izin verdiği kısa vadeli kredi. :: Kredili mevduat hesabı (eksi bakiye)
+Tedarikçilere olan borçlar bu tür kısa vadeli finansmanın kaynağıdır. :: Ticari kredi
+Ekipmanı satın almak yerine kiralamak. :: Kiralama (leasing)
+Bir şirketin ödenmemiş faturalarını hemen nakit almak için bir finans şirketine satması. :: Faktoring
+Her ay girecek ve çıkacak nakdin tahmini. :: Nakit akış tahmini
+Tüm maliyetler ödendikten sonra kalan para. :: Kâr
+İşletmeye giren nakit. :: Nakit girişi
+İşletmeden çıkan nakit. :: Nakit çıkışı
+Bir şirketin hissedarları açısından net değeri: varlıklar eksi yükümlülükler. :: Özkaynağın defter değeri
+Yüzde olarak borçlanmanın maliyeti. :: Faiz oranı
+%10 basit faizle 3 yıl için 1,000 bu kadar faiz kazandırır. :: 300
+%10 bileşik faizle 1,000, 2 yıl sonra bu tutara ulaşır. :: 1,210
+Paranın ikiye katlanma süresini tahmin eden kural: bu sayıyı faiz oranına bölün. :: 72 (72 kuralı)
+Yıllık %8 ile para yaklaşık bu kadar yılda ikiye katlanır. :: 9
+Bir şirketin para toplamak için yeni hisse satması. :: Hisse ihracı (sermaye artırımı)
+Bir şirketin kendi hisselerini piyasadan geri alması. :: Hisse geri alımı
+Her hisseyi birkaç daha ucuz hisseye bölmek. :: Hisse bölünmesi
+Bir şirketin parasını yöneten kişi: nakit, bankalar ve risk yönetimi. :: Hazine müdürü (finans müdürü)
+"Bütün yumurtaları aynı sepete koyma" kuralı bunu anlatır. :: Çeşitlendirme
+Hisseleri halka değil seçilmiş birkaç yatırımcıya satarak para toplamak. :: Tahsisli satış (özel yerleştirme)
+Gayrimenkul teminatlı kredi. :: İpotekli kredi
+Bir krediyi güvenceye almak için rehin verilen varlık. :: Teminat
+İşletme sahibinin şirkete koyduğu kendi parası. :: Sahibin özkaynağı (sermaye)
+Bir şirkete borçlu olunan para. :: Alacaklar
+Artık faaliyetini sürdüremeyip kapatılan işletme için hukuki terim. :: Tasfiye
+Başka şirketlerin hisselerine sahip olup onları kontrol eden şirket. :: Holding şirketi
+Başka bir şirket tarafından kontrol edilen şirket. :: Bağlı ortaklık
+Yazılı bir belgeyle imzalanan para geri ödeme taahhüdü. :: Bono (emre muharrer senet)
+Bir şirketin bir yatırımdan beklediği asgari getiri. :: Barem oranı (gerekli getiri oranı)
+Bir varlığı hızla nakde çevirebilme yeteneği. :: Likidite
+Uzun vadeli borçları karşılayabilme yeteneği. :: Ödeme gücü (borç ödeme kabiliyeti)
+Bir projenin yıllık maliyet ve faydalarını listeleyen tablo. :: Nakit akış çizelgesi
+Oy hakkı ve kalan kâr üzerinde hak taşıyan hisseler. :: Adi hisseler
+Moody's gibi borçluların kredi değerliliğini derecelendiren kuruluş. :: Kredi derecelendirme kuruluşu
+S&P'nin kullandığı en yüksek kredi notu. :: AAA
+Bir şirketi borçla mı özkaynakla mı finanse etme kararı. :: Sermaye yapısı kararı
+Hangi uzun vadeli projelerin finanse edileceği kararı. :: Sermaye bütçelemesi
+Kârın ne kadarının dağıtılacağı kararı. :: Temettü kararı
+Daha fazla borcu olan bir şirketin bu tür riski daha yüksektir. :: Finansal risk
+Kârın dolaşımdaki hisse sayısına bölümü. :: Hisse başına kâr (EPS)
+Temettüyü nakit yerine yeni hisse olarak ödemek. :: Hisse senedi temettüsü (bedelsiz hisse)
+Dağıtılmayıp şirkette tutulan kâr. :: Dağıtılmamış kârlar
+Bir şirketi kuran ve kurallarını belirleyen resmi hukuki belge. :: Esas sözleşme (ana sözleşme)
+Bir şirketin ne kadar sermaye harcayacağına dair yıllık planı. :: Sermaye bütçesi
+Suudi riyali 1986'dan beri ABD dolarına bu kurla sabitlenmiştir. :: Dolar başına 3.75 riyal
+Bu projenin nakit akış zaman çizelgesinde (riyal), 0 anında ne kadar yatırım yapılıyor? {img:corpfin-cash-flows.svg} :: 1,000 riyal
+## 200
+Tek bir tutarın gelecekteki değer formülü. :: FV = PV x (1 + r)^n
+Tek bir tutarın bugünkü değer formülü. :: PV = FV / (1 + r)^n
+Düzenli aralıklarla yapılan eşit ödemeler dizisi. :: Anüite
+Ödemelerin her dönemin başında yapıldığı anüite. :: Peşin anüite (dönem başı anüite)
+Sonsuza kadar süren anüite. :: Sürekli anüite (perpetüite)
+r oranıyla C ödeyen bir sürekli anüitenin bugünkü değeri. :: C / r
+%5 ile yılda 100 ödeyen bir sürekli anüitenin değeri. :: 2,000
+Tüm nakit akışlarının bugünkü değerleri toplamı eksi ilk maliyet. :: Net bugünkü değer (NBD)
+NBD'yi sıfıra eşitleyen iskonto oranı. :: İç verim oranı (IRR)
+İç verim oranı bundan büyükse projeyi kabul edin. :: Sermaye maliyeti (barem oranı)
+Gelecekteki nakit akışlarının bugünkü değerinin ilk yatırıma bölümü. :: Kârlılık endeksi
+Kârlılık endeksi bundan büyükse projeyi kabul edin. :: 1
+Geri ödeme süresinin temel zayıflığı: geri ödemeden sonraki nakit akışlarını ve bunu göz ardı eder. :: Paranın zaman değeri
+İskonto edilmiş nakit akışlarıyla hesaplanan geri ödeme süresi. :: İskontolu geri ödeme süresi
+Bir şirketin tüm sermaye kaynaklarının değerleriyle ağırlıklandırılmış ortalama getirisi. :: AOSM (WACC, ağırlıklı ortalama sermaye maliyeti)
+Beklenen getiri = risksiz faiz + beta x piyasa risk primi diyen model. :: CAPM (Finansal Varlıkları Fiyatlama Modeli)
+Bir hissenin tüm piyasayla birlikte ne kadar hareket ettiğinin ölçüsü. :: Beta
+Betası 1.5 olan bir hisse, piyasa %10 yükseldiğinde bu kadar hareket eder. :: 15%
+Bir bütün olarak piyasanın betası. :: 1
+Beklenen piyasa getirisi eksi risksiz faiz oranı. :: Piyasa risk primi (hisse senedi risk primi)
+Çeşitlendirmeyle ortadan kaldırılabilen risk. :: Sistematik olmayan risk (şirkete özgü risk)
+Çeşitlendirmeyle ortadan kaldırılamayan risk. :: Sistematik risk (piyasa riski)
+Borç faizinden doğan vergi tasarrufunun adı. :: Faiz vergi kalkanı
+Vergi sonrası borç maliyeti formülü. :: Kd x (1 - vergi oranı)
+%25 vergi oranıyla %8'lik borcun vergi sonrası maliyeti. :: 6%
+1958 tarihli teoremleri mükemmel piyasada sermaye yapısının önemsiz olduğunu söyleyen iki Nobelli iktisatçı. :: Modigliani ve Miller
+Firmaların önce iç kaynakları, sonra borcu, en son özkaynağı tercih ettiğini söyleyen sermaye yapısı teorisi. :: Finansman hiyerarşisi teorisi (pecking order)
+Firmaların borcun vergi avantajlarını iflas maliyetleriyle dengelediği teorisi. :: Dengeleme (trade-off) teorisi
+Yöneticiler ile hissedarlar arasındaki çatışmaların maliyetleri. :: Vekâlet maliyetleri
+Yöneticilerin hissedarların değil kendi çıkarlarına göre davranması sorunu. :: Asil-vekil sorunu
+Yatırım harcamaları ve işletme sermayesi ihtiyaçlarından sonra tüm yatırımcılara kalan nakit akışı. :: Firmaya serbest nakit akışı (FCFF)
+Bir şirketi gelecekteki nakit akışlarını iskonto ederek değerlemek. :: İndirgenmiş nakit akışı (DCF) değerlemesi
+DCF'de tahmin döneminin ötesindeki işletme değeri. :: Devam eden değer (terminal değer)
+Gordon büyüme modeli bir hisseyi gelecek temettünün buna bölümü olarak değerler. :: (Gerekli getiri - büyüme oranı)
+Bir hisse gelecek yıl 5 temettü ödüyor, yılda %2 büyüyor ve yatırımcılar %7 istiyor. Değeri. :: 100
+Bir şirketi benzer halka açık şirketlerle karşılaştırarak değerlemek. :: Benzer şirket analizi (piyasa çarpanları)
+Bir şirketi geçmiş satın almalarda ödenen fiyatlarla değerlemek. :: Emsal işlemler
+Özkaynağın piyasa değeri artı net borç. :: Firma değeri
+Firma değerinin FAVÖK'e bölümü bunun yaygın bir örneğidir. :: Değerleme çarpanı
+Bir şirketi çoğunlukla borç parayla satın almak. :: Kaldıraçlı satın alma (LBO)
+Yöneticilerin yönettikleri şirketi satın alması. :: Yönetim tarafından satın alma (MBO)
+Hedef şirketin yönetim kurulunun karşı çıktığı satın alma. :: Düşmanca devralma
+Bir saldırgan çok fazla hisse alırsa mevcut hissedarların ucuz hisse almasını sağlayan savunma. :: Zehir hapı
+Hedefi düşmanca teklif verenden kurtaran dost şirket. :: Beyaz şövalye
+Bir devralmadan sonra işini kaybeden yöneticilere yapılan büyük ödemeler. :: Altın paraşüt
+İki şirketin birleşmesinden doğan ek değer. :: Sinerji
+Bir devralmada hedefin piyasa fiyatının üzerinde ödenen tutar. :: Devralma primi (kontrol primi)
+Bir şirketi satın almadan önce kayıtlarını incelemek. :: Durum tespiti (due diligence)
+Bir bölümü yeni, ayrı olarak borsaya kote bir şirkete ayırmak. :: Bölünme (spin-off)
+Bir işletmenin bir kısmını satmak. :: Elden çıkarma (divestiture)
+Şirketlerin sermaye toplamasına yardım eden ve işlemlerde danışmanlık yapan banka. :: Yatırım bankası
+Halka arzda satılmayan hisseleri satın almayı garanti eden banka. :: Aracı kurum (yüklenici, underwriter)
+Halka sunulan bir şirketi ve hisselerini tanıtan belge. :: İzahname
+Halka arz hisseleri piyasanın ödeyeceğinin altında fiyatlandığında ilk gün yaşanan fiyat artışı. :: Düşük fiyatlama (underpricing)
+Halka arz fiyatını büyük yatırımcılardan talep toplayarak belirlemek. :: Talep toplama (book building)
+Halka arzdan sonra içeridekilerin hisselerini satamadığı dönem. :: Satmama taahhüdü süresi (lock-up)
+Stok gün sayısı artı alacak gün sayısı eksi borç gün sayısı. :: Nakit dönüşüm süresi
+FVÖK'ün faiz giderine bölümü. :: Faiz karşılama oranı
+Toplam borcun toplam özkaynağa bölümü. :: Borç/özkaynak oranı
+Borcun borç artı özkaynağa bölümü. :: Kaldıraç oranı (borç oranı)
+Kârın temettü olarak ödenen payı. :: Temettü dağıtım oranı
+Kârın işletmede tutulan payı. :: Kâr alıkoyma oranı
+Sürdürülebilir büyüme oranı = ROE x bu. :: Kâr alıkoyma oranı
+Hisse başına temettünün hisse fiyatına bölümü. :: Temettü verimi
+Yatırımcıların gelecekteki belirsiz kazançlar yerine şimdi kesin bir temettüyü tercih ettiği teorisi. :: Eldeki kuş teorisi
+Temettü değişikliklerinin yatırımcılara bilgi gönderdiği fikri. :: Sinyal verme (temettülerin bilgi içeriği)
+Bir sonraki temettüyü almak için hisseye en geç sahip olmanız gereken tarih. :: Hak sahipliği tarihi (kayıt tarihi)
+Hissenin bir sonraki temettü olmadan işlem görmeye başladığı tarih. :: Temettü kesim tarihi (ex-dividend)
+Temettüleri yeni hisselere yeniden yatıran plan. :: DRIP (temettü yeniden yatırım planı)
+Bir sonraki bir riyal sermayenin maliyeti. :: Marjinal sermaye maliyeti
+Bir projenin şirket ortalamasına göre riski, bunu düzelterek yansıtılır. :: İskonto oranı (riske göre düzeltilmiş oran)
+Bir girdi değiştiğinde NBD'nin nasıl değiştiğini kontrol etmek. :: Duyarlılık analizi
+NBD'yi en iyi, en kötü ve temel durumlarda kontrol etmek. :: Senaryo analizi
+Belirsizliği modellemek için binlerce rastgele deneme yapmak. :: Monte Carlo simülasyonu
+Bir projeyi genişletebilme, erteleyebilme veya bırakabilme değeri. :: Reel opsiyonlar
+Sermaye sınırlıyken projeler arasında seçim yapmak. :: Sermaye kısıtlaması
+Birini kabul etmenin diğerini dışladığı projeler. :: Birbirini dışlayan projeler
+NBD ve IRR birbirini dışlayan projeleri farklı sıralarsa buna uyun. :: NBD
+Nakit akışlarının işareti birden fazla kez değişen bir projede bundan birden fazla olabilir. :: IRR
+Sermaye maliyetinden yeniden yatırım varsayan IRR çeşidi. :: MIRR (düzeltilmiş iç verim oranı)
+Kararlarda göz ardı edilmesi gereken, önceden harcanmış maliyetler. :: Batık maliyetler
+Yeni bir ürünün neden olduğu mevcut ürünlerdeki satış kaybı. :: Kanibalizasyon (yamyamlık etkisi)
+Proje başladığında stok ve alacaklara bağlanan para. :: İşletme sermayesi yatırımı
+FVÖK x (1 - vergi) + amortisman - yatırım harcaması - işletme sermayesindeki değişim. :: Serbest nakit akışı
+Borç etkisinden arındırılmış şirket betası. :: Kaldıraçsız (varlık) beta
+CAPM'deki risksiz faiz oranı genellikle bunların getirilerine dayanır. :: Devlet tahvilleri
+CAPM: risksiz %4, beta 1.2, piyasa primi %5. Özkaynak maliyeti. :: 10%
+%10 maliyetli %60 özkaynak ve vergi sonrası %5 maliyetli %40 borçla AOSM. :: 8%
+Şirketlerin birkaç aylığına nakit toplamak için sattığı kısa vadeli borç aracı. :: Finansman bonosu (ticari senet)
+Bir grup bankanın tek bir borçluya verdiği kredi. :: Sendikasyon kredisi
+Hisseyle değiştirilebilen tahvil. :: Dönüştürülebilir tahvil
+Kuponsuz, büyük iskontoyla satılan tahvil. :: Sıfır kuponlu tahvil
+İhraççının erken geri ödeyebildiği tahvil. :: Erken itfa edilebilir (callable) tahvil
+Borcu belirli bir sınırın altında tutmak gibi kredi sözleşmesindeki taahhütler. :: Kredi sözleşmesi şartları (covenant)
+İflasta diğer borçlardan sonra gelen borç. :: Sermaye benzeri (ikincil) borç
+İflasta önce ödenen borç. :: Kıdemli borç
+Dönüştürülebilir krediler gibi borç ve özkaynak özelliklerinin karışımı. :: Mezanin finansman (hibrit finansman)
+Bir firmanın kısa vadeli faturalarını ödeyebilme yeteneğine bu denir. :: Likidite
+Aynı sektörde aynı aşamadaki firmaların birleşmesi. :: Yatay birleşme
+Bir tedarikçi veya müşteriyle birleşme. :: Dikey birleşme
+İlgisiz işlerdeki firmaların birleşmesi. :: Konglomera birleşme
+Bir projenin IRR'si %12, sermaye maliyeti %10. NBD'si budur. :: Pozitif
+60 fiyatlı bir hisseye hisse başına 3 temettü, bu temettü verimini verir. :: 5%
+Küresel krizi tetikleyen Eylül 2008'deki yatırım bankası iflası. :: Lehman Brothers
+SABIC 2020'de %70 hisse alan bu şirket tarafından satın alındı. :: Saudi Aramco
+Havayolları gibi hammadde riskinden korunan şirketler çoğu kez bunun riskinden korunur. :: Jet yakıtı
+Bir şirketin AOSM'si %9. Firmayla aynı riskteki bir proje %8 getiriyor. Kabul mü, ret mi? :: Ret
+Warren Buffett'ın şirketi. :: Berkshire Hathaway
+Citigroup ve Twitter'a erken yatırımlarıyla bilinen, Kingdom Holding'in kurucusu Suudi yatırımcı. :: Prens Velid bin Talal
+Bu nakit akış zaman çizelgesindeki projenin geri ödeme süresi nedir? {img:corpfin-cash-flows.svg} :: 2.5 yıl
+Bu grafik bir projenin farklı iskonto oranlarındaki NBD'sini gösteriyor. %0 iskonto oranında NBD nedir? {img:corpfin-npv-profile.svg} :: 150 riyal
+## 300
+1958 tarihli Modigliani-Miller I. Önermesi'ne göre vergisiz ortamda firma değeri bundan bağımsızdır. :: Sermaye yapısı
+MM II. Önermesi'ne göre özkaynak maliyeti bununla doğrusal olarak artar. :: Kaldıraç (borç/özkaynak oranı)
+Kurumlar vergisi olduğunda MM'ye göre firma değeri borçla birlikte bunun bugünkü değeri kadar artar. :: Faiz vergi kalkanları
+Kaldıraçlı firmanın değeri = kaldıraçsız firmanın değeri + bu (vergili MM). :: Vergi oranı x borç (vergi kalkanının BD'si)
+Jensen ve Meckling'in 1976 makalesi bunun teorisini ortaya koydu. :: Firma (vekâlet maliyetleri ve sahiplik yapısı)
+Myers ve Majluf'un 1984 makalesi bu finansman teorisini açıklar. :: Finansman hiyerarşisi teorisi (pecking order)
+Myers bu teorinin ikilemini "sermaye yapısı ___" olarak adlandırdı. :: Bilmecesi (puzzle)
+İflasın eşiğindeki bir firmanın hissedarlarının, kazançlar kredi verenlere gideceği için iyi projeleri reddetmesi sorunu. :: Borç fazlalığı (eksik yatırım sorunu)
+Sıkıntıdaki bir firmanın hissedarlarının çok riskli projelere kumar oynar gibi girmesi. :: Varlık ikamesi (risk aktarımı)
+Michael Jensen'in borcun atıl nakdi olan yöneticileri disipline ettiğine dair 1986 teorisi. :: Serbest nakit akışı hipotezi
+Lintner modeli firmaların bunları nasıl düzgünleştirdiğini anlatır. :: Temettüler
+Miller ve Modigliani'nin 1961 makalesi mükemmel piyasalarda bu politikanın önemsiz olduğunu savundu. :: Temettü politikası
+Yüksek vergi dilimindeki yatırımcıların düşük temettülü hisseleri tercih ettiği teorisi. :: Müşteri kitlesi (clientele) etkisi
+Firmanın iyi projeleri finanse ettikten sonra yalnızca artan kârdan temettü ödediği yaklaşım. :: Artık temettü politikası
+CAPM'i 1964'te geliştiren ve 1990'da Nobel Ödülü kazanan iktisatçı. :: William Sharpe
+Modern portföy teorisini kuran 1952 tarihli makale. :: Harry Markowitz'in "Portfolio Selection" makalesi
+Stephen Ross'un, getirileri tek bir beta yerine birkaç faktörle açıklayan modeli. :: Arbitraj fiyatlama teorisi (APT)
+Fama-French üç faktörlü modeli piyasa faktörüne büyüklük ve bunu ekler. :: Değer (defter/piyasa, HML)
+Fama-French büyüklük faktörünün adı. :: SMB (küçük eksi büyük)
+Fama-French değer faktörünün adı. :: HML (yüksek eksi düşük)
+2015 Fama-French beş faktörlü modeli kârlılık ve bunu ekler. :: Yatırım
+Düzeltilmiş bugünkü değer = temel durum NBD + ___. :: Finansman yan etkilerinin BD'si (vergi kalkanları gibi)
+APV yöntemi, LBO'lar gibi bunun zamanla değiştiği işlemler için en uygundur. :: Sermaye yapısı (borç düzeyi)
+FCFF ile yapılan DCF'den özkaynak değeri: firma değeri eksi bu. :: Net borç
+Borç ödemelerinden sonra hissedarlara kalan nakit akışı. :: Özkaynağa serbest nakit akışı (FCFE)
+FCFE bu oranla iskonto edilir. :: Özkaynak maliyeti
+FCFF bu oranla iskonto edilir. :: AOSM (WACC)
+Stern Stewart'ın tescilli markası olan ekonomik kâr ölçüsü: NOPAT eksi sermaye x AOSM. :: EVA (ekonomik katma değer)
+NOPAT'ın açılımı. :: Net operating profit after tax (vergi sonrası net faaliyet kârı)
+Piyasa katma değeri, firmanın piyasa değeri eksi buna eşittir. :: Yatırılan sermaye
+Bir firmanın piyasa değerinin varlıklarının yenileme maliyetine oranı. :: Tobin'in q oranı
+Gordon büyüme devam eden değer formülü. :: FCF x (1 + g) / (WACC - g)
+Gelecek yıl 100 son nakit akışı, AOSM %10, büyüme %2. Devam eden değer. :: 1,250
+Hedef şirketin hissedarları genellikle bu tür işlemde en çok kazanır. :: Devralmalar (prim hedef şirketin hissedarlarına gider)
+Nakit yerine alıcının kendi hisseleriyle ödeme yapmaya bu denir. :: Hisse değişimi (hisseyle ödeme)
+Alıcının hisse başına kârını artıran işleme bu denir. :: Kâr artırıcı (accretive)
+Alıcının hisse başına kârını düşüren işleme bu denir. :: Kâr sulandırıcı (dilutive)
+Hedefin yönetim kuruluna imzadan sonra daha iyi teklifleri değerlendirme imkânı veren madde. :: Güven yükümlülüğü çıkışı (go-shop veya window-shop)
+Hedefin üzerinde anlaşılmış bir işlemden çekilirse ödediği ücret. :: Cayma bedeli (fesih ücreti)
+Richard Roll'un 1986'da öne sürdüğü, yöneticilerin aşırı özgüven nedeniyle satın almalara fazla ödediği teorisi. :: Kibir (hubris) hipotezi
+İhalelerdeki 'kazananın laneti', kazanan teklif sahibinin bunu yapma eğiliminde olması demektir. :: Fazla ödemek
+İşlem bedelinin bir kısmını hedefin gelecekteki sonuçlarına göre sonradan ödemek. :: Kazanca bağlı ödeme (earn-out)
+Hisselerini satın almak için doğrudan hissedarlara yapılan teklif. :: Pay alım teklifi (tender offer)
+Teklif açıklanmadan önce sessizce pay edinmek. :: Dayanak pay (toehold)
+Hedefin saldırganın payını primli geri satın alması. :: Yeşil şantaj (greenmail)
+Hedefin en değerli varlıklarını satmakla tehdit ettiği savunma. :: Taç mücevheri savunması
+Hedefin teklif vereni satın almaya çalıştığı savunma. :: Pac-Man savunması
+Bir saldırganın tüm yöneticileri bir anda değiştirememesi için yönetim kurulu seçimlerini kademelendirmek. :: Kademeli yönetim kurulu
+Çift sınıflı hisseleri olan bir şirket kuruculara bundan daha fazlasını verir. :: Oy (oy hakları)
+Dengeleme teorisinde borçla artan maliyetler bunları içerir. :: Finansal sıkıntı maliyetleri (iflas maliyetleri)
+Doğrudan iflas maliyetleri hukuk ücretlerini içerir; kaybedilen müşteriler ve personel bu tür maliyettir. :: Dolaylı iflas maliyetleri
+ABD'de bir şirketin yeniden yapılandırılmasına ilişkin iflas bölümü. :: Chapter 11
+ABD'de tasfiyeye ilişkin iflas bölümü. :: Chapter 7
+2018'de kurulan, iflas prosedürlerini yöneten Suudi kurumu. :: İflas Komisyonu
+Beklenmedik fırsatlardan yararlanmak için nakit tutmak bu güdüdür. :: İhtiyat (veya spekülasyon) güdüsü
+Baumol nakit yönetimi modeli bu stok modeline benzer. :: EOQ (ekonomik sipariş miktarı)
+Üst ve alt sınırları ve bir dönüş noktası olan nakit modeli. :: Miller-Orr modeli
+EOQ formülü. :: Karekök (2 x yıllık talep x sipariş maliyeti / elde tutma maliyeti)
+Yıllık talep 2,000, sipariş maliyeti 50, birim başına elde tutma maliyeti 2. EOQ. :: 316 birim (yaklaşık)
+Tam zamanında (JIT) stok yönetimi stoku buna yakın tutmayı amaçlar. :: Sıfır
+2/10 net 30 iskontosundan vazgeçmenin efektif yıllık maliyeti. :: Yaklaşık 44.6%
+Yıl içindeki bileşiklemeyi içeren faiz oranı. :: Efektif yıllık faiz (EAR)
+Aylık bileşik %12 bu efektif yıllık faizi verir. :: Yaklaşık 12.68%
+Bileşikleme hesaba katılmadan önce verilen oran. :: Nominal (ilan edilen) faiz (APR)
+Sürekli bileşikleme: FV = PV x e üzeri bu. :: r x t
+Yurt dışı satışlarını vadeli sözleşmeyle korumaya alan firma bunu sabitler. :: Döviz kuru
+Bir şirketin yabancı gelirlerinin yerel para cinsinden değerinin değişmesi riski. :: İşlem riski (kur riski)
+Yabancı bağlı ortaklıkların hesaplarının çevriminden doğan risk. :: Çevrim riski
+Kur hareketlerinin firmanın uzun vadeli rekabet gücünü değiştirmesi riski. :: Ekonomik risk
+Faiz farklarını vadeli döviz kurlarına bağlayan parite teorisi. :: Faiz oranı paritesi
+Enflasyon farklarını döviz kuru değişimlerine bağlayan parite teorisi. :: Satın alma gücü paritesi
+Sabit faiz ödemelerini değişken ödemelerle takas etme anlaşması. :: Faiz swapı
+Bir şirketin üretimi yurt içinde mi yurt dışında mı yapacağı kararı bu tür finansmanın parçasıdır. :: Uluslararası finansman
+Bir hissedarın kazandığı getiri: temettüler artı fiyat değişimi, bölü başlangıç fiyatı. :: Toplam hissedar getirisi (elde tutma dönemi getirisi)
+50'ye alındı, 55'e satıldı, 2 temettü alındı. Getiri. :: 14%
+"Nakit kraldır" sözü bunu vurgular. :: Likidite (kârdan çok nakit akışı)
+İki yılda 121 getiren 100'lük bir yatırımın IRR'si. :: 10%
+%10 ile şimdi -1,000 ve bir yıl sonra 1,100'ün NBD'si. :: 0
+Tasarruf edilen bir riyal verginin daha erken gelirse daha değerli olduğu kavramı. :: Vergi tasarruflarının zaman değeri (vergi zamanlaması)
+Suudi halka açık şirketlerin kurumsal yönetim ilkeleri bu kurum tarafından yayımlanır. :: CMA (Sermaye Piyasası Kurumu)
+Yönetim kurulundaki bağımsız üyelerin bu hissedarları koruması beklenir. :: Azınlık hissedarlar
+Bağımsız denetçiyi gözeten yönetim kurulu komitesi. :: Denetim komitesi
+Yönetici ücretlerini belirleyen yönetim kurulu komitesi. :: Ücret komitesi
+Hisse opsiyonları gibi hisse fiyatıyla artan ücretler, yöneticileri bu kişilerle aynı hizaya getirmeyi amaçlar. :: Hissedarlar
+Şirketlerin yalnızca hissedarlara değil etkilenen tüm gruplara hizmet etmesi gerektiğini söyleyen teori. :: Paydaş teorisi
+Milton Friedman'ın 1970 makalesi bir şirketin sosyal sorumluluğunun bunu artırmak olduğunu söyledi. :: Kârını
+Şirketleri çevre, sosyal ve yönetişim açısından puanlayan yatırım yaklaşımı. :: ÇSY (ESG)
+Parası çevre projelerini finanse eden tahvil. :: Yeşil tahvil
+Dünyanın en büyük ulusal varlık fonları arasında Norveç Devlet Emeklilik Fonu ve bu Suudi fonu vardır. :: Kamu Yatırım Fonu (PIF)
+%15 ROE ve %60 alıkoyma oranı bu sürdürülebilir büyüme oranını verir. :: 9%
+Suudi Arabistan'ın büyüyen şirketler için daha küçük, kuralları daha hafif borsası. :: Nomu (Paralel Pazar)
+Eugene Fama'nın tanımladığı üç piyasa etkinliği türü. :: Zayıf, yarı güçlü ve güçlü
+'Finansman hiyerarşisi' teorisi, finansal esnekliği olan firmaların dış kaynağa ihtiyaç duyduğunda önce bu tür menkul kıymeti ihraç edeceğini öngörür. :: Borç
+Bir firmanın faaliyet kaldıracı, FVÖK'teki değişimin bundaki değişime oranıdır. :: Satışlar
+'Fisher etkisi' nominal faizlerin bununla bire bir arttığını söyler. :: Beklenen enflasyon
+%12 maliyetli %70 özkaynak ve vergi öncesi %6 maliyetli %30 borçla, %20 vergi oranında AOSM. :: 9.84%
+Gelecek yılki temettü 2, hisse fiyatı 25, sabit büyüme %3. Özkaynak maliyeti. :: 11%
+Borç/özkaynak oranı 0.5 olan bir firmada borç toplam sermayenin bu kadarını oluşturur. :: Üçte bir
+Bir projenin NBD profilinin yatay ekseni kestiği nokta. :: IRR
+Getiri %5 iken iki yıl sonra 1,000 ödeyen sıfır kuponlu tahvilin fiyatı. :: Yaklaşık 907.03
+Bu grafik bir projenin farklı iskonto oranlarındaki NBD'sini gösteriyor. Projenin IRR'si nedir? {img:corpfin-npv-profile.svg} :: 15%
+Finansmanı bu pasta grafikte gösterilen firmanın borç/özkaynak oranı nedir? {img:corpfin-capital-structure.svg} :: 0.67 (2/3)
+## 400
+1990 Nobel İktisat Ödülü Markowitz, Sharpe ve bu iktisatçıya verildi. :: Merton Miller
+Sabit büyümeli temettü indirgeme modelini ilk kez 1956'da tanımlayan iktisatçı. :: Myron Gordon (Eli Shapiro ile)
+John Burr Williams'ın hisseleri gelecekteki temettüleriyle değerlemeyi ortaya koyan 1938 tarihli kitabı. :: The Theory of Investment Value
+Irving Fisher'ın insanların neden şimdiki parayı sonraki paraya tercih ettiğini açıklayan 1930 tarihli kitabı. :: The Theory of Interest
+'Fisher ayrım teoremi' yatırım kararlarının sahiplerin bu konudaki tercihlerine bağlı olmadığını söyler. :: Tüketim tercihleri
+Fama'nın etkin piyasalar sınıflandırmasını ortaya koyan makalesi bu yıl yayımlandı. :: 1970
+Bir firmanın AOSM'sini en aza indiren piyasa kaldıraç oranına bu denir. :: Optimal (hedef) sermaye yapısı
+Kaldıraçsız maliyeti %10, borç maliyeti %6, B/Ö oranı 0.5 olan, vergisiz bir firmanın özkaynak maliyeti (MM II). :: 12%
+Kaldıraçlı betası 1.3, B/Ö oranı 0.5 ve vergisi %20 olan bir firmanın kaldıraçsız betası. :: Yaklaşık 0.93
+Graham ve Harvey'in 2001 anketi çoğu finans direktörünün proje kararlarında bunu kullandığını buldu. :: NBD ve IRR
+Graham ve Harvey'in anketi çoğu finans direktörünün özkaynak maliyetini bu modelle tahmin ettiğini buldu. :: CAPM
+Aswath Damodaran daha riskli ülkelerde faaliyet gösteren firmaların özkaynak maliyetine bu primi ekler. :: Ülke risk primi
+Borcun 'beta'sının genellikle buna yakın olduğu varsayılır. :: Sıfır
+Firmanın hiç borcu olmadığındaki sermaye maliyeti. :: Kaldıraçsız sermaye maliyeti (varlık sermaye maliyeti)
+Sermaye nakit akışı yöntemi, serbest nakit akışı artı faiz vergi kalkanlarını bu oranla iskonto eder. :: Vergi öncesi AOSM (kaldıraçsız sermaye maliyeti)
+2007'de bu İngiliz bankasının batışı İngiltere'de 150 yıldaki ilk banka hücumuna yol açtı. :: Northern Rock
+Fed'in organize ettiği bir kurtarma gerektiren 1998 hedge fon çöküşü. :: Long-Term Capital Management (LTCM)
+LTCM'nin yönetim kurulundaki iki Nobel ödüllü. :: Myron Scholes ve Robert Merton
+1988'deki RJR Nabisco satın alımına bu özel sermaye şirketi liderlik etti. :: KKR (Kohlberg Kravis Roberts)
+RJR Nabisco devralma savaşını anlatan kitap. :: Barbarians at the Gate (Kapıdaki Barbarlar)
+AOL'un 2000'de bu medya şirketiyle birleşmesi sıkça tarihin en kötü anlaşması olarak anılır. :: Time Warner
+Aramco SABIC'teki %70 payı için yaklaşık bu kadar ödedi. :: 69.1 milyar dolar
+Suudi Ulusal Bankası'nı oluşturan, 2021'de tamamlanan Suudi banka birleşmesi. :: NCB ve Samba
+Suudi Arabistan'ın Tadawul Grubu (Suudi Borsası'nın ana şirketi) kendi hisselerini bu yıl borsaya açtı. :: 2021
+Suudi CMA nitelikli yabancı yatırımcıların borsadaki hisseleri doğrudan almasına bu yıldan itibaren izin verdi. :: 2015
+Suudi piyasası MSCI ve FTSE Russell tarafından bu yıl gelişmekte olan piyasa statüsüne yükseltildi. :: 2019
+Girişim yatırım fonlarını finanse etmek için kurulan Suudi Risk Sermayesi Şirketi bu harflerle bilinir. :: SVC
+Borç tabanlı kitle fonlamasına ilişkin Suudi kurallarını bu kurum denetler. :: SAMA (Suudi Merkez Bankası)
+Dağıtım oranını sabit tutan temettü politikası, bunu yapan temettüler verir. :: Kârla birlikte dalgalanan
+Lintner, firmaların temettüleri bunun bir payı olarak belirlenen hedefe doğru kademeli olarak götürdüğünü buldu. :: Kâr
+Vergisiz bir ortamda piyasa fiyatından yapılan hisse geri alımı kalan hissedarlar için bunu değiştirmez. :: Hisse başına değer (servet)
+'Hollanda usulü ihale' ile geri alım, hissedarların bunu yapmasına imkân tanır. :: Bir aralık içinde kabul edecekleri en düşük fiyatı bildirmek
+Grossman ve Hart'ın 1980'de ortaya koyduğu devralmalardaki 'bedavacı' sorunu, teklif verenlerin bunu yapmakta neden zorlandığını açıklar. :: Hisseleri devralma sonrası değerlerinin altında bir fiyata almak
+İki kademeli pay alım teklifinde ilk kademe bunu alır. :: Daha yüksek fiyat
+Kontrolü satan yönetim kurullarının en iyi fiyatı araması gerektiğini söyleyen Delaware mahkeme davası. :: Revlon
+1985'te devralma savunmaları için testi belirleyen Delaware davası. :: Unocal
+'İş muhakemesi kuralı' iyi niyetle ve bilgilenerek hareket eden yöneticileri bundan korur. :: Dürüst iş kararları için sorumluluk
+Birleşik Krallık Devralma Kuralları'na göre bu payı aşan bir hissedar şirketin tamamı için teklif vermek zorundadır. :: 30%
+Suudi CMA kurallarına göre halka açık bir şirketin bu payına sahip olan kişi bunu açıklamalıdır. :: 5%
+Değerinin üzerinde bir fiyattan hisse geri alımı, kalan hissedarlardan bunlara servet aktarır. :: Satış yapan hissedarlar
+Yatırım yapmadan önce bekleme reel opsiyonunun adı. :: Erteleme opsiyonu (zamanlama opsiyonu)
+Reel opsiyonlar genellikle bu opsiyon modeliyle değerlenir. :: Black-Scholes (veya binom modeli)
+Binom opsiyon modelini Cox, Ross ve bu iktisatçı geliştirdi. :: Rubinstein
+Kaldıraçlı bir firmanın özkaynağı, firma varlıkları üzerinde bu tür bir opsiyon olarak görülebilir. :: Alım (call) opsiyonu
+Bu fikre dayanan yapısal kredi riski modeli. :: Merton modeli
+1 yıl vadeli 80 borç; varlıkların değeri 100. Merton modelinde hissedarlar borcu ancak varlıklar bunu aşarsa öder. :: 80 (borcun nominal değeri)
+Firmanın FAVÖK'ünün faiz ve kira gibi sabit giderlerine oranı. :: Sabit gider karşılama oranı
+Yalnızca borçlu yeni borç almak gibi bir işlem yaptığında devreye giren kredi sözleşmesi şartı. :: Gerçekleşmeye bağlı şart (incurrence covenant)
+Her çeyrek kaldıracı belirli bir sınırın altında tutmak gibi düzenli olarak test edilen şart. :: Sürdürme şartı (maintenance covenant)
+'Covenant-lite' kredilerde bu şartlar yoktur. :: Sürdürme şartları
+Sonuna kadar hiçbir şey geri ödemeyen kredi. :: Tek ödemeli (bullet) kredi
+LBO hesaplarında IRR borçla artar, ama bu da artar. :: Temerrüt riski
+Tipik bir özel sermaye fonunun ömrü. :: Yaklaşık 10 yıl
+Olağan özel sermaye ücret yapısı. :: 2 ve 20 (%2 yönetim ücreti, %20 performans payı)
+Özel sermaye yöneticilerinin aldığı kâr payı. :: Performans payı (carried interest)
+Performans payı ödenmeden önce sınırlı ortakların alması gereken getiri. :: Barem oranı (tercihli getiri)
+Bir özel sermaye fonuna para koyan yatırımcılar. :: Sınırlı ortaklar (LP)
+Bir özel sermaye fonunu yöneten şirket. :: Genel ortak (GP)
+Özel sermayede geri dönen paranın yatırılan paraya oranı. :: MOIC (yatırılan sermaye katı)
+Yeni yatırımcılar para koymadan önce bir girişimin değeri. :: Yatırım öncesi değerleme (pre-money)
+Yatırım öncesi 8 milyon ve 2 milyon yatırım: yatırımcıların payı. :: 20%
+Sonraki tur daha düşük fiyatlanırsa yatırımcıları koruyan madde. :: Sulanma karşıtı madde (düşük tur koruması)
+Satışta yatırımcıların paralarını adi hissedarlardan önce geri alma hakkı. :: Tasfiye önceliği
+Bir öncekinden daha düşük fiyatlanan finansman turu. :: Düşük tur (down round)
+Y Combinator'ın 2013'te yaygınlaştırdığı dönüştürülebilir araç. :: SAFE (gelecekteki özkaynak için basit anlaşma)
+Bir şirketi borsadaki bir kabuk şirketle birleşerek halka açmak. :: SPAC birleşmesi (de-SPAC)
+SPAC'ın açılımı. :: Special purpose acquisition company (özel amaçlı satın alma şirketi)
+Yeni para toplamadan veya aracı kurum kullanmadan hisseleri borsaya kote ettirmek. :: Doğrudan kotasyon
+Kevin Rock'un 1986'da halka arz dağıtımındaki 'kazananın laneti' ile açıkladığı düşük fiyatlama bilmecesi. :: Bilgisiz yatırımcılar kötü halka arzlardan daha fazla pay alır
+Jay Ritter'ın bulgusuna göre halka arzlar bu süre boyunca piyasanın gerisinde kalma eğilimindedir. :: Üç ila beş yıl (uzun vade)
+Sıcak ihraç piyasaları, halka arzların bunlarının yüksek olduğu dönemlerdir. :: İlk gün getirileri (ve hacimler)
+Saudi Aramco halka arzında hisseler bu kadar riyaldan fiyatlandı. :: 32
+İlk işlem gününde Aramco hisseleri günlük fiyat limitinin tamamı kadar yükseldi. Limitin büyüklüğü. :: 10%
+Bir şirketin faaliyetlerinde kullanılan borç ve özkaynak toplamı. :: Yatırılan sermaye
+ROIC'in AOSM'nin üzerinde olması şirketin bunu yaptığı anlamına gelir. :: Değer yaratmak
+ROIC'i %15 ve AOSM'si %9 olan bir şirketin farkı. :: 6%
+Değer sürücüsü formülü: firma değeri = NOPAT x (1 - g/ROIC) / ___. :: (WACC - g)
+Büyüme ancak ROIC bunun üzerindeyse değer yaratır. :: AOSM (WACC)
+DuPont formülü ROE'yi marj, devir hızı ve buna ayırır. :: Özkaynak çarpanı (kaldıraç)
+%6 marj ve 1.5 aktif devir hızıyla %18 ROE, bu özkaynak çarpanını ima eder. :: 2
+Bir şirketin ihtiyaç duyduğunda bir limite kadar borçlanmasını sağlayan banka kredisi düzenlemesi. :: Rotatif kredi (döner kredi)
+Rotatif kredinin kullanılmayan kısmının maliyeti. :: Taahhüt ücreti
+Getirisi maruz kalınan riskin tersi olan bir sözleşmeyle korunmaya bu denir. :: Doğal (veya finansal) korunma
+Maliyetleri ve satışları euro cinsinden olan bir firmanın bu tür korunması vardır. :: Doğal korunma
+Riskten korunma, piyasalar mükemmel olmadığında, örneğin bu maliyetler nedeniyle değerlidir. :: Finansal sıkıntı maliyetleri (ve vergiler)
+'Elde bulundurma getirisi' (convenience yield), vadeli sözleşme yerine bunu tutmanın faydasıdır. :: Fiziki emtia
+Bir proje şirketine verilen ve yalnızca projenin nakit akışlarından geri ödenen kredi. :: Proje finansmanı (rücu edilemeyen finansman)
+Suudi Arabistan'ın kamu-özel ortaklığı kanunu bu yıl yürürlüğe girdi. :: 2021
+Suudi Arabistan'daki Ulusal Özelleştirme Merkezi bu harflerle bilinir. :: NCP
+1985 tarihli 'hisse senedi primi bilmecesi' makalesini Mehra ve bu iktisatçı yazdı. :: Edward Prescott
+Opler ve arkadaşlarının 1999'da incelediği, bir firmanın ihtiyacından fazla nakit tutması için kullanılan terim. :: Nakit varlıkları (fazla nakit)
+%6 ile 5 yılda eşit yıllık taksitlerle geri ödenen 100,000'lik kredi. Taksit yaklaşık budur. :: 23,740
+%10 ile 3 yıl boyunca yılda 100'ün bugünkü değeri. :: 248.69
+Kaldıraçlı kredilerde kredi verenlerin sıkça sınır koyduğu net borç/FAVÖK oranı. :: Kaldıraç oranı (LBO'larda çoğu kez 4 ila 6 kat)
+Halka arzda aracı kurumların %15'e kadar daha fazla hisse satma opsiyonu. :: Greenshoe (ek satış opsiyonu)
+Betayı yeniden kaldıraçlandıran formül: kaldıraçsız beta x [1 + (1 - t) x D/E]. :: Hamada denklemi
+Finansal yeniden yapılandırmayı getiren Suudi İflas Kanunu bu yıl yürürlüğe girdi. :: 2018
+Eşdeğer yıllık anüite yöntemi bunlara sahip projeleri karşılaştırmak için kullanılır. :: Farklı ömürler
+Bir projeden vazgeçme reel opsiyonu bu tür bir opsiyona sahip olmak gibidir. :: Satım (put) opsiyonu
+İki projenin NBD profillerinin kesiştiği iskonto oranı. :: Kesişme oranı (Fisher kesişimi)
+Bu nakit akış zaman çizelgesindeki projenin IRR'si nedir? {img:corpfin-two-year.svg} :: 10%
+Bu zaman çizelgesinde gösterilen nakit dönüşüm süresi nedir? {img:corpfin-cash-cycle.svg} :: 75 gün
+## 500
+MM'nin 1963'te yayımladığı düzeltme 1958 teorilerine bunu ekler. :: Kurumlar vergisi
+Miller'ın 1977 dengesinde, (1 - Tc)(1 - Ts) buna eşit olduğunda kaldıraçtan kazanç sıfırdır. :: 1 - Tb (borç gelirine kişisel vergi)
+DeAngelo ve Masulis 1980'de bu gibi borç dışı vergi kalkanlarının borcun değerini düşürdüğünü gösterdi. :: Amortisman (ve yatırım vergi indirimleri)
+'Statik dengeleme' teorisi, en kârlı firmaların çoğu kez buna sahip olduğu bulgusuyla sorgulandı. :: Düşük borç
+Baker ve Wurgler'in 2002 tarihli 'piyasa zamanlaması' sermaye yapısı teorisi, firmaların bu durumda özkaynak ihraç ettiğini söyler. :: Hisse fiyatları yüksekken (aşırı değerliyken)
+1994 tarihli 'Leland modeli' borcu bu özellikle değerler. :: İçsel temerrüt (sürekli zamanlı temerrüt sınırı)
+Black-Scholes formülü bu yıl yayımlandı. :: 1973
+Myron Scholes ve Robert Merton bu yıl Nobel Ödülü kazandı. :: 1997
+Varlık fiyatlaması çalışmalarıyla 2013 Nobel'ini Fama ve Hansen ile paylaşan iktisatçı. :: Robert Shiller
+"Irrational Exuberance" (Mantıksız Coşku) kitabında piyasaların etkin olmadığını savunan Nobelli iktisatçı. :: Robert Shiller
+Eugene Fama'nın 1965 doktora konusu. :: Borsa fiyatlarının davranışı (rassal yürüyüş)
+Fama ve French'in 'beş faktörü': piyasa, büyüklük, değer, kârlılık (RMW) ve bu adı taşıyan yatırım. :: CMA (muhafazakâr eksi agresif)
+Fama-French modelinde RMW'nin anlamı. :: Robust minus weak (güçlü eksi zayıf)
+Hou, Xue ve Zhang'ın q-faktör modelinin dört faktörü var: piyasa, büyüklük, yatırım ve bu. :: Kârlılık (ROE)
+1958 tarihli 'sermaye maliyeti' makalesi bu dergide yayımlandı. :: American Economic Review
+Myers'ın 1977 tarihli "Determinants of Corporate Borrowing" makalesi bunu ortaya koydu. :: Borç fazlalığı (eksik yatırım)
+Akerlof'un 1970 tarihli 'limon piyasası' makalesi özkaynak ihracının maliyetini bununla açıklar. :: Asimetrik bilgi (ters seçim)
+Ross'un 1977 makalesi borç düzeylerinin bunu yapmak için kullanılabileceğini savundu. :: Firma kalitesini işaret etmek (sinyal vermek)
+Bhattacharya'nın 1979 modeli temettüleri bunun yüzünden maliyetli sinyaller olarak gösterir. :: Temettü vergileri
+Baker ve Wurgler'in 2004 tarihli temettülerin 'hizmet etme' (catering) teorisi, firmaların yatırımcılar bunu yaptığında temettü ödediğini söyler. :: Temettü ödeyenlere daha fazla değer biçmek (temettü primi)
+Fama ve French'in 2001 tarihli "Disappearing Dividends" makalesi bu yıldan sonra daha az ABD firmasının temettü ödediğini buldu. :: 1978
+DeAngelo, DeAngelo ve Stulz'un 2006 yaşam döngüsü teorisi temettüleri özkaynağın bu nitelikteki payına bağlar. :: Kazanılmış (dağıtılmamış kârların toplam özkaynağa oranı)
+ABD'de SEC'in açık piyasadan hisse geri alımlarına güvenli liman sağlayan 1982 kuralı. :: Rule 10b-18
+Damodaran'ın ülke risk primi tahmin yaklaşımı devlet temerrüt farkını bununla ölçekler. :: Göreli hisse piyasası oynaklığı (hisse oynaklığı / tahvil oynaklığı)
+'Sentetik derecelendirme' yöntemi borç maliyetini bu orandan tahmin eder. :: Faiz karşılama oranı
+'Örtük sermaye maliyeti', fiyatı buna eşitleyen iskonto oranıdır. :: Tahmini nakit akışları (analist tahminleri)
+Brealey ve Myers'ın 'Principles of Corporate Finance' kitabı ilk kez bu yıl yayımlandı. :: 1981
+İlk kez 1990'da yayımlanan 'Valuation: Measuring and Managing the Value of Companies' kitabının yazarları. :: McKinsey (Copeland, Koller ve Murrin)
+'Ekonomik katma değer' kavramını bu New York danışmanlık firması geliştirdi. :: Stern Stewart & Co.
+Firma değerinin yatırılan sermayeye oranı bu modelde ROIC eksi AOSM'ye bağlanır. :: Değer sürücüsü (McKinsey) formülü
+Jensen ve Ruback'in 1983 incelemesi hedef şirket hissedarlarının devralmalarda yaklaşık bu kadar kazandığını buldu. :: 20% ila 30%
+Andrade, Mitchell ve Stafford'un 2001 çalışması satın alan şirket hissedarlarının ortalama yaklaşık bu kadar kazandığını buldu. :: Sıfıra yakın (hafif negatif)
+'Birleşmelerin q-teorisi' Tobin q'su yüksek firmaların bunu yapma eğiliminde olduğunu söyler. :: q'su düşük firmaları satın almak
+Suudi PIF'in 2016'da 3.5 milyar dolar yatırdığı araç çağırma şirketi. :: Uber
+2017'de 100 milyar dolarla başlatılan PIF ve SoftBank fonu. :: Vision Fund
+PIF ilk SoftBank Vision Fund'a yaklaşık bu kadar taahhütte bulundu. :: 45 milyar dolar
+2021'de Nasdaq'ta işlem görmeye başlayan, PIF destekli elektrikli otomobil üreticisi. :: Lucid
+Saudi Aramco'nun 2019'daki ilk tahvil ihracı bu kadar topladı. :: 12 milyar dolar
+Saudi Aramco'nun ilk ABD doları cinsinden sukuku bu yıl ihraç edildi. :: 2021
+Suudi Borsası'nın 2020'de başlatılan türev piyasası bu endekse dayalı vadeli işlemlerle başladı. :: MSCI Tadawul 30 Endeksi (MT30)
+Birleşik (toplam) kaldıraç, faaliyet kaldıracı çarpı buna eşittir. :: Finansal kaldıraç
+Faaliyet kaldıraç derecesi 2 ve finansal kaldıraç derecesi 1.5 olan bir firmada satışlar %10 artarsa hisse başına kâr bu kadar değişir. :: 30%
+Dell'in 1990'ların sonundaki nakit dönüşüm süresi şu nedenle ünlüydü. :: Negatifti
+Halka açık üretim şirketleri için Altman Z-skorunun 'gri bölgesi' kabaca bu sayılar arasındadır. :: 1.81 ve 2.99
+Ohlson'un 1980 tarihli O-skoru bunu tahmin eder. :: İflas (temerrüt)
+Merton modelinde 'temerrüde uzaklık', varlık değeri ile bu arasındaki standart sapma sayısını ölçer. :: Temerrüt noktası (borç)
+Merton modelinde bir firmanın varlık oynaklığı artarsa kredi farkı bunu yapar. :: Açılır (yükselir)
+Merton çerçevesinde riskli borç = risksiz borç eksi bu. :: Firma varlıkları üzerinde bir satım opsiyonu
+'Serbest nakit akışının vekâlet maliyetleri' terimini bu yazar ortaya attı. :: Michael Jensen
+Shleifer ve Vishny'nin 1989 tarihli 'yönetimin kökleşmesi' makalesi, yöneticilerin kendilerini bu hâle getiren varlıklara yatırım yaptığını söyler. :: Yerine konması zor
+Yönetim kurulu başkanı ile CEO'nun aynı kişi olduğu yapı. :: CEO ikiliği
+Berle ve Means'in sahiplik ile kontrolün ayrılmasını anlatan 1932 tarihli kitabı. :: The Modern Corporation and Private Property
+Coase'un 1937 tarihli 'The Nature of the Firm' makalesi firmaların bu maliyetler yüzünden var olduğunu açıkladı. :: İşlem maliyetleri
+Williamson işlem maliyeti iktisadı çalışmalarıyla bu yıl Nobel Ödülü kazandı. :: 2009
+Hart ve Holmström 2016 Nobel Ödülü'nü bu teoriye katkılarıyla kazandı. :: Sözleşme teorisi
+Holmström'ün 'bilgilendiricilik ilkesi', ücretin bunu yapan ölçütlere bağlanması gerektiğini söyler. :: Vekilin çabası hakkında bilgi vermek
+Enflasyonun %10 olduğu bir ülkede reel nakit akışları kullanan şirket bu tür bir oranla iskonto etmelidir. :: Reel iskonto oranı
+Nominal faiz %12, enflasyon %4. Kesin reel faiz. :: Yaklaşık 7.69%
+Göreli SGP kullanan döviz kurları için 'enflasyon farkı' formülü: beklenen değişim buna eşittir. :: İki ülke arasındaki enflasyon farkı
+Korunmalı faiz paritesi: vadeli kur = spot kur x (1 + yurt içi faiz) / ___. :: (1 + yabancı faiz)
+'Carry trade' düşük faizli bir para biriminde borçlanıp buna yatırım yapar. :: Yüksek faizli bir para birimi
+Uluslararası Fisher etkisine göre faizi yüksek para birimleri bunu yapmalıdır. :: Değer kaybetmek
+Hisseyle ödenen 'sınır ötesi' bir satın alma çoğu kez bu tür depo sertifikası kullanır. :: ADR (Amerikan depo sertifikası) veya GDR
+'Yerel yanlılık' bilmecesi yatırımcıların bunlardan çok az tutmasını ifade eder. :: Yabancı hisseler
+2006'da Suudi Arabistan'daki ilk kurumsal sukuku ihraç eden petrokimya şirketi. :: SABIC
+2023 ve 2024'te devletten yapılan hisse transferlerinden sonra PIF, Saudi Aramco'nun yaklaşık bu payına sahipti. :: Yaklaşık 16%
+Drexel Burnham Lambert'teki 1980'lerin ünlü "çöp tahvil kralı". :: Michael Milken
+1949'da "The Intelligent Investor" (Akıllı Yatırımcı) kitabını yazan yatırımcı. :: Benjamin Graham
+Graham'ın yatırımcıyı koruyan fiyat ile içsel değer arasındaki fark için kullandığı terim. :: Güvenlik marjı
+"Security Analysis" (1934) kitabını Benjamin Graham ve bu ortak yazar yazdı. :: David Dodd
+'Graham sayısı' hisse başına kârı ve bunu birleştirir. :: Hisse başına defter değeri
+'Miller-Orr' modeli üst ve alt sınırlar arasındaki farkı bunun küp kökünün 3 katı olarak belirler. :: (3/4 x işlem maliyeti x nakit akışlarının varyansı / faiz oranı)
+Miller-Orr modelinde dönüş noktası alt sınır artı farkın bu kadarı olarak belirlenir. :: Üçte biri
+Franco Modigliani ile 1958 tarihli 'The Cost of Capital, Corporation Finance and the Theory of Investment' makalesinin ortak yazarı. :: Merton Miller
+'Pecking order' (finansman hiyerarşisi) terimini 1984'te ortaya atan iktisatçı. :: Stewart Myers
+'Finansal esneklik' kavramı firmaların neden yedek borçlanma kapasitesi tuttuğunu açıklar; buna bu denir. :: Borç kapasitesi (yedek borçlanma kapasitesi)
+Kaplan'ın 1989 çalışması LBO'ların firma faaliyetlerinin bu ölçüsünü iyileştirdiğini buldu. :: Faaliyet performansı (nakit akışı)
+1985'te Stephen Schwarzman'ın kurucu ortağı olduğu özel sermaye şirketi. :: Blackstone
+2007'de Teksas enerji şirketi TXU'nun satın alımı, şirket sonradan bu adı aldı ve en büyük LBO iflası oldu. :: Energy Future Holdings
+1980'lerin 'çöp tahvil' piyasası bu yatırım bankası etrafında şekillendi. :: Drexel Burnham Lambert
+Kaldıraçlı yeniden sermayelendirmede şirket bunu ödemek için yüklü borç alır. :: Büyük bir özel temettü (veya hisse geri alımı)
+Suudi hükümetinin 2016'daki ilk uluslararası tahvili, o zamanki en büyük gelişmekte olan piyasa tahvili olarak bu kadar topladı. :: 17.5 milyar dolar
+Borçlanmayı yönetmek için 2015'te kurulan, bu harflerle bilinen Suudi hükümet borç ofisi. :: NDMC (Ulusal Borç Yönetimi Merkezi)
+1973 tarihli 'Kraus-Litzenberger' modeli bu teoriyi biçimselleştirdi. :: Statik dengeleme teorisi
+Titman ve Wessels'in 1988 makalesi benzersiz ürünleri olan firmaların buna sahip olma eğiliminde olduğunu buldu. :: Düşük borç oranları
+Rajan ve Zingales'in 1995 makalesi bu yedi ülkenin sermaye yapılarını karşılaştırdı. :: G7
+Jerold Warner'ın 1977'deki demiryolu iflasları çalışması bu tür maliyeti ölçtü. :: Doğrudan iflas maliyetleri
+Andrade ve Kaplan'ın 1998 çalışması finansal sıkıntı maliyetlerini firma değerinin yaklaşık bu oranı olarak tahmin etti. :: 10% ila 20%
+'Stulz' ve 'Smith-Stulz' 1985 makalesi kurumsal riskten korunmayı vergiler, sıkıntı maliyetleri ve bununla açıklar. :: Yöneticilerin riskten kaçınması
+Froot, Scharfstein ve Stein'in 1993 makalesi riskten korunmanın firmaların bunu yapmasına yardım ettiğini söyler. :: İyi yatırımları maliyetli dış finansman olmadan finanse etmek
+Kaplan ve Zingales 1997'de yatırım-nakit akışı duyarlılığının bunu ölçmediğini savundu. :: Finansman kısıtları
+Yatırımcıların özkaynağının 'artık hak' olduğu kavramı 1983'te bu yazar ikilisi tarafından biçimselleştirildi. :: Fama ve Jensen
+'Separation of Ownership and Control' (1983) makalesinde Fama ve Jensen karar almanın dört adımını anlatır: başlatma, onaylama, uygulama ve bu. :: İzleme
+Suudi Yatırım Bankası, Riyad Bank ve diğerleri Tadawul'un bu pazarında işlem görür. :: Ana Pazar (Bankalar sektörü)
+Saudi Aramco'dan önceki dünyanın en büyük halka arzı. :: Alibaba (2014, 25 milyar dolar)
+İktisatçı Merton Miller tartışmaya kişisel vergileri bu 1977 makalesiyle ekledi. :: "Debt and Taxes"
+Carhart'ın 1997'de eklediği momentum faktörü. :: UMD veya WML (kazananlar eksi kaybedenler)
+PIF'in ilk yeşil tahvili bu yıl ihraç edildi. :: 2022
+Franco Modigliani Nobel Ödülü'nü bu yıl kazandı. :: 1985
+Black-Scholes modelinde N(d2), bunun risk-nötr olasılığıdır. :: Opsiyonun vadede kârda bitmesi (kullanılması)
+%10 iskonto oranında, bu nakit akış zaman çizelgesindeki projenin en yakın riyale yuvarlanmış NBD'si nedir? {img:corpfin-cash-flows.svg} :: 268 riyal
+Gösterilen ağırlık ve maliyetlerle bu firmanın ağırlıklı ortalama sermaye maliyeti (AOSM) nedir? {img:corpfin-capital-structure.svg} :: 9.2%

@@ -1,0 +1,261 @@
+# Turkish for cs1-2-elementary.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: CS1: Temel Programlama
+## 100
+Java'da bir değişkene, metoda veya sınıfa verilen; harf, rakam, alt çizgi ve dolar işaretinden oluşan ad. :: Tanımlayıcı (identifier)
+Java'da bir tanımlayıcı bu tür bir karakterle başlayamaz. :: Rakam
+Harf dışında bir Java tanımlayıcısının başlayabileceği iki sembol. :: Alt çizgi (_) ve dolar işareti ($)
+class, int ve public gibi Java tanımlayıcısı olarak kullanılamayan kelimeler. :: Ayrılmış kelimeler (anahtar kelimeler)
+true ve false dışında Java tanımlayıcısı olarak kullanılamayan üçüncü değişmez (literal) kelime. :: null
+Java programında değeri program çalışırken değişebilen, adı olan bellek konumu. :: Değişken
+Java'da tam sayılar için varsayılan olarak kullanılan ilkel tür. :: int
+Java'da ondalıklı sayılar için varsayılan olarak kullanılan ilkel tür. :: double
+Java'da 'A' gibi tek bir karakter tutan ilkel tür. :: char
+Bir değişkende değer saklayan x = 1; biçimindeki Java deyimi. :: Atama deyimi
+Java'nın atama operatörü olarak kullandığı sembol. :: = (eşittir işareti)
+Java'da bir değişkeni sabit yapan anahtar kelime. :: final
+Java'da final double PI = 3.14159; gibi bir kez verildikten sonra değişemeyen adlandırılmış değer. :: Sabit (constant)
+Java'da computeArea gibi değişkenler için adlandırma stili: ilk kelime küçük, sonraki kelimelerin ilk harfi büyük. :: Camel case (deve hörgücü stili)
+Java adlandırma geleneklerinde ComputeArea gibi sınıf adlarının yazılışı. :: Her kelimenin ilk harfi büyük
+Java adlandırma geleneklerinde MAX_VALUE gibi sabit adlarının yazılışı. :: Tamamı büyük harf, kelimeler alt çizgiyle birleşik
+Java'da bir bölmenin kalanını veren operatör. :: % (kalan, mod)
+Java'da 5 / 2 ifadesinin değeri. :: 2
+Java'da 5 % 2 ifadesinin değeri. :: 1
+Java'da 5.0 / 2 ifadesinin değeri. :: 2.5
+Java'da bir int'i başka bir int'e bölerek kesirli kısmı atan işlemin adı. :: Tam sayı bölmesi
+Bir değişkene 1 ekleyen Java ++ operatörünün adı. :: Artırma operatörü (increment)
+Bir değişkenden 1 çıkaran Java -- operatörünün adı. :: Azaltma operatörü (decrement)
+java.util paketinden klavyeden girdi okumak için kullanılan Java sınıfı. :: Scanner
+Java'da klavyeden bir int okuyan Scanner metodu. :: nextInt()
+Java'da klavyeden bir double okuyan Scanner metodu. :: nextDouble()
+Java programının klavyeden okuması için new Scanner(...) içine verilen nesne. :: System.in
+Java'da kodun içine doğrudan yazılan 34 veya 5.0 gibi sabit değer. :: Değişmez (literal)
+Java'da bir tam sayı değişmezini long yapmak için sonuna eklenen harf. :: L
+Java'da bir ondalıklı değişmezi float yapmak için sonuna eklenen harf. :: F (veya f)
+Java'da 2'nin 3. kuvvetini almak gibi üs işlemleri için kullanılan metot. :: Math.pow
+Java'da System.out.println(Math.pow(2, 3)) deyiminin çıktısı. :: 8.0
+Java'nın yalnızca 8 bitlik en küçük tam sayı türü. :: byte
+Java'nın 16 bit kullanan tam sayı türü. :: short
+Java'nın 64 bit kullanan tam sayı türü. :: long
+Java'nın 32 bit kullanan kayan noktalı türü. :: float
+Java'da bir int'teki bit sayısı. :: 32
+Java'da bir double'daki bit sayısı. :: 64
+Java'da (int)3.9 örneğindeki gibi bir değeri bir türden diğerine çevirmek. :: Tür dönüştürme (type casting)
+Java'da (int)3.9 ifadesinin değeri. :: 3
+Java'daki +=, -=, *=, /= ve %= operatörlerinin adı. :: Bileşik atama operatörleri
+Java'da x += 3 bunun kısaltmasıdır. :: x = x + 3
+float ve double arasından değerleri daha hassas olan Java türü. :: double
+Java'nın 5.0 gibi bir ondalıklı değişmeze varsayılan olarak verdiği tür. :: double
+Java'da System.___ metodu 1 Ocak 1970 GMT gece yarısından bu yana geçen milisaniyeyi döndürür. :: currentTimeMillis
+System.currentTimeMillis() değerini çevirirken kullanılan, bir saniyedeki milisaniye sayısı. :: 1000
+Java'da bir int hesaplaması saklanamayacak kadar büyüyüp başa sardığında oluşan hata. :: Tam sayı taşması (integer overflow)
+Java'daki 1.0 - 0.9 örneğinde olduğu gibi, kayan noktalı sayıların tam olarak saklanamamasından doğan hata türü. :: Yuvarlama hatası (round-off error)
+Scanner sınıfını kullanmak için dosyanın başına yazılan Java deyimi. :: import java.util.Scanner;
+Java'da değişkeni bir değer almadan önce oluşturan int x; yazımına verilen ad. :: Değişkeni bildirmek (bildirim / declaration)
+Java'da int year = 1435; örneğindeki gibi bir değişkeni bildirip ilk değerini tek adımda vermek. :: İlk değer atama (bildirimle birlikte başlatma)
+## 200
+Java'da 17 / 5 ifadesinin değeri. :: 3
+Java'da 17 % 5 ifadesinin değeri. :: 2
+Java'da 10 / 4.0 ifadesinin değeri. :: 2.5
+Java'da son rakamı veren 1234 % 10 ifadesinin değeri. :: 4
+Java'da 1234 / 100 ifadesinin değeri. :: 12
+Java'da bir çift sayı % 2 her zaman bunu verir. :: 0
+Java'da pozitif bir tek sayı % 2 her zaman bunu verir. :: 1
+Java'da System.out.println(Math.pow(4, 0.5)) deyiminin çıktısı. :: 2.0
+Java'da System.out.println(Math.pow(2.5, 2)) deyiminin çıktısı. :: 6.25
+Java'da System.out.println(Math.pow(2, 10)) deyiminin çıktısı. :: 1024.0
+2ndValue geçerli bir Java tanımlayıcısı mıdır? :: Hayır, rakamla başlıyor
+$total geçerli bir Java tanımlayıcısı mıdır? :: Evet
+_count geçerli bir Java tanımlayıcısı mıdır? :: Evet
+my-name geçerli bir Java tanımlayıcısı mıdır? :: Hayır, kısa çizgiye izin verilmez
+class geçerli bir Java tanımlayıcısı mıdır? :: Hayır, ayrılmış bir kelimedir
+Java'da int x = 5; x *= 3; sonrasında x'in değeri. :: 15
+Java'da int x = 20; x /= 6; sonrasında x'in değeri. :: 3
+Java'da int x = 7; x %= 4; sonrasında x'in değeri. :: 3
+Java'da int x = 10; x -= 4; sonrasında x'in değeri. :: 6
+Java'da int i = 3; i++; sonrasında i'nin değeri. :: 4
+Java'da int j = 3; j--; sonrasında j'nin değeri. :: 2
+Java'da ++i örneğindeki gibi değişkenden önce yazılan ++ operatörü. :: Önceden artırma (preincrement)
+Java'da i++ örneğindeki gibi değişkenden sonra yazılan ++ operatörü. :: Sonradan artırma (postincrement)
+Java'da (double)5 / 2 ifadesinin değeri. :: 2.5
+Java'da (int)7.99 ifadesinin değeri. :: 7
+double d = 3; örneğindeki gibi bir int'in otomatik olarak double'a çevrilmesinin Java'daki adı. :: Genişletme (örtük dönüştürme)
+(int)3.0 örneğindeki gibi bir double'ın cast ile int'e çevrilmesinin Java'daki adı. :: Daraltma (açık dönüştürme)
+Java'da (int)3.9 ifadesinde kesirli kısma olan şey. :: Kesilir (atılır)
+Java'da double d = 3; sonrasında d'nin değeri. :: 3.0
+Java'da ikili bir operatörün bir işleneni double, diğeri int olduğunda geçerli kural. :: int, double'a çevrilir
+Java byte türünün aralığı. :: −128 ile 127 arası
+Java int türünün tutabileceği en büyük değer. :: 2,147,483,647 (2^31 − 1)
+Java int türünün tutabileceği en küçük değer. :: −2,147,483,648 (−2^31)
+Java'da bilimsel gösterimli 1.23456e+2 değişmezinin değeri. :: 123.456
+Java'da bilimsel gösterimli 1.23456e-2 değişmezinin değeri. :: 0.0123456
+Java'da System.out.println(1e3) deyiminin çıktısı. :: 1000.0
+3'e eşit bir int sabiti SIZE bildiren Java deyimi. :: final int SIZE = 3;
+Java'da radius 20 iken radius * radius * 3.14159 ile hesaplanan alan. :: 1256.636
+Java'da 2 + 3 * 4 - 6 / 2 ifadesinin değeri. :: 11
+Java'da *, / ve % operatörleri bu ikisinden daha yüksek önceliklidir. :: + ve − (ikili toplama ve çıkarma)
+Java'da * ve / gibi eşit öncelikli operatörlerin değerlendirildiği yön. :: Soldan sağa
+Java'da 500 / 60 ile 500 saniyedeki tam dakika sayısı. :: 8
+Java'da 500 % 60 ile 500 saniyeden artan saniye. :: 20
+Pazar 0 sayılırsa bugün Cumartesi, yani 6. gün. Java'da (6 + 10) % 7 ifadesinin verdiği gün numarası. :: 2 (Salı)
+Java'da bir long okuyan Scanner metodu. :: nextLong()
+Java'da bir float okuyan Scanner metodu. :: nextFloat()
+Java'da 10 % 3 * 2 ifadesinin değeri. :: 2
+Programın ne yapması gerektiğini belgeleyen, yazılım geliştirme sürecinin ilk adımı. :: Gereksinim belirtimi (requirements specification)
+Yazılım geliştirme sürecinin, programı yayımdan sonra güncelleyip iyileştiren son adımı. :: Bakım
+Java'da 5 / 2 * 2.0 ifadesinin değeri. :: 4.0
+## 300
+Java'da 1 / 2 + 1 / 2.0 ifadesinin değeri. :: 0.5
+Java'da 5 / 2 * 1.0 ifadesinin değeri. :: 2.0
+Java'da 1.0 * 5 / 2 ifadesinin değeri. :: 2.5
+Java'da (double)(5 / 2) ifadesinin değeri. :: 2.0
+Java'da 3 / 4 * 2.0 ifadesinin değeri. :: 0.0
+Java'da 3.0 * 2 / 4 ifadesinin değeri. :: 1.5
+Java'da 7 / 2 + 7 % 2 ifadesinin değeri. :: 4
+Java'da onlar basamağını veren 1234 / 10 % 10 ifadesinin değeri. :: 3
+Java'da int sum = 0; sum += 4.5; sonrasında sum'ın değeri. :: 4
+Java'da int sum = 0; sum += 4.5; deyimi aslında böyle yürütülür. :: sum = (int)(sum + 4.5);
+Java'da int i = 10; int k = 10 * i++; sonrasında k'nin değeri. :: 100
+Java'da int i = 10; int k = 10 * ++i; sonrasında k'nin değeri. :: 110
+Java'da int i = 10; int k = 10 * i++; sonrasında i'nin değeri. :: 11
+Java'da int x = 5; x *= 2 + 3; sonrasında x'in değeri. :: 25
+Java'da int x = 10; x -= 3 - 1; sonrasında x'in değeri. :: 8
+Java'da int x = 5 / 2.0; deyiminin derlenmemesinin nedeni. :: double'dan int'e olası kayıplı dönüşüm (possible lossy conversion)
+Java'da byte b = 1000; deyiminin derlenmemesinin nedeni. :: 1000 bir byte'a sığmayacak kadar büyük
+Java'da float f = 5.0; deyiminin derlenmemesinin nedeni. :: 5.0 bir double'dır; 5.0f yazın veya cast edin
+Java'da System.out.println(1.0 / 3.0) deyiminin çıktısı. :: 0.3333333333333333 (on altı tane 3)
+Java'da System.out.println(1.0F / 3.0F) deyiminin çıktısı. :: 0.33333334
+Java'da System.out.println(10 / 3.0) deyiminin çıktısı. :: 3.3333333333333335
+Java'da System.out.println(1.0 - 0.9) deyiminin çıktısı. :: 0.09999999999999998
+Java'da System.out.println(0.1 + 0.2) deyiminin çıktısı. :: 0.30000000000000004
+Java'da System.out.println(Math.pow(2.5, -2)) deyiminin çıktısı. :: 0.16
+Java'da System.out.println(Math.pow(9, 0.5)) deyiminin çıktısı. :: 3.0
+Java'da int value = 2147483647 + 1; deyiminin sakladığı değer. :: −2147483648
+Java'da (5.0 / 9) * (212 - 32) ile hesaplanan 212 Fahrenheit'in Celsius değeri. :: 100.0
+Java'da celsius = (5 / 9) * (fahrenheit - 32); deyimindeki hata. :: 5 / 9 tam sayı bölmesidir, sonuç 0 olur
+Java dönüşüm kuralı: işlenenlerden hiçbiri double veya float değil ama biri long ise, diğeri buna dönüşür. :: long
+Java dönüşüm kuralı: hiçbir işlenen double, float veya long değilse, iki işlenen de buna dönüşür. :: int
+Java'da byte i = 100; long k = i * 3 + 4; sonrasında k'nin değeri. :: 304
+Java'da byte i = 100; long k = i * 3 + 4; double d = i * 3.1 + k / 2; sonrasında d'nin değeri. :: 462.0
+Java'da 11.853 tutarındaki satış vergisinin (int)(tax * 100) / 100.0 ile iki ondalığa indirilmiş hâli. :: 11.85
+Java'da toplam 3725 saniyenin / ve % kullanılarak saat:dakika:saniye olarak gösterimi. :: 1:2:5
+Java'da ms / 1000 / 60 ile hesaplanan, 1,000,000 milisaniyedeki tam dakika sayısı. :: 16
+Java'da ms / 1000 % 60 ile hesaplanan, 1,000,000 milisaniyeden artan saniye. :: 40
+Pazar 0 sayılırsa bugün Cumartesi, yani 6. gün. Java'da (6 + 100) % 7 ifadesinin verdiği gün numarası. :: 1 (Pazartesi)
+(3 + 4x) / 5 matematik formülünün Java ifadesi. :: (3 + 4 * x) / 5
+Java'da 20 / 3 % 4 ifadesinin değeri. :: 2
+Java'da (2 + 3) * 4 % 7 ifadesinin değeri. :: 6
+Java'da 10 / 4 * 4 + 10 % 4 ifadesinin değeri. :: 10
+Java'da 5 + 5 / 2 ifadesinin değeri. :: 7
+Java'da -3 + 4 * 5 % 3 ifadesinin değeri. :: −1
+Küçük hâli 1 rakamına benzediği için Java stilinin tercih ettiği long değişmez soneki. :: Büyük L
+Java'da double interestRate = 0.05; double interest = interestrate * 45; kodundaki hata. :: interestrate bildirilmemiş (Java büyük/küçük harf duyarlıdır)
+int y; System.out.println(y); için Java derleyici hatası. :: Variable y might not have been initialized (y başlatılmamış olabilir)
+Java'da final int SIZE = 3; SIZE = 4; yazınca olan şey. :: Derleme hatası: final bir değişkene değer atanamaz
+Tek bir Java programında her girdi için yeni bir Scanner(System.in) oluşturmanın bir tuzak olmasının nedeni. :: Gereksiz girdi nesneleri; tek bir Scanner yeterlidir
+Java'nın System.currentTimeMillis() metodunun 1 Ocak 1970'ten saymasını açıklayan 1970 olayı. :: Unix'in resmen tanıtılması (Unix epoch)
+Java'da 12.5e1 değişmezinin değeri. :: 125.0
+Java'da 2e-3 değişmezinin değeri. :: 0.002
+## 400
+Java'da int i = 5; int k = ++i + i; sonrasında k'nin değeri. :: 12
+Java'da int i = 5; int k = i++ + i; sonrasında k'nin değeri. :: 11
+Java'da -7 % 3 ifadesinin değeri. :: −1
+Java'da 7 % -3 ifadesinin değeri. :: 1
+Java'da -17 % 5 ifadesinin değeri. :: −2
+Java'da -7 / 2 ifadesinin değeri. :: −3
+Java'da 5.5 % 2 ifadesinin değeri. :: 1.5
+Java'da (int)-3.9 ifadesinin değeri. :: −3
+Java'da yarım ekleyerek yuvarlama hilesi olan (int)(12.7 + 0.5) ifadesinin değeri. :: 13
+Java'da System.out.println(1.0 - 0.1 - 0.1 - 0.1 - 0.1 - 0.1) deyiminin çıktısı. :: 0.5000000000000001
+Java'da System.out.println(3 * 0.1) deyiminin çıktısı. :: 0.30000000000000004
+Java'da Integer.MIN_VALUE - 1 ifadesinin değeri. :: 2147483647
+Java'da (byte)200 ifadesinin değeri. :: −56
+Java'da (byte)128 ifadesinin değeri. :: −128
+Java'da System.out.println(5.0 / 0) deyiminin çıktısı. :: Infinity
+Java'da System.out.println(-5.0 / 0) deyiminin çıktısı. :: -Infinity
+Java'da System.out.println(0.0 / 0) deyiminin çıktısı. :: NaN
+Java'da 5 / 0 tam sayı bölmesi çalıştığında olan şey. :: ArithmeticException: / by zero
+Java'da 1 / 3 * 3 ifadesinin değeri. :: 0
+Java'da 1.0 / 3 * 3 ifadesinin değeri. :: 1.0
+Java'da Math.pow(9, 1 / 2) ifadesinin değeri. :: 1.0
+Java'da Math.pow(9, 1 / 2) ifadesinin 3.0 yerine 1.0 vermesinin nedeni. :: 1 / 2 tam sayı bölmesidir (0), yani 9'un 0. kuvveti alınır
+Java'da (5.0 / 9) * (100 - 32) ile hesaplanan 100 Fahrenheit'in Celsius değeri. :: 37.77777777777778
+Java'da 1 / 2 * 4.0 ifadesinin değeri. :: 0.0
+Soneksiz yazılmış long l = 2147483648; için Java derleyici hatası. :: Integer number too large (tam sayı çok büyük)
+Java'da short s = 10; s = s + 5; derlenmezken s += 5; deyiminin çalışmasının nedeni. :: s + 5 bir int'tir; += otomatik olarak short'a geri çevirir
+Java'da int i = 3; i += i++ * 2; sonrasında i'nin değeri. :: 9
+Java'da int i = 5; int j = i-- - --i; sonrasında j'nin değeri. :: 2
+Java'da int i = 5; int j = i-- - --i; sonrasında i'nin değeri. :: 3
+Java'da onaltılık 0x1F değişmezinin onluk değeri. :: 31
+Java'da ikili 0b1111 değişmezinin onluk değeri. :: 15
+Java'da sıfırla başlayan 017 değişmezinin onluk değeri. :: 15 (sekizlik tabandadır)
+Bir milyonu 1_000_000 diye yazmanızı sağlayan Java 7 özelliği. :: Sayısal değişmezlerde alt çizgi
+Java'da onaltılık tam sayı değişmezinin öneki. :: 0x (veya 0X)
+Java'da ikili tam sayı değişmezinin öneki. :: 0b (veya 0B)
+Java long türünün tutabileceği en büyük değer. :: 9,223,372,036,854,775,807 (2^63 − 1)
+Java'da System.out.println(1000000 * 1000000) deyiminin çıktısı. :: −727379968
+Java'da System.out.println(1000000L * 1000000) deyiminin çıktısı. :: 1000000000000
+Java 2'den beri x + 1; tek başına geçerli bir Java deyimi midir? :: Hayır, "not a statement" derleme hatası
+Java short türünün aralığı. :: −32,768 ile 32,767 arası
+Java'da iki byte değeri toplandığında sonucun türü. :: int
+Java'da (int)(4.35 * 100) ifadesinin değeri. :: 434
+Java'da (int)(4.35 * 100) ifadesinin 434 vermesinin nedeni. :: 4.35 * 100 = 434.99999999999994 olur ve cast keser
+Java'da System.out.println(Math.pow(2, 0.5)) deyiminin çıktısı. :: 1.4142135623730951
+Java'da System.out.println(Math.pow(0, 0)) deyiminin çıktısı. :: 1.0
+4'ün 3(r + 34)'e bölümünden 9(a + bc) çıkarılmasının Java ifadesi. :: 4 / (3 * (r + 34)) - 9 * (a + b * c)
+Liang'ın Java şimdiki zaman programında totalHours'tan şimdiki GMT saatini veren ifade. :: totalHours % 24
+Liang'ın Java şimdiki zaman programında totalSeconds'tan şimdiki saniyeyi veren ifade. :: totalSeconds % 60
+Java'da 1.0 * 7 / 2 ve 7 / 2 * 1.0 ifadelerinin değerleri, bir çift olarak. :: 3.5 ve 3.0
+Java'da (4 + 4) / 4 * 2 ifadesinin değeri. :: 4
+Java'da int x = 7; x /= 2; x *= 2; sonrasında x'in değeri. :: 6
+## 500
+Java'da int a = 2; a = a++; sonrasında a'nın değeri. :: 2
+Java'da int i = 1; i = i++ + ++i; sonrasında i'nin değeri. :: 4
+Java'da float f = 1.1f; double d = f; System.out.println(d); kodunun çıktısı. :: 1.100000023841858
+Java'da (int)Math.pow(2, 31) ifadesinin değeri. :: 2147483647
+Java'da (int)Math.pow(2, 31) ifadesinin −2147483648 değil 2147483647 olmasının nedeni. :: Çok büyük bir double int'e cast edilince Integer.MAX_VALUE'ya sabitlenir
+Java'da (int)1e10 ifadesinin değeri. :: 2147483647
+Java'da (byte)(127 + 1) ifadesinin değeri. :: −128
+Java'da -5.5 % 2 ifadesinin değeri. :: −1.5
+Java'da 17 % -5 ifadesinin değeri. :: 2
+Java'da System.out.println(Math.pow(-8, 1.0 / 3)) deyiminin çıktısı. :: NaN
+Java'da System.out.println(0.1f + 0.2f) deyiminin çıktısı. :: 0.3
+Java'da int x = 5; System.out.println(x++ + ++x); kodunun çıktısı. :: 12
+Java'da int x = 5; x = x++ * 2 + x--; sonrasında x'in değeri. :: 16
+Java'da System.out.println(2147483647 + 1L) deyiminin çıktısı. :: 2147483648
+Java'da System.out.println(Integer.MAX_VALUE * 2) deyiminin çıktısı. :: −2
+Java'da long m = 24 * 60 * 60 * 1000 * 1000; System.out.println(m); kodunun çıktısı. :: 500654080 (long'a geçmeden önce int taşması)
+Java'da long m = 24 * 60 * 60 * 1000 * 1000; taşmasının çözümü. :: İlk değişmezi long yapmak: 24L * 60 * ...
+Java'da 7 / 2 * 2 + 7 % 2 * 0.5 ifadesinin değeri. :: 6.5
+Java'da System.out.println(1 / 0.0 - 1 / 0.0) deyiminin çıktısı. :: NaN
+Java'da double x = 0.1 * 3; System.out.println(x == 0.3); kodunun çıktısı. :: false
+Java'da int sum = 10; sum -= 2.7; sonrasında sum'ın değeri. :: 7
+Java'da int x = 7; x *= 1.5; sonrasında x'in değeri. :: 10
+Java'da int k = 1; k += (k += 1); sonrasında k'nin değeri. :: 3
+Java'da int i = 0; i = i++ + i++ + i++; sonrasında i'nin değeri. :: 3
+Java'da 0x10 + 010 + 0b10 ifadesinin değeri. :: 26
+Java'da System.out.println(5 / 2 + 5 % 2 + 5.0 / 2) deyiminin çıktısı. :: 5.5
+Java'da System.out.println(-7 / 2 * 2 + -7 % 2) deyiminin çıktısı. :: −7
+b sıfır olmayan Java int'leri a ve b için a / b * b + a % b her zaman bunu geri verir. :: a
+Java'da System.out.println(0.1 + 0.7) deyiminin çıktısı. :: 0.7999999999999999
+Java'da System.out.println(2.0 - 1.1) deyiminin çıktısı. :: 0.8999999999999999
+Java'da 3 + 4 * 2 / 3 % 2 ifadesinin değeri. :: 3
+Java'da 25 / 2 / 2.0 ifadesinin değeri. :: 6.0
+Java'da 25 / 2.0 / 2 ifadesinin değeri. :: 6.25
+Java'da bir long ile bir float toplandığında sonucun türü. :: float
+Java'da System.out.println(Long.MAX_VALUE + 1) deyiminin çıktısı. :: −9223372036854775808
+Java'da 10 / 3 * 3.0 + 10 % 3 ifadesinin değeri. :: 10.0
+Java'da System.out.println(1e308 * 10) deyiminin çıktısı. :: Infinity
+Java'da System.out.println(Math.pow(10, 2) / 3) deyiminin çıktısı. :: 33.333333333333336
+Yarım ekleyerek yuvarlama hilesinin negatiflerde işe yaramadığını gösteren (int)(-2.6 + 0.5) ifadesinin Java'daki değeri. :: −2
+Java'da int x = 5; x = -x++ + 2; sonrasında x'in değeri. :: −3
+Java'da System.out.println(1 + 2 * 3 % 4 - 5 / 2) deyiminin çıktısı. :: 1
+Java'da byte b = 10; b *= 30; sonrasında b'nin değeri. :: 44
+Java'da short s = 32767; s++; sonrasında s'nin değeri. :: −32768
+Java'da int x = 9; x /= 2.5; sonrasında x'in değeri. :: 3
+Java'da 7.0 % 2.5 ifadesinin değeri. :: 2.0
+Java'da int k = ++i + i; derlendiği hâlde önerilmemesinin nedeni. :: i'yi aynı ifadede hem değiştirir hem okur; okuması zordur
+Java'da System.out.println(1.0 - 0.1 * 9 == 0.1) deyiminin çıktısı. :: false
+Java'da 1.0 / 0 > Long.MAX_VALUE ifadesinin değeri. :: true
+Java'da int x = 2147483647; x++; System.out.println(x - 1); kodunun çıktısı. :: 2147483647
+Java'da double d = 5 / 2 + 0.5; System.out.println(d); kodunun çıktısı. :: 2.5
+Java'da int i = 2; int j = i++ * i++ * i++; sonrasında j'nin değeri. :: 24

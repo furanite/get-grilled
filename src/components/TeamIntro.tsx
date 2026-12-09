@@ -3,6 +3,7 @@ import type { Game, Lang, Team, ThemeId } from '../lib/types'
 import type { Strings } from '../lib/i18n'
 import { num } from '../lib/i18n'
 import { INTRO_MS } from '../lib/game'
+import { isRtl } from '../lib/lang'
 
 /** Red vs Blue: teams take red and blue in turn. */
 const RIVAL = ['#ff3d5a', '#5a7bff']
@@ -313,7 +314,7 @@ export default function TeamIntro({ game, theme, t, lang, host, full, onNext, on
                   {t.intro.skip}
                 </button>
                 <button className="ti-hostbtn ti-go" onClick={onNext} data-testid="teams-next">
-                  {intro.i < n - 1 ? t.intro.next : t.intro.showAll} {lang === 'ar' ? '◂' : '▸'}
+                  {intro.i < n - 1 ? t.intro.next : t.intro.showAll} {isRtl(lang) ? '◂' : '▸'}
                 </button>
               </span>
             </div>

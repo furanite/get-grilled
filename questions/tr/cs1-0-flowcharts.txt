@@ -1,0 +1,282 @@
+# Turkish for cs1-0-flowcharts.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: CS1: Algoritmalar ve Akış Diyagramları
+## 100
+Bir işi yapmak için adım adım verilen talimatlar dizisi. :: Algoritma
+Bir programdaki işlemlerin sırasını gösteren grafik diyagram. :: Akış diyagramı
+Programcıların algoritma geliştirmesine yardım eden, günlük dile çok benzeyen yapay ve gayriresmî dil. :: Sözde kod (pseudocode)
+Akış diyagramında Doğru/Yanlış sorusu soran, eşkenar dörtgen (baklava) biçimli blok. :: Karar bloğu
+Akış diyagramında bir hesaplamayı içeren dikdörtgen biçimli blok. :: İşlem bloğu
+Akış diyagramında veri okumak veya yazdırmak için kullanılan paralelkenar biçimli blok. :: Girdi/Çıktı bloğu
+Akış diyagramında programı başlatan ve bitiren, genelde oval çizilen bloklar. :: Başla ve Bitir (terminal) blokları
+Akış diyagramı bloklarını birleştiren ve adımların sırasını gösteren oklu çizgiler. :: Akış çizgileri (oklar)
+CS1 slaytlarına göre bir programlama işinin iki aşamasından algoritmayı üreten ilki. :: Problem çözme aşaması
+CS1 slaytlarına göre algoritmanın bir dilde yazıldığı ikinci aşama. :: Uygulama (programlama) aşaması
+CS1 slaytlarına göre tüm hesaplamanın temelindeki ana kavram. :: Algoritma
+CS1 slaytlarında algoritmaya kavramsal çözüm denir; teknik çözüm denen şey budur. :: Program
+CS1 slaytlarına göre akış diyagramındaki bir karar bloğunun cevabı bu türde olmalıdır. :: Doğru veya Yanlış (evet veya hayır)
+Bir karar bloğundan çıkan iki okun üzerine yazılan iki etiket. :: T ve F (Doğru ve Yanlış)
+Akış diyagramında "Start" (Başla) kelimesinin yazıldığı blok. :: Başla (terminal) bloğu
+Akış diyagramında "End" veya "Stop" (Bitir) kelimesinin yazıldığı blok. :: Bitir (terminal) bloğu
+"Input M1, M2, M3, M4" adımı için kullanılan akış diyagramı bloğu. :: Girdi/Çıktı bloğu
+"Print PASS" adımı için kullanılan akış diyagramı bloğu. :: Girdi/Çıktı bloğu
+GRADE = (M1+M2+M3+M4)/4 adımı için kullanılan akış diyagramı bloğu. :: İşlem bloğu
+"Is GRADE < 50?" adımı için kullanılan akış diyagramı bloğu. :: Karar bloğu
+Tek bir programdaki veya alt programdaki talimatların sırasını gösteren akış diyagramı türü. :: Program akış diyagramı
+Verinin kaynak belgelerden bilgisayar üzerinden kullanıcılara nasıl aktığını gösteren akış diyagramı türü. :: Bilgi sistemi akış diyagramı
+CS1 slaytlarında öğrencinin ortalaması 50'nin altındayken yazdırılan kelime. :: FAIL
+CS1 slaytlarında öğrencinin ortalaması 50 veya üstündeyken yazdırılan kelime. :: PASS
+CS1 slaytlarındaki not örneğinde ortalaması alınan not sayısı. :: Dört
+CS1 slaytlarındaki uzunluk örneğinde fiti santimetreye çevirmek için çarpılan sayı. :: 30
+Algoritma oluşturmak ve adımlarını bir programlama diline çevirmek işi olan kişi. :: Programcı
+Kullanıcı verisiyle çalışan hemen her algoritmanın olağan ilk adımı. :: Girdi (veriyi okumak)
+Akış diyagramında aynı sayfadaki parçaları birleştiren küçük daire biçimli sembol. :: Bağlayıcı (connector)
+Sözde kodda iki eylem arasında seçim yapmak için kullanılan anahtar kelime çifti. :: if ... else
+CS1 slaytlarındaki ayrıntılı algoritmada bir if bloğunu kapatan sözde kod anahtar kelimesi. :: endif
+Üç temel kontrol yapısı: sıralı, seçim ve bu. :: Tekrar (döngü)
+Adımların birbiri ardınca sırayla çalıştığı kontrol yapısı. :: Sıralı yapı (sequence)
+Bir koşulun hangi adımların çalışacağını seçtiği kontrol yapısı. :: Seçim (karar)
+Bir koşul sağlandıkça adımların tekrar tekrar çalıştığı kontrol yapısı. :: Tekrar (döngü)
+Slaytlara göre programcının algoritmayı çevirdiği, bilgisayarın anladığı dil. :: Programlama dili
+Sözde kod bilgisayar için değil, bu kitle için yazılır. :: İnsanlar (programcılar)
+Hesaplamanın kısa bir açıklamasıyla etiketlenmesi gereken akış diyagramı bloğu. :: İşlem bloğu
+Etiketinde sorulan soruyu içermesi gereken akış diyagramı bloğu. :: Karar bloğu
+Bir karar bloğundan normalde çıkan ok sayısı. :: İki
+Bir işlem bloğundan normalde çıkan ok sayısı. :: Bir
+Bir Bitir bloğundan çıkan ok sayısı. :: Sıfır
+Bir Başla bloğuna giren ok sayısı. :: Sıfır
+Bir akış diyagramının normalde okunduğu yön. :: Yukarıdan aşağıya (ve soldan sağa)
+CS1 slaytlarında dört notu bölmeden önce birleştirmek için kullanılan matematiksel işlem. :: Toplama
+CS1 slaytlarında dört notun toplamının bölündüğü sayı. :: 4
+Akış diyagramı, bir algoritmanın bu türde gösterimidir: metinsel mi grafik mi? :: Grafik
+Sözde kod, bir algoritmanın bu türde gösterimidir: metinsel mi grafik mi? :: Metinsel
+Bir üretim süreci veya bilgisayar programındaki gibi bir işlemler dizisinin şematik gösterimi. :: Akış diyagramı
+CS1 slaytlarında fit cinsinden uzunluk için kullanılan değişken adı. :: Lft
+Başla veya Bitir için yuvarlatılmış kutu olarak çizilen bu akış diyagramı sembolünün adı nedir? {img:fc-sym-terminal.svg} :: Terminal (başla/bitir)
+Bir iş adımı için dikdörtgen olarak çizilen bu akış diyagramı sembolünün adı nedir? {img:fc-sym-process.svg} :: İşlem
+Veri okumak veya yazdırmak için eğik kutu olarak çizilen bu sembolün adı nedir? {img:fc-sym-io.svg} :: Girdi/çıktı
+Baklava biçimli bu akış diyagramı sembolünün adı nedir? {img:fc-sym-decision.svg} :: Karar
+Bu akış diyagramı 12 okursa ne çıktı verir? {img:fc-double.svg} :: 24
+Bu akış diyagramı 5 ve 6 okuyor. Ne gösterir? {img:fc-sum2.svg} :: 11
+Bu akış diyagramı 75 notunu okuyor. Ne yazdırır? {img:fc-pass.svg} :: Pass
+## 200
+CS1 slaytlarına göre genel bir algoritma ürettikten sonra, bilgisayar diline yakın ayrıntılı bir algoritma elde etmek için bunu yaparsınız. :: Adım adım iyileştirmek (ardışık iyileştirme)
+CS1 slaytlarında ilk genel algoritmayı yazmak için önerilen araç. :: Sözde kod
+CS1 slaytlarındaki ayrıntılı algoritmada GRADE ← (M1+M2+M3+M4)/4 ifadesindeki ok bunu anlatır. :: Değeri GRADE'e ata (sakla)
+CS1 slaytlarındaki algoritmayı tamamlayın: Step 1: Input Lft. Step 2: Lcm ← ___. Step 3: Print Lcm. :: Lft x 30
+CS1 slaytlarındaki algoritmayı tamamlayın: Step 2: GRADE ← (M1+M2+M3+M4)/___. :: 4
+CS1 slaytlarındaki algoritmayı tamamlayın: Step 3: if (GRADE ___ 50) then Print "FAIL". :: <
+CS1 not algoritmasının 70, 40, 55 ve 35 notları için çıktısı. :: PASS (ortalama 50)
+CS1 not algoritmasında 70, 40, 55 ve 35 notları için GRADE değeri. :: 50
+CS1 not algoritmasının 40, 50, 45 ve 45 notları için çıktısı. :: FAIL (ortalama 45)
+CS1 uzunluk algoritmasının 6 fit girdisi için çıktısı. :: 180
+CS1 uzunluk algoritmasının 2.5 fit girdisi için çıktısı. :: 75
+CS1 uzunluk algoritmasının 0 fit girdisi için çıktısı. :: 0
+Fiti santimetreye çeviren akış diyagramında Başla ile Bitir arasında sırayla kullanılan üç blok türü. :: Girdi, İşlem, Çıktı
+Tek bir ortalamadan PASS veya FAIL yazdırmak için gereken en az karar bloğu sayısı. :: Bir
+Bir sayıyı pozitif, negatif veya sıfır olarak sınıflandırmak için gereken en az karar bloğu sayısı. :: İki
+Önceden tanımlı bir işlem veya alt program için kullanılan, yanları çift çizgili dikdörtgen sembol. :: Önceden tanımlı işlem bloğu
+Diyagramı başka bir sayfada sürdürmek için kullanılan, ev biçimli beşgen sembol. :: Sayfa dışı bağlayıcı
+Basılı bir belge için kullanılan, alt kenarı dalgalı dikdörtgen sembol. :: Belge sembolü
+Akış diyagramında döngü, yukarıya buna geri dönen bir okla çizilir. :: Daha önceki bir adıma (genelde bir karar bloğuna)
+Akış diyagramında bir döngünün sonunda durmasını sağlayan şey. :: Koşulu yanlış (veya doğru) olan bir karar bloğu
+Durma koşuluna asla ulaşılamayan algoritma döngüsü. :: Sonsuz döngü
+İyi bir algoritma sonlu sayıda adımdan sonra bitmelidir; bu özelliğin adı. :: Sonluluk
+İyi bir algoritmanın adımları açık ve kesin olmalıdır; bu özelliğin adı. :: Belirlilik (kesinlik)
+Geçerli her girdi için her zaman doğru cevabı veren algoritmaya böyle denir. :: Doğru (correct)
+Bir algoritmayı kontrol etmek için örnek değerlerle elle adım adım izleme işlemi. :: İzleme (masa başı kontrol)
+Bir algoritmayı elle izlerken her değişkenin değerini adım adım kaydeden tablo. :: İzleme tablosu (trace table)
+Bir koşul doğru oldukça adımları tekrarlayan ve döngüyü kapatan sözde kod anahtar kelime çifti. :: while ... endwhile
+Algoritma ile program arasındaki fark, birkaç kelimeyle. :: Algoritma fikirdir; program onun bir dildeki kodudur
+CS1 slaytlarına göre kod yazmadan önce sözde kodun yararlı olmasının nedeni. :: Mantığı sözdiziminden bağımsız, sade dille planlatır
+X ← 5, X ← X + 3, X ← X * 2 adımlarından sonra X'in değeri. :: 16
+A ← 4, B ← A + 1, A ← B * B adımlarından sonra A'nın değeri. :: 25
+A ← 7, B ← 2, C ← A - B * 3 adımlarından sonra C'nin değeri. :: 1
+Şunun çıktısı: Input N (N = 9); if N > 10 then Print "BIG" else Print "SMALL". :: SMALL
+Şunun çıktısı: Input N (N = 10); if N >= 10 then Print "YES" else Print "NO". :: YES
+Şunun çıktısı: Input A, B (A = 3, B = 8); if A > B then Print A else Print B. :: 8
+Input L, W; AREA ← L x W algoritmasında L = 7 ve W = 4 için AREA değeri. :: 28
+Input L, W; PERIM ← 2 x (L + W) algoritmasında L = 7 ve W = 4 için PERIM değeri. :: 22
+Input A, B, C; AVG ← (A + B + C) / 3 algoritmasında 4, 5 ve 9 için AVG değeri. :: 6
+Input C; F ← C x 9 / 5 + 32 algoritmasında C = 100 için F değeri. :: 212
+S ← 0'dan sonra S ← S + 2 üç kez yapılınca S'nin değeri. :: 6
+Basit bir algoritmada girdi-işlem-çıktı aşamalarının sırası. :: Önce Girdi, sonra İşlem, sonra Çıktı
+Akış diyagramında "Yarıçap R'yi oku" adımını gösteren blok. :: Girdi/Çıktı bloğu
+Akış diyagramında "AREA ← 3.14 x R x R" adımını gösteren blok. :: İşlem bloğu
+Akış diyagramında "R negatif mi?" sorusunu gösteren blok. :: Karar bloğu
+Akış çizgileri karmakarışık kesişecekse veya diyagram çok uzarsa akış diyagramında çizilen şey. :: Bağlayıcı (connector)
+Kararsız, her adımın sırayla tam bir kez çalıştığı akış diyagramı bu yapıyı gösterir. :: Sıralı yapı
+Bir karar içerdiği için CS1 not örneğinin gösterdiği akış diyagramı türü. :: Seçim (if-then-else)
+Tek bir program akış diyagramında kaç Başla bloğu olması gerektiğine dair kural. :: Tam olarak bir
+Akış diyagramında "Sonucu göster" adımını gösteren blok. :: Girdi/Çıktı bloğu
+Input A, B; Print A + B algoritmasının A = 12 ve B = 30 için çıktısı. :: 42
+Bu akış diyagramı 2, 6 ve 10 okuyor. Ne yazdırır? {img:fc-avg3.svg} :: 6
+Bu akış diyagramı R = 2 okuyor. Hangi alanı yazdırır? {img:fc-circle.svg} :: 12.56
+Birkaç kelimeyle: bu akış diyagramı neyi bulur? {img:fc-max2.svg} :: İki sayıdan büyük olanı
+Bu akış diyagramı 8 okuyor. Ne yazdırır? {img:fc-evenodd.svg} :: Even (çift)
+Bu akış diyagramı -6 okuyor. Ne yazdırır? {img:fc-abs.svg} :: 6
+## 300
+CS1 not algoritmasının 49, 51, 50 ve 49 notları için çıktısı. :: FAIL (ortalama 49.75)
+CS1 not algoritmasının 45, 60, 50 ve 50 notları için çıktısı. :: PASS (ortalama 51.25)
+CS1 not algoritmasının 100, 100, 0 ve 0 notları için çıktısı. :: PASS (ortalama 50)
+İlk üç not 40, 40 ve 40 iken CS1 not algoritmasının PASS yazdırması için gereken en küçük tam sayı dördüncü not. :: 80
+CS1 uzunluk algoritmasının 150 yazdırmasını sağlayan fit cinsinden girdi. :: 5
+CS1 uzunluk algoritmasının 1000 cm çıktısı vermesi için gereken fit, iki ondalıkla. :: 33.33
+S ← 0; for I from 1 to 5: S ← S + I sonrasında S'nin değeri. :: 15
+F ← 1; N ← 5; while N > 1: F ← F x N; N ← N - 1 sonrasında F'nin değeri. :: 120
+X ← 1; repeat 5 times: X ← X x 2 sonrasında X'in değeri. :: 32
+S ← 0; for I from 1 to 10: if I is even then S ← S + I sonrasında S'nin değeri. :: 30
+MAX ← ilk eleman yapılıp 3, 9, 2, 7 elemanlarının her biriyle karşılaştırılarak büyük olan tutulduktan sonra MAX'ın değeri. :: 9
+T ← 0; for I from 1 to 3: for J from 1 to I: T ← T + 1 sonrasında T'nin değeri. :: 6
+X ← 10; C ← 0; while X > 0: X ← X - 3; C ← C + 1 içinde döngü gövdesinin kaç kez çalıştığı. :: 4
+X ← 10; while X > 0: X ← X - 3 içinde X'in son değeri. :: -2
+Şunun çıktısı: Input X (X = 3); if X > 5 then Y ← 1 else if X > 2 then Y ← 2 else Y ← 3; Print Y. :: 2
+Şunun çıktısı: Input X (X = 7); if X > 5 then Y ← 1 else if X > 2 then Y ← 2 else Y ← 3; Print Y. :: 1
+Şunun çıktısı: Input X (X = 0); if X > 5 then Y ← 1 else if X > 2 then Y ← 2 else Y ← 3; Print Y. :: 3
+X ← 5; Y ← 8; X ← X + Y; Y ← X - Y; X ← X - Y sonrasında X ve Y'nin değerleri. :: X = 8, Y = 5 (yer değiştirdi)
+A ← 2; B ← 9; A ← B; B ← A sonrasında A ve B'nin değerleri. :: A = 9, B = 9
+Basit bir algoritmada A ile B'nin değerlerini güvenle takas etmek için gereken ek değişken. :: Geçici değişken (TEMP)
+TEMP kullanarak A ile B'yi takas eden üç adımlı algoritma. :: TEMP ← A; A ← B; B ← TEMP
+Şunun çıktısı: N ← 4; if N mod 2 = 0 then Print "EVEN" else Print "ODD". :: EVEN
+Şunun çıktısı: N ← 15; if N mod 3 = 0 and N mod 5 = 0 then Print "BOTH" else Print "NO". :: BOTH
+Şunun çıktısı: A ← 6; B ← 6; if A > B then Print "A" else if B > A then Print "B" else Print "EQUAL". :: EQUAL
+İç içe if'lerle A, B ve C'nin en büyüğünü bulmak için gereken karar bloğu sayısı. :: Üç (biri en üstte, her dalda bir tane)
+Bir if zinciriyle A, B, C, D veya F harf notu vermek için gereken karar bloğu sayısı. :: Dört
+Kullanıcı 0 yazana kadar sayıları toplayan bir akış diyagramında bu özel 0 değerine verilen ad. :: Gözcü değer (sentinel)
+Bir sayaçla kontrol edilen ve bilinen sayıda çalışan döngü. :: Sayaç kontrollü döngü
+Özel bir girdi değeri okununca duran döngü. :: Gözcü (sentinel) kontrollü döngü
+Akış diyagramında testi gövdeden önce yer alan, bu yüzden gövdesi hiç çalışmayabilen döngü türü. :: Ön testli döngü (while)
+Akış diyagramında testi gövdeden sonra yer alan, bu yüzden gövdesi en az bir kez çalışan döngü türü. :: Son testli döngü (repeat-until / do-while)
+CS1 slaytlarına göre büyük programlarda akış diyagramlarının sözde kodun yaşamadığı sorunu. :: Büyür; çizmesi ve değiştirmesi zorlaşır
+C ← 0; for D from 1 to 6: if 6 mod D = 0 then C ← C + 1 sonrasında C'nin değeri. :: 4 (6'nın bölenleri)
+S ← 0; I ← 1; while I ≤ 10: S ← S + I x I; I ← I + 2 sonrasında S'nin değeri. :: 165
+N ← 0; S ← 0; while S ≤ 20: N ← N + 1; S ← S + N sonrasında N ve S'nin değerleri. :: N = 6, S = 21
+P ← 1000'den sonra P ← P x 1.1 iki kez yapılınca P'nin değeri. :: 1210
+C ← 0; for I from 1 to 4: for J from 1 to 3: C ← C + 1 sonrasında C'nin değeri. :: 12
+K ← 1; while K < 50: K ← K x 3 sonrasında K'nin değeri. :: 81
+N ← 20; while N mod 7 ≠ 0: N ← N + 1 sonrasında N'nin değeri. :: 21
+Şunda "Hi" kaç kez yazdırılır: for I from 1 to 10 step 3: Print "Hi". :: 4 (I = 1, 4, 7, 10)
+Şunda "Hi" kaç kez yazdırılır: I ← 5; while I < 5: Print "Hi"; I ← I + 1. :: 0
+Şunda "Hi" kaç kez yazdırılır: I ← 5; repeat: Print "Hi"; I ← I + 1 until I > 5. :: 1
+X ← 2; X ← X x X; X ← X x X; X ← X x X sonrasında X'in değeri. :: 256
+A ← 17; B ← 5; R ← A - (A div B) x B sonrasında R'nin değeri (div tam sayı bölmesidir). :: 2
+A ← 17; B ← 5; Q ← A div B sonrasında Q'nun değeri (div tam sayı bölmesidir). :: 3
+Input N (N = 3725); D ← N mod 10 sonrasında D'nin değeri. :: 5
+Input N (N = 3725); D ← (N div 10) mod 10 sonrasında D'nin değeri. :: 2
+YEAR'ın 4'e bölünüp bölünmediğini test eden sözde kod koşulu. :: YEAR mod 4 = 0
+Şunun çıktısı: Input T (T = 38); if T < 0 then Print "ICE" else if T < 100 then Print "WATER" else Print "STEAM". :: WATER
+Kural "50 ve üstü geçer" iken şu sözde koddaki mantık hatası: if GRADE > 50 then Print "PASS" else Print "FAIL". :: Tam 50 alan FAIL yazdırır; >= 50 kullanılmalı
+Birkaç kelimeyle: bu akış diyagramı A ve B'ye ne yapar? {img:fc-swap.svg} :: Değerlerini takas eder
+Bu akış diyagramı -4 okuyor. Ne yazdırır? {img:fc-sign.svg} :: Negative (negatif)
+Bu akış diyagramı "Done" yazdırdığında I kaçtır? {img:fc-count5.svg} :: 6
+Bu akış diyagramında A ile işaretli iki dairenin adı nedir? {img:fc-connector.svg} :: Bağlayıcılar (connector)
+## 400
+N ← 12345; S ← 0; while N > 0: S ← S + N mod 10; N ← N div 10 sonrasında S'nin değeri. :: 15 (rakamlar toplamı)
+N ← 1234; R ← 0; while N > 0: R ← R x 10 + N mod 10; N ← N div 10 sonrasında R'nin değeri. :: 4321
+A ← 48; B ← 18; while B ≠ 0: T ← B; B ← A mod B; A ← T sonrasında A'nın değeri. :: 6 (EBOB)
+(A, B) çiftini tekrar tekrar (B, A mod B) ile değiştirerek en büyük ortak böleni bulan ünlü algoritma. :: Öklid algoritması
+N ← 100; C ← 0; while N ≥ 1: N ← N div 2; C ← C + 1 sonrasında C'nin değeri. :: 7
+A ← 0; B ← 1; repeat 6 times: T ← A + B; A ← B; B ← T sonrasında A'nın değeri. :: 8 (bir Fibonacci sayısı)
+Şu kodda kaç tane F yazdırılır: for I from 1 to 15: if I mod 15 = 0 then Print "FB" else if I mod 5 = 0 then Print "B" else if I mod 3 = 0 then Print "F". :: 4 (I = 3, 6, 9, 12)
+COUNT ← 0; for I from 1 to 100: if I mod 7 = 0 then COUNT ← COUNT + 1 sonrasında COUNT'un değeri. :: 14
+S ← 0; for I from 1 to 100: S ← S + I sonrasında S'nin değeri. :: 5050
+P ← 1; for I from 1 to 4: P ← P x I sonrasında P'nin değeri. :: 24
+X ← 0; for I from 1 to 3: for J from I to 3: X ← X + 1 sonrasında X'in değeri. :: 6
+X ← 0; for I from 1 to 4: for J from 1 to 4: if I = J then X ← X + 1 sonrasında X'in değeri. :: 4
+M ← 0; for each V in 4, -2, 9, 0, -7: if V < M then M ← V sonrasında M'nin değeri. :: -7
+POS ← 0; for each V in 3, -1, 0, 8, -5, 2: if V > 0 then POS ← POS + 1 sonrasında POS'un değeri. :: 3
+E ← 0; for each V in 12, 7, 30, 5, 18: if V mod 2 = 0 then E ← E + V sonrasında E'nin değeri. :: 60
+MIN ve MAX ilk değerden başlayarak 7, 3, 11, 3, 9 tarandıktan sonra MIN ve MAX'ın değerleri. :: MIN = 3, MAX = 11
+Şunun çıktısı: Input YEAR (2100); if YEAR mod 400 = 0 then Print "LEAP" else if YEAR mod 100 = 0 then Print "NOT" else if YEAR mod 4 = 0 then Print "LEAP" else Print "NOT". :: NOT
+Aynı artık yıl if zincirinin YEAR = 2000 için çıktısı. :: LEAP
+Artık yıl zincirinin (önce mod 400, sonra mod 100, sonra mod 4) YEAR = 2024 için çıktısı. :: LEAP
+Bir else-if zincirinde YEAR mod 4 = 0 testini YEAR mod 100 = 0 testinden önce yapan artık yıl algoritmasındaki hata. :: 1900 gibi yıllar yanlışlıkla artık yıl sayılır
+I ← 1; while I ≤ 1000: I ← I x 2 içinde gövdenin kaç kez çalıştığı. :: 10
+I ← 1; while I ≤ 1000: I ← I x 2 sonrasında I'nın değeri. :: 1024
+N ← 0; S ← 0; while S < 100: N ← N + 1; S ← S + 2 x N - 1 sonrasında N'nin değeri. :: 10 (tek sayıların toplamları kare sayıdır)
+X ← 1; Y ← 1; for I from 1 to 3: X ← X + Y; Y ← X - Y sonrasında X'in değeri. :: 5
+Şunun çıktısı: A ← 5; B ← 3; if A > B then if B > 4 then Print "P" else Print "Q" else Print "R". :: Q
+Şunun çıktısı: A ← 2; B ← 3; if A > B then if B > 4 then Print "P" else Print "Q" else Print "R". :: R
+Art arda gelen iki ayrı (iç içe olmayan) if-else kararı içeren bir akış diyagramında Başla'dan Bitir'e farklı yol sayısı. :: 4
+Art arda gelen üç ayrı if-else kararı içeren bir akış diyagramında Başla'dan Bitir'e farklı yol sayısı. :: 8
+if / else if / else if / else zinciri içeren bir akış diyagramındaki farklı yol sayısı. :: 4
+Input A, B, C (4, 9, 6); BIG ← A; if B > BIG then BIG ← B; if C > BIG then BIG ← C sonrasında BIG'in değeri. :: 9
+Tüm sayılar negatifken BIG ← 0; for each V in the list: if V > BIG then BIG ← V algoritmasındaki hata. :: 0 döndürür; oysa bu değer listede yok
+Tamamı negatif listelerde de çalışması gereken bir en büyüğü bulma algoritması için olağan düzeltme. :: BIG'i listenin ilk elemanıyla başlatmak
+10, 20, 30, 40, 50 girdileri bir döngüde toplanıp toplam sayaca bölündükten sonra AVG'nin değeri. :: 30
+4, 7, 2, 0 okuyup 0 okunana kadar her değeri ekleyen, sonra toplamı yazdıran gözcü döngüsünün çıktısı. :: 13
+4, 7, 2, 0 okuyup 0'dan önceki değerleri sayan ve sayıyı yazdıran gözcü döngüsünün çıktısı. :: 3
+Döngü içinde başka hiçbir şey olmadan yazılmış şu gözcü döngüsünün sorunu: Input X; while X ≠ 0: S ← S + X. :: X bir daha okunmaz, döngü sonsuza dek sürer
+Bu döngü bittiğinde N'nin değeri: N ← 1; while N x N < 50: N ← N + 1. :: 8
+T ← 0; for I from 1 to 5: if I mod 2 = 1 then T ← T + I else T ← T - I sonrasında T'nin değeri. :: 3
+X ← 100; repeat: X ← X div 3 until X < 5 sonrasında X'in değeri. :: 3
+F ← 0; G ← 1; for I from 1 to 5: F ← F + G; G ← G x 2 sonrasında F'nin değeri. :: 31
+A ← 7; B ← 3; R ← 0; while A ≥ B: A ← A - B; R ← R + 1 sonrasında R'nin değeri. :: 2 (7 div 3)
+A ← 7; B ← 3; while A ≥ B: A ← A - B sonrasında A'nın değeri. :: 1 (7 mod 3)
+P ← 1; for I from 1 to 3: P ← P x 10 + I sonrasında P'nin değeri. :: 1123
+Şunun yazdırdığı değerler: for I from 1 to 3: Print I x I. :: 1, 4, 9
+S ← 0; for I from 10 down to 1 step -2: S ← S + I sonrasında S'nin değeri. :: 30
+C ← 0; for I from 1 to 5: for J from 1 to 5: if I + J = 6 then C ← C + 1 sonrasında C'nin değeri. :: 5
+Şunun çıktısı: X ← 15; if X > 10 then X ← X - 10; if X > 3 then X ← X x 2; Print X. :: 10
+Şunun çıktısı: X ← 15; if X > 10 then X ← X - 10 else if X > 3 then X ← X x 2; Print X. :: 5
+S ← 0; for I from 1 to 20: if I mod 4 = 0 then S ← S + I sonrasında S'nin değeri. :: 60
+C ← 0; N ← 64; while N > 1: N ← N div 4; C ← C + 1 sonrasında C'nin değeri. :: 3
+Bu akış diyagramı 4, 9 ve 2 okuyor. Ne yazdırır? {img:fc-max3.svg} :: 9
+Birkaç kelimeyle: bu akış diyagramı neyi hesaplar? {img:fc-sum10.svg} :: 1'den 10'a kadar sayıların toplamını (55)
+Bu akış diyagramının "Go" yazdırmadan önce yazdırdığı son sayı. {img:fc-countdown.svg} :: 1
+Bu akış diyagramı hangi sayıyı yazdırır? {img:fc-sumeven.svg} :: 30
+Bu akış diyagramı karar sembolleriyle ilgili hangi kuralı çiğniyor? {img:fc-bug-branch.svg} :: Kararın bir Evet ve bir Hayır çıkışı olmalı
+## 500
+N ← 27; C ← 0; while N ≠ 1: if N mod 2 = 0 then N ← N div 2 else N ← 3N + 1; C ← C + 1 sonrasında C'nin değeri. :: 111
+N ← 6; C ← 0; while N ≠ 1: if N even then N ← N / 2 else N ← 3N + 1; C ← C + 1 sonrasında C'nin değeri. :: 8
+N ← 13; B ← 0; P ← 1; while N > 0: B ← B + (N mod 2) x P; P ← P x 10; N ← N div 2 sonrasında B'nin değeri. :: 1101 (13'ün ikili gösterimi)
+B ← 1011; D ← 0; P ← 1; while B > 0: D ← D + (B mod 10) x P; P ← P x 2; B ← B div 10 sonrasında D'nin değeri. :: 11
+N ← 255; C ← 0; while N > 0: C ← C + N mod 2; N ← N div 2 sonrasında C'nin değeri. :: 8
+N ← 29; P ← "YES"; for D from 2 to N - 1: if N mod D = 0 then P ← "NO" sonrasında P'nin değeri. :: YES (29 asal sayıdır)
+2'den N - 1'e kadar her D'yi deneyen bir asallık kontrolünde N = 29 için iç testin kaç kez çalıştığı. :: 27
+D'yi N'nin kareköküne kadar deneyen daha akıllı bir asallık kontrolünün N = 101 için denemesi gereken en büyük D. :: 10
+K ← 0; for I from 1 to 30: if I mod 2 = 0 or I mod 3 = 0 then K ← K + 1 sonrasında K'nin değeri. :: 20
+K ← 0; for I from 1 to 30: if I mod 2 = 0 and I mod 3 = 0 then K ← K + 1 sonrasında K'nin değeri. :: 5
+S ← 0; for I from 1 to 4: for J from 1 to I: S ← S + J sonrasında S'nin değeri. :: 20
+S ← 0; for I from 1 to 3: for J from 1 to 3: S ← S + I x J sonrasında S'nin değeri. :: 36
+X ← 0; for I from 1 to 5: for J from I + 1 to 5: X ← X + 1 sonrasında X'in değeri. :: 10
+BIG'i ilk elemanla başlatan bir en büyüğü bulma algoritmasının 20 sayılık listede yaptığı karşılaştırma sayısı. :: 19
+3, 5, 8, 1, 9 listesinde 8 değeri için doğrusal aramanın adım sayısı (her karşılaştırma bir adım). :: 3
+N elemanlı bir listede doğrusal aramanın en kötü durumda yaptığı karşılaştırma sayısı. :: N
+Yarıya bölme (ikili arama) algoritmasının 1 ile 100 arasındaki bir sayıyı bulmak için ihtiyaç duyduğu en fazla tahmin sayısı. :: 7
+Yarıya bölme (ikili arama) algoritmasının 1 ile 1000 arasındaki bir sayıyı bulmak için ihtiyaç duyduğu en fazla tahmin sayısı. :: 10
+Kabarcık sıralamasının 3, 2, 1 listesini artan sıraya dizerken yaptığı takas sayısı. :: 3
+5, 1, 4, 2, 8 üzerinde, sırası bozuk komşuları takas eden kabarcık sıralamasının tam bir geçişinden sonra liste. :: 1, 4, 2, 5, 8
+Şunun çıktısı: A ← 1; B ← 2; C ← 3; A ← B; B ← C; C ← A; Print A, B, C. :: 2, 3, 2
+Şunun çıktısı: A ← 1; B ← 2; C ← 3; T ← A; A ← B; B ← C; C ← T; Print A, B, C. :: 2, 3, 1
+X ← 6; Y ← 4; X ← X x Y; Y ← X / Y; X ← X / Y sonrasında X ve Y'nin değerleri. :: X = 4, Y = 6
+S ← 0; I ← 1; while I < 20: S ← S + I; I ← I x 2 + 1 sonrasında S'nin değeri. :: 26 (1 + 3 + 7 + 15)
+N ← 1; S ← 0; while S + N ≤ 100: S ← S + N; N ← N + 1 sonrasında N'nin değeri. :: 14 (S, 91'de durur)
+N ← 1; S ← 0; while S + N ≤ 100: S ← S + N; N ← N + 1 sonrasında S'nin değeri. :: 91
+0'dan başlayan Y'ye 0.1 on kez eklenir, sonra if Y = 1 then Print "ONE" else Print "NOT". Gerçek bir bilgisayarda ne yazdırılır? :: NOT (kayan nokta yuvarlaması Y'yi 1'den biraz küçük yapar)
+Şunun çıktısı: for I from 1 to 4: Print I; if I = 2 then exit the loop. :: 1, 2
+Şunun çıktısı: for I from 1 to 5: if I = 3 then skip to the next I; Print I. :: 1, 2, 4, 5
+C ← 0; I ← 0; while I < 10: I ← I + 1; if I mod 3 = 0 then continue; C ← C + 1 sonrasında C'nin değeri. :: 7
+M ← 0; for each V in 3, 8, 8, 2, 8: if V = 8 then M ← M + 1 else M ← 0 sonrasında M'nin değeri. :: 1 (son 8 serisinin uzunluğu 1)
+4, 4, 1, 1, 1, 7, 7 dizisinde eşit komşulardan oluşan en uzun serinin uzunluğu. :: 3
+X ← 1; for I from 1 to 10: X ← (X x 2) mod 7 sonrasında X'in değeri. :: 2
+A ← 3; repeat 3 times: A ← A x A sonrasında A'nın değeri. :: 6561
+S ← 0; for I from 1 to 9 step 2: for J from I to 9 step 2: S ← S + 1 sonrasında S'nin değeri. :: 15
+"and" sol taraf yanlışsa erken duruyorsa, A ← 5; B ← 0; T ← 0; if B ≠ 0 and A / B > 1 then T ← 1 sonrasında T'nin değeri. :: 0 (bölme hiç yapılmaz)
+"if B ≠ 0 and A / B > 1" ifadesinde koşulların sırasının önemli olmasının nedeni. :: Önce B'yi test etmek sıfıra bölme hatasını önler
+Programcı parantezleri unutup GRADE ← M1+M2+M3+M4/4 yazarsa, 40, 40, 40, 40 notlarıyla CS1 not algoritmasının çıktısı. :: PASS (GRADE 130 olur)
+CS1 not algoritmasının PASS yazdırması için dört notun da ulaşması gereken en küçük eşit not. :: 50
+GRADE ← M1+M2+M3+M4/4 parantez hatasının programlama hatası türü. :: Mantık hatası
+"X, 10 ile 20 arasında (sınırlar dahil)" için sözde kod koşulu. :: X >= 10 and X <= 20
+"X, 10 ile 20 aralığının dışında" için sözde kod koşulu. :: X < 10 or X > 20
+X ← 7; if X > 5 then X ← X - 5; if X > 5 then X ← X - 5; if X > 5 then X ← X - 5 sonrasında X'in değeri. :: 2
+N ← 1000; C ← 0; while N > 1: N ← N div 10; C ← C + 1 sonrasında C'nin değeri. :: 3
+X ← 2; for I from 1 to 3: X ← X x X - 1 sonrasında X'in değeri. :: 63
+N = 10 iken for I from 1 to N: for J from 1 to N içinde döngü gövdesinin kaç kez çalıştığı. :: 100
+N = 10 iken for I from 1 to N: for J from 1 to I içinde döngü gövdesinin kaç kez çalıştığı. :: 55
+Şunda "*" kaç kez yazdırılır: for I from 1 to 4: for J from 1 to 5 - I: Print "*". :: 10
+S ← 0; for I from 1 to 6: if I mod 2 = 0 then S ← S + I else S ← S x 2 sonrasında S'nin değeri. :: 22
+S ← 1; for I from 1 to 5: S ← S x 2 - I sonrasında S'nin değeri. :: -25
+Bu akış diyagramı N = 0 okuyor. Ne yazdırır? {img:fc-factorial.svg} :: 1
+Bu akış diyagramı B = 3 ve E = 4 okuyor. Ne yazdırır? {img:fc-power.svg} :: 81
+Bu akış diyagramı ne yazdırır ve kaç kez? {img:fc-forever.svg} :: 1, sonsuza dek (I hiç değişmez)
+Bu akış diyagramının yazdırdığı tek sayı nedir? {img:fc-dowhile.svg} :: 10

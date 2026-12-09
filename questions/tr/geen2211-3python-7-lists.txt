@@ -1,0 +1,266 @@
+# Turkish for geen2211-3python-7-lists.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Python: Listeler ve Tuple'lar
+## 100
+Python'da köşeli parantez içinde yazılan, sıralı ve değiştirilebilir değerler topluluğu. :: Liste (list)
+Bir Python listesini yazmak için kullanılan parantez türü. :: Köşeli parantez [ ]
+Bir Python tuple'ını yazmak için kullanılan parantez türü. :: Normal parantez ( )
+Python'da oluşturulduktan sonra değiştirilemeyen, listeye benzer dizi. :: Tuple (demet)
+Python'da boş bir listenin yazılışı. :: []
+Python'da bir listenin ilk elemanının indeksi. :: 0
+Python'da bir listenin son elemanını veren indeks. :: -1
+Sona tek bir eleman ekleyen Python liste metodu. :: append()
+Seçilen bir konuma eleman ekleyen Python liste metodu. :: insert()
+Verilen değere eşit ilk elemanı silen Python liste metodu. :: remove()
+Son elemanı çıkarıp döndüren Python liste metodu. :: pop()
+Elemanları yerinde sıraya koyan Python liste metodu. :: sort()
+Bir listedeki eleman sayısını veren yerleşik Python fonksiyonu. :: len()
+Bir listedeki sayıları toplayan yerleşik Python fonksiyonu. :: sum()
+Bir listedeki en büyük elemanı veren yerleşik Python fonksiyonu. :: max()
+Bir listedeki en küçük elemanı veren yerleşik Python fonksiyonu. :: min()
+Bir liste üzerinde dönerken indeksi ve değeri birlikte veren yerleşik Python fonksiyonu. :: enumerate()
+Python'da [n**2 for n in range(5)] örneğindeki gibi bir döngüden kısa yoldan liste oluşturma yöntemi. :: List comprehension (liste üreteci)
+Python'da point = (3, 4) gibi bir tuple'ı tek satırda x ve y'ye ayırma. :: Unpacking (açma)
+Python'da tablo veya matris saklamak için kullanılan, elemanları liste olan liste. :: Liste listesi (2B veya iç içe liste)
+Python'da şunun değeri: [88, 72, 95, 60][0]. :: 88
+Python'da şunun değeri: len([88, 72, 95, 60]). :: 4
+Python'da şunun değeri: [10, 20, 30, 40, 50][-1]. :: 50
+Python'da şunun değeri: [10, 20, 30, 40, 50][1:3]. :: [20, 30]
+Python'da şunun değeri: [10, 20, 30, 40, 50][:2]. :: [10, 20]
+Python'da şunun değeri: sum([12, 7, 22, 5, 18]). :: 64
+Python'da şunun değeri: max([12, 7, 22, 5, 18]). :: 22
+Python'da şunun değeri: min([12, 7, 22, 5, 18]). :: 5
+Python'da şunun değeri: sum(data) / len(data) for data = [12, 7, 22, 5, 18]. :: 12.8
+Python'da marks listesinin ikinci elemanını 75 yapan komut. :: marks[1] = 75
+Python'da marks listesinin her m elemanını dolaşan döngü başlığı. :: for m in marks:
+Python'da şunun değeri: len(["Ada", 30, True]). :: 3
+Python tuple'ı x-y koordinatları veya bu üç sayılı renk kodları gibi sabit gruplar için uygundur. :: RGB değerleri
+Python'da şu koddan sonra x değeri: x, y = (3, 4). :: 3
+Python'da şunun değeri: (3, 4)[1]. :: 4
+Python'da point = (3, 4) ardından point[0] = 9 yazmanın sonucu. :: Hata (tuple değiştirilemez)
+Python'da şunun değeri: [[1, 2, 3], [4, 5, 6]][0][2]. :: 3
+Python'da bir liste listesinde tek bir hücreye ulaşmak için gereken indeks sayısı. :: 2
+Python'da şunun değeri: [10, 20, 30, 40, 50][0]. :: 10
+Python'da bir listenin içinde yazılan elemanları ayıran noktalama işareti. :: Virgül
+Python'da şunun değeri: ["Ada", 30, True][0]. :: 'Ada'
+Python'da şunun değeri: [88, 72, 95][-1]. :: 95
+Python'da şunun değeri: len([12, 7, 22, 5, 18]). :: 5
+Python'da şunun değeri: (3, 4)[0]. :: 3
+Python'da şu koddan sonra y değeri: x, y = (3, 4). :: 4
+Python'da şunun değeri: [n for n in range(3)]. :: [0, 1, 2]
+Python'un list ve tuple yapılarından, oluşturulduktan sonra elemanları değiştirilebilen. :: List (liste)
+Python'da şunun değeri: [[1, 2, 3], [4, 5, 6]][0][0]. :: 1
+Python'da şunun değeri: max([88, 72, 95, 60]). :: 95
+Python'da string'lerden farklı olarak listeler oluşturulduktan sonra ___. :: Değiştirilebilir
+Şekildeki Python listesi için nums[-1] nedir? {img:arr-py.svg} :: 5
+Şekildeki Python listesi için len(nums) nedir? {img:arr-py.svg} :: 6
+## 200
+Python'da şu koddan sonra fruit değeri: fruit = ["apple", "banana"]; fruit.append("cherry"). :: ['apple', 'banana', 'cherry']
+Python'da şu koddan sonra fruit değeri: fruit = ["apple", "banana"]; fruit.insert(0, "kiwi"). :: ['kiwi', 'apple', 'banana']
+Python'da ["apple", "banana"] listesine sırasıyla append("cherry"), insert(0, "kiwi") ve remove("banana") uygulandıktan sonra kalan liste. :: ['kiwi', 'apple', 'cherry']
+Python'da bu ['kiwi', 'apple', 'cherry'] listesi ardından last = fruit.pop() çalıştırınca last değeri. :: 'cherry'
+Python'da şu koddan sonra fruit değeri: fruit = ["kiwi", "apple"]; fruit.sort(). :: ['apple', 'kiwi']
+Python'da şunun çıktısı: for i, m in enumerate([88, 72]): print(i, m). :: 0 88, ardından 1 72
+Python'da şunun değeri: [n**2 for n in range(1, 6)]. :: [1, 4, 9, 16, 25]
+Python'da şunun değeri: [n for n in range(10) if n % 2 == 0]. :: [0, 2, 4, 6, 8]
+Python'da expr, x ve seq kullanarak bir list comprehension'ın genel yazılışı. :: [expr for x in seq]
+Python'da şunun çıktısı: x, y = (3, 4); print(x, y). :: 3 4
+Python'da grid = [[1, 2, 3], [4, 5, 6]] üzerinde dönüp her değeri end=" " ile yazdıran ve her satırdan sonra print() çağıran kodun yazdırdığı iki satır. :: 1 2 3, ardından 4 5 6
+Python'da şunun değeri: [[1, 2, 3], [4, 5, 6]][1][0]. :: 4
+Python'da şunun değeri: len([[1, 2, 3], [4, 5, 6]]). :: 2
+Python'da şu koddan sonra fruit değeri: fruit = ["kiwi", "fig"]; fruit.append("lime"). :: ['kiwi', 'fig', 'lime']
+Python'da şu koddan sonra fruit değeri: fruit = ["kiwi", "fig"]; fruit.insert(1, "lime"). :: ['kiwi', 'lime', 'fig']
+Python'da şu koddan sonra fruit değeri: fruit = ["kiwi", "fig", "lime"]; fruit.remove("fig"). :: ['kiwi', 'lime']
+Python'da şunun değeri: fruit.pop() for fruit = ["kiwi", "fig", "lime"]. :: 'lime'
+Python'da şu koddan sonra nums değeri: nums = [30, 10, 20]; nums.sort(). :: [10, 20, 30]
+Python'da şu koddan sonra marks değeri: marks = [88, 72, 95]; marks[0] = 90. :: [90, 72, 95]
+Python'da şunun değeri: [n * 10 for n in range(1, 4)]. :: [10, 20, 30]
+Python'da şunun değeri: [10, 20, 30, 40, 50][-2]. :: 40
+Python'da şunun değeri: [10, 20, 30, 40, 50][2:]. :: [30, 40, 50]
+Python'da şunun değeri: [10, 20, 30, 40, 50][::-1]. :: [50, 40, 30, 20, 10]
+Python'da şunun değeri: [n for n in range(6) if n % 2 == 1]. :: [1, 3, 5]
+Python'da şu koddan sonra nums değeri: nums = [1, 2, 3]; nums.append([4, 5]). :: [1, 2, 3, [4, 5]]
+Python'da şunun çıktısı: for m in [88, 72]: print(m, end=" "). :: 88 72
+Python'da şunun değeri: sum([10, 20, 30, 40]). :: 100
+Python'da şunun değeri: max([10, 20, 30, 40, 50]) - min([10, 20, 30, 40, 50]). :: 40
+Python'da şunun değeri: point[0] + point[1] for point = (3, 4). :: 7
+Python'da şunun değeri: len([]). :: 0
+Python'da şunun çıktısı: a, b = (5, 9); print(b, a). :: 9 5
+Python'da şunun değeri: [10, 20, 30, 40, 50][3]. :: 40
+Python'da şunun değeri: [10, 20, 30, 40, 50][-4]. :: 20
+Python'da şunun değeri: [10, 20, 30, 40, 50][:3]. :: [10, 20, 30]
+Python'da şunun değeri: len([10, 20, 30, 40, 50][1:4]). :: 3
+Python'da şunun değeri: min([3.5, -1, 2]). :: -1
+Python'da şunun değeri: sum([0.5, 0.25, 0.25]). :: 1.0
+Python'da şunun değeri: [x * 2 for x in [1, 2, 3]]. :: [2, 4, 6]
+Python'da şunun değeri: [len(w) for w in ["hi", "sun"]]. :: [2, 3]
+Python'da şunun değeri: ["Ada", 30, True][-1]. :: True
+Python'da şunun değeri: [[1, 2], [3, 4]][1][1]. :: 4
+Python'da şunun değeri: sum([2, 4, 6]) / len([2, 4, 6]). :: 4.0
+Python'da şunun değeri: [n**2 for n in range(4)]. :: [0, 1, 4, 9]
+Python'da şunun değeri: [n for n in range(1, 10) if n % 3 == 0]. :: [3, 6, 9]
+Python'da şunun değeri: [1, 2, 3][-3]. :: 1
+Python'da şunun çıktısı: for i, m in enumerate(["x", "y"]): print(i, end=" "). :: 0 1
+Python'da grid 4'er sayılık 3 satırdan oluşuyorsa for row in grid döngüsünün tur sayısı. :: 3
+Python'da 4'er sayılık 3 satırdan oluşan bir liste listesindeki toplam hücre sayısı. :: 12
+Python'da şunun değeri: max([5, 12, 7]) + min([5, 12, 7]). :: 17
+Python'da şunun değeri: [x - 1 for x in [5, 6, 7]]. :: [4, 5, 6]
+Python'da şu koddan sonra point değeri: point = (3, 4); x, y = point; x = 9. :: (3, 4)
+Şekildeki Python listesi için nums[1:3] nedir? {img:arr-py.svg} :: [3, 9]
+Şekildeki Python listesi için nums[-3] nedir? {img:arr-py.svg} :: 4
+## 300
+Python'da şu koddan sonra nums değeri: nums = [4, 2, 9]; nums.sort(). :: [2, 4, 9]
+Python'da şu koddan sonra fruit değeri: fruit = ["kiwi", "apple", "fig"]; fruit.sort(). :: ['apple', 'fig', 'kiwi']
+Python'da şu koddan sonra nums değeri: nums = [1, 2, 3]; nums.insert(1, 9). :: [1, 9, 2, 3]
+Python'da şu koddan sonra nums değeri: nums = [5, 6, 7]; nums.insert(2, 0). :: [5, 6, 0, 7]
+Python'da şu koddan sonra nums değeri: nums = [4, 8, 15]; nums.remove(8); nums.append(16). :: [4, 15, 16]
+Python'da şunun değeri: [10, 20, 30, 40, 50][1:-1]. :: [20, 30, 40]
+Python'da şunun değeri: [10, 20, 30, 40, 50][-2:]. :: [40, 50]
+Python'da şunun değeri: [10, 20, 30, 40, 50][-3:]. :: [30, 40, 50]
+Python'da şunun değeri: [10, 20, 30, 40, 50][1:4]. :: [20, 30, 40]
+Python'da şunun değeri: [n * n for n in range(4) if n % 2 == 1]. :: [1, 9]
+Python'da şunun değeri: [c.upper() for c in "abc"]. :: ['A', 'B', 'C']
+Python'da şunun değeri: [n for n in range(10, 20) if n % 5 == 0]. :: [10, 15]
+Python'da şunun değeri: [x for x in [5, -2, 8, -1] if x > 0]. :: [5, 8]
+Python'da şunun değeri: len([n for n in range(1, 21) if n % 3 == 0]). :: 6
+Python'da şunun değeri: sum([n for n in range(1, 11)]). :: 55
+Python'da şunun değeri: sum([n for n in range(1, 6)]) / 5. :: 3.0
+Python'da şunun değeri: len([m for m in [88, 55, 72, 60, 41] if m >= 60]). :: 3
+Python'da şunun değeri: [m for m in [88, 55, 72, 60, 41] if m < 60]. :: [55, 41]
+Python'da şunun çıktısı: for i, m in enumerate([88, 72, 95]): print(i + 1, m), as three lines. :: 1 88, ardından 2 72, ardından 3 95
+Python'da şu koddan sonra total değeri: total = 0; for i, m in enumerate([5, 6, 7]): total += i. :: 3
+Python'da şunun değeri: grid[1][2] for grid = [[1, 2, 3], [4, 5, 6]]. :: 6
+Python'da şunun değeri: grid[-1][0] for grid = [[1, 2, 3], [4, 5, 6]]. :: 4
+Python'da [[1, 2, 3], [4, 5, 6], [7, 8, 9]] matrisinin ana köşegen toplamı. :: 15
+Python'da şunun değeri: [row[0] for row in [[1, 2], [3, 4], [5, 6]]]. :: [1, 3, 5]
+Python'da şunun değeri: sum([sum(row) for row in [[1, 2], [3, 4]]]). :: 10
+Python'da şu koddan sonra a + b değeri: a, b = (6, 7). :: 13
+Python'da dersteki nokta x, y = (3, 4) için x * y değeri. :: 12
+Python'da şunun değeri: [n**2 for n in range(1, 6)][2]. :: 9
+Python'da şunun değeri: max([3, 7, 7, 1]) - min([3, 7, 7, 1]). :: 6
+Python'da şunun değeri: sum([88, 55, 72, 60, 41]) / len([88, 55, 72, 60, 41]). :: 63.2
+Python'da şu koddan sonra fruit değeri: fruit = ["fig", "kiwi"]; last = fruit.pop(); fruit.insert(0, last). :: ['kiwi', 'fig']
+Python'da şunun değeri: [10, 20, 30, 40, 50][::-1][0]. :: 50
+Python'da nums = [4, 9, 2] iken big = nums[0], ardından for x in nums: if x > big: big = x ile bulunan en büyük değer. :: 9
+Python'da şu koddan sonra count değeri: count = 0; for m in [60, 59, 61]: if m >= 60: count += 1. :: 2
+Python'da şunun değeri: grid[0][1] + grid[1][0] for grid = [[1, 2, 3], [4, 5, 6]]. :: 6
+Python'da şunun değeri: len(grid[0]) for grid = [[1, 2, 3], [4, 5, 6]]. :: 3
+Python'da şunun değeri: [row[-1] for row in [[1, 2, 3], [4, 5, 6]]]. :: [3, 6]
+Python'da şunun değeri: [10, 20, 30, 40, 50][-3:-1]. :: [30, 40]
+Python'da şunun değeri: len([[], [], []]). :: 3
+Python'da şunun değeri: len([[1, 2, 3]]). :: 1
+Python'da şunun değeri: [1, [2, 3], 4][1][0]. :: 2
+Python'da şu koddan sonra fruit[0] değeri: fruit = ["kiwi", "apple", "cherry"]; fruit.sort(). :: 'apple'
+Python'da şu koddan sonra len(nums) değeri: nums = [1, 2, 3]; nums.append(4); nums.pop(). :: 3
+Python'da şu koddan sonra nums değeri: nums = [3, 1, 2]; nums.sort(); nums.append(0). :: [1, 2, 3, 0]
+Python'da şunun değeri: [c for c in "python" if c in "aeiou"]. :: ['o']
+Python'da şunun değeri: [len(w) for w in "to be or not".split()]. :: [2, 2, 2, 3]
+Python'da şu koddan sonra nums değeri: nums = [1, 2, 3]; nums[0] += 10. :: [11, 2, 3]
+Python'da [88, 72, 95] listesinin her notunu 0'dan başlayan total'e ekleyen döngüden sonra total değeri. :: 255
+Python'da şunun çıktısı: for row in [[1, 2], [3, 4]]: print(sum(row)), as two lines. :: 3, ardından 7
+Python'da şunun değeri: [p[0] for p in [(3, 4), (5, 6)]]. :: [3, 5]
+Python'da şunun değeri: [x + y for x, y in [(1, 2), (3, 4)]]. :: [3, 7]
+## 400
+Python'da şunun değeri: [n**2 for n in range(1, 11)][-1]. :: 100
+Python'da şunun değeri: sum([n**2 for n in range(1, 4)]). :: 14
+Python'da şunun değeri: [n**2 for n in range(1, 11)][4]. :: 25
+Python'da şunun değeri: len([n**2 for n in range(1, 11) if n % 2 == 0]). :: 5
+Python'da şunun değeri: [n**2 for n in range(1, 11) if n**2 > 50]. :: [64, 81, 100]
+Python'da şunun değeri: [x if x > 0 else 0 for x in [3, -1, 2]]. :: [3, 0, 2]
+Python'da şu koddan sonra fruit değeri: fruit = ["apple", "banana"]; fruit.append("cherry"); fruit.insert(0, "kiwi"); fruit.sort(). :: ['apple', 'banana', 'cherry', 'kiwi']
+Python'da şunun çıktısı: nums = [7, 3, 9]; last = nums.pop(); nums.insert(0, last); print(nums). :: [9, 7, 3]
+Python'da şu koddan sonra nums değeri: nums = [5, 3, 8]; nums.remove(3); nums.insert(1, 4); nums.sort(). :: [4, 5, 8]
+Python'da şunun değeri: [10, 20, 30, 40, 50][:3][::-1]. :: [30, 20, 10]
+Python'da şunun değeri: [10, 20, 30, 40, 50][::-1][-2:]. :: [20, 10]
+Python'da şu koddan sonra nums değeri: nums = [1, 2, 3], ardından for i, v in enumerate(nums): nums[i] = v * 10. :: [10, 20, 30]
+Python'da şu koddan sonra total değeri: total = 0; for row in [[1, 2, 3], [4, 5, 6]]: for value in row: total += value. :: 21
+Python'da şunun değeri: [10, 20, 30, 40, 50][1:4][::-1]. :: [40, 30, 20]
+Python'da data = [12, 7, 22, 5, 18] iken small = data[0], ardından for x in data: if x < small: small = x ile bulunan en küçük değer. :: 5
+Python'da şunun değeri: grid[2][0] + grid[0][2] for grid = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]. :: 10
+Python'da for row in [[1, 2], [3, 4]]: for v in row: print(v * 2, end=" ") kodunun, her satırdan sonra print() ile yazdırdığı iki satır. :: 2 4, ardından 6 8
+Python'da şunun değeri: [[1, 2, 3], [4, 5, 6]][1][1:]. :: [5, 6]
+Python'da şunun değeri: [[1, 2, 3], [4, 5, 6]][-1][::-1]. :: [6, 5, 4]
+Python'da şunun değeri: [sum(row) for row in [[1, 2, 3], [4, 5, 6]]]. :: [6, 15]
+Python'da şunun değeri: [max(row) for row in [[3, 9], [8, 2]]]. :: [9, 8]
+Python'da şunun değeri: [1, 2, 3, 4, 5][::-1][1:3]. :: [4, 3]
+Python'da şunun değeri: len([1, [2, 3], [4, [5, 6]]]). :: 3
+Python'da şunun değeri: [1, [2, 3], [4, [5, 6]]][2][1][0]. :: 5
+Python'da şunun değeri: sum([m for m in [88, 55, 72, 60, 41] if m >= 60]). :: 220
+Python'da şu koddan sonra x değeri: point = (3, 4); x, y = point; x = x * 2. :: 6
+Python'da şunun değeri: [x * 2 for x, y in [(1, 2), (3, 4)]]. :: [2, 6]
+Python'da şunun değeri: [i + m for i, m in enumerate([10, 20, 30])]. :: [10, 21, 32]
+Python'da şu koddan sonra count değeri: count = 0; for i, m in enumerate([60, 70, 50]): if m >= 60: count += i. :: 1
+Python'da şunun değeri: len([n for n in range(100) if n % 10 == 0]). :: 10
+Python'da şunun değeri: [n for n in range(1, 30) if n % 2 and n % 3 == 0]. :: [3, 9, 15, 21, 27]
+Python'da şunun değeri: sum([n for n in range(1, 101) if n % 2 == 0]). :: 2550
+Python'da şunun değeri: [len(row) for row in [[1], [2, 3], []]]. :: [1, 2, 0]
+Python'da şunun değeri: len([n for n in range(50) if n % 7 == 0]). :: 8
+Python'da şunun değeri: [n * n for n in [3, -3, 2] if n > 0]. :: [9, 4]
+Python'da [[2, 0, 1], [4, 3, 0], [1, 5, 6]] matrisinin ana köşegen toplamı. :: 11
+Python'da şunun değeri: [row[1] for row in [[1, 2, 3], [4, 5, 6], [7, 8, 9]]]. :: [2, 5, 8]
+Python'da şunun değeri: sum(data) / len(data) for data = [88, 72, 95, 60]. :: 78.75
+Python'da g = [[1, 2, 3], [4, 5]] iken for row in g: for v in row: print(v) kodunda print'in çalışma sayısı. :: 5
+Python'da şu koddan sonra marks değeri: marks = [88, 72, 95, 60]; marks[1] = 75; marks.sort(). :: [60, 75, 88, 95]
+Python'da şu koddan sonra last değeri: marks = [88, 72, 95, 60]; marks.sort(); last = marks.pop(). :: 95
+Python'da şu koddan sonra len(fruit) değeri: fruit = ["apple"]; fruit.append("fig"); fruit.insert(0, "kiwi"); fruit.pop(). :: 2
+Python'da şunun değeri: [[1, 2], [3, 4], [5, 6]][1:][0][1]. :: 4
+Python'da data = [-5, -2, -9] iken big = data[0], ardından for x in data: if x > big: big = x kodundan sonra big değeri. :: -2
+Python'da "max() kullanmadan en büyüğü bulma" döngüsü için big = 0 başlangıcının kötü olmasının nedeni. :: Tüm değerler negatifse 0 verir
+Python'da şunun değeri: [len(w) for w in ["Sara", "Omar", "Ada"]]. :: [4, 4, 3]
+Python'da şunun değeri: [w[0] for w in ["Sara", "Omar", "Lina"]]. :: ['S', 'O', 'L']
+Python'da şunun değeri: [n if n % 2 == 0 else -n for n in range(1, 5)]. :: [-1, 2, -3, 4]
+Python'da şunun değeri: ["a", "b", "c"][1:][0]. :: 'b'
+Python'da şu koddan sonra nums[1:3] değeri: nums = [10, 20, 30, 40, 50]; nums[2] = 99. :: [20, 99]
+Python'da şunun değeri: [2 ** i for i in range(5)]. :: [1, 2, 4, 8, 16]
+Python'da şunun değeri: [n for n in range(1, 20) if n % 4 == 0 and n % 3 == 0]. :: [12]
+## 500
+Python'da şu koddan sonra fruit değeri: fruit = ["apple", "banana"]; fruit.append("cherry"); fruit.insert(0, "kiwi"); fruit.remove("banana"); last = fruit.pop(); fruit.sort(). :: ['apple', 'kiwi']
+Python'da şunun çıktısı: nums = [4, 1, 3]; nums.sort(); nums.insert(1, nums.pop()); print(nums). :: [1, 4, 3]
+Python'da şu koddan sonra out değeri: out = [], ardından for row in [[1, 2], [3, 4]]: out.append(row[0] * row[1]). :: [2, 12]
+Python'da şu koddan sonra total değeri: total = 0; for i, row in enumerate([[1, 2], [3, 4], [5, 6]]): total += row[i % 2]. :: 10
+Python'da grid = [[5, 1, 0], [2, 6, 1], [3, 4, 7]] iken 0'dan başlayıp for i in range(3) için total += grid[i][i] ile bulunan köşegen toplamı. :: 18
+Python'da şunun değeri: [grid[i][i] for i in range(3)] for grid = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]. :: [1, 5, 9]
+Python'da şunun değeri: [[1, 2, 3], [4, 5, 6]][1][::-1][1:]. :: [5, 4]
+Python'da şunun değeri: [row[1:] for row in [[1, 2, 3], [4, 5, 6]]]. :: [[2, 3], [5, 6]]
+Python'da şunun değeri: [row[0] + row[-1] for row in [[1, 2, 3], [4, 5, 6]]]. :: [4, 10]
+Python'da şu koddan sonra count değeri: count = 0; for row in [[1, 2, 3], [4, 5, 6]]: for v in row: if v % 2 == 0: count += 1. :: 3
+Python'da for row in [[1, 2, 3], [4, 5, 6]]: for v in row[::-1]: print(v, end=" ") kodunun, her satırdan sonra print() ile yazdırdığı iki satır. :: 3 2 1, ardından 6 5 4
+Python'da data = [12, 7, 22, 5, 18] iken pos = 0, ardından for i, v in enumerate(data): if v > data[pos]: pos = i kodundan sonra pos değeri. :: 2
+Python'da şunun değeri: max(data) - min(data) + len(data) for data = [12, 7, 22, 5, 18]. :: 22
+Python'da data = [12, 7, 22, 5, 18]; data.remove(22) kodundan sonra sum(data) / len(data) ortalaması. :: 10.5
+Python'da data = [12, 7, 22, 5, 18]; data.pop(); data.append(4) kodundan sonra sum(data) / len(data) ortalaması. :: 10.0
+Python'da grid = [[2, 0, 1], [4, 3, 0], [1, 5, 6]] iken for i in range(3) için grid[i][2 - i] toplamı. :: 5
+Python'da şunun değeri: [n**2 for n in range(1, 11) if n % 3 == 0][::-1]. :: [81, 36, 9]
+Python'da şunun değeri: [n for n in range(1, 31) if n % 2 == 0 and n % 5 == 0]. :: [10, 20, 30]
+Python'da şunun değeri: len([n for n in range(1, 101) if n**2 < 50]). :: 7
+Python'da şunun değeri: sum([n for n in range(1, 21) if n % 3 == 0 or n % 5 == 0]). :: 98
+Python'da şunun değeri: [w.upper() for w in "Sara,Omar,Lina".split(",") if "r" in w]. :: ['SARA', 'OMAR']
+Python'da şunun değeri: sum([len(w) for w in "to be or not to be".split()]). :: 13
+Python'da şunun çıktısı: nums = [4, 5, 6], ardından for i, v in enumerate(nums): nums[i] = v * i, ardından print(nums). :: [0, 5, 12]
+Python'da şunun değeri: [m for m in [88, 72, 95, 60] if m > sum([88, 72, 95, 60]) / 4]. :: [88, 95]
+Python'da for i, f in enumerate(["apple", "banana"]): print(i, f.upper()) kodunun yazdırdığı iki satır. :: 0 APPLE, ardından 1 BANANA
+Python'da şu koddan sonra (x ** 2 + y ** 2) ** 0.5 değeri: x, y = (3, 4). :: 5.0
+Python'da şunun değeri: [x for x, y in [(1, 5), (2, 3), (3, 8)] if y > 4]. :: [1, 3]
+Python'da şunun değeri: sum([x * y for x, y in [(1, 2), (3, 4), (5, 6)]]). :: 44
+Python'da şunun değeri: [p[1] for p in [(3, 4), (5, 6)]][::-1]. :: [6, 4]
+Python'da şu koddan sonra nums değeri: nums = [5, 3, 8, 1]; nums.sort(); nums[0] = nums[-1]. :: [8, 3, 5, 8]
+Python'da şu koddan sonra nums değeri: nums = [1, 2, 3]; nums.append(nums[0] + nums[-1]); nums.remove(2). :: [1, 3, 4]
+Python'da şu koddan sonra nums değeri: nums = [3, 3, 3]; nums.remove(3); nums.append(4). :: [3, 3, 4]
+Python'da şu koddan sonra nums[-2] değeri: nums = [], ardından for n in range(1, 6): nums.append(n * n). :: 16
+Python'da şunun çıktısı: nums = [], ardından for n in range(3): nums.insert(0, n), ardından print(nums). :: [2, 1, 0]
+Python'da şunun çıktısı: rev = [], ardından for x in [10, 20, 30]: rev.insert(0, x), ardından print(rev[1:]). :: [20, 10]
+Python'da şunun değeri: [[1, 2], [3, 4]][1][::-1][0]. :: 4
+Python'da şunun değeri: [x * y for x, y in enumerate([5, 6, 7])]. :: [0, 6, 14]
+Python'da şunun değeri: [10, 20, 30, 40, 50][1:-1][::-1][0]. :: 40
+Python'da şunun değeri: [[1, 2], [3, 4]][-1][-1] * [[1, 2], [3, 4]][0][0]. :: 4
+Python'da şunun değeri: [row[::-1] for row in [[1, 2], [3, 4]]][::-1]. :: [[4, 3], [2, 1]]
+Python'da şunun değeri: [i for i, v in enumerate([3, 8, 8, 1]) if v == 8]. :: [1, 2]
+Python'da şunun değeri: len([[1, 2], [3]][0]) + len([[1, 2], [3]]). :: 4
+Python'da şunun çıktısı: grid = [[1, 2], [3, 4]]; grid[1][0] = 9; print(grid). :: [[1, 2], [9, 4]]
+Python'da şunun çıktısı: grid = [[1, 2], [3, 4]]; grid[0] = [0, 0]; print(grid[0][1] + grid[1][1]). :: 4
+Python'da şunun değeri: [n % 3 for n in range(7)]. :: [0, 1, 2, 0, 1, 2, 0]
+Python'da şunun değeri: [i for i in range(1, 6) if i % 2 == 1][1:]. :: [3, 5]
+Python'da şunun değeri: [m for i, m in enumerate([88, 72, 95, 60]) if i % 2 == 0]. :: [88, 95]
+Python'da [80, 55, 70, 60, 41] içindeki 60 ve üstü notların bir comprehension, sum ve len ile bulunan ortalaması. :: 70.0
+Python'da şunun değeri: [m for m in [88, 72, 95, 60] if m >= 70][::-1]. :: [95, 72, 88]
+Python'da data = [10, 20]; data.append(60) kodundan sonra sum(data) / len(data) ortalaması. :: 30.0
+Python'da şunun değeri: [m for m in [88, 55, 72, 60, 41] if m >= 60][-1]. :: 60

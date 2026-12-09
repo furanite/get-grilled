@@ -1,0 +1,266 @@
+# Arabic for geen2211-3python-7-lists.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Python: القوائم والصفوف
+## 100
+في Python، مجموعة مرتبة وقابلة للتغيير من القيم تُكتب بين أقواس مربعة. :: قائمة (List)
+نوع الأقواس المستخدمة لكتابة قائمة في Python. :: أقواس مربعة [ ]
+نوع الأقواس المستخدمة لكتابة صف (tuple) في Python. :: أقواس هلالية ( )
+في Python، تسلسل يشبه القائمة لكن لا يمكن تغييره بعد إنشائه. :: صف (Tuple)
+في Python، طريقة كتابة قائمة فارغة. :: []
+في Python، فهرس أول عنصر في القائمة. :: 0
+في Python، الفهرس الذي يعطي آخر عنصر في القائمة. :: -1
+تابع القوائم في Python الذي يضيف عنصرًا واحدًا إلى النهاية. :: append()
+تابع القوائم في Python الذي يضيف عنصرًا في موضع محدد. :: insert()
+تابع القوائم في Python الذي يحذف أول عنصر يساوي قيمة معطاة. :: remove()
+تابع القوائم في Python الذي يزيل آخر عنصر ويعيده. :: pop()
+تابع القوائم في Python الذي يرتب العناصر في مكانها. :: sort()
+الدالة المدمجة في Python التي تعطي عدد العناصر في القائمة. :: len()
+الدالة المدمجة في Python التي تجمع الأعداد في القائمة. :: sum()
+الدالة المدمجة في Python التي تعطي أكبر عنصر في القائمة. :: max()
+الدالة المدمجة في Python التي تعطي أصغر عنصر في القائمة. :: min()
+الدالة المدمجة في Python التي تعطي الفهرس والقيمة معًا أثناء المرور على القائمة. :: enumerate()
+في Python، طريقة مختصرة لبناء قائمة من حلقة، كما في [n**2 for n in range(5)]. :: استيعاب القوائم (List comprehension)
+في Python، تفكيك صف مثل point = (3, 4) إلى x وy في سطر واحد. :: التفكيك (Unpacking)
+في Python، قائمة عناصرها قوائم، تُستخدم لتخزين جدول أو مصفوفة. :: قائمة قوائم (قائمة 2D أو متداخلة)
+في Python، قيمة [88, 72, 95, 60][0]. :: 88
+في Python، قيمة len([88, 72, 95, 60]). :: 4
+في Python، قيمة [10, 20, 30, 40, 50][-1]. :: 50
+في Python، قيمة [10, 20, 30, 40, 50][1:3]. :: [20, 30]
+في Python، قيمة [10, 20, 30, 40, 50][:2]. :: [10, 20]
+في Python، قيمة sum([12, 7, 22, 5, 18]). :: 64
+في Python، قيمة max([12, 7, 22, 5, 18]). :: 22
+في Python، قيمة min([12, 7, 22, 5, 18]). :: 5
+في Python، قيمة sum(data) / len(data) عندما data = [12, 7, 22, 5, 18]. :: 12.8
+في Python، التعليمة التي تغيّر العنصر الثاني في القائمة marks إلى 75. :: marks[1] = 75
+في Python، ترويسة الحلقة التي تمر على كل عنصر m في القائمة marks. :: for m in marks:
+في Python، قيمة len(["Ada", 30, True]). :: 3
+يناسب الصف (tuple) في Python المجموعات الثابتة مثل إحداثيات x-y أو رموز الألوان هذه المكونة من ثلاثة أعداد. :: قيم RGB
+في Python، قيمة x بعد x, y = (3, 4). :: 3
+في Python، قيمة (3, 4)[1]. :: 4
+في Python، نتيجة point = (3, 4) ثم point[0] = 9. :: خطأ (لا يمكن تغيير الصف)
+في Python، قيمة [[1, 2, 3], [4, 5, 6]][0][2]. :: 3
+في Python، عدد الفهارس اللازمة للوصول إلى خلية واحدة في قائمة قوائم. :: 2
+في Python، قيمة [10, 20, 30, 40, 50][0]. :: 10
+في Python، علامة الترقيم التي تفصل بين العناصر المكتوبة داخل القائمة. :: الفواصل
+في Python، قيمة ["Ada", 30, True][0]. :: 'Ada'
+في Python، قيمة [88, 72, 95][-1]. :: 95
+في Python، قيمة len([12, 7, 22, 5, 18]). :: 5
+في Python، قيمة (3, 4)[0]. :: 3
+في Python، قيمة y بعد x, y = (3, 4). :: 4
+في Python، قيمة [n for n in range(3)]. :: [0, 1, 2]
+من بين القائمة والصف في Python، أيهما يمكن تغيير عناصره بعد إنشائه؟ :: القائمة
+في Python، قيمة [[1, 2, 3], [4, 5, 6]][0][0]. :: 1
+في Python، قيمة max([88, 72, 95, 60]). :: 95
+في Python، بخلاف السلاسل النصية، يمكن ___ القوائم بعد إنشائها. :: تغيير
+في قائمة Python المرسومة هنا، ما قيمة nums[-1]؟ {img:arr-py.svg} :: 5
+في قائمة Python المرسومة هنا، ما قيمة len(nums)؟ {img:arr-py.svg} :: 6
+## 200
+في Python، قيمة fruit بعد fruit = ["apple", "banana"]; fruit.append("cherry"). :: ['apple', 'banana', 'cherry']
+في Python، قيمة fruit بعد fruit = ["apple", "banana"]; fruit.insert(0, "kiwi"). :: ['kiwi', 'apple', 'banana']
+في Python، القائمة الناتجة بعد تطبيق append("cherry") ثم insert(0, "kiwi") ثم remove("banana") على ["apple", "banana"]. :: ['kiwi', 'apple', 'cherry']
+في Python، قيمة last عندما تنفّذ تلك القائمة ['kiwi', 'apple', 'cherry'] التعليمة last = fruit.pop(). :: 'cherry'
+في Python، قيمة fruit بعد fruit = ["kiwi", "apple"]; fruit.sort(). :: ['apple', 'kiwi']
+في Python، ما تطبعه الشيفرة for i, m in enumerate([88, 72]): print(i, m). :: 0 88، ثم 1 72
+في Python، قيمة [n**2 for n in range(1, 6)]. :: [1, 4, 9, 16, 25]
+في Python، قيمة [n for n in range(10) if n % 2 == 0]. :: [0, 2, 4, 6, 8]
+في Python، الصيغة العامة لاستيعاب القوائم باستخدام expr وx وseq. :: [expr for x in seq]
+في Python، ما تطبعه الشيفرة x, y = (3, 4); print(x, y). :: 3 4
+في Python، السطران المطبوعان عند المرور على grid = [[1, 2, 3], [4, 5, 6]] وطباعة كل قيمة مع end=" " واستدعاء print() بعد كل صف. :: 1 2 3، ثم 4 5 6
+في Python، قيمة [[1, 2, 3], [4, 5, 6]][1][0]. :: 4
+في Python، قيمة len([[1, 2, 3], [4, 5, 6]]). :: 2
+في Python، قيمة fruit بعد fruit = ["kiwi", "fig"]; fruit.append("lime"). :: ['kiwi', 'fig', 'lime']
+في Python، قيمة fruit بعد fruit = ["kiwi", "fig"]; fruit.insert(1, "lime"). :: ['kiwi', 'lime', 'fig']
+في Python، قيمة fruit بعد fruit = ["kiwi", "fig", "lime"]; fruit.remove("fig"). :: ['kiwi', 'lime']
+في Python، قيمة fruit.pop() عندما fruit = ["kiwi", "fig", "lime"]. :: 'lime'
+في Python، قيمة nums بعد nums = [30, 10, 20]; nums.sort(). :: [10, 20, 30]
+في Python، قيمة marks بعد marks = [88, 72, 95]; marks[0] = 90. :: [90, 72, 95]
+في Python، قيمة [n * 10 for n in range(1, 4)]. :: [10, 20, 30]
+في Python، قيمة [10, 20, 30, 40, 50][-2]. :: 40
+في Python، قيمة [10, 20, 30, 40, 50][2:]. :: [30, 40, 50]
+في Python، قيمة [10, 20, 30, 40, 50][::-1]. :: [50, 40, 30, 20, 10]
+في Python، قيمة [n for n in range(6) if n % 2 == 1]. :: [1, 3, 5]
+في Python، قيمة nums بعد nums = [1, 2, 3]; nums.append([4, 5]). :: [1, 2, 3, [4, 5]]
+في Python، ما تطبعه الشيفرة for m in [88, 72]: print(m, end=" "). :: 88 72
+في Python، قيمة sum([10, 20, 30, 40]). :: 100
+في Python، قيمة max([10, 20, 30, 40, 50]) - min([10, 20, 30, 40, 50]). :: 40
+في Python، قيمة point[0] + point[1] عندما point = (3, 4). :: 7
+في Python، قيمة len([]). :: 0
+في Python، ما تطبعه الشيفرة a, b = (5, 9); print(b, a). :: 9 5
+في Python، قيمة [10, 20, 30, 40, 50][3]. :: 40
+في Python، قيمة [10, 20, 30, 40, 50][-4]. :: 20
+في Python، قيمة [10, 20, 30, 40, 50][:3]. :: [10, 20, 30]
+في Python، قيمة len([10, 20, 30, 40, 50][1:4]). :: 3
+في Python، قيمة min([3.5, -1, 2]). :: -1
+في Python، قيمة sum([0.5, 0.25, 0.25]). :: 1.0
+في Python، قيمة [x * 2 for x in [1, 2, 3]]. :: [2, 4, 6]
+في Python، قيمة [len(w) for w in ["hi", "sun"]]. :: [2, 3]
+في Python، قيمة ["Ada", 30, True][-1]. :: True
+في Python، قيمة [[1, 2], [3, 4]][1][1]. :: 4
+في Python، قيمة sum([2, 4, 6]) / len([2, 4, 6]). :: 4.0
+في Python، قيمة [n**2 for n in range(4)]. :: [0, 1, 4, 9]
+في Python، قيمة [n for n in range(1, 10) if n % 3 == 0]. :: [3, 6, 9]
+في Python، قيمة [1, 2, 3][-3]. :: 1
+في Python، ما تطبعه الشيفرة for i, m in enumerate(["x", "y"]): print(i, end=" "). :: 0 1
+في Python، عدد دورات for row in grid عندما تحتوي grid على 3 صفوف في كل منها 4 أعداد. :: 3
+في Python، العدد الكلي للخلايا في قائمة قوائم من 3 صفوف في كل منها 4 أعداد. :: 12
+في Python، قيمة max([5, 12, 7]) + min([5, 12, 7]). :: 17
+في Python، قيمة [x - 1 for x in [5, 6, 7]]. :: [4, 5, 6]
+في Python، قيمة point بعد point = (3, 4); x, y = point; x = 9. :: (3, 4)
+في قائمة Python المرسومة هنا، ما قيمة nums[1:3]؟ {img:arr-py.svg} :: [3, 9]
+في قائمة Python المرسومة هنا، ما قيمة nums[-3]؟ {img:arr-py.svg} :: 4
+## 300
+في Python، قيمة nums بعد nums = [4, 2, 9]; nums.sort(). :: [2, 4, 9]
+في Python، قيمة fruit بعد fruit = ["kiwi", "apple", "fig"]; fruit.sort(). :: ['apple', 'fig', 'kiwi']
+في Python، قيمة nums بعد nums = [1, 2, 3]; nums.insert(1, 9). :: [1, 9, 2, 3]
+في Python، قيمة nums بعد nums = [5, 6, 7]; nums.insert(2, 0). :: [5, 6, 0, 7]
+في Python، قيمة nums بعد nums = [4, 8, 15]; nums.remove(8); nums.append(16). :: [4, 15, 16]
+في Python، قيمة [10, 20, 30, 40, 50][1:-1]. :: [20, 30, 40]
+في Python، قيمة [10, 20, 30, 40, 50][-2:]. :: [40, 50]
+في Python، قيمة [10, 20, 30, 40, 50][-3:]. :: [30, 40, 50]
+في Python، قيمة [10, 20, 30, 40, 50][1:4]. :: [20, 30, 40]
+في Python، قيمة [n * n for n in range(4) if n % 2 == 1]. :: [1, 9]
+في Python، قيمة [c.upper() for c in "abc"]. :: ['A', 'B', 'C']
+في Python، قيمة [n for n in range(10, 20) if n % 5 == 0]. :: [10, 15]
+في Python، قيمة [x for x in [5, -2, 8, -1] if x > 0]. :: [5, 8]
+في Python، قيمة len([n for n in range(1, 21) if n % 3 == 0]). :: 6
+في Python، قيمة sum([n for n in range(1, 11)]). :: 55
+في Python، قيمة sum([n for n in range(1, 6)]) / 5. :: 3.0
+في Python، قيمة len([m for m in [88, 55, 72, 60, 41] if m >= 60]). :: 3
+في Python، قيمة [m for m in [88, 55, 72, 60, 41] if m < 60]. :: [55, 41]
+في Python، ما تطبعه الشيفرة for i, m in enumerate([88, 72, 95]): print(i + 1, m) في ثلاثة أسطر. :: 1 88، ثم 2 72، ثم 3 95
+في Python، قيمة total بعد total = 0; for i, m in enumerate([5, 6, 7]): total += i. :: 3
+في Python، قيمة grid[1][2] عندما grid = [[1, 2, 3], [4, 5, 6]]. :: 6
+في Python، قيمة grid[-1][0] عندما grid = [[1, 2, 3], [4, 5, 6]]. :: 4
+في Python، مجموع القطر الرئيسي للمصفوفة [[1, 2, 3], [4, 5, 6], [7, 8, 9]]. :: 15
+في Python، قيمة [row[0] for row in [[1, 2], [3, 4], [5, 6]]]. :: [1, 3, 5]
+في Python، قيمة sum([sum(row) for row in [[1, 2], [3, 4]]]). :: 10
+في Python، قيمة a + b بعد a, b = (6, 7). :: 13
+في Python، قيمة x * y بعد x, y = (3, 4)، وهي النقطة المستخدمة في المقرر. :: 12
+في Python، قيمة [n**2 for n in range(1, 6)][2]. :: 9
+في Python، قيمة max([3, 7, 7, 1]) - min([3, 7, 7, 1]). :: 6
+في Python، قيمة sum([88, 55, 72, 60, 41]) / len([88, 55, 72, 60, 41]). :: 63.2
+في Python، قيمة fruit بعد fruit = ["fig", "kiwi"]; last = fruit.pop(); fruit.insert(0, last). :: ['kiwi', 'fig']
+في Python، قيمة [10, 20, 30, 40, 50][::-1][0]. :: 50
+في Python، أكبر قيمة تجدها الشيفرة big = nums[0]، ثم for x in nums: if x > big: big = x، حيث nums = [4, 9, 2]. :: 9
+في Python، قيمة count بعد count = 0; for m in [60, 59, 61]: if m >= 60: count += 1. :: 2
+في Python، قيمة grid[0][1] + grid[1][0] عندما grid = [[1, 2, 3], [4, 5, 6]]. :: 6
+في Python، قيمة len(grid[0]) عندما grid = [[1, 2, 3], [4, 5, 6]]. :: 3
+في Python، قيمة [row[-1] for row in [[1, 2, 3], [4, 5, 6]]]. :: [3, 6]
+في Python، قيمة [10, 20, 30, 40, 50][-3:-1]. :: [30, 40]
+في Python، قيمة len([[], [], []]). :: 3
+في Python، قيمة len([[1, 2, 3]]). :: 1
+في Python، قيمة [1, [2, 3], 4][1][0]. :: 2
+في Python، قيمة fruit[0] بعد fruit = ["kiwi", "apple", "cherry"]; fruit.sort(). :: 'apple'
+في Python، قيمة len(nums) بعد nums = [1, 2, 3]; nums.append(4); nums.pop(). :: 3
+في Python، قيمة nums بعد nums = [3, 1, 2]; nums.sort(); nums.append(0). :: [1, 2, 3, 0]
+في Python، قيمة [c for c in "python" if c in "aeiou"]. :: ['o']
+في Python، قيمة [len(w) for w in "to be or not".split()]. :: [2, 2, 2, 3]
+في Python، قيمة nums بعد nums = [1, 2, 3]; nums[0] += 10. :: [11, 2, 3]
+في Python، قيمة total بعد حلقة تضيف كل درجة من [88, 72, 95] إلى total بدءًا من 0. :: 255
+في Python، ما تطبعه الشيفرة for row in [[1, 2], [3, 4]]: print(sum(row)) في سطرين. :: 3، ثم 7
+في Python، قيمة [p[0] for p in [(3, 4), (5, 6)]]. :: [3, 5]
+في Python، قيمة [x + y for x, y in [(1, 2), (3, 4)]]. :: [3, 7]
+## 400
+في Python، قيمة [n**2 for n in range(1, 11)][-1]. :: 100
+في Python، قيمة sum([n**2 for n in range(1, 4)]). :: 14
+في Python، قيمة [n**2 for n in range(1, 11)][4]. :: 25
+في Python، قيمة len([n**2 for n in range(1, 11) if n % 2 == 0]). :: 5
+في Python، قيمة [n**2 for n in range(1, 11) if n**2 > 50]. :: [64, 81, 100]
+في Python، قيمة [x if x > 0 else 0 for x in [3, -1, 2]]. :: [3, 0, 2]
+في Python، قيمة fruit بعد fruit = ["apple", "banana"]; fruit.append("cherry"); fruit.insert(0, "kiwi"); fruit.sort(). :: ['apple', 'banana', 'cherry', 'kiwi']
+في Python، ما تطبعه الشيفرة nums = [7, 3, 9]; last = nums.pop(); nums.insert(0, last); print(nums). :: [9, 7, 3]
+في Python، قيمة nums بعد nums = [5, 3, 8]; nums.remove(3); nums.insert(1, 4); nums.sort(). :: [4, 5, 8]
+في Python، قيمة [10, 20, 30, 40, 50][:3][::-1]. :: [30, 20, 10]
+في Python، قيمة [10, 20, 30, 40, 50][::-1][-2:]. :: [20, 10]
+في Python، قيمة nums بعد nums = [1, 2, 3]، ثم for i, v in enumerate(nums): nums[i] = v * 10. :: [10, 20, 30]
+في Python، قيمة total بعد total = 0; for row in [[1, 2, 3], [4, 5, 6]]: for value in row: total += value. :: 21
+في Python، قيمة [10, 20, 30, 40, 50][1:4][::-1]. :: [40, 30, 20]
+في Python، أصغر قيمة تجدها الشيفرة small = data[0]، ثم for x in data: if x < small: small = x، حيث data = [12, 7, 22, 5, 18]. :: 5
+في Python، قيمة grid[2][0] + grid[0][2] عندما grid = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]. :: 10
+في Python، السطران اللذان تطبعهما الشيفرة for row in [[1, 2], [3, 4]]: for v in row: print(v * 2, end=" ")، مع print() بعد كل صف. :: 2 4، ثم 6 8
+في Python، قيمة [[1, 2, 3], [4, 5, 6]][1][1:]. :: [5, 6]
+في Python، قيمة [[1, 2, 3], [4, 5, 6]][-1][::-1]. :: [6, 5, 4]
+في Python، قيمة [sum(row) for row in [[1, 2, 3], [4, 5, 6]]]. :: [6, 15]
+في Python، قيمة [max(row) for row in [[3, 9], [8, 2]]]. :: [9, 8]
+في Python، قيمة [1, 2, 3, 4, 5][::-1][1:3]. :: [4, 3]
+في Python، قيمة len([1, [2, 3], [4, [5, 6]]]). :: 3
+في Python، قيمة [1, [2, 3], [4, [5, 6]]][2][1][0]. :: 5
+في Python، قيمة sum([m for m in [88, 55, 72, 60, 41] if m >= 60]). :: 220
+في Python، قيمة x بعد point = (3, 4); x, y = point; x = x * 2. :: 6
+في Python، قيمة [x * 2 for x, y in [(1, 2), (3, 4)]]. :: [2, 6]
+في Python، قيمة [i + m for i, m in enumerate([10, 20, 30])]. :: [10, 21, 32]
+في Python، قيمة count بعد count = 0; for i, m in enumerate([60, 70, 50]): if m >= 60: count += i. :: 1
+في Python، قيمة len([n for n in range(100) if n % 10 == 0]). :: 10
+في Python، قيمة [n for n in range(1, 30) if n % 2 and n % 3 == 0]. :: [3, 9, 15, 21, 27]
+في Python، قيمة sum([n for n in range(1, 101) if n % 2 == 0]). :: 2550
+في Python، قيمة [len(row) for row in [[1], [2, 3], []]]. :: [1, 2, 0]
+في Python، قيمة len([n for n in range(50) if n % 7 == 0]). :: 8
+في Python، قيمة [n * n for n in [3, -3, 2] if n > 0]. :: [9, 4]
+في Python، مجموع القطر الرئيسي للمصفوفة [[2, 0, 1], [4, 3, 0], [1, 5, 6]]. :: 11
+في Python، قيمة [row[1] for row in [[1, 2, 3], [4, 5, 6], [7, 8, 9]]]. :: [2, 5, 8]
+في Python، قيمة sum(data) / len(data) عندما data = [88, 72, 95, 60]. :: 78.75
+في Python، عدد مرات تنفيذ print في for row in g: for v in row: print(v)، حيث g = [[1, 2, 3], [4, 5]]. :: 5
+في Python، قيمة marks بعد marks = [88, 72, 95, 60]; marks[1] = 75; marks.sort(). :: [60, 75, 88, 95]
+في Python، قيمة last بعد marks = [88, 72, 95, 60]; marks.sort(); last = marks.pop(). :: 95
+في Python، قيمة len(fruit) بعد fruit = ["apple"]; fruit.append("fig"); fruit.insert(0, "kiwi"); fruit.pop(). :: 2
+في Python، قيمة [[1, 2], [3, 4], [5, 6]][1:][0][1]. :: 4
+في Python، قيمة big بعد big = data[0]، ثم for x in data: if x > big: big = x، حيث data = [-5, -2, -9]. :: -2
+في Python، سبب كون big = 0 بداية سيئة لحلقة "إيجاد الأكبر دون max()". :: تعطي 0 عندما تكون كل القيم سالبة
+في Python، قيمة [len(w) for w in ["Sara", "Omar", "Ada"]]. :: [4, 4, 3]
+في Python، قيمة [w[0] for w in ["Sara", "Omar", "Lina"]]. :: ['S', 'O', 'L']
+في Python، قيمة [n if n % 2 == 0 else -n for n in range(1, 5)]. :: [-1, 2, -3, 4]
+في Python، قيمة ["a", "b", "c"][1:][0]. :: 'b'
+في Python، قيمة nums[1:3] بعد nums = [10, 20, 30, 40, 50]; nums[2] = 99. :: [20, 99]
+في Python، قيمة [2 ** i for i in range(5)]. :: [1, 2, 4, 8, 16]
+في Python، قيمة [n for n in range(1, 20) if n % 4 == 0 and n % 3 == 0]. :: [12]
+## 500
+في Python، قيمة fruit بعد fruit = ["apple", "banana"]; fruit.append("cherry"); fruit.insert(0, "kiwi"); fruit.remove("banana"); last = fruit.pop(); fruit.sort(). :: ['apple', 'kiwi']
+في Python، ما تطبعه الشيفرة nums = [4, 1, 3]; nums.sort(); nums.insert(1, nums.pop()); print(nums). :: [1, 4, 3]
+في Python، قيمة out بعد out = []، ثم for row in [[1, 2], [3, 4]]: out.append(row[0] * row[1]). :: [2, 12]
+في Python، قيمة total بعد total = 0; for i, row in enumerate([[1, 2], [3, 4], [5, 6]]): total += row[i % 2]. :: 10
+في Python، مجموع القطر total += grid[i][i] for i in range(3) بدءًا من 0، حيث grid = [[5, 1, 0], [2, 6, 1], [3, 4, 7]]. :: 18
+في Python، قيمة [grid[i][i] for i in range(3)] عندما grid = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]. :: [1, 5, 9]
+في Python، قيمة [[1, 2, 3], [4, 5, 6]][1][::-1][1:]. :: [5, 4]
+في Python، قيمة [row[1:] for row in [[1, 2, 3], [4, 5, 6]]]. :: [[2, 3], [5, 6]]
+في Python، قيمة [row[0] + row[-1] for row in [[1, 2, 3], [4, 5, 6]]]. :: [4, 10]
+في Python، قيمة count بعد count = 0; for row in [[1, 2, 3], [4, 5, 6]]: for v in row: if v % 2 == 0: count += 1. :: 3
+في Python، السطران اللذان تطبعهما الشيفرة for row in [[1, 2, 3], [4, 5, 6]]: for v in row[::-1]: print(v, end=" ")، مع print() بعد كل صف. :: 3 2 1، ثم 6 5 4
+في Python، قيمة pos بعد pos = 0، ثم for i, v in enumerate(data): if v > data[pos]: pos = i، حيث data = [12, 7, 22, 5, 18]. :: 2
+في Python، قيمة max(data) - min(data) + len(data) عندما data = [12, 7, 22, 5, 18]. :: 22
+في Python، المتوسط sum(data) / len(data) بعد data = [12, 7, 22, 5, 18]; data.remove(22). :: 10.5
+في Python، المتوسط sum(data) / len(data) بعد data = [12, 7, 22, 5, 18]; data.pop(); data.append(4). :: 10.0
+في Python، مجموع grid[i][2 - i] for i in range(3)، حيث grid = [[2, 0, 1], [4, 3, 0], [1, 5, 6]]. :: 5
+في Python، قيمة [n**2 for n in range(1, 11) if n % 3 == 0][::-1]. :: [81, 36, 9]
+في Python، قيمة [n for n in range(1, 31) if n % 2 == 0 and n % 5 == 0]. :: [10, 20, 30]
+في Python، قيمة len([n for n in range(1, 101) if n**2 < 50]). :: 7
+في Python، قيمة sum([n for n in range(1, 21) if n % 3 == 0 or n % 5 == 0]). :: 98
+في Python، قيمة [w.upper() for w in "Sara,Omar,Lina".split(",") if "r" in w]. :: ['SARA', 'OMAR']
+في Python، قيمة sum([len(w) for w in "to be or not to be".split()]). :: 13
+في Python، ما تطبعه الشيفرة nums = [4, 5, 6]، ثم for i, v in enumerate(nums): nums[i] = v * i، ثم print(nums). :: [0, 5, 12]
+في Python، قيمة [m for m in [88, 72, 95, 60] if m > sum([88, 72, 95, 60]) / 4]. :: [88, 95]
+في Python، السطران اللذان تطبعهما الشيفرة for i, f in enumerate(["apple", "banana"]): print(i, f.upper()). :: 0 APPLE، ثم 1 BANANA
+في Python، قيمة (x ** 2 + y ** 2) ** 0.5 بعد x, y = (3, 4). :: 5.0
+في Python، قيمة [x for x, y in [(1, 5), (2, 3), (3, 8)] if y > 4]. :: [1, 3]
+في Python، قيمة sum([x * y for x, y in [(1, 2), (3, 4), (5, 6)]]). :: 44
+في Python، قيمة [p[1] for p in [(3, 4), (5, 6)]][::-1]. :: [6, 4]
+في Python، قيمة nums بعد nums = [5, 3, 8, 1]; nums.sort(); nums[0] = nums[-1]. :: [8, 3, 5, 8]
+في Python، قيمة nums بعد nums = [1, 2, 3]; nums.append(nums[0] + nums[-1]); nums.remove(2). :: [1, 3, 4]
+في Python، قيمة nums بعد nums = [3, 3, 3]; nums.remove(3); nums.append(4). :: [3, 3, 4]
+في Python، قيمة nums[-2] بعد nums = []، ثم for n in range(1, 6): nums.append(n * n). :: 16
+في Python، ما تطبعه الشيفرة nums = []، ثم for n in range(3): nums.insert(0, n)، ثم print(nums). :: [2, 1, 0]
+في Python، ما تطبعه الشيفرة rev = []، ثم for x in [10, 20, 30]: rev.insert(0, x)، ثم print(rev[1:]). :: [20, 10]
+في Python، قيمة [[1, 2], [3, 4]][1][::-1][0]. :: 4
+في Python، قيمة [x * y for x, y in enumerate([5, 6, 7])]. :: [0, 6, 14]
+في Python، قيمة [10, 20, 30, 40, 50][1:-1][::-1][0]. :: 40
+في Python، قيمة [[1, 2], [3, 4]][-1][-1] * [[1, 2], [3, 4]][0][0]. :: 4
+في Python، قيمة [row[::-1] for row in [[1, 2], [3, 4]]][::-1]. :: [[4, 3], [2, 1]]
+في Python، قيمة [i for i, v in enumerate([3, 8, 8, 1]) if v == 8]. :: [1, 2]
+في Python، قيمة len([[1, 2], [3]][0]) + len([[1, 2], [3]]). :: 4
+في Python، ما تطبعه الشيفرة grid = [[1, 2], [3, 4]]; grid[1][0] = 9; print(grid). :: [[1, 2], [9, 4]]
+في Python، ما تطبعه الشيفرة grid = [[1, 2], [3, 4]]; grid[0] = [0, 0]; print(grid[0][1] + grid[1][1]). :: 4
+في Python، قيمة [n % 3 for n in range(7)]. :: [0, 1, 2, 0, 1, 2, 0]
+في Python، قيمة [i for i in range(1, 6) if i % 2 == 1][1:]. :: [3, 5]
+في Python، قيمة [m for i, m in enumerate([88, 72, 95, 60]) if i % 2 == 0]. :: [88, 95]
+في Python، متوسط الدرجات التي تساوي 60 أو أكثر في [80, 55, 70, 60, 41]، محسوبًا باستيعاب قائمة مع sum وlen. :: 70.0
+في Python، قيمة [m for m in [88, 72, 95, 60] if m >= 70][::-1]. :: [95, 72, 88]
+في Python، المتوسط sum(data) / len(data) بعد data = [10, 20]; data.append(60). :: 30.0
+في Python، قيمة [m for m in [88, 55, 72, 60, 41] if m >= 60][-1]. :: 60

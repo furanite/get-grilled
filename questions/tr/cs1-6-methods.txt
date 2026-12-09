@@ -1,0 +1,265 @@
+# Turkish for cs1-6-methods.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: CS1: Metotlar
+## 100
+Java'da bir işlemi yapmak için bir araya getirilmiş deyimler topluluğu. :: Metot
+Java'da bir metodun adı ile parametre listesinin birleşimi. :: Metot imzası (method signature)
+Java'da bir metot başlığında tanımlanan değişkenler. :: Biçimsel parametreler (formal parameters)
+Java'da bir metot çağrılırken parametreye geçirilen değer. :: Gerçek parametre (argüman)
+Java'da değer döndürmeyen bir metodun dönüş tipi anahtar kelimesi. :: void
+Java'da main metodunun dönüş tipi. :: void
+Java'da bir metottan çağırana bir değer geri gönderen deyim. :: return
+Java'da bir metodun geri verdiği değerin, adından önce yazılan veri tipi. :: Dönüş değeri tipi
+Java'da bir metodu çağırmanın diğer adı. :: Çağırma (invoking)
+Java'da niteleyiciler, dönüş tipi, ad ve parametrelerle bir metot tanımının ilk satırı. :: Metot başlığı
+Java'da bir metodun süslü parantezleri arasındaki deyimler. :: Metot gövdesi
+Java'da public static int max(int num1, int num2) başındaki iki niteleyici. :: public static
+Java'da bir metodun içinde tanımlanan değişken. :: Yerel değişken (local variable)
+Java'da bir programın, bir değişkene başvurulabilen kısmı. :: Kapsam (scope)
+Java'da argümanların geçirilme biçimi: argümanın değeri parametreye kopyalanır. :: Değerle geçirme (pass-by-value)
+Java'da bir sınıfta aynı adlı ama farklı parametre listeli iki metot bulunması. :: Metotları aşırı yükleme (overloading)
+Java'da aşırı yüklenmiş iki metotla eşit derecede eşleşip derleme hatasına yol açan çağrı. :: Belirsiz çağrı (ambiguous invocation)
+Java'da çalışan her metodun parametrelerini ve yerel değişkenlerini saklayan bellek yapısı. :: Çağrı yığını (call stack)
+Java'da tek bir metot çağrısı için çağrı yığınına itilen bellek bloğu. :: Aktivasyon kaydı (yığın çerçevesi, stack frame)
+Java'da büyük bir programı küçük alt problemlere bölen "böl ve yönet" yaklaşımı. :: Adım adım iyileştirme (stepwise refinement)
+Java'da slaytların, çağıranın görmesi gerekmeyen gizli ayrıntı olarak metot gövdesi için kullandığı benzetme. :: Kara kutu (black box)
+Java'da gerçekleştirimi kullanıcıdan gizleyen metot faydası. :: Bilgi gizleme (information hiding)
+Java'da metotların faydası şöyle özetlenir: bir metodu bir kez yaz, her yerde yeniden ___. :: Kullan (reuse)
+Java'da slaytlarda iki sayıdan büyüğünü döndüren metodun adı. :: max
+Java'da çağırana bir değer geri veren metot. :: Değer döndüren metot
+Java'da dönüş tipi void olan metot. :: Void metot
+Java'da bir parametre listesindeki parametreleri ayıran noktalama işareti. :: Virgül
+Java'da main'in slaytlardaki metotları nesne oluşturmadan çağırmasını sağlayan niteleyici. :: static
+Java'da RandomCharacter sınıfının rastgele bir rakam karakteri döndüren metodu. :: getRandomDigitCharacter
+Java'da slaytlarda getRandomLowerCaseLetter metodunu içeren sınıf. :: RandomCharacter
+Java'da bir programın çalışmaya başladığı metot. :: main
+Java'da argümanların, sayı ve sıra dışında parametreleriyle uyuşması gereken şey. :: Tip (uyumlu bir tip)
+Java'da değer döndüren bir metot döndürmeden sonuna ulaşabiliyorsa çıkan derleme hatası. :: Missing return statement (eksik return deyimi)
+Java'da onaltılık (hexadecimal) sayıların kullandığı sayı tabanı. :: 16
+Java'da onaltılık A basamağının onluk değeri. :: 10
+Java'da onaltılık F basamağının onluk değeri. :: 15
+Java'da adım adım iyileştirme ile bir ayın takvimini yazdıran vaka çalışması. :: PrintCalendar
+Java'da slaytlarda ücret oranı ve çalışılan saatten maaş hesaplayan metodun adı. :: Pay
+Java'da bir yerel değişkenin kapsamının başladığı nokta. :: Tanımlandığı yerde
+Java'da bir yerel değişkenin kapsamının bittiği nokta. :: İçinde bulunduğu bloğun sonunda
+Java'da bir yerel değişken kullanılmadan önce ___ olmalıdır. :: Tanımlanmış (declared)
+Java'da int döndürüyorsa public static ___ max(int num1, int num2) içine yazılacak dönüş tipi. :: int
+Java'da metot başlığında metot adından sonraki parantezlerin içindeki liste. :: Parametre listesi
+Java'da kendini çağıran metot. :: Özyinelemeli metot (recursive method)
+Java'da rastgele karakter vaka çalışmasındaki en büyük Unicode değeri, onaltılık olarak. :: FFFF
+Java'da rastgele karakter vaka çalışmasındaki en büyük Unicode değeri, onluk olarak. :: 65535
+Java'da bir sayıyı karaktere çeviren tip dönüşümü: (___)('a' + 2). :: char
+Java'da public static int max(int num1, int num2) metodunun imzası. :: max(int num1, int num2)
+Java'da bir metodun tek bir return deyimiyle doğrudan döndürebileceği değer sayısı. :: Bir
+Java'da kaliteyi artırmak için bir programı ayrı metotlara bölmenin adı. :: Kodu modülerleştirme
+Java'da hem max(int, double) hem max(double, int) varken max(1, 2) gibi bir çağrının hata türü. :: Derleme hatası
+Bu Java metot başlığında C ile işaretli kısım nedir? {img:java-header.svg} :: Metot adı
+## 200
+Java'da myPrintln(String message, int n) message'ı n kez yazdırıyorsa myPrintln("Welcome to Java", 5) ne yazdırır? :: "Welcome to Java" beş kez, her biri ayrı satırda
+Java'da myPrintln(String message, int n) için myPrintln(5, "Computer Science") derlenir mi? :: Hayır (argümanlar yanlış sırada)
+Java'da myPrintln(String message, int n) için myPrintln("Computer Science") derlenir mi? :: Hayır (bir argüman eksik)
+Java'da slaytlardaki max metodunun max(3, 7) için döndürdüğü değer. :: 7
+Java'da slaytlardaki i1'den i2'ye kadar tam sayıları toplayan metot için sum(1, 10) değeri. :: 55
+Java'da slaytlardaki i1'den i2'ye kadar tam sayıları toplayan metot için sum(20, 30) değeri. :: 275
+Java'da slaytlardaki i1'den i2'ye kadar tam sayıları toplayan metot için sum(35, 45) değeri. :: 440
+Java'da slaytlardaki değerle geçirme örneğinde x 1 iken ve metot n parametresine 1 eklerken, çağrıdan sonra x'in değeri. :: 1
+Java'da slaytlardaki değerle geçirme örneğinde x 1 iken ve metot n'ye 1 eklerken, metodun içindeki n'nin değeri. :: 2
+Java'da public static double max(double num1, double num2) metodunun dönüş tipi. :: double
+Java'da hem max(int, int) hem max(double, double) varken max(3, 4) için çalışan max. :: max(int, int)
+Java'da hem max(int, int) hem max(double, double) varken max(3.0, 4) için çalışan max. :: max(double, double)
+Java'da max(double num1, double num2) ile System.out.println(max(3, 4.0)) çıktısı. :: 4.0
+Java'da yalnızca max(int, double) ve max(double, int) varken max(1, 2) çağrısının sonucu. :: Derleme hatası (belirsiz çağrı)
+Java'da slaytlardaki Pay metodunun 10 ücret oranı ve 40 saat için sonucu. :: 400.0
+Java'da slaytlardaki Pay metodunun 10 ücret oranı ve 30 saat için sonucu. :: 300.0
+Java'da slaytlardaki Pay metodunun 40 saati aşan saatlere uyguladığı fazla mesai çarpanı. :: 1.5
+Java'da slaytlardaki Pay metodunda fazla mesai başlamadan önceki saat sayısı. :: 40
+Java'da onaltılık 1B sayısının onluk değeri. :: 27
+Java'da onaltılık FF sayısının onluk değeri. :: 255
+Java'da onaltılık 10 sayısının onluk değeri. :: 16
+Java'da RandomCharacter sınıfının rastgele bir büyük harf döndüren metodu. :: getRandomUpperCaseLetter
+Java'da getRandomLowerCaseLetter() metodunun getRandomCharacter'a geçirdiği iki argüman. :: 'a' ve 'z'
+Java'da argümansız getRandomCharacter() metodunun getRandomCharacter(char, char)'a geçirdiği iki argüman. :: '\u0000' ve '￿'
+Java'da şu ifadenin değeri: 'z' - 'a' + 1. :: 26
+Java'da getRandomCharacter('0', '9') çağrısının her zaman döndürdüğü karakter türü. :: Bir rakam karakteri
+Java'da getRandomCharacter('A', 'Z') çağrısının döndürdüğü karakter türü. :: Bir büyük harf
+Java'da bir int alıp true veya false döndüren, isEven adlı public static bir metodun başlığı. :: public static boolean isEven(int n)
+Java'da true veya false döndüren bir metodun dönüş tipi. :: boolean
+Java'da slaytlardaki incorrectMethod'un, metotta zaten tanımlı x varken bir for döngüsü içinde int x = 0 tanımlamasındaki sorun. :: Derleme hatası (x iç içe bloklarda iki kez tanımlanmış)
+Java'da bir metot, iç içe olmayan iki ayrı for döngüsünde for (int i ...) tanımlayabilir mi? :: Evet
+Java'da slaytlardaki max metodunun max(-3, -8) için döndürdüğü değer. :: -3
+Java'da aktivasyon kaydı çağrı yığınının en üstünde olan metot. :: O anda çalışan (en son çağrılan) metot
+Java'da bir metot döndüğünde onun aktivasyon kaydına ne olur? :: Çağrı yığınından çıkarılır (pop)
+Java'da slaytlardaki RandomCharacter sınıfında getRandomCharacter adlı metot sayısı. :: 2 (aşırı yüklenmiş)
+Java'da static char after(char c) { return (char)(c + 1); } iken System.out.println(after('a')) çıktısı. :: b
+Java'da static int code(char c) { return c + 1; } iken System.out.println(code('a')) çıktısı. :: 98
+Java'da slaytlardaki i1'den i2'ye kadar tam sayıları toplayan metotla System.out.println(sum(5, 5)) çıktısı. :: 5
+Java'da slaytlardaki i1'den i2'ye kadar tam sayıları toplayan metotla System.out.println(sum(10, 1)) çıktısı. :: 0
+Java'da değer döndüren bir metodun her yolda ulaşabilmesi gereken return deyimi sayısı. :: En az bir
+Java'da void bir metot içinde değersiz return; ne yapar? :: Metodu erken bitirir
+Java'da void bir metot içinde return 5; yazılabilir mi? :: Hayır (derleme hatası)
+Java'da max(i, j) çağrısında i ve j değişkenlerinin adı. :: Gerçek parametreler (argümanlar)
+Java'da void increment(int n) { n++; } iken int i = 5; increment(i); sonrasında i'nin değeri. :: 5
+Java'da public static double Pay(int x, int y) metodundaki biçimsel parametre sayısı. :: 2
+Java'da şu ifadenin değeri: Math.pow(2, 10). :: 1024.0
+Java'da Math.max(4, 9) çağrısının döndürdüğü değer. :: 9
+Java'da slaytlardaki i1'den i2'ye kadar tam sayıları toplayan metotla sum(1, 3) + sum(4, 6) değeri. :: 21
+Java'da static int roll() { return (int)(Math.random() * 6) + 1; } iken roll() metodunun döndürebileceği en küçük değer. :: 1
+Java'da slaytlardaki Pay metodunun imzası. :: Pay(int x, int y)
+Java'da değer döndüren bir metot, değeri yok sayılarak tek başına bir deyim olarak çağrılabilir mi? :: Evet
+Bu Java metot başlığında A ile işaretli kısım nedir? {img:java-header.svg} :: Niteleyiciler (modifiers)
+Bu Java metot başlığında B ile işaretli kısım nedir? {img:java-header.svg} :: Dönüş değeri tipi
+## 300
+Java'da slaytlardaki Pay metodunun 10 ücret oranı ve 50 saat için sonucu. :: 550.0
+Java'da slaytlardaki Pay metodunun 20 ücret oranı ve 45 saat için sonucu. :: 950.0
+Java'da slaytlardaki Pay metodunun 12 ücret oranı ve 41 saat için sonucu. :: 498.0
+Java'da slaytlardaki vaka çalışmasından onaltılık ABCD sayısının onluk değeri. :: 43981
+Java'da slaytların onaltılık ABCD'yi hesaplamak için kullandığı iç içe (Horner) biçim. :: ((A*16 + B)*16 + C)*16 + D
+Java'da onaltılık 7F sayısının onluk değeri. :: 127
+Java'da onaltılık 100 sayısının onluk değeri. :: 256
+Java'da onaltılık 2A sayısının onluk değeri. :: 42
+Java'da onaltılık bir harfi değerine çevirmek için kullanılan 'F' - 'A' + 10 ifadesinin değeri. :: 15
+Java'da static int digit(char c) { return c - '0'; } iken digit('7') çağrısının döndürdüğü değer. :: 7
+Java'da static void m(int n) { n = n * 2; } iken int x = 3; m(x); System.out.print(x); çıktısı. :: 3
+Java'da static int m(int n) { return n * 2; } iken int x = 3; x = m(x); System.out.print(x); çıktısı. :: 6
+Java'da swap(int a, int b) iki parametresini yer değiştiriyorsa, x = 1, y = 2 iken swap(x, y) sonrasında x ve y. :: x = 1, y = 2 (değişmez)
+Java'da (char)('a' + Math.random() * ('z' - 'a' + 1)) ne üretir? :: Rastgele bir küçük harf
+Java'da slaytlardaki, ch1 ile ch2 arasında rastgele bir karakter veren genel ifade. :: (char)(ch1 + Math.random() * (ch2 - ch1 + 1))
+Java'da slaytların (int)(Math.random() * (65535 + 1)) ifadesinde 1 eklemesinin nedeni. :: Math.random() 1.0'a hiç ulaşmaz, böylece 65535 de dahil olur
+Java'da static int sign(int n) { if (n > 0) return 1; else if (n == 0) return 0; else if (n < 0) return -1; } metodundaki sorun. :: Derleme hatası: missing return statement
+Java'da son dalı else if (n < 0) return -1; olan değer döndüren bir metot için slaytların düzeltmesi. :: if (n < 0) kısmını silip her zaman döndüren düz bir else bırakmak
+Java'da slaytlardaki max ile System.out.println(max(max(3, 9), 5)) çıktısı. :: 9
+Java'da slaytlardaki daha iyi çözümde 1'den 10'a kadar toplamı yazdıran çağrı. :: sum(1, 10)
+Java'da slaytlardaki sum metodunun döngü gövdesi sum(35, 45) için kaç kez çalışır? :: 11
+Java'da m(long x) ve m(double x) varken m(5) için çalışan aşırı yükleme. :: m(long x)
+Java'da m(int x) ve m(double x) varken m('a') için çalışan aşırı yükleme. :: m(int x)
+Java'da int max(int a, int b) ve double max(int a, int b) aynı sınıfta birlikte bulunabilir mi? :: Hayır (yalnızca farklı dönüş tipi aşırı yükleme sayılmaz)
+Java'da void f(int a, double b) ve void f(double a, int b) aynı sınıfta birlikte bulunabilir mi? :: Evet (parametre listeleri farklı)
+Java'da static int f(int x) { return x * x + 1; } iken System.out.print(f(f(1))) çıktısı. :: 5
+Java'da static int f(int x) { return x * x + 1; } iken System.out.print(f(3) + f(0)) çıktısı. :: 11
+Java'da static void p(int n) { if (n > 0) { System.out.print(n); p(n - 1); } } iken p(3) çıktısı. :: 321
+Java'da main, max(i, j) çalıştırırken çağrı yığınındaki aktivasyon kaydı sayısı. :: 2
+Java'da slaytlardaki çağrı yığını izlemesinde max'in aktivasyon kaydında saklanan değişkenler. :: num1, num2 ve result
+Java'da slaytlardaki çağrı yığını izlemesinde main'in aktivasyon kaydında saklanan değişkenler. :: i, j, k (ve args)
+Java'da slaytlardaki çağrı yığını izlemesinde i = 5, j = 2 ve k = max(i, j) iken k'ye atanan değer. :: 5
+Java'da inc(int n), n + 1 döndürüyorsa int x = 1; System.out.print(x + " " + inc(x) + " " + x); çıktısı. :: 1 2 1
+Java'da static char toChar(int n) { return (char) n; } iken System.out.print(toChar(66)) çıktısı. :: B
+Java'da getRandomUpperCaseLetter() metodunun döndürebileceği alfabedeki son harf. :: Z
+Java'da static void f() { { int a = 1; } System.out.print(a); } kodundaki sorun. :: Derleme hatası (a kapsam dışında)
+Java'da bir metot, iç içe olmayan iki kardeş blokta int x tanımlayabilir mi? :: Evet
+Java'da static double avg(int a, int b) { return (a + b) / 2; } iken System.out.print(avg(3, 4)) çıktısı. :: 3.0
+Java'da avg(int a, int b), (a + b) / 2.0 döndürüyorsa avg(3, 4) değeri. :: 3.5
+Java'da static int sq(int n) { return n * n; } iken System.out.print(sq(2 + 3)) çıktısı. :: 25
+Java'da sq(n), n * n döndürüyorsa System.out.print("" + sq(2) + sq(3)) çıktısı. :: 49
+Java'da sq(n), n * n döndürüyorsa System.out.print(sq(2) + sq(3) + "") çıktısı. :: 13
+Java'da program yukarıdan aşağıya kurulurken önce yazılan basit yer tutucu metotların adı. :: Taslak metotlar (stubs)
+Java'da adım adım iyileştirmeyle yapılmış bir tasarımı gerçekleştirmenin iki yolu. :: Yukarıdan aşağıya ve aşağıdan yukarıya (top-down, bottom-up)
+Java'da main a'yı, a da b'yi çağırıp b çalışırken çağrı yığınındaki aktivasyon kaydı sayısı. :: 3
+Java'da bir karakterin bir string'de kaç kez geçtiğini sayan metot için count("banana", 'a') değeri. :: 3
+Java'da onaltılık 3E8 sayısının onluk değeri. :: 1000
+Java'da void f(int a), void f(int b) ve void f(double a) arasındaki farklı imza sayısı. :: 2
+Java'da sub(int a, int b), a - b döndürüyorsa System.out.print(sub(sub(10, 3), 2)) çıktısı. :: 5
+Java'da getRandomCharacter('a', 'a') çağrısının her zaman döndürdüğü karakter. :: 'a'
+Java'da doğru yazılmış bir asallık sınama metodu için System.out.print(isPrime(1)) çıktısı. :: false
+Bu Java metot başlığında D ile işaretli kısım nedir? {img:java-header.svg} :: Biçimsel parametreler (parametre listesi)
+## 400
+Java'da onaltılık 1000 sayısının onluk değeri. :: 4096
+Java'da onaltılık C0DE sayısının onluk değeri. :: 49374
+Java'da onaltılık FACE sayısının onluk değeri. :: 64206
+Java'da slaytlardaki Pay metodunun 15 ücret oranı ve 60 saat için sonucu. :: 1050.0
+Java'da int x ile int y çarpımını double'da saklayan slaytlardaki Pay metodunun 7 ücret oranı ve 40 saat için yazdırdığı sonuç. :: 280.0
+Java'da m(double x) ve m(Integer x) varken m(5) için çalışan aşırı yükleme. :: m(double x) (genişletme, kutulamayı yener)
+Java'da m(int a, double b) ve m(double a, double b) varken m(5, 5) için çalışan aşırı yükleme. :: m(int a, double b) (en özel olan)
+Java'da static int f(int n) { int r = 0; for (int i = 1; i <= n; i++) r += i; return r; } iken System.out.print(f(f(3))) çıktısı. :: 21
+Java'da static int m(int a) { a += 5; return a * 2; } iken int a = 1; int b = m(a); System.out.print(a + " " + b); çıktısı. :: 1 12
+Java'da static void m(int x) { x = 10; System.out.print(x); } iken int x = 5; m(x); System.out.print(x); çıktısı. :: 105
+Java'da hi(n) n kez "Hi" yazdırıyorsa for (int i = 1; i <= 3; i++) hi(i); kodunda "Hi" kaç kez yazdırılır? :: 6
+Java'da static int g(int n) { return n % 2 == 0 ? n / 2 : 3 * n + 1; } iken System.out.print(g(g(g(7)))) çıktısı. :: 34
+Java'da isEven(n), n % 2 == 0 döndürüyorsa System.out.print(isEven(-4) + " " + isEven(-3)) çıktısı. :: true false
+Java'da static boolean isOdd(int n) { return n % 2 == 1; } iken isOdd(-3) değeri. :: false (-3 % 2 sonucu -1)
+Java'da (int)(Math.random() * 100) + 50 ifadesinin verebileceği en büyük değer. :: 149
+Java'da ch1 = 'a', ch2 = 'c' için (int)(ch1 + Math.random() * (ch2 - ch1 + 1)) ifadesinin int değer aralığı. :: 97 ile 99 arası
+Java'da yalnızca max(int num1, double num2) tanımlıyken max(1, 2) derlenir mi? :: Evet (2, double'a genişletilir)
+Java'da yalnızca double max(int num1, double num2) tanımlıyken System.out.println(max(1, 2)) çıktısı. :: 2.0
+Java'da twice(n), 2 * n döndürüyorsa int x = 2; x = twice(x) + twice(x); System.out.print(x); çıktısı. :: 8
+Java'da next() ++counter döndürüyor ve counter 0'dan başlıyorsa System.out.print(next() + next() * next()) çıktısı. :: 7
+Java'da next() ++counter döndürüyor ve counter 0'dan başlıyorsa System.out.print(next() - next()) çıktısı. :: -1
+Java'da onaltılık 1A3 sayısının onluk değeri. :: 419
+Java'da slaytlardaki Horner metodu onaltılık ABCD'yi çevirirken "AB" işlendikten sonraki ara değer. :: 171
+Java'da slaytlardaki Horner metodu onaltılık ABCD'yi çevirirken "ABC" işlendikten sonraki ara değer. :: 2748
+Java'da static double half(int n) { return n / 2; } iken System.out.print(half(7)) çıktısı. :: 3.0
+Java'da static int half(double d) { return (int) d / 2; } iken System.out.print(half(7.9)) çıktısı. :: 3
+Java'da show(double d) "double", show(int i) "int" yazdırıyorsa show('A') çıktısı. :: int
+Java'da show(double d) "double", show(int i) "int" yazdırıyorsa show(5L) çıktısı. :: double
+Java'da show(double d) "double", show(int i) "int" yazdırıyorsa show(5.0f) çıktısı. :: double
+Java'da f(int a, int b), f(int x, int y), f(int a, double b) ve f(double a, int b) arasındaki farklı imza sayısı. :: 3
+Java'da static int f(int a, int b) { return a * 10 + b; } iken System.out.print(f(f(1, 2), 3)) çıktısı. :: 123
+Java'da static int f(int n) { if (n <= 1) return 1; return n * f(n - 1); } iken System.out.print(f(5)) çıktısı. :: 120
+Java'da add(a, b), a + b döndürüyorsa int i = 0; System.out.print(add(i++, i++)); çıktısı. :: 1
+Java'da sub(a, b), a - b döndürüyorsa int i = 5; System.out.print(sub(i, ++i)); çıktısı. :: -1
+Java'da slaytlardaki Pay programının 10 ücret oranı ve 44 saat için yazdırdığı maaş. :: 460.0
+Java'da slaytlardaki Pay(int x, int y) için Pay(10.5, 40) çağrısının sonucu. :: Derleme hatası (double, int parametreye geçirilemez)
+Java'da slaytlardaki Pay(int x, int y) için System.out.print(Pay('A', 1)) çıktısı. :: 65.0
+Java'da main f(4)'ü çağırıyor ve f(n), n 0 olana dek f(n - 1)'i çağırıyorsa, en derin noktada yığındaki aktivasyon kaydı sayısı. :: 6
+Java'da bir metot kendini durmadan çağırıp hiç bitmediğinde fırlatılan hata. :: StackOverflowError
+Java'da static void m(int n) { n++; System.out.print(n); } iken int n = 1; m(n); m(n); System.out.print(n); çıktısı. :: 221
+Java'da static int m(int n) { return ++n; } iken int n = 1; n = m(n); n = m(n); System.out.print(n); çıktısı. :: 3
+Java'da onaltılık çevirme metodunda kullanılan Character.toUpperCase('b') - 'A' + 10 ifadesinin değeri. :: 11
+Java'da şu ifadenin değeri: Integer.parseInt("FF", 16). :: 255
+Java'da şu ifadenin değeri: Integer.toHexString(255). :: ff
+Java'da şu ifadenin değeri: Integer.toHexString(43981). :: abcd
+Java'da bir metodun yerel değişkeni, metodun iki çağrısı arasında değerini korur mu? :: Hayır (her çağrıda yeniden oluşturulur)
+Java'da getRandomLowerCaseLetter() metodunun döndürebileceği farklı karakter sayısı. :: 26
+Java'da getRandomCharacter('0', '9') çağrısının döndürebileceği farklı karakter sayısı. :: 10
+Java'da static int f(int x) { x = x * 2; return x; } iken int a = 4; f(a); System.out.print(a); çıktısı. :: 4
+Java'da slaytlardaki Pay metodunda x = 9 ve y = 41 için Pay(x, y) değeri. :: 373.5
+## 500
+Java'da hem max(int, double) hem max(double, int) varken max(1, 2) çağrısının derleme hatası olmasının nedeni. :: Metotlardan hiçbiri diğerinden daha özel değil
+Java'da m(long x) ve m(Integer x) varken m(5) için çalışan aşırı yükleme. :: m(long x)
+Java'da m(Object x) ve m(double x) varken m(5) için çalışan aşırı yükleme. :: m(double x)
+Java'da m(Integer x) ve m(int... x) varken m(5) için çalışan aşırı yükleme. :: m(Integer x) (kutulama, varargs'tan önce denenir)
+Java'da m(String s) ve m(Object o) varken m(null) için çalışan aşırı yükleme. :: m(String s) (en özel olan)
+Java'da m(String s) ve m(Integer i) varken m(null) çağrısının sonucu. :: Derleme hatası (belirsiz)
+Java'da static int f(int n) { while (true) { if (n > 0) return n; n++; } } iken f(-2) değeri. :: 1 (derlenir, çünkü while (true) sonuna hiç düşmez)
+Java'da static int f(boolean b) { if (b) return 1; if (!b) return 0; } derlenir mi? :: Hayır (missing return statement)
+Java'da static int f(int n) { return n == 0 ? 0 : n % 10 + f(n / 10); } iken System.out.print(f(9876)) çıktısı. :: 30
+Java'da static String bin(int n) { return n < 2 ? "" + n : bin(n / 2) + n % 2; } iken System.out.print(bin(19)) çıktısı. :: 10011
+Java'da static int f() { c += 2; return c; } ve c 0'dan başlıyorken System.out.print(f() * f() - f()) çıktısı. :: 2
+Java'da static int a(int x) { System.out.print("a"); return x; } iken System.out.print(a(1) + a(2)) çıktısı. :: aa3
+Java'da f() F yazıp false, t() T yazıp true döndürüyorsa if (f() && t()) System.out.print("!"); çıktısı. :: F
+Java'da t() T yazıp true, f() F yazıp false döndürüyorsa if (t() || f()) System.out.print("!"); çıktısı. :: T!
+Java'da onaltılık 7FFFFFFF sayısının onluk değeri. :: 2147483647 (Integer.MAX_VALUE)
+Java'da Integer.parseInt("FFFFFFFF", 16) çağrısının sonucu. :: NumberFormatException (int için fazla büyük)
+Java'da şu ifadenin değeri: (int) Long.parseLong("FFFFFFFF", 16). :: -1
+Java'da slaytlardaki Pay metodunun 3 ücret oranı ve 43 saat için sonucu. :: 133.5
+Java'da slaytlardaki Pay metodunun 10 ücret oranı ve -5 saat için sonucu. :: -50.0
+Java'da p = x*y'yi int'lerle hesaplayan slaytlardaki Pay metodu için System.out.print(Pay(100000000, 40)) çıktısı. :: -2.94967296E8 (int taşması)
+Java'da static void m(String s) { s = s + "!"; } iken String t = "Hi"; m(t); System.out.print(t); çıktısı. :: Hi
+Java'da m "!" ekliyorsa StringBuilder sb = new StringBuilder("Hi"); m(sb); System.out.print(sb); çıktısı. :: Hi!
+Java'da fib(n) = fib(n - 1) + fib(n - 2) ve temel durum n < 2 iken main saf fib(4)'ü çağırınca en derin noktadaki aktivasyon kaydı sayısı. :: 5
+Java'da saf özyinelemeli fib(5)'in, ilk çağrı dahil yaptığı toplam fib çağrısı sayısı. :: 15
+Java'da static int f(int n) { if (n == 0) return 0; return f(n - 1) + n; } iken System.out.print(f(100)) çıktısı. :: 5050
+Java'da pr(int) I, pr(long) L, pr(double) D yazdırıyorsa pr(3); pr(3L); pr(3f); çıktısı. :: ILD
+Java'da pr(int) I, pr(long) L, pr(double) D yazdırıyorsa pr('3'); pr((byte) 3); pr(3.0); çıktısı. :: IID
+Java'da şunun çıktısı: System.out.println(Math.max(1, 2.0)). :: 2.0
+Java'da int m(int x) ve double m(double x) ikisi de x döndürüyorsa System.out.print(m(5 / 2) + m(5 / 2.0)) çıktısı. :: 4.5
+Java'da + 1 eksik olan (char)('a' + Math.random() * ('z' - 'a')) ifadesinin üretebileceği karakterler. :: 'a' ile 'y' arası ('z' hiç çıkmaz)
+Java'da static int x = 10; ve static void f() { int x = 5; x++; } iken f(); System.out.print(x); çıktısı. :: 10
+Java'da static void f() { int x = 1; { int x = 2; } } derlenir mi? :: Hayır (x iç blokta yeniden tanımlanmış)
+Java'da static void f() { { int x = 1; } int x = 2; } derlenir mi? :: Evet (ilk x zaten kapsam dışında)
+Java'da static void f() { for (int i = 0; i < 3; i++) { } int i = 5; } derlenir mi? :: Evet
+Java'da static void f() { int i = 5; for (int i = 0; i < 3; i++) { } } derlenir mi? :: Hayır (i zaten tanımlı)
+Java'da static int f(int x) { return x++; } iken System.out.print(f(5)) çıktısı. :: 5
+Java'da static int f(int x) { return x++ + ++x; } iken System.out.print(f(5)) çıktısı. :: 12
+Java'da static void p(int n) { if (n <= 0) return; System.out.print("x"); p(n - 1); p(n - 1); } iken p(3) için "x" kaç kez yazdırılır? :: 7
+Java'da static void p(int n) { if (n > 0) { p(n - 1); System.out.print(n); } } iken p(3) çıktısı. :: 123
+Java'da static void p(int n) { if (n > 0) { System.out.print(n); p(n - 2); System.out.print(n); } } iken p(3) çıktısı. :: 3113
+Java'da şu ifadenin değeri: Integer.toHexString(65535). :: ffff
+Java'da şu ifadenin değeri: Integer.toHexString(-1). :: ffffffff
+Java'da int f(int a) ve int f(final int a) aynı sınıfta birlikte bulunabilir mi? :: Hayır (imzaları aynı)
+Java'da static long f(long x) { return x * 10; } ve static int f(double x) { return 1; } varken System.out.print(f(2)) çıktısı. :: 20
+Java'da static char next(char c) { return (char)(c + 1); } iken System.out.print(next('z')) çıktısı. :: {
+Java'da next(char c), (char)(c + 1) döndürüyorsa System.out.print(next('A') + next('B')) çıktısı. :: 133
+Java'da next(char c), (char)(c + 1) döndürüyorsa System.out.print("" + next('A') + next('B')) çıktısı. :: BC
+Java'da onaltılıktan onluğa çeviren bir metodun "FFF" için döndürdüğü değer. :: 4095
+Java'da ders kitabındaki PrintCalendar'ın saymaya başladığı 1 Ocak 1800 tarihinin haftanın günü. :: Çarşamba
+Java'da PrintCalendar vaka çalışmasında kullanılan artık yıl sınaması. :: year % 400 == 0 || (year % 4 == 0 && year % 100 != 0)
+Java'da onaltılık "ABCD" çevrilirken soldan sağa Horner döngüsünün ilk işlediği basamak. :: A (en soldaki basamak)
