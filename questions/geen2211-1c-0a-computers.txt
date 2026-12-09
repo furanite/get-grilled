@@ -42,11 +42,11 @@ The software that translates a high-level program into machine language. :: Comp
 The file holding the code you write, given to the compiler as input. :: Source file
 The grammar rules of a programming language. :: Syntax
 IDE stands for this. :: Integrated development environment
-The tiny piece of silicon that holds a whole processor today. :: Chip
+Modern computers pack the entire circuitry of the processor into this small part. :: Chip
 The first large-scale general-purpose electronic digital computer, completed in 1946. :: ENIAC
 The electronic part early computers used as their basic component. :: Vacuum tube
 The large computers that run real-time transaction systems such as airline bookings. :: Mainframe computers
-The fastest computers, used for weather forecasting and research. :: Supercomputers
+The category of computer the slides list for various research laboratories. :: Supercomputers
 Desktop PCs, laptops and smartphones belong to this category of computer. :: Personal computers
 A machine that hands out cash from your bank account, known by three letters. :: ATM
 The four basic arithmetic operations a CPU performs: addition, subtraction, multiplication and this. :: Division
@@ -55,7 +55,7 @@ Breaking into other people's computers or secure databases. :: Hacking
 Submitting another person's work as your own. :: Plagiarism
 The illegal copying of software for use on another computer. :: Software piracy
 The step-by-step plan for solving a problem, before it becomes code. :: Algorithm
-Finding and fixing errors in a program. :: Debugging
+The storage unit abbreviated KB in the slides' storage capacity chart. :: Kilobyte
 Name the part of the computer marked A in this diagram, where data comes in. {img:computer-parts.svg} :: Input devices
 Name the part marked B in this diagram of a computer, the "brain" that runs the instructions. {img:computer-parts.svg} :: CPU (central processing unit)
 
@@ -106,7 +106,7 @@ Programmers must respect this right when they see sensitive personal data. :: Pr
 Running a program with different sets of data to make sure it works. :: Testing
 Changing a finished program to remove errors found later. :: Maintenance
 In the software development method, this step identifies inputs, outputs and constraints. :: Analyzing the problem
-Checking an algorithm by hand, step by step, before coding it. :: Desk check
+Along with stepwise refinement, this check is listed under "Design the algorithm" in the software development method. :: Desk check
 Breaking each step of an algorithm into smaller, more detailed steps. :: Stepwise refinement
 In the miles-to-kilometres case study, this is the input. :: Distance in miles
 In the miles-to-kilometres case study, this is the output. :: Distance in kilometres
@@ -145,7 +145,7 @@ Application software is usually installed on this part of the computer. :: The h
 High-level languages combine algebraic expressions with symbols from this language. :: English
 Assembly language is more readable than machine language because this can be given names. :: Variables (memory cells)
 Writing programs as long binary numbers made early programming this. :: Very difficult
-The language the course names as making programming much easier than binary codes. :: C
+The language the course names as making programming much easier than binary codes. :: C (high-level languages)
 Entering, translating and running a program: the source file goes to this program first. :: Compiler
 The compiler's output goes to this program next. :: Linker
 The program that copies an executable into memory to run it. :: Loader
@@ -162,11 +162,11 @@ Keeping account details secret is listed in the slides under "Misuse of a comput
 Watches, cellphones, GPS systems and cameras contain computer chips because chips are small and this. :: Affordable
 Corporate reservation systems for motels, airlines and car rentals run on these computers. :: Mainframes
 Microwave ovens and automobiles are given as proof that almost every part of life depends on these. :: Computers
-The quantity measured in a storage capacity chart: kilobyte, megabyte, gigabyte and so on. :: Storage capacity
-One kilobyte is about this many bytes. :: 1,000 (exactly 1,024)
+Kilobyte, megabyte, gigabyte and terabyte are units for measuring this. :: Storage capacity
+One kilobyte is about this many bytes. :: 1,024 (2 to the power 10; about 1,000)
 
 ## 400
-In the water bill example, the analysis step identifies these two things first. :: The inputs and outputs (the data requirements)
+In the slides' water bill example, the input data entered at Step 1. :: Meter readings
 The memory unit in the slides' diagram: a sequence of these, each with an address. :: Memory cells
 A computer storing the program in the same memory as its data is following this concept, named in the slides. :: Stored program concept
 Reading a memory cell twice in a row gives the same value, because retrieving does not do this. :: Destroy the contents
@@ -177,13 +177,13 @@ A smartphone, a supercomputer and a mainframe: the one used for weather forecast
 An ATM is given in the slides as an example of a terminal for this kind of computer. :: Mainframe
 ENIAC filled a space of 30 feet by this many feet. :: 50
 The first electronic computer was built in this decade. :: 1930s
-Input, processing, output and this are the four major operations of a computer. :: Storage
+In the water bill diagram, the program stored in memory for computing the bill is written in this language. :: Machine language
 The kind of software a word processor is, as opposed to an operating system. :: Application software
 A language understood by a specific CPU and not standardized. :: Machine language
 A high-level language program is called this before it is compiled. :: Source code
 An executable is created by the linker after it resolves these between object files. :: Cross-references
 The file the linker needs from the compiler. :: Object file
-The tools in an IDE for finding errors are usually called this. :: Debugger
+Besides a compiler and a linker, an IDE includes tools for finding errors and this program that starts execution. :: Loader
 In the case study, refining "convert the distance" adds this detail. :: Distance in km is 1.609 times the distance in miles
 The case study's three algorithm steps: get the miles, convert, and this. :: Display the distance in kilometres
 Using a few test values to verify the miles program is this step. :: Testing
@@ -194,7 +194,7 @@ Outstanding problem solvers, according to the slides, are not discouraged by thi
 A programmer who uses confidential health records for personal benefit breaks this. :: Professional ethics
 Copying a friend's program, changing variable names and handing it in. :: Plagiarism
 Installing a paid program bought by your friend on your own laptop without a licence. :: Software piracy
-A program that copies itself across a network without being attached to a file. :: Worm
+Under "Computer Hacking", the slides list two kinds of harmful code: the virus and this. :: Worm
 The OS part that starts loading the rest of the OS from disk. :: Boot instructions in ROM
 The OS feature that asks for a username and password on a shared computer. :: User authorization
 A computer with no operating system cannot do this when switched on. :: Boot (load and run programs)
@@ -205,14 +205,14 @@ A scanner is this kind of device. :: Input device
 A hard drive is this kind of device. :: Storage device (secondary storage)
 A modem does this to digital data before sending it on a phone line. :: Modulates it (turns it into an analog signal)
 A modem does this to the analog signal it receives. :: Demodulates it (turns it back into digital data)
-The Internet is the largest example of this kind of network. :: WAN
+A network that joins the LANs of offices in several cities is this kind. :: WAN
 Your home Wi-Fi with a laptop and a printer forms this kind of network. :: LAN
 The number of distinct values a single bit can hold. :: 2
-The number of distinct values one byte can hold. :: 256
+In the slides' memory diagram, the contents stored at address 4. :: H
 The number of bits in 4 bytes. :: 32
 The number of bytes in 64 bits. :: 8
 Compilers check a program for these before it can run. :: Syntax errors
-A program with no syntax errors may still give wrong answers if this is wrong. :: The logic
+In the slides' memory diagram with addresses 0 to 999, the number of memory cells. :: 1,000
 Rewriting each algorithm step as a C statement belongs to this step. :: Implementation
 The slides warn that programmers may have access to large databases about finance, health and this. :: Personal details
 The kind of computer languages C, C++ and Python are, unlike assembly. :: High-level
@@ -227,10 +227,10 @@ The memory that holds the instructions for loading the rest of the OS from disk.
 The order of translation and running: compiler, linker, then this. :: Loader
 The two outputs of a compiler's work: an object file, or this. :: Error messages
 A language whose programs need the same code rewritten for each new CPU type. :: Machine language
-A language that is somewhat more readable than binary but still tied to one CPU. :: Assembly language
-The program that turns assembly language into machine code. :: Assembler
+The language level of the slides' example "lw $t1, 4($2)". :: Assembly language
+The language level of the slides' example "temp = v[k]; v[k] = v[k+1]; v[k+1] = temp;". :: High-level language
 The modern computer's processor can be packed onto one chip, unlike early computers that used these. :: Vacuum tubes
-The 1946 computer whose name begins with the word "Electronic." :: ENIAC
+ENIAC's floor space in square feet, from the slides' 30-by-50-feet figure. :: 1,500
 The first electronic computer's builders, named in the slides: Dr. John ___ and Clifford Berry. :: Atanasoff
 The data speed of a 150-megabit modem compared with an early 300 bit-per-second modem: about this many times faster. :: 500,000
 The number of channels cable Internet uses out of hundreds on the coaxial cable. :: Two
@@ -240,7 +240,7 @@ In the miles case study, 100 miles converts to this many kilometres. :: 160.9
 The number of bytes in 1 kilobyte, in the binary sense. :: 1,024
 The number of bits in 1 kilobyte, in the binary sense. :: 8,192
 The number of bytes in 1 megabyte, in the binary sense. :: 1,048,576
-The largest value an unsigned 8-bit byte can hold. :: 255
+The number of kilobytes in 1 gigabyte, using the slides' storage capacity chart. :: 1,048,576 (2 to the power 20)
 The number of bits needed to store a 10-character name at one byte per character. :: 80
 The six OS responsibilities in the slides include accessing or writing data to this. :: Secondary storage
 The OS responsibility listed only for computers with many users. :: User authorization
@@ -261,10 +261,10 @@ The CPU sends coordinating control signals to other components after this step. 
 The slides compare memory to a sequence of these, each with a unique address. :: Storage locations (memory cells)
 A personal computer, mainframe and supercomputer: the one used by large real-time transaction systems. :: Mainframe
 The word that describes ROM contents being written once at the factory. :: Burned in
-Information system flowcharts show this, as opposed to program logic. :: How data flows through a system
+In the slides' "Entering, Translating and Running" diagram, the formats of the source file and the object file. :: Text and binary
 The storage that is internal and volatile: main memory or secondary storage. :: Main memory
 The kind of language C is described as, on the slides about computer languages. :: High-level language
 The two software categories in the slides: operating system and this. :: Application software
 An executable machine language program is created by this software. :: Linker
-A software package that combines a compiler, linker, loader and debugger, such as Visual Studio. :: IDE (integrated development environment)
+In the water bill diagram, the CPU sends the computed results here before they are output as the bill. :: Memory
 The number of bits in 1 megabyte, in the binary sense. :: 8,388,608
