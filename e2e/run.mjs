@@ -2,7 +2,7 @@
 import { createRequire } from 'node:module'
 const { chromium } = createRequire(import.meta.url)('playwright')
 import { spawn } from 'node:child_process'
-import { writeFileSync, mkdirSync } from 'node:fs'
+import { writeFileSync, readFileSync, mkdirSync } from 'node:fs'
 
 const PORT = 4179
 const URL = `http://localhost:${PORT}/`
@@ -241,7 +241,7 @@ try {
     await page.context().close()
   })
 
-  await test('an English-only CCES category plays in Arabic mode with left-to-right clues', async () => {
+  await test('a CCES category plays in Arabic mode with Arabic right-to-left clues', async () => {
     const page = await newPage()
     await page.goto(URL)
     await page.getByTestId('lang-select').selectOption('ar')
@@ -254,9 +254,10 @@ try {
     await page.waitForSelector('.tile')
     await openTile(page, '0-0')
     const q = await page.textContent('[data-testid="question"]')
-    assert(/[A-Za-z]/.test(q) && q.length > 5, 'expected English clue, got ' + q)
+    // CCES has Arabic questions since 2026-12 (they were English only before).
+    assert(/[\u0600-\u06FF]/.test(q) && q.length > 5, 'expected Arabic clue, got ' + q)
     const dir = await page.$eval('[data-testid="question"]', (e) => getComputedStyle(e).direction)
-    assert(dir === 'ltr', 'clue direction ' + dir)
+    assert(dir === 'rtl', 'clue direction ' + dir)
     assert(page.errors.length === 0, page.errors.join('; '))
     await page.context().close()
   })
@@ -706,7 +707,7 @@ try {
   })
 
   await test('builder: built-ins can be copied, exported and imported; groups collapse', async () => {
-    const page = await newPage()
+    const page = await newPage({ acceptDownloads: true })
     await page.goto(URL)
     await page.getByRole('button', { name: /category builder/i }).click()
     // Built-in groups start closed; opening one shows its categories
@@ -717,8 +718,9 @@ try {
     assert(await page.locator('[data-bgroup="custom"] .cat-item').count() === 0, 'no custom yet')
     await page.getByTestId('duplicate').click()
     assert(await page.locator('.cat-item', { hasText: '(copy)' }).count() === 1, 'copy failed')
-    await page.getByTestId('export').click()
-    const text = await page.inputValue('textarea[readonly]')
+    // The export downloads a file (a category with four languages is too big for the text box).
+    const [download] = await Promise.all([page.waitForEvent('download'), page.getByTestId('export').click()])
+    const text = readFileSync(await download.path(), 'utf8')
     const data = JSON.parse(text)
     assert(data.format === 'get-grilled-category' && data.levels.length === 5, 'bad export')
     // Import that export
@@ -1071,6 +1073,7 @@ try {
     const bar = page.locator('[data-testid="timer"] .track i')
     assert(await bar.isVisible(), 'timer bar not visible')
     const h = await page.locator('[data-testid="timer"] .track').evaluate((el) => el.getBoundingClientRect().height)
+    if (h < 12) console.log('DEBUG', await page.evaluate(() => { const out = []; let e = document.querySelector('[data-testid="timer"] .track'); while (e) { const s = getComputedStyle(e); if (s.transform !== 'none' || s.zoom !== '1' || s.scale !== 'none') out.push(e.className + ' ' + s.transform + ' z' + s.zoom + ' s' + s.scale); e = e.parentElement } return out.join(' / ') + ' | ' + document.querySelector('[data-testid="question"]').textContent.slice(0, 200) }))
     assert(h >= 12, 'timer bar too thin: ' + h)
     const w1 = await bar.evaluate((el) => el.getBoundingClientRect().width)
     await page.waitForTimeout(1500)
