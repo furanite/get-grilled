@@ -1,0 +1,264 @@
+# Arabic for geen2211-3python-3-decisions.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Python: القرارات
+## 100
+في Python، الكلمة المحجوزة التي تبدأ عبارة القرار. :: if
+في Python، الكلمة المحجوزة للفرع الذي يُنفَّذ عندما لا يكون أي شرط سابق True. :: else
+في Python، الكلمة المحجوزة المختصرة من "else if". :: elif
+في Python، علامة الترقيم التي يجب أن ينتهي بها كل سطر if وelif وelse. :: النقطتان (:)
+في Python، بدلًا من الأقواس المعقوصة، هذا ما يبيّن العبارات التابعة لكتلة if. :: الإزاحة (Indentation)
+في Python، القيمتان المنطقيتان مكتوبتين بحرف أول كبير. :: True وFalse
+في Python، اسم نوع البيانات للقيمة 5 > 3. :: bool
+في Python، العامل المنطقي الذي يعطي True فقط عندما يكون الطرفان True. :: and
+في Python، العامل المنطقي الذي يعطي True عندما يكون أحد الطرفين على الأقل True. :: or
+في Python، العامل المنطقي الذي يحوّل True إلى False وFalse إلى True. :: not
+في Python، عامل المقارنة الذي يعني "يساوي". :: ==
+في Python، عامل المقارنة الذي يعني "لا يساوي". :: !=
+في Python، عامل المقارنة الذي يعني "أكبر من أو يساوي". :: >=
+في Python، عبارة if مكتوبة داخل كتلة if أخرى. :: if متداخلة (Nested if)
+في Python، قيمة تُعَدّ True في شرط if، مثل سلسلة نصية غير فارغة. :: قيمة صائبة (Truthy)
+في Python، قيمة تُعَدّ False في شرط if، مثل 0 أو "". :: قيمة خاطئة (Falsy)
+اسم الصيغة ذات السطر الواحد في Python: A if condition else B. :: التعبير الشرطي (الثلاثي)
+في Python، عامل المقارنة الذي يعني "أصغر من أو يساوي". :: <=
+في Python، ناتج: temp = 38; if temp > 37.5: print("You have a fever"). :: You have a fever
+في Python، ناتج: score = 62; if score >= 60: print("Pass") else: print("Fail"). :: Pass
+في Python، كم كتلة من كتلتي if/else تُنفَّذ في كل مرة؟ :: واحدة بالضبط
+في Python، كم شرطًا لعبارة else؟ :: لا شيء (ليس لـ else شرط خاص بها)
+في Python، هل العدد 7 قيمة صائبة أم خاطئة؟ :: صائبة (Truthy)
+في Python، هل السلسلة "hello" قيمة صائبة أم خاطئة؟ :: صائبة (Truthy)
+في Python، ناتج: score = 45; if score >= 60: print("Pass") else: print("Fail"). :: Fail
+في Python، هل العدد 0 قيمة صائبة أم خاطئة؟ :: خاطئة (Falsy)
+في Python، هل السلسلة الفارغة "" قيمة صائبة أم خاطئة؟ :: خاطئة (Falsy)
+في Python، هل القائمة الفارغة [] قيمة صائبة أم خاطئة؟ :: خاطئة (Falsy)
+في Python، ناتج: x = 10; if x >= 10: print("ten or more"). :: ten or more
+في Python، الدالة المدمجة التي تقرأ سطرًا يكتبه المستخدم، وكثيرًا ما تُختبر قيمتها بـ if. :: input()
+في Python، الدالة التي تحوّل النص المكتوب إلى عدد صحيح قبل مقارنته. :: int()
+في Python، أكمل اختبار الزوجية: if n % 2 ___ 0: :: ==
+في Python، قيمة 7 > 3. :: True
+في Python، قيمة 4 == 5. :: False
+في Python، الكلمة المحجوزة التي قد تظهر مرات عديدة في سلسلة if واحدة، لكلٍّ منها شرطها. :: elif
+في Python، العبارة التي يجب أن تأتي أخيرًا في سلسلة if عند استخدامها. :: else
+في Python، ناتج: x = 5; if x > 0: print("Positive"). :: Positive
+في Python، قيمة 3 != 3. :: False
+في Python، ما الذي يتحقق منه الاختبار if name: في السلسلة النصية name؟ :: أن name ليست فارغة
+في Python، ناتج: x = 3; status = "big" if x > 10 else "small"; print(status). :: small
+في Python، العامل في اختبار الزوجية n % 2 == 0 الذي يعطي الباقي. :: %
+في Python، نوع الاختيار الذي ينبغي أن يُستخدم له التعبير الشرطي ذو السطر الواحد. :: الاختيارات البسيطة، لا الكتل الكبيرة
+في Python، ناتج: x = -2; if x > 0: print("Positive") else: print("Not positive"). :: Not positive
+في Python، اسم التعبير في سطر if الذي تكون قيمته True أو False. :: الشرط (تعبير منطقي)
+في Python، عامل المقارنة الذي يعني "أصغر من". :: <
+في Python، الكلمة المحجوزة الناقصة في: status = "adult" if age >= 18 ___ "minor". :: else
+في Python، ما الذي يضيفه كل مستوى إضافي من if المتداخلة إلى أسطره؟ :: إزاحة إضافية واحدة
+في Python، قيمة not True. :: False
+في Python، قيمة True and False. :: False
+في Python، قيمة True or False. :: True
+## 200
+في Python، الناتج عندما marks = 85 في: if marks >= 90: g = "A" elif marks >= 80: g = "B" elif marks >= 70: g = "C" else: g = "F"; print(g). :: B
+في Python، أكمل: في سلسلة if/elif تنفّذ Python فقط الفرع ___ الذي شرطه True. :: الأول
+في Python، ناتج: age = 20; status = "adult" if age >= 18 else "minor"; print(status). :: adult
+في Python، الناتج عندما n = -4 في: if n > 0: print("Positive") elif n < 0: print("Negative") else: print("Zero"). :: Negative
+في Python، الناتج عندما n = 0 في: if n > 0: print("Positive") elif n < 0: print("Negative") else: print("Zero"). :: Zero
+في Python، ناتج: age = 20; has_id = True; if age >= 18 and has_id: print("Entry allowed"). :: Entry allowed
+في Python، ناتج: x = 10; if x % 2 == 0: print("even") else: print("odd"). :: even
+في Python، ناتج: x = 7; print("even" if x % 2 == 0 else "odd"). :: odd
+في Python، قيمة 3 < 5 < 7. :: True (مقارنة متسلسلة)
+في Python، قيمة 5 < 3 or 2 < 4. :: True
+في Python، قيمة not (4 > 2). :: False
+في Python، المقارنة المتسلسلة الواحدة التي تختبر أن x من 1 إلى 10 شاملًا. :: 1 <= x <= 10
+في Python، الناتج عندما logged_in = True وis_admin = True في: if logged_in: if is_admin: print("Admin panel") else: print("User dashboard") else: print("Please log in"). :: Admin panel
+في Python، ناتج: n = 9; if n % 3 == 0: print("multiple of 3") else: print("not a multiple"). :: multiple of 3
+في Python، ناتج: speed = 70; print("slow down" if speed > 60 else "ok"). :: slow down
+في Python، ناتج: name = "Lina"; if name: print("Hi", name) else: print("You typed nothing"). :: Hi Lina
+في Python، ناتج: age = 16; has_id = True; if age >= 18 and has_id: print("Entry allowed") else: print("Entry denied"). :: Entry denied
+في Python، ناتج: name = ""; if name: print("Hi") else: print("Empty"). :: Empty
+في Python، ناتج: x = 3; if x > 5: print("big") يليه print("done") دون إزاحة. :: done
+في Python، ناتج: user = "ada"; pw = "1234"; if user == "ada" and pw == "1234": print("Access granted") else: print("Access denied"). :: Access granted
+في Python، ناتج: level = 3; if level > 5: print("high") elif level > 2: print("medium") else: print("low"). :: medium
+في Python، ناتج: a, b = 12, 7; if a > b: print(a) else: print(b). :: 12
+في Python، ناتج: raining = False; if not raining: print("Walk") else: print("Take the bus"). :: Walk
+في Python، في سلسلة if/elif تعطي تقديرات حرفية حسب الدرجات، الحالة التي تُفحص أولًا. :: الأشد صرامةً (أعلى درجة)
+في Python، الشرط الذي يختبر قابلية قسمة n على 5. :: n % 5 == 0
+في Python، الناتج عندما logged_in = True وis_admin = False في: if logged_in: if is_admin: print("Admin panel") else: print("User dashboard") else: print("Please log in"). :: User dashboard
+في Python، الناتج عندما logged_in = False وis_admin = True في: if logged_in: if is_admin: print("Admin panel") else: print("User dashboard") else: print("Please log in"). :: Please log in
+في Python، ناتج: a, b = 4, 3; if a > 2 and b > 5: print("both") else: print("not both"). :: not both
+في Python، قيمة not (2 == 2) or 7 > 1. :: True
+في Python، ناتج: items = []; if items: print("full") else: print("empty"). :: empty
+في Python، ناتج: x = 15; if x > 10: print("A"); ثم عبارة if x > 5: print("B") منفصلة. :: A B (على سطرين)
+في Python، ناتج: x = 15; if x > 10: print("A") elif x > 5: print("B"). :: A
+في Python، ناتج: a, b = 4, 9; print(a if a > b else b). :: 9
+في Python، ناتج: t = 25; if t < 0: print("freezing") elif t < 20: print("cool") else: print("warm"). :: warm
+في Python، نوع القيمة التي تعيدها input() دائمًا، لذا يجب تحويلها قبل مقارنة الأعداد. :: سلسلة نصية (str)
+في Python، قيمة not 0. :: True
+في Python، قيمة not "". :: True
+في Python، سطر if القصير الذي ينفّذ كتلته فقط عندما تكون القائمة items فارغة. :: if not items:
+في Python، شرط يستخدم % ويكون True عندما يكون n فرديًّا. :: n % 2 != 0 (أو n % 2 == 1)
+في Python، ناتج: x = 50; if 0 < x < 100: print("in range") else: print("out"). :: in range
+في Python، ناتج: x = 0; if x: print("yes") else: print("no"). :: no
+في Python، ناتج: x = 5; if x > 3 and x < 10: print("in range"). :: in range
+في Python، ناتج: count = 0; print("none" if count == 0 else "some"). :: none
+في Python، ناتج: x = 8; if x > 5: print("big") elif x > 7: print("huge") else: print("small"). :: big
+في Python، ناتج: x = 4; if x > 2: if x > 3: print("C") else: print("D"). :: C
+في Python، ناتج: pw = "abc"; print("Access granted" if pw == "abc" else "Access denied"). :: Access granted
+في Python، ناتج: n = -1; if n >= 0: print("non-negative") else: print("negative"). :: negative
+في Python، الناتج إذا كتب المستخدم 7 عند n = int(input()); if n % 2 == 0: print("even") else: print("odd"). :: odd
+في Python، الأداة المعتادة لتبسيط if متداخلة بعمق داخل if أخرى. :: دمج الاختبارات بـ and (أو استخدام elif)
+في Python، القيمة التي يعيدها تعبير شرطي مثل "adult" if age >= 18 else "minor". :: إحدى قيمتيه (الأولى إذا كان الشرط True)
+أي كلمة محجوزة في Python تعالج المعيّن الثاني في هذا المخطط الانسيابي؟ {img:fc-sign.svg} :: elif
+## 300
+في Python، ناتج: x = 7; if x > 5: print("A") elif x > 3: print("B") else: print("C"). :: A
+في Python، ناتج: x = 7; if x > 3: print("B") elif x > 5: print("A"). :: B
+في Python، الناتج عندما marks = 90 في: if marks >= 90: g = "A" elif marks >= 80: g = "B" elif marks >= 70: g = "C" else: g = "F"; print(g). :: A
+في Python، الناتج عندما marks = 79.5 في: if marks >= 90: g = "A" elif marks >= 80: g = "B" elif marks >= 70: g = "C" else: g = "F"; print(g). :: C
+في Python، الناتج عندما marks = 69 في: if marks >= 90: g = "A" elif marks >= 80: g = "B" elif marks >= 70: g = "C" else: g = "F"; print(g). :: F
+في Python، الناتج عندما y = 1900 في: if y % 4 == 0 and y % 100 != 0 or y % 400 == 0: print("Leap") else: print("Not leap"). :: Not leap
+في Python، الناتج عندما y = 2000 في: if y % 4 == 0 and y % 100 != 0 or y % 400 == 0: print("Leap") else: print("Not leap"). :: Leap
+في Python، ناتج: x = 12; if x % 2 == 0 and x % 3 == 0: print("div by 6") else: print("no"). :: div by 6
+في Python، ناتج: a, b, c = 3, 4, 5; if a + b > c and a + c > b and b + c > a: print("valid") else: print("invalid"). :: valid
+في Python، ناتج: x = 0; print("truthy" if x else "falsy"). :: falsy
+في Python، ناتج: s = " "; if s: print("not empty") else: print("empty"). :: not empty (المسافة حرف)
+في Python، ناتج: x = 5; if x > 3: if x < 10: print("mid") else: print("big") else: print("small"). :: mid
+في Python، ناتج: day = 6; print("weekend" if day == 6 or day == 7 else "weekday"). :: weekend
+في Python، قيمة 5 if 0 else 6. :: 6
+في Python، قيمة "yes" if [] else "no". :: 'no'
+في Python، ناتج: x = 25; if x > 10 and x < 20: print("teen") elif x >= 20: print("twenty plus"). :: twenty plus
+في Python، ناتج: a, b = 3, 3; if a > b: print("a") elif a < b: print("b") else: print("tie"). :: tie
+في Python، ناتج: x = 10; if x > 5: x -= 3; ثم عبارة if x > 5: x -= 3 منفصلة؛ ثم print(x). :: 4
+في Python، ناتج: x = 10; if x > 5: x -= 3 elif x > 2: x -= 3; ثم print(x). :: 7
+في Python، ناتج: score = 59.9; print("Pass" if score >= 60 else "Fail"). :: Fail
+في Python، ناتج: x = 10; if x % 5: print("not a multiple of 5") else: print("multiple of 5"). :: multiple of 5
+في Python، ناتج: n = 3; if n > 0: n = n * 2; ثم عبارة if n > 5: n = n + 1 منفصلة؛ ثم print(n). :: 7
+في Python، ناتج: n = 3; if n > 0: n = n * 2 elif n > 5: n = n + 1; ثم print(n). :: 6
+في Python، ناتج: name = ""; if name: print("Hi", name) else: print("You typed nothing"). :: You typed nothing
+في Python، ناتج: hour = 14; if hour < 12: print("morning") elif hour < 18: print("afternoon") else: print("evening"). :: afternoon
+في Python، ناتج: x = -6; if x < 0: x = x * -1; ثم print(x). :: 6
+في Python، ناتج: x, y = 5, 10; if x > 3 or y < 5: print("ok") else: print("no"). :: ok
+في Python، ناتج: x, y = 5, 10; if not (x > 3 and y < 5): print("ok") else: print("no"). :: ok
+في Python، قيمة not (6 > 1 and 0 > 4). :: True
+في Python، قيمة not 9 > 1 or not 0 > 4. :: True
+في Python، ناتج: a = 10; b = 0; if b != 0 and a > b: print("ok") else: print("skip"). :: skip
+في Python، ناتج: x = 4; if x >= 4: print("A"); ثم عبارة if x > 4: print("B") منفصلة. :: A
+في Python، ناتج: user, pw = "ada", "12"; if user == "ada" and pw == "1234": print("Access granted") else: print("Access denied"). :: Access denied
+في Python، ناتج: n = 8; print("even" if n % 2 == 0 else "odd", "positive" if n > 0 else "not positive"). :: even positive
+في Python، ناتج: age = 17; has_id = True; if not has_id or age < 18: print("Entry denied") else: print("Entry allowed"). :: Entry denied
+في Python، ناتج: x = 12; if x % 3 == 0 and x % 4 == 0: print("both") elif x % 3 == 0: print("three") else: print("neither"). :: both
+في Python، ناتج: x = 9; if x % 3 == 0 and x % 4 == 0: print("both") elif x % 3 == 0: print("three") else: print("neither"). :: three
+في Python، الناتج عندما n = 15 في: if n % 15 == 0: print("FizzBuzz") elif n % 3 == 0: print("Fizz") elif n % 5 == 0: print("Buzz"). :: FizzBuzz
+في Python، الناتج عندما n = 15 في: if n % 3 == 0: print("Fizz") elif n % 5 == 0: print("Buzz") elif n % 15 == 0: print("FizzBuzz"). :: Fizz
+في Python، ناتج: x = -8; print(x if x >= 0 else -x). :: 8
+في Python، ناتج: t = 37.5; if t > 37.5: print("Fever") else: print("Normal"). :: Normal
+في Python، ناتج: x = 15; if x > 10: if x > 20: print("A") else: print("B")، حيث تحاذي else جملة if الداخلية. :: B
+في Python، ناتج: a, b = 4, 4; print("same" if a == b else "different"). :: same
+في Python، ناتج: x = 9; if x > 5 and x % 2 == 0: print("big even") elif x > 5: print("big odd") else: print("small"). :: big odd
+في Python، ناتج: x = 3; if not x > 5: print("at most 5"). :: at most 5
+في Python، ناتج: temp, raining = 18, True; if temp > 20 or not raining: print("go out") else: print("stay in"). :: stay in
+في Python، ناتج: x = 3; result = "odd" if x % 2 else "even"; print(result). :: odd
+في Python، قيمة 10 if "" else 20. :: 20
+في Python، ناتج: temp = 36; if temp > 37.5: print("Fever") يليه print("Drink water") دون إزاحة. :: Drink water
+في Python، ناتج: x = 6; if x % 2 == 0: print("even"); ثم عبارة if x % 3 == 0: print("three") منفصلة. :: even ثم three (سطران)
+في Python، ناتج: x = 9; if x % 2 == 0: print("even") elif x % 3 == 0: print("three") else: print("other"). :: three
+في Python، الناتج عندما n = 25 في: if n % 15 == 0: print("FizzBuzz") elif n % 3 == 0: print("Fizz") elif n % 5 == 0: print("Buzz"). :: Buzz
+في Python، الشرط الذي يختبر أن x من مضاعفات 3 وليس من مضاعفات 6. :: x % 3 == 0 and x % 6 != 0
+في Python، ناتج: a = 5; if a > 3: ثم print("x") وprint("y") مُزاحتين، ثم print("z") دون إزاحة. :: x وy وz على ثلاثة أسطر
+في Python، ناتج: score = 85; result = "Pass" if score >= 60 else "Fail"; print(result, score). :: Pass 85
+## 400
+في Python، ناتج: x = 4; if x > 3: x = x * 2; if x > 7: x = x - 5; if x > 2: x = x + 10; print(x)، بثلاث عبارات if منفصلة. :: 13
+في Python، ناتج: x = 4; if x > 3: x = x * 2 elif x > 7: x = x - 5 elif x > 2: x = x + 10; ثم print(x). :: 8
+في Python، ناتج: x = 6; print("A" if x % 3 else "B"). :: B
+في Python، ناتج: print("A" if len("") else "B"). :: B
+في Python، ناتج: a, b = True, False; if a and not b: print(1) elif a: print(2) else: print(3). :: 1
+في Python، قيمة 2 < 3 == 3. :: True (تعني 2 < 3 and 3 == 3)
+في Python، قيمة 1 < 2 > 3. :: False
+في Python، ناتج: x = 5; if x > 3: if x > 7: print("A") else: print("B")، حيث تحاذي else عبارة if الداخلية. :: B
+في Python، ناتج: x = 2; if x > 3: if x > 7: print("A") else: print("B")، حيث تحاذي else عبارة if الخارجية. :: B
+في Python، ناتج: x = 5; if x > 3: if x > 7: print("A")، ثم else: print("B") محاذيةً لعبارة if الخارجية. :: (لا يُطبع شيء)
+في Python، ناتج: a, b = False, False; if a or b: print("one") elif not a and not b: print("none"). :: none
+في Python، قيمة 1 if "False" else 2. :: 1
+في Python، ناتج: a, b, c = 2, 2, 5; if a + b > c and a + c > b and b + c > a: print("valid") else: print("invalid"). :: invalid
+في Python، ناتج: x = 15; y = "big" if x > 10 else "small"; z = y if x % 2 else "even"; print(y, z). :: big big
+في Python، ناتج: a, b, c = 5, 9, 2; if a > b: m = a else: m = b; ثم if c > m: m = c; ثم print(m). :: 9
+في Python، ناتج: x = 0; if x: print("A") elif x == 0: print("B") else: print("C"). :: B
+في Python، الناتج عندما يضغط المستخدم Enter فقط عند s = input()، يليه: if s: print("Hi", s) else: print("You typed nothing"). :: You typed nothing
+في Python، ناتج: x = 3; y = 0; if x > 2 and y: print("both") elif x > 2: print("x only"). :: x only
+في Python، قيمة not not 0. :: False
+في Python، الناتج عندما marks = 95 في: if marks >= 70: g = "C" elif marks >= 80: g = "B" elif marks >= 90: g = "A"; print(g). :: C
+في Python، قيمة (4 > 3) and (3 > 4) or (2 > 1). :: True
+في Python، قيمة not (3 > 2) or not (4 > 5). :: True
+في Python، قيمة 1 <= 5 <= 5. :: True
+في Python، القيمة التي يطبعها: x = 7; print(0 < x < 5). :: False
+في Python، قيمة 5 > 3 > 1 > 0. :: True
+في Python، قيمة 5 < 6 < 6. :: False
+في Python، ناتج: x = 50; if x > 100: print("big") elif x > 10: if x % 2 == 0: print("mid even") else: print("mid odd") else: print("small"). :: mid even
+في Python، ناتج: age = 18; has_id = False; if age >= 18 and has_id: print("Entry allowed"); ثم عبارة if not has_id or age < 18: print("Entry denied") منفصلة. :: Entry denied
+في Python، ناتج: x = 10; label = "big" if x > 5 else "small"; if label == "big": x = x + 1; ثم print(x, label). :: 11 big
+في Python، ناتج: x = 4; y = x * 2 if x > 3 else x + 2; print(y). :: 8
+في Python، ناتج: x = 9; y = x if x % 2 else x // 2; print(y). :: 9
+في Python، قيمة not not "hi". :: True
+في Python، ناتج برنامج تصنيف العدد (Positive / Negative / Zero) عندما يكتب المستخدم 12 عند n = int(input("Enter a number: ")). :: Positive
+في Python، الناتج عندما يكتب المستخدم 0 عند n = int(input())، يليه: if n % 2 == 0: print("even") else: print("odd"). :: even
+في Python، الناتج عندما y = 2024 في: if y % 4 == 0 and y % 100 != 0 or y % 400 == 0: print("Leap") else: print("Not leap"). :: Leap
+في Python، الناتج عندما y = 2100 في: if y % 4 == 0 and y % 100 != 0 or y % 400 == 0: print("Leap") else: print("Not leap"). :: Not leap
+في Python، ناتج: name = ""; if not name: print("missing"). :: missing
+في Python، كم فرعًا يُنفَّذ من سلسلة if/elif/elif بلا else عندما تكون كل الشروط False؟ :: 0 (لا شيء)
+في Python، ناتج فحص المثلث بأضلاع 1 و2 و3: if a + b > c and a + c > b and b + c > a: print("valid") else: print("invalid"). :: invalid
+في Python، ناتج: a, b, c = 4, -2, 7; n = 0; if a > 0: n += 1; if b > 0: n += 1; if c > 0: n += 1; print(n)، بثلاث عبارات if منفصلة. :: 2
+في Python، ناتج: a, b, c = 4, -2, 7; n = 0; if a > 0: n += 1 elif b > 0: n += 1 elif c > 0: n += 1; ثم print(n). :: 1
+في Python، قيمة (not True) == False. :: True
+في Python، قيمة not (True and not False). :: False
+في Python، ناتج: x = 15; if x % 3 == 0 and x % 5 == 0: print("both") elif x % 3 == 0 or x % 5 == 0: print("one"). :: both
+في Python، ناتج: x = 10; if x % 3 == 0 and x % 5 == 0: print("both") elif x % 3 == 0 or x % 5 == 0: print("one"). :: one
+في Python، كم فرعًا يُنفَّذ من سلسلة if/elif/else عندما يكون اثنان من شروطها True؟ :: 1 (أول فرع True فقط)
+في Python، عندما X = True وY = False، قيمة X and Y ثم قيمة X or Y. :: False ثم True
+في Python، قيمة not 0 == 0. :: False
+في Python، ناتج: x = 7; if x > 5 and x < 10 or x == 0: print("ok") else: print("no"). :: ok
+في Python، ناتج: x = 3; if x > 5 or x < 10 and x == 0: print("ok") else: print("no"). :: no
+## 500
+في Python، ناتج: a, b, c = 3, 8, 5; if a >= b and a >= c: m = a elif b >= c: m = b else: m = c; ثم print(m). :: 8
+في Python، ناتج: x = 10; if x > 5: x = x - 5; ثم عبارة if x > 5: x = x - 5 else: x = x + 100 منفصلة؛ ثم print(x). :: 105
+في Python، ناتج: a, b, c = 5, 5, 10; if a + b > c and a + c > b and b + c > a: print("valid") else: print("invalid"). :: invalid
+في Python، ناتج: x, y = 4, 9; if x > y: big, small = x, y else: big, small = y, x; ثم print(big - small). :: 5
+في Python، ناتج: a, b = 5, 10; if a > 3: if b > 20: print("A") elif b > 5: print("B") else: print("C") else: print("D"). :: B
+في Python، ناتج: x = 20; if x % 4 == 0: if x % 5 == 0: print("20s") else: print("4s") elif x % 5 == 0: print("5s") else: print("none"). :: 20s
+في Python، ناتج: age, has_id, vip = 25, False, True; if age >= 18 and has_id or vip: print("in") else: print("out"). :: in
+في Python، ناتج: x, y = 0, 5; if x and y: print("both") elif x or y: print("one") else: print("none"). :: one
+في Python، كم سنة من 1896 إلى 1904 شاملًا تجتاز الاختبار y % 4 == 0 and y % 100 != 0 or y % 400 == 0؟ :: 2 (1896 و1904؛ وتفشل 1900)
+في Python، ناتج: name = "Ada"; if name and len(name) > 3: print("long name") elif name: print("short name") else: print("no name"). :: short name
+في Python، الناتج عندما marks = 89.5 في: if marks >= 90: g = "A" elif marks >= 80: g = "B" elif marks >= 70: g = "C" else: g = "F"; print(g). :: B
+في Python، ناتج: x = 5; x = x * 2 if x > 3 else x - 1; x = x * 2 if x > 3 else x - 1; print(x). :: 20
+في Python، ناتج: a = 4; b = "even" if a % 2 == 0 else "odd"; c = "big" if a > 10 else "small"; print(b + " and " + c). :: even and small
+في Python، ناتج: x = 100; if x > 10: print("A") elif x > 50: print("B") elif x > 90: print("C"). :: A (تتوقف Python عند أول فرع True)
+في Python، الأسطر التي يطبعها: x = 6; if x > 5: print(1); ثم if x > 4: print(2) elif x > 3: print(3); ثم if x > 2: print(4) else: print(5). :: 1 و2 و4 (ثلاثة أسطر)
+في Python، قيمة not (x > 5 or x < 0) عندما x = 3. :: True
+في Python، ناتج: x = 7; if x > 5: if x > 6: if x > 7: print("A") else: print("B")، وكل else محاذية لعبارة if الأعمق. :: B
+في Python، ناتج: s = "abc"; if s == "abc" and len(s) == 3: print("match") else: print("no match"). :: match
+في Python، ناتج: if "0": print("yes") else: print("no"). :: yes ("0" سلسلة نصية غير فارغة)
+في Python، ناتج: n = 4; is_even = n % 2 == 0; if is_even and n > 2: print("big even") else: print("other"). :: big even
+في Python، ناتج: n = 3; is_odd = n % 2 == 1; print(is_odd, not is_odd). :: True False
+في Python، ناتج: x = 15; if x > 10 and x < 20: x = x + 10; ثم عبارة if x > 20: x = x * 2 منفصلة؛ ثم print(x). :: 50
+في Python، ناتج: price = 120; if price > 100: price = price - 20 elif price > 50: price = price - 10; ثم print(price). :: 100
+في Python، ناتج: n = 0; if n: print("non-zero") elif n == 0 and not n: print("zero"). :: zero
+في Python، ناتج: x = 12; y = x % 5; if y: print("remainder", y) else: print("exact"). :: remainder 2
+في Python، قيمة 2 ** 3 == 8 > 7. :: True
+في Python، قيمة -1 if -1 else 1. :: -1 (أي عدد غير صفري قيمة صائبة)
+في Python، ناتج: score = int("5" + "9") + 1; print("Pass" if score >= 60 else "Fail"). :: Pass
+في Python، قيمة 0 < x < 10 and x % 2 == 1 عندما x = 9. :: True
+في Python، قيمة not (1 < 2 < 3). :: False
+في Python، قيمة 3 < 5 > 4 == 4. :: True
+في Python، قيمة 1 < 3 != 3. :: False
+في Python، الناتج عندما يكتب المستخدم 7 عند n = int(input())، ثم: if n % 2 == 0 and n > 0: print("positive even") elif n % 2 == 0: print("even") elif n > 0: print("positive odd") else: print("other"). :: positive odd
+في Python، ناتج: a, b = 6, 3; if a % b == 0: print(b, "divides", a) else: print("no"). :: 3 divides 6
+في Python، ناتج: x = 25; count = 0; if x > 10: count += 1; if x > 20: count += 1; if x > 30: count += 1; print(count)، بثلاث عبارات if منفصلة. :: 2
+في Python، ناتج: x = 25; count = 0; if x > 10: count += 1 elif x > 20: count += 2 else: count += 3; ثم print(count). :: 1
+في Python، قيمة not 1 + 1 == 3. :: True (أي not (2 == 3))
+في Python، ناتج: temp, raining = 38, False; outdoor = temp < 35 and not raining; print("go" if outdoor else "stay"). :: stay
+في Python، ناتج: x = 4; y = 4 * x if x > 2 else x; z = y - 10 if y > 10 else y; print(z). :: 6
+في Python، ناتج: x = 3; if x > 1: x = x * 3; if x > 5: x = x - 4; if x > 6: x = x * 10; print(x)، بثلاث عبارات if منفصلة. :: 5
+في Python، ناتج: a, b, c = 2, 3, 4; if a < b < c: print("increasing") elif a > b > c: print("decreasing") else: print("mixed"). :: increasing
+في Python، ناتج: speed, limit = 100, 80; over = speed - limit; if over > 30: print("big fine") elif over > 10: print("fine") elif over > 0: print("warning") else: print("ok"). :: fine
+في Python، ناتج: day = 7; print(day == 6 or day == 7, not (day == 6 or day == 7)). :: True False
+في Python، ناتج: logged_in, is_admin = True, False; if logged_in and is_admin: print("Admin panel") elif logged_in: print("User dashboard") else: print("Please log in"). :: User dashboard
+في Python، ناتج: x = -5; sign = "Positive" if x > 0 else "Not positive"; print(sign, x * -1). :: Not positive 5
+في Python، قيمة 7 % 2 == 1 and 8 % 2 == 0. :: True
+في Python، قيمة not 7 % 2. :: False
+في Python، قيمة not 10 % 5. :: True
+في Python، ناتج: x = 5; if x - 5: print("A") else: print("B"). :: B
+في Python، ناتج: n = 13; if n % 2 and n % 3: print("not div by 2 or 3") else: print("div"). :: not div by 2 or 3
+في Python، ناتج: x = 12; label = "small"; if x > 10: label = "medium"; ثم عبارة if x > 20: label = "large" منفصلة؛ ثم print(label). :: medium

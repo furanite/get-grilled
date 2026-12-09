@@ -7,6 +7,7 @@ import { setFavicon } from '../lib/favicon'
 import { AudienceView } from './Audience'
 import { JoinCard } from './LiveAudience'
 import { Mark } from './Brand'
+import { setDocLang } from '../lib/lang'
 
 type Step = 'claiming' | 'feed' | 'taken' | 'invalid'
 
@@ -20,12 +21,20 @@ export default function RemoteDevice({ fallbackLang }: { fallbackLang: Lang }) {
   useEffect(() => {
     const link = deviceLink()
     if (!link?.token) return
-    void claim(link.token).then((r) => {
-      // Take the key out of the address bar so it can't be read off the screen or shared from history.
-      history.replaceState(null, '', location.pathname + '?device=1')
-      if (r.ok) setStep('feed')
-      else setStep(r.reason === 'taken' ? 'taken' : 'invalid')
-    })
+    const tryClaim = (n: number) =>
+      void claim(link.token).then((r) => {
+        // A dropped request (the tablet still joining the Wi-Fi) or a busy Pi is tried again a few times,
+        // keeping the key, so the host doesn't have to make a new link.
+        if (!r.ok && r.reason === 'offline' && n < 5) {
+          setTimeout(() => tryClaim(n + 1), 1500 * (n + 1))
+          return
+        }
+        // Take the key out of the address bar so it can't be read off the screen or shared from history.
+        history.replaceState(null, '', location.pathname + '?device=1')
+        if (r.ok) setStep('feed')
+        else setStep(r.reason === 'taken' ? 'taken' : 'invalid')
+      })
+    tryClaim(0)
   }, [])
 
   const feed = useDeviceFeed(step === 'feed')
@@ -40,8 +49,7 @@ export default function RemoteDevice({ fallbackLang }: { fallbackLang: Lang }) {
     html.dataset.reduceFx = view?.reduceFx ? 'on' : 'off'
     html.dataset.big = view?.display?.big ? 'on' : 'off'
     html.dataset.cb = view?.display?.cb ? 'on' : 'off'
-    html.lang = lang
-    html.dir = lang === 'ar' ? 'rtl' : 'ltr'
+    setDocLang(html, lang)
     document.body.classList.add('audience-body')
     setFavicon(document, theme)
   }, [theme, lang, view?.reduceFx, view?.display?.big, view?.display?.cb])
@@ -78,7 +86,7 @@ export default function RemoteDevice({ fallbackLang }: { fallbackLang: Lang }) {
   const finalQ = team !== null && game?.final && view.screen === 'final' && game.finalState?.step === 'q'
 
   return (
-    <div className={`audience remote ${seat.kind}`} data-testid={`device-${seat.kind}`}>
+    <div className={`audience remote seat-${seat.kind}`} data-testid={`device-${seat.kind}`}>
       {team !== null && game && (
         <header className={`remote-bar${myTurn ? ' turn' : ''}`} data-testid="team-bar">
           <span className="label">{t.live.yourTeam}</span>

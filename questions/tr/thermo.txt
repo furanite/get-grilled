@@ -1,0 +1,549 @@
+# Turkish for thermo.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Termodinamik
+## 100
+Santigrat derece cinsinden mutlak sıfır. :: −273.15 °C
+Sıcaklığın SI birimi. :: Kelvin (K)
+Enerjinin SI birimi. :: Joule (J)
+Basıncın SI birimi. :: Pascal (Pa)
+Deniz seviyesinde suyun donduğu sıcaklık, santigrat cinsinden. :: 0 °C
+Deniz seviyesinde suyun kaynadığı sıcaklık, santigrat cinsinden. :: 100 °C
+Deniz seviyesinde suyun kaynadığı sıcaklık, Fahrenheit cinsinden. :: 212 °F
+Suyun donduğu sıcaklık, kelvin cinsinden. :: 273.15 K
+Normal insan vücut sıcaklığı, santigrat cinsinden, yaklaşık. :: 37 °C
+Santigrat ve Fahrenheit ölçeklerinin aynı değeri gösterdiği sıcaklık. :: −40
+Sıcaklık farkı nedeniyle akan enerji. :: Isı
+Isı kendiliğinden sıcaktan buna doğru akar. :: Soğuk
+Sıcaklığı ölçen alet. :: Termometre
+Hava basıncını ölçen alet. :: Barometre
+Kilopaskal cinsinden standart atmosfer basıncı. :: 101.325 kPa
+Bir bar yaklaşık olarak buna eşittir. :: Atmosfer basıncı (100 kPa)
+Maddenin üç yaygın hâli. :: Katı, sıvı ve gaz
+Katıdan sıvıya geçiş. :: Erime
+Sıvıdan gaza geçiş. :: Buharlaşma (kaynama)
+Gazdan sıvıya geçiş. :: Yoğuşma
+Sıvıdan katıya geçiş. :: Donma (katılaşma)
+Kuru buzdaki gibi katıdan doğrudan gaza geçiş. :: Süblimleşme
+Kuru buz bu gazın katı hâlidir. :: Karbondioksit
+Bir katı içinde doğrudan temasla ısı geçişi. :: İletim
+Bir akışkanın hareketiyle ısı geçişi. :: Taşınım
+Ortam gerektirmeyen, elektromanyetik dalgalarla ısı geçişi. :: Işınım
+Güneş'in Dünya'yı ısıtma yolu. :: Işınım
+Isıyı zayıf ileten malzeme. :: Isı yalıtkanı
+Metal tencere sapları genellikle plastikten yapılır, çünkü plastik bunun kötü bir örneğidir. :: Isı iletkeni
+1 kg maddenin sıcaklığını 1 °C artırmak için gereken ısı. :: Özgül ısı kapasitesi
+Suyun özgül ısısı, yaklaşık, kJ/kg·K cinsinden. :: 4.18
+Sabit sıcaklıkta hâl değişimi sırasında soğurulan ısı. :: Gizli ısı
+Bir katıyı sıcaklığını değiştirmeden eritmek için gereken ısı. :: Erime gizli ısısı
+Bir sıvıyı sıcaklığını değiştirmeden kaynatmak için gereken ısı. :: Buharlaşma gizli ısısı
+Enerjinin yoktan var edilemeyeceğini ve yok edilemeyeceğini söyleyen yasa. :: Birinci yasa
+Isının kendiliğinden soğuktan sıcağa akamayacağını söyleyen yasa. :: İkinci yasa
+Bir üçüncüsüyle ayrı ayrı dengede olan iki cismin birbiriyle de dengede olduğunu söyleyen yasa. :: Sıfırıncı yasa
+Mutlak sıfıra ulaşmanın imkânsızlığıyla ilgili yasa. :: Üçüncü yasa
+Yalıtılmış bir sistemde asla azalmayan büyüklük. :: Entropi
+Çevresiyle ne enerji ne de madde alışverişi yapan sistem. :: Yalıtılmış sistem
+Enerji alışverişi yapan ama madde alışverişi yapmayan sistem. :: Kapalı sistem
+Hem enerji hem madde alışverişi yapan sistem. :: Açık sistem
+Sabit sıcaklıkta gerçekleşen süreç. :: İzotermal
+Sabit basınçta gerçekleşen süreç. :: İzobarik
+Sabit hacimde gerçekleşen süreç. :: İzokorik (izometrik)
+Isı geçişi olmayan süreç. :: Adyabatik
+Isıyı işe çeviren düzenek. :: Isı makinesi
+İş kullanarak ısıyı soğuktan sıcağa taşıyan düzenek. :: Isı pompası (ya da buzdolabı)
+Çoğu benzinli arabadaki motor. :: İçten yanmalı motor
+Motorunda yalnızca sıkıştırmayla tutuşan yakıt. :: Dizel
+Benzinli motorda yakıtı ateşleyen parça. :: Buji
+Çoğu araba motorunun çevrimindeki zaman (strok) sayısı. :: Dört
+Dört zamanlı bir motorun dört zamanı. :: Emme, sıkıştırma, iş (genişleme), egzoz
+PV = nRT'ye uyan gaz. :: İdeal gaz
+PV = nRT'de n bunu temsil eder. :: Mol sayısı
+Sabit sıcaklıkta basınç çarpı hacmin sabit olduğunu söyleyen yasa. :: Boyle yasası
+Sabit basınçta hacmin sıcaklıkla orantılı olduğunu söyleyen yasa. :: Charles yasası
+Sabit hacimde basıncın sıcaklıkla orantılı olduğunu söyleyen yasa. :: Gay-Lussac yasası
+Arabada motor soğutma sıvısından ısıyı atan düzenek. :: Radyatör
+Isı taşımak için buzdolabında dolaşan akışkan. :: Soğutucu akışkan
+Buzdolabının içinde soğuyan parçası. :: Buharlaştırıcı (evaporatör)
+Buzdolabının genellikle arkada bulunan, ısınan parçası. :: Yoğuşturucu (kondenser)
+Soğutucu akışkanı buzdolabında dolaştıran düzenek. :: Kompresör
+Suudi evlerindeki klimalar odadaki ısıyı alıp buraya atar. :: Dışarıya
+BTU bunun kısaltmasıdır. :: British thermal unit (İngiliz ısı birimi)
+Bir kalori, 1 g suyun sıcaklığını bu kadar artırmak için gereken ısıdır. :: 1 °C
+Bir besin Kalorisi bu kadar kaloriye eşittir. :: 1,000 (bir kilokalori)
+Lord Kelvin'in adını taşıyan sıcaklık ölçeği. :: Kelvin ölçeği
+Santigrat ölçeğini öneren bilim insanı. :: Anders Celsius
+Fahrenheit ölçeğini öneren bilim insanı. :: Daniel Gabriel Fahrenheit
+1760'larda buhar makinesini geliştirmesiyle ünlü mühendis. :: James Watt
+Sanayi Devrimi'ne güç veren makine. :: Buhar makinesi
+Bir santralde buhar enerjisini dönme hareketine çeviren makine. :: Türbin
+Buhar üretmek için içinde su kaynatılan kap. :: Kazan
+Suudi santrallerinin çoğunda yakılan yakıt. :: Petrol ve doğal gaz
+Güneş ışığını odaklamak için aynalar kullanan santral türü. :: Yoğunlaştırılmış güneş enerjisi
+Çift duvarlı, duvarları arasında vakum bulunan şişe. :: Vakumlu şişe (termos)
+Termos içecekleri neden sıcak tutar? :: Vakum iletimi ve taşınımı engeller
+Sıcak iklimlerde evler neden çoğu zaman beyaza boyanır? :: Beyaz güneş ışığını (ışınımı) yansıtır
+Koyu yüzeyler ışınımla ilgili olarak bunda iyidir. :: Soğurma (ve yayma)
+Sıcak hava yükselir, çünkü daha az bu özelliktedir. :: Yoğun
+Kara meltemi ve deniz meltemi buna bağlıdır. :: Taşınım
+Malzemelerin ısıtıldığında büyüme eğilimi. :: Isıl genleşme
+Demiryolu raylarında bunun için boşluklar bırakılır. :: Isıl genleşme
+Isıtıldığında bükülen iki metalden oluşan şerit. :: Bimetal şerit
+Belirli bir sıcaklığı korumak için ısıtmayı ya da soğutmayı açıp kapatan anahtar. :: Termostat
+Terin buharlaşması vücudu serinletir, çünkü bunu alıp götürür. :: Gizli ısı
+Çöldeki su tulumu (kırbe) suyu neden serin tutar? :: Deriden buharlaşma suyu soğutur
+Düdüklü tencereler daha hızlı pişirir, çünkü bunu yükseltirler. :: Suyun kaynama noktası
+Yüksek rakımda su daha düşük sıcaklıkta kaynar, çünkü bu daha düşüktür. :: Hava basıncı
+Havadaki su buharının yoğuşmaya başladığı sıcaklık. :: Çiy noktası
+Havadaki su buharı miktarının havanın taşıyabileceği en fazla miktara oranı. :: Bağıl nem
+Yakıtlarda depolanan enerji bu tür enerjidir. :: Kimyasal enerji
+Hareket enerjisi. :: Kinetik enerji
+Yükseklik nedeniyle depolanan enerji. :: Yerçekimi potansiyel enerjisi
+Yararlı çıktının toplam girdiye bölümü. :: Verim
+Bir ısı makinesi %100 verimli olabilir mi? :: Hayır
+Birim zamandaki ısı akışı bu birimle ölçülür. :: Watt
+Avogadro sayısı, yaklaşık. :: 6.02 × 10²³
+Bir akışkanın kütlesel hareketiyle ısı geçişi. :: Taşınım
+Yalıtılmış bir sistemde asla azalmayan, J/K ile ölçülen büyüklük. :: Entropi
+Güneş'in içinde iyonların hidrojeni helyuma kaynaştırdığı süreç. :: Nükleer füzyon
+Tebük bölgesinde tamamen yenilenebilir enerjiyle çalışması planlanan Suudi dev projesi. :: NEOM
+=
+=
+## 200
+2 kg suyun sıcaklığını 10 °C artırmak için gereken enerji, yaklaşık. :: Yaklaşık 84 kJ
+Isının kaçmasına zaman bırakmadan hızla sıkıştırılan bir gaz bu hâle gelir. :: Daha sıcak
+Bir sıvının buhar basıncının çevre basıncına eşit olduğu sıcaklığın adı. :: Kaynama noktası
+Dışarıdan ısıtılan kapalı, rijit bir tankta sabit kalan özellik. :: Hacim (ve kütle)
+İki ısıl depo arasındaki en yüksek verimi belirleyen ideal çevrim. :: Carnot çevrimi
+Sıcak ve soğuk mutlak sıcaklıklar cinsinden Carnot verimi. :: 1 − Tc/Th
+600 K ile 300 K arasında Carnot verimi. :: %50
+Termodinamik formüllerde sıcaklıklar bu ölçekte olmalıdır. :: Kelvin (mutlak)
+Kapalı sistem için birinci yasa, sembollerle. :: Q − W = ΔU
+Bir maddenin moleküllerinin rastgele hareketinde depolanan enerji. :: İç enerji
+İç enerji artı basınç çarpı hacim. :: Entalpi
+Akan akışkanlardaki enerjiyi tanımlamak için kullanılan U + PV özelliği. :: Entalpi
+Entropi değişimi, tersinir olarak eklenen ısının buna bölümüdür. :: Mutlak sıcaklık
+Entropinin birimi. :: J/K
+Sistemde ve çevrede hiçbir değişiklik bırakmadan geri döndürülebilen süreç. :: Tersinir süreç
+Sürtünme ve sonlu sıcaklık farkı üzerinden ısı geçişi süreçleri böyle yapar. :: Tersinmez
+Tersinir adyabatik sürece bu da denir. :: İzentropik
+Evrensel gaz sabiti, yaklaşık, J/mol·K cinsinden. :: 8.314
+Havanın gaz sabiti, yaklaşık, J/kg·K cinsinden. :: 287
+Hava için özgül ısılar oranı. :: Yaklaşık 1.4
+cp/cv oranına bu Yunan harfi verilir. :: γ (gama) ya da k
+İdeal gaz için cp − cv buna eşittir. :: R
+İzentropik ideal gaz sürecinde PV'nin bu kuvveti sabittir. :: γ (gama)
+PVⁿ'nin sabit olduğu süreç. :: Politropik süreç
+Sabit basınçta genişleyen bir gazın yaptığı iş. :: PΔV
+İzotermal ideal gaz genişlemesinde yapılan iş. :: nRT ln(V2/V1)
+Sabit hacimli bir süreçte gazın yaptığı iş budur. :: Sıfır
+İzotermal ideal gaz sürecinde iç enerji değişimi budur. :: Sıfır
+Benzinli motorun ısı makinesi çevrimi. :: Otto çevrimi
+Dizel motorun ısı makinesi çevrimi. :: Dizel çevrimi
+Gaz türbinlerinde ve jet motorlarında kullanılan çevrim. :: Brayton çevrimi
+Çoğu buharlı santralde kullanılan çevrim. :: Rankine çevrimi
+İdeal Otto çevriminin verimi yalnızca buna bağlıdır. :: Sıkıştırma oranı
+Basit bir Rankine santralinin dört ana parçası. :: Pompa, kazan, türbin, yoğuşturucu
+Buhar sıkıştırmalı bir soğutucunun dört ana parçası. :: Kompresör, yoğuşturucu, genleşme vanası, buharlaştırıcı
+Çekilen ısının harcanan işe bölümü olan buzdolabı performans ölçüsü. :: Performans katsayısı (COP)
+Bir buzdolabının COP'si bire göre böyle olabilir. :: Birden büyük
+Isı pompasının COP'si, buzdolabının COP'si artı buna eşittir. :: Bir
+Genleşme vanasından kısılma bu özelliği sabit tutar. :: Entalpi
+Gerçek bir gazın kısıldığında soğuması. :: Joule-Thomson etkisi
+Üstünde bir gazın yalnızca basınçla sıvılaştırılamadığı sıcaklık. :: Kritik sıcaklık
+Katı, sıvı ve gazın bir arada bulunduğu tek nokta. :: Üçlü nokta
+Suyun kelvin cinsinden üçlü noktası. :: 273.16 K
+Kaynama noktasında olan ama henüz buharı olmayan sıvı. :: Doymuş sıvı
+Kaynama noktasında olan ve hiç sıvı içermeyen buhar. :: Doymuş buhar
+Kaynama sıcaklığının üstüne ısıtılmış buhar. :: Kızgın buhar
+Sıvı-buhar karışımında buharın kütle oranı. :: Kuruluk derecesi (kalite)
+Mühendislerin su özellikleri için kullandığı tablolar. :: Buhar tabloları
+Buhar için entalpinin entropiye karşı diyagramı. :: Mollier diyagramı
+Sıcaklık-entropi diyagramında alan bunu gösterir. :: Isı geçişi
+P-V diyagramında bir çevrimin içindeki alan buna eşittir. :: Net iş
+Fourier yasası, iletimle ısı akısının bununla orantılı olduğunu söyler. :: Sıcaklık gradyanı
+Fourier yasasındaki malzeme özelliği. :: Isıl iletkenlik
+Bakırın ısıl iletkenliği, yaklaşık, W/m·K cinsinden. :: Yaklaşık 400
+Durgun havanın ısıl iletkenliği, yaklaşık, W/m·K cinsinden. :: Yaklaşık 0.025
+Newton'un soğuma yasası taşınımla ısı geçişini buna bağlar. :: Sıcaklık farkı
+Newton'un soğuma yasasındaki katsayı. :: Isı taşınım katsayısı (h)
+Bir fan ya da pompayla sürülen taşınım. :: Zorlanmış taşınım
+Yalnızca kaldırma kuvvetiyle sürülen taşınım. :: Doğal (serbest) taşınım
+Işınım gücünün T⁴ ile orantılı olduğunu söyleyen yasa. :: Stefan-Boltzmann yasası
+Stefan-Boltzmann sabiti, yaklaşık. :: 5.67 × 10⁻⁸ W/m²K⁴
+Işınımın kusursuz soğurucusu ve yayıcısı. :: Kara cisim
+Bir yüzeyin yaydığı ışınımın aynı sıcaklıktaki kara cismin yaydığına oranı. :: Yayınım (emisivite)
+Daha sıcak cisimlerin tepe ışınımını daha kısa dalga boylarında yaydığını söyleyen yasa. :: Wien kayma yasası
+Düz bir duvarın ısıl direnci. :: L/(kA)
+Seri bağlı ısıl dirençler bunu yapar. :: Toplanır
+Yalıtımın R değeri bunu ölçer. :: Isı akışına direnç
+Bir duvarın U değeri bunu ölçer. :: Toplam ısı geçiş katsayısı
+İki akışkan arasında onları karıştırmadan ısı aktaran düzenek. :: Isı değiştirici (eşanjör)
+Akışkanların zıt yönlerde aktığı ısı değiştirici. :: Ters akışlı ısı değiştirici
+Isı değiştiricileri boyutlandırmak için kullanılan sıcaklık farkı. :: Logaritmik ortalama sıcaklık farkı (LMTD)
+Isı geçişini artırmak için eklenen genişletilmiş yüzeyler. :: Kanatçıklar
+Santrallerden ısıyı yüksek hiperbolik bir kabukla havaya atan yapı. :: Soğutma kulesi
+Soğutma kulesi suyu esas olarak bu süreçle soğutur. :: Buharlaşma
+Kuru iklimlerde yaygın, su buharlaştırarak hava sıcaklığını düşüren soğutucu. :: Evaporatif (çöl) soğutucu
+Evaporatif soğutucular yazın Dammam gibi nemli yerlerde daha kötü çalışır, çünkü bu yüksektir. :: Nem
+Nemli havanın klima hesapları için kullanılan diyagram. :: Psikrometrik diyagram
+Havadaki sıradan bir termometrenin gösterdiği sıcaklık. :: Kuru termometre sıcaklığı
+Islak fitilli bir termometrenin gösterdiği sıcaklık. :: Yaş termometre sıcaklığı
+Sıcaklık, nem ve güneşi birleştiren ısı stresi konfor indeksi. :: Yaş termometre küre sıcaklığı (WBGT)
+Kaynatıp yoğuşturarak deniz suyu arıtma. :: Isıl damıtma
+Körfez kıyısında, dünyanın en büyük arıtma tesislerinden birine sahip Suudi şehri. :: Cübeyl
+Suyu membranlardan geçiren tuzdan arındırma yöntemi. :: Ters ozmoz
+Isının sabit hacimde eklendiği motor çevrimi. :: Otto çevrimi
+Isının sabit basınçta eklendiği motor çevrimi. :: Dizel çevrimi
+Alt ölü noktadaki silindir hacminin üst ölü noktadakine oranı. :: Sıkıştırma oranı
+Benzinli motorlarda vuruntuya bu neden olur. :: Yakıtın kontrolsüz kendiliğinden tutuşması
+Benzinin vuruntu direnci bu sayıyla derecelendirilir. :: Oktan sayısı
+Dizel yakıtın tutuşma kalitesi bu sayıyla derecelendirilir. :: Setan sayısı
+Sıkıştırılmış havaya ısı ekleyen gaz türbini parçası. :: Yanma odası
+Gaz türbininin egzoz ısısını ikinci bir türbin için buhar üretmede kullanmak. :: Kombine çevrim
+Modern bir kombine çevrim santralinin tipik verimi. :: Yaklaşık %60
+Aynı yakıttan elektrik ve yararlı ısı üretmek. :: Kojenerasyon (CHP)
+Türbin kademeleri arasında buharı yeniden ısıtmak esas olarak bunu azaltır. :: Türbin çıkışındaki nem
+Besleme suyu ısıtıcıları verimi bunu yaparak artırır. :: Kazan suyunu ara buharla önceden ısıtarak
+Bir buhar yoğuşturucusundaki basınç genellikle böyledir. :: Atmosfer basıncının altında (vakum)
+Kelvin-Planck'a göre hiçbir makine bunu yapamaz. :: Tek bir depodan alınan ısının tamamını işe çevirmek
+Clausius'a göre hiçbir düzenek iş harcamadan bunu yapamaz. :: Isıyı soğuktan sıcağa taşımak
+Birinci türden bir devridaim makinesi bu yasayı çiğnerdi. :: Birinci yasa
+İkinci türden bir devridaim makinesi bu yasayı çiğnerdi. :: İkinci yasa
+Sıvı ile gaz arasındaki farkın ortadan kalktığı nokta. :: Kritik nokta
+Le Chatelier ilkesine göre dengedeki bir sistem bozulduğunda bunu yapar. :: Değişikliğe karşı koyacak yönde kayar
+İki sıcaklık arasında teorik verimi en yüksek olan çevrim. :: Carnot çevrimi
+Körfez kıyısındaki santraller ve arıtma tesisleri soğutma ortamı olarak bunu kullanır. :: Deniz suyu
+Sıvı suyun en yoğun olduğu sıcaklık. :: Yaklaşık 4 °C
+Düşen bir ağırlık ve kanatlı çarkla ısının mekanik eşdeğerini ölçen fizikçi. :: James Prescott Joule
+1848'de mutlak sıcaklığı öneren bilim insanı. :: William Thomson (Lord Kelvin)
+1892'de sıkıştırmalı ateşlemeli motorun patentini alan Alman mühendis. :: Rudolf Diesel
+Watt'ın motorları atlarla karşılaştırmak için icat ettiği güç birimi. :: Beygir gücü
+Fourier'nin 1822 tarihli ısı kitabı bu matematiksel aracı tanıttı. :: Fourier serisi
+Peltier etkisini keşfeden Fransız fizikçi. :: Jean Charles Athanase Peltier
+Ras el-Hayr hem ısıl arıtmayı hem de bu membran yöntemini kullanır. :: Ters ozmoz
+Zamanın oku çoğu zaman bunun artışıyla ilişkilendirilir. :: Entropi
+Kara deliklerin yavaşça enerji kaybettiği ışınım. :: Hawking ışınımı
+=
+=
+## 300
+Büyük bir gövde içinde çok sayıda boru bulunan ısı değiştirici türü. :: Gövde-boru tipi ısı değiştirici
+İnce oluklu plakalardan yapılan kompakt ısı değiştirici. :: Plakalı ısı değiştirici
+Isı değiştiricilerdeki kirlenme toplam dirence bunu ekler. :: Kirlenme direnci
+Atalet kuvvetlerini viskoz kuvvetlerle karşılaştıran boyutsuz sayı. :: Reynolds sayısı
+Bir yüzeyde taşınımla ısı geçişini iletimle karşılaştıran boyutsuz sayı. :: Nusselt sayısı
+Momentum yayınımını ısıl yayınımla karşılaştıran boyutsuz sayı. :: Prandtl sayısı
+Havanın Prandtl sayısı, yaklaşık. :: 0.7
+Doğal taşınımı süren boyutsuz sayı. :: Grashof sayısı
+Grashof sayısı çarpı Prandtl sayısı. :: Rayleigh sayısı
+İç iletimi yüzey taşınımıyla karşılaştıran boyutsuz sayı. :: Biot sayısı
+Toplu kapasite analizi, Biot sayısı bunun altındayken geçerlidir. :: 0.1
+Geçici rejim iletiminde boyutsuz zaman. :: Fourier sayısı
+Isıl yayınım, k'nın buna bölümüdür. :: ρcp
+Türbülanslı boru akışı için Nu = 0.023 Re^0.8 Pr^n bağıntısı bunların adını taşır. :: Dittus-Boelter
+Borudaki laminer akış, Reynolds sayısı yaklaşık bunun üstünde türbülanslı olur. :: 2,300
+Sabit duvar ısı akılı bir boruda tam gelişmiş laminer akış için Nusselt sayısı. :: 4.36
+Etkinlik ve NTU'ya dayanan ısı değiştirici yöntemi. :: ε-NTU yöntemi
+NTU bunun kısaltmasıdır. :: Number of transfer units (transfer birimi sayısı)
+Bir ısı değiştiricide gerçek ısı geçişinin mümkün olan en yüksek değere oranı. :: Etkinlik
+Kanatçık verimi gerçek ısı geçişini bununla karşılaştırır. :: Kanatçığın tamamı taban sıcaklığında olsaydı olacak ısı geçişi
+Küçük bir boruya yalıtım eklemek ısı kaybını bu yarıçapa kadar artırabilir. :: Kritik yalıtım yarıçapı
+Bir silindir için kritik yalıtım yarıçapı. :: k/h
+Yüzeyde kabarcıkların oluşup koptuğu kaynama. :: Çekirdekli kaynama
+Isıtıcı üzerinde buhar örtüsü oluşmadan önceki tepe ısı akısı. :: Kritik ısı akısı
+Yüzeyi bir buhar filminin kapladığı kaynama. :: Film kaynaması
+Su damlacıklarının çok sıcak bir tava üzerinde kaydığı etki. :: Leidenfrost etkisi
+Bir yüzeyden çıkan ışınımın başka bir yüzeye çarpan oranı. :: Görme faktörü (şekil faktörü)
+Yayınımı tüm dalga boylarında aynı olan yüzey. :: Gri yüzey
+Kirchhoff'un ışınım yasasına göre dengede yayınım buna eşittir. :: Soğurganlık
+Sera etkisi, cam ve CO₂ görünür ışığı geçirip bunu soğurduğu için oluşur. :: Kızılötesi ışınım
+Gibbs serbest enerjisi, entalpi eksi budur. :: TS (sıcaklık çarpı entropi)
+Helmholtz serbest enerjisi, iç enerji eksi budur. :: TS
+Sabit sıcaklık ve basınçta bu azalıyorsa süreç kendiliğindendir. :: Gibbs serbest enerjisi
+Termodinamik özelliklerin kısmi türevlerini birbirine bağlayan denklemler. :: Maxwell bağıntıları
+Clapeyron denklemi bunun eğimini verir. :: Faz sınırı (doyma eğrisi)
+Clausius-Clapeyron denklemi bunun sıcaklıkla nasıl değiştiğini tahmin eder. :: Buhar basıncı
+İdeal gaz yasasına molekül boyutunu ve çekimi ekleyen hâl denklemi. :: Van der Waals denklemi
+Gerçek bir gazın idealden ne kadar saptığını ölçen faktör. :: Sıkıştırılabilirlik faktörü (Z)
+Aynı indirgenmiş basınç ve sıcaklıktaki gazların benzer Z'ye sahip olduğunu söyleyen ilke. :: Karşılıklı durumlar ilkesi
+Bir sistem çevresiyle dengeye gelirken elde edilebilecek en büyük yararlı iş. :: Ekserji (kullanılabilirlik)
+Yok edilen ekserji, T₀ çarpı buna eşittir. :: Üretilen entropi
+Gerçek performansı tersinir sınırla karşılaştıran verim. :: İkinci yasa (ekserji) verimi
+Bir türbinin izentropik verimi gerçek işi bununla karşılaştırır. :: İdeal izentropik iş
+Sürekli akış enerji denklemi entalpiyi, kinetik enerjiyi ve bunu içerir. :: Potansiyel enerji
+Basıncını düşürerek bir akışkanı hızlandıran düzenek. :: Lüle (nozul)
+Basıncını yükseltmek için bir akışkanı yavaşlatan düzenek. :: Difüzör
+Ses altı akış için bir lüle bu biçimdedir. :: Daralan
+Ses üstü akış için bir lüle bu biçimdedir. :: Genişleyen
+Akışı ses altından ses üstüne hızlandıran lüle. :: Daralan-genişleyen (de Laval) lülesi
+Tıkanmış bir lülenin boğazındaki akış durumu. :: Mach 1
+Tıkanmış hava akışında boğaz basıncının durma basıncına oranı. :: Yaklaşık 0.528
+Hareketli bir gazın adyabatik olarak durdurulursa ulaştığı sıcaklık. :: Durma sıcaklığı
+Ses üstü akışta basınçtaki ince, neredeyse süreksiz sıçrama. :: Şok dalgası
+Normal şok boyunca akış ses üstünden buna geçer. :: Ses altı
+Normal şok boyunca, süreç adyabatik olsa da bu özellik artar. :: Entropi
+Sabit hacimde ve sabit basınçta ısı eklemeyi birleştiren hava standart çevrimi. :: Karma (Sabathé) çevrim
+Rejeneratör kullanan, iki izotermal ve iki sabit hacimli süreçten oluşan ideal çevrim. :: Stirling çevrimi
+İki izotermal ve iki sabit basınçlı süreçten oluşan ideal çevrim. :: Ericsson çevrimi
+Kompresör yerine ısı kullanan absorpsiyonlu soğutucularda kullanılan çevrim. :: Absorpsiyonlu soğutma çevrimi
+Absorpsiyonlu soğutucularda yaygın bir çalışma çifti. :: Lityum bromür ve su
+Uçaklarda kullanılan, buharlaşma yerine gaz genleşmesi kullanan soğutma çevrimi. :: Ters Brayton (hava) çevrimi
+Ozon tabakasına zarar verdiği için kullanımdan kaldırılan soğutucu akışkan. :: CFC'ler (R-12 gibi)
+CFC'leri kullanımdan kaldıran uluslararası anlaşma. :: Montreal Protokolü
+HFC'lerin kullanımını azaltan Montreal Protokolü değişikliği. :: Kigali Değişikliği
+Bir soğutucu akışkanın ısınmaya katkısının CO₂'ye göre ölçüsü. :: GWP (küresel ısınma potansiyeli)
+Birçok süpermarkette kullanılan, GWP'si 1 olan doğal soğutucu akışkan. :: CO₂ (R-744)
+Organik Rankine çevrimi su yerine bunu kullanır. :: Kaynama noktası düşük organik bir akışkan
+Gaz türbininde egzoz ısısını bir ısı değiştiriciyle sıkıştırılmış havaya aktarmak. :: Rejenerasyon (reküperasyon)
+İşi azaltmak için kompresör kademeleri arasında havayı soğutmak. :: Ara soğutma
+İdeal Brayton çevriminde net işi en büyük yapan basınç oranı buna bağlıdır. :: Sıcaklık oranı (Tmax/Tmin)
+Modern gaz türbinlerinin türbin giriş sıcaklığını bu sınırlar. :: Kanat malzemesi ve soğutma
+Gaz türbini kanatları çoğu zaman bu alaşım ailesinden yapılır. :: Nikel süper alaşımları
+Bir jet motorunun itkisi bunu değiştirmekten gelir. :: Havanın momentumu
+Havanın çoğunun çekirdeği atlayarak geçtiği büyük fanlı motor türü. :: Yüksek baypaslı turbofan
+Hareketli parçası olmayan, çalışmak için yüksek hız gerektiren motor. :: Ramjet
+Tam yanma için gereken hava-yakıt oranı. :: Stokiyometrik hava-yakıt oranı
+Benzin için kütlece stokiyometrik hava-yakıt oranı, yaklaşık. :: 14.7'ye 1
+Tam yanma için gerekenden fazla hava kullanmak. :: Hava fazlası (fakir karışım)
+Ürünlerdeki su yoğuşturulduğunda yakıtın yanmasıyla açığa çıkan ısı. :: Üst ısıl değer
+Su buhar olarak kaldığında açığa çıkan ısı. :: Alt ısıl değer
+Isı kaybı olmadan bir alevin ulaşabileceği en yüksek sıcaklık. :: Adyabatik alev sıcaklığı
+Bir yakıt hücresinin ideal verimini Carnot değil, bu sınırlar. :: Gibbs serbest enerjisi (ΔG/ΔH)
+Sıcaklık farkını doğrudan elektriğe çeviren düzenek. :: Termoelektrik jeneratör
+Bir bağlantı noktasından geçen akımın ısı pompaladığı etki. :: Peltier etkisi
+Bir bağlantı noktasındaki sıcaklık farkının gerilim oluşturduğu etki. :: Seebeck etkisi
+Termoelektrik malzemeler için başarım ölçütü. :: ZT
+Kapalı bir boruda bir akışkanı buharlaştırıp yoğuşturarak ısı taşıyan düzenek. :: Isı borusu
+Isıl iletkenliğin SI birimi. :: W/m·K
+300 K'deki bir kara cismin metrekare başına kaybettiği ısı, yaklaşık. :: Yaklaşık 460 W/m²
+Atmosferin üstünde güneş sabiti, yaklaşık. :: Yaklaşık 1,361 W/m²
+Açık bir günde yer seviyesinde tepe güneş ışınımı, yaklaşık. :: Yaklaşık 1,000 W/m²
+Sabit lüleler ve kanatlarda basınç düşümü olmayan hareketli kanatlar kullanan buhar türbini kademesi. :: Aksiyon (impuls) kademesi
+Basıncın hem sabit hem hareketli kanatlarda düştüğü buhar türbini kademesi. :: Reaksiyon kademesi
+1884'te ilk pratik buhar türbinini yapan mühendis. :: Charles Parsons
+1897 deniz geçit töreninde Parsons'ın türbinini sergileyen gemi. :: Turbinia
+Modern bir ultra süperkritik santralde buhar sıcaklığı, yaklaşık. :: Yaklaşık 600 °C ya da daha fazla
+Suyun kritik basıncı, yaklaşık. :: Yaklaşık 22.1 MPa
+Suyun kritik sıcaklığı, yaklaşık. :: Yaklaşık 374 °C
+Klimalar için sık kullanılan, 12,000 BTU/h'ye eşit soğutma birimi. :: Soğutma tonu
+1905'te Brown hareketini açıklayarak atomların varlığını doğrulayan fizikçi. :: Albert Einstein
+Basınçlı su reaktörlü nükleer santrallerde kullanılan termodinamik çevrim. :: Rankine çevrimi
+1824 tarihli Ateşin Hareket Ettirici Gücü Üzerine Düşünceler kitabıyla termodinamiği kuran Fransız mühendis. :: Sadi Carnot
+Rankine çevrimini geliştiren ve bir buhar makinesi el kitabı yazan İskoç mühendis. :: William Rankine
+1876'daki dört zamanlı motoru araba motorlarının temeli olan Alman mühendis. :: Nicolaus Otto
+1872'de gaz türbini çevrimini öneren Amerikalı mühendis. :: George Brayton
+1822'de ısı iletimi teorisini geliştiren mühendis. :: Joseph Fourier
+1904'teki sınır tabaka kavramı taşınım analizini dönüştüren mühendis. :: Ludwig Prandtl
+1915'te boyutsuz analizle modern ısı transferi teorisini kuran Alman mühendis. :: Wilhelm Nusselt
+1879'da T⁴ ışınım yasasını deneysel olarak bulan Avusturyalı fizikçi. :: Josef Stefan
+1821'de termoelektriği keşfeden Alman fizikçi. :: Thomas Johann Seebeck
+'Evrenin ısıl ölümü' fikri bu yasadan çıkar. :: İkinci yasa
+Yüksek basınçlı denge termodinamiğine dayanan endüstriyel amonyak üretim süreci. :: Haber-Bosch süreci
+=
+=
+=
+=
+## 400
+Yoğunluğun kuvvet serisi olarak yazılan hâl denklemi. :: Virial hâl denklemi
+İkinci virial katsayısı bu sıcaklıkta sıfır olur. :: Boyle sıcaklığı
+Sabit entropi ve basınçta en küçük değerini alan termodinamik potansiyel. :: Entalpi
+Sabit sıcaklıkta −(1/V)(∂V/∂P)'ye eşit olan tepki fonksiyonu. :: İzotermal sıkıştırılabilirlik
+cp − cv = TVβ²/κ bağıntısı özgül ısıları bu iki özelliğe bağlar. :: Isıl genleşme ve sıkıştırılabilirlik
+Hem kritik sıcaklığın hem kritik basıncın üstündeki akışkan hâli. :: Süperkritik akışkan
+Boltzmann'ın mezar taşına kazınmış entropi formülü. :: S = k log W
+Boltzmann formülünde W bunu temsil eder. :: Mikrodurum sayısı
+Boltzmann sabiti, yaklaşık. :: 1.38 × 10⁻²³ J/K
+Boltzmann sabiti çarpı Avogadro sayısı bunu verir. :: Gaz sabiti R
+İdeal bir gazdaki molekül hızlarının istatistiksel dağılımı. :: Maxwell-Boltzmann dağılımı
+Her karesel serbestlik derecesinin ortalama ½kT enerjiye sahip olduğunu söyleyen teorem. :: Eşbölüşüm teoremi
+Tek atomlu ideal gazın molar cv'si. :: 3R/2
+Oda sıcaklığında iki atomlu bir gazın molar cv'si. :: 5R/2
+Tek atomlu ideal gaz için γ. :: 5/3
+İki atomlu gazların titreşim modları yüksek sıcaklıkta bu nedenle etkin hâle gelir. :: Enerji düzeylerinin kuantumlu olması
+Üçüncü yasaya göre sıcaklık mutlak sıfıra yaklaşırken bir sabite (çoğu zaman sıfıra) yaklaşan büyüklük. :: Entropi
+Bir katının yüksek sıcaklıktaki özgül ısısının mol başına 3R olduğunu söyleyen yasa. :: Dulong-Petit yasası
+Katıların ısı kapasitesinin düşük sıcaklıkta neden T³ ile düştüğünü açıklayan model. :: Debye modeli
+Hızlı ve yavaş molekülleri ayırarak ikinci yasayı çiğniyor gibi görünen düşünce deneyi. :: Maxwell'in cini
+Bir bit bilgiyi silmenin en az kT ln 2 enerjiye mal olduğunu söyleyen ilke. :: Landauer ilkesi
+İstatistiksel mekanikte bir sistemin tüm termodinamik özelliklerinin türetilebildiği fonksiyon. :: Bölüşüm fonksiyonu
+Bölüşüm fonksiyonu cinsinden Helmholtz serbest enerjisi. :: −kT ln Z
+Gibbs-Duhem denklemi bir karışım için bunlardaki değişimleri birbirine bağlar. :: Kimyasal potansiyeller
+Kütle transferini süren büyüklük, kısmi molar Gibbs enerjisi. :: Kimyasal potansiyel
+F = C − P + 2 kuralı bu bilim insanının adını taşır. :: Josiah Willard Gibbs
+Üçlü noktasındaki saf su için Gibbs faz kuralı bu kadar serbestlik derecesi verir. :: Sıfır
+Raoult yasası bir bileşenin kısmi buhar basıncını mol kesrine ve buna bağlar. :: Saf hâldeki buhar basıncı
+Henry yasası gazların bunda çözünmesine uygulanır. :: Bir sıvı (seyreltik çözeltiler)
+Denge sabiti standart Gibbs enerjisi değişimine bu bağıntıyla bağlıdır. :: ΔG° = −RT ln K
+Van 't Hoff denklemi bunun sıcaklıkla nasıl değiştiğini gösterir. :: Denge sabiti
+Fugasite, gerçek gazlar için bunun düzeltilmiş biçimidir. :: Basınç
+Petrol ve gaz mühendisliğinde yaygın kullanılan kübik hâl denklemi. :: Peng-Robinson
+Sabit entalpide sıcaklığın basınçla nasıl değiştiğini ölçen mühendislik katsayısı. :: Joule-Thomson katsayısı
+Joule-Thomson katsayısının işaret değiştirdiği sıcaklık. :: İnversiyon sıcaklığı
+Hidrojen ve helyum oda sıcaklığında kısıldıklarında ısınır, çünkü bunun üstündedirler. :: İnversiyon sıcaklıkları
+Tekrarlanan kısılma ve ısı değişimiyle havayı sıvılaştıran süreç. :: Linde (Hampson-Linde) süreci
+İhracat için doğal gazı yaklaşık −162 °C'ye soğutarak sıvılaştıran süreç. :: LNG sıvılaştırma
+Suudi tesislerinde kriyojenik damıtmayla havadan sanayi için ayrıştırılan gazlar. :: Oksijen ve azot
+Bir akış akımının birim kütle başına tersinir iş hızını ölçen büyüklük. :: Akış ekserjisi
+Gouy-Stodola teoremi kayıp işi buna bağlar. :: Entropi üretimi
+Isı değiştiricilerde ve akışlarda entropi üretimini en aza indiren tasarım yaklaşımı. :: Entropi üretimi minimizasyonu
+Entropi üretimi minimizasyonu ve konstrüktal yasa üzerine çok yazan mühendis. :: Adrian Bejan
+Curzon ve Ahlborn'un bulduğu, maksimum güçte çalışan Carnot makinesinin verimi. :: 1 − √(Tc/Th)
+Hız ve ısıl sınır tabaka kalınlıklarının oranı bu sayıya bağlıdır. :: Prandtl sayısı
+Türbülanslı akışta sürtünmeyi ısı geçişine bağlayan benzeşim. :: Reynolds benzeşimi (Chilton-Colburn)
+Colburn j-faktörü, Stanton sayısı çarpı Pr'nin bu kuvvetine eşittir. :: 2/3
+Stanton sayısı, Nusselt sayısının buna bölümüdür. :: Re × Pr
+Geniş aralıklarda Dittus-Boelter'den daha doğru olan türbülanslı ısı geçişi bağıntısı. :: Gnielinski bağıntısı
+Kaynama eğrisi ilk kez 1934'te bu Japon mühendis tarafından tanımlandı. :: Shiro Nukiyama
+Çekirdekli havuz kaynaması ısı akısı için bağıntı. :: Rohsenow bağıntısı
+Düşey bir plaka üzerinde laminer film yoğuşması teorisi. :: Nusselt film yoğuşması teorisi
+Film yerine damla oluşturan yoğuşma bu kadar yüksek ısı geçişi sağlar. :: Birkaç kat (yaklaşık 10 kata kadar) daha yüksek
+Film kaynamasında önemli olan, hafif akışkanın üstündeki ağır akışkan kararsızlığı. :: Rayleigh-Taylor kararsızlığı
+Yarı sonsuz bir katıya ısı iletiminin analitik çözümü bu fonksiyonu kullanır. :: Hata fonksiyonu (erf)
+Bir levhada geçici rejim iletiminin seri çözümü bu tür seriyi kullanır. :: Fourier serisi
+Levha, silindir ve kürelerde geçici rejim iletimi için kullanılan diyagramlar. :: Heisler diyagramları
+Işınım yüzeyleri arasındaki net değişim bu ağ yöntemiyle bulunur. :: Oppenheim radyozite ağı
+Bir yüzeyden yayma ve yansıma yoluyla ayrılan toplam enerji. :: Radyozite
+Bir kapalı ortamda bir yüzeyden görme faktörlerinin toplamının bir olduğunu söyleyen kural. :: Toplam kuralı
+A₁F₁₂ = A₂F₂₁ kuralı. :: Karşılıklılık kuralı
+İki yüzey arasına konan, aynı yayınımlı tek ince bir kalkan ışınımla ısı geçişini yaklaşık bu oranda azaltır. :: Yarıya
+CO₂ ya da su buharı gibi bir gazın ışınımı bunlarda gerçekleşir. :: Belirli dalga boyu bantları
+Çöllerde gece gökyüzü sıcaklığı hava sıcaklığının çok altında olabilir; bu, bu tür soğutmaya izin verir. :: Işınımla soğutma
+Pasif gündüz ışınımlı soğutma malzemeleri bu atmosferik pencerede güçlü yayar. :: 8 ila 13 μm
+Arabistan'da ve İran'da binaları serinletmek için kullanılan geleneksel rüzgâr kulesi. :: Rüzgâr kulesi (malkaf / badgir)
+Geleneksel Necd evleri, ısının girişini geciktirmek için bundan yapılmış kalın duvarlar kullanır. :: Kerpiç
+Kalın bir duvardan ısı akışındaki gecikme. :: Isıl gecikme (zaman gecikmesi)
+Eski İran'da buzu yaza kadar saklayan buz depolama yapıları. :: Yahçal
+Gündüz soğutması için gece buz yaparak soğuğu depolama yöntemi. :: Isıl enerji depolama
+Eriyip donarak ısı depolayan malzeme. :: Faz değiştiren malzeme
+CSP santrallerinde ısı depolamak için kullanılan erimiş tuzlar çoğunlukla bunların karışımıdır. :: Sodyum ve potasyum nitrat
+Süperkritik CO₂ santralindeki termodinamik çevrim. :: Brayton çevrimi (sCO₂)
+Kalina çevrimi çalışma akışkanı olarak bu karışımı kullanır. :: Amonyak ve su
+Lorenz çevrimi, bu tür ısı kaynağı ve kuyusuyla soğutma için idealdir. :: Sıcaklığı değişen (kayan) akımlar
+Sabit basınçta kaynarken sıcaklığı değişen soğutucu karışımlarda bu vardır. :: Sıcaklık kayması (glide)
+Birçok klimada R-22'nin yerini alan soğutucu karışımı. :: R-410A
+Birçok split klimada şimdi R-410A'nın yerini alan düşük GWP'li soğutucu. :: R-32
+Klimalar için asgari enerji verimliliği standartlarını belirleyen Suudi kurumu. :: SASO (Suudi Enerji Verimliliği Merkezi ile birlikte)
+Mevsimsel performansı birleştiren klima verimlilik derecesi. :: SEER
+Buhar sıkıştırmalı çevrimde sıvıyı aşırı soğutmak soğutma kapasitesini böyle etkiler. :: Artırır
+Kompresör girişinde kızgınlık bundan kaçınmak için korunur. :: Kompresöre sıvı girmesi (sıvı darbesi)
+Kızgınlığı sabit tutmak için açıklığını ayarlayan soğutucu akış düzeneği. :: Termostatik genleşme vanası
+25 °C ile 45 °C arasında bir buzdolabının ideal COP'si. :: Yaklaşık 14.9
+0 °C ile 40 °C arasında bir ısı pompasının ideal COP'si. :: Yaklaşık 7.8
+Motor vuruntu sınırı benzinli motorların sıkıştırma oranını yaklaşık buna ayarlar. :: 10 ila 13
+Emme supabını geç kapatarak sıkıştırma oranından farklı bir genleşme oranı kullanan motor. :: Atkinson (Miller) çevrimli motor
+Hibrit arabalar daha iyi verim için çoğu zaman bu motor çevrimini kullanır. :: Atkinson çevrimi
+Hidrojenin kilogram başına ısı açığa çıkarması (alt ısıl değer), yaklaşık. :: Yaklaşık 120 MJ/kg
+Doğal gazın kilogram başına ısı açığa çıkarması (alt ısıl değer), yaklaşık. :: Yaklaşık 50 MJ/kg
+Wobbe indeksi yakıt gazlarının bu özelliğini karşılaştırmak için kullanılır. :: Birbirinin yerine kullanılabilirlik (brülörden ısı girdisi)
+Yüksek alev sıcaklıklarında azot ve oksijenden oluşan kirletici. :: NOx
+Isıl NOx oluşum mekanizması bu bilim insanının adını taşır. :: Zeldoviç mekanizması
+Gaz türbinlerinde fakir ön karışımlı yanma esas olarak bunu azaltmak için kullanılır. :: NOx
+Isıl yayınımın kütle yayınımına boyutsuz oranı. :: Lewis sayısı
+Momentum yayınımının kütle yayınımına boyutsuz oranı. :: Schmidt sayısı
+Taşınımı iletimle karşılaştıran, Reynolds ve Prandtl sayılarının boyutsuz çarpımı. :: Péclet sayısı
+İdeal bir gazın Joule-Thomson katsayısı. :: Sıfır
+İki akışkanının ısı kapasite debileri eşit olan ters akışlı ısı değiştiricide, uzunluk boyunca sıcaklık farkı bunu yapar. :: Sabit kalır
+Sabit duvar sıcaklıklı bir boruda tam gelişmiş laminer akış için Nusselt sayısı. :: 3.66
+=
+=
+=
+## 500
+1908'deki Brown hareketi deneyleriyle 1926 Nobel Ödülü'nü kazanan Fransız fizikçi. :: Jean Perrin
+'Clausius eşitsizliği'ne göre herhangi bir çevrim için δQ/T'nin çevrimsel integrali budur. :: Sıfıra eşit ya da sıfırdan küçük
+T⁴ ışınım yasasına ortak adını veren, Stefan'ın öğrencisi Avusturyalı fizikçi. :: Ludwig Boltzmann
+Gazların ısıl genleşmesini anlatan 1802 yasasını Charles'tan bağımsız yayımlayan İngiliz kimyager. :: John Dalton (ve Gay-Lussac)
+1847 buhar tabloları için gazların özgül ısılarını hassas ölçen Fransız fizikçi. :: Henri Victor Regnault
+1859'da Manual of the Steam Engine and Other Prime Movers kitabını yazan mühendis. :: William Rankine
+1920'de dönen bir tambur deneyiyle molekül hızını ilk kez ölçen fizikçi. :: Otto Stern
+Dünya'da resmî olarak kaydedilen en yüksek hava sıcaklığı, 1913'te Ölüm Vadisi'nde. :: 56.7 °C
+Dünya'nın çekirdeğinin sıcaklığı, yaklaşık. :: Yaklaşık 5,000 ila 6,000 °C
+Şebekeye elektrik veren dünyanın ilk nükleer santrali 1954'te bu Sovyet kasabasında açıldı. :: Obninsk
+Tipik bir basınçlı su reaktöründe soğutucu basıncı, yaklaşık. :: Yaklaşık 15.5 MPa
+1860'ta bir gazdaki molekül hızlarının dağılımını türeten İskoç fizikçi. :: James Clerk Maxwell
+Carnot'nun inandığı, sonradan yanlış olduğu kanıtlanan ısı teorisi. :: Kalorik teorisi
+1865'te entropi kelimesini ortaya atan Alman fizikçi. :: Rudolf Clausius
+Clausius entropi kelimesini bu anlama gelen Yunanca kelimeden türetti. :: Dönüşüm
+Java'ya bir yolculuktan sonra 1842'de enerjinin korunumunu ilk kez ifade eden Alman doktor. :: Julius Robert von Mayer
+1798'de top namlusu delmenin bitmeyen ısı ürettiğini gösteren Amerikalı kont. :: Kont Rumford (Benjamin Thompson)
+Atom teorisine yapılan saldırıların ardından 1906'da hayatına son veren Avusturyalı fizikçi. :: Ludwig Boltzmann
+1876 tarihli On the Equilibrium of Heterogeneous Substances makalesiyle kimyasal termodinamiği kuran Amerikalı. :: Josiah Willard Gibbs
+1906'da üçüncü yasayı (ısı teoremi) ifade eden Alman kimyager. :: Walther Nernst
+1930'larda sıfırıncı yasa adını ortaya atan fizikçi. :: Ralph Fowler
+1816'da rejeneratörlü sıcak hava motorunu icat eden İskoç din adamı. :: Robert Stirling
+1712'de ilk ticari buhar makinesini yapan İngiliz mucit. :: Thomas Newcomen
+1698'de 'Madencinin Dostu' adlı bir buhar pompasının patentini alan mühendis. :: Thomas Savery
+James Watt'ın Newcomen makinesine yaptığı kilit iyileştirme. :: Ayrı yoğuşturucu
+Bir mekanik beygir gücü yaklaşık bu kadar watt'tır. :: 746
+1551'de bir şiş çevirmek için buhar türbinine benzer bir düzeneği anlatan Müslüman mühendis. :: Takiyüddin
+Dönen bir buhar küresi olan aeolipili icat eden antik Yunan mucit. :: İskenderiyeli Heron
+1900'de enerjiyi kuantumlayarak kara cisim ışınımının rengini açıklayan fizikçi. :: Max Planck
+'Morötesi felaketi' bu yasanın başarısız bir öngörüsüydü. :: Rayleigh-Jeans yasası
+1834'te Londra'da eter kullanan ilk buhar sıkıştırmalı soğutucunun patentini alan mucit. :: Jacob Perkins
+1840'larda sarı humma hastalarını serinletmek için buz yapma makinesi inşa eden Amerikalı doktor. :: John Gorrie
+1902'de modern klimayı icat eden mühendis. :: Willis Carrier
+Carrier'ın ilk klima sistemi bu tür bir işletmede nemi kontrol etmek için yapıldı. :: Bir matbaa
+CFC soğutucu akışkanlarını ve kurşunlu benzini geliştiren kimyager. :: Thomas Midgley Jr.
+CFC'lerin ozonu yok ettiğini göstererek 1995 Nobel Ödülü'nü kazanan bilim insanları. :: Crutzen, Molina ve Rowland
+Albert Einstein ile birlikte absorpsiyonlu bir buzdolabı yapan bilim insanı. :: Leó Szilárd
+1908'de helyumu ilk kez sıvılaştıran fizikçi. :: Heike Kamerlingh Onnes
+Michael Faraday'ın 1823'te ünlü biçimde sıvılaştırdığı gaz. :: Klor
+Atmosfer basıncında sıvı azotun sıcaklığı. :: Yaklaşık −196 °C (77 K)
+Atmosfer basıncında sıvı helyum-4'ün kaynama noktası. :: Yaklaşık 4.2 K
+Laboratuvarda ulaşılan en düşük sıcaklık bu kelvin ölçeğindedir. :: Pikokelvin (bir nanokelvinin altında)
+Mutlak sıfıra yakın soğutulmuş atomların oluşturduğu, ilk kez 1995'te elde edilen madde hâli. :: Bose-Einstein yoğuşması
+Einstein ile birlikte bu madde hâlini öngören Hintli fizikçi. :: Satyendra Nath Bose
+Purcell ve Pound'un 1951'de çekirdek spinlerinde gösterdiği alışılmadık sıcaklık türü. :: Negatif mutlak sıcaklık
+1939'da Neuchâtel'de elektrik üretimi için ilk şebeke gaz türbinini yapan İsviçre şirketi. :: Brown Boveri (BBC)
+1930'larda turbojeti birbirinden bağımsız icat eden mühendisler. :: Frank Whittle ve Hans von Ohain
+1939'da uçan ilk jet motorlu uçak. :: Heinkel He 178
+1892'de vakumlu (termos) şişeyi icat eden bilim insanı. :: James Dewar
+Derin uzayda çalışmak için radyoizotop termoelektrik jeneratörler kullanan uzay sondaları. :: Voyager (ve Cassini, Curiosity)
+Çoğu RTG'deki yakıt. :: Plutonyum-238
+2010'da kurulan ve K.A.CARE olarak bilinen Suudi kurumunun tam adı. :: Kral Abdullah Atom ve Yenilenebilir Enerji Şehri
+Dünyanın en büyük hibrit elektrik ve arıtma tesislerinden biri olan Doğu Bölgesi tesisi. :: Ras el-Hayr
+Tuzlu suyu birçok kademede ani buharlaştıran ısıl arıtma yöntemi. :: Çok kademeli ani buharlaştırma (MSF)
+Suyu birkaç etkide borular üzerinde buharlaştıran ısıl arıtma yöntemi. :: Çok etkili damıtma (MED)
+%50 geri kazanımda deniz suyunu arıtmak için gereken teorik en düşük enerji, yaklaşık. :: Metreküp başına yaklaşık 1 kWh
+Modern deniz suyu ters ozmozu metreküp başına yaklaşık bu kadar enerji kullanır. :: Yaklaşık 3 kWh
+Ters ozmoz tuzlu suyundan basıncı geri kazanan ve SWRO'yu çok ucuzlatan düzenek. :: Basınç değiştirici (enerji geri kazanım düzeneği)
+İkinci yasanın 'Doğa yasaları arasında en üstün konumu' tuttuğunu savunan fizikçi. :: Arthur Eddington
+İkinci yasayı sorarak 'iki kültür' kavramını yaygınlaştıran yazar ve bilim insanı. :: C. P. Snow
+Entropiyi kısa süreliğine azaltan dalgalanmaların kesin olasılık kurallarına uyduğunu gösteren teorem. :: Dalgalanma teoremi
+Jarzynski eşitliği serbest enerji farklarını buna bağlar. :: Denge dışı iş
+Onsager'in teoremi, termoelektrik gibi bağlaşık taşınımdaki katsayıları ilişkilendirir. :: Onsager karşılıklılık bağıntıları
+Lars Onsager bu bağıntılar için Nobel Kimya Ödülü'nü bu yıl kazandı. :: 1968
+Dengeye yakın en az entropi üretimi ilkesi bu Nobel ödüllüye aittir. :: Ilya Prigogine
+Prigogine'in dengeden uzakta oluşan taşınım hücreleri gibi yapılara verdiği ad. :: Yitirgen (dissipatif) yapılar
+İnce bir akışkan tabakası alttan ısıtıldığında oluşan altıgen hücreler. :: Bénard hücreleri
+İki rijit plaka arasında taşınımın başladığı Rayleigh sayısı. :: Yaklaşık 1,708
+Kara cisim tepe dalga boyu çarpı sıcaklık bağıntısı. :: Yaklaşık 2,898 μm·K
+Güneş'in yüzey sıcaklığı, yaklaşık. :: Yaklaşık 5,800 K
+Kozmik mikrodalga arka plan ışınımının sıcaklığı. :: Yaklaşık 2.7 K
+Kara deliklerin olay ufku alanıyla orantılı entropiye sahip olduğunu gösteren fizikçi. :: Jacob Bekenstein
+Bugün kullanılan Uluslararası Sıcaklık Ölçeği. :: ITS-90
+2019'dan beri kelvin, bu sabitin değeri sabitlenerek tanımlanır. :: Boltzmann sabiti
+2019'dan önce kelvin suyun bu noktası kullanılarak tanımlanıyordu. :: Üçlü nokta
+Van der Waals denkleminin öngördüğü kritik sıkıştırılabilirlik faktörü Zc. :: 3/8 (0.375)
+Kritik sıcaklık ve basınç cinsinden van der Waals sabiti b. :: RTc/(8Pc)
+Zuber'in kritik ısı akısı formülündeki, sonradan Lienhard ve Dhir'in 0.149'a yükselttiği sabit. :: π/24 (yaklaşık 0.131)
+Fırın gazlarında CO₂ ve su buharının yayınımını veren diyagramları hazırlayan MIT mühendisi. :: Hoyt Hottel
+Akışkanlardan biri kaynarken ya da yoğuşurken, yani ısı kapasite oranı sıfırken ısı değiştirici etkinliği. :: 1 − e^(−NTU)
+İkisi de sabit sıcaklıktaki paralel plakalar arasında tam gelişmiş laminer akış için Nusselt sayısı. :: 7.54
+Pr yaklaşık 0.6'nın üstündeyken düz plaka üzerindeki laminer akışta ısıl/hız sınır tabaka kalınlık oranı bununla ölçeklenir. :: Pr^(−1/3)
+Düşey plakada laminer doğal taşınım için Nusselt sayısı Rayleigh sayısının bu kuvvetiyle ölçeklenir. :: 1/4
+Düşey plakada doğal taşınımın türbülanslı hâle geldiği Rayleigh sayısı, yaklaşık. :: Yaklaşık 10⁹
+Maxwell bağıntıları için 'termodinamik kare' hatırlatıcısıyla anılan fizikçi. :: Max Born
+Her biçimdeki cismin toplu kapasite analizinde Biot sayısında kullanılan karakteristik uzunluk. :: Hacmin yüzey alanına bölümü (V/A)
+Gibbs-Helmholtz denklemi, sabit basınçta G/T'nin sıcaklığa göre türevini bu olarak verir. :: −H/T²
+Sackur-Tetrode denklemi bunun mutlak entropisini verir. :: Tek atomlu ideal gaz
+Aynı gazın iki örneğini karıştırmanın karışım entropisi yaratıyor gibi göründüğü paradoks. :: Gibbs paradoksu
+Peltier katsayısı Π, Seebeck katsayısı S ve mutlak sıcaklık T arasındaki Kelvin bağıntısı. :: Π = S·T
+Sıcaklık gradyanı olan bir iletken boyunca akım geçtiğinde oluşan tersinir ısınma ya da soğuma. :: Thomson etkisi
+Güneş ışığını işe çevirmenin yaklaşık %93'lük termodinamik üst sınırı. :: Landsberg sınırı
+Hava ve su buharı için Le ≈ 1 olduğundan (Lewis bağıntısı) yaş termometre sıcaklığı buna neredeyse eşittir. :: Adyabatik doyma sıcaklığı
+İdeal rejenerasyonla Brayton çevriminin verimi, basınç oranı arttıkça bunu yapar. :: Düşer (azalır)
+Aynı sıkıştırma oranında ideal Dizel verimini Otto veriminden düşük yapan oran. :: Kesme (püskürtme) oranı
+Atık ısı buhar kazanında, buharlaştırıcıdan çıkan gaz ile suyun doyma sıcaklığı arasındaki en küçük fark. :: Pinch noktası
+Linde sürecine iş üreten bir genleşme makinesi ekleyen gaz sıvılaştırma süreci. :: Claude süreci
+İki serbest yüzeyli bir akışkan tabakasında taşınımın başlaması için kritik Rayleigh sayısı. :: 27π⁴/4 (yaklaşık 657.5)
+Tek etkili lityum bromür-su absorpsiyonlu soğutucunun tipik COP'si. :: Yaklaşık 0.7
+Hidrodinamik kararsızlıkla kritik ısı akısı teorisini türeten mühendis. :: Novak Zuber
+=
+=

@@ -1,0 +1,265 @@
+# Arabic for cs1-7-arrays.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: CS1: المصفوفات الأحادية
+## 100
+في Java، بنية بيانات تحمل مجموعة من البيانات من النوع نفسه. :: المصفوفة (Array)
+في Java، الطريقة المفضلة للتصريح عن متغير مصفوفة من النوع double اسمه myList. :: double[] myList;
+في Java، الكلمة المفتاحية التي تنشئ مصفوفة، كما في myList = ___ double[10];. :: new
+في Java، فهرس العنصر الأول في المصفوفة. :: 0
+في Java، الخاصية التي تعطي عدد العناصر في المصفوفة. :: length
+في Java، فهرس العنصر الأخير في مصفوفة اسمها a. :: a.length - 1
+في Java، القيمة الافتراضية لعناصر مصفوفة int جديدة. :: 0
+في Java، القيمة الافتراضية لعناصر مصفوفة boolean جديدة. :: false
+في Java، القيمة الافتراضية لعناصر مصفوفة char جديدة. :: '\u0000'
+في Java، القيمة الافتراضية لعناصر مصفوفة double جديدة. :: 0.0
+في Java، العدد بين القوسين المربعين الذي يُستخدم للوصول إلى عنصر واحد في المصفوفة. :: الفهرس (Index / subscript)
+في Java، اسم عنصر المصفوفة المكتوب بالشكل arrayRefVar[index]. :: متغير مفهرس (Indexed variable)
+في Java، وصف حجم المصفوفة بعد إنشائها، لأنه لا يمكن تغييره. :: ثابت (Fixed)
+في Java، الصيغة المختصرة {1.9, 2.9, 3.4, 3.5} التي تصرّح عن مصفوفة وتنشئها وتملؤها في جملة واحدة. :: مُهيِّئ المصفوفة (Array initializer)
+في Java، اسم الحلقة for (double value : myList). :: حلقة for المحسّنة (حلقة for-each)
+في Java، إصدار JDK الذي قدّم حلقة for-each. :: JDK 1.5
+في Java، تابع System الذي ينسخ جزءًا من مصفوفة إلى أخرى. :: System.arraycopy
+في Java، مصفوفة مُنشأة بالشكل new int[]{3, 1, 2} دون متغير يشير إليها. :: مصفوفة مجهولة (Anonymous array)
+في Java، منطقة الذاكرة التي تخزن فيها JVM المصفوفات. :: الكومة (Heap)
+في Java، البحث الذي يقارن المفتاح بكل عنصر بالتتابع. :: البحث الخطي (Linear search)
+في Java، القيمة التي يعيدها البحث الخطي في الشرائح عندما لا يُعثر على المفتاح. :: -1
+في Java، البحث الذي ينصّف الجزء المتبقي من مصفوفة مرتبة في كل خطوة. :: البحث الثنائي (Binary search)
+في Java، الشرط الذي يجب أن تستوفيه المصفوفة قبل أن يعمل البحث الثنائي. :: أن تكون مرتبة
+في Java، صنف java.util الذي يضم التابعين sort وtoString للمصفوفات. :: Arrays
+في Java، التابع الذي يرتب مصفوفة أعداد ترتيبًا تصاعديًا. :: Arrays.sort
+في Java، تابع Java 8 الذي يرتب مصفوفة باستخدام عدة أنوية معالج. :: Arrays.parallelSort
+في Java، التابع الذي يعيد سلسلة مثل [1, 2, 3] لمصفوفة. :: Arrays.toString
+في Java، معامل main الذي يحمل وسائط سطر الأوامر. :: args (String[] args)
+في Java، نوع كل عنصر في المصفوفة args للتابع main. :: String
+في Java، عنصر args الذي يحمل أول وسيط من سطر الأوامر. :: args[0]
+في Java، القيمة التي تبحث عنها خوارزمية البحث. :: المفتاح (Key)
+في Java، الترتيب في الكتاب الذي يجد مرارًا أصغر عنصر متبقٍ ويبدّله إلى مكانه. :: الترتيب بالاختيار (Selection sort)
+في Java، الاستثناء الذي يُرمى عند فهرس خارج المدى من 0 إلى length - 1. :: ArrayIndexOutOfBoundsException
+في Java، عدد العناصر في new double[10]. :: 10
+في Java، فهرس العنصر الأخير في myList = new double[10]. :: 9
+في Java، الأسلوب المسموح لكن غير المفضل للتصريح عن مصفوفة double اسمها myList. :: double myList[];
+في Java، القيمة الافتراضية لعناصر مصفوفة String جديدة. :: null
+في Java، ما يحمله متغير المصفوفة فعليًا بدلًا من المصفوفة نفسها. :: مرجع إلى المصفوفة
+في Java، الطريقة التي تمرر بها Java كل وسيط إلى التابع، بما في ذلك المصفوفات. :: التمرير بالقيمة (Pass by value)
+في Java، تابع Scanner الذي تستخدمه الشرائح لقراءة كل قيمة إلى مصفوفة double. :: nextDouble()
+في Java، التعبير الذي تستخدمه الشرائح لملء مصفوفة بقيم عشوائية من 0 حتى 100. :: Math.random() * 100
+في Java، عدد العناصر في {1.9, 2.9, 3.4, 3.5}. :: 4
+في Java، عملية المصفوفة التي تخلط العناصر بترتيب عشوائي. :: الخلط العشوائي (Random shuffling)
+في Java، عملية المصفوفة التي تنقل كل عنصر مكانًا واحدًا إلى اليسار أو اليمين. :: إزاحة العناصر (Shifting)
+في Java، العامل في list2 = list1 الذي ينسخ المرجع فقط لا العناصر. :: الإسناد (=)
+في Java، تابع Arrays الذي يضبط كل العناصر على قيمة واحدة. :: Arrays.fill
+في Java، تابع Arrays الذي يخبر هل لمصفوفتين المحتوى نفسه. :: Arrays.equals
+في Java، برنامج الكتاب الذي يقرأ 100 عدد ويعد كم منها فوق متوسطها. :: AnalyzeNumbers
+في Java، دراسة الحالة في الكتاب التي تسحب أربع أوراق عشوائية من مجموعة أوراق اللعب. :: DeckOfCards
+في Java، عدد الأوراق في مصفوفة DeckOfCards. :: 52
+في Java، نوع المعامل في public static void printArray(___ array) لمصفوفة أعداد int. :: int[]
+في مصفوفة Java المرسومة هنا، ما قيمة scores.length؟ {img:arr-java.svg} :: 6
+في مصفوفة Java المرسومة هنا، ما قيمة scores[1] + scores[2]؟ {img:arr-java.svg} :: 12
+## 200
+في Java، قيمة a.length لـ int[] a = {5, 6, 7};. :: 3
+في Java، قيمة a[2] لـ int[] a = {5, 6, 7, 8};. :: 7
+في Java، قيمة a[a.length - 1] لـ int[] a = {5, 6, 7, 8};. :: 8
+في Java، الخطأ في double[] myList; myList = {1.9, 2.9, 3.4};. :: خطأ نحوي (يجب أن يكون المُهيِّئ في جملة التصريح)
+في Java، الطريقة الصحيحة لإعطاء myList المصرّح عنها مسبقًا القيمتين 1.9 و2.9 في سطر واحد. :: myList = new double[]{1.9, 2.9};
+في Java، قيمة values[1] بعد تتبع الشرائح int[] values = new int[5]; for (int i = 1; i < 5; i++) values[i] = i + values[i-1];. :: 1
+في Java، قيمة values[2] بعد تتبع الشرائح int[] values = new int[5]; for (int i = 1; i < 5; i++) values[i] = i + values[i-1];. :: 3
+في Java، قيمة values[3] بعد تتبع الشرائح int[] values = new int[5]; for (int i = 1; i < 5; i++) values[i] = i + values[i-1];. :: 6
+في Java، قيمة values[4] بعد تتبع الشرائح int[] values = new int[5]; for (int i = 1; i < 5; i++) values[i] = i + values[i-1];. :: 10
+في Java، قيمة a[3] بعد int[] a = new int[5]; ولا شيء غيره. :: 0
+في Java، ناتج int[] a = {1, 2, 3}; int s = 0; for (int x : a) s += x; System.out.print(s);. :: 6
+في Java، ناتج int[] a = {3, 1, 4}; System.out.print(a[0] + a[2]);. :: 7
+في Java، نتيجة قراءة a[3] لـ int[] a = {1, 2, 3}. :: ArrayIndexOutOfBoundsException
+في Java، الفهرس الذي يعيده البحث الخطي للمفتاح 4 في قائمة الشرائح {6, 4, 1, 9, 7, 3, 2, 8}. :: 1
+في Java، الفهرس الذي يعيده البحث الخطي للمفتاح 3 في قائمة الشرائح {6, 4, 1, 9, 7, 3, 2, 8}. :: 5
+في Java، القيمة التي يعيدها البحث الخطي للمفتاح 5 في قائمة الشرائح {6, 4, 1, 9, 7, 3, 2, 8}. :: -1
+في Java، عدد المقارنات التي يجريها البحث الخطي ليجد 3 في {6, 4, 1, 9, 7, 3, 2, 8}. :: 6
+في Java، ناتج System.out.print(java.util.Arrays.toString(new int[]{1, 2, 3}));. :: [1, 2, 3]
+في Java، العنصر الأول من مصفوفة الشرائح {6.0, 4.4, 1.9, 2.9, 3.4, 3.5} بعد Arrays.sort. :: 1.9
+في Java، العنصر الأخير من مصفوفة الشرائح {6.0, 4.4, 1.9, 2.9, 3.4, 3.5} بعد Arrays.sort. :: 6.0
+في Java، العنصر الأول من مصفوفة الشرائح {'a', 'A', '4', 'F', 'D', 'P'} بعد Arrays.sort. :: '4'
+في Java، العنصر الأخير من مصفوفة الشرائح {'a', 'A', '4', 'F', 'D', 'P'} بعد Arrays.sort. :: 'a'
+في Java، ناتج printArray(new int[]{3, 1, 2, 6, 4, 2}) في الشرائح. :: 3 1 2 6 4 2
+في Java، القيمة المطبوعة لـ x في مثال الشرائح حيث يضبط m(x, y) قيمة number = 1001 ويبدأ x من 1. :: 1
+في Java، القيمة المطبوعة لـ y[0] في مثال الشرائح حيث يضبط m(x, y) قيمة numbers[0] = 5555. :: 5555
+في Java، المصفوفة التي يعيدها تابع reverse في الشرائح لـ {1, 2, 3, 4, 5, 6}. :: {6, 5, 4, 3, 2, 1}
+في Java، القيمتان الابتدائيتان لـ i وj في حلقة reverse في الشرائح لقائمة من 6 عناصر. :: i = 0 وj = 5
+في Java، نوع الإرجاع في public static int[] reverse(int[] list). :: int[]
+في Java، الاستدعاء الذي ينسخ sourceArray كلها إلى targetArray بدءًا من الفهرس 0. :: System.arraycopy(sourceArray, 0, targetArray, 0, sourceArray.length)
+في Java، ترتيب وسائط System.arraycopy الخمسة. :: المصدر، موضع المصدر، الهدف، موضع الهدف، الطول
+في Java، قيمة args.length عند تشغيل java TestMain بلا وسائط. :: 0
+في Java، قيمة args.length لـ java Calculator 2 + 3. :: 3
+في Java، قيمة args[1] لـ java Calculator 2 + 3. :: "+"
+في Java، ناتج int[] a = {1, 2, 3}; a[1] = a[0] + a[2]; System.out.print(a[1]);. :: 4
+في Java، القيمة التي تعطيها حلقة إيجاد الأكبر في الشرائح للمصفوفة {4, 9, 2, 7}. :: 9
+في Java، القيمة الابتدائية لـ max في حلقة إيجاد الأكبر في الشرائح. :: myList[0]
+في Java، القيمة الابتدائية لـ total في حلقة جمع كل العناصر في الشرائح. :: 0
+في Java، الفهرس الذي تبدأ منه حلقة إيجاد الأكبر في الشرائح، لأن max يحمل myList[0] أصلًا. :: 1
+في Java، ناتج boolean[] b = new boolean[2]; System.out.print(b[1]);. :: false
+في Java، ناتج double[] d = new double[2]; System.out.print(d[0]);. :: 0.0
+في Java، متوسط {2, 4, 6, 8} بجمع العناصر والقسمة على length. :: 5
+في Java، عدد العناصر التي تفوق المتوسط في {1, 2, 3, 4, 10}. :: 1
+في Java، ناتج int[] a = {5, 3, 8}; for (int i = a.length - 1; i >= 0; i--) System.out.print(a[i]);. :: 835
+في Java، سبب استخدام حلقة بالفهرس بدلًا من for-each، بحسب الشرائح. :: لتغيير العناصر أو زيارتها بترتيب مختلف
+في Java، الجملة التي تنشئ مصفوفة من 100 عدد int اسمها scores. :: int[] scores = new int[100];
+في Java، نتيجة Arrays.sort على {3, 1, 2}. :: [1, 2, 3]
+في Java، قيمة list1[0] بعد int[] list1 = {1, 2}; int[] list2 = list1; list2[0] = 9;. :: 9
+في Java، الفهرس الأوسط الذي يفحصه البحث الثنائي أولًا في مصفوفة من 7 عناصر، حيث low يساوي 0 وhigh يساوي 6. :: 3
+في Java، ناتج String[] s = {"Sara", "Omar"}; System.out.print(s[1]);. :: Omar
+في Java، ناتج System.out.print(new int[5].length);. :: 5
+في Java، ناتج char[] c = {'J', 'a', 'v', 'a'}; System.out.print(c.length);. :: 4
+في مصفوفة Java المرسومة هنا، ما قيمة scores[scores.length - 1]؟ {img:arr-java.svg} :: 5
+عند أي فهرس تحمل مصفوفة Java المرسومة هنا أكبر قيمة فيها؟ {img:arr-java.svg} :: 4
+## 300
+في Java، قيمة values[0] في نهاية تتبع الشرائح، بعد values[0] = values[1] + values[4]. :: 11
+في Java، ناتج int[] a = {1, 2, 3, 4, 5}; int s = 0; for (int i = 0; i < a.length; i += 2) s += a[i]; System.out.print(s);. :: 9
+في Java، ناتج int[] a = {4, 7, 1, 9, 3}; int m = a[0]; for (int x : a) if (x < m) m = x; System.out.print(m);. :: 1
+في Java، أصغر فهرس لأكبر عنصر في {1, 5, 3, 4, 5, 5}. :: 1
+في Java، المصفوفة {1, 2, 3, 4} بعد إزاحة كل عنصر إلى اليسار مكانًا واحدًا، مع انتقال العنصر الأول إلى النهاية. :: {2, 3, 4, 1}
+في Java، المصفوفة {1, 2, 3, 4} بعد إزاحة كل عنصر إلى اليمين مكانًا واحدًا، مع انتقال العنصر الأخير إلى البداية. :: {4, 1, 2, 3}
+في Java، قيمة a[0] بعد int[] a = {1, 2, 3}; int[] b = new int[3]; System.arraycopy(a, 0, b, 0, 3); b[0] = 100;. :: 1
+في Java، ماذا يحدث للمصفوفة القديمة لـ list2 بعد list2 = list1، إذا لم يشر إليها شيء آخر. :: تصبح مهملات وتستعيد JVM ذاكرتها
+في Java، استعادة JVM التلقائية للذاكرة التي لم يعد يُشار إليها. :: جمع المهملات (Garbage collection)
+في Java، ناتج int[] a = {1, 2, 3}; int[] b = {1, 2, 3}; System.out.print(a == b);. :: false
+في Java، قيمة Arrays.equals(a, b) عندما a = {1, 2, 3} وb = {1, 2, 3}. :: true
+في Java، ناتج int[] t = new int[5]; System.arraycopy(new int[]{1, 2, 3}, 0, t, 2, 3); System.out.print(Arrays.toString(t));. :: [0, 0, 1, 2, 3]
+في Java، ناتج int[] a = {10, 20, 30, 40}; System.out.print(a[a.length / 2]);. :: 30
+في Java، ناتج int[] a = {1, 2, 3, 4}; for (int i = 1; i < a.length; i++) a[i] += a[i - 1]; System.out.print(a[3]);. :: 10
+في Java، ناتج int[] a = {5, 2, 8, 1}; java.util.Arrays.sort(a); System.out.print(a[1]);. :: 2
+في Java، ناتج int[] count = new int[3]; for (int x : new int[]{0, 2, 2, 1, 2}) count[x]++; System.out.print(count[2]);. :: 3
+في Java، قيمة a[0] بعد int[] a = {1, 2, 3}; for (int x : a) x = 0;. :: 1 (الحلقة تغيّر نسخة فقط)
+في Java، المصفوفة {2, 9, 5, 4, 8, 1, 6} بعد الدورة الأولى من الترتيب بالاختيار. :: {1, 9, 5, 4, 8, 2, 6}
+في Java، عدد الدورات التي يحتاجها الترتيب بالاختيار لمصفوفة من n عنصرًا. :: n - 1
+في Java، الصيغة التي يستخدمها البحث الثنائي للفهرس الأوسط. :: mid = (low + high) / 2
+في Java، الفهارس التي يفحصها البحث الثنائي عند البحث عن 11 في {2, 4, 7, 10, 11, 45, 50, 59, 60, 66, 69, 70, 79}. :: 6، 2، 4
+في Java، قيمة Arrays.binarySearch(new int[]{2, 4, 7, 10}, 7). :: 2
+في Java، قيمة Arrays.binarySearch(new int[]{2, 4, 7, 10}, 5). :: -3
+في Java، ناتج int[] a = {1, 2, 3}; m(a); System.out.print(a[0]); حيث m(int[] x) { x[0] = 9; }. :: 9
+في Java، ناتج int[] a = {1, 2, 3}; m(a); System.out.print(a[0]); حيث m(int[] x) { x = new int[]{9, 9}; }. :: 1
+في Java، ناتج String[] s = new String[2]; System.out.print(s[0]);. :: null
+في Java، ناتج int[] a = {3, 6, 9}; int s = 0; for (int x : a) s += x; System.out.print(s / a.length);. :: 6
+في Java، ناتج double[] d = {1, 2}; System.out.print(d[0] + d[1]);. :: 3.0
+في Java، ناتج int[] a = new int[4]; for (int i = 0; i < a.length; i++) a[i] = i * i; System.out.print(Arrays.toString(a));. :: [0, 1, 4, 9]
+في Java، نتيجة int[] a = new int[-1];. :: NegativeArraySizeException
+في Java، ناتج int[] a = {}; System.out.print(a.length);. :: 0
+في Java، ناتج char[] c = {'a', 'b', 'c'}; System.out.print(c);. :: abc
+في Java، ناتج System.out.print(new int[]{2, 4}[1]);. :: 4
+في Java، المشكلة في كتابة java Calculator 2 * 3 في سطر الأوامر. :: الصدفة (shell) توسّع * إلى أسماء ملفات
+في Java، التابع الذي يستخدمه برنامج Calculator لتحويل args[0] إلى int. :: Integer.parseInt
+في Java، ناتج java Calculator 2 / 3، الذي يستخدم قسمة الأعداد الصحيحة. :: 2 / 3 = 0
+في Java، تعبير الفهرس العشوائي عند خلط myList. :: (int)(Math.random() * myList.length)
+في Java، عدد المقارنات التي يجريها البحث الخطي لمفتاح غير موجود في مصفوفة من 1000 عنصر. :: 1000
+في Java، متوسط عدد المقارنات التي يحتاجها البحث الخطي ليجد مفتاحًا موجودًا في مصفوفة من n عنصرًا. :: نحو n / 2
+في Java، أقصى عدد من المقارنات يحتاجه البحث الثنائي لمصفوفة مرتبة من 1024 عنصرًا، باستخدام log2(n) + 1. :: 11
+في Java، ناتج int[] a = {1, 2, 3}; a = new int[2]; System.out.print(a.length);. :: 2
+في Java، ناتج int[] a = {9, 8, 7}; System.out.print(a[a[2] - 6]);. :: 8
+في Java، ناتج int[] a = {1, 1, 1}; for (int i = 0; i < a.length; i++) a[i] = i + a[i]; System.out.print(a[0] + a[1] + a[2]);. :: 6
+في Java، نوع (suit) الورقة رقم 13 في DeckOfCards، مع الأنواع Spades وHearts وDiamonds وClubs وsuit = cardNumber / 13. :: Hearts (القلوب)
+في Java، رتبة الورقة رقم 13 في DeckOfCards، مع رتب تبدأ من Ace وrank = cardNumber % 13. :: Ace (الآس)
+في Java، الورقة رقم 51 في DeckOfCards، مع الأنواع Spades وHearts وDiamonds وClubs والرتب من Ace إلى King. :: King of Clubs (ملك السباتي)
+في Java، تصريح المعامل لتابع يأخذ أي عدد من قيم double باسم numbers. :: double... numbers
+في Java، كيف يُعامَل معامل مصرّح عنه بالشكل int... nums داخل تابعه. :: كمصفوفة int
+في Java، قاعدة موضع المعامل متغير الطول في قائمة المعاملات. :: يجب أن يكون المعامل الأخير
+في Java، ناتج String[] w = {"b", "a", "c"}; Arrays.sort(w); System.out.print(w[0]);. :: a
+في مصفوفة Java المرسومة هنا، ماذا يحدث عندما تقرأ الشيفرة scores[6]؟ {img:arr-java.svg} :: ArrayIndexOutOfBoundsException
+## 400
+في Java، ناتج int[] a = {1, 2, 3, 4, 5}; for (int i = 0; i < a.length / 2; i++) { int t = a[i]; a[i] = a[a.length - 1 - i]; a[a.length - 1 - i] = t; } ثم Arrays.toString(a). :: [5, 4, 3, 2, 1]
+في Java، ناتج int[] a = {1, 2, 3, 4, 5}; for (int i = 0; i < a.length; i++) { int t = a[i]; a[i] = a[a.length - 1 - i]; a[a.length - 1 - i] = t; } ثم Arrays.toString(a). :: [1, 2, 3, 4, 5] (تُعكس مرتين)
+في Java، ناتج int[] a = {1, 2, 3, 4}; for (int i = 1; i < a.length; i++) a[i] = a[i - 1]; System.out.print(Arrays.toString(a));. :: [1, 1, 1, 1]
+في Java، ناتج int[] a = {1, 2, 3, 4}; for (int i = a.length - 1; i > 0; i--) a[i] = a[i - 1]; System.out.print(Arrays.toString(a));. :: [1, 1, 2, 3]
+في Java، ناتج int[] a = {1, 2, 3}; int[] b = a; a = new int[]{7, 8, 9}; System.out.print(b[0]);. :: 1
+في Java، قيمة list1[0] + list2[0] بعد int[] list2 = reverse(list1); مع reverse في الشرائح وlist1 = {1, 2, 3, 4, 5, 6}. :: 7
+في Java، قيمتا i وj بعد انتهاء حلقة reverse في الشرائح مباشرة لقائمة من 6 عناصر. :: i = 6 وj = -1
+في Java، المصفوفة {2, 9, 5, 4, 8, 1, 6} بعد دورتين من الترتيب بالاختيار. :: {1, 2, 5, 4, 8, 9, 6}
+في Java، الفهارس التي يفحصها البحث الثنائي عند البحث عن 70 في {2, 4, 7, 10, 11, 45, 50, 59, 60, 66, 69, 70, 79}. :: 6، 9، 11
+في Java، القيمة التي يعيدها Arrays.binarySearch للعدد 12 في {2, 4, 7, 10, 11, 45, 50, 59, 60, 66, 69, 70, 79}. :: -6
+في Java، ناتج int[] a = new int[5]; a[a.length - 1] = a.length; System.out.print(Arrays.toString(a));. :: [0, 0, 0, 0, 5]
+في Java، ناتج int[] f = new int[10]; f[1] = 1; for (int i = 2; i < 10; i++) f[i] = f[i-1] + f[i-2]; System.out.print(f[9]);. :: 34
+في Java، قيمة c بعد int[] a = {2, 7, 1, 8, 2, 8}; int c = 0; for (int i = 1; i < a.length; i++) if (a[i] > a[i-1]) c++;. :: 3
+في Java، ناتج String[] s = {"x", "y"}; for (String t : s) t = t + "!"; System.out.print(s[0]);. :: x
+في Java، نوع المخرجات التي يعطيها int[] a = {1, 2, 3}; System.out.print(a);. :: شيء مثل [I@1b6d3586 (رمز النوع ورمز التجزئة)
+في Java، ناتج System.out.print(Arrays.toString(new double[2]));. :: [0.0, 0.0]
+في Java، ناتج System.out.print(Arrays.toString(new String[2]));. :: [null, null]
+في Java، ناتج System.out.print(Arrays.toString(new char[]{'b', 'a'}));. :: [b, a]
+في Java، ناتج System.out.print(Arrays.toString(Arrays.copyOfRange(new int[]{1, 2, 3, 4, 5, 6}, 1, 4)));. :: [2, 3, 4]
+في Java، ناتج System.out.print(Arrays.toString(Arrays.copyOf(new int[]{1, 2}, 4)));. :: [1, 2, 0, 0]
+في Java، ناتج int[] a = new int[3]; Arrays.fill(a, 7); System.out.print(a[0] + a[1] + a[2]);. :: 21
+في Java، ناتج System.out.print(sum() + sum(1, 2, 3)) حيث static int sum(int... n) يجمع وسائطه. :: 6
+في Java، نتيجة System.arraycopy(a, 0, b, 0, 5) عندما يكون في a خمسة عناصر وفي b ثلاثة فقط. :: ArrayIndexOutOfBoundsException
+في Java، هل ينشئ System.arraycopy المصفوفة الهدف نيابة عنك. :: لا، يجب أن تكون المصفوفة الهدف موجودة مسبقًا
+في Java، ناتج int[] a = {1, 2, 3, 4, 5}; System.arraycopy(a, 0, a, 1, 4); System.out.print(Arrays.toString(a));. :: [1, 1, 2, 3, 4]
+في Java، ناتج int[] a = {5, 1, 4}; Arrays.sort(a, 0, 2); System.out.print(Arrays.toString(a));. :: [1, 5, 4]
+في Java، ناتج int[] a = {3, 3, 3}; System.out.print(Arrays.binarySearch(a, 3) >= 0);. :: true
+في Java، تقريبًا، أقصى عدد من المقارنات يحتاجه البحث الثنائي لمصفوفة مرتبة من 1,000,000 عنصر. :: نحو 20
+في Java، العدد الكلي للمقارنات التي يجريها الترتيب بالاختيار على n عنصرًا. :: n(n - 1) / 2
+في Java، العدد الكلي للمقارنات التي يجريها الترتيب بالاختيار على 10 عناصر. :: 45
+في Java، ناتج int[] x = {1, 2}; inc(x); inc(x); System.out.print(x[0] + x[1]); حيث يضيف inc العدد 1 إلى كل عنصر في مصفوفته. :: 7
+في Java، ناتج System.out.print(make()[1] * make().length) حيث static int[] make() { return new int[]{4, 5}; }. :: 10
+في Java، ناتج int[] a = {1, 2, 3}; int[] b = a.clone(); b[0] = 9; System.out.print(a[0]);. :: 1
+في Java، ناتج int[] a = {1, 2, 3, 4}; int s = 0; for (int x : a) s += x; System.out.print(s / a.length);. :: 2
+في Java، ناتج int[] a = {1, 2, 3, 4}; int s = 0; for (int x : a) s += x; System.out.print((double) s / a.length);. :: 2.5
+في Java، تعبير DeckOfCards الذي يعطي نوع (suit) الورقة cardNumber. :: suits[cardNumber / 13]
+في Java، تعبير DeckOfCards الذي يعطي رتبة (rank) الورقة cardNumber. :: ranks[cardNumber % 13]
+في Java، الورقة رقم 38 في DeckOfCards، مع الأنواع Spades وHearts وDiamonds وClubs والرتب من Ace إلى King. :: King of Diamonds (ملك الديناري)
+في Java، الورقة رقم 26 في DeckOfCards، مع الأنواع Spades وHearts وDiamonds وClubs والرتب من Ace إلى King. :: Ace of Diamonds (آس الديناري)
+في Java، قيمة idx بعد int[] a = {30, 10, 30}; int idx = 0; for (int i = 1; i < a.length; i++) if (a[i] > a[idx]) idx = i;. :: 0
+في Java، قيمة idx بعد int[] a = {30, 10, 30}; int idx = 0; for (int i = 1; i < a.length; i++) if (a[i] >= a[idx]) idx = i;. :: 2
+في Java، قيمة args.length لـ java TestMain "Hello World" Java. :: 2 (الكلمتان بين علامتي الاقتباس تُعدّان وسيطًا واحدًا)
+في Java، قيمة args[0] + args[1] لـ java Test 2 3. :: "23"
+في Java، قيمة Integer.parseInt(args[0]) + Integer.parseInt(args[1]) لـ java Test 2 3. :: 5
+في Java، ناتج int[] a = {1, 2, 3, 4, 5, 6}; int s = 0; for (int i = a.length - 1; i >= 0; i -= 2) s += a[i]; System.out.print(s);. :: 12
+في Java، ناتج char[] c = "hello".toCharArray(); System.out.print(c.length + "" + c[1]);. :: 5e
+في Java، ناتج int[] a = {1, 2, 3}; System.out.print(a[1]++ + a[1]);. :: 5
+في Java، ناتج int[] a = {5, 4, 3, 2, 1}; int c = 0; for (int i = 0; i < a.length; i++) if (a[i] == i + 1) c++; System.out.print(c);. :: 1
+في Java، ناتج int[] a = {9, 3, 7, 1}; int min = 0; for (int i = 1; i < a.length; i++) if (a[i] < a[min]) min = i; ثم تبديل a[0] وa[min] وطباعة Arrays.toString(a). :: [1, 3, 7, 9]
+في Java، ناتج int[] a = {1, 2, 3}; int[] r = new int[3]; for (int i = 0, j = 2; i < 3; i++, j--) r[j] = a[i] * 10; System.out.print(Arrays.toString(r));. :: [30, 20, 10]
+## 500
+في Java، ناتج int[] a = {3, 5, 7}; int i = 0; a[i] = i = 2; System.out.print(Arrays.toString(a));. :: [2, 5, 7]
+في Java، ناتج int[] a = {4, 3, 2, 1}; for (int i = 0; i < a.length; i++) a[i] = a[a[i] - 1]; System.out.print(Arrays.toString(a));. :: [1, 2, 2, 1]
+في Java، ناتج int[] a = new int[3]; int i = 0; for (int x : a) a[i++] = i; System.out.print(Arrays.toString(a));. :: [1, 2, 3]
+في Java، ناتج int[] a = {0, 1, 2}; a[a[1]] = a[a[2]] = 5; System.out.print(Arrays.toString(a));. :: [0, 5, 5]
+في Java، ناتج int[] a = {1, 2, 3}; int i = 0; a[i++] = a[i] + 10; System.out.print(Arrays.toString(a));. :: [12, 2, 3]
+في Java، ناتج int[] a = {1, 2, 3, 4}; for (int i = 0; i < a.length; i++) a[i] = a[(i + 1) % a.length]; System.out.print(Arrays.toString(a));. :: [2, 3, 4, 2]
+في Java، ناتج int[] x = {1, 2}; swap(x, 0, 1); System.out.print(Arrays.toString(x)); حيث swap(int[] a, int i, int j) يبدّل a[i] وa[j]. :: [2, 1]
+في Java، ناتج int[] x = {1, 2}; swap(x[0], x[1]); System.out.print(x[0]); حيث swap(int a, int b) يبدّل معامليه. :: 1
+في Java، ناتج int[] x = {1}; m(x); System.out.print(x[0]); حيث static void m(int[] a) { a[0] = 5; a = new int[]{9}; a[0] = 7; }. :: 5
+في Java، المصفوفة {64, 25, 12, 22, 11} بعد دورتين من الترتيب بالاختيار. :: {11, 12, 25, 22, 64}
+في Java، الفهارس التي يفحصها البحث الثنائي عند البحث عن 2 في {2, 4, 7, 10, 11, 45, 50, 59, 60, 66, 69, 70, 79}. :: 6، 2، 0
+في Java، قيمة Arrays.binarySearch(new int[]{2, 4, 7, 10}, 100). :: -5
+في Java، قيمة Arrays.binarySearch(new int[]{2, 4, 7, 10}, 1). :: -1
+في Java، سبب إعادة البحث الثنائي -(insertionPoint + 1) لمفتاح مفقود بدلًا من -insertionPoint. :: حتى تعطي نقطة الإدراج 0 القيمة -1 لا 0، التي قد تبدو تطابقًا
+في Java، نتيجة int[] a = new int[3]; for (int i = 0; i <= a.length; i++) a[i] = i;. :: ArrayIndexOutOfBoundsException (يبلغ i القيمة 3)
+في Java، نوع المخرجات التي يعطيها System.out.print("" + new char[]{'h', 'i'});. :: شيء مثل [C@ ورمز تجزئة، لا hi
+في Java، ناتج System.out.print(avg()) حيث static double avg(double... d) يجمع القيم ويعيد s / d.length. :: NaN
+في Java، ناتج System.out.print(f(new int[]{1, 2, 3}) + f(1, 2) + f()) حيث static int f(int... n) { return n.length; }. :: 5
+في Java، هل يمكن أن يكون لتابع معاملان متغيرا الطول، كما في f(int... a, int... b). :: لا (معامل واحد فقط، ويجب أن يكون الأخير)
+في Java، ناتج int[] a = {3, 1, 2}; int[] b = a; Arrays.sort(b); System.out.print(a[0]);. :: 1
+في Java، ناتج int[] a = {3, 1, 2}; int[] b = a.clone(); Arrays.sort(b); System.out.print(a[0] + "" + b[0]);. :: 31
+في Java، ناتج int[] a = {1, 2, 3, 4, 5}; System.arraycopy(a, 1, a, 0, 4); System.out.print(Arrays.toString(a));. :: [2, 3, 4, 5, 5]
+في Java، عدد القيم الأعلى من المتوسط التي يعدها AnalyzeNumbers للإدخال 5, 5, 5, 5. :: 0
+في Java، نتيجة int[] a = null; System.out.print(a.length);. :: NullPointerException
+في Java، ناتج int[] a = new int[0]; System.out.print(a.length + " " + Arrays.toString(a));. :: 0 []
+في Java، ناتج int[] a = {1, 2, 3, 4, 5, 6}; for (int i = 0, j = a.length - 1; i < j; i++, j--) a[i] += a[j]; System.out.print(Arrays.toString(a));. :: [7, 7, 7, 4, 5, 6]
+في Java، ناتج int[] h = new int[5]; for (int x : new int[]{4, 1, 4, 3, 4, 1}) h[x]++; System.out.print(Arrays.toString(h));. :: [0, 2, 0, 1, 3]
+في Java، ناتج String[] w = {"banana", "Apple", "cherry"}; Arrays.sort(w); System.out.print(w[0]);. :: Apple
+في Java، ناتج char[] c = {'b', 'B', '1'}; Arrays.sort(c); System.out.print(c);. :: 1Bb
+في Java، ناتج int[] a = {1, 2, 3}; int[] b = {1, 2, 3}; System.out.print(a.equals(b));. :: false (التابع equals على المصفوفات يقارن المراجع)
+في Java، ناتج System.out.print(Arrays.equals(new int[]{1, 2}, new int[]{2, 1}));. :: false
+في Java، القيمة التي لا يمكن أبدًا أن ينتجها الملء العشوائي في الشرائح myList[i] = Math.random() * 100. :: 100.0
+في Java، عدد التكرارات التي تنفذها حلقة reverse في الشرائح لقائمة طولها n. :: n
+في Java، ناتج int[] a = {1, 2, 3}; for (int i = 0; i < a.length; i++) a[i] = a[a.length - 1 - i]; System.out.print(Arrays.toString(a));. :: [3, 2, 3]
+في Java، ناتج int[] a = {2, 3, 5}; int p = 1; for (int x : a) p *= x; System.out.print(p % 7);. :: 2
+في Java، المصفوفة {1, 2, 3, 4, 5} بعد تنفيذ إزاحة إلى اليسار مع الالتفاف (ينتقل العنصر الأول إلى النهاية) 7 مرات. :: {3, 4, 5, 1, 2}
+في Java، ناتج int[] a = new int[5]; for (int i = 0; i < 5; i++) a[i] = 2 * i; System.out.print(Arrays.binarySearch(a, 5));. :: -4
+في Java، ناتج System.out.print(Arrays.toString(grow(new int[]{1, 2}))) حيث ينسخ grow مصفوفته إلى مصفوفة جديدة بضعف طولها. :: [1, 2, 0, 0]
+في Java، ناتج int[] a = {1, 2, 3}; int[] b = a; b[0] = a[1] + b[2]; System.out.print(a[0]);. :: 5
+في Java، ناتج double[] d = {0.1, 0.2}; System.out.print(d[0] + d[1] == 0.3);. :: false
+في Java، الخطأ الذي يعطيه int[] a = new int[Integer.MAX_VALUE]; على JVM قياسية. :: OutOfMemoryError (حجم المصفوفة المطلوب يتجاوز حد الآلة الافتراضية)
+في Java، ناتج int[] a = {4, 8, 15, 16, 23, 42}; int c = 0; for (int x : a) if (x % 2 == 0) c += x; System.out.print(c);. :: 70
+في Java، ناتج int i = 0; int[] a = new int[3]; a[i] = ++i + i++; System.out.print(Arrays.toString(a));. :: [2, 0, 0]
+في Java، ناتج java Calculator 2 . 3 في الكتاب، الذي يستخدم النقطة للضرب. :: 2 . 3 = 6
+في Java، سبب استخدام Calculator في الكتاب النقطة بدلًا من * للضرب. :: لأن الصدفة (shell) توسّع * إلى أسماء ملفات
+في Java، رقم ورقة Queen of Hearts (ملكة القلوب) في DeckOfCards، مع الأنواع Spades وHearts وDiamonds وClubs والرتب من Ace إلى King. :: 24
+في Java، رقم ورقة 10 of Clubs (عشرة السباتي) في DeckOfCards، مع الأنواع Spades وHearts وDiamonds وClubs والرتب من Ace إلى King. :: 48
+في Java، أقصى عدد من المقارنات يحتاجه البحث الثنائي للقائمة ذات 13 عنصرًا {2, 4, 7, ..., 79}، باستخدام floor(log2 n) + 1. :: 4
+في Java، صيغة للنقطة الوسطى في البحث الثنائي لا يمكن أن تفيض مع قيم low وhigh الكبيرة. :: low + (high - low) / 2
+في Java، قيمة (low + high) / 2 عندما low = 2000000000 وhigh = 2100000000. :: -97483648 (فيض int)
+في Java، نتيجة تشغيل java Calculator "2 + 3" بوسيط واحد بين علامتي اقتباس، في برنامج يفحص args.length != 3. :: يطبع رسالة طريقة الاستخدام ويخرج (args.length تساوي 1)

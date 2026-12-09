@@ -144,7 +144,7 @@ try {
     await page.click('[data-theme-id="neon"]')
     await aud.waitForFunction(() => document.documentElement.dataset.theme === 'neon', null, { timeout: 4000 })
     await aud.waitForFunction(() => decodeURIComponent(document.querySelector('link[rel="icon"][type="image/svg+xml"]')?.getAttribute('href') ?? '').includes('gg-neon'), null, { timeout: 4000 })
-    await page.getByRole('button', { name: 'العربية' }).click()
+    await page.getByTestId('lang-select').selectOption('ar')
     await aud.waitForFunction(() => document.documentElement.dir === 'rtl')
     await startGame(page)
     await page.click('[data-tile="3-0"]')

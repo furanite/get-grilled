@@ -14,6 +14,8 @@ const lines = (sub: string) =>
     .flatMap((f) => readFileSync(join(dir, sub, f), 'utf8').split('\n').map((text, i) => ({ at: `${sub}${f}:${i + 1}`, text })))
 const en = lines('')
 const ar = existsSync(join(dir, 'ar')) ? lines('ar/') : []
+const ur = existsSync(join(dir, 'ur')) ? lines('ur/') : []
+const tr = existsSync(join(dir, 'tr')) ? lines('tr/') : []
 
 const COMPANIONS_EN = ['Abu Bakr', 'Umar ibn al-Khattab', 'Uthman ibn Affan', 'Ali ibn Abi Talib', 'Muawiya', 'Khalid ibn al-Walid', 'Amr ibn al-As', 'Salman al-Farisi', "Ka'b ibn Zuhayr", 'Hassan ibn Thabit']
 const COMPANIONS_AR = ['أبو بكر الصديق', 'أبي بكر', 'عمر بن الخطاب', 'عثمان بن عفان', 'علي بن أبي طالب', 'معاوية بن أبي سفيان', 'خالد بن الوليد', 'عمرو بن العاص', 'سلمان الفارسي', 'كعب بن زهير', 'حسان بن ثابت']
@@ -33,9 +35,12 @@ describe('honorifics for blessed religious figures', () => {
   })
   it('the Prophet is always "حبيبنا وسيدنا النبي محمد ﷺ" in Arabic', () => {
     for (const { at, text } of ar) {
+      // The owner's ruling (2026-11-20): ﷺ also follows every pronoun for him, once the line names him in full.
+      const full = text.includes('حبيبنا وسيدنا النبي محمد ﷺ')
       for (const m of text.matchAll(/ﷺ/g)) {
         const before = text.slice(0, m.index)
-        expect(/(حبيبنا وسيدنا النبي محمد|رسول الله) $/.test(before), at).toBe(true)
+        const ok = /(حبيبنا وسيدنا النبي محمد|رسول الله|رسوله) $/.test(before) || (full && !/(محمد|النبي|الرسول|المصطفى) $/.test(before))
+        expect(ok, at).toBe(true)
       }
       const rest = text.replace(/حبيبنا وسيدنا النبي محمد ﷺ/g, '').replace(/"النبي"/g, '')
       for (const m of rest.matchAll(/(^|[\s(])النبي(?=[\s.،]|$)/g)) {
@@ -66,6 +71,18 @@ describe('honorifics for blessed religious figures', () => {
     for (const { at, text } of [...en, ...ar]) {
       const rest = text.replace(/رضوان الله عليهم/g, '')
       expect(/may Allah (be pleased|have mercy)|peace be upon (him|them)\b(?! you)|رضي الله عن|رضوان الله|رحمه(م)? الله|عليه(م)? السلام|صلى الله عليه/.test(rest), at).toBe(false)
+    }
+  })
+  it('the Prophet carries the full form in Urdu and Turkish too', () => {
+    // A quoted formula (the shahada on the flag) keeps its own words: ﷺ right after رسول الله / Resûlullah.
+    const quoted = (t: string) => t.replace(/(رسول الله|Resûlullah) ﷺ/g, '')
+    for (const { at, text } of ur) if (quoted(text).includes('ﷺ')) expect(text, at).toContain('ہمارے حبیب اور ہمارے آقا نبیِ کریم محمد ﷺ')
+    for (const { at, text } of tr) if (quoted(text).includes('ﷺ')) expect(text, at).toMatch(/Sevgilimiz ve Efendimiz Hz\. Muhammed('\p{L}+)? ﷺ/u)
+  })
+  it('Urdu and Turkish never use the plural Companion sign or write honorifics out', () => {
+    for (const { at, text } of [...ur, ...tr]) {
+      expect(text.includes('﵃'), at).toBe(false)
+      expect(/رضی اللہ عن|رحمۃ اللہ علیہ|علیہ السلام|صلی اللہ علیہ/.test(text.replace(/رِضْوَانُ اللَّهِ عَلَيْهِمْ|رضوان اللہ علیہم/g, '')), at).toBe(false)
     }
   })
 })

@@ -68,17 +68,17 @@ In Python, the value of 9 // 2. :: 4
 In Python, the value of 9 % 2. :: 1
 In Python, the value of 8 % 2. :: 0
 In Python, the value of 3 % 7. :: 3
-In Python, the value of 7.5 // 2. :: 3.0
+In Python, the value of 7 / 2 + 7 // 2. :: 6.5
 In Python, the value of 10 ** 0. :: 1
 In Python, the value of 4 ** 0.5. :: 2.0
 In Python, the value of math.pow(2, 10) after import math. :: 1024.0
 In Python, the value of math.fabs(-7) after import math. :: 7.0
 In Python, the value of math.sqrt(16) after import math. :: 4.0
 In Python, the value of math.ceil(4.0) after import math. :: 4
-In Python, the value of math.floor(-2.5) after import math. :: -3
-In Python, the value of math.ceil(-2.5) after import math. :: -2
-In Python, the value of abs(-8). :: 8
-In Python, the value of 3 == 3.0. :: True
+In Python, the value of math.floor(7.9) after import math. :: 7
+In Python, the value of math.ceil(7.1) after import math. :: 8
+In Python, the value of math.sqrt(49) after import math. :: 7.0
+In Python, the value of 3 == 3 and 4 != 4. :: False
 In Python, the value of 5 <= 4. :: False
 In Python, the value of 0 < 5 < 100. :: True
 In Python, the value of 0 < 150 < 100. :: False
@@ -95,29 +95,29 @@ In Python, the value of count after count = 10 then count -= 1. :: 9
 In Python, the value of x after x = 4 then x *= 3. :: 12
 In Python, the value of x after x = 9 then x /= 3. :: 3.0
 In Python, the value of x after x = 17 then x %= 5. :: 2
-In Python, the value of x after x = 17 then x //= 5. :: 3
-In Python, the value of x after x = 3 then x **= 2. :: 9
+In Python, the value of x after x = 17 then x -= 5. :: 12
+In Python, the value of x after x = 3 then x *= x. :: 9
 In Python, the long way to write total += 5. :: total = total + 5
 In Python, the augmented assignment that multiplies price by 1.15 to add 15%. :: price *= 1.15
 In Python, the highest-precedence thing in an expression, above **. :: Parentheses ( )
 Among Python's logical operators, the one with the highest precedence. :: not
 Among Python's logical operators, the one with the lowest precedence. :: or
-In Python, operators on the same precedence level run in this direction, except **. :: Left to right
+In Python, operators on the same precedence level, except **, run in this direction. :: Left to right
 In Python, the advice from the course when you are unsure of precedence. :: Add parentheses
 In Python, the function in the math module that computes e to the power x. :: math.exp
 In Python, the math function that gives the absolute value as a float. :: math.fabs
-In Python, why int("abc") fails. :: The text is not a number (ValueError)
+In Python, what happens when you try to cast the text "abc" with int(). :: It fails: text like "abc" cannot become a number
 In Python, the input function returns text, so this kind of conversion is most often needed with it. :: Casting with int() or float()
 
 ## 300
-In Python, the value of -7 // 2. :: -4
-In Python, the value of -7 % 2. :: 1
-In Python, the value of 7 // -2. :: -4
-In Python, the value of 7 % -2. :: -1
+In Python, the value of 47 // 5. :: 9
+In Python, the value of 47 % 5. :: 2
+In Python, the value of 2 ** 3 * 2. :: 16
+In Python, the value of 90 // 4 % 5. :: 2
 In Python, the value of int(-7 / 2). :: -3
-In Python, the value of 2 ** 3 ** 2. :: 512
+In Python, the value of 5 + 2 * 3 ** 2. :: 23
 In Python, the value of (2 ** 3) ** 2. :: 64
-In Python, the value of -2 ** 2. :: -4
+In Python, the value of 4 ** 2 / 8. :: 2.0
 In Python, the value of (-2) ** 2. :: 4
 In Python, the value of 100 / 10 / 2. :: 5.0
 In Python, the value of 100 // 10 // 3. :: 3
@@ -156,111 +156,111 @@ In Python, the value of math.sin(0) after import math. :: 0.0
 In Python, the value of math.cos(0) after import math. :: 1.0
 In Python, the value of math.log(1) after import math. :: 0.0
 In Python, the value of math.exp(0) after import math. :: 1.0
-In Python, the math function that converts degrees to radians. :: math.radians
-In Python, the value of math.radians(180) after import math, to 5 decimal places. :: 3.14159
-In Python, the value of math.degrees(math.pi) after import math. :: 180.0
-In Python, the value of round(math.pi, 2) after import math. :: 3.14
+In Python, the value of math.sqrt(2 ** 6) after import math. :: 8.0
+In Python, the value of math.pow(3, 4) after import math. :: 81.0
+In Python, the value of math.floor(9.99) + math.ceil(0.01) after import math. :: 10
+In Python, the value of math.tan(0) after import math. :: 0.0
 
 ## 400
-In Python, the value of 2 ** -2. :: 0.25
+In Python, the value of 2 * 3 ** 2 - 4 // 3. :: 17
 In Python, the value of 9 ** 0.5 * 2. :: 6.0
-In Python, the value of 8 ** (1 / 3). :: 2.0
+In Python, the value of 9 ** 0.5 + 16 ** 0.5. :: 7.0
 In Python, the value of 10 % 3 ** 2. :: 1
-In Python, the value of -3 ** 2 + 10. :: 1
+In Python, the value of 10 - 3 ** 2 + 4. :: 5
 In Python, the value of 7 // 2 * 2 + 7 % 2. :: 7
 In Python, the value of 5 - 3 - 2 ** 2. :: -2
 In Python, the value of 2 * 3 ** 2 // 4. :: 4
 In Python, the value of 20 // 3 % 4. :: 2
 In Python, the value of 20 % 6 // 2. :: 1
 In Python, the value of 4 + 4 / 4 - 4. :: 1.0
-In Python, the value of 7.0 // 2. :: 3.0
-In Python, the value of 7.5 % 2. :: 1.5
-In Python, the value of -7.5 // 2. :: -4.0
+In Python, the value of 7 // 2 + 7 % 2 * 10. :: 13
+In Python, the value of 15 % 4 ** 2. :: 15
+In Python, the value of 100 // 7 % 3 * 2. :: 4
 In Python, the value of 10 / 4 == 10 // 4. :: False
-In Python, the value of 9 / 3 == 9 // 3. :: True
-In Python, the value of type(9 // 3.0).__name__. :: 'float'
-In Python, the value of type(2 ** 3).__name__. :: 'int'
-In Python, the value of type(2 ** -1).__name__. :: 'float'
+In Python, the value of 7 / 2 == 7 // 2 + 0.5. :: True
+In Python, the value of 3 + 4 > 6 and not 2 > 5. :: True
+In Python, the value of not 4 > 3 or 2 + 2 == 4. :: True
+In Python, the value of 1 < 2 and 3 < 2 or 5 > 4. :: True
 In Python, the value of int(-3.9). :: -3
-In Python, the value of math.floor(-3.9) after import math. :: -4
-In Python, the value of math.trunc(-3.9) after import math. :: -3
-In Python, the value of int("  12 ") + 1. :: 13
+In Python, the value of math.floor(2.5) + math.ceil(2.5) after import math. :: 5
+In Python, the value of int(9.99) + int(0.99). :: 9
+In Python, the value of int("12") + float("0.5"). :: 12.5
 In Python, the value of float("3") + int(2.7). :: 5.0
 In Python, the value of str(2 + 3) + str(4). :: '54'
 In Python, the value of int(str(2) + str(3)) * 2. :: 46
-In Python, the value of bool(0) or bool(""). :: False
-In Python, the value of 0 and 5. :: 0
-In Python, the value of 3 and 5. :: 5
-In Python, the value of 0 or 7. :: 7
-In Python, the value of 4 or 7. :: 4
-In Python, what not 0 evaluates to. :: True
-In Python, what not "" evaluates to. :: True
-In Python, what "" or "default" evaluates to. :: 'default'
+In Python, the value of str(10) + str(5) + str(10 + 5). :: '10515'
+In Python, the value of float(str(3) + "." + str(5)) * 2. :: 7.0
+In Python, the value of int(7 / 2) + 7 // 2. :: 6
+In Python, the value of int(float("8.9")). :: 8
+In Python, the value of not (5 != 5) and 3 >= 3. :: True
+In Python, the value of 0 < 50 < 100 and 50 % 2 == 0. :: True
+In Python, the value of not True and False. :: False
+In Python, the value of False or not False and True. :: True
 In Python, the value of x after x = 10 then x -= 3 then x *= 2. :: 14
-In Python, the value of x after x = 7 then x //= 2 then x **= 2. :: 9
+In Python, the value of x after x = 7 then x %= 4 then x *= 5. :: 15
 In Python, the value of x after x = 5 then x += x * 2. :: 15
-In Python, the value of x after x = 2 then x **= 3 then x %= 5. :: 3
+In Python, the value of x after x = 2 then x += 3 then x *= x. :: 25
 In Python, the value of x after x = 1 then x /= 2 then x += 1. :: 1.5
 In Python, the value of a + b / c / d * 10 * 5 - b when a, b, c, d = 1, 4, 2, 2. :: 47.0
 In Python, simple interest P*N*R/100 for P = 1000, N = 3, R = 5. :: 150.0
 In Python, the value of math.ceil(7 / 2) after import math. :: 4
-In Python, the value of math.floor(-7 / 2) after import math. :: -4
-In Python, the value of math.pow(2, 0.5) == 2 ** 0.5 after import math. :: True
-In Python, the value of math.sqrt(2) ** 2 == 2 after import math. :: False
-In Python, the value of math.isclose(0.1 + 0.2, 0.3) after import math. :: True
-In Python, the value of math.factorial(5) after import math. :: 120
-In Python, the value of math.gcd(12, 18) after import math. :: 6
-In Python, the value of math.hypot(3, 4) after import math. :: 5.0
-In Python, the value of round(math.sin(math.pi / 6), 2) after import math. :: 0.5
+In Python, the value of math.floor(7 / 2) + math.ceil(7 / 2) after import math. :: 7
+In Python, the value of math.sqrt(16) * math.pow(2, 2) after import math. :: 16.0
+In Python, the value of math.ceil(math.sqrt(10)) after import math. :: 4
+In Python, the value of math.floor(math.pi) after import math. :: 3
+In Python, the value of math.floor(math.sqrt(50)) after import math. :: 7
+In Python, the value of math.fabs(3 - 10) after import math. :: 7.0
+In Python, the value of math.pow(10, 3) / 4 after import math. :: 250.0
+In Python, the distance from (0, 0) to (6, 8), computed as math.sqrt((6 - 0) ** 2 + (8 - 0) ** 2) after import math. :: 10.0
 
 ## 500
-In Python, the value of -17 // 5. :: -4
-In Python, the value of -17 % 5. :: 3
-In Python, the value of 17 % -5. :: -3
-In Python, the value of -17 % -5. :: -2
-In Python, the value of (-17 // 5) * 5 + (-17 % 5). :: -17
-In Python, the value of 2 ** -1 ** 2. :: 0.5
-In Python, the value of -2 ** -2. :: -0.25
-In Python, the value of 2 ** 2 ** 3 // 100. :: 2
+In Python, the value of 2 + 3 * 4 ** 2 // 5 % 7. :: 4
+In Python, the value of (2 + 3) * 4 ** 2 // (5 % 7). :: 16
+In Python, the value of 100 / 4 / 5 * 2. :: 10.0
+In Python, the value of 7 + 8 % 3 * 2 ** 3. :: 23
+In Python, the value of 60 // 7 * 7 + 60 % 7. :: 60
+In Python, the value of 2 ** 2 * 3 ** 2. :: 36
+In Python, the value of 81 ** 0.5 / 3 ** 2. :: 1.0
+In Python, the value of (1 + 2) ** 2 // 4 * 4. :: 8
 In Python, the value of 100 - 25 * 3 % 4. :: 97
 In Python, the value of 5 + 4 * 3 // 2 ** 2 - 1. :: 7
 In Python, the value of (5 + 4) * 3 // (2 ** 2 - 1). :: 9
 In Python, the value of 1 / 2 / 2 * 4 ** 0.5. :: 0.5
 In Python, the value of 3 * 3 ** 3 % 10 // 2. :: 0
-In Python, the value of 1 + 1 == 2 == True. :: False (chained: 2 == True is False)
-In Python, the value of (1 < 2) + (2 < 3) + (3 < 2). :: 2
-In Python, the value of True + True * 3 ** 2. :: 10
-In Python, what 1 == 1.0 == True evaluates to. :: True
-In Python, the value of 1 < 2 == True. :: False
+In Python, the value of 3 > 2 and 2 > 1 or 1 > 2 and 0 > 1. :: True
+In Python, the value of not (3 > 2 and 2 > 1) or 5 != 5. :: False
+In Python, the value of not 2 + 3 == 5 and 4 > 1. :: False
+In Python, the value of 10 > 5 > 2 and not 10 > 20 > 5. :: True
+In Python, the value of 0 < 7 % 3 < 2. :: True
 In Python, the value of (1 < 2) == True. :: True
 In Python, what not 1 == 2 evaluates to. :: True
 In Python, the value of not 1 + 1 == 2. :: False
-In Python, what False == False in [False] evaluates to. :: True
-In Python, the value of 5 and 0 or 9. :: 9
-In Python, the value of 0 or 0.0 or "". :: '' (the empty string)
-In Python, the value of 2 and 3 or 4 and 5. :: 3
-In Python, the value of not 2 and 3. :: False
-In Python, the value of 3 or 1 / 0. :: 3 (short-circuit skips the division)
-In Python, the value of 0 and 1 / 0. :: 0 (short-circuit skips the division)
-In Python, what 0.1 + 0.2 == 0.3 evaluates to. :: False
-In Python, the value of round(0.1 + 0.2, 10) == 0.3. :: True
-In Python, the value of 0.1 * 3. :: 0.30000000000000004
-In Python, the value of round(2.5). :: 2 (rounds half to even)
-In Python, the value of round(3.5). :: 4
-In Python, the value of round(-2.5). :: -2
-In Python, the value of int("0") or int("-0") or 5. :: 5
+In Python, the value of 2 ** 3 > 3 ** 2 or 15 // 4 == 3. :: True
+In Python, the value of x after x = 10 then x -= 4 then x *= 2 then x %= 5. :: 2
+In Python, the value of x after x = 5 then x /= 2 then x *= 4. :: 10.0
+In Python, the value of total after total = 100 then total -= 30 then total *= 1.5. :: 105.0
+In Python, the value of price after price = 80 then price *= 1.5 then price -= 20. :: 100.0
+In Python, the value of int("7") * float("1.5") + int(2.9). :: 12.5
+In Python, the value of str(int(3.99)) + str(float(2)). :: '32.0'
+In Python, the value of int(str(12) + str(34)) // 100. :: 12
+In Python, the value of float(str(7) + "5") / 10. :: 7.5
+In Python, the value of int(int("98") / 10) + 98 % 10. :: 17
+In Python, the value of int(-9 / 4). :: -2
+In Python, the value of int(-0.9) + int(0.9). :: 0
+In Python, the value of math.ceil(10 / 4) * math.floor(10 / 4) after import math. :: 6
+In Python, the value of math.sqrt(math.pow(5, 2) + math.pow(12, 2)) after import math. :: 13.0
 In Python, the value of int(float("2.9") + 0.2). :: 3
 In Python, the value of int(-0.5). :: 0
-In Python, the value of math.floor(-0.5) after import math. :: -1
-In Python, the value of math.ceil(-0.5) after import math. :: 0
-In Python, the error raised by math.sqrt(-1) after import math. :: ValueError (math domain error)
-In Python, the value of math.log(100, 10) after import math. :: 2.0
-In Python, the value of math.log10(1000) after import math. :: 3.0
-In Python, the value of math.log2(1024) after import math. :: 10.0
-In Python, the value of round(math.tan(math.pi / 4), 6) after import math. :: 1.0
-In Python, the value of x after x = 10 then x //= 3 then x **= 2 then x %= 4. :: 1
-In Python, the value of x after x = 3 then x *= 2 + 1. :: 9 (the right side is computed first)
-In Python, the value of x after x = 8 then x -= 2 * 3 then x /= 2. :: 1.0
-In Python, the value of 7 // 2 == 7 >> 1, where >> is a right bit shift. :: True
-In Python, the value of divmod(-7, 2). :: (-4, 1)
-In Python, the value of divmod(17, 5). :: (3, 2)
+In Python, the value of math.floor(math.sqrt(99)) + math.ceil(math.sqrt(99)) after import math. :: 19
+In Python, the value of math.ceil(math.pi) * math.floor(math.pi) after import math. :: 12
+In Python, the output of the distance example for (1, 1) and (4, 5): d = math.sqrt((x1 - x2) ** 2 + (y1 - y2) ** 2) then print(f"{d:.4f}"). :: 5.0000
+In Python, the output of print(f"Distance = {math.sqrt(2):.4f}") after import math. :: Distance = 1.4142
+In Python, the value of a + b / c / d * 10 * 5 - b when a, b, c, d = 2, 8, 4, 2. :: 44.0
+In Python, simple interest P*N*R/100 for P = 2500, N = 4, R = 3, printed with :.2f. :: 300.00
+In Python, the value of 583 // 10 % 10, the tens digit of 583. :: 8
+In Python, the whole hours and leftover minutes in 200 minutes, computed with // 60 and % 60. :: 3 and 20
+In Python, the value of x after x = 7 then x *= 2 then x %= 4 then x += 1. :: 3
+In Python, the value of x after x = 50 then x /= 4 then x -= 0.5. :: 12.0
+In Python, the value of (5 > 3) == (2 > 1). :: True
+In Python, the value of not (10 // 3 == 3) or 10 % 3 == 1. :: True
+In Python, the value of 12 >= 12 > 11 != 11. :: False

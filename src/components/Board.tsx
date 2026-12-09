@@ -14,14 +14,15 @@ import { burst, burstAt, reducedMotion } from '../lib/fx'
 import { CONSENT_TEXT } from '../lib/legal'
 import { HOST_EDITION, type AudView, type Live } from '../lib/edition'
 import { diagramSrc } from '../lib/diagram'
-import { photoCredit } from '../lib/photos'
+import { creditOf } from '../lib/photos'
 import { GameClock, TimerBar, type Clock } from './Timer'
 import { clockStart, clockStop, drumRoll, prepareSuspense, sfx } from '../lib/sound'
 import { BuzzOrder, type BuzzView, useBuzzRound } from './Buzzers'
 import { BackupSheet, LogSheet, usePrintJob } from './Sheets'
 import { loadFlags, saveFlags } from '../lib/store'
 import { speakClue, stopSpeaking } from '../lib/voice'
-import { arDir } from '../lib/textdir'
+import { aOf, nameOf, namePair, qOf } from '../lib/lang'
+import { textDir } from '../lib/textdir'
 
 interface Props {
   t: Strings
@@ -217,7 +218,7 @@ export default function Board({ t, lang, game, setGame, onEnd, onLive }: Props) 
         <div className="board-scroll">
           <div className="board" ref={boardRef} style={{ gridTemplateColumns: `repeat(${cols},minmax(0,var(--colmax)))`, ['--cols' as string]: cols }}>
             {game.cats.map((c, i) => {
-              const [main, sub] = lang === 'ar' && c.nameAr ? [c.nameAr, c.name] : [c.name, c.nameAr]
+              const [main, sub] = namePair(c, lang)
               return (
                 <div className="cat" key={'h' + i} style={{ ['--d' as string]: intro ? `${i * 60}ms` : '0ms' }}>
                   <CatIcon id={c.id} />
@@ -345,14 +346,16 @@ function ClueCard({ t, lang, game, open, onJudge, onSteal, onClose, onState, tim
   const [phase, setPhase] = useState<'opening' | 'open' | 'closing'>('opening')
   const [revealed, setRevealed] = useState(false)
   const [wrong, setWrong] = useState<number[]>([])
+  // One right answer per clue: a double tap or a held key must not score twice, or score a second team.
+  const rightGiven = useRef(false)
   const [clock, setClock] = useState<Clock | null>(null)
   const [stealer, setStealer] = useState<number | null>(null)
   const clue = game.clues[open.c][open.l]
   // Golden, Steal and Audience tiles first say what they are; the question (and its timer) comes after Next.
   const [intro, setIntro] = useState(() => !!(clue.golden || clue.special))
   const cat = game.cats[open.c]
-  const q = lang === 'ar' && clue.qAr ? clue.qAr : clue.q
-  const a = lang === 'ar' && clue.aAr ? clue.aAr : clue.a
+  const q = qOf(clue, lang)
+  const a = aOf(clue, lang)
   const timerSecs = clueSeconds(game.settings, open.l, clue)
   const [flagged, setFlagged] = useState(() => loadFlags().some((f) => f.id === clue.id && f.catId === cat.id))
   const flag = () => {
@@ -364,7 +367,7 @@ function ClueCard({ t, lang, game, open, onJudge, onSteal, onClose, onState, tim
   // Read-aloud (when switched on): the clue is read once it is on show.
   useEffect(() => {
     if (intro || phase !== 'open') return
-    speakClue(q, lang, [clue.q, clue.qAr])
+    speakClue(q, lang, [clue.q, clue.qAr, clue.qUr, clue.qTr])
     return () => stopSpeaking()
   }, [intro, phase, q, lang, clue])
 
@@ -488,9 +491,10 @@ function ClueCard({ t, lang, game, open, onJudge, onSteal, onClose, onState, tim
 
   const judge = useCallback(
     (team: number, right: boolean) => {
-      if (intro || phase === 'closing' || stealer !== null || team >= game.teams.length || wrong.includes(team)) return
+      if (rightGiven.current || intro || phase === 'closing' || stealer !== null || team >= game.teams.length || wrong.includes(team)) return
       onJudge(team, right)
       if (right) {
+        rightGiven.current = true
         if (!revealed) setRevealed(true)
         stopTimer()
         // A Steal tile waits for the host to pick whose points are taken.
@@ -529,7 +533,7 @@ function ClueCard({ t, lang, game, open, onJudge, onSteal, onClose, onState, tim
       <div ref={ref} className={`card${phase === 'open' ? ' open' : ''}${phase === 'closing' ? ' closing' : ''}${clue.golden && phase === 'open' ? ' golden' : ''}`} role="dialog" aria-modal="true" aria-label={cat.name} data-testid="clue">
         <div className="card-in">
           <div className="meta">
-            <span className="meta-cat"><CatIcon id={cat.id} />{lang === 'ar' && cat.nameAr ? cat.nameAr : cat.name}</span>
+            <span className="meta-cat"><CatIcon id={cat.id} />{nameOf(cat, lang)}</span>
             <span className="row">
               {clue.golden && <span className="pill g">{t.golden}</span>}
               {clue.special === 'steal' && <span className="pill steal">{t.steal}</span>}
@@ -541,14 +545,14 @@ function ClueCard({ t, lang, game, open, onJudge, onSteal, onClose, onState, tim
             <TileIntro t={t} clue={clue} />
           ) : (
             <>
-            <p className="q" data-testid="question" dir={arDir(lang === 'ar' && clue.qAr)}>{q}</p>
+            <p className="q" data-testid="question" dir={textDir(clue, lang, 'q')}>{q}</p>
             {clue.img && (
               <div className="q-fig">
-                <img className={`q-img${photoCredit(clue.img) ? ' photo' : ''}`} src={diagramSrc(clue.img)} alt={t.diagramAlt} data-testid="question-img" />
-                {photoCredit(clue.img) && <p className="q-credit" data-testid="photo-credit">{photoCredit(clue.img)}</p>}
+                <img className={`q-img${creditOf(clue) ? ' photo' : ''}`} src={diagramSrc(clue.img)} alt={t.diagramAlt} data-testid="question-img" />
+                {creditOf(clue) && <p className="q-credit" data-testid="photo-credit">{creditOf(clue)}</p>}
               </div>
             )}
-            <div className={`answer${revealed ? ' show' : HOST_EDITION ? ' peek' : ''}`} dir={arDir(lang === 'ar' && clue.aAr)} id="answer" aria-hidden={!revealed && !HOST_EDITION} data-peek={t.hostOnly} data-testid="answer">
+            <div className={`answer${revealed ? ' show' : HOST_EDITION ? ' peek' : ''}`} dir={textDir(clue, lang, 'a')} id="answer" aria-hidden={!revealed && !HOST_EDITION} data-peek={t.hostOnly} data-testid="answer">
               {a}
             </div>
             {timerSecs > 0 && <TimerBar clock={clock} total={timerSecs} lang={lang} timeUpText={t.timeUp} onTick={(n) => (n === 0 ? (clockStop(), sfx.timeUp()) : sfx.tick(n === 1))} />}

@@ -1,5 +1,6 @@
 # Fit check: plays every screen at phone, tablet, laptop and projector sizes in Safari's engine (WebKit),
-# Firefox and Chrome, in English and Arabic with long names, and fails if any text spills out of its box.
+# Firefox and Chrome, in English and Arabic with long names, and fails if any text spills out of its box, if text or boxes overlap,
+# or if a box sits lopsided in its panel or pokes out of its card. The Raspberry Pi version's screens are checked too.
 # Screenshots of anything that spills are attached to the run.
 name: Fit on every screen
 
@@ -16,8 +17,9 @@ concurrency:
 
 jobs:
   fit:
-    runs-on: ubuntu-latest
-    timeout-minutes: 40
+    # Pinned: on ubuntu-26.04 `playwright install --with-deps chromium` fails (font packages renamed).
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
     strategy:
       fail-fast: false
       matrix:
@@ -48,6 +50,11 @@ jobs:
         env:
           BROWSER: ${{ matrix.browser }}
           THEMES: amethyst,heritage
+      - name: Raspberry Pi version (host, team devices, projector, audience phones)
+        if: ${{ !cancelled() && contains(matrix.sizes, 'laptop') }}
+        run: npm run build:pi && node e2e/fit-pi.mjs
+        env:
+          BROWSER: ${{ matrix.browser }}
       - uses: actions/upload-artifact@v4
         if: ${{ !cancelled() }}
         with:

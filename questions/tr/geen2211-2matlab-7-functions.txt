@@ -1,0 +1,259 @@
+# Turkish for geen2211-2matlab-7-functions.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: MATLAB: Fonksiyonlar
+## 100
+MATLAB'de bir fonksiyon tanımını başlatan anahtar kelime. :: function
+MATLAB'de hem fonksiyon dosyaları hem de betik (script) dosyaları için kullanılan dosya uzantısı. :: .m
+MATLAB'de squareNum fonksiyonunun kaydedilmesi gereken dosya adı. :: squareNum.m
+MATLAB'de squareNum fonksiyon tanımını kapatan anahtar kelime. :: end
+MATLAB'de function result = squareNum(x) satırındaki çıkış değişkeni. :: result
+MATLAB'de function result = squareNum(x) satırındaki giriş argümanı. :: x
+MATLAB'de function result = squareNum(x) satırındaki fonksiyonun adı. :: squareNum
+MATLAB'de squareNum x^2 döndürdüğüne göre result = squareNum(4) ile saklanan değer. :: 16
+MATLAB'de squareNum.m dosyasında hesaplamayı yapan satır. :: result = x^2;
+MATLAB'de squareNum.m dosyasının ilk satırını başlatan anahtar kelime. :: function
+MATLAB'de slaytta squareNum(4) değerini alan değişken. :: result
+MATLAB'de slaytın, betikteki squareNum kodunu neden % işaretlerinden sonra yazdığı. :: Yorumdur: kod ayrı dosyaya, squareNum.m'ye kaydedilecek
+MATLAB'de function result = cubeNum(x) satırındaki çıkış değişkeni. :: result
+MATLAB'de squareNum x^2 döndürdüğüne göre squareNum(27) değeri. :: 729
+MATLAB'de function result = cubeVolume(r) fonksiyonunun kaydedilmesi gereken dosya adı. :: cubeVolume.m
+MATLAB'de function p = cubeVolume(len) satırındaki giriş argümanı. :: len
+MATLAB'de squareNum x^2 döndürdüğüne göre squareNum(5) değeri. :: 25
+MATLAB'de karekök döndüren yerleşik fonksiyon. :: sqrt
+MATLAB'de mutlak değer döndüren yerleşik fonksiyon. :: abs
+MATLAB'de function value = toKelvin(w) fonksiyonunun kaydedilmesi gereken dosya adı. :: toKelvin.m
+MATLAB'de function y = sumTo(r) satırındaki giriş argümanı. :: r
+MATLAB'de squareNum x^2 döndürdüğüne göre squareNum(20) değeri. :: 400
+MATLAB'de function value = scoreBonus(a) fonksiyonunun kaydedilmesi gereken dosya adı. :: scoreBonus.m
+MATLAB'de function v = plusOne(r) satırındaki giriş argümanı. :: r
+MATLAB'de bir fonksiyon dosyasında yorum satırını başlatan karakter. :: % (yüzde işareti)
+MATLAB'de squareNum x^2 döndürdüğüne göre squareNum(14) değeri. :: 196
+MATLAB'de function answer = doubleIt(w) fonksiyonunun kaydedilmesi gereken dosya adı. :: doubleIt.m
+MATLAB'de function y = kineticE(a) satırındaki giriş argümanı. :: a
+MATLAB'de squareNum(4) örneğindeki gibi, bir fonksiyon çağrılırken girdileri içine alan ayraçlar. :: Parantezler ( )
+MATLAB'de bir fonksiyonu çağırırken ona gönderdiğiniz değerler. :: Giriş argümanları
+MATLAB'de bir fonksiyonun kendisini çağırana geri gönderdiği değerler. :: Çıkış argümanları
+MATLAB'de squareNum x^2 döndürdüğüne göre squareNum(23) değeri. :: 529
+MATLAB'de function answer = areaRect(a) fonksiyonunun kaydedilmesi gereken dosya adı. :: areaRect.m
+MATLAB'de function result = plusOne(n) satırındaki çıkış değişkeni. :: result
+MATLAB'de squareNum x^2 döndürdüğüne göre squareNum(3) değeri. :: 9
+MATLAB'de function p = magnitudeOf(r) fonksiyonunun kaydedilmesi gereken dosya adı. :: magnitudeOf.m
+MATLAB'de function result = countUp(k) satırındaki çıkış değişkeni. :: result
+MATLAB'de squareNum x^2 döndürdüğüne göre squareNum(29) değeri. :: 841
+MATLAB'de function result = plusOne(n) fonksiyonunun kaydedilmesi gereken dosya adı. :: plusOne.m
+MATLAB'de function p = getMax(n) satırındaki giriş argümanı. :: n
+MATLAB'de squareNum x^2 döndürdüğüne göre squareNum(9) değeri. :: 81
+MATLAB'de function v = countUp(a) fonksiyonunun kaydedilmesi gereken dosya adı. :: countUp.m
+MATLAB'de function r = toKelvin(k) satırındaki fonksiyon adı. :: toKelvin
+MATLAB'de function answer = circleArea(d) fonksiyonunun kaydedilmesi gereken dosya adı. :: circleArea.m
+MATLAB'de function answer = magnitudeOf(k) satırındaki fonksiyon adı. :: magnitudeOf
+MATLAB'de function answer = countUp(t) fonksiyonunun kaydedilmesi gereken dosya adı. :: countUp.m
+MATLAB'de function v = stepCount(w) satırındaki giriş argümanı. :: w
+MATLAB'de squareNum x^2 döndürdüğüne göre squareNum(6) değeri. :: 36
+MATLAB'de function answer = lineValue(x) fonksiyonunun kaydedilmesi gereken dosya adı. :: lineValue.m
+MATLAB'de function result = doubleIt(x) satırındaki çıkış değişkeni. :: result
+MATLAB'de function area = speedCalc(w) fonksiyonunun kaydedilmesi gereken dosya adı. :: speedCalc.m
+## 200
+MATLAB'de r girdisini alıp A döndüren area adlı fonksiyonun ilk satırı. :: function A = area(r)
+MATLAB'de şu tanıma göre plus4(8) değeri: function y = plus4(x), y = x + 4; end :: 12
+MATLAB'de t girdisini alıp p döndüren netForce adlı fonksiyonun ilk satırı. :: function p = netForce(t)
+MATLAB'de şu tanıma göre cube(2) değeri: function y = cube(x) y = x^3; end :: 8
+MATLAB'de squareNum x^2 döndürdüğüne göre, şu kod çalıştıktan sonra y değeri: y = squareNum(14) + 6; :: 202
+MATLAB'de şu tanıma göre cubeNum(4) değeri: function v = cubeNum(s), v = s^3; end :: 64
+MATLAB'de şu tanıma göre plus7(7) değeri: function y = plus7(x), y = x + 7; end :: 14
+MATLAB'de x girdisini alıp r döndüren magnitudeOf adlı fonksiyonun ilk satırı. :: function r = magnitudeOf(x)
+MATLAB'de squareNum x^2 döndürdüğüne göre, şu kod çalıştıktan sonra y değeri: y = squareNum(8) + 6; :: 70
+MATLAB'de şu tanıma göre cubeNum(9) değeri: function v = cubeNum(s), v = s^3; end :: 729
+MATLAB'de şu tanıma göre times2(18) değeri: function y = times2(x), y = x * 2; end :: 36
+MATLAB'de w girdisini alıp result döndüren halfPlus adlı fonksiyonun ilk satırı. :: function result = halfPlus(w)
+MATLAB'de squareNum x^2 döndürdüğüne göre, şu kod çalıştıktan sonra y değeri: y = squareNum(6) + 7; :: 43
+MATLAB'de şu tanıma göre cubeNum(5) değeri: function v = cubeNum(s), v = s^3; end :: 125
+MATLAB'de şu tanıma göre plus4(4) değeri: function y = plus4(x), y = x + 4; end :: 8
+MATLAB'de n girdisini alıp r döndüren tripleSum adlı fonksiyonun ilk satırı. :: function r = tripleSum(n)
+MATLAB'de squareNum x^2 döndürdüğüne göre, şu kod çalıştıktan sonra y değeri: y = squareNum(15) + 6; :: 231
+MATLAB'de şu tanıma göre cubeVolume(9) değeri: function v = cubeVolume(s), v = s^3; end :: 729
+MATLAB'de şu tanıma göre plus6(7) değeri: function y = plus6(x), y = x + 6; end :: 13
+MATLAB'de k girdisini alıp value döndüren cubeNum adlı fonksiyonun ilk satırı. :: function value = cubeNum(k)
+MATLAB'de squareNum x^2 döndürdüğüne göre, şu kod çalıştıktan sonra y değeri: y = squareNum(6) + 4; :: 40
+MATLAB'de şu tanıma göre times8(3) değeri: function y = times8(x), y = x * 8; end :: 24
+MATLAB'de x girdisini alıp answer döndüren scoreBonus adlı fonksiyonun ilk satırı. :: function answer = scoreBonus(x)
+MATLAB'de squareNum x^2 döndürdüğüne göre, şu kod çalıştıktan sonra y değeri: y = squareNum(2) + 1; :: 5
+MATLAB'de şu tanıma göre cubeNum(3) değeri: function v = cubeNum(s), v = s^3; end :: 27
+MATLAB'de şu tanıma göre plus6(17) değeri: function y = plus6(x), y = x + 6; end :: 23
+MATLAB'de w girdisini alıp result döndüren doubleIt adlı fonksiyonun ilk satırı. :: function result = doubleIt(w)
+MATLAB'de squareNum x^2 döndürdüğüne göre, şu kod çalıştıktan sonra y değeri: y = squareNum(4) + 5; :: 21
+MATLAB'de şu tanıma göre cubeNum(2) değeri: function v = cubeNum(s), v = s^3; end :: 8
+MATLAB'de bir fonksiyon dosyasının adı ile içindeki ana fonksiyonun adı arasındaki kural. :: Aynı olmalıdır (squareNum.m, squareNum'u içerir)
+MATLAB'de şu tanıma göre plus7(3) değeri: function y = plus7(x), y = x + 7; end :: 10
+MATLAB'de a girdisini alıp v döndüren speedCalc adlı fonksiyonun ilk satırı. :: function v = speedCalc(a)
+MATLAB'de squareNum x^2 döndürdüğüne göre, şu kod çalıştıktan sonra y değeri: y = squareNum(10) + 4; :: 104
+MATLAB'de şu tanıma göre times6(13) değeri: function y = times6(x), y = x * 6; end :: 78
+MATLAB'de k girdisini alıp p döndüren countUp adlı fonksiyonun ilk satırı. :: function p = countUp(k)
+MATLAB'de squareNum x^2 döndürdüğüne göre, şu kod çalıştıktan sonra y değeri: y = squareNum(14) + 4; :: 200
+MATLAB'de şu tanıma göre cubeNum(6) değeri: function v = cubeNum(s), v = s^3; end :: 216
+MATLAB'de şu tanıma göre times5(7) değeri: function y = times5(x), y = x * 5; end :: 35
+MATLAB'de t girdisini alıp r döndüren boxVolume adlı fonksiyonun ilk satırı. :: function r = boxVolume(t)
+MATLAB'de squareNum x^2 döndürdüğüne göre, şu kod çalıştıktan sonra y değeri: y = squareNum(7) + 6; :: 55
+MATLAB'de şu tanıma göre cubeVolume(3) değeri: function v = cubeVolume(s), v = s^3; end :: 27
+MATLAB'de şu tanıma göre times12(13) değeri: function y = times12(x), y = x * 12; end :: 156
+MATLAB'de len girdisini alıp result döndüren magnitudeOf adlı fonksiyonun ilk satırı. :: function result = magnitudeOf(len)
+MATLAB'de squareNum x^2 döndürdüğüne göre, şu kod çalıştıktan sonra y değeri: y = squareNum(3) + 7; :: 16
+MATLAB'de şu tanıma göre times4(4) değeri: function y = times4(x), y = x * 4; end :: 16
+MATLAB'de k girdisini alıp y döndüren plusOne adlı fonksiyonun ilk satırı. :: function y = plusOne(k)
+MATLAB'de squareNum x^2 döndürdüğüne göre, şu kod çalıştıktan sonra y değeri: y = squareNum(8) + 3; :: 67
+MATLAB'de şu tanıma göre plus4(6) değeri: function y = plus4(x), y = x + 4; end :: 10
+MATLAB'de w girdisini alıp p döndüren getMax adlı fonksiyonun ilk satırı. :: function p = getMax(w)
+MATLAB'de squareNum x^2 döndürdüğüne göre, şu kod çalıştıktan sonra y değeri: y = squareNum(12) + 3; :: 147
+## 300
+MATLAB'de squareNum x^2 döndürdüğüne göre squareNum(7) + squareNum(10) değeri. :: 149
+MATLAB'de squareNum x^2 döndürdüğüne göre squareNum(squareNum(5)) değeri. :: 625
+MATLAB'de şu tanıma göre magnitudeOf(9 + 12i) değeri: function m = magnitudeOf(z), m = abs(z); end :: 15
+MATLAB'de şu tanıma göre rootOf(256) değeri: function r = rootOf(x), r = sqrt(x) * 2; end :: 32
+MATLAB'de şu tanıma göre isAbove(7) değeri: function t = isAbove(x), t = (x > 24); end :: 0 (yanlış)
+MATLAB'de şu tanıma göre gradeOf(94) değeri: function p = gradeOf(g), if (g >= 94), p = 3; elseif (g >= 61), p = 2; else, p = 1; end end :: 3
+MATLAB'de şu tanıma göre clampVal(21) değeri: function r = clampVal(x), if (x > 16), r = 16; else, r = x; end end :: 16
+MATLAB'de squareNum x^2 döndürdüğüne göre squareNum(10) + squareNum(7) değeri. :: 149
+MATLAB'de squareNum x^2 döndürdüğüne göre squareNum(squareNum(3)) değeri. :: 81
+MATLAB'de şu tanıma göre rootOf(4) değeri: function r = rootOf(x), r = sqrt(x) * 3; end :: 6
+MATLAB'de şu tanıma göre isAbove(30) değeri: function t = isAbove(x), t = (x > 10); end :: 1 (doğru)
+MATLAB'de şu tanıma göre gradeOf(78) değeri: function p = gradeOf(g), if (g >= 93), p = 3; elseif (g >= 55), p = 2; else, p = 1; end end :: 2
+MATLAB'de şu tanıma göre clampVal(20) değeri: function r = clampVal(x), if (x > 6), r = 6; else, r = x; end end :: 6
+MATLAB'de squareNum x^2 döndürdüğüne göre squareNum(10) + squareNum(3) değeri. :: 109
+MATLAB'de squareNum x^2 döndürdüğüne göre squareNum(squareNum(4)) değeri. :: 256
+MATLAB'de şu tanıma göre magnitudeOf(8 + 15i) değeri: function m = magnitudeOf(z), m = abs(z); end :: 17
+MATLAB'de şu tanıma göre isAbove(17) değeri: function t = isAbove(x), t = (x > 16); end :: 1 (doğru)
+MATLAB'de şu tanıma göre gradeOf(50) değeri: function p = gradeOf(g), if (g >= 91), p = 3; elseif (g >= 73), p = 2; else, p = 1; end end :: 1
+MATLAB'de şu tanıma göre clampVal(21) değeri: function r = clampVal(x), if (x > 15), r = 15; else, r = x; end end :: 15
+MATLAB'de şu tanıma göre f(4) değeri: function r = f(n) r = 0; for k = 1:n r = r + k; end end :: 10
+MATLAB'de squareNum x^2 döndürdüğüne göre squareNum(12) + squareNum(6) değeri. :: 180
+MATLAB'de squareNum x^2 döndürdüğüne göre squareNum(squareNum(2)) değeri. :: 16
+MATLAB'de şu tanıma göre magnitudeOf(6 + 8i) değeri: function m = magnitudeOf(z), m = abs(z); end :: 10
+MATLAB'de şu tanıma göre rootOf(64) değeri: function r = rootOf(x), r = sqrt(x) * 4; end :: 32
+MATLAB'de şu tanıma göre isAbove(14) değeri: function t = isAbove(x), t = (x > 14); end :: 0 (yanlış)
+MATLAB'de şu tanıma göre gradeOf(44) değeri: function p = gradeOf(g), if (g >= 93), p = 3; elseif (g >= 58), p = 2; else, p = 1; end end :: 1
+MATLAB'de şu tanıma göre clampVal(15) değeri: function r = clampVal(x), if (x > 7), r = 7; else, r = x; end end :: 7
+MATLAB'de squareNum x^2 döndürdüğüne göre squareNum(5) + squareNum(2) değeri. :: 29
+MATLAB'de şu tanıma göre rootOf(121) değeri: function r = rootOf(x), r = sqrt(x) * 3; end :: 33
+MATLAB'de şu tanıma göre isAbove(25) değeri: function t = isAbove(x), t = (x > 18); end :: 1 (doğru)
+MATLAB'de şu tanıma göre gradeOf(40) değeri: function p = gradeOf(g), if (g >= 93), p = 3; elseif (g >= 73), p = 2; else, p = 1; end end :: 1
+MATLAB'de şu tanıma göre clampVal(3) değeri: function r = clampVal(x), if (x > 17), r = 17; else, r = x; end end :: 3
+MATLAB'de squareNum x^2 döndürdüğüne göre squareNum(2) + squareNum(7) değeri. :: 53
+MATLAB'de şu tanıma göre magnitudeOf(20 + 21i) değeri: function m = magnitudeOf(z), m = abs(z); end :: 29
+MATLAB'de şu tanıma göre rootOf(64) değeri: function r = rootOf(x), r = sqrt(x) * 2; end :: 16
+MATLAB'de şu tanıma göre isAbove(15) değeri: function t = isAbove(x), t = (x > 9); end :: 1 (doğru)
+MATLAB'de şu tanıma göre gradeOf(73) değeri: function p = gradeOf(g), if (g >= 84), p = 3; elseif (g >= 64), p = 2; else, p = 1; end end :: 2
+MATLAB'de şu tanıma göre clampVal(26) değeri: function r = clampVal(x), if (x > 14), r = 14; else, r = x; end end :: 14
+MATLAB'de squareNum x^2 döndürdüğüne göre squareNum(6) + squareNum(10) değeri. :: 136
+MATLAB'de şu tanıma göre rootOf(81) değeri: function r = rootOf(x), r = sqrt(x) * 5; end :: 45
+MATLAB'de şu tanıma göre isAbove(6) değeri: function t = isAbove(x), t = (x > 15); end :: 0 (yanlış)
+MATLAB'de şu tanıma göre gradeOf(70) değeri: function p = gradeOf(g), if (g >= 92), p = 3; elseif (g >= 62), p = 2; else, p = 1; end end :: 2
+MATLAB'de şu tanıma göre clampVal(2) değeri: function r = clampVal(x), if (x > 5), r = 5; else, r = x; end end :: 2
+MATLAB'de squareNum x^2 döndürdüğüne göre squareNum(4) + squareNum(2) değeri. :: 20
+MATLAB'de şu tanıma göre rootOf(289) değeri: function r = rootOf(x), r = sqrt(x) * 4; end :: 68
+MATLAB'de şu tanıma göre isAbove(26) değeri: function t = isAbove(x), t = (x > 24); end :: 1 (doğru)
+MATLAB'de şu tanıma göre gradeOf(89) değeri: function p = gradeOf(g), if (g >= 92), p = 3; elseif (g >= 69), p = 2; else, p = 1; end end :: 2
+MATLAB'de şu tanıma göre clampVal(29) değeri: function r = clampVal(x), if (x > 20), r = 20; else, r = x; end end :: 20
+MATLAB'de squareNum x^2 döndürdüğüne göre squareNum(4) + squareNum(7) değeri. :: 65
+MATLAB'de şu tanıma göre rootOf(100) değeri: function r = rootOf(x), r = sqrt(x) * 2; end :: 20
+MATLAB'de şu tanıma göre isAbove(23) değeri: function t = isAbove(x), t = (x > 9); end :: 1 (doğru)
+## 400
+MATLAB'de şu tanıma göre stepCount(4) değeri: function n = stepCount(x), n = 0; while (x < 283), x = x * 2; n = n + 1; end end :: 7
+MATLAB'de şu tanıma göre addC(addC(9)) değeri: function y = addC(x), y = x + 5; end :: 19
+MATLAB'de şu tanıma göre powerOf(4) değeri: function p = powerOf(n), p = 1; for k = 1:n, p = p * 4; end end :: 256
+MATLAB'de şu tanıma göre countBig([4 3 24 5 12]) değeri: function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 8), c = c + 1; end, end end :: 2
+MATLAB'de squareNum x^2 döndürdüğüne göre şu kodun gösterdiği çıktı: if (squareNum(12) > 50), disp('over'), else, disp('under'), end :: over
+MATLAB'de şu tanıma göre sumTo(8) değeri: function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 36
+MATLAB'de şu tanıma göre prodTo(6) değeri: function p = prodTo(n), p = 1; for k = 1:n, p = p * k; end end :: 720
+MATLAB'de şu tanıma göre stepCount(1) değeri: function n = stepCount(x), n = 0; while (x < 230), x = x * 2; n = n + 1; end end :: 8
+MATLAB'de şu tanıma göre addC(addC(7)) değeri: function y = addC(x), y = x + 5; end :: 17
+MATLAB'de şu tanıma göre powerOf(6) değeri: function p = powerOf(n), p = 1; for k = 1:n, p = p * 2; end end :: 64
+MATLAB'de şu tanıma göre countBig([27 8 20 9 23]) değeri: function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 12), c = c + 1; end, end end :: 3
+MATLAB'de squareNum x^2 döndürdüğüne göre şu kodun gösterdiği çıktı: if (squareNum(2) > 44), disp('big'), else, disp('small'), end :: small
+MATLAB'de şu tanıma göre sumTo(12) değeri: function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 78
+MATLAB'de şu tanıma göre prodTo(5) değeri: function p = prodTo(n), p = 1; for k = 1:n, p = p * k; end end :: 120
+MATLAB'de şu tanıma göre stepCount(2) değeri: function n = stepCount(x), n = 0; while (x < 101), x = x * 2; n = n + 1; end end :: 6
+MATLAB'de şu tanıma göre addC(addC(6)) değeri: function y = addC(x), y = x + 5; end :: 16
+MATLAB'de şu tanıma göre powerOf(2) değeri: function p = powerOf(n), p = 1; for k = 1:n, p = p * 2; end end :: 4
+MATLAB'de şu tanıma göre countBig([8 28 29 5 18]) değeri: function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 21), c = c + 1; end, end end :: 2
+MATLAB'de squareNum x^2 döndürdüğüne göre şu kodun gösterdiği çıktı: if (squareNum(10) > 26), disp('high'), else, disp('low'), end :: high
+MATLAB'de şu tanıma göre sumTo(5) değeri: function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 15
+MATLAB'de şu tanıma göre stepCount(2) değeri: function n = stepCount(x), n = 0; while (x < 141), x = x * 2; n = n + 1; end end :: 7
+MATLAB'de şu tanıma göre addC(addC(8)) değeri: function y = addC(x), y = x + 5; end :: 18
+MATLAB'de şu tanıma göre powerOf(3) değeri: function p = powerOf(n), p = 1; for k = 1:n, p = p * 3; end end :: 27
+MATLAB'de şu tanıma göre countBig([9 9 19 23 26]) değeri: function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 9), c = c + 1; end, end end :: 3
+MATLAB'de squareNum x^2 döndürdüğüne göre şu kodun gösterdiği çıktı: if (squareNum(9) > 116), disp('big'), else, disp('small'), end :: small
+MATLAB'de şu tanıma göre sumTo(9) değeri: function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 45
+MATLAB'de şu tanıma göre prodTo(4) değeri: function p = prodTo(n), p = 1; for k = 1:n, p = p * k; end end :: 24
+MATLAB'de şu tanıma göre stepCount(2) değeri: function n = stepCount(x), n = 0; while (x < 320), x = x * 2; n = n + 1; end end :: 8
+MATLAB'de şu tanıma göre addC(addC(2)) değeri: function y = addC(x), y = x + 7; end :: 16
+MATLAB'de şu tanıma göre countBig([7 12 14 30 16]) değeri: function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 12), c = c + 1; end, end end :: 3
+MATLAB'de squareNum x^2 döndürdüğüne göre şu kodun gösterdiği çıktı: if (squareNum(4) > 52), disp('over'), else, disp('under'), end :: under
+MATLAB'de şu tanıma göre prodTo(3) değeri: function p = prodTo(n), p = 1; for k = 1:n, p = p * k; end end :: 6
+MATLAB'de şu tanıma göre stepCount(3) değeri: function n = stepCount(x), n = 0; while (x < 224), x = x * 2; n = n + 1; end end :: 7
+MATLAB'de şu tanıma göre addC(addC(5)) değeri: function y = addC(x), y = x + 5; end :: 15
+MATLAB'de şu tanıma göre powerOf(4) değeri: function p = powerOf(n), p = 1; for k = 1:n, p = p * 3; end end :: 81
+MATLAB'de şu tanıma göre countBig([6 30 23 22 1]) değeri: function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 11), c = c + 1; end, end end :: 3
+MATLAB'de squareNum x^2 döndürdüğüne göre, bir betik x = 4; y = squareNum(x) + x; çalıştırdıktan sonra y değeri. :: 20
+MATLAB'de squareNum x^2 döndürdüğüne göre şu kodun gösterdiği çıktı: if (squareNum(4) > 40), disp('high'), else, disp('low'), end :: low
+MATLAB'de şu tanıma göre sumTo(4) değeri: function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 10
+MATLAB'de şu tanıma göre prodTo(7) değeri: function p = prodTo(n), p = 1; for k = 1:n, p = p * k; end end :: 5040
+MATLAB'de şu tanıma göre stepCount(5) değeri: function n = stepCount(x), n = 0; while (x < 356), x = x * 2; n = n + 1; end end :: 7
+MATLAB'de şu tanıma göre addC(addC(8)) değeri: function y = addC(x), y = x + 4; end :: 16
+MATLAB'de şu tanıma göre countBig([19 6 22 3 28]) değeri: function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 15), c = c + 1; end, end end :: 3
+MATLAB'de squareNum x^2 döndürdüğüne göre şu kodun gösterdiği çıktı: if (squareNum(7) > 42), disp('big'), else, disp('small'), end :: big
+MATLAB'de şu tanıma göre sumTo(10) değeri: function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 55
+MATLAB'de şu tanıma göre stepCount(2) değeri: function n = stepCount(x), n = 0; while (x < 362), x = x * 2; n = n + 1; end end :: 8
+MATLAB'de şu tanıma göre powerOf(2) değeri: function p = powerOf(n), p = 1; for k = 1:n, p = p * 3; end end :: 9
+MATLAB'de şu tanıma göre countBig([15 27 10 12 15]) değeri: function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 15), c = c + 1; end, end end :: 1
+MATLAB'de squareNum x^2 döndürdüğüne göre şu kodun gösterdiği çıktı: if (squareNum(6) > 110), disp('over'), else, disp('under'), end :: under
+MATLAB'de şu tanıma göre sumTo(11) değeri: function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 66
+## 500
+MATLAB'de şu tanıma göre: function y = times4(x), y = x * 4; end — şu kod çalıştıktan sonra t değeri: t = 0; for k = 1:4, t = t + times4(k); end :: 40
+MATLAB'de şu tanıma göre cmp(8 + 18i) değeri: function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 3
+MATLAB'de squareNum x^2 döndürdüğüne göre, şu kod çalıştıktan sonra k değeri: k = 0; while (squareNum(k + 1) <= 792), k = k + 1; end :: 28
+MATLAB'de şu tanıma göre fibStep(4) değeri: function b = fibStep(n), a = 1; b = 1; for k = 1:n, t = a + b; a = b; b = t; end end :: 8
+MATLAB'de squareNum x^2 döndürdüğüne ve şu tanıma göre squareNum(scale(3)) değeri: function y = scale(x), y = x * 4; end :: 144
+MATLAB'de squareNum x^2 döndürdüğüne ve şu tanıma göre scale(squareNum(4)) değeri: function y = scale(x), y = x + 5; end :: 21
+MATLAB'de squareNum x^2 döndürdüğüne ve şu tanıma göre sumSq(6) değeri: function s = sumSq(n), s = 0; for k = 1:n, s = s + squareNum(k); end end :: 91
+MATLAB'de şu tanıma göre getMax([39 16 35 80 50]) değeri: function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 80
+MATLAB'de şu tanıma göre firstOver(40) değeri: function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 9
+MATLAB'de şu tanıma göre: function y = times2(x), y = x * 2; end — şu kod çalıştıktan sonra t değeri: t = 0; for k = 3:6, t = t + times2(k); end :: 36
+MATLAB'de şu tanıma göre cmp(13 + 5i) değeri: function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 1
+MATLAB'de squareNum x^2 döndürdüğüne göre, şu kod çalıştıktan sonra k değeri: k = 0; while (squareNum(k + 1) <= 650), k = k + 1; end :: 25
+MATLAB'de şu tanıma göre fibStep(6) değeri: function b = fibStep(n), a = 1; b = 1; for k = 1:n, t = a + b; a = b; b = t; end end :: 21
+MATLAB'de squareNum x^2 döndürdüğüne ve şu tanıma göre squareNum(scale(1)) değeri: function y = scale(x), y = x * 5; end :: 25
+MATLAB'de squareNum x^2 döndürdüğüne ve şu tanıma göre scale(squareNum(2)) değeri: function y = scale(x), y = x + 5; end :: 9
+MATLAB'de squareNum x^2 döndürdüğüne ve şu tanıma göre sumSq(4) değeri: function s = sumSq(n), s = 0; for k = 1:n, s = s + squareNum(k); end end :: 30
+MATLAB'de şu tanıma göre getMax([66 63 37 41 29]) değeri: function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 66
+MATLAB'de şu tanıma göre firstOver(65) değeri: function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 11
+MATLAB'de şu tanıma göre: function y = times4(x), y = x * 4; end — şu kod çalıştıktan sonra t değeri: t = 0; for k = 1:5, t = t + times4(k); end :: 60
+MATLAB'de şu tanıma göre cmp(9 + 14i) değeri: function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 3
+MATLAB'de squareNum x^2 döndürdüğüne göre, şu kod çalıştıktan sonra k değeri: k = 0; while (squareNum(k + 1) <= 171), k = k + 1; end :: 13
+MATLAB'de şu tanıma göre fibStep(8) değeri: function b = fibStep(n), a = 1; b = 1; for k = 1:n, t = a + b; a = b; b = t; end end :: 55
+MATLAB'de squareNum x^2 döndürdüğüne ve şu tanıma göre squareNum(scale(5)) değeri: function y = scale(x), y = x * 2; end :: 100
+MATLAB'de squareNum x^2 döndürdüğüne ve şu tanıma göre scale(squareNum(4)) değeri: function y = scale(x), y = x + 2; end :: 18
+MATLAB'de şu tanıma göre getMax([51 64 64 19 65]) değeri: function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 65
+MATLAB'de şu tanıma göre firstOver(51) değeri: function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 10
+MATLAB'de şu tanıma göre: function y = times3(x), y = x * 3; end — şu kod çalıştıktan sonra t değeri: t = 0; for k = 1:3, t = t + times3(k); end :: 18
+MATLAB'de şu tanıma göre cmp(12 + 10i) değeri: function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 1
+MATLAB'de squareNum x^2 döndürdüğüne göre, şu kod çalıştıktan sonra k değeri: k = 0; while (squareNum(k + 1) <= 235), k = k + 1; end :: 15
+MATLAB'de squareNum x^2 döndürdüğüne ve şu tanıma göre squareNum(scale(2)) değeri: function y = scale(x), y = x * 5; end :: 100
+MATLAB'de squareNum x^2 döndürdüğüne ve şu tanıma göre scale(squareNum(3)) değeri: function y = scale(x), y = x + 6; end :: 15
+MATLAB'de şu tanıma göre getMax([25 69 30 63 48]) değeri: function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 69
+MATLAB'de şu tanıma göre firstOver(55) değeri: function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 10
+MATLAB'de şu tanıma göre: function y = times3(x), y = x * 3; end — şu kod çalıştıktan sonra t değeri: t = 0; for k = 2:5, t = t + times3(k); end :: 42
+MATLAB'de şu tanıma göre cmp(13 + 1i) değeri: function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 1
+MATLAB'de squareNum x^2 döndürdüğüne göre, şu kod çalıştıktan sonra k değeri: k = 0; while (squareNum(k + 1) <= 513), k = k + 1; end :: 22
+MATLAB'de squareNum x^2 döndürdüğüne ve şu tanıma göre squareNum(scale(2)) değeri: function y = scale(x), y = x * 2; end :: 16
+MATLAB'de squareNum x^2 döndürdüğüne ve şu tanıma göre scale(squareNum(3)) değeri: function y = scale(x), y = x + 4; end :: 13
+MATLAB'de squareNum x^2 döndürdüğüne ve şu tanıma göre sumSq(3) değeri: function s = sumSq(n), s = 0; for k = 1:n, s = s + squareNum(k); end end :: 14
+MATLAB'de şu tanıma göre getMax([34 77 33 19 64]) değeri: function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 77
+MATLAB'de şu tanıma göre firstOver(52) değeri: function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 10
+MATLAB'de şu tanıma göre: function y = times2(x), y = x * 2; end — şu kod çalıştıktan sonra t değeri: t = 0; for k = 2:5, t = t + times2(k); end :: 28
+MATLAB'de şu tanıma göre cmp(3 + 15i) değeri: function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 3
+MATLAB'de squareNum x^2 döndürdüğüne göre, şu kod çalıştıktan sonra k değeri: k = 0; while (squareNum(k + 1) <= 519), k = k + 1; end :: 22
+MATLAB'de squareNum x^2 döndürdüğüne göre, şu kod çalıştıktan sonra c değeri: c = 0; for k = 1:3 c = c + squareNum(k); end :: 14
+MATLAB'de şu tanıma göre fibStep(7) değeri: function b = fibStep(n), a = 1; b = 1; for k = 1:n, t = a + b; a = b; b = t; end end :: 34
+MATLAB'de squareNum x^2 döndürdüğüne ve şu tanıma göre scale(squareNum(3)) değeri: function y = scale(x), y = x + 7; end :: 16
+MATLAB'de şu tanıma göre getMax([49 25 28 47 35]) değeri: function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 49
+MATLAB'de şu tanıma göre firstOver(49) değeri: function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 10
+MATLAB'de şu tanıma göre cmp(14 + 5i) değeri: function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 1

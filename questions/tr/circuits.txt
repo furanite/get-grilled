@@ -1,0 +1,538 @@
+# Turkish for circuits.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Elektrik Devreleri
+## 100
+SI enerji birimi. :: Joule (J)
+Gerilim, akım ile bunun çarpımına eşittir. :: Direnç
+SI elektrik akımı birimi. :: Amper (A)
+SI gerilim birimi. :: Volt (V)
+SI direnç birimi. :: Ohm (Ω)
+SI elektrik yükü birimi. :: Coulomb (C)
+SI güç birimi. :: Watt (W)
+SI kapasitans birimi. :: Farad (F)
+SI endüktans birimi. :: Henry (H)
+SI frekans birimi. :: Hertz (Hz)
+Elektrik yükünün akışı. :: Akım
+Metal bir telde akımı taşıyan parçacık. :: Elektron
+Akımı ölçen alet. :: Ampermetre
+Gerilimi ölçen alet. :: Voltmetre
+Direnci ölçen alet. :: Ohmmetre
+Gerilim, akım ve direnç ölçen ölçü aleti. :: Multimetre
+Ampermetre devreye bu şekilde bağlanır. :: Seri
+Voltmetre devreye bu şekilde bağlanır. :: Paralel
+Akımın akabildiği tam bir yol. :: Kapalı devre
+Akımı durduran devredeki kopukluk. :: Açık devre
+Çok fazla akım akmasına izin veren istenmeyen düşük dirençli yol. :: Kısa devre
+Devreyi aşırı akımdan korumak için eriyen eleman. :: Sigorta
+Aşırı akımda otomatik açan ve yeniden kurulabilen anahtar. :: Devre kesici (otomatik sigorta)
+Akımın kolayca akmasına izin veren malzeme. :: İletken
+Akımın akışını engelleyen malzeme. :: Yalıtkan
+Silisyum gibi iletken ile yalıtkan arasındaki malzeme. :: Yarı iletken
+Elektrik tesisatında en yaygın kullanılan metal. :: Bakır
+Yalnızca tek yönde akan akım türü. :: Doğru akım (DA/DC)
+Yönünü düzenli olarak değiştiren akım türü. :: Alternatif akım (AA/AC)
+Suudi Arabistan'da şebeke frekansı. :: 60 Hz
+Ulusal dönüşümden bu yana Suudi Arabistan'daki standart konut gerilimi. :: 230 V
+Avrupa'nın çoğunda şebeke frekansı. :: 50 Hz
+Güç, gerilim ile bunun çarpımına eşittir. :: Akım
+Bir dirençteki güç, akımın karesi ile bunun çarpımına eşittir. :: Direnç
+Akımın akışına karşı koyan devre elemanı. :: Direnç (rezistör)
+Enerjiyi elektrik alanında depolayan eleman. :: Kondansatör (kapasitör)
+Enerjiyi manyetik alanda depolayan eleman. :: Bobin (endüktör)
+Akımın yalnızca tek yönde akmasına izin veren eleman. :: Diyot
+Işık veren diyot. :: LED
+LED'in açılımı. :: Light-emitting diode (ışık yayan diyot)
+Yükselteç veya anahtar olarak kullanılan üç uçlu yarı iletken eleman. :: Transistör
+AC gerilimi bir seviyeden diğerine dönüştüren cihaz. :: Transformatör
+AC'yi DC'ye çeviren cihaz. :: Doğrultucu
+Kimyasal hücrelerden oluşan DC kaynağı. :: Batarya (pil)
+Pilin pozitif ucu bu işaretle gösterilir. :: + (artı)
+Standart AA alkalin pilin gerilimi. :: 1.5 V
+Tipik bir otomobil aküsünün gerilimi. :: 12 V
+Seri dirençler: toplam direnç toplam mıdır, terslerin toplamı mı? :: Toplam
+Seri bağlı iki 10 Ω direnç bunu verir. :: 20 Ω
+Paralel bağlı iki 10 Ω direnç bunu verir. :: 5 Ω
+Seri devrede bu nicelik her elemandan geçerken aynıdır. :: Akım
+Paralel devrede bu nicelik her kolda aynıdır. :: Gerilim
+Uçlarında 12 V olan 6 Ω'luk dirençten geçen akım. :: 2 A
+100 W'lık bir ampulün 10 saatte harcadığı enerji, kilovatsaat cinsinden. :: 1 kWh
+Elektrik şirketlerinin enerjiyi faturalandırmak için kullandığı birim. :: Kilovatsaat (kWh)
+Sıcaklıkla değişen direnç. :: Termistör
+Işıkla değişen direnç. :: LDR (ışığa bağımlı direnç, foto direnç)
+Ses düğmesi olarak kullanılan üç uçlu ayarlı direnç. :: Potansiyometre
+Bir direnç üzerindeki renkli bantlar bunu gösterir. :: Direnç değerini
+Direnç renk kodunda siyah bu rakamı ifade eder. :: 0
+Direnç renk kodunda kahverengi bu rakamı ifade eder. :: 1
+Direnç renk kodunda kırmızı bu rakamı ifade eder. :: 2
+Direnç renk kodunda altın renkli tolerans bandı bunu ifade eder. :: ±5%
+IEC çizimlerinde direncin sembolü. :: Dikdörtgen
+Fişte güvenlik için metal gövdeleri toprağa bağlayan tel. :: Toprak hattı
+IEC tesisatında toprak teli bu renktedir. :: Yeşil-sarı
+IEC tesisatında faz teli genellikle bu renktedir. :: Kahverengi
+IEC tesisatında nötr teli bu renktedir. :: Mavi
+Akım toprağa kaçınca devreyi açan güvenlik cihazı. :: Kaçak akım rölesi (RCD)
+Akım birimine adı verilen bilim insanı. :: André-Marie Ampère
+Gerilim birimine adı verilen bilim insanı. :: Alessandro Volta
+Direnç birimine adı verilen bilim insanı. :: Georg Ohm
+Güç birimine adı verilen bilim insanı. :: James Watt
+1800'de ilk elektrik pilini icat eden bilim insanı. :: Alessandro Volta
+'Akımlar savaşı'nda DC'yi savunan mucit. :: Thomas Edison
+'Akımlar savaşı'nda AC'yi savunan mucit. :: Nikola Tesla
+Enerjinin aktarılma hızı. :: Güç
+Elektriksel potansiyel farkının diğer adı. :: Gerilim (voltaj)
+1 miliamper amperin bu kesridir. :: Binde biri
+1 kiloohm bu kadar ohma eşittir. :: 1,000
+Mikrofarad bu Yunan harfiyle yazılır. :: μ (mü)
+Elektronik bileşenleri taşıyan ve birbirine bağlayan baskılı kart. :: PCB (baskılı devre kartı)
+Bileşenleri erimiş metal alaşımıyla birleştirme. :: Lehimleme
+Lehim kullanmadan devre kurmaya yarayan kart. :: Breadboard (devre tahtası)
+Bir elektromıknatısla çalıştırılan anahtar. :: Röle
+Akım geçince mıknatıs hâline gelen tel sargısı. :: Elektromıknatıs (selenoid)
+Elektrik enerjisini harekete çeviren makine. :: Elektrik motoru
+Hareketi elektrik enerjisine çeviren makine. :: Jeneratör
+Buluttan yere sıçrayan statik elektrik. :: Yıldırım
+Bir binada yıldırımı güvenle toprağa ileten çubuk. :: Paratoner (yıldırımsavar)
+Yıldırımı incelemek için fırtınada uçurtma uçuran bilim insanı. :: Benjamin Franklin
+Aynı işaretli yükler birbirine bunu yapar. :: İter
+Zıt işaretli yükler birbirine bunu yapar. :: Çeker
+Tek bir silisyum parçası üzerinde çok sayıda transistör barındıran yonga. :: Tümleşik devre (entegre devre, IC)
+Güneş hücresi ışığı buna dönüştürür. :: Elektrik
+Sesi elektrik sinyaline çeviren cihaz. :: Mikrofon
+Elektrik sinyalini sese çeviren cihaz. :: Hoparlör
+Bir LED'in uzun bacağı genellikle bu uçtur. :: Anot (pozitif)
+Bu kabule göre akımın artıdan eksiye aktığı söylenir. :: Geleneksel (konvansiyonel) akım yönü
+AC akıma karşı direnç ve reaktansı içeren toplam karşı koyma. :: Empedans
+Yalnızca tüm girişler 1 olduğunda 1 çıkışı veren mantık kapısı. :: AND (VE)
+Herhangi bir giriş 1 olduğunda 1 çıkışı veren mantık kapısı. :: OR (VEYA)
+Girişini tersleyen mantık kapısı. :: NOT (DEĞİL, tersleyici)
+Zamanla değişen bir gerilimi ekranda gösteren alet. :: Osiloskop
+Enerjiyi elektrik alanında depolayan ve DC'yi engelleyen eleman. :: Kondansatör
+=
+=
+## 200
+Doğru yönde bağlanması gereken, bir şeritle işaretli kondansatör. :: Elektrolitik kondansatör
+Ters kutuplanmış bir diyotun aniden yoğun iletime geçtiği gerilim. :: Kırılma (delinme) gerilimi
+Uçlarında 10 V olan 2 kΩ'luk dirençten geçen akım. :: 5 mA
+Bir düğüme giren akımların toplamının sıfır olduğunu söyleyen yasa. :: Kirchhoff akım yasası
+Herhangi bir kapalı çevre boyunca gerilimlerin toplamının sıfır olduğunu söyleyen yasa. :: Kirchhoff gerilim yasası
+Kirchhoff akım yasası bunun korunumundan çıkar. :: Yük
+Kirchhoff gerilim yasası bunun korunumundan çıkar. :: Enerji
+İki direnç kullanarak giriş gerilimini bölen devre. :: Gerilim bölücü
+R1 = R2 ve 10 V girişli bir bölücünün çıkışı. :: 5 V
+Akımı paralel kollar arasında bölen devre. :: Akım bölücü
+Herhangi bir doğrusal iki uçlu devrenin gerilim kaynağı ve seri direnç olarak eşdeğeri. :: Thévenin eşdeğeri
+Herhangi bir doğrusal iki uçlu devrenin akım kaynağı ve paralel direnç olarak eşdeğeri. :: Norton eşdeğeri
+Thévenin direnci, Thévenin geriliminin buna bölümüdür. :: Norton (kısa devre) akımı
+Yük direnci kaynak direncine eşit olunca yüke en büyük gücün aktarıldığını söyleyen teorem. :: Maksimum güç aktarımı teoremi
+Maksimum güç aktarımında verim budur. :: 50%
+Her düğümde KAY yazan analiz yöntemi. :: Düğüm gerilimleri yöntemi
+Her çevrede KGY yazan analiz yöntemi. :: Çevre akımları yöntemi
+Birkaç kaynağın tepkisini her birinin tek başına etkisini toplayarak bulan teorem. :: Süperpozisyon
+Süperpozisyonda bağımsız bir gerilim kaynağı bununla değiştirilerek kapatılır. :: Kısa devre
+Süperpozisyonda bağımsız bir akım kaynağı bununla değiştirilerek kapatılır. :: Açık devre
+Paralel plakalı kondansatörün kapasitansı εA'nın buna bölümüdür. :: Plakalar arası uzaklık (d)
+Kondansatörde depolanan enerji. :: ½CV²
+Bobinde depolanan enerji. :: ½LI²
+Kondansatördeki yük, C ile bunun çarpımıdır. :: Gerilim
+Paralel kondansatörler, dirençlerin bu bağlantıdaki gibi birleşir. :: Seri (toplanırlar)
+Seri bağlı iki 10 μF kondansatör bunu verir. :: 5 μF
+RL devresinin zaman sabiti. :: L/R
+Bir zaman sabiti sonra dolan bir kondansatör son geriliminin yaklaşık bu yüzdesine ulaşır. :: 63%
+Yaklaşık bu kadar zaman sabiti sonra kondansatör tamamen dolmuş kabul edilir. :: Beş
+Kondansatörden geçen akım, C ile bunun değişim hızının çarpımıdır. :: Gerilim
+Bobin uçlarındaki gerilim, L ile bunun değişim hızının çarpımıdır. :: Akım
+Kararlı DC'de kondansatör bunun gibi davranır. :: Açık devre
+Kararlı DC'de bobin bunun gibi davranır. :: Kısa devre
+Kapasitif reaktans 1'in buna bölümüdür. :: 2πfC
+Endüktif reaktans buna eşittir. :: 2πfL
+Frekans arttıkça kapasitif reaktans bunu yapar. :: Azalır
+Frekans arttıkça endüktif reaktans bunu yapar. :: Artar
+Endüktif ve kapasitif reaktansların eşit olduğu frekans. :: Rezonans frekansı
+LC devresinin rezonans frekansı. :: 1/(2π√(LC))
+Rezonansta seri RLC devresinin empedansı böyledir. :: Minimum (R'ye eşit)
+Rezonansta paralel RLC devresinin empedansı böyledir. :: Maksimum
+Kalite faktörü Q bunun ne kadar keskin olduğunu ölçer. :: Rezonans
+Sinüs dalgasının etkin (RMS) değeri, tepe değerinin buna bölümüdür. :: √2
+230 V RMS şebekenin tepe gerilimi, kabaca. :: Yaklaşık 325 V
+Gerçek (aktif) gücün görünür güce oranı. :: Güç faktörü
+Görünür gücün birimi. :: Volt-amper (VA)
+Reaktif gücün birimi. :: Volt-amper reaktif (var)
+Saf endüktif devrede akım gerilime göre bunu yapar. :: 90° geride kalır
+Saf kapasitif devrede akım gerilime göre bunu yapar. :: 90° önde gider
+L ve C devrelerinde gerilim-akım faz ilişkisini hatırlatan İngilizce ezber kalıbı. :: "ELI the ICE man"
+Sanayi tesisleri geri güç faktörünü düzeltmek için bunları ekler. :: Kondansatörler
+Bir transformatörün gerilimlerinin oranı bunların oranına eşittir. :: Sarım sayıları
+Sekonderinde daha fazla sarım olan transformatör bu türdür. :: Yükseltici transformatör
+Transformatörler bunu gerektirdiği için kararlı DC'de çalışmaz. :: Değişen manyetik akı
+Değişen manyetik akının gerilim indüklediğini söyleyen yasa. :: Faraday yasası
+İndüklenen akımın kendisini oluşturan değişime karşı koyduğunu söyleyen yasa. :: Lenz yasası
+Enerji hatları bunu azaltmak için yüksek gerilim kullanır. :: Akım (dolayısıyla I²R kayıpları)
+Yıldız bağlantıda üç fazlı hat gerilimi faz geriliminin bu katıdır. :: √3
+Üç fazlı güç sistemlerinde fazlar arasındaki açı. :: 120°
+Üç fazlı sargıları bağlamanın iki yolu. :: Yıldız ve üçgen
+Silisyum diyotun ileri yön gerilim düşümü, kabaca. :: 0.7 V
+Germanyum diyotun ileri yön gerilim düşümü, kabaca. :: 0.3 V
+Sabit bir gerilim tutmak için ters kırılma bölgesinde çalışacak şekilde tasarlanmış diyot. :: Zener diyot
+Dört diyot kullanan doğrultucu. :: Köprü doğrultucu
+Yarım dalga doğrultucu bu kadar diyot kullanır. :: Bir
+Çıkışı düzleştirmek için doğrultucudan sonra eklenen eleman. :: Kondansatör (filtre kondansatörü)
+Düzleştirilmiş bir DC kaynakta kalan AC bileşen. :: Dalgalanma (ripple)
+Bipolar jonksiyon transistörün üç ucu. :: Emetör, baz, kolektör
+MOSFET'in üç ucu. :: Kapı (gate), savak (drain), kaynak (source)
+İki BJT türü. :: NPN ve PNP
+BJT akım kazancının sembolü. :: β (veya hFE)
+MOSFET kapısındaki bu nicelikle kontrol edilir. :: Gerilim
+BJT bazındaki bu nicelikle kontrol edilir. :: Akım
+Çok yüksek kazançlı, iki girişli, geri beslemeyle kullanılan yükselteç. :: İşlemsel yükselteç (op-amp)
+Eviren op-amp yükseltecinin kazancı. :: −Rf/Rin
+Evirmeyen op-amp yükseltecinin kazancı. :: 1 + Rf/Rin
+Kazancı tam olarak bir olan, tampon olarak kullanılan op-amp devresi. :: Gerilim izleyici
+Negatif geri beslemeli ideal op-amp'in iki altın kuralı. :: Giriş akımı yok ve giriş gerilimleri eşit
+Düşük frekansları geçirip yüksekleri engelleyen filtre. :: Alçak geçiren filtre
+Yüksek frekansları geçirip düşükleri engelleyen filtre. :: Yüksek geçiren filtre
+Yalnızca belirli bir frekans aralığını geçiren filtre. :: Bant geçiren filtre
+RC filtrenin kesim frekansı. :: 1/(2πRC)
+Kesim frekansında çıkış gücü bu kesre düşer. :: Yarı (−3 dB)
+Desibel cinsinden 10'luk gerilim kazancı. :: 20 dB
+Desibel cinsinden 100'lük güç kazancı. :: 20 dB
+Her mantık onlarla kurulabildiği için evrensel denilen iki kapı. :: NAND ve NOR
+Bir kapının her giriş birleşimi için çıkışını listeleyen tablo. :: Doğruluk tablosu
+Dijital mantıkta kullanılan doğru ve yanlış cebiri. :: Boole cebiri
+Analog sinyalleri dijitale çeviren cihaz. :: ADC (analog-dijital dönüştürücü)
+Kahverengi, siyah, kırmızı renk bantları bu direnci gösterir. :: 1 kΩ
+Çıkış gücünün giriş gücüne oranı. :: Verim
+Bir dirençte akımın ısıtma etkisi bu bilim insanının adını taşır. :: James Joule
+Bir telin direnci uzunlukla doğru, bununla ters orantılıdır. :: Kesit alanı
+Bir telin şekline göre direncini belirleyen malzeme özelliği. :: Özdirenç
+Çoğu metalin direnci sıcaklık arttıkça bunu yapar. :: Artar
+Kritik bir sıcaklığın altında direnci sıfır olan malzeme. :: Süper iletken
+RC devresinin zaman sabiti. :: R × C
+USB belleklerde ve SSD'lerde kullanılan kalıcı bellek. :: Flash bellek
+Transistör sayısının yaklaşık her iki yılda bir ikiye katlandığını söyleyen ölçekleme yasası. :: Moore yasası
+Telsiz telgraf için 1909 Nobel Fizik Ödülü'nü Ferdinand Braun ile paylaşan İtalyan mucit. :: Guglielmo Marconi
+Yalnızca iki girişi farklı olduğunda 1 çıkışı veren mantık kapısı. :: XOR (özel VEYA)
+AC asenkron motor patentlerini 1888'de George Westinghouse'un satın aldığı mucit. :: Nikola Tesla
+Yongaların karmaşıklığı hakkındaki 1965 öngörüsünü yayımlayan kişi. :: Gordon Moore
+Elektrikli ürünler için teknik kuralları belirleyen Suudi standart kuruluşu. :: SASO
+=
+=
+=
+=
+## 300
+Kararlı durumdaki AC devreleri analiz etmek için kullanılan karmaşık sayı yöntemi. :: Fazörler
+Karmaşık sayı olarak kondansatörün empedansı. :: 1/(jωC)
+Karmaşık sayı olarak bobinin empedansı. :: jωL
+Mühendisler √−1 için i yerine j kullanır, çünkü i bunu gösterir. :: Akım
+Admitansın gerçel kısmı. :: Kondüktans
+Admitansın sanal kısmı. :: Süseptans
+Kondüktansın birimi. :: Siemens (S)
+Seri RLC devresinin Q faktörü. :: (1/R)√(L/C)
+Rezonans devresinin bant genişliği, rezonans frekansının buna bölümüdür. :: Q
+Kazanç ve fazın logaritmik frekansa göre grafiği. :: Bode diyagramı
+Birinci dereceden alçak geçiren filtre kesim frekansının üstünde bu hızla düşer. :: Dekad başına −20 dB
+İkinci dereceden filtre bu hızla düşer. :: Dekad başına −40 dB
+Geçiş bandı mümkün olan en düz filtre tasarımı. :: Butterworth
+Geçiş bandında dalgalanma olan ama daha dik düşen filtre tasarımı. :: Chebyshev
+Fazı en doğrusal olan filtre tasarımı. :: Bessel
+Devrelerin diferansiyel denklemlerini cebire çeviren dönüşüm. :: Laplace dönüşümü
+Laplace bölgesinde bobinin empedansı budur. :: sL
+Laplace bölgesinde kondansatörün empedansı budur. :: 1/(sC)
+Transfer fonksiyonunu sonsuz yapan s değerleri. :: Kutuplar
+Transfer fonksiyonunu sıfır yapan s değerleri. :: Sıfırlar
+Tüm kutupları burada bulunan sistem kararlıdır. :: s-düzleminin sol yarısında
+Sönüm oranı birden küçük olan ikinci dereceden sistem böyledir. :: Az sönümlü
+Sönüm oranı tam bir olan ikinci dereceden sistem böyledir. :: Kritik sönümlü
+Kaynak olmadan, depolanmış enerjiyle oluşan devre tepkisi. :: Doğal tepki
+Tam tepki, doğal tepki ile bunun toplamıdır. :: Zorlanmış tepki
+Seri RLC devresinin sönüm oranı. :: (R/2)√(C/L)
+Üçgen bir ağı eşdeğer yıldıza dönüştüren teorem. :: Üçgen–yıldız (Δ–Y) dönüşümü
+Eşit R üçgen dirençlerinden elde edilen her yıldız direnci budur. :: R/3
+Bilinmeyen bir direnci hassas ölçmek için kullanılan köprü devresi. :: Wheatstone köprüsü
+Karşılıklı kolların çarpımları böyle olduğunda Wheatstone köprüsü dengededir. :: Eşit
+Sinüs dalgası üretmek için RC köprüsü ve op-amp kullanan osilatör. :: Wien köprüsü osilatörü
+Salınım koşulu: birlik çevrim kazancı ve bu toplam faz kayması. :: 0° (veya 360°)
+Bu salınım koşullarını ifade eden ölçüt. :: Barkhausen ölçütü
+Kristal osilatör kuvarstaki bu etkiyi kullanır. :: Piezoelektrik etki
+Op-amp çıkışının ne kadar hızlı değişebileceğine dair sınır. :: Yükselme hızı (slew rate)
+Bir op-amp'in kazancı ile bant genişliğinin çarpımı yaklaşık böyle kalır. :: Sabit
+Op-amp'in her iki girişte ortak olan sinyalleri yok sayma yeteneği. :: Ortak mod bastırma oranı (CMRR)
+Çıkışı girişinin integrali olan op-amp devresi bu geri besleme elemanını kullanır. :: Kondansatör
+Histerezisli op-amp karşılaştırıcı. :: Schmitt tetikleyici
+BJT'nin yükseltme için kullanılan bölgesi. :: Aktif bölge
+BJT anahtar olarak çalışırken kullanılan bölgeler. :: Kesim ve doyum
+NPN BJT'de kolektör akımı bunun yaklaşık β katıdır. :: Baz akımı
+Emetörün giriş ve çıkış için ortak olduğu BJT yükselteç bağlantısı. :: Ortak emetör
+Gerilim kazancı bire yakın olan, tampon olarak kullanılan BJT yükselteci. :: Ortak kolektör (emetör izleyici)
+Ortak emetörlü katta emetör direnci eklemek bu tür geri besleme sağlar. :: Negatif geri besleme (emetör dejenerasyonu)
+MOSFET'in yükseltme için kullanılan bölgesi. :: Doyum bölgesi
+MOSFET'in tam iletimde anahtar olarak kullanılan bölgesi. :: Triyot (doğrusal/omik) bölge
+CMOS mantığı bu iki MOSFET türünü birleştirir. :: NMOS ve PMOS
+CMOS bunun dışında neredeyse hiç güç çekmez. :: Anahtarlama
+Girişin tam 360°'si boyunca ileten yükselteç sınıfı. :: A sınıfı
+İki transistörün her birinin çevrimin yarısında ilettiği yükselteç sınıfı. :: B sınıfı
+B sınıfı yükselteçlerde sıfır geçişi yakınındaki bozulma. :: Geçiş (crossover) bozulması
+Verimi çok yüksek anahtarlamalı yükselteç sınıfı. :: D sınıfı
+B sınıfı yükseltecin teorik en yüksek verimi. :: Yaklaşık 78.5% (π/4)
+Gerilimi düşüren DC–DC dönüştürücü. :: Buck (düşürücü) dönüştürücü
+Gerilimi yükselten DC–DC dönüştürücü. :: Boost (yükseltici) dönüştürücü
+Gerilimi ters çıkışla hem yükseltebilen hem düşürebilen dönüştürücü. :: Buck-boost dönüştürücü
+DC'yi AC'ye çeviren devre. :: İnvertör (evirici)
+Darbe genişliğini değiştirerek ortalama gücü kontrol eden anahtarlama tekniği. :: PWM (darbe genişlik modülasyonu)
+Doluluk oranı D ve girişi V olan ideal buck dönüştürücünün çıkış gerilimi. :: DV
+Doluluk oranı D ve girişi V olan ideal boost dönüştürücünün çıkış gerilimi. :: V/(1 − D)
+Kapısı onu yalnızca iletime sokabilen, eski yüksek güçlü doğrultucularda kullanılan güç yarı iletkeni. :: Tristör (SCR)
+MOSFET girişini BJT çıkışıyla birleştiren, invertörlerde kullanılan transistör. :: IGBT
+Çıkışı yalnızca o anki girişlere bağlı dijital devre. :: Kombinasyonel devre
+Çıkışı geçmiş girişlere de bağlı dijital devre. :: Ardışıl (sıralı) devre
+Ardışıl mantıktaki temel bir bitlik bellek elemanı. :: Flip-flop
+Saat kenarında D girişini kopyalayan flip-flop. :: D flip-flop
+Her iki giriş 1 olduğunda durum değiştiren (toggle) flip-flop. :: JK flip-flop
+Her saat darbesinde veriyi kaydıran flip-flop zinciri. :: Kaydırmalı kaydedici (shift register)
+Birkaç girişten birini seçip çıkışa geçiren devre. :: Çoklayıcı (multiplexer)
+Birleri gruplayarak Boole ifadelerini sadeleştirmede kullanılan harita. :: Karnaugh haritası
+De Morgan yasasına göre NOT (A AND B) buna eşittir. :: (NOT A) OR (NOT B)
+İki biti ve gelen eldeyi toplayan devre. :: Tam toplayıcı
+Çoğu bilgisayarda negatif sayılar için kullanılan ikili gösterim. :: İkiye tümleyen
+Çıkışları yalnızca mevcut duruma bağlı sonlu durum makinesi. :: Moore makinesi
+Çıkışları duruma ve girişlere bağlı sonlu durum makinesi. :: Mealy makinesi
+Bir girişin saat kenarına çok yakın değişip flip-flop'u kararsız bırakması sorunu. :: Yarı kararlılık (metastability)
+Verinin saat kenarından önce sabit kalması gereken en kısa süre. :: Kurulum süresi (setup time)
+İkili arama ile bir DAC'a karşı karşılaştırma yapan ADC türü. :: Ardışık yaklaşımlı (SAR) ADC
+Aynı anda çok sayıda karşılaştırıcı kullanan en hızlı ADC türü. :: Flash ADC
+Örnekleme teoremine göre bunun iki katından fazla hızla örneklemek gerekir. :: Sinyaldeki en yüksek frekans
+Çok yavaş örneklemede ortaya çıkan sahte düşük frekans. :: Örtüşme (aliasing)
+n bitlik bir ADC'nin ayırt edebildiği en küçük gerilim adımı, aralığın buna bölümüdür. :: 2ⁿ
+Verilog'la birlikte dijital donanımı tanımlamak için kullanılan dil. :: VHDL
+Mantığı üretimden sonra yapılandırılabilen yonga. :: FPGA
+Bir bobinin akı halkalanması L ile bunun çarpımıdır. :: Akım
+İki bobin arasındaki karşılıklı endüktans M = k√(L1L2). k nedir? :: Kuplaj katsayısı
+Kuplajlı bobinlerdeki nokta kuralı bunu gösterir. :: Sargı polaritesi
+Transformatör çekirdeğinde dolaşan akımların neden olduğu kayıplar. :: Girdap (Foucault) akımı kayıpları
+Transformatör çekirdekleri bunu azaltmak için ince saclardan yapılır. :: Girdap akımları
+Her çevrimde mıknatıslanma ve mıknatıslığın gitmesinin neden olduğu çekirdek kaybı. :: Histerezis kaybı
+Transformatörün bakır kayıplarını bulan deney. :: Kısa devre deneyi
+Transformatörün çekirdek kayıplarını bulan deney. :: Boşta çalışma (açık devre) deneyi
+Tek fazlı AC devrede aktif güç. :: VI cos φ
+Dengeli üç fazlı yükte toplam güç. :: √3 VL IL cos φ
+Üç fazlı gücü iki wattmetre ile ölçen yöntem. :: İki wattmetre yöntemi
+Bir AC makinesinde manyetik alanın hızı. :: Senkron hız
+Devir/dakika cinsinden senkron hız 120f'nin buna bölümüdür. :: Kutup sayısı
+Asenkron motorda senkron hız ile rotor hızı arasındaki farkın oran olarak ifadesi. :: Kayma
+1957 tarihli TR-63 transistörlü radyosuyla cep radyolarını yaygınlaştıran Japon şirketi. :: Sony
+1926'da ilk çalışan televizyonu gösteren mühendis. :: John Logie Baird
+Intel'in 1971'de piyasaya sürdüğü ilk ticari mikroişlemci. :: Intel 4004
+Geri beslemeli yükselteçler için 1932 tarihli kararlılık ölçütüne adını veren mühendis. :: Harry Nyquist
+Bell Labs'te asimptotik kazanç–faz grafiklerini geliştiren mühendis. :: Hendrik Bode
+Öz endüktansı keşfeden ve biriminde adı yaşayan Amerikalı bilim insanı. :: Joseph Henry
+KİK Enterkonneksiyonu altı ülkenin şebekelerini bağlar. Suudi Arabistan'daki sırt sırta dönüştürücüsü 60 Hz'i bu frekansa bağlar. :: 50 Hz
+Çapraz bağlı iki transistörden kurulan gevşemeli osilatör. :: Kararsız (astable) multivibratör
+Ohm'un tersten yazılışı olan 'mho' biriminin bugünkü adı. :: Siemens
+=
+=
+=
+## 400
+Bir op-amp'in ortak mod gerilim aralığı bunları sınırlar. :: İşleyebileceği giriş gerilimlerini
+Tek bir frekansta en yüksek verim için çoğu RF güç yükseltecinde kullanılan, çevrimin yarısından azında ileten yükselteç sınıfı. :: C sınıfı
+Tek kutuplu RC filtrenin gürültü bant genişliği −3 dB bant genişliğinin bu katıdır. :: π/2
+Bir osiloskobun yükselme süresinin sinyale göre ne kadar kısa olması gerektiğine dair pratik kural. :: Yaklaşık beş kat daha hızlı
+Bir kapıdaki kaynağa diğer kapıdaki tepkinin, yerleri değiştirildiğinde aynı kaldığını söyleyen teorem. :: Karşıtlık (resiprosite) teoremi
+Herhangi bir kolu eşit gerilim veya akımlı bir kaynakla değiştirmeye izin veren teorem. :: Yerine koyma teoremi
+Bir ağdaki karmaşık güçlerin toplamının sıfır olduğunu söyleyen teorem. :: Tellegen teoremi
+Kısa devre akımlarını kullanan iki kapılı parametreler. :: Y-parametreleri (admitans)
+Açık devre gerilimlerini kullanan iki kapılı parametreler. :: Z-parametreleri (empedans)
+Transistörler için kullanılan, Z ve Y'yi karıştıran iki kapılı parametreler. :: h-parametreleri (hibrit)
+Çarpma yoluyla kolayca ardışık bağlanabilen iki kapılı parametreler. :: ABCD (iletim) parametreleri
+Yüksek frekansta ilerleyen dalgalarla ölçülen iki kapılı parametreler. :: S-parametreleri (saçılma)
+Karşıtlık özelliğine sahip bir ağda Z12 buna eşittir. :: Z21
+İletim hatlarında empedans çizmek ve uyumlandırma tasarlamak için kullanılan diyagram. :: Smith abağı
+Bu diyagramı 1939'da oluşturan mühendis. :: Phillip Smith
+Kayıpsız bir hattın √(L/C) olarak görülen empedansı. :: Karakteristik empedans
+RF test cihazları için koaksiyel kablonun yaygın karakteristik empedansı. :: 50 Ω
+TV anten koaksiyel kablosunun yaygın karakteristik empedansı. :: 75 Ω
+Kısa devreyle sonlanan bir hattın yansıma katsayısı. :: −1
+Açık devreyle sonlanan bir hattın yansıma katsayısı. :: +1
+Uyumlu bir yükün yansıma katsayısı. :: 0
+Uyumsuz bir hat boyunca en büyük gerilimin en küçüğe oranı. :: VSWR (gerilim duran dalga oranı)
+Çeyrek dalga hat bir Z_L yükünü bu giriş empedansına dönüştürür. :: Z0²/Z_L
+Kısa devreli çeyrek dalga saplama girişinde bunun gibi görünür. :: Açık devre
+Doğru uzaklıkta paralel kısa devreli bir hat ekleyen uyumlandırma tekniği. :: Tek saplamalı uyumlandırma
+İletim hatlarındaki gerilim ve akımı tanımlayan denklemler. :: Telgrafçı denklemleri
+Telgrafçı denklemlerini geliştiren mühendis. :: Oliver Heaviside
+Heaviside devre analizinde bu matematiksel aracın kullanımını da başlattı. :: Operasyonel hesap
+AC'nin çoğunlukla iletkenin yüzeyine yakın akması olgusu. :: Deri (skin) etkisi
+Deri derinliği bu arttıkça azalır. :: Frekans
+Yakındaki iletkenlerin akımı bir tarafa itmesi etkisi. :: Yakınlık etkisi
+Deri etkisini azaltmak için çok sayıda yalıtılmış telden yapılan kablo. :: Litz teli
+Bir direncin ısıl gürültüsü bu iki bilim insanının adıyla da anılır. :: Johnson ve Nyquist
+Isıl gürültü gerilimi bu çarpımın kareköküyle orantılıdır. :: 4kTRB
+Yük taşıyıcılarının bir jonksiyona rastgele ulaşmasından kaynaklanan gürültü. :: Atış (shot) gürültüsü
+Transistörlerde düşük frekansta artan gürültü. :: Kırpışma (1/f) gürültüsü
+Bir yükseltecin sinyal-gürültü oranını ne kadar bozduğunu ölçen değer. :: Gürültü faktörü
+Friis formülüne göre bir alıcının ilk katı yüksek kazançlı ve bu yönden düşük olmalıdır. :: Gürültü faktörü
+Nyquist diyagramında −1 noktasının çevrelenme sayısını sayan kararlılık ölçütü. :: Nyquist kararlılık ölçütü
+Bir yükselteç kararsız olmadan önceki ek faz gecikmesi payı. :: Faz payı
+Kararsızlıktan önceki ek kazanç payı. :: Kazanç payı
+İyi davranan geri beslemeli yükselteçler için tipik faz payı hedefi. :: Yaklaşık 45° ile 60° arası
+Op-amp'e baskın bir kutup ekleyen kompanzasyon yöntemi. :: Baskın kutup kompanzasyonu
+Bir kat üzerindeki küçük bir kapasitansın girişte büyük görünmesi. :: Miller etkisi
+Miller etkisi geri besleme kapasitansını bununla çarpar. :: 1 + kazanç
+Her kondansatörün gördüğü zaman sabitlerini toplayarak yükseltecin bant genişliğini bulan yöntem. :: Açık devre zaman sabitleri
+Düşük frekansta sık kullanılan BJT küçük sinyal modeli. :: Hibrit-π modeli
+Hibrit-π modelinde geçiş iletkenliği gm, Ic'nin buna bölümüdür. :: Isıl gerilim (VT, yaklaşık 26 mV)
+BJT'nin Early gerilimi bu etkiyi hesaba katar. :: Baz genişliği modülasyonu (çıkış direnci)
+Early etkisinin MOSFET'teki karşılığı. :: Kanal boyu modülasyonu
+Geniş bant için ortak emetörlü ve ortak bazlı katı üst üste koyan yükselteç katı. :: Kaskod
+Bir emetör direncini paylaşan ve iki girişin farkını yükselten transistör çifti. :: Fark çifti (uzun kuyruklu çift)
+Bir referans akımını başka bir kola kopyalayan devre. :: Akım aynası
+Toplam β'sı kazançlarının çarpımı olan iki transistör. :: Darlington çifti
+VBE ve VT kullanarak sıcaklıktan neredeyse bağımsız gerilim veren referans devresi. :: Bant aralığı (bandgap) referansı
+Silisyum için bandgap referans gerilimi buna yakındır. :: Yaklaşık 1.2 V
+Giriş–çıkış gerilim farkı küçük olan doğrusal regülatör. :: LDO (düşük düşümlü regülatör)
+Bir osilatörün fazını bir referansa kilitleyen kontrol döngüsü. :: Faz kilitli döngü (PLL)
+PLL'nin üç ana bloğu. :: Faz dedektörü, döngü filtresi, VCO
+Geri beslemesinde bölücü olan PLL frekansı bununla çarpar. :: Bölme oranı N
+Yoğun aşırı örnekleme yapıp gürültüyü yüksek frekanslara iten ADC türü. :: Sigma-delta (ΔΣ) ADC
+Niceleme gürültüsünü sinyal bandının dışına taşımanın adı. :: Gürültü şekillendirme
+İdeal bir ADC'de her ek bit SNR'yi yaklaşık bu kadar artırır. :: 6 dB (6.02 dB)
+Tam ölçekli sinüs için N bitlik ADC'nin ideal SNR'si. :: 6.02N + 1.76 dB
+Yalnızca iki farklı değerde dirençten oluşan merdiven DAC. :: R–2R merdiveni
+Yalnızca sıfırları olan ve kararlılığı garanti edilen dijital filtre. :: FIR filtre
+Geri besleme kullanan ve kararsız olabilen dijital filtre. :: IIR filtre
+Ayrık zamanlı sistemleri analiz etmek için kullanılan dönüşüm. :: Z dönüşümü
+Kutupları burada olan ayrık zamanlı sistem kararlıdır. :: Birim çemberin içinde
+Ayrık Fourier dönüşümü için hızlı algoritma. :: FFT
+1965 FFT makalesinin sahibi sayılan mühendisler. :: Cooley ve Tukey
+s'yi kesirli bir formülle z'ye eşleyerek analog filtreyi dijitale çeviren yöntem. :: Bilineer dönüşüm
+Bilineer dönüşümün yol açtığı frekans bozulması. :: Frekans bükülmesi (warping)
+Saat kenarlarının farklı yerlere biraz farklı zamanlarda ulaşması sorunu. :: Saat kayması (clock skew)
+Saat kenarı zamanlamasındaki rastgele değişim. :: Seğirme (jitter)
+Senkron bir devrenin en yüksek saat frekansı bu yolun gecikmesine bağlıdır. :: Kritik yol
+Saat hızını artırmak için işi aşamalara bölen dijital teknik. :: Boru hattı (pipelining)
+Bir sinyali iki saat bölgesi arasında güvenle geçiren devre. :: Senkronlayıcı (iki flip-flop)
+Bit başına bir kondansatör kullanan ve tazelenmesi gereken bellek. :: DRAM
+Bit başına altı transistörlü bir flip-flop kullanan bellek. :: SRAM
+Transistörler küçülürken güç yoğunluğunu sabit tutan ölçekleme kuralı. :: Dennard ölçeklemesi
+CMOS dinamik gücü C, frekans ve bunun karesiyle orantılıdır. :: Besleme gerilimi
+Kapı oksitleri çok incelince önem kazanan kaçak etkisi. :: Kapı tünelleme kaçağı
+22 nm'de düzlemsel MOSFET'lerin yerini alan 3B transistör yapısı. :: FinFET
+FinFET'ten sonra kullanılan, kanalı her yönden saran transistör yapısı. :: Gate-all-around (nanoşerit)
+Asenkron motorun tork–hız eğrisinde en büyük tork bu kaymada oluşur. :: R2'nin X2'ye eşit olduğu kayma (devrilme kayması)
+Tam senkron hızda dönen motor. :: Senkron motor
+Senkron reaktans bu makinenin temel parametresidir. :: Senkron generatör (alternatör)
+Orta uzunluktaki enerji hattını iki ucunda paralel kapasitansla modelleyen eşdeğer devre. :: Nominal π modeli
+Güç sistemlerinde birim değer (per-unit) sistemi bunu kolaylaştırmak için kullanılır. :: Farklı gerilim seviyeleri arasındaki hesaplar
+Dengesiz üç fazlı sistemleri dengeli takımlara ayırma yöntemi. :: Simetrili bileşenler
+Simetrili bileşenleri 1918'de ortaya koyan mühendis. :: Charles Fortescue
+Simetrili bileşenlerdeki üç takım. :: Pozitif, negatif ve sıfır bileşen
+Güç sistemlerinde en yaygın arıza türü. :: Tek faz–toprak arızası
+Genellikle en ağır arıza türü. :: Üç fazlı arıza
+Güç akışı (yük akışı) çalışmalarında en çok kullanılan iteratif yöntem. :: Newton–Raphson yöntemi
+Yük akışı çalışmasında kayıpları dengeleyen bara. :: Salınım (slack) barası
+ro ihmal edildiğinde, kolektör direnci RC olan ortak emetörlü katın küçük sinyal gerilim kazancı. :: −gm·RC
+Hibrit-π modelinde baz giriş direnci rπ, β'nın buna bölümüdür. :: gm (geçiş iletkenliği)
+Bobin akımının her çevrim sonunda tam sıfıra ulaştığı buck dönüştürücü modu. :: Sınır (kritik) iletim modu
+=
+=
+=
+## 500
+1954'te satışa çıkan ilk ticari transistörlü radyo. :: Regency TR-1
+Marconi'nin Atlantik ötesi ilk başarılı radyo sinyalini aldığı yıl. :: 1901
+Tamamen elektronik televizyon sistemini icat eden mühendis. :: Philo Farnsworth
+Yagi–Uda antenini Hidetsugu Yagi ile birlikte geliştiren mühendis. :: Shintaro Uda
+1935 Daventry deneyiyle uçakların tespit edilebileceğini gösteren radar öncüsü. :: Robert Watson-Watt
+1937 yüksek lisans teziyle Boole cebirinin anahtarlama devreleri tasarlamakta kullanılabileceğini gösteren mühendis. :: Claude Shannon
+1947'de Bell Labs'te ilk nokta temaslı transistörü yapan iki mühendis. :: John Bardeen ve Walter Brattain
+Transistörün üç mucidinin Nobel Fizik Ödülü'nü kazandığı yıl. :: 1956
+1958'de ilk tümleşik devreyi yapan Texas Instruments mühendisi. :: Jack Kilby
+1959'da düzlemsel silisyum tümleşik devreyi icat eden Fairchild mühendisi. :: Robert Noyce
+Fairchild'da düzlemsel IC'yi mümkün kılan, Jean Hoerni'nin icat ettiği süreç. :: Düzlemsel (planar) süreç
+1959'da Bell Labs'te MOSFET'in mucitlerinden biri olan Mısır doğumlu mühendis. :: Mohamed Atalla
+Mohamed Atalla'nın MOSFET'teki ortak mucidi. :: Dawon Kahng
+Intel 4004 bu kadar bitlik bir işlemciydi. :: Dört
+Intel 4004'ün tasarımına liderlik eden mühendis. :: Federico Faggin
+1963'te CMOS mantığının patentini alan mühendis. :: Frank Wanlass
+1927 tarihli negatif geri beslemeli yükselteç patenti uzak mesafe telefonu pratik hâle getiren mühendis. :: Harold Black
+Anlatıldığına göre Harold Black geri besleme fikrini bir vapurdayken bunun üzerine çizdi. :: New York Times'ın bir sayfası
+Bode kazanç–faz bağıntısı fazı bunun eğimine bağlar. :: Logaritmik ölçekte kazanç (genlik)
+Süperheterodin alıcıyı icat eden mühendis. :: Edwin Armstrong
+Armstrong radyodaki paraziti azaltmak için bu modülasyon yöntemini de icat etti. :: Frekans modülasyonu (FM)
+1906'da triyot vakum tüpü Audion'u icat eden mühendis. :: Lee de Forest
+1904'te termiyonik diyot lambayı icat eden İngiliz mühendis. :: John Ambrose Fleming
+1874'te bir kristal temasta doğrultmayı ilk gözlemleyen Alman fizikçi. :: Ferdinand Braun
+1890'larda mikrodalgalar için yarı iletken kristal dedektörler kullanan Hint bilim insanı. :: Jagadish Chandra Bose
+Eşdeğer devre teoremini 1883'te yayımlayan Fransız telgraf mühendisi. :: Léon Charles Thévenin
+Eşdeğer kaynak fikrini Thévenin'den önce, 1853'te ortaya koyan Alman bilim insanı. :: Hermann von Helmholtz
+Akım kaynaklı eşdeğeri 1926'da yayımlayan Bell Labs mühendisi. :: Edward Lawry Norton
+1893'te karmaşık sayılarla AC devre analizini ilk geliştiren Amerikalı mühendis. :: Charles Proteus Steinmetz
+Steinmetz histerezis kaybına dair bu yasaya da adını verdi. :: Steinmetz yasası
+Steinmetz histerezis kaybı yasası tepe akı yoğunluğunun yaklaşık bu kuvvetini kullanır. :: 1.6
+Niagara Şelalesi'ndeki ilk büyük AC hidroelektrik santrali bu on yılda açıldı. :: 1890'lar (1895)
+1885'te ilk verimli kapalı çekirdekli transformatörü yapan Macar mühendisler. :: Zipernowsky, Bláthy ve Déri (ZBD)
+Dünyanın ilk kamuya açık elektrik dağıtımı 1881'de bu İngiliz kasabasında başladı. :: Godalming
+Edison'ın ABD'deki ilk merkezî elektrik santrali 1882'de New York'taki bu caddede açıldı. :: Pearl Street
+Kullanımdaki en yüksek ticari AC iletim gerilimi, Çin'de. :: 1,000 kV (1,100 kV)
+Çin'de Changji'den Guquan'a uzanan, ticari kullanımdaki en yüksek HVDC iletim gerilimi. :: ±1,100 kV
+Tristörlerden önce HVDC dönüştürücülerinde kullanılan cihaz. :: Cıva buharlı (cıva arkı) valf
+1954'te açılan ilk ticari HVDC bağlantısı. :: Gotland bağlantısı (İsveç)
+KİK Enterkonneksiyon Otoritesi'nin merkezi bu Doğu Bölgesi şehrindedir. :: Dammam
+Bir kondansatör ağında toplam depolanan enerjinin gerçek yük dağılımında minimum olduğunu söyleyen teorem. :: Thomson teoremi
+Kayıpsız tek kapılı bir devrenin reaktansının frekansla her zaman arttığını söyleyen reaktans teoremi. :: Foster reaktans teoremi
+1924 tarihli teoremi kayıpsız ağ sentezinin temelini oluşturan mühendis. :: Ronald Foster
+1931'de her pozitif reel empedansın nasıl sentezleneceğini gösteren mühendis. :: Otto Brune
+1949'da bulunan, transformatörsüz RLC ağ sentezi yöntemi. :: Bott–Duffin sentezi
+Pasif bir empedans olarak gerçeklenebilmesi için pozitif reel olması gereken fonksiyon. :: Sürücü nokta empedansı
+1971'de önerilen dördüncü temel pasif devre elemanı. :: Memristör
+Memristörü öneren mühendis. :: Leon Chua
+Leon Chua'nın kaotik davranış gösteren devresi. :: Chua devresi
+Balthasar van der Pol'ün lambalı devrelerde incelediği osilatör denklemi. :: Van der Pol osilatörü
+1917'de multivibratör devresini icat eden mühendisler. :: Abraham ve Bloch
+Pupin'in bobinlerle çözdüğü telefon hatlarındaki dengeleme sorunu. :: Yükleme (Pupin bobinleri)
+Heaviside'ın bulduğu bozulmasız iletim hattı koşulu. :: R/L = G/C
+Koaksiyel kablonun 1880'de patentini alan mühendis. :: Oliver Heaviside
+MOSFET ölçeklemesi üzerine 1974 makalesini yazan mühendisler. :: Robert Dennard ve arkadaşları
+Robert Dennard 1966'da bu bellek hücresini de icat etti. :: Tek transistörlü DRAM hücresi
+Toshiba'da flash belleği icat eden Japon mühendis. :: Fujio Masuoka
+1993'te parlak mavi GaN LED'i geliştiren ve 2014 Nobel Ödülü'nü paylaşan Nichia'daki Japon mühendis. :: Shuji Nakamura
+Verimli mavi LED'lerde kullanılan malzeme. :: Galyum nitrür (GaN)
+1962'de ilk görünür spektrumlu (kırmızı) LED'i yapan mühendis. :: Nick Holonyak
+Güç MOSFET'lerini iletim direnci çarpı kapı yüküyle karşılaştıran performans ölçütü. :: RDS(on) × Qg
+Bugün elektrikli araç invertörlerinde yaygın olan geniş bant aralıklı malzeme. :: Silisyum karbür (SiC)
+Bernard Tellegen'in 1948'de icat ettiği, karşıtlık özelliği olmayan devre elemanı. :: Jiratör
+Kondansatörle yüklenmiş bir jiratör bunun gibi davranır. :: Bobin
+Sokal'ın 1975'te yayımladığı, sıfır gerilimde anahtarlamalı güç yükselteci sınıfı. :: E sınıfı
+Slobodan Ćuk'un adını taşıyan DC–DC dönüştürücü. :: Ćuk dönüştürücü
+Pasif bir ağın yansımasının geniş bir bantta belli bir sınırın ötesinde küçültülemeyeceğini söyleyen teorem. :: Bode–Fano sınırı
+Anten bant genişliğinin boyutuna göre temel sınırı. :: Chu sınırı (Chu–Harrington)
+Birbirine bağlanan iki yüklü kondansatörün enerjisinin yarısını kaybettiği paradoks. :: İki kondansatör paradoksu
+İki kondansatör paradoksunda kaybolan enerji bunlara gider. :: Direnç (ısı) ve ışıma
+Ohm'un 1827 tarihli özgün çalışmasında 'indirgenmiş uzunluk' dediği özellik. :: Direnç
+Ohm deneylerinde sabit gerilim için Seebeck'in icat ettiği bu tür kaynağı kullandı. :: Termokupl (ısıl çift)
+İngiltere'deki ilk pratik elektrikli telgrafı 1837'de bu ikisi kurdu. :: Cooke ve Wheatstone
+İlk Atlantik ötesi telgraf kablosu bu yıl tamamlandı. :: 1858
+Sinyal yayılımı teorisi sonraki Atlantik kablolarını kurtaran mühendis. :: William Thomson (Lord Kelvin)
+Kelvin'in zayıf kablo sinyallerini algılamak için icat ettiği cihaz. :: Aynalı galvanometre
+InP gibi malzemeler kullanan en hızlı güncel RF yarı iletken transistörlerin ulaştığı frekans aralığı. :: Terahertz (yaklaşık 1 THz)
+SPICE'ta bir devrenin her düğüm gerilimini matris olarak çözen yöntem. :: Değiştirilmiş düğüm analizi
+SPICE 1970'lerin başında bu üniversitede geliştirildi. :: Kaliforniya Üniversitesi, Berkeley
+SPICE projesine liderlik eden mühendis. :: Donald Pederson (Laurence Nagel ile)
+SPICE'ın geçici durum analizinde varsayılan olarak kullandığı integrasyon yöntemi. :: Yamuk kuralı
+DC çalışma noktasını bulan SPICE analizi. :: .OP analizi
+Oda sıcaklığında uyumlu pasif bir zayıflatıcının gürültü faktörü buna eşittir. :: Kaybı (zayıflatması)
+Polietilen yalıtımlı koaksiyel kablodaki sinyal hızının ışık hızına oranı. :: Yaklaşık 0.66
+Uzunluğu dalga boyunun bu kesrinden kısa olan iletim hattı genellikle toplu parametreli sayılabilir. :: Yaklaşık onda bir
+AB'de birçok cihaz için güç faktörü düzeltme gerekliliğini belirleyen standart. :: IEC 61000-3-2
+Doyumdaki kare yasalı bir MOSFET'in geçiş iletkenliği, savak akımı ve aşırı sürme gerilimi cinsinden. :: 2ID/Vov
+Bir RC devresinde kondansatördeki, R'ye bağlı olmayan ortalama karesel ısıl gürültü gerilimi. :: kT/C
+Bir BJT'nin geçiş frekansı fT, gm'nin 2π çarpı buna bölümüdür. :: Cπ + Cμ
+n. dereceden Butterworth alçak geçiren filtrede |H|² = 1/(1 + (ω/ωc)^k). k nedir? :: 2n
+İkinci dereceden Butterworth alçak geçiren filtrenin Q faktörü. :: 1/√2 (yaklaşık 0.707)
+Sönüm oranı 0.5 olan ikinci dereceden basamak tepkisinin yüzde aşımı, kabaca. :: Yaklaşık 16%
+Az sönümlü ikinci dereceden sistemin %2 yerleşme süresi kabaca 4'ün buna bölümüdür. :: ζωn
+Boost dönüştürücünün kontrol–çıkış transfer fonksiyonunda döngü bant genişliğini sınırlayan özellik. :: Sağ yarı düzlem sıfırı
+Kararlı durumdaki anahtarlamalı dönüştürücüde bunun bir anahtarlama periyodu boyunca ortalaması sıfır olmalıdır. :: Bobin gerilimi (volt-saniye dengesi)
+D doluluk oranlı ve n = Ns/Np sarım oranlı, CCM'deki ideal flyback dönüştürücünün çıkış gerilimi. :: nD·Vin/(1 − D)
+n bitlik flash ADC'deki karşılaştırıcı sayısı. :: 2ⁿ − 1
+Adım büyüklüğü Δ olan ideal bir ADC'nin niceleme gürültü gücü. :: Δ²/12
+Birinci dereceden sigma-delta modülatörde aşırı örnekleme oranının her ikiye katlanması SNR'yi yaklaşık bu kadar artırır. :: 9 dB (1.5 bit)
+Düzleştirme kondansatörlü doğrultucuların güç faktörü faz kaymasından değil, esas olarak bundan dolayı kötüdür. :: Akım bozulması (harmonikler)
+=
+=

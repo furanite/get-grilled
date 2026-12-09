@@ -6,9 +6,10 @@ import { num } from '../lib/i18n'
 import { applyPool } from '../lib/game'
 import { loadPack } from '../lib/packs'
 import { diagramSrc } from '../lib/diagram'
-import { photoCredit } from '../lib/photos'
+import { creditOf } from '../lib/photos'
 import { speakClue, stopSpeaking } from '../lib/voice'
-import { arDir } from '../lib/textdir'
+import { aOf, nameOf, qOf } from '../lib/lang'
+import { textDir } from '../lib/textdir'
 
 interface Props {
   t: Strings
@@ -54,7 +55,7 @@ export default function Practice({ t, lang, index, custom, pools, onBack }: Prop
     const built = (index ?? []).map((c) => ({ id: c.id, name: c.name, nameAr: c.nameAr }))
     return [...mine, ...built.sort((a, b) => a.name.localeCompare(b.name))]
   }, [index, custom])
-  const label = (c: { name: string; nameAr?: string }) => (lang === 'ar' && c.nameAr ? c.nameAr : c.name)
+  const label = (c: { name: string; nameAr?: string }) => (nameOf(c, lang))
   const shownCats = find.trim() ? all.filter((c) => (c.name + ' ' + (c.nameAr ?? '')).toLowerCase().includes(find.trim().toLowerCase())) : all
 
   const start = async (from?: Card[]) => {
@@ -85,8 +86,8 @@ export default function Practice({ t, lang, index, custom, pools, onBack }: Prop
   }
 
   const card = deck?.[i]
-  const qText = card ? (lang === 'ar' && card.q.qAr ? card.q.qAr : card.q.q) : ''
-  const allText = card ? [card.q.q, card.q.qAr ?? ''].join('\n') : ''
+  const qText = card ? (qOf(card.q, lang)) : ''
+  const allText = card ? [card.q.q, card.q.qAr ?? '', card.q.qUr ?? '', card.q.qTr ?? ''].join('\n') : ''
   useEffect(() => {
     if (!qText) return
     speakClue(qText, lang, allText.split('\n'))
@@ -140,9 +141,9 @@ export default function Practice({ t, lang, index, custom, pools, onBack }: Prop
               <ol className="practice-review">
                 {missed.map((c, k) => (
                   <li key={k}>
-                    <span dir={arDir(lang === 'ar' && c.q.qAr)}>{lang === 'ar' && c.q.qAr ? c.q.qAr : c.q.q}</span>
+                    <span dir={textDir(c.q, lang, 'q')}>{qOf(c.q, lang)}</span>
                     <br />
-                    <i dir={arDir(lang === 'ar' && c.q.aAr)}>→ {lang === 'ar' && c.q.aAr ? c.q.aAr : c.q.a}</i>
+                    <i dir={textDir(c.q, lang, 'a')}>→ {aOf(c.q, lang)}</i>
                   </li>
                 ))}
               </ol>
@@ -164,7 +165,7 @@ export default function Practice({ t, lang, index, custom, pools, onBack }: Prop
   }
 
   if (deck && card) {
-    const a = lang === 'ar' && card.q.aAr ? card.q.aAr : card.q.a
+    const a = aOf(card.q, lang)
     return (
       <main className="stack practice" data-testid="practice">
         {head}
@@ -172,18 +173,18 @@ export default function Practice({ t, lang, index, custom, pools, onBack }: Prop
           <span className="label">
             {num(i + 1, lang)} {t.ofTotal} {num(deck.length, lang)} · {card.cat} · {num(VALUES[card.level], lang)}
           </span>
-          <p className="q" dir={arDir(lang === 'ar' && card.q.qAr)} data-testid="practice-q">
+          <p className="q" dir={textDir(card.q, lang, 'q')} data-testid="practice-q">
             {qText}
           </p>
           {card.q.img && (
             <div className="q-fig">
-              <img className={`q-img${photoCredit(card.q.img) ? ' photo' : ''}`} src={diagramSrc(card.q.img)} alt={t.diagramAlt} />
-              {photoCredit(card.q.img) && <p className="q-credit">{photoCredit(card.q.img)}</p>}
+              <img className={`q-img${creditOf(card.q) ? ' photo' : ''}`} src={diagramSrc(card.q.img)} alt={t.diagramAlt} />
+              {creditOf(card.q) && <p className="q-credit">{creditOf(card.q)}</p>}
             </div>
           )}
           {shown ? (
             <>
-              <div className="answer show" dir={arDir(lang === 'ar' && card.q.aAr)} data-testid="practice-a">
+              <div className="answer show" dir={textDir(card.q, lang, 'a')} data-testid="practice-a">
                 {a}
               </div>
               <div className="row">

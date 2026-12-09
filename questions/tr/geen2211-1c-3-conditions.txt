@@ -1,0 +1,262 @@
+# Turkish for geen2211-1c-3-conditions.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: C: Koşullu Yapılar
+## 100
+Bir bloğu yalnızca koşul doğruyken çalıştıran C anahtar kelimesi. :: if
+if koşulu yanlış olduğunda çalışan bloğun C anahtar kelimesi. :: else
+Bir değere göre birkaç durumdan birini seçen C deyimi. :: switch
+switch içinde her seçeneği etiketleyen anahtar kelime. :: case
+Hiçbir case eşleşmediğinde çalışan switch etiketi. :: default
+Bir case'ten sonra switch'ten çıkan anahtar kelime. :: break
+Üç temel akış denetimi yapısı: sıralı, koşullu ve bu. :: Döngü (yineleme)
+Koşullu yapının "karar vermek" kelimesinden gelen diğer adı. :: Karar
+C'de bir koşul, değeri bu olduğunda doğrudur. :: Sıfırdan farklı
+C'de bir koşul, değeri bu olduğunda yanlıştır. :: Sıfır
+C'deki dört ilişkisel operatör: <, <=, > ve bu. :: >=
+C'deki iki eşitlik operatörü. :: == ve !=
+C'deki iki mantıksal bağlaç. :: && ve ||
+C'deki tekli olumsuzlama operatörü. :: !
+C'de ?: operatörüne verilen ad. :: Koşul operatörü (üçlü operatör)
+C'de slaytlardaki faiz örneği ?: kısmını bir süslü parantez ve ne yaptığına dair bu notla işaretler. :: Bir değer döndürür
+Yeni başlayanların sık sık = ile karıştırdığı eşitlik karşılaştırma operatörü. :: ==
+C'de tek = karşılaştırma yapmaz, bunu yapar. :: Değer atar
+if deyiminin test edilen kısmı. :: Koşul
+if'ten sonraki süslü parantezler deyimleri bunun içinde toplar. :: Blok (bileşik deyim)
+if'ten sonra süslü parantez içindeki satırların başında boşluk bırakmak. :: Girinti
+if (x > 5) içinde x = 7 için koşul budur. :: Doğru
+if (x > 5) içinde x = 3 için koşul budur. :: Yanlış
+if (1) printf("yes"); çıktısı. :: yes
+if (0) printf("yes"); else printf("no"); çıktısı. :: no
+if (5 == 5) printf("same"); çıktısı. :: same
+if (5 != 5) printf("A"); else printf("B"); çıktısı. :: B
+Yalnızca iki taraf da doğruysa doğru olan operatör. :: && (VE)
+En az bir taraf doğruysa doğru olan operatör. :: || (VEYA)
+Doğruyu yanlışa çeviren operatör. :: ! (DEĞİL)
+Bir if başarısız olunca ardına başka bir test eklemeyi sağlayan C anahtar kelimesi. :: else if
+Slaytlardaki not sisteminde 95 puanın harf notu. :: EX
+Slaytlardaki not sisteminde 85 puanın harf notu. :: A
+Slaytlardaki not sisteminde 75 puanın harf notu. :: B
+Slaytlardaki not sisteminde 65 puanın harf notu. :: C
+Slaytlardaki not sisteminde 55 puanın harf notu. :: D
+Slaytlardaki not sisteminde 40 puanın harf notu. :: P
+Slaytlardaki not sisteminde 20 puanın harf notu. :: F
+Kalan operatörüyle çift sayı testi. :: n % 2 == 0
+Kalan operatörüyle tek sayı testi. :: n % 2 != 0 (ya da == 1)
+C'de slaytlardaki hesap makinesi programı işlemi (+, -, * ya da /) bu tipte bir değişkende saklar. :: char
+Bir satışın kâr mı zarar mı ettiğini söyleyen program. :: Kâr/zarar programı
+ax² + bx + c = 0 denkleminin çözümlerini bulan program. :: İkinci derece denklem kökleri programı
+İkinci derece formülündeki b² − 4ac değerine verilen ad. :: Diskriminant
+Diskriminant negatifse kökler bu türdendir. :: Sanal (karmaşık)
+Slaytlardaki kâr/zarar akış şemasında başta okunan iki değer. :: Gelir ve maliyet
+switch örneklerinde kullanılan, küçük harfi büyük harfe çeviren fonksiyon. :: toupper
+Renk switch'inde 'R' harfi bu rengi yazdırır. :: Red (Kırmızı)
+Renk switch'inde başka herhangi bir harf bunu yazdırır. :: Black (ya da "Invalid choice")
+Harf switch'inde 'A', "First letter" yazdırır; 'Z' ise bunu yazdırır. :: Last letter
+## 200
+Bir "else" bu "if" ile eşleşir. :: Kendinden önceki en yakın eşleşmemiş if
+Bir else'in dıştaki if'e ait olmasını sağlamanın yolu. :: İçteki if'i süslü parantez içine almak
+break olmadan, eşleşen bir case'ten sonra switch bunu yapar. :: Sonraki case'lere akıp geçer (fall through)
+switch ifadesinin değeri bu türde olmalıdır. :: Tamsayı değeri (char dahil)
+switch'teki case etiketleri bunlar olmalıdır. :: Birbirinden farklı sabit tamsayı ifadeleri
+switch'teki default etiketi zorunlu değil, böyledir. :: İsteğe bağlı
+default her yere konabilse de slaytlar onu buraya koymayı önerir. :: Sona
+x = 7; if (x > 5) printf("big"); else printf("small"); çıktısı. :: big
+x = 2; if (x > 5) printf("big"); else printf("small"); çıktısı. :: small
+x = 0; if (x) printf("T"); else printf("F"); çıktısı. :: F
+x = -3; if (x) printf("T"); else printf("F"); çıktısı. :: T
+if (3 < 4 && 4 < 5) printf("ok"); çıktısı. :: ok
+if (3 > 4 || 4 < 5) printf("ok"); çıktısı. :: ok
+if (!(3 < 4)) printf("A"); else printf("B"); çıktısı. :: B
+interest = (balance > 5000) ? balance * 0.2 : balance * 0.1 ifadesinde bakiye 6000 için interest değeri. :: 1200
+Aynı koşullu ifadede bakiye 4000 için interest değeri. :: 400
+a = 12, b = 3 için x = ((a > 10) && (b < 5)) ? a + b : 0 değeri. :: 15
+a = 8, b = 3 için x = ((a > 10) && (b < 5)) ? a + b : 0 değeri. :: 0
+75 için (marks >= 60) ? printf("Passed") : printf("Failed") çıktısı. :: Passed
+45 için (marks >= 60) ? printf("Passed") : printf("Failed") çıktısı. :: Failed
+(7 > 3) ? 7 : 3 değeri. :: 7
+(2 > 9) ? 2 : 9 değeri. :: 9
+Yuvarlama switch'inin 3 rakamı için çıktısı. :: Round down
+Yuvarlama switch'inin 7 rakamı için çıktısı. :: Round up
+Yuvarlama switch'inde 2 rakamı için sonuç (result) değeri. :: 0
+Yuvarlama switch'inde 8 rakamı için sonuç (result) değeri. :: 10
+İlk/son harf örneğinde 'M' harfi için switch'in çıktısı. :: Middle letter
+'g' ve 'G' case'leri birlikte olan renk switch'inin 'g' için çıktısı. :: Green
+Renk switch'inin 'b' için çıktısı. :: Blue
+Renk switch'inde deyimi olmayan case 'r': denetimi buraya aktarır. :: case 'R' (sonraki case'in deyimleri)
+toupper'lı renk switch'inin 'x' için çıktısı. :: Invalid choice
+c1'in küçük harf olup olmadığını kontrol eden koşul. :: c1 >= 'a' && c1 <= 'z'
+Slaytlarda küçük harfli c1'i büyük harfe çeviren deyim. :: c1 = 'A' + (c1 − 'a')
+Büyük harfler 'A'dan uzaklıklarıyla bulunabilir, çünkü ASCII kodları böyledir. :: Ardışık
+Küçük harf testinin 'q' için çıktısı. :: q is a lower-case letter
+Küçük harf testinin 'Q' için çıktısı. :: Q is not a lower-case letter
+Harf dönüştürücünün 'g' için çıktısı. :: The letter is G
+Harf dönüştürücünün '5' için çıktısı. :: The letter is 5
+"Üçün en büyüğü, Yöntem 1" programının 3, 9, 5 için çıktısı. :: 9
+"Üçün en büyüğü, Yöntem 2" programının 8, 2, 6 için çıktısı. :: The largest number is: 8
+Üçün en büyüğü için Yöntem 1'de max önce bu ikisinden büyüğünü tutar. :: x ve y
+Üçün en büyüğü için Yöntem 2 bu kadar ayrı if deyimi kullanır. :: 3
+Tek/çift programı 14 için bunu yazdırır. :: Even (Çift)
+Tek/çift programı 9 için bunu yazdırır. :: Odd (Tek)
+Slaytlardaki kâr/zarar akış şemasında bu test doğru olduğunda kâr hesaplanır. :: Income >= Cost
+Slaytlardaki kâr/zarar akış şemasında zarar böyle hesaplanır. :: Cost - Income
+İki değer eşit olmadığında doğru olan ilişkisel operatör. :: !=
+if (x = 5) içinde == yerine = kullanmak koşulu her zaman bu yapar. :: Doğru (çünkü 5 sıfırdan farklıdır)
+if (x = 0) içinde == yerine = kullanmak koşulu her zaman bu yapar. :: Yanlış
+x² − 5x + 6 = 0 denkleminin diskriminantı. :: 1
+x² − 5x + 6 = 0 denkleminin iki kökü. :: 2 ve 3
+C'de marks = 30 için if (marks >= 40) { printf("Passed "); printf("Good luck "); } printf("End"); çıktısı. :: End
+C'de bu akış şemasının karar kutusunda test edilen kalanı hangi operatör verir? {img:fc-evenodd.svg} :: % (mod)
+## 300
+Süslü parantezsiz yazılmış iç içe if'in x = 150 için çıktısı: if (x >= 0) if (x <= 100) printf("ABC"); else printf("XYZ");. :: XYZ
+Aynı parantezsiz iç içe if'in x = −5 için çıktısı. :: Hiçbir şey
+Düzeltilmiş, süslü parantezli sürümün x = 150 için çıktısı. :: Hiçbir şey
+Düzeltilmiş, süslü parantezli sürümün x = −5 için çıktısı. :: XYZ
+x = 50 için her iki sürümün çıktısı. :: ABC
+Slaytlara göre parantezsiz ABC/XYZ kodunun sorunu: iki cevap da yanlıştır, çünkü bu yanlıştır. :: Kod
+C'de m = 72 için if (m >= 80) printf("A"); else if (m >= 70) printf("B"); else if (m >= 60) printf("C"); else printf("Failed"); printf(" End"); çıktısı. :: B End
+switch'te ifade case'lerle bu şekilde karşılaştırılır. :: Eşitlik için, sırayla
+switch'te bir case eşleşince, break yoksa deyimler oradan bu noktaya kadar çalışır. :: switch'in sonu
+switch (2) { case 1: printf("A"); case 2: printf("B"); case 3: printf("C"); } çıktısı. :: BC
+switch (1) { case 1: printf("A"); break; case 2: printf("B"); } çıktısı. :: A
+switch (5) { case 1: printf("A"); default: printf("D"); } çıktısı. :: D
+switch (3) { default: printf("D"); case 3: printf("T"); } çıktısı. :: T
+switch (4) { case 4: printf("X"); default: printf("Y"); } çıktısı. :: XY
+x = 4; y = (x % 2 == 0) ? 1 : -1; sonrasında y'nin değeri. :: 1
+x = 5; y = (x % 2 == 0) ? 1 : -1; sonrasında y'nin değeri. :: −1
+a = 3; b = 8; max = (a > b) ? a : b; sonrasında max'ın değeri. :: 8
+a = 3; b = 8; min = (a < b) ? a : b; sonrasında min'in değeri. :: 3
+x'in mutlak değerinin ?: ile yazılışı: (x < 0) ? ___ : x. :: −x
+C'de slaytlardaki not programının (>= 80 için A: Good Job!, >= 70 için B, >= 60 için C, aksi halde Failed: Study Hard!) 85 puan için çıktısı. :: A: Good Job!
+C'de marks = 40 için if (marks >= 40) { printf("Passed "); printf("Good luck "); } printf("End"); çıktısı. :: Passed Good luck End
+Slaytlardaki sistemde tam 90 puanın harf notu. :: EX
+Slaytlardaki sistemde tam 80 puanın harf notu. :: A
+Slaytlardaki sistemde tam 50 puanın harf notu. :: D
+Slaytlardaki sistemde tam 35 puanın harf notu. :: P
+Slaytlarda C notu alan puan aralığı. :: 60 ile 69 arası
+Slaytlarda P notu alan puan aralığı. :: 35 ile 49 arası
+C'de payCode önceden 9 iken if (payCode = 4) çalıştıktan sonra payCode'un tuttuğu değer. :: 4
+Her puanın tek bir not alması için else-if zincirinde notları test etme sırası. :: En yüksek not önce
+C'de slaytlardaki hesap makinesi programı operand1 = 9, işlem '-', operand2 = 4 için bunu yazdırır. :: The answer is 5
+Slaytlardaki ikinci derece denklem akış şemasında karar kutusunda test edilen koşul. :: D >= 0
+C'de slaytlardaki hesap makinesi programı, case'i olmayan % işlemi girilince bunu yazdırır. :: Invalid operation
+C'de slaytlardaki hesap makinesinin bölmeden önce case '/' içinde yaptığı test. :: if (operand2 != 0)
+Slaytlardaki kâr/zarar akış şemasında gelir 500 ve maliyet 650 bu sonucu verir. :: 150 zarar
+Birinin diğer ikisinin toplamına eşit olduğu üç sayı: 3, 5 ve bu. :: 8 (ya da 2)
+4, 9 ve 5 için "biri diğer ikisinin toplamına eşit mi" kontrolü yapan alıştırma programı bunu yazdırır. :: Bir mesaj (9 = 4 + 5)
+x² − 4 = 0 denkleminin kökleri. :: 2 ve −2
+x² + 2x + 1 = 0 denkleminin kökleri. :: −1 ve −1
+x² + x + 1 = 0 denkleminin diskriminantı. :: −3
+x + iy biçiminde x² + 1 = 0 denkleminin kökleri. :: 0 + 1i ve 0 − 1i
+x = 1, y = −1 için if (x > 0) if (y > 0) printf("Q1"); çıktısı. :: Hiçbir şey
+x = −1, y = 1 için if (x > 0 && y > 0) printf("Q1"); else printf("other"); çıktısı. :: other
+!(a == b) değeri bu ifadeyle aynıdır. :: a != b
+!(a < b) değeri bu ifadeyle aynıdır. :: a >= b
+C'de a = 15, b = 5 için x = ((a > 10) && (b < 5)) ? a + b : 0 değeri. :: 0
+C'de balance = 5000 için interest = balance * ((balance > 5000) ? 0.2 : 0.1) değeri. :: 500
+C'de slaytlardaki ((balance > 5000) || (no_of_trans > 25)) koşulu bakiye 3000 ve no_of_trans 30 için doğru mu yanlış mı? :: Doğru
+C'de slaytlardaki ((gender == 'M') && (age >= 21)) koşulu gender 'M' ve age 19 için doğru mu yanlış mı? :: Yanlış
+C'de slaytlardaki ((math + phys + chem) / 3 >= 60) koşulu 70, 50 ve 66 puanlar için doğru mu yanlış mı? :: Doğru (186 / 3 = 62)
+x = 10 için if (x >= 10) printf("two digits"); çıktısı. :: two digits
+Bu akış şemasına hangi C yapısı uyar: if / else if / else mi, aralık üzerinde switch mi? {img:fc-sign.svg} :: if / else if / else
+C'de slaytlardaki (!(grade == 'A')) koşulu grade 'A' iken doğru mu yanlış mı? :: Yanlış (sıfır)
+## 400
+int x = 5; if (x = 0) printf("zero"); else printf("not zero"); çıktısı. :: not zero
+int x = 5; if (x = 0) { } çalıştıktan sonra x'in değeri. :: 0
+int x = 10; if (x > 5) printf("A"); if (x > 8) printf("B"); else printf("C"); çıktısı. :: AB
+int x = 6; if (x > 5) printf("A"); if (x > 8) printf("B"); else printf("C"); çıktısı. :: AC
+int x = 6; if (x > 5) printf("A"); else if (x > 8) printf("B"); else printf("C"); çıktısı. :: A
+C'de slaytlardaki hesap makinesi programı, result başlangıç değerini koruduğu için 12 / 0 için bunu yazdırır. :: Divide by 0 error, sonra The answer is 0
+C'de, slaytlardaki hesap makinesi programında default case, break yerine bu deyimle biter. :: return (main int döndürdüğü için aslında return 0; olmalı)
+C'de int x = 4; if (x > 2) { if (x > 6) printf("P"); } else printf("Q"); çıktısı. :: Hiçbir şey
+C'de int n = 9; if (n > 0) if (n % 2 == 0) printf("even"); else printf("odd"); çıktısı. :: odd
+C'de int income = 900, cost = 1000; if (income >= cost) printf("Profit %d", income - cost); else printf("Loss %d", cost - income); çıktısı. :: Loss 100
+C'de slaytlardaki renk switch'i (case 'r': case 'R': Red ... default: Black) tüm break'ler kaldırılınca 'b' için bunu yazdırır. :: BlueGreenBlack
+C'de slaytlardaki ilk/son harf switch'i, "Last letter"dan sonraki break silinirse 'Z' için bunu yazdırır. :: Last letter, sonra Middle letter
+switch ('b') { case 'a': printf("1"); case 'b': printf("2"); case 'c': printf("3"); break; default: printf("4"); } çıktısı. :: 23
+case'i ve default'u olmayan 12 rakamı için yuvarlama switch'inin çıktısı. :: Hiçbir şey
+x = 8 için switch (x % 3) { case 0: printf("zero"); break; case 1: printf("one"); break; default: printf("two"); } çıktısı. :: two
+Aynı x % 3 switch'inin x = 9 için çıktısı. :: zero
+C switch'inde case 1.5: yazılamamasının nedeni. :: case etiketleri tamsayı sabiti olmalıdır
+C switch'inde case x: (bir değişken) yazılamamasının nedeni. :: case etiketleri sabit ifade olmalıdır
+C'de slaytlardaki yuvarlama switch'i, "Round down"dan sonraki break kaldırılırsa 4 rakamı için bunu yazdırır. :: Round down, sonra Round up
+n = 2 için switch (n) { case 1: case 2: printf("small"); break; case 3: printf("three"); } çıktısı. :: small
+int a = 5, b = 7; int z = (a > b) ? a - b : b - a; sonrasında z'nin değeri. :: 2
+int a = 5, b = 7, c = 6; int z = (a > b) ? ((a > c) ? a : c) : ((b > c) ? b : c); sonrasında z'nin değeri. :: 7
+Slaytlardaki (-b ± √D) / 2a formülüyle x² - 6x + 9 = 0 denkleminin kökleri. :: 3 ve 3
+Slaytlardaki (-b ± √D) / 2a formülüyle x² + 3x - 10 = 0 denkleminin kökleri. :: 2 ve -5
+Slaytlardaki x + iy biçiminde x² - 4x + 8 = 0 denkleminin kökleri. :: 2 + 2i ve 2 - 2i
+Slaytlardaki ikinci derece akış şemasındaki -b / 2a ile 2x² + 4x + 10 = 0 köklerinin gerçel kısmı. :: -1
+2x² − 8x + 6 = 0 denkleminin kökleri. :: 1 ve 3
+x + iy biçiminde x² − 2x + 5 = 0 denkleminin kökleri. :: 1 + 2i ve 1 − 2i
+x + iy biçiminde x² + 4x + 13 = 0 denkleminin kökleri. :: −2 + 3i ve −2 − 3i
+C'de slaytlardaki üçün en büyüğü Yöntem 1'in x = 2, y = 9, z = 11 için çıktısı. :: 11
+C'de slaytlardaki Yöntem 2'nin 7, 7, 7 girdileri için "The largest number is" yazdırma sayısı. :: 3
+C'de int payCode = 3; if (payCode == 4) printf("bonus "); printf("done"); çıktısı. :: done
+C'de slaytlardaki hesap makinesi programı 20 / 4 için bunu yazdırır. :: The answer is 5
+C'de int x = 7; switch (x % 3) { case 0: printf("A"); case 1: printf("B"); default: printf("C"); } çıktısı. :: BC
+85 puan için önce >= 50'yi test eden bir else-if zinciri yanlışlıkla bu notu yazdırır. :: D
+C'de int marks = 80; if (marks >= 80) printf("A"); else if (marks >= 70) printf("B"); else printf("C"); printf("End"); çıktısı. :: AEnd
+C'de int m = 59; if (m >= 80) printf("A"); else if (m >= 70) printf("B"); else if (m >= 60) printf("C"); else printf("Failed"); çıktısı. :: Failed
+C'de m = 85 için üç ayrı if'in çıktısı: if (m >= 80) printf("A"); if (m >= 70) printf("B"); if (m >= 60) printf("C");. :: ABC
+C'de int payCode = 0; if (payCode = 4) printf("bonus"); else printf("none"); çıktısı. :: bonus
+C'de a = 11, b = -2 için x = ((a > 10) && (b < 5)) ? a + b : 0 değeri. :: 9
+C'de marks = 60 için (marks >= 60) ? printf("Passed") : printf("Failed"); çıktısı. :: Passed
+C'de switch (2) { case 1: printf("one"); default: printf("other"); case 3: printf("three"); } çıktısı. :: otherthree
+C'de int d = 9; switch (d) { case 9: printf("nine"); case 8: printf("eight"); break; default: printf("other"); } çıktısı. :: nineeight
+if ('a' < 'b') printf("before"); çıktısı. :: before
+C'de switch (choice = toupper(getchar())) g tuşunu okuduktan sonra slaytlardaki program bunu yazdırır. :: GREEN
+C'de c1 = 'z' için c1 >= 'a' && c1 <= 'z' doğru mu yanlış mı? :: Doğru (<= 'z'yi de kapsar)
+C'de slaytlardaki büyük harf dönüştürücünün zaten büyük harf olan 'A' için çıktısı. :: The letter is A
+int x = 4; x = (x > 3) ? x * 2 : x / 2; sonrasında x'in değeri. :: 8
+C'de int x = 3; if (x > 0) printf("pos"); else if (x == 3) printf("three"); çıktısı. :: pos
+C'de slaytlardaki ((a >= b) && (a >= c)) testi a = 4, b = 4, c = 2 için doğru mu yanlış mı? :: Doğru
+## 500
+int x = 0; if (x == 0) if (x > 5) printf("A"); else printf("B"); çıktısı. :: B
+int x = 1; if (x == 0) if (x > 5) printf("A"); else printf("B"); çıktısı. :: Hiçbir şey
+int x = 1; if (x == 0) { if (x > 5) printf("A"); } else printf("B"); çıktısı. :: B
+C'de int x = -1; if (x >= 0) if (x <= 100) printf("ABC"); else printf("XYZ"); printf("END"); çıktısı. :: END
+C'de slaytlardaki renk switch'i, printf("Red")'den hemen sonraki break eksikse 'R' için bunu yazdırır. :: RedBlue
+C'de a = 6, b = 3, c = 8 için m = (a < b) ? ((a < c) ? a : c) : ((b < c) ? b : c); değeri. :: 3
+C'de int a = 2; switch (a) { case 1: a = a + 1; case 2: a = a + 1; case 3: a = a + 1; } printf("%d", a); çıktısı. :: 4
+C'de int a = 1; switch (a) { case 1: a = a + 1; case 2: a = a + 1; break; case 3: a = a + 1; } printf("%d", a); çıktısı. :: 3
+C'de int a = 3; switch (a) { default: a = 0; case 1: a = a + 10; } printf("%d", a); çıktısı. :: 10
+int k = 2; switch (k * 2) { case 2: printf("two"); break; case 4: printf("four"); break; } çıktısı. :: four
+switch ('A' + 1) { case 'B': printf("B"); break; default: printf("?"); } çıktısı. :: B
+char c = 'r'; switch (toupper(c)) { case 'R': printf("RED"); break; default: printf("Invalid"); } çıktısı. :: RED
+toupper kullanmayan, yalnızca case 'R' olan renk switch'inin 'r' girdisi için çıktısı. :: default (Black / Invalid choice)
+C'de int x = 120; if (x >= 0) { if (x <= 100) printf("ABC"); } else printf("XYZ"); printf("!"); çıktısı. :: !
+C'de iki break'i de kaldırılmış slaytlardaki yuvarlama switch'i (case 4'ten sonra printf("down"), case 9'dan sonra printf("up")) 2 rakamı için bunu yazdırır. :: downup
+C'de switch (toupper('b')) { case 'R': printf("RED "); break; case 'G': printf("GREEN "); case 'B': printf("BLUE "); default: printf("Invalid"); } çıktısı. :: BLUE Invalid
+C'de int x = 5; if (x = 0) printf("A"); else if (x = 2) printf("B%d", x); else printf("C"); çıktısı. :: B2
+C'de int payCode = 1; if (payCode = 4) payCode = payCode + 1; sonrasında payCode'un değeri. :: 5
+C'de int m = 75; if (m >= 60) printf("C"); else if (m >= 70) printf("B"); else if (m >= 80) printf("A"); çıktısı. :: C (testler yanlış sırada)
+C'de interest = balance * ((balance > 5000) ? 0.2 : 0.1) ifadesinin bakiye 5001 için 5000'e göre ne kadar fazla faiz verdiği. :: 500.2 (1000.2 - 500)
+C'de int a = 11, b = 4; x = ((a > 10) && (b < 5)) ? a + b : 0; x = (x > 14) ? x - 14 : x; sonrasında x'in değeri. :: 1
+Slaytlardaki (-b ± √D) / 2a formülüyle 2x² - 3x - 2 = 0 denkleminin kökleri. :: 2 ve -0.5
+Slaytlardaki x + iy biçiminde 3x² + 6x + 6 = 0 denkleminin kökleri. :: -1 + 1i ve -1 - 1i
+2x² + 3x + 5 = 0 denkleminin D = b² - 4ac diskriminantı ve buna göre köklerin türü. :: -31, yani sanal kökler
+Slaytlardaki kâr/zarar akış şemasında gelir ve maliyetin ikisi de 750 olunca sonuç. :: 0 kâr (Income >= Cost doğrudur)
+Slaytlardaki not listesine göre (>= 90 EX ... 35-49 P, < 30 F) hiçbir not almayan tam puanlar. :: 30 ile 34 arası
+if (-1) printf("true"); çıktısı. :: true
+Slaytlardaki "biri diğer ikisinin toplamına eşit" kontrolü 0, 7 ve 7 için mesajını yazdırır mı? :: Evet (7 = 0 + 7)
+C'de int n = 15; if (n % 2 == 0) printf("Even"); else if (n % 3 == 0) printf("Three"); else printf("Odd"); çıktısı. :: Three
+C'de char c1 = 'k'; if (c1 >= 'a' && c1 <= 'z') c1 = 'A' + (c1 - 'a'); printf("%c%c", c1, c1 + 1); çıktısı. :: KL
+C'de slaytlardaki yuvarlama switch'i 5 rakamı için çalıştıktan sonra bunu yazdırmış ve result'ı buna eşitlemiştir. :: Round up; result = 10
+C'de char g = 'B'; if (!(g == 'A')) printf("not A"); else printf("A"); çıktısı. :: not A
+C'de int x = 50; x = (x > 40) ? x - 40 : x + 40; x = (x > 40) ? x - 40 : x + 40; printf("%d", x); çıktısı. :: 50
+x² + 6x + 10 = 0 denkleminin köklerinin gerçel kısmı. :: −3
+x² + 6x + 10 = 0 denkleminin köklerinin sanal kısımları. :: ±1
+4x² + 4x + 1 = 0 denkleminin kökleri. :: −0.5 ve −0.5
+x² − x − 6 = 0 denkleminin iki kökü. :: 3 ve −2
+Slaytlardaki ikinci derece akış şemasında a = 1, b = 2, c = 5 için False dalı -b / 2a ve √(-D) / 2a hesaplar. İkisinin değerleri. :: -1 ve 2
+C'de char op = '*'; int r = 0; switch (op) { case '+': r = 2 + 3; break; case '*': r = 2 * 3; case '-': r = 2 - 3; break; } printf("%d", r); çıktısı. :: -1
+C'de int x = 3; if (x > 1) if (x > 2) if (x > 5) printf("A"); else printf("B"); else printf("C"); çıktısı. :: B
+C'de int y = 0; if (y) printf("A"); else if (!y) printf("B"); else printf("C"); çıktısı. :: B
+"Üçün en büyüğü, Yöntem 2" programının 5, 5, 3 için çıktısı. :: The largest number is: 5 (iki kez yazdırılır)
+"Üçün en büyüğü, Yöntem 1" programının 5, 5, 3 için çıktısı. :: 5
+C'de int a = 10, b = 3; if (a > 5 && b > 5) printf("both"); else if (a > 5 || b > 5) printf("one"); else printf("none"); çıktısı. :: one
+C'de a = 10, b = 3 için (!(a > 5)) || (b > 5) doğru mu yanlış mı? :: Yanlış
+C'de int t = 30; if (t > 25 || t < 0) if (t < 0) printf("cold"); else printf("hot"); çıktısı. :: hot
+Harf dönüştürücünün 'z' için çıktısı. :: The letter is Z
+'A' + ('m' − 'a') değeri bu harfi verir. :: M
+'a' + ('Q' − 'A') değeri bu harfi verir. :: q
+Slaytlarla aynı stilde büyük harfli c'yi küçük harfe çeviren deyim. :: c = 'a' + (c − 'A')

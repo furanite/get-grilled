@@ -1,0 +1,530 @@
+# Turkish for statics.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Statik
+## 100
+Toprağı tutan duvar. :: İstinat duvarı
+Bir sıvının tabanındaki basınç bununla artar. :: Derinlik
+SI kuvvet birimi. :: Newton (N)
+SI kütle birimi. :: Kilogram (kg)
+SI uzunluk birimi. :: Metre (m)
+Hem büyüklüğü hem yönü olan nicelik. :: Vektör
+Kütle veya sıcaklık gibi yalnızca büyüklüğü olan nicelik. :: Skaler
+Yerçekiminin bir cismi çektiği kuvvet. :: Ağırlık
+Dünya'daki standart yerçekimi ivmesi, bir ondalık basamakla, m/s² cinsinden. :: 9.8 m/s²
+Bir cisme etkiyen tüm kuvvetlerin dengelendiği ve cismin ivmelenmediği durum. :: Denge
+Her etkiye eşit ve zıt bir tepki olduğunu söyleyen Newton yasası. :: Üçüncü yasa
+İki yüzeyin birbiri üzerinde kaymasına karşı koyan kuvvet. :: Sürtünme
+Halat veya kablo ile iletilen çekme kuvveti. :: Çekme (gerilme) kuvveti
+Bir elemanı sıkıştıran ve kısaltmaya çalışan itme. :: Basınç (bası)
+Bir kuvvetin bir nokta etrafındaki döndürme etkisi. :: Moment (tork)
+Kuvvet bu uzaklıkla çarpılınca moment elde edilir. :: Dik uzaklık
+Momentin SI birimi. :: Newton-metre (N·m)
+Bir yüzeyin, yüzeye dik olarak geri ittiği mesnet kuvveti. :: Normal kuvvet
+Bir cismi ayırıp ona etkiyen tüm kuvvetleri gösteren diyagram. :: Serbest cisim diyagramı
+Sabit bir nokta etrafında dönen rijit çubuk. :: Kaldıraç
+Kaldıracın sabit dönme noktası. :: Destek noktası (dayanak)
+Oluklu kenarlı bir tekerlek ve halattan oluşan basit makine. :: Makara
+Yükleri daha az kuvvetle kaldırmak için kullanılan eğimli yüzey. :: Eğik düzlem
+Bir silindire sarılmış eğik düzlem olan basit makine. :: Vida
+Balta ağzı gibi sırt sırta iki eğik düzlemden oluşan basit makine. :: Kama
+Yükleri esas olarak eğilme ile taşıyan yatay yapı elemanı. :: Kiriş
+Yükleri esas olarak basınçla taşıyan düşey yapı elemanı. :: Kolon
+Üçgen oluşturacak şekilde birleştirilmiş elemanlardan yapılan yapı. :: Kafes sistem
+Kafes sistemi rijit yapan şekil. :: Üçgen
+Kirişin yana yuvarlanmasına izin veren ama yukarı-aşağı hareketini engelleyen mesnet. :: Kayıcı (hareketli) mesnet
+Her yöndeki hareketi ve dönmeyi de engelleyen mesnet. :: Ankastre mesnet
+Her yöndeki hareketi engelleyen ama elemanın dönmesine izin veren mesnet. :: Sabit (mafsallı) mesnet
+Kuvvetin etkidiği alana bölümü. :: Gerilme (veya basınç)
+Gerilme ve basıncın SI birimi. :: Pascal (Pa)
+Bir pascal, bunun başına bir newtona eşittir. :: Metrekare
+Uzunluktaki değişimin ilk uzunluğa oranı. :: Birim şekil değiştirme (gerinim)
+Birim şekil değiştirmenin birimi. :: Yoktur (boyutsuzdur)
+Yük kaldırılınca ilk şekline dönen bir malzeme bu şekilde davranıyordur. :: Elastik olarak
+Yük kaldırıldıktan sonra kalan kalıcı şekil değişimi. :: Plastik şekil değiştirme
+Bir yayda uzamanın yükle orantılı olduğunu söyleyen yasa. :: Hooke yasası
+Bir yay için F = kx bağıntısındaki k sabiti. :: Yay sabiti (rijitlik)
+İki ucundan mesnetli, mesnetlerde dönmesi serbest kiriş. :: Basit mesnetli kiriş
+Kiriş boyunca eşit yayılmış yük. :: Düzgün yayılı yük
+Tek bir noktada etkiyen yük. :: Tekil yük
+Düzgün bir çekim alanında cismin tüm kütlesinin etkidiği kabul edilen nokta. :: Kütle merkezi
+Bir şeklin geometrik merkezi. :: Ağırlık merkezi (sentroid)
+Bir dairenin sentroidi nerededir? :: Merkezinde
+Bir dikdörtgenin sentroidi nerededir? :: Köşegenlerinin kesiştiği yerde
+Aynı doğrultuda olmayan, eşit, zıt yönlü ve paralel iki kuvvet. :: Kuvvet çifti
+Bir kuvvet çiftinin cisim üzerindeki toplam etkisi. :: Saf dönme (moment)
+Birkaç kuvveti aynı etkiyi yapan tek bir kuvvette birleştirmek. :: Bileşkeyi bulmak
+Bir kuvvetler grubuyla aynı etkiyi yapan tek kuvvet. :: Bileşke
+Bir kuvveti yatay ve düşey parçalara ayırmak. :: Bileşenlerine ayırmak
+Yatayla θ açısı yapan F kuvvetinin yatay bileşeni. :: F cos θ
+Yatayla θ açısı yapan F kuvvetinin düşey bileşeni. :: F sin θ
+Statikte varsayıldığı gibi yük altında şekil değiştirmeyen cisim. :: Rijit cisim
+Durgun veya sabit hızla hareket eden cisimleri inceleyen mekanik dalı. :: Statik
+İvmeli hareket eden cisimleri inceleyen mekanik dalı. :: Dinamik
+Dengedeki bir cisimde tüm kuvvetlerin toplamı buna eşittir. :: Sıfır
+İki boyutta rijit bir cisim için kaç denge denklemi vardır? :: Üç
+Üç boyutta rijit bir cisim için kaç denge denklemi vardır? :: Altı
+Henüz kaymayan bir cisme etkiyen sürtünme türü. :: Statik sürtünme
+Kayan bir cisme etkiyen sürtünme türü. :: Kinetik (dinamik) sürtünme
+Sürtünme kuvvetinin normal kuvvete oranı. :: Sürtünme katsayısı
+Basit Coulomb modelinde sürtünme genellikle temas alanına bağlı mıdır? :: Hayır
+Yağlayıcı sürtünmeye esas olarak bunu yapar. :: Azaltır
+Bir kaldıracın mekanik avantajı, yükün buna bölümüdür. :: Uygulanan kuvvet (kuvvet)
+Bir tahterevallide destek noktası bu ikisinin arasındadır. :: Kuvvet ve yük
+El arabası bu sınıf bir kaldıraçtır. :: İkinci sınıf
+Cımbız ve olta kamışı bu sınıf kaldıraçlardır. :: Üçüncü sınıf
+Destek noktası yüke yakın tutulan levye bu sınıf bir kaldıraçtır. :: Birinci sınıf
+Bir mili burkan momentin günlük dildeki adı. :: Tork
+Bir cıvataya belirli bir tork uygulamak için kullanılan alet. :: Tork anahtarı
+Bir yolu veya demiryolunu bir engelin üzerinden geçirmek için tasarlanan yapı. :: Köprü
+Yapının yüklerini zemine yayan bölümü. :: Temel
+Bir ucu duvara gömülü, diğer ucu serbest kiriş. :: Konsol kiriş
+Atlama tahtası bu tür kirişin günlük bir örneğidir. :: Konsol kiriş
+Bir merdivenin kaymasını önleyen kuvvetler zemindeki sürtünme ve duvardaki budur. :: Normal tepki
+10 kg kütlenin Dünya'daki ağırlığı, g = 9.81 alınarak, en yakın newtona yuvarlanmış. :: 98 N
+2 m uzunluğunda bir anahtara dik olarak uygulanan 50 N bu torku verir. :: 100 N·m
+Doğuya 3 N ve kuzeye 4 N kuvvetin bileşkesi. :: 5 N
+Bir pivottan 1.5 m uzaktaki 20 N kuvvet bu momenti verir. :: 30 N·m
+Bir malzemenin birim hacminin kütlesi. :: Yoğunluk
+Bir malzemenin yoğunluğunun suyun yoğunluğuna oranı. :: Özgül ağırlık (bağıl yoğunluk)
+Bir akışkanın içine batırılmış cisme uyguladığı yukarı yönlü kuvvet. :: Kaldırma kuvveti
+Yüzen bir cismin kendi ağırlığı kadar akışkanın yerini değiştirdiğini söyleyen ilke. :: Arşimet ilkesi
+Yerçekimi gibi cismin her parçacığına etkiyen kuvvet. :: Hacim (cisim) kuvveti
+Yalnızca iki cismin temas ettiği yerde etkiyen kuvvet. :: Temas (yüzey) kuvveti
+Tek bir düzlemdeki iki boyutlu kuvvet sisteminin yaygın adı. :: Düzlemsel (eş düzlemli) kuvvetler
+Etki çizgilerinin hepsi bir noktadan geçen kuvvetler. :: Kesişen (noktadaş) kuvvetler
+Kuvveti bir yay yardımıyla ölçen cihaz. :: Dinamometre (yaylı terazi)
+Asılı bir cismin asılma doğrultusunun her zaman içinden geçtiği nokta. :: Ağırlık merkezi
+Bir cisim ağırlık merkezi böyle olduğunda en kararlıdır. :: Alçakta
+Bir cisim ağırlık merkezi bunun dışına çıkınca devrilir. :: Taban (destek) alanı
+İtalya'da eğik duran ama yıkılmamış ünlü kule. :: Pisa Kulesi
+Betonu donatmak için en çok kullanılan malzeme. :: Çelik
+Beton basınçta güçlü, ama bunda zayıftır. :: Çekme
+Betonun içine dökülen çelik çubuklar. :: İnşaat demiri (donatı)
+Uzun ve narin bir kolon aniden yana eğilerek göçer. Buna ne denir? :: Burkulma
+Bir ucu ankastre, diğer ucu serbest kiriş. :: Konsol kiriş
+"Bana bir dayanak noktası verin, Dünya'yı yerinden oynatayım" diyen Yunan bilim insanı. :: Arşimet
+Bir cismin tüm ağırlığının etkidiği kabul edilen nokta. :: Ağırlık merkezi
+=
+=
+## 200
+Gövdesi boyunca kesilmeye zorlanan bir cıvata bu etki altındadır. :: Kesme
+Kirişi eğri biçimine getiren iç moment. :: Eğilme momenti
+Kafes sistemlerde sürtünmesiz kabul edilen ve moment taşıyamayan birleşim türü. :: Mafsallı (pimli) birleşim
+Statik denge için kuvvetlerin toplamı ve bunların toplamı sıfır olmalıdır. :: Momentler
+Kiriş boyunca kesme kuvvetini gösteren diyagram. :: Kesme kuvveti diyagramı
+Kiriş boyunca eğilme momentini gösteren diyagram. :: Eğilme momenti diyagramı
+Bir kuvvetin momentinin bileşenlerinin momentleri toplamına eşit olduğunu söyleyen teorem. :: Varignon teoremi
+Yalnızca iki noktadan kuvvet alan, bu yüzden kuvvetleri bu iki noktayı birleştiren doğru boyunca etkiyen eleman. :: İki kuvvet elemanı
+Mafsallı bir kafes sistemde her elemanın bu tür eleman olduğu kabul edilir. :: İki kuvvet elemanı
+Dengeyi sırayla her düğümde çözen kafes analizi yöntemi. :: Düğüm noktaları yöntemi
+Kafesi keserek moment alan kafes analizi yöntemi. :: Kesim (Ritter) yöntemi
+Belirli bir yüklemede hiç yük taşımayan kafes elemanı. :: Sıfır kuvvet elemanı
+Yüksüz bir düğümde doğrultuları farklı iki eleman birleşiyorsa her birindeki kuvvet budur. :: Sıfır
+Ortasında P tekil yükü olan, L açıklıklı basit mesnetli kirişte en büyük eğilme momenti. :: PL/4
+L açıklığı boyunca w düzgün yayılı yükü olan basit mesnetli kirişte en büyük eğilme momenti. :: wL²/8
+Ucunda P yükü olan L boyundaki konsolda en büyük eğilme momenti. :: PL (ankastre uçta)
+w düzgün yayılı yükü olan L boyundaki konsolda en büyük eğilme momenti. :: wL²/2
+Basit mesnetli kirişte eğilme momenti nerede sıfırdır? :: Mesnetlerde
+Kesme kuvvetine göre en büyük eğilme momenti nerede oluşur? :: Kesme kuvvetinin sıfır olduğu yerde
+Eğilme momenti diyagramının eğimi buna eşittir. :: Kesme kuvveti
+Kesme kuvveti diyagramının eğimi bunun negatifine eşittir. :: Yayılı yük şiddeti
+Ortasında P tekil yükü olan basit mesnetli kirişin mesnet tepkileri. :: Her mesnette P/2
+Kirişte eğilme momentinin işaret değiştirdiği nokta. :: Büküm (dönüm) noktası
+Tepkileri yalnızca denge denklemleriyle bulunamayan yapının adı. :: Hiperstatik (statikçe belirsiz)
+Tepkileri yalnızca denge denklemleriyle bulunabilen yapının adı. :: İzostatik (statikçe belirli)
+Kararlılık için gerekenden az mesnedi olan yapı. :: Mekanizma (kararsız)
+En büyük statik sürtünme kuvveti μs ile bunun çarpımına eşittir. :: Normal kuvvet
+Bir bloğun tam kaymaya başladığı eğim açısı. :: Şev açısı (sürtünme açısı)
+Şev açısının tanjantı buna eşittir. :: Statik sürtünme katsayısı
+Kayış sürtünmesi denklemi T2/T1 = e^(μβ) bu matematikçinin adını taşır. :: Euler (Euler–Eytelwein)
+Kayış sürtünmesi denkleminde β bu birimle ölçülür. :: Radyan
+Kayışın gergin tarafı bundan daha fazla taşır. :: Çekme kuvveti (gerilme)
+Bir tamburun etrafına sarılmış bant kullanan sürtünmeli düzenek. :: Bantlı fren
+Vida dişinin adımının çevreye oranı bu açının tanjantını verir. :: Helis (adım) açısı
+Yük altında kendiliğinden gevşemeyen vidaya bu ad verilir. :: Otoblokajlı (kendinden kilitli)
+Genişliği b ve yüksekliği h olan dikdörtgenin ağırlık merkezinden geçen eksene göre atalet momenti. :: bh³/12
+Çapı d olan dolu dairenin bir çapa göre atalet momenti. :: πd⁴/64
+Çapı d olan dolu dairesel milin polar atalet momenti. :: πd⁴/32
+Alan atalet momentini paralel bir eksene taşımak için kullanılan teorem. :: Paralel eksen (Steiner) teoremi
+Paralel eksen teoremi, ağırlık merkezine göre atalet momentine bu terimi ekler. :: Alan × uzaklık²
+SI'da alan atalet momenti bu birimle ölçülür. :: m⁴
+Üçgenin ağırlık merkezi tabanından yüksekliğin bu kesri kadar uzaktadır. :: Üçte bir
+Yarım dairenin ağırlık merkezi düz kenarından bu uzaklıktadır. :: 4r/(3π)
+Pappus-Guldinus teoremleri dönel cisim ve yüzeyler için bu iki niceliği bulur. :: Hacim ve yüzey alanı
+Kirişte eğilme gerilmesi My'nin buna bölümüdür. :: I (alan atalet momenti)
+Eğilen bir kirişte eğilme gerilmesinin sıfır olduğu tabaka. :: Tarafsız eksen
+Simetrik bir kesitte tarafsız eksen buradan geçer. :: Ağırlık merkezi
+I'nın en dış lifin uzaklığına bölümü. :: Mukavemet momenti (kesit modülü)
+Çelik I profiller neden I şeklindedir? :: Malzemenin çoğu tarafsız eksenden uzakta olur, ağırlığa göre yüksek rijitlik sağlar
+I profilin düz üst ve alt plakaları. :: Başlıklar
+I profilin düşey plakası. :: Gövde
+I profilde gövde esas olarak bu tür kuvveti taşır. :: Kesme
+Bir yüzeye paralel etkiyen gerilme. :: Kayma gerilmesi
+Bir yüzeye dik etkiyen gerilme. :: Normal gerilme
+Kayma şekil değiştirmesi bunun değişimi olarak ölçülür. :: Açı
+Kayma gerilmesinin kayma şekil değiştirmesine oranı. :: Kayma modülü (rijitlik modülü)
+Yapı çeliğinin elastisite (Young) modülü, en yakın 10 GPa'ya yuvarlanmış. :: Yaklaşık 200 GPa
+Alüminyumun elastisite modülü, kabaca. :: Yaklaşık 70 GPa
+Enine şekil değiştirmenin eksenel şekil değiştirmeye oranı. :: Poisson oranı
+Çelik için tipik Poisson oranı. :: Yaklaşık 0.3
+İzotrop ve kararlı bir malzemenin alabileceği en büyük Poisson oranı. :: 0.5
+Her yönde aynı özelliklere sahip malzeme. :: İzotrop
+Lif boyunca ve lifine dik farklı özellikler gösteren ahşap böyledir. :: Anizotrop (ortotrop)
+Malzemenin kalıcı şekil değiştirmeye başladığı gerilme. :: Akma dayanımı
+Mühendislik gerilme–şekil değiştirme eğrisindeki en büyük gerilme. :: Çekme dayanımı (kopma mukavemeti)
+Çekmede bir çubuğun kopmadan hemen önce yerel olarak incelmesi. :: Boyun verme (büzülme)
+Göçme gerilmesinin izin verilen çalışma gerilmesine oranı. :: Güvenlik katsayısı
+Çok az plastik şekil değiştirmeyle kırılan malzeme. :: Gevrek
+Kırılmadan önce çok uzayan malzeme. :: Sünek
+Dökme demir genellikle bu tür bir malzemedir. :: Gevrek
+Isıl şekil değiştirme, genleşme katsayısı α ile bunun çarpımına eşittir. :: Sıcaklık değişimi (ΔT)
+Isıl şekil değiştirmedeki α simgesi bunu ifade eder. :: Isıl genleşme katsayısı
+Isıl uzamaya izin vermek için köprülerde ve raylarda bırakılan boşluklar. :: Genleşme (dilatasyon) derzleri
+Isıl genleşme engellendiğinde oluşan gerilme. :: Isıl gerilme
+Bir çubuğun uzaması PL'nin buna bölümüdür. :: AE
+Dairesel bir milde burulma gerilmesi Tr'nin buna bölümüdür. :: J (polar atalet momenti)
+Bir milin burulma açısı TL'nin buna bölümüdür. :: GJ
+Bir milin ilettiği güç, torkun bununla çarpımıdır. :: Açısal hız
+Formülü narin kolonların burkulma yükünü veren mühendis. :: Leonhard Euler
+Euler burkulma yükü E çarpı I'nın bunun karesine bölümüyle orantılıdır. :: Etkili (burkulma) boyu
+İki ucu ankastre bir kolonun etkili boyu gerçek boyunun bu kesridir. :: 0.5
+Bir ucu ankastre, diğer ucu serbest bir kolonun etkili boyu, boyunun bu katıdır. :: 2
+Etkili boyun atalet yarıçapına oranı. :: Narinlik oranı
+Atalet yarıçapı, I'nın buna bölümünün kareköküdür. :: Alan
+İç basınç altındaki ince cidarlı silindirde çevresel gerilme pr'nin buna bölümüdür. :: t (cidar kalınlığı)
+İnce cidarlı silindirde çevresel gerilme boyuna gerilmenin bu kadar katıdır. :: İki
+p basıncı altında, r yarıçaplı, t cidarlı ince küredeki çevresel gerilme. :: pr/2t
+Elektrik direncindeki değişimle şekil değiştirmeyi ölçen cihaz. :: Strain gauge (uzama ölçer)
+Strain gauge okumak için genellikle kullanılan devre. :: Wheatstone köprüsü
+Kayma başlamak üzereyken bileşke tepki doğrusu ile normal arasındaki açı. :: Sürtünme açısı
+Sürtünmesiz eğik düzlemdeki bir blokta eğim boyunca aşağı kuvvet mg ile bunun çarpımıdır. :: sin θ
+Zamanla değişen ve statik dayanımın altında göçmeye yol açan yük. :: Yorulma yüklemesi
+Yorulma ömrünü gerilmeye göre gösteren grafik. :: S–N eğrisi (Wöhler eğrisi)
+Parçanın şeklindeki ani değişimler yerel gerilmeyi artırır. Bu katsayının adı nedir? :: Gerilme yığılması katsayısı
+Çekme altındaki geniş bir levhada delik, yerel gerilmeyi yaklaşık bu katsayıyla artırır. :: Üç
+Doğrusal bir yapıda ayrı yüklerin etkilerini toplayan yöntem. :: Süperpozisyon
+Bir çerçevede ikiden fazla noktadan yük alan elemana bu ad verilir. :: Çok kuvvetli eleman
+Kirişteki birim boydaki yük için yaygın simge. :: w
+Kirişin bir bölümünü komşusuna göre kaydırmaya çalışan iç kuvvet. :: Kesme kuvveti
+Kendi ağırlığıyla sarkan kablonun aldığı şekil. :: Zincir eğrisi (katener)
+Bir kuvveti etki çizgisi boyunca kaydırmak etkisini değiştirmez. Buna ne denir? :: Kaydırılabilirlik ilkesi
+Yalnızca bir asal gerilmenin sıfırdan farklı olduğu gerilme durumu. :: Tek eksenli gerilme
+Doğrusal elastik bölgede gerilmenin şekil değiştirmeye oranı. :: Elastisite (Young) modülü
+Aeroelastik çırpınma nedeniyle 1940'ta yıkılan asma köprü. :: Tacoma Narrows Köprüsü
+=
+=
+## 300
+Eğilmedeki bir kirişte toplam şekil değiştirme enerjisi, M²'nin buna bölümünün integralidir. :: 2EI
+Bir milin birim boydaki burulma açısı T'nin buna bölümüdür. :: GJ
+Eğilme momentini iki kez integre eden kiriş sehimi yöntemi. :: Çift integrasyon yöntemi
+EI y'' = M diferansiyel denklemi eğriliği buna bağlar. :: Eğilme momenti
+EI çarpımına bu ad verilir. :: Eğilme rijitliği
+Ortasında P yükü olan basit mesnetli kirişin en büyük sehimi. :: PL³/48EI
+Ucunda P yükü olan konsolun en büyük sehimi. :: PL³/3EI
+w düzgün yayılı yüklü basit mesnetli kirişin en büyük sehimi. :: 5wL⁴/384EI
+w düzgün yayılı yüklü konsolun en büyük sehimi. :: wL⁴/8EI
+Eğim ve sehimleri bulmak için M/EI diyagramının alanını kullanan yöntem. :: Moment-alan yöntemi
+Hayali bir kirişi M/EI ile yükleyen kiriş yöntemi. :: Eşlenik kiriş yöntemi
+Süreksizlikler boyunca kirişin eğilme momentini tek ifadeyle yazmak için kullanılan fonksiyonlar. :: Macaulay (tekillik) fonksiyonları
+B'deki yükün A'da yaptığı sehimin, aynı yükün A'dayken B'de yaptığı sehime eşit olduğunu söyleyen teorem. :: Maxwell karşıtlık teoremi
+Castigliano teoremine göre şekil değiştirme enerjisinin bir yüke göre kısmi türevi bunu verir. :: O yükün noktasındaki yer değiştirme
+P eksenel yükü altındaki L boyundaki çubukta depolanan şekil değiştirme enerjisi. :: P²L/2AE
+Elastik bölgede σ gerilmesindeki birim hacim başına şekil değiştirme enerjisi. :: σ²/2E
+Elastik sınıra kadar gerilme–şekil değiştirme eğrisinin altındaki alan, birim hacim başına. :: Rezilyans modülü
+Gerilme–şekil değiştirme eğrisinin tamamının altındaki alan, birim hacim başına. :: Tokluk modülü
+Dengedeki bir cisimde küçük bir sanal yer değiştirmede dış kuvvetlerin işinin sıfır olduğunu söyleyen ilke. :: Virtüel iş ilkesi
+Normal ve kayma gerilmelerinin yönle nasıl değiştiğini gösteren daire. :: Mohr dairesi
+Bir noktadaki en büyük ve en küçük normal gerilmeler. :: Asal gerilmeler
+Asal gerilmelerin etkidiği düzlemlerde bu sıfırdır. :: Kayma gerilmesi
+Düzlem içi en büyük kayma gerilmesi bunların farkının yarısıdır. :: Asal gerilmeler
+Elemanda θ kadar dönme, Mohr dairesinde bu açıya karşılık gelir. :: 2θ
+En büyük kayma gerilmesi akma gerilmesinin yarısına ulaşınca akma öngören göçme teorisi. :: Tresca (en büyük kayma gerilmesi) teorisi
+Biçim değiştirme enerjisine dayanan göçme teorisi. :: von Mises teorisi
+von Mises teorisi bu tür malzemeler için daha doğrudur. :: Sünek malzemeler
+En büyük asal gerilmeyi kullanan gevrek malzeme göçme teorisi. :: Rankine (en büyük normal gerilme) teorisi
+Eğilme gerilmesi formülü düzlem kesitlerin düzlem kaldığını varsayan kiriş. :: Euler–Bernoulli kirişi
+Kayma şekil değiştirmesini ve dönme ataletini de içeren kiriş teorisi. :: Timoshenko kiriş teorisi
+Kirişte kayma gerilmesi VQ'nun buna bölümüdür. :: It (I çarpı genişlik)
+Dikdörtgen kirişte en büyük kayma gerilmesi ortalamanın bu katıdır. :: 1.5
+Dikdörtgen kirişte kayma gerilmesi bu konumda en yüksektir. :: Tarafsız eksende
+Burulma olmadan eğilme oluşması için yükün etkimesi gereken kesit noktası. :: Kayma merkezi
+U (kanal) kesitte kayma merkezi buradadır. :: Gövdenin dışında, başlıkların ters tarafında
+İnce cidarlı kesitte kayma akışı formülü. :: q = VQ/I
+İnce cidarlı kapalı tüplerin burulması için kullanılan teori. :: Bredt–Batho teorisi
+Bredt–Batho teorisinde kayma akışı T'nin bunun iki katına bölümüdür. :: Kuşatılan alan
+Açık ince cidarlı kesit bu tür yüklemede kapalı kesitten çok daha zayıftır. :: Burulma
+Kayma gerilmesi burada sıfır olduğundan içi boş miller dolu millerden daha verimlidir. :: Merkezde
+Sabit yük altında zamanla yavaşça şekil değiştiren malzeme davranışı. :: Sünme (krip)
+Sabit şekil değiştirme altında gerilmenin zamanla azalması. :: Gerilme gevşemesi
+Eğri bir kirişin tarafsız ekseni buna doğru kayar. :: Eğrilik merkezi
+Orta uzunluktaki kolonların burkulması için ezilme ve burkulmayı birleştiren denklem. :: Rankine–Gordon formülü
+Sekant formülü bu tür yükü olan kolonlar için kullanılır. :: Eksantrik yük
+Ağırlık merkezinin dışında uygulanan yük hem doğrudan gerilme hem de buna yol açar. :: Eğilme gerilmesi
+Bir kesitin çekirdeği, basınç yükünün bu tür gerilme oluşturmadığı bölgedir. :: Çekme gerilmesi
+Dikdörtgen kesitin çekirdeği merkezin her iki yanına genişliğin bu kesri kadar uzanır. :: Altıda bir (orta üçte bir kuralı)
+Bileşke orta üçte birlik bölgede kaldıkça kâgir yapının basınçta kalacağını söyleyen kural. :: Orta üçte bir kuralı
+Bilinmeyen tepki sayısı eksi denge denklemi sayısı. :: Hiperstatiklik derecesi
+Düzlem kafes için m + r = 2j bunu kontrol eder. :: Statikçe belirlilik
+Ortasında tekil yük olan iki ucu ankastre kirişin en büyük momenti. :: PL/8
+Düzgün yayılı yüklü iki ucu ankastre kirişin mesnet momenti. :: wL²/12
+w düzgün yüklü iki ucu ankastre kirişin ortasındaki moment. :: wL²/24
+Ankastrelik momentlerini düğümlerde dengelenene kadar dağıtan analiz yöntemi. :: Moment dağıtma (Cross) yöntemi
+Moment dağıtma yöntemini 1930'da ortaya koyan mühendis. :: Hardy Cross
+Moment dağıtmada her elemanın aldığı pay buna bağlıdır. :: Dağıtma katsayısı (rijitlik)
+Uzak ucu ankastre olan prizmatik eleman için taşıma katsayısı. :: Yarım
+Çerçevelerde uç momentlerini dönmeler ve yer değiştirmelerle ilişkilendiren denklemler. :: Açı yöntemi (eğim-sehim) denklemleri
+Eleman rijitlik matrislerini kullanan yapı analizi yöntemi. :: Doğrudan rijitlik yöntemi
+Bir yapıyı küçük elemanlara bölen sayısal yöntem. :: Sonlu elemanlar yöntemi
+Birim yük kiriş üzerinde ilerlerken bir tepkinin veya momentin nasıl değiştiğini gösteren çizgi. :: Tesir çizgisi
+Bağ kaldırıldığında tesir çizgisinin sehim yapmış kiriş şeklini aldığını söyleyen ilke. :: Müller-Breslau ilkesi
+Düzgün yüklü iki mafsallı parabolik kemerde eğilme momenti budur. :: Sıfır
+w düzgün yüklü, L açıklıklı, h sehimli üç mafsallı kemerin yatay itkisi. :: wL²/8h
+Yatay açıklığı boyunca düzgün yük taşıyan kablo bu şekli alır. :: Parabol
+Bir kablodaki çekme kuvveti en çok burada düşüktür. :: En alçak noktada
+Kablonun sehimini artırmak çekme kuvvetine bunu yapar. :: Azaltır
+Asılı bir zincirde çekme kuvvetinin yatay bileşenine eşit olduğu nokta. :: En alçak nokta
+Uzay kafes düğümünde bu kadar denge denklemi vardır. :: Üç
+Dörtyüzlü bu tür yapının temel kararlı birimidir. :: Uzay kafes
+Kubbe veya yumurta kabuğu gibi yükü esas olarak membran kuvvetleriyle taşıyan ince eğri yapı. :: Kabuk
+Kendi ağırlığı altındaki yarım küre kubbede çevresel gerilmeler tepeden bu açının altında çekmeye dönüşür. :: Yaklaşık 52 derece
+Muylu yatağındaki sürtünme genellikle bu daireyle modellenir. :: Sürtünme dairesi
+μ = 0.3 ile bir direğe 1.5 tur sarılmış halat tutma kuvvetini yaklaşık bu kadar artırır. :: Yaklaşık 17 kat
+Yuvarlanma sürtünme katsayısının kayma sürtünme katsayısına oranı genellikle böyledir. :: Çok daha küçük
+Bir kamanın otoblokajlı olduğu kama açısı buna bağlıdır. :: Sürtünme açısı
+İdeal bir palanganın mekanik avantajı bunların sayısına eşittir. :: Yükü taşıyan halat kolları
+Diferansiyel makara avantajını bu özelliği biraz farklı iki makaradan alır. :: Çap
+Bir makinenin verimi mekanik avantajın buna bölümüdür. :: Hız oranı
+Kararlı denge için toplam potansiyel enerjiyi minimum yapan enerji yöntemi. :: Minimum potansiyel enerji
+Küçük bir itmeden sonra eski konumuna dönülen denge. :: Kararlı denge
+Küçük bir itmeden sonra uzaklaşılıp düşülen denge. :: Kararsız denge
+Küçük bir itmeden sonra yine durgun olunan yeni bir konuma geçilen denge. :: Farksız (nötr) denge
+Gerilme yığılmaları en çok bu tür göçmede önemlidir. :: Yorulma (ve gevrek kırılma)
+Çeliğin altında sınırsız sayıda gerilme çevrimine dayanabildiği sınır. :: Dayanıklılık (yorulma) sınırı
+Her gerilme düzeyinde harcanan yorulma ömrü kesirlerini toplayan kural. :: Miner kuralı
+Goodman doğrusu yorulma tasarımında bunu hesaba katar. :: Ortalama gerilme
+Çatlak ilerlemesine direnci ölçen özellik. :: Kırılma tokluğu
+Çatlak yüzeylerinin doğrudan birbirinden ayrıldığı çatlak açılma modu. :: Mod I
+Çatlak büyürken açığa çıkan enerjiye dayanan kırılma teorisi. :: Griffith teorisi
+Çelik ve ahşaptan kompozit kiriş bu yöntemle analiz edilir. :: Dönüştürülmüş kesit yöntemi
+Kompozit kesitte modüler oran bu iki değerin oranıdır. :: Elastisite (Young) modülleri
+Betonarme tasarımında çekmedeki betonun genellikle böyle olduğu kabul edilir. :: Çatlamış (çekme taşımıyor)
+Öngerilmeli betonda çelik, betonu buna sokmak için gerilir. :: Basınç
+İzotrop malzemelerde E, G ve Poisson oranı arasındaki bağıntı. :: E = 2G(1 + ν)
+Hacim modülü basıncı buna bağlar. :: Hacimsel şekil değiştirme
+E ve ν cinsinden hacim modülü. :: E/3(1 − 2ν)
+3B gerilme için genelleştirilmiş Hooke yasası altı gerilmeyi bu kadar şekil değiştirmeye bağlar. :: Altı
+Kemer şekillerini bulmak için asılı zincir modelleri kullanan Katalan mimar. :: Antoni Gaudí
+Çeliklerin altında sünek kırılmadan gevrek kırılmaya geçtiği sıcaklık. :: Sünek-gevrek geçiş sıcaklığı
+Çentikli çubuk ve sarkaçla darbe tokluğunu ölçen deney. :: Charpy deneyi
+Elmas piramit uçla sertlik ölçen deney. :: Vickers sertlik deneyi
+Çelik bilye ile sertlik ölçüp HB değeri veren deney. :: Brinell sertlik deneyi
+Ankastre–mafsallı bir kolonun etkili boy katsayısı K. :: Yaklaşık 0.7
+=
+=
+=
+## 400
+von Mises'e göre daha düşük kayma gerilmesinde akma öngören, dolayısıyla daha güvenli taraftaki akma kriteri. :: Tresca
+Yalnızca hacmi değiştiren elastik şekil değiştirme enerjisine bu ad verilir. :: Hacimsel (dilatasyonel) şekil değiştirme enerjisi
+Bir kesitin plastik momentinin akma momentine oranı. :: Şekil faktörü
+Dikdörtgen kesitin şekil faktörü. :: 1.5
+Dolu dairesel kesitin şekil faktörü. :: Yaklaşık 1.7
+Tipik bir I kesitin şekil faktörü. :: Yaklaşık 1.12 ile 1.15 arası
+Kesitin tamamen aktığı moment. :: Plastik moment
+Tüm kesitin aktığı ve dönmenin serbestçe gerçekleştiği yer. :: Plastik mafsal
+Ortasında yük olan, plastik momenti Mp olan basit mesnetli kirişin göçme yükü. :: 4Mp/L
+Ortasında tekil yük olan, plastik momenti Mp olan iki ucu ankastre kirişin göçme yükü. :: 8Mp/L
+Statikçe uygun her moment alanından elde edilen yükün göçme yükü için alt sınır olduğunu söyleyen teorem. :: Alt sınır (statik) teoremi
+Her mekanizmanın göçme yükü için üst sınır verdiğini söyleyen teorem. :: Üst sınır (kinematik) teoremi
+Genişliği b ve yüksekliği h olan dikdörtgenin plastik mukavemet momenti. :: bh²/4
+Plastik analizde plastik tarafsız eksen kesiti bunlara ayırır. :: Eşit alanlar
+Eğilme altındaki bir kirişin yana burkulup burulması olgusu. :: Yanal burulmalı burkulma
+İnce bir levha elemanının basınç altındaki yerel göçmesi. :: Yerel (levha) burkulması
+İnce bir levhanın ilk burkulmadan sonra kenarlarını kullanarak yük taşımaya devam etmesi kavramı. :: Burkulma sonrası davranış (etkili genişlik)
+Levhanın burkulma gerilmesi (t/b)'nin bu kuvvetine bağlıdır. :: İki
+1932'de levhaların burkulma sonrası etkili genişliğini inceleyen mühendis. :: Theodore von Kármán
+Açık kesitlerin çarpılmalı burulmasında kullanılan rijitlik niceliği. :: Çarpılma sabiti
+İnce açık bir kesitin burulma sabiti yaklaşık olarak bt³ toplamının bu katıdır. :: Üçte bir
+Burulma gerilmesini sabun zarının eğimine bağlayan benzeşim. :: Prandtl membran benzeşimi
+Saint-Venant burulmasında Laplasyeni sabit olan fonksiyon. :: Prandtl gerilme fonksiyonu
+Bir yükün tam dağılımının etkisinin kısa bir mesafe sonra kaybolduğunu söyleyen ilke. :: Saint-Venant ilkesi
+Dördüncü mertebe denklemi 2B elastisite problemlerini çözen gerilme fonksiyonu. :: Airy gerilme fonksiyonu
+Airy gerilme fonksiyonu bu denklemi sağlar. :: Biharmonik denklem
+Uygunluk denklemleri şekil değiştirmelerin buna karşılık gelmesini sağlar. :: Sürekli bir yer değiştirme alanı
+Bir noktadaki gerilme durumunu tanımlayan tensör. :: Cauchy gerilme tensörü
+Simetrik bir gerilme tensöründeki bağımsız bileşen sayısı. :: Altı
+Eksen döndürülünce değişmeyen gerilme tensörü nicelikleri. :: Gerilme invaryantları
+Birinci gerilme invaryantı bunların toplamına eşittir. :: Normal gerilmeler (iz)
+Gerilmenin hacmi değil biçimi değiştiren kısmı. :: Deviatorik gerilme
+Gerilmenin hacmi değiştiren, ortalama normal gerilmeye eşit kısmı. :: Hidrostatik (küresel) gerilme
+İkinci deviatorik invaryant bu akma kriterinin temelidir. :: von Mises
+Asal gerilme uzayında malzemenin aktığı yüzey. :: Akma yüzeyi
+von Mises akma yüzeyi asal gerilme uzayında bu şekildedir. :: Silindir
+Tresca akma yüzeyi asal gerilme uzayında bu şekildedir. :: Altıgen prizma
+Plastik şekil değiştirme artımlarının akma yüzeyine dik olduğunu söyleyen akış kuralı. :: İlişkili akış kuralı (diklik)
+Plastik şekil değiştirdikçe güçlenen malzeme davranışı. :: Pekleşme (deformasyon sertleşmesi)
+Çekmede aktıktan sonra basınçtaki akma dayanımının düşmesi olgusu. :: Bauschinger etkisi
+Akma yüzeyinin her yönde eşit büyüdüğü pekleşme modeli. :: İzotropik pekleşme
+Akma yüzeyinin büyümeden ötelendiği pekleşme modeli. :: Kinematik pekleşme
+Eliptik deliğin ucundaki gerilme yığılması katsayısı 1 + 2a'nın buna bölümüdür. :: b
+Eliptik delikteki gerilme yığılmasını veren çözüm. :: Inglis çözümü
+Basınç altındaki kalın cidarlı silindirler için denklemler. :: Lamé denklemleri
+İç basınç altındaki kalın silindirde çevresel gerilme burada en büyüktür. :: İç yüzeyde
+Faydalı artık gerilme bırakmak için top namlusunu akma sınırının ötesinde basınçlandırma işlemi. :: Otofretaj
+Eğri elastik cisimler arasındaki temas gerilmesi teorisi. :: Hertz temas teorisi
+Bilyeli Hertz temasında temas basıncı yükün bu kuvvetiyle artar. :: Üçte bir
+Hertz temasında en büyük kayma bu konumda oluşur. :: Yüzeyin hemen altında
+Normallerin normal kaldığını varsayan ince plak eğilme teorisi. :: Kirchhoff–Love plak teorisi
+Enine kayma şekil değiştirmesini içeren plak teorisi. :: Mindlin–Reissner plak teorisi
+Bir plağın eğilme rijitliği Et³'ün buna bölümüdür. :: 12(1 − ν²)
+Kabukların membran teorisi bunu ihmal eder. :: Eğilme
+Silindirik kabukta kenar eğilme etkilerinin sönümlendiği uzunluk bununla orantılıdır. :: √(rt)
+Eksenel basınçtaki ince silindirin pratikteki burkulma yükü bu nedenle teoriden çok düşüktür. :: Kusur hassasiyeti
+1945'te burkulmadaki kusur hassasiyetini açıklayan mühendis. :: Warner Koiter
+Yük–yer değiştirme yolunda rijitliğin sıfır olup yükün düştüğü nokta. :: Limit noktası (ani sıçrama)
+İki denge yolunun kesiştiği nokta. :: Çatallanma noktası
+Basık kemerler ve kubbeler yük altında aniden ters dönebilir. Buna ne denir? :: Ani sıçramalı (snap-through) burkulma
+Varsayılan bir şekil ile burkulma yüklerini tahmin eden enerji tabanlı yöntem. :: Rayleigh–Ritz yöntemi
+İki ucu mafsallı bir çubuğun Euler yükünün aynı boydaki konsolunkine oranı. :: Dört
+Teğet modül teorisi bu tür kolonların burkulmasına uygulanır. :: İnelastik (orta boy) kolonlar
+Çift modül (indirgenmiş modül) teorisini öneren mühendis. :: Friedrich Engesser
+Teğet ve indirgenmiş modül çelişkisini 1947'de çözen mühendis. :: Francis Shanley
+Tasarımda artık gerilme ve kusurları hesaba katmak için kullanılan kolon eğrisi. :: Perry–Robertson (veya çoklu kolon eğrileri)
+Sıcak haddelenmiş I kesitlerde artık gerilmeler burada basınçtır. :: Başlık uçlarında
+SEY'de düğüm kuvvetlerini düğüm yer değiştirmelerine bağlayan matris. :: Rijitlik matrisi
+Kararlı bir yapının global rijitlik matrisi bu özelliğe sahip olmalıdır. :: Pozitif tanımlı (mesnetlerden sonra tekil olmayan)
+Doğrusal elastik bir yapının rijitlik matrisi bu teorem sayesinde simetriktir. :: Maxwell–Betti karşıtlık teoremi
+Bir çubuk elemanının yerel eksenel rijitliği budur. :: AE/L
+Kiriş elemanındaki 12EI/L³ eğilme rijitliği terimi kesmeyi buna bağlar. :: Enine yer değiştirme
+4EI/L terimi uç momentini aynı uçtaki buna bağlar. :: Dönme
+Esneklik (kuvvet) yöntemi bunları temel bilinmeyen olarak alır. :: Hiperstatik kuvvetler
+Rijitlik yöntemi bunları temel bilinmeyen olarak alır. :: Yer değiştirmeler
+SEY'de burkulma analizi için kullanılan ek rijitlik matrisi. :: Geometrik rijitlik matrisi
+İki düğümlü çubuk elemanında birinci derece şekil fonksiyonları bu tür fonksiyonlardır. :: Doğrusal
+Kübik sehim veren kiriş elemanı şekil fonksiyonları. :: Hermite kübik polinomları
+Bir elemanın sabit şekil değiştirmeyi üretebildiğini kontrol eden SEY testi. :: Yama (patch) testi
+Düşük mertebeli elemanların eğilmede aşırı rijit olması sorunu. :: Kayma kilitlenmesi
+Kayma kilitlenmesi için yaygın bir çözüm. :: İndirgenmiş integrasyon
+İndirgenmiş integrasyondan doğabilen sahte sıfır enerjili mod. :: Kum saati (hourglass) modu
+Büyük yer değiştirmelerin dengeyi değiştirmesini hesaba katan analiz. :: Geometrik doğrusal olmayan analiz
+P-delta etkisi eksenel yükün bunun üzerinden etkimesinden doğar. :: Yanal yer değiştirme
+Doğrusal olmayan SEY denklemlerini çözmek için en çok kullanılan iteratif yöntem. :: Newton–Raphson yöntemi
+Limit noktalarını geçebilen yol izleme yöntemi. :: Yay uzunluğu (Riks) yöntemi
+Tamamlayıcı enerjiyi minimum yapmanın sağladığı koşul. :: Uygunluk
+Potansiyel enerjiyi minimum yapmanın sağladığı koşul. :: Denge
+Birim yükle kafes sehimlerini bulan virtüel iş yöntemine adını veren mühendis. :: James Clerk Maxwell (ve Otto Mohr)
+Plastik göçme yükünün işletme yüküne oranı. :: Yük katsayısı
+Yüklere ve dayanımlara kısmi katsayılar uygulayan tasarım yaklaşımı. :: Sınır durum tasarımı (LRFD)
+Birçok yönetmelikte döşeme kirişi sehimi için kullanılabilirlik sınırı açıklığın buna bölümüdür. :: 360
+Kompozit kirişlerde kayma bağlantı elemanları çelik ile beton arasında bunu aktarır. :: Boyuna kayma
+Etkili başlık genişliği kavramı geniş başlıklarda bunu hesaba katar. :: Kayma gecikmesi (shear lag)
+Geniş bir başlıkta gerilmenin gövdeye yakın yerde daha yüksek olması olgusu. :: Kayma gecikmesi (shear lag)
+φ içsel sürtünme açısı için Rankine aktif toprak basıncı katsayısı. :: (1 − sin φ)/(1 + sin φ)
+Aktif Rankine koşullarında sürtünmesiz istinat duvarının göçme kamasının yatayla yaptığı açı. :: 45° + φ/2
+1776'da istinat duvarları için kama teorisini geliştiren mühendis. :: Charles-Augustin de Coulomb
+Sönümsüz elastik bir çubuğa aniden uygulanan yük statik gerilmenin bu kadar katını oluşturur. :: İki
+Soldan a, sağdan b uzaklıkta P tekil yükü olan iki ucu ankastre kirişin sol ucundaki ankastrelik momenti. :: Pab²/L²
+=
+=
+=
+## 500
+De Architectura adlı kitabında vinçleri ve kaldırma düzeneklerini anlatan Romalı mühendis. :: Vitruvius
+1676'da 'ceiiinosssttuv' Latince anagramıyla yay yasasını ilan eden bilim insanı. :: Robert Hooke
+Hooke'un anagramı bu Latince ifadeye çözülür. :: Ut tensio, sic vis
+Kiriş eğilmesi problemini ilk kez 1638 tarihli İki Yeni Bilim kitabında ortaya koyan bilim insanı. :: Galileo Galilei
+Galileo'nun kiriş eğilmesindeki hatası, kirişin bu nokta etrafında döndüğünü varsaymasıydı. :: Alt (basınç) kenarı
+1826 ders notlarında tarafsız ekseni doğru konumlandıran Fransız mühendis. :: Claude-Louis Navier
+1858'de uygulamalı mekanik üzerine ilk sistematik ders kitabını yayımlayan İskoç mühendis. :: William Rankine
+1850'deki tüp köprü deneyleri levha burkulması bilgisinin temelini atmaya yardım eden İngiliz mühendis. :: William Fairbairn
+Robert Stephenson'ın tasarladığı, Menai Boğazı'nı geçen 1850 tarihli tüp köprü. :: Britannia Köprüsü
+Bir basınç başlığının burkulması nedeniyle 1907'de Kanada'da çöken köprü. :: Quebec Köprüsü
+Askı çubuğu bağlantılarındaki bir değişiklik yüzünden 1981'de Kansas City'de yaşanan otel faciası. :: Hyatt Regency yürüme yolu çöküşü
+Firth of Forth konsol köprüsünü Benjamin Baker ile birlikte tasarlayan mühendis. :: John Fowler
+1879'da İskoçya'da bir fırtınada yıkılan ve daha iyi rüzgâr yükü tasarımına yol açan köprü. :: Tay Köprüsü
+Bir öğrencinin sorusu üzerine rüzgâr çaprazları 1978'de sessizce onarılan New York gökdeleni. :: Citicorp Center
+Citicorp Center'ın gizli onarımlarını yöneten mühendisi. :: William LeMessurier
+1960'larda Chicago gökdelenleri için tüp yapıların öncüsü olan yapı mühendisi. :: Fazlur Rahman Khan
+Fazlur Khan bugünkü bu ülkede doğdu. :: Bangladeş
+Fazlur Khan'ın John Hancock Center'da büyük çapraz elemanlarla kullandığı taşıyıcı sistem. :: Çaprazlı (kafes) tüp
+Willis (Sears) Kulesi'nin taşıyıcı sistemi. :: Demet tüp
+Burj Khalifa'nın merkezî bir çekirdek etrafındaki üç kanadı birbirine destekleten taşıyıcı sistemi. :: Payandalı çekirdek
+Firması SOM ile Burj Khalifa'nın yapısal tasarımını yöneten mühendis. :: William F. Baker
+Cidde Kulesi bundan türeyen bir taşıyıcı sistem kullanır. :: Payandalı çekirdek (Burj Khalifa'daki gibi)
+Grafik statik ve Salginatobel gibi ince beton köprüleriyle tanınan İsviçreli mühendis. :: Robert Maillart
+Kuvvet çokgenleriyle bileşkeleri ve kafes kuvvetlerini bulan grafik yöntem. :: Grafik statik
+1866'da grafik statiği sistemleştiren Alman mühendis. :: Karl Culmann
+Her eleman kuvvetinin birleşik bir kuvvet çokgeninde bir çizgi olarak göründüğü kafes diyagramı. :: Maxwell–Cremona diyagramı
+1675 tarihli 'esnek çizgi nasıl asılırsa, ters çevrilince rijit kemer öyle durur' kuralı. :: Hooke'un asılı zincir yasası
+Los Manantiales restoranı gibi ince beton kabuklarıyla ünlü İspanyol mühendis. :: Félix Candela
+Candela'nın en sık kullandığı, çift doğrusal regle yüzeyli eyer biçimli kabuk. :: Hiperbolik paraboloit (hypar)
+Gauss tonozları denen ince tuğla tonozlarıyla ünlü Uruguaylı mühendis. :: Eladio Dieste
+Tensegrity kelimesini türeten tasarımcı. :: Buckminster Fuller
+Elemanları saf çekme veya saf basınçta olan, basınç çubuklarının birbirine değmediği yapı. :: Tensegrity
+Münih Olimpiyat Stadı gibi hafif kablo ağı çatıların öncüsü Alman mimar-mühendis. :: Frei Otto
+1864 tarihli sayma kuralı mafsallı bir çerçevenin tam rijit olup olmadığını söyleyen fizikçi. :: James Clerk Maxwell
+Mafsallı düzlem bir çerçevenin tam rijit olması için Maxwell kuralı. :: m = 2j − 3
+Maxwell kuralını sağlayıp görünüşte rijit olduğu hâlde hareket edebilen çerçevede bu tür mekanizma vardır. :: Sonsuz küçük (sonlu) mekanizma
+1936'da klasik Theory of Elastic Stability kitabını yazan mühendis. :: Stephen Timoshenko
+Timoshenko o zaman Rus İmparatorluğu'nun parçası olan bu ülkede doğdu. :: Ukrayna
+1888'de ince elastik kabuklar teorisini formüle eden mühendis. :: Augustus Love
+1821'de doğrusal elastisite denklemlerini ilk kez türeten Fransız mühendis. :: Claude-Louis Navier
+1822'de gerilme tensörü kavramını ortaya koyan matematikçi. :: Augustin-Louis Cauchy
+1855 tarihli burulma ve eğilme çözümüne adını veren Fransız mühendis. :: Adhémar Barré de Saint-Venant
+1882'de grafik gerilme dairesini geliştiren Alman mühendis. :: Christian Otto Mohr
+Mohr dairesi, bu mühendisin gerilme yörüngeleri çalışmalarında önceden sezilmişti. :: Karl Culmann
+1864'te çerçeveler için karşıtlık teoremini yayımlayan İngiliz fizikçi. :: James Clerk Maxwell
+1872'de karşıtlık teoremini genişleten İtalyan mühendis. :: Enrico Betti
+1873'te enerji teoremini yayımlayan İtalyan demiryolu mühendisi. :: Carlo Alberto Castigliano
+1896'da ilk hiperboloit çelik kuleleri inşa eden Rus mühendis. :: Vladimir Shukhov
+Cambridge'de çelik çerçevelerin plastik tasarım teorisini geliştiren İngiliz mühendis. :: John Baker
+1931'de Treatise on Photo-Elasticity kitabını yazan iki İngiliz mühendis. :: Coker ve Filon
+Fotoelastisite, gerilme altındaki saydam malzemelerin bu özelliğini kullanır. :: Çift kırılma
+Fotoelastik bir modelde görülen renkli bantlar. :: İzokromatik saçaklar
+Fotoelastisitede asal gerilme yönlerini gösteren koyu çizgiler. :: İzoklinikler
+Burulmalı-eğilmeli burkulma en çok bu tür kesitlerde görülür. :: Korniyer ve U profil gibi ince cidarlı açık kesitler
+Wagner hipotezi açık kesitlerin bu tür burkulmasıyla ilgilidir. :: Burulmalı (ve burulmalı-eğilmeli) burkulma
+İnce bir gövdenin burkulduktan sonra çapraz çekme yoluyla kesme taşımaya devam etmesinin adı. :: Çekme alanı etkisi
+1929 tarihli çekme alanı teorisi burkulmuş uçak gövde levhalarını açıklayan mühendis. :: Herbert Wagner
+Eğilen bir tüpün yassılaşıp rijitlik kaybetmesi olgusu, Brazier'in adıyla anılır. :: Brazier etkisi
+1891'de basınç altındaki basit mesnetli plağın burkulmasını çözen mühendis. :: George Bryan
+Düzgün basınç altındaki uzun basit mesnetli plağın burkulma katsayısı k. :: 4
+Kenarları basit mesnetli uzun plağın kesmedeki burkulma katsayısı. :: Yaklaşık 5.35
+Eksenel yük altındaki ince silindirin kritik burkulma gerilmesi yaklaşık 0.6Et'nin buna bölümüdür. :: Yarıçap
+NASA SP-8007'de silindir burkulmasına uygulanan azaltma katsayısı bunu hesaba katar. :: Kusurlar
+Basit mesnetli kirişin en düşük doğal frekansı √(EI/m)'nin buna bölümüne bağlıdır. :: L²
+Enerji yöntemi kirişlerin en düşük doğal frekansını tahmin eden fizikçi. :: Lord Rayleigh (Rayleigh yöntemi)
+Rayleigh oranının özvektörlerde durağan olduğunu söyleyen teorem. :: Rayleigh ilkesi
+Banka binası 1923 Kanto depreminden sağ çıkan, depreme dayanıklı tasarımın babası sayılan Japon mühendis. :: Tachu Naito
+Elastik bir sisteme aniden uygulanan yüklerin dinamik büyütmesini öngören teori. :: 2 değerinde dinamik yük katsayısı
+Toplam şekil değiştirme enerjisine dayanan göçme teorisi. :: Beltrami teorisi
+Zeminler ve kayaçlar için basınç bağımlılığı ekleyen akma kriteri. :: Mohr–Coulomb kriteri
+Plastisitede kullanılan, Mohr–Coulomb'un pürüzsüz versiyonu. :: Drucker–Prager kriteri
+Kararlı plastik malzemeleri tanımlayan postülat. :: Drucker kararlılık postülatı
+Düzlem plastisite problemlerini karakteristik çizgilerle çözen yöntem. :: Kayma çizgisi alanı teorisi
+Rijit–plastik yarı uzaya zımba batırma basıncı için üst sınır. :: (2 + π)k (Prandtl çözümü)
+σ gerilmesi altındaki sonsuz levhada merkez çatlak için gerilme şiddet faktörü. :: σ√(πa)
+Doğrusal elastik kırılma mekaniğini elastik-plastik malzemelere genişleten kırılma parametresi. :: J-integrali
+J-integralini 1968'de ortaya koyan mühendis. :: James Rice
+Paris yasası çevrim başına çatlak büyümesini bu niceliğe bağlar. :: Gerilme şiddet faktörü aralığı (ΔK)
+İkinci Dünya Savaşı'nda soğuk suda ikiye bölünerek gevrek kırılmayı gözler önüne seren gemiler. :: Liberty gemileri
+1954'te kare pencerelerin yakınındaki yorulma çatlakları nedeniyle düşen yolcu uçakları. :: de Havilland Comet
+1988 Aloha Airlines kazası bu tür yorulmadan kaynaklandı. :: Çok bölgeli yorulma hasarı
+Bir ırgata sarılan halatın az kuvvetle bir gemiyi tutabilmesi etkisinin adı. :: Irgat (capstan) etkisi
+2B rijit bir cismin kararlı mesnetlenmesi için gereken, kesişmeyen ve paralel olmayan en az kuvvet sayısı. :: Üç
+r tepkili, m elemanlı ve j düğümlü bir düzlem çerçeve, r + m bundan küçükse kararsızdır. :: 2j
+Ankastre–mafsallı kolonun Euler yükünün mafsallı–mafsallı kolonunkine oranı. :: Yaklaşık 2.05
+Kapalı ince bir tüpün burulma rijitliği 4A²G'nin bu integrale bölümüdür. :: ∮ ds/t
+SI'da çarpılma sabitinin birimi. :: m⁶
+Turner, Clough, Martin ve Topp'un 1956'da yayımlanan ilk sonlu eleman makalesi bu sektör içindi. :: Havacılık (Boeing)
+1960'ta 'sonlu eleman' terimini ortaya atan mühendis. :: Ray Clough
+1960'ların sonunda NASA için geliştirilen genel amaçlı sonlu eleman programı. :: NASTRAN
+Bir ucu ankastre, diğer ucu dönmeye karşı tutulu ama yanal ötelenmesi serbest kolonun etkili boy katsayısı. :: 1.0
+Düzgün yük altındaki iki ucu ankastre dikdörtgen kirişte plastik göçme yükünün ilk akma yüküne oranı. :: 2
+Moment dağıtmada uzak ucu mafsallı prizmatik elemanın rijitliği. :: 3EI/L
+L açıklıklı, ortasında tekil yük olan, plastik momenti Mp olan bir ucu ankastre diğer ucu basit mesnetli kirişin plastik göçme yükü. :: 6Mp/L
+r ortalama yarıçaplı ince cidarlı dairesel tüpün bir çapa göre atalet yarıçapı. :: r/√2
+r yarıçaplı ince açık yarım daire kesitin kayma merkezinin merkezden uzaklığı. :: 4r/π
+μ sürtünmeli pürüzlü yatay zeminde bir bloğu en az kuvvetle sürüklemek için halatın yatayla yapması gereken açı. :: Sürtünme açısı (tan θ = μ)
+Düzgün bir merdiven pürüzsüz duvara ve μ sürtünmeli pürüzlü zemine dayanıyor. Kaymadığı en küçük zemin açısı θ. :: tan θ = 1/(2μ)
+Asılı bir kabloda herhangi bir noktadaki çekme kuvvetinin düşey bileşeni buna eşittir. :: O nokta ile en alçak nokta arasındaki kablonun ağırlığı
+Basit açıklıktaki hareketli tekil yüklerde, bir yükün altındaki moment, açıklık ortası o yük ile bunun arasındaki mesafeyi ikiye böldüğünde en büyüktür. :: Yüklerin bileşkesi
+=
+=

@@ -1,0 +1,257 @@
+# Arabic for geen2211-3python-1-start.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Python: البداية
+## 100
+دالة Python التي تعرض نصًّا على الشاشة. :: print()
+دالة Python التي تقرأ سطرًا يكتبه المستخدم. :: input()
+دالة Python التي تعدّ الأحرف في سلسلة نصية. :: len()
+دالة Python التي تخبرك بنوع القيمة التي يحملها المتغير. :: type()
+امتداد ملف الشيفرة المصدرية بلغة Python. :: .py
+البرنامج الذي يقرأ ملف Python وينفذه سطرًا سطرًا. :: مفسِّر Python (Interpreter)
+تُنفَّذ Python سطرًا سطرًا دون خطوة ترجمة، لذا تُسمّى لغةً من هذا النوع. :: مفسَّرة (Interpreted)
+تُقرأ Python كأنها إنجليزية تقريبًا، لذا تُسمّى لغةً من هذا النوع. :: عالية المستوى (High-level)
+لا تُلزمك Python أبدًا بكتابة نوع المتغير، لذا تُوصف بهذا الوصف. :: ديناميكية الأنواع (Dynamically typed)
+موجّه Python التفاعلي الذي تحصل عليه بكتابة python في الطرفية. :: REPL
+الأحرف الثلاثة التي تظهر عند موجّه REPL في Python. :: >>>
+الرمز الذي يبدأ تعليقًا من سطر واحد في Python. :: #
+في Python، النص الموضوع بين علامتي تنصيص قيمةٌ من هذا النوع. :: سلسلة نصية (str)
+نوع Python للأعداد الصحيحة مثل 42 و-7. :: int
+نوع Python للأعداد ذات الفاصلة العشرية مثل 3.14. :: float
+نوع Python للنصوص مثل "Hello". :: str
+نوع Python للقيمتين True وFalse. :: bool
+القيمتان المنطقيتان في Python مكتوبتين بدقة. :: True وFalse
+في Python، الرمز الذي يعلن بداية كتلة، كما في نهاية سطر if. :: النقطتان (:)
+عدد المسافات التي يوصي بها مقرر Python لكل مستوى إزاحة. :: 4
+في Python، ما الذي يبيّن الأسطر الواقعة داخل كتلة؟ :: الإزاحة (Indentation)
+تتجاهل Python هذه الملاحظات عند تشغيل البرنامج. :: التعليقات
+أسلوب التسمية الذي يوصي به مقرر Python، كما في student_name. :: snake_case
+اصطلاح التسمية الذي تستخدمه Python للدلالة على ثابت. :: أسماء بأحرف كبيرة كلها (ALL_CAPS)
+في Python، الاسم الذي يُعطى لمتغير أو دالة. :: المُعرِّف (Identifier)
+في Python، كلمة مثل if أو for أو class لا يجوز استخدامها اسمًا. :: كلمة محجوزة (Keyword)
+في Python، كتابة x = 5 لأول مرة تفعل هذا بـ x. :: تُنشئ المتغير (وتُسند إليه 5)
+في Python، ناتج print("Hello, world!"). :: Hello, world!
+في Python، ناتج print(len("Ada")). :: 3
+في Python، ناتج print(10 > 20). :: False
+في Python، ناتج print(3 == 3). :: True
+في Python، ناتج print(type(42)). :: <class 'int'>
+في Python، ناتج print(type(3.14)). :: <class 'float'>
+في Python، ناتج print(type("hi")). :: <class 'str'>
+في Python، ناتج print(type(True)). :: <class 'bool'>
+في Python، ناتج print(2 + 3). :: 5
+في Python، ناتج print("Ada" + " Lovelace"). :: Ada Lovelace
+في Python، الحرف الذي يوضع قبل علامة التنصيص الافتتاحية لإنشاء سلسلة منسّقة. :: f
+في Python، الأقواس التي تحتضن المتغير داخل f-string. :: الأقواس المعقوصة { }
+في Python، نوع القيمة التي تعيدها input() دائمًا. :: str (نص)
+في Python، الدالة التي تحيط بها input() لتحصل على عدد صحيح. :: int()
+في Python، الدالة التي تحيط بها input() لتحصل على عدد عشري. :: float()
+موقعان مجانيان على الإنترنت يقترحهما مقرر Python لتشغيل Python دون تثبيت أي شيء. :: Google Colab وreplit.com
+محرّران متكاملان يذكرهما مقرر Python، فيهما أزرار تشغيل وتلوين للصياغة. :: VS Code وIDLE
+في Python، الأمر الذي يشغّل ملفًا اسمه program.py من الطرفية. :: python program.py
+شعار Python لمكتبتها القياسية الضخمة: "Batteries ___". :: Included (البطاريات مرفقة)
+تشغّل Python الملف نفسه على أي نظام تشغيل، لذا تُوصف بهذا الوصف. :: محمولة (Portable)
+هل speed وSpeed المتغير نفسه في Python؟ :: لا (Python تميّز بين الأحرف الكبيرة والصغيرة)
+دالة Python التي تعطي رمز الحرف (Character code). :: ord()
+دالة Python التي تعطي الحرف المقابل لرمز. :: chr()
+## 200
+في Python، ناتج print(ord("A")). :: 65
+في Python، ناتج print(chr(66)). :: B
+في Python، ناتج print(chr(67))، علمًا أنه الرمز التالي لـ chr(66) = "B". :: C
+في Python، ناتج print(type(-7)). :: <class 'int'>
+في Python، ناتج print(len("Hello")). :: 5
+في Python، ناتج print(len("")). :: 0
+في Python، ناتج print(len("C")). :: 1
+في Python، ناتج print(5 / 2). :: 2.5
+في Python، ناتج print(type(2.0)). :: <class 'float'>
+في Python، ناتج print(type("42")). :: <class 'str'>
+في Python، ناتج print("Hello", "Sara"). :: Hello Sara
+في Python، ناتج print(1, 2, 3). :: 1 2 3
+في Python، ناتج a, b = 15, 23 ثم print(f"{a} + {b} = {a + b}"). :: 15 + 23 = 38
+في Python، ناتج print(f"{19:.2f}"). :: 19.00
+في Python، ناتج x = 4 ثم print(f"x is {x}"). :: x is 4
+في Python، ناتج x = 5 ثم x = "hi" ثم print(x). :: hi
+في Python، ناتج print(1_000_000). :: 1000000
+في Python، مواصفة التنسيق في f-string التي تعرض العدد بمنزلتين عشريتين. :: :.2f
+في Python، مواصفة التنسيق في f-string التي تعرض العدد بمنزلة عشرية واحدة. :: :.1f
+هل 2names معرِّف صالح في Python؟ :: لا (يبدأ برقم)
+هل _total معرِّف صالح في Python؟ :: نعم
+هل grade2 معرِّف صالح في Python؟ :: نعم
+هل sum-total معرِّف صالح في Python؟ :: لا (الشرطة غير مسموحة)
+هل my var معرِّف صالح في Python؟ :: لا (يحتوي على مسافة)
+هل class معرِّف صالح في Python؟ :: لا (كلمة محجوزة)
+هل max_speed معرِّف صالح في Python؟ :: نعم
+يجب أن يبدأ المعرِّف في Python بحرف أو بهذا الرمز. :: الشرطة السفلية (_)
+بعد الحرف الأول، لا يحتوي المعرِّف في Python إلا على هذه الأنواع الثلاثة من الرموز. :: الحروف والأرقام والشرطة السفلية
+الحد الأقصى لطول المعرِّف في Python. :: لا يوجد (لا حد له)
+في Python، نوعا علامات التنصيص اللذان يُنشئان سلسلة نصية كلاهما. :: المفردة ' والمزدوجة "
+في Python، الحرف الواحد ما هو إلا سلسلة نصية بهذا الطول. :: 1
+في Python، ما الذي تضيفه print() بعد ناتجها افتراضيًّا؟ :: سطر جديد
+في Python، ما الذي تضعه print() بين عدة قيم مفصولة بفواصل؟ :: مسافة
+في Python، علامات التنصيص التي تحمل ملاحظة أطول على عدة أسطر. :: علامات التنصيص الثلاثية (""" """)
+يقول مقرر Python إن التعليقات ينبغي أن تشرح هذا، لا الواضح "ماذا". :: لماذا (Why)
+في Python، الكلمة المحجوزة التي تحمي الثابت غالبًا من التغيير. :: لا يوجد (لا كلمة للثوابت؛ ALL_CAPS مجرد اصطلاح)
+في Python، الرمز المستخدم لتجميع الأرقام، كما في 299_792_458. :: الشرطة السفلية (_)
+في Python، قيمة int لا يحدث لها هذا أبدًا مهما كبرت. :: الفيضان (Overflow)
+في Python، الجمع بين int وfloat في عملية حسابية يعطي هذا النوع. :: float
+في Python، ما الذي يجب ألا تخلط بينهما أبدًا في الإزاحة؟ :: المسافات وعلامات الجدولة (Tabs)
+في Python، عند حدوث خطأ تشير الرسالة إلى هذا. :: رقم السطر
+في Python، أسطر الإعداد اللازمة قبل أن يعمل print("Hello") برنامجًا كاملًا. :: لا شيء
+يقول مقرر Python إن الاسم المكوّن من حرف واحد مقبول لهذا فقط. :: العدّادات
+في Python، قيمة age بعد age = int("20"). :: 20 (عدد صحيح int)
+في Python، يعرض input("Your name: ") هذا النص قبل الانتظار. :: Your name: (الموجّه)
+في Python، ناتج print("Next year you are", 19 + 1). :: Next year you are 20
+في Python، ناتج print("Sara", "Omar", "Lina"). :: Sara Omar Lina
+في Python، ناتج print("5" + "5"). :: 55
+في Python، ناتج print(int("5") + 5). :: 10
+في Python، ناتج print(float(7)). :: 7.0
+## 300
+في Python، ناتج print(2 ** 10). :: 1024
+في Python، ناتج print(2 ** 100). :: 1267650600228229401496703205376
+في Python، ناتج print(type(2 ** 100)). :: <class 'int'>
+في Python، ناتج print(type(2.5 + 4)). :: <class 'float'>
+في Python، ناتج print(type(10 > 3)). :: <class 'bool'>
+في Python، ناتج speed = 30 ثم speed = 30.0 ثم print(type(speed)). :: <class 'float'>
+في Python، ناتج print(ord("A") + 1). :: 66
+في Python، ناتج print(chr(65) + chr(66)). :: AB
+في Python، ناتج print(chr(65) + chr(68) + chr(65)). :: ADA
+في Python، ناتج print(len("Lina" + "Sara")). :: 8
+في Python، ناتج name = "Omar" ثم print(name + "!", len(name)). :: Omar! 4
+في Python، ناتج print(len("Hello, engineers!")). :: 17
+في Python، ناتج print(len("hi there")). :: 8
+في Python، ناتج print(len("2026")). :: 4
+في Python، ناتج print(f"Average is {(15 + 23) / 2:.2f}"). :: Average is 19.00
+في Python، ناتج print(f"{2.345:.1f}"). :: 2.3
+في Python، ناتج print(f"{9.5:.2f}"). :: 9.50
+في Python، ناتج x = 7.25 ثم print(f"{x * 2:.1f}"). :: 14.5
+في Python، ناتج print(f"{7:.1f}"). :: 7.0
+في Python، ناتج r = 2 ثم print(f"{3.14159 * r ** 2:.2f}"). :: 12.57
+في Python، ناتج c = 36.6 ثم print(f"{c:.1f} C"). :: 36.6 C
+في Python، ناتج name = "Omar" ثم print(f"Hi {name}!"). :: Hi Omar!
+في Python، ناتج print(f"{10 > 5}"). :: True
+في Python، ناتج print(f"{len('Lina')} letters"). :: 4 letters
+في Python، ناتج a, b = 6, 8 ثم print(f"{a} * {b} = {a * b}"). :: 6 * 8 = 48
+في Python، ناتج print("Total:", 15 + 23). :: Total: 38
+في Python، ناتج x = 4 # explain ثم print(x). :: 4
+في Python، ناتج السطر # print("hi") وحده. :: لا شيء (إنه تعليق)
+في Python، ناتج x = "5" ثم x = 5 ثم print(type(x)). :: <class 'int'>
+في Python، ناتج print(type(7 / 2)). :: <class 'float'>
+في Python، ناتج print(float(input())) إذا كتب المستخدم 4. :: 4.0
+في Python، ناتج print(int(input()) + 10) إذا كتب المستخدم 32. :: 42
+في Python، ناتج print(len("Hi") == 2). :: True
+في Python، ناتج passed = True ثم print(type(passed)). :: <class 'bool'>
+في Python، ناتج print(type(1_000)). :: <class 'int'>
+في Python، ناتج a, b = "Ada", 36 ثم print(a, b). :: Ada 36
+في Python، ناتج x = 10 ثم x = x + 5 ثم print(x). :: 15
+في Python، ناتج first = "Sara" ثم last = "Ali" ثم print(first + " " + last). :: Sara Ali
+في Python، ناتج print("2" + "3") وناتج print(2 + 3). :: 23 و5
+في Python، ناتج print(type(len("Ada"))). :: <class 'int'>
+في Python، ناتج print(2 ** 5). :: 32
+في Python، ناتج x = 3 ثم x = x ** 2 ثم print(x). :: 9
+في Python، ناتج print(f"{5 / 2:.2f}"). :: 2.50
+في Python، الناتج عندما temperature = 25 في: if temperature > 30: وتحته print("It is hot") مُزاحًا، ثم print("Always runs") دون إزاحة. :: Always runs
+في Python، ناتج print(int(input("n: ")) * 3) إذا كتب المستخدم 7، دون احتساب الموجّه. :: 21
+في Python، ناتج age = input() إذا كتب المستخدم 20، ثم print(age + "1"). :: 201
+في Python، ناتج age = int(input()) إذا كتب المستخدم 20، ثم print(age + 1). :: 21
+في Python، ناتج print(type(input())) إذا كتب المستخدم 42. :: <class 'str'>
+في Python، ناتج PI = 3.14159 ثم PI = 3 ثم print(PI). :: 3 (الأحرف الكبيرة ALL_CAPS لا تمنع التغيير)
+في Python، ناتج PI = 3.14159 ثم r = 10 ثم print(f"{PI * r ** 2:.1f}"). :: 314.2
+## 400
+في Python، ناتج print(len("Hello" + ", " + "Sara")). :: 11
+في Python، ناتج print(chr(ord("A") + len("Omar"))). :: E
+في Python، ناتج x = 4 ثم x = x * 2.5 ثم print(x). :: 10.0
+في Python، ناتج a, b = "3", "4" ثم print(a + b, int(a) + int(b)). :: 34 7
+في Python، ناتج a, b = 2.5, 4 ثم print(f"{a} x {b} = {a * b}"). :: 2.5 x 4 = 10.0
+في Python، ناتج print(f"{len('Ada') * 2.5:.2f}"). :: 7.50
+في Python، ناتج print(type(9 ** 0.5)). :: <class 'float'>
+في Python، ناتج n = input() إذا كتب المستخدم 12، ثم print(n + n). :: 1212
+في Python، ناتج n = int(input()) إذا كتب المستخدم 12، ثم print(n + n). :: 24
+في Python، ناتج n = float(input()) إذا كتب المستخدم 12، ثم print(n + n). :: 24.0
+في Python، ناتج print(type(len("hi") > 1)). :: <class 'bool'>
+في Python، ناتج print(1_000 == 1000). :: True
+في Python، ناتج print((2 ** 10) > 1_000). :: True
+في Python، ناتج x = 5 ثم y = x ثم x = "hi" ثم print(y). :: 5
+في Python، ناتج print(f"{(7 + 8) / 2:.1f}"). :: 7.5
+في Python، ناتج print(f"{(10 + 15 + 20) / 3:.2f}"). :: 15.00
+في Python، ناتج print(f"Area is {3.14159 * 5 ** 2:.2f}"). :: Area is 78.54
+هل _2names معرِّف صالح في Python؟ :: نعم (يبدأ بشرطة سفلية)
+هل total$ معرِّف صالح في Python؟ :: لا ($ ليس حرفًا ولا رقمًا ولا شرطة سفلية)
+في Python، كم من هذه معرِّفات صالحة: grade2 و2grade و_grade وgrade 2؟ :: 2 (grade2 و_grade)
+في Python، ناتج print("Ada", 36, 2.5, True). :: Ada 36 2.5 True
+في Python، ناتج print(ord("A") * 2). :: 130
+في Python، ناتج print(len("Ada" + " Lovelace")). :: 12
+في Python، ناتج print(chr(ord("M") + 1)). :: N
+في Python، ناتج print(type(ord("A")), type(chr(65))). :: <class 'int'> <class 'str'>
+في Python، ناتج print(chr(ord("A") + 25)). :: Z
+في Python، ناتج print(len(chr(65))). :: 1
+في Python، ناتج a, b = 15, 23 ثم print(f"{a}{b}"). :: 1523
+في Python، ناتج first, last = "Ada", "Lovelace" ثم print(f"{last}, {first}"). :: Lovelace, Ada
+في Python، ناتج x = 10 ثم x = x / 4 ثم print(x). :: 2.5
+في Python، ناتج x = "5" ثم x = int(x) ثم x = x * 3 ثم print(x). :: 15
+في Python، ناتج x = 3 ثم x = x + 0.5 ثم print(x, type(x)). :: 3.5 <class 'float'>
+في Python، ناتج print(type("3.14")). :: <class 'str'>
+في Python، ناتج print(float(input()) + 1) إذا كتب المستخدم 3.5. :: 4.5
+في Python، ناتج print("Hello", "Sara" + "!"). :: Hello Sara!
+في Python، ناتج print("Sum:", 2 + 3, "Product:", 2 * 3). :: Sum: 5 Product: 6
+في Python، ناتج print(len("Hello, world!")). :: 13
+في Python، ناتج print(f"{len('Lovelace') / 2:.1f}"). :: 4.0
+في Python، ناتج x = 7 ثم print(f"{x} / 2 = {x / 2}"). :: 7 / 2 = 3.5
+في Python، ناتج print(f"{1_000_000 / 8:.2f}"). :: 125000.00
+في Python، عدد الأسطر التي يعرضها print("a", "b") ثم print("c") ثم print("d", "e", "f"). :: 3 (سطر لكل print)
+في Python، ناتج x = 4 ثم x = "four" ثم print(x, len(x)). :: four 4
+في Python، الناتج عندما temperature = 35 في: if temperature > 30: وتحته print("It is hot") وprint("Drink water") مُزاحين، ثم print("Always runs") دون إزاحة. :: It is hot وDrink water وAlways runs (3 أسطر)
+في Python، ناتج x = 4  # double it، ثم print(x * 2)  # show it. :: 8
+في Python، ناتج برنامج ليس فيه سوى ملاحظة بين علامات تنصيص ثلاثية يليها print("done"). :: done
+في Python، ناتج MAX_STUDENTS = 50 ثم MAX_STUDENTS = MAX_STUDENTS + 10 ثم print(MAX_STUDENTS). :: 60
+في Python، ناتج SPEED_OF_LIGHT = 299_792_458 ثم print(SPEED_OF_LIGHT). :: 299792458
+في Python، ناتج a, b = 15, 23 ثم avg = (a + b) / 2 ثم print(f"Average is {avg:.1f}"). :: Average is 19.0
+في Python، ناتج a, b, c = 4, 5, 6 ثم print(f"{(a + b + c) / 3:.2f}"). :: 5.00
+في Python، ناتج print(ord("A") == 65, chr(66) == "B"). :: True True
+## 500
+في Python، ناتج print(chr(ord("A") + len("Lovelace"))). :: I
+في Python، ناتج print(chr(ord("A") + (len("Ada") * 2))). :: G
+في Python، ناتج print(ord("D") + ord("A"))، بالعدّ من ord("A") = 65. :: 133
+في Python، ناتج a = input() ثم b = int(input())، والمستخدم يكتب 7 في المرتين، ثم print(a + a, b + b). :: 77 14
+في Python، ناتج x = input() إذا كتب المستخدم 2.5، ثم print(float(x) * 4). :: 10.0
+في Python، ناتج x = int(input()) إذا كتب المستخدم 9، ثم print(f"{x / 2:.2f}"). :: 4.50
+في Python، ناتج a, b = 15, 23 ثم a = b ثم b = a ثم print(a, b). :: 23 23
+في Python، ناتج x = 5 ثم y = x ثم y = y + 1 ثم print(x, y). :: 5 6
+في Python، ناتج x = "4" ثم y = int(x) + 0.5 ثم print(y, type(y)). :: 4.5 <class 'float'>
+في Python، ناتج a, b = 15, 23 ثم print(len(f"{a} + {b} = {a + b}")). :: 12
+في Python، ناتج print(len(f"Average is {19:.2f}")). :: 16
+في Python، ناتج print(f"{2 ** 10:.2f}"). :: 1024.00
+في Python، ناتج print(2 ** 64). :: 18446744073709551616
+في Python، ناتج print(len("Ada" + " " + "Lovelace") + len("Sara")). :: 16
+في Python، ناتج print(type(2 ** 100 + 0.5)). :: <class 'float'>
+هل For معرِّف صالح في Python، علمًا أن for كلمة محجوزة وأن الأسماء تميّز بين الأحرف الكبيرة والصغيرة؟ :: نعم
+في Python، المعرِّف الصالح الوحيد بين 2nd_place وsecond-place وsecond place و_2nd_place. :: _2nd_place
+في Python، كم من class وClass وmy_class وmy class معرِّفات صالحة؟ :: 2 (Class وmy_class)
+في Python، ناتج x = 5 ثم x = "hi" ثم print(x + "!", len(x)). :: hi! 2
+في Python، ناتج PI = 3.14159 ثم PI = PI * 2 ثم print(f"{PI:.2f}"). :: 6.28
+في Python، الناتج عندما temperature = 30 في: if temperature > 30: وتحته print("It is hot") مُزاحًا، ثم print("Always runs") دون إزاحة. :: Always runs (لأن 30 > 30 قيمتها False)
+في Python، ناتج print("Ada", "Lovelace", len("Ada" + "Lovelace")). :: Ada Lovelace 11
+في Python، ناتج print(ord(chr(66)) + 1). :: 67
+في Python، ناتج print(chr(ord(chr(65)) + 1)). :: B
+في Python، ناتج x = int(input()) ثم y = float(input())، والمستخدم يكتب 5 في المرتين، ثم print(x, y, type(x + y)). :: 5 5.0 <class 'float'>
+في Python، ناتج r = 2.5 ثم print(f"{3.14159 * r ** 2:.2f}"). :: 19.63
+في Python، ناتج c = 21.36 ثم print(f"{c:.1f} C"). :: 21.4 C
+في Python، ناتج name = input("Your name: ") إذا كتب المستخدم Omar، ثم print("Hello", name, "has", len(name), "letters"). :: Hello Omar has 4 letters
+في Python، ناتج age = int(input("Your age: ")) إذا كتب المستخدم 19، ثم print("In 10 years you are", age + 10). :: In 10 years you are 29
+في Python، ناتج print(chr(72) + chr(73))، بالعدّ من chr(65) = "A". :: HI
+في Python، ناتج print(ord("E"))، بالعدّ من ord("A") = 65. :: 69
+في Python، ناتج print(chr(90))، بالعدّ من chr(65) = "A". :: Z
+في Python، ناتج x = 1_000 ثم x = x * 1_000 ثم print(x). :: 1000000
+في Python، ناتج x = 2 ثم x = x ** 10 ثم print(x > 1_000). :: True
+في Python، ناتج print(10 > 20, 3 == 3, type(3 == 3)). :: False True <class 'bool'>
+في Python، ناتج print(len("True"), type("True")). :: 4 <class 'str'>
+في Python، ناتج greeting = 'Hello' ثم name = "Ada" ثم print(greeting + ", " + name + "!"). :: Hello, Ada!
+في Python، ناتج price = 19.99 ثم print(f"{price * 3:.2f}"). :: 59.97
+في Python، ناتج count = 42 ثم price = 19.99 ثم print(type(count * price)). :: <class 'float'>
+في Python، ناتج a = 1 ثم b = a ثم a = 2 ثم print(b). :: 1
+في Python، ناتج count, price = 42, 19.99 ثم print(f"{count} items cost {count * price:.2f}"). :: 42 items cost 839.58
+في Python، ناتج big = 2 ** 100 ثم print(big == 2 ** 100, type(big)). :: True <class 'int'>
+في Python، ناتج print(f"{(2 ** 10) / 1_000:.2f}"). :: 1.02
+في Python، ناتج x = 4 ثم x = x / 2 ثم x = x ** 2 ثم print(x). :: 4.0
+في Python، ناتج n = int(input()) إذا كتب المستخدم 7، ثم print(f"{n} squared is {n ** 2} and half is {n / 2}"). :: 7 squared is 49 and half is 3.5
+في Python، ناتج x = "Ada" ثم y = x + x ثم print(len(y), y). :: 6 AdaAda
+في Python، ناتج print(len(f"{3.14159:.2f}")). :: 4
+في Python، ناتج print(len(f"{1000000 * 2}")). :: 7
+في Python، ناتج x = float(input()) إذا كتب المستخدم 7، ثم print(x, type(x)). :: 7.0 <class 'float'>
+في Python، ناتج a, b = 15, 23 ثم a = a + b ثم print(a, b, a + b). :: 38 23 61

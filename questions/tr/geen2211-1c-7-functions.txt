@@ -1,0 +1,261 @@
+# Turkish for geen2211-1c-7-functions.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: C: Fonksiyonlar
+## 100
+C'de her çağrıldığında belirli, iyi tanımlanmış bir görevi yerine getiren program parçası. :: Fonksiyon
+C'de her programın çalışmaya başladığı fonksiyon. :: main
+C'de A fonksiyonu B fonksiyonunu çağırıyorsa A'nın adı. :: Çağıran fonksiyon (caller)
+C'de A fonksiyonu B fonksiyonunu çağırıyorsa B'nin adı. :: Çağrılan fonksiyon
+C'de bir fonksiyondan çağırana değer geri gönderen deyim. :: return
+C'de hiçbir şey döndürmeyen fonksiyonun dönüş türü. :: void
+C'de bir fonksiyon çağrısının parantezleri içine yazılan değerler. :: Argümanlar (gerçek parametreler)
+C'de bir fonksiyon tanımının ilk satırında listelenen değişkenler. :: Biçimsel parametreler (formal parameters)
+C'de bir fonksiyon tanımının iki kısmı: ilk satır ve bu. :: Gövde
+C'de tanımı görülmeden önce derleyiciye fonksiyonun adını, dönüş türünü ve parametre türlerini bildiren bildirim. :: Fonksiyon prototipi
+C'de bir fonksiyon prototipini bitiren noktalama işareti. :: Noktalı virgül
+C'de bir fonksiyonun return deyimiyle geri gönderebileceği değer sayısı. :: Bir
+C'de kendi kendini çağıran fonksiyon. :: Özyinelemeli (recursive) fonksiyon
+C'de bir fonksiyonun içinde bildirilen ve yalnızca orada bilinen değişkenler. :: Yerel değişkenler
+C'de tüm fonksiyonların, hatta main'in de dışında bildirilen değişkenler. :: Genel (global) değişkenler
+C'de programın bir değişkenin kullanılabildiği kısmı. :: Kapsam (scope)
+C'de bir fonksiyona argümanın değerinin bir kopyasını aktarmak. :: Değerle çağırma (call by value)
+C'de fonksiyonun değiştirebilmesi için asıl değişkenin adresini aktarmak. :: Başvuruyla çağırma (call by reference)
+C'de C dilinin doğrudan desteklediği tek parametre aktarma yöntemi. :: Değerle çağırma
+C'de slaytların başvuruyla çağırmayı doğrudan destekleyen dil olarak andığı akraba dil. :: C++
+C'de kütüphane fonksiyonlarının prototiplerini tutan, .h ile biten dosyalar. :: Başlık dosyaları (header files)
+C'de bir başlık dosyasını yükleyen yönerge. :: #include
+C'de Fonksiyonlar slaytlarının, kütüphane prototiplerini içeren başlıklara örnek gösterdiği iki standart başlık dosyası. :: <stdlib.h> ve <math.h>
+C'de kod derlenmeden önce # ile başlayan satırları işleyen araç. :: Önişlemci (preprocessor)
+C'de #include ve #define gibi komutların adı. :: Önişlemci yönergeleri
+C'de slaytlara göre #include dışında ileride incelenecek diğer önişlemci yönergesi. :: #define
+C'de my.h adlı kendi başlık dosyanızı yükleyen satır. :: #include "my.h"
+C'de standart stdio.h başlığını yükleyen satır. :: #include <stdio.h>
+C'de karekök hesaplayan math.h kütüphane fonksiyonu. :: sqrt
+C'de biçimli çıktı yazdıran stdio.h kütüphane fonksiyonu. :: printf
+C'de her programda bulunması gereken main adlı fonksiyon sayısı. :: Tam olarak bir
+C'de bir fonksiyon başka bir fonksiyonun içinde tanımlanabilir mi? :: Hayır (tüm tanımlar ayrıdır)
+C'de A'nın B'yi, B'nin de C'yi çağırmasının adı. :: İç içe fonksiyon çağrıları
+C'de iç içe çağrı zincirinde en son çağrılan fonksiyonun ilk yaptığı şey. :: Geri döner
+C'de bir fonksiyonun iç ayrıntılarını onu kullanan koddan gizlemek. :: Soyutlama
+C'de her biri tek bir iş yapan ayrı fonksiyonlardan kurulan programı anlatan sözcük. :: Modüler
+C'de fonksiyon prototiplerinin programda genellikle yazıldığı yer. :: En başta, tüm fonksiyonlardan (main dahil) önce
+C'de bir fonksiyon tanımında fonksiyon adından önce gelen ilk öğe. :: Dönüş değeri türü
+C'de bir fonksiyonun parametresinin o fonksiyon içindeki değişken türü. :: Yerel
+C'de bir fonksiyonun yerel değişkenlerinin yok olduğu an. :: Fonksiyon geri döndüğünde
+C'de myfunc'ı radius ile çağırıp sonucu area'ya kaydeden deyim. :: area = myfunc(radius);
+C'de float myfunc(float r) fonksiyonunun dönüş türü. :: float
+C'de int gcd(int A, int B) fonksiyonunun parametre sayısı. :: 2
+C'de bir prototipin isteğe bağlı olan ve derleyicinin yok saydığı kısmı. :: Parametre adları
+C'de void div7(int number) fonksiyonunun parametre adı olmadan yazılmış prototipi. :: void div7(int);
+C'de return deyiminin iki görevi: bir değer döndürmek ve bu. :: Fonksiyonu bitirmek (denetimi çağırana geri vermek)
+C'de değersiz, yalın return; kullanabilmek için fonksiyonun sahip olması gereken dönüş türü. :: void
+C'de bir fonksiyon çağrısında argümanları ayıran noktalama işareti. :: Virgül
+C'de biçimli girdi okuyan stdio.h kütüphane fonksiyonu. :: scanf
+C'de sqrt ve printf gibi hazır fonksiyonların adı. :: Kütüphane fonksiyonları
+
+## 200
+C'de int sq(int x) { return x * x; } ile printf("%d", sq(4)); kodunun çıktısı. :: 16
+C'de int add(int a, int b) { return a + b; } ile printf("%d", add(3, 9)); kodunun çıktısı. :: 12
+C'de doğru yazılmış bir gcd fonksiyonunun gcd(12, 18) için döndürdüğü değer. :: 6
+C'de myfunc 3.14159 * r * r döndürüyorsa myfunc(1.0) çağrısının döndürdüğü değer. :: 3.14159
+C'de bir faktöriyel fonksiyonunun fact(5) için döndürdüğü değer. :: 120
+C'de fact(n) / fact(r) / fact(n - r) olarak hesaplanan ncr(5, 2) değeri. :: 10
+C'de main hi(); hi(); çağırınca void hi(void) { printf("Hi"); } fonksiyonunun çıktısı. :: HiHi
+C'de int twice(int x) { return 2 * x; } ile printf("%d", twice(twice(3))); kodunun çıktısı. :: 12
+C'de int f(int x) { return x + 1; } ile printf("%d", f(f(f(0)))); kodunun çıktısı. :: 3
+C'de f(g(x) + y) geçerli bir çağrı mıdır? :: Evet (gerçek parametreler ifade olabilir)
+C'de gerçek parametreleri biçimsel parametrelerle eşleştirme kuralı. :: Her birine bir tane, konuma göre eşleşir
+C'de çağrı int 7 aktarınca float parametrenin aldığı değer. :: 7.0 (otomatik dönüştürülür)
+C'de çağrı 7.9 aktarınca int parametrenin aldığı değer. :: 7 (kesir kısmı atılır)
+C'de void change(int x) { x = 99; } ile int a = 5; change(a); printf("%d", a); kodunun çıktısı. :: 5
+C'de int change(int x) { x = x / 2; return x; } ile int a = 10, b = change(a); printf("%d %d", a, b); kodunun çıktısı. :: 10 5
+C'de iki int parametresini yer değiştiren interchange(x, y) fonksiyonunun çağıranın x ve y'sini değiştirmemesinin nedeni. :: Değerle çağırma: kopyaları değiştirir
+C'de slaytlardaki void div7(int n) fonksiyonunun div7(50) için yazdırdığı. :: 50 not divisible by 7
+C'de n % 7 == 0 iken flag = 0, aksi hâlde 1 yapan slayttaki int div7(int n) fonksiyonunun div7(42) için döndürdüğü değer. :: 0
+C'de genel int A = 1; ve void myProc(void) { A = 2; } varken main myProc() çağırıp sonra A'yı yazdırınca çıktı. :: 2
+C'de genel int A = 1; ve void myProc(void) { int A = 2; } varken main myProc() çağırıp sonra A'yı yazdırınca çıktı. :: 1
+C'de aynı adlı bir yerel değişkenin kendi bloğu içinde genel değişken üzerindeki etkisi. :: Onu gizler
+C'de fonksiyon başlığında A adlı bir int dizisi için yazılan biçimsel parametre. :: int A[]
+C'de bir fonksiyon çağrısında dizi argümanının yazılışı. :: Yalnızca adı, köşeli parantez olmadan
+C'de derleyicinin float x[100] parametresindeki 100 ile yaptığı. :: Yok sayar
+C'de bir fonksiyona aktarıldığında dizi adının temsil ettiği değer. :: İlk elemanının adresi
+C'de doğru mu yanlış mı: bir dizi parametresinin elemanlarını değiştiren fonksiyon çağıranın dizisini de değiştirir. :: Doğru
+C'de slaytlardaki compute_and_print_itax fonksiyonunun 40000 gelir için yazdırdığı. :: Income tax = Nil
+C'de int sign(int x) { if (x > 0) return 1; if (x < 0) return -1; return 0; } ile printf("%d", sign(-8)); kodunun çıktısı. :: -1
+C'de void div7(int n) { if (n % 7 == 0) printf("yes"); else printf("no"); } ile div7(49); kodunun çıktısı. :: yes
+C'de iki int alıp bir int döndüren gcd fonksiyonunun prototipi. :: int gcd(int, int);
+C'de slaytlardaki compute_and_print_itax fonksiyonunun 55000 gelir için 0.1*(income-50000) ile hesapladığı vergi. :: 500
+C'de prototip kullanılmayan bir dosyada main()'in genellikle bulunduğu yer. :: En sonda, çağırdığı fonksiyonlardan sonra
+C'de slaytlardaki int prime(int x) fonksiyonunun x = 9 için test'te döndürdüğü değer. :: 1 (asal değil)
+C'de circle_area, radius = d/2.0 yapıp 3.14*radius*radius döndürüyorsa circle_area(2.0) değeri. :: 3.14
+C'de int cube(int n) { return n * n * n; } ile printf("%d", cube(3)); kodunun çıktısı. :: 27
+C'de double half(double x) { return x / 2; } ile printf("%.1f", half(5)); kodunun çıktısı. :: 2.5
+C'de int half(int x) { return x / 2; } ile printf("%d", half(5)); kodunun çıktısı. :: 2
+C'de int f(void) { return 1; printf("X"); return 2; } ile printf("%d", f()); kodunun çıktısı. :: 1
+C'de double area(double r) { return (3.14*r*r); } fonksiyonunun area(10.0) için döndürdüğü değer. :: 314.0
+C'de int isEven(int n) { return n % 2 == 0; } ile printf("%d", isEven(10)); kodunun çıktısı. :: 1
+C'de sqrt(49.0) değeri. :: 7.0
+C'de int sum(int a, int b) { return a + b; } ile printf("Sum = %d", sum(sum(1, 2), 3)); kodunun çıktısı. :: Sum = 6
+C'de n 0 iken for (i=1; i<=n; i++) döngüsü temp = 1 bırakan slayttaki fact ile ncr(7, 0) değeri. :: 1
+C'de a = 7 ve slayttaki int change(int x) x = x / 2 yapıp x'i döndürürken b'nin b = change(a) ile aldığı değer. :: 3
+C'de m = 5 iken slaytlardaki for (i=1; i<=m; i+=2) döngüsünde main'in ncr'ı kaç kez çağırdığı. :: 3 (i = 1, 3, 5)
+C'de void show(int n) { printf("%d", n); n = n + 1; printf("%d", n); } ile int a = 4; show(a); printf("%d", a); kodunun çıktısı. :: 454
+C'de int sum(int n) { int s = 0, i; for (i = 1; i <= n; i++) s += i; return s; } ile printf("%d", sum(4)); kodunun çıktısı. :: 10
+C'de void line(int n) { int i; for (i = 0; i < n; i++) printf("-"); } ile line(3); line(2); kodunun çıktısı. :: ----- (5 tire)
+C'de float myfunc(float r) { float a; a = 3.14159 * r * r; return a; } ile printf("%.2f", myfunc(3)); kodunun çıktısı. :: 28.27
+C'de int f(int x) { return x * 10; } ile printf("%d", f(2) + f(3)); kodunun çıktısı. :: 50
+
+## 300
+C'de int fact(int n) { int t = 1, i; for (i = 1; i <= n; i++) t *= i; return t; } ile printf("%d", fact(6)); kodunun çıktısı. :: 720
+C'de faktöriyellerle hesaplanan ncr(6, 3) değeri. :: 20
+C'de int isPrime(int x) { int i; for (i = 2; i * i <= x; i++) if (x % i == 0) return 0; return x > 1; } ile printf("%d%d%d", isPrime(1), isPrime(9), isPrime(13)); kodunun çıktısı. :: 001
+C'de slaytlardaki int prime(int x) fonksiyonunun while döngüsünde bölen denemeye devam ettiren koşul. :: (i <= sqrt(x)) && (test == 0)
+C'de int f(int n) { if (n == 0) return 0; return n + f(n - 1); } ile printf("%d", f(5)); kodunun çıktısı. :: 15
+C'de slaytlardaki compute_and_print_itax fonksiyonunun 100000 gelir için hesapladığı gelir vergisi. :: 9000 (0.2*(100000-60000)+1000)
+C'de slaytlardaki compute_and_print_itax fonksiyonunun erken bitirmek için kullandığı return; deyimi sayısı. :: 3
+C'de slaytlardaki asal sayı programının (j 3'ten başlayıp j <= numb iken) numb = 10 okuyunca asal olarak bildirdiği sayılar. :: 3, 5 ve 7
+C'de slaytlardaki prime(x) fonksiyonunun x = 25 için döndürdüğü test değeri. :: 1
+C'de slaytlardaki prime(x) içindeki while gövdesinin x = 7 için kaç kez çalıştığı. :: 1 (yalnızca i = 2, çünkü 3 > sqrt(7))
+C'de void square(int x[], int n) { int i; for (i = 0; i < n; i++) x[i] *= x[i]; } ile int A[] = {1, 2, 3}; square(A, 3); printf("%d", A[2]); kodunun çıktısı. :: 9
+C'de void f(int a[], int b) { a[2] = 10; b = 10; } ile int A[] = {1, 2, 3}, B[] = {1, 2, 3}; f(A, B[2]); printf("%d %d", A[2], B[2]); kodunun çıktısı. :: 10 3
+C'de bir dizi adını fonksiyona aktarmanın başvuruyla çağırma gibi davranmasının nedeni. :: Fonksiyon dizinin başlangıç adresini alır
+C'de int minimum(int x[], int n) { int m = 99999, i; for (i = 0; i < n; i++) if (x[i] < m) m = x[i]; return m; } ile int A[] = {7, 3, 9}; printf("%d", minimum(A, 3)); kodunun çıktısı. :: 3
+C'de average, float dizisi x = {2, 4, 9} için ortalamayı döndürürken printf("%.1f", average(3, x)); kodunun çıktısı. :: 5.0
+C'de int f(int x) { return x * 2; } int g(int x) { return f(x) + 1; } ile printf("%d", g(f(3))); kodunun çıktısı. :: 13
+C'de dizi üzerinde çalışan bir fonksiyonun genellikle bir boyut parametresi de almasının nedeni. :: Dizinin uzunluğunu işaretçiden bulamaz
+C'de slaytlardaki int fact(int n) ile printf("%d", fact(3) + fact(4)); kodunun çıktısı. :: 30
+C'de int counter(void) { int c = 0; c++; return c; } fonksiyonunun üçüncü çağrısının sonucu. :: 1
+C'de slaytlardaki ncr programının m = 3 ve n = 4 okuyup i = 1, 3 için ncr(n, i) toplayınca yazdırdığı sonuç satırı. :: Result: 8
+C'de genel int x = 5; ve void f(void) { x++; } varken main f(); f(); printf("%d", x); çalıştırınca çıktı. :: 7
+C'de genel int x = 5; ve void f(int x) { x++; } varken main f(x); printf("%d", x); çalıştırınca çıktı. :: 5
+C'de int f(int a, int b) { return a - b; } ile int x = 3, y = 8; printf("%d", f(y, x)); kodunun çıktısı. :: 5
+C'de void p(int n) { if (n == 0) return; printf("%d", n); p(n - 1); } ile p(3); kodunun çıktısı. :: 321
+C'de void p(int n) { if (n == 0) return; p(n - 1); printf("%d", n); } ile p(3); kodunun çıktısı. :: 123
+C'de genel int A; ve void myProc() { int A = 2; printf("%d", A); } varken main A = 1; myProc(); printf("%d", A); çalıştırınca çıktı. :: 21
+C'de double area(double r) { return 3.14159 * r * r; } ile printf("%.2f", area(2)); kodunun çıktısı. :: 12.57
+C'de main x = 10 ve y = 5 aktarınca slaytlardaki interchange(x, y) fonksiyonunun yazdırdığı F2 satırı. :: F2: x = 5, y = 10
+C'de bir void fonksiyonun ortasındaki yalın return; deyiminin etkisi. :: Fonksiyonu erken bitirir
+C'de int f(int x) { if (x > 10) return 1; else if (x > 5) return 2; return 3; } ile printf("%d%d%d", f(20), f(7), f(1)); kodunun çıktısı. :: 123
+C'de slaytlardaki void square(int x[], int size) ile int a[] = {2, 3, 4}; square(a, 2); printf("%d", a[1] + a[2]); kodunun çıktısı. :: 13
+C'de min = 99999 ile başlayan slayttaki int minimum(int x[], int size) ile int a[] = {40, 15, 8, 22}; printf("%d", minimum(a, 2)); kodunun çıktısı. :: 15
+C'de int f(int x) { return x * x; } ile printf("%d", f(2 + 3)); kodunun çıktısı. :: 25
+C'de double circle_area(double d) { double radius, area; radius = d/2.0; area = 3.14*radius*radius; return (area); } ile printf("%.2f", circle_area(4.0)); kodunun çıktısı. :: 12.56
+C'de int f(int x) { return x * x; } int g(int x) { return x + 1; } ile int x = 2, y = 3; printf("%d", f(g(x) + y)); kodunun çıktısı. :: 36
+C'de int f(int a, int b) { return a * 10 + b; } ile printf("%d", f(f(1, 2), 3)); kodunun çıktısı. :: 123
+C'de ncr(5, 2) fact(n) / fact(r) / fact(n - r) döndürürken fact'in kaç kez çağrıldığı. :: 3
+C'de float average(int a, float x[]) { int i; float sum = 0; for (i = 0; i < a; i++) sum = sum + x[i]; return sum / a; } ile float list[] = {2.0, 3.0, 7.0, 4.0}; printf("%.1f", average(3, list)); kodunun çıktısı. :: 4.0
+C'de slaytlardaki int div7(int n) (7'ye bölünüyorsa flag 0, değilse 1) ile printf("%d%d%d", div7(14), div7(15), div7(70)); kodunun çıktısı. :: 010
+C'de slaytlardaki örnekte ncr() içindeki n ile fact() içindeki n arasındaki ilişki. :: Farklıdırlar, ayrı yerel değişkenlerdir
+C'de genel bir değişkenin kapsamı. :: Tüm program (bildirildiği yerden itibaren)
+C'de int A = 1; { int A = 3; } printf("%d", A); kodunun çıktısı. :: 1
+C'de int A = 1; { A = 3; } printf("%d", A); kodunun çıktısı. :: 3
+C'de slaytlardaki void f(int A[], int B) { A[2] = 10; B = 10; } ile int A[] = {1, 2, 3, 4, 5}, B[] = {1, 2, 3, 4, 5}; f(B, A[2]); printf("%d %d", A[2], B[2]); kodunun çıktısı. :: 3 10
+C'de iki değerli bir max kullanan int max3(int a, int b, int c) { return max(max(a, b), c); } ile max3(4, 11, 7) çıktısı. :: 11
+C'de void f(char s[]) { s[0] = 'X'; } ile char t[] = "cat"; f(t); printf("%s", t); kodunun çıktısı. :: Xat
+C'de int len(char s[]) { int i = 0; while (s[i]) i++; return i; } ile printf("%d", len("Engineering")); kodunun çıktısı. :: 11
+C'de void f(int a) { printf("%d", a); } ile f(5 / 2 * 2); kodunun çıktısı. :: 4
+C'de double f(int a) { return a / 2; } ile printf("%.1f", f(5)); kodunun çıktısı. :: 2.0
+C'de int f(double a) { return a * 2; } ile printf("%d", f(2.7)); kodunun çıktısı. :: 5
+
+## 400
+C'de int f(int n) { if (n <= 0) return 0; return n % 2 + f(n / 2); } ile printf("%d", f(13)); kodunun çıktısı. :: 3
+C'de void b(int n) { if (n > 1) b(n / 2); printf("%d", n % 2); } ile b(10); kodunun çıktısı. :: 1010
+C'de int f(int n) { if (n < 10) return n; return f(n / 10); } ile printf("%d", f(4821)); kodunun çıktısı. :: 4
+C'de int r(int n, int acc) { if (n == 0) return acc; return r(n / 10, acc * 10 + n % 10); } ile printf("%d", r(1234, 0)); kodunun çıktısı. :: 4321
+C'de int fib(int n) { if (n < 2) return n; return fib(n - 1) + fib(n - 2); } iken ilki de sayılarak fib(5)'in yaptığı toplam çağrı sayısı. :: 15
+C'de genel int count = 0; ve int f(int n) { count++; if (n < 2) return n; return f(n - 1) + f(n - 2); } varken f(4); printf("%d", count); çıktısı. :: 9
+C'de void f(int n) { if (n == 0) return; printf("%d", n); f(n - 1); printf("%d", n); } ile f(3); kodunun çıktısı. :: 321123
+C'de void f(int x, int y) { x = x + y; y = x - y; x = x - y; printf("%d%d", x, y); } ile int a = 1, b = 2; f(a, b); printf("%d%d", a, b); kodunun çıktısı. :: 2112
+C'de genel int x = 10; ve int f(void) { return x++; } varken main printf("%d ", f()); printf("%d", x); çalıştırınca çıktı. :: 10 11
+C'de genel int x = 1; ve void f(void) { int x = 5; x++; } void g(void) { x += 10; } varken main f(); g(); printf("%d", x); çalıştırınca çıktı. :: 11
+C'de int t() { int n = 10; n--; return n; } ile printf("%d", t()); printf("%d", t()); printf("%d", t()); kodunun çıktısı. :: 999
+C'de void f(int a[], int n) { int i; for (i = 0; i < n; i++) a[i] += i; } ile int A[] = {5, 5, 5}; f(A, 3); f(A, 3); printf("%d%d%d", A[0], A[1], A[2]); kodunun çıktısı. :: 579
+C'de int inc(int a) { a++; return a; } ile int a = 0; a = inc(a); a = inc(a); inc(a); printf("%d", a); kodunun çıktısı. :: 2
+C'de int f(int a, int b) { a = a + b; b = b + a; return b; } ile int x = 2, y = 3, z; z = f(x, y); printf("%d %d %d", x, y, z); kodunun çıktısı. :: 2 3 8
+C'de int grade(int m) { if (m >= 90) return 4; if (m >= 80) return 3; return 2; } ile printf("%d%d%d", grade(95), grade(80), grade(79)); kodunun çıktısı. :: 432
+C'de genel int A; void myProc() { A = A * 3; } void other() { int A = 7; A = A + 1; } varken main A = 2; other(); myProc(); printf("%d", A); çalıştırınca çıktı. :: 6
+C'de int sum(int, int); int main() { printf("%d", sum(sum(2, 3), sum(4, 5))); } int sum(int a, int b) { return a + b; } kodunun çıktısı. :: 14
+C'de int f(int a, int b) { if (b == 0) return a; return f(b, a % b); } ile printf("%d", f(17, 5)); kodunun çıktısı. :: 1
+C'de slaytlardaki ncr ve fact ile printf("%d", ncr(6, 2) - ncr(6, 4)); kodunun çıktısı. :: 0
+C'de int h(int n) { if (n == 1) return 0; if (n % 2) return 1 + h(3 * n + 1); return 1 + h(n / 2); } ile printf("%d", h(6)); kodunun çıktısı. :: 8
+C'de int sum(int a[], int n) { if (n == 0) return 0; return a[n - 1] + sum(a, n - 1); } ile int A[] = {3, 1, 4, 1, 5}; printf("%d", sum(A, 5)); kodunun çıktısı. :: 14
+C'de int f(int n) { if (n == 0) return 1; return 2 * f(n - 1); } ile printf("%d", f(10)); kodunun çıktısı. :: 1024
+C'de main ncr'ı, ncr de fact'i çağırdığında en derin noktada çağrılmış ama henüz dönmemiş fonksiyon sayısı. :: 3 (main, ncr ve fact)
+C'de void f(int n) { if (n <= 0) return; f(n - 2); printf("%d", n); } ile f(7); kodunun çıktısı. :: 1357
+C'de int sq(int x) { return x * x; } int f(int x) { return sq(x) - sq(x - 1); } ile printf("%d", f(10)); kodunun çıktısı. :: 19
+C'de void up(char s[]) { int i; for (i = 0; s[i] != '\0'; i++) if (s[i] == 'a') s[i] = 'A'; } ile char t[] = "banana"; up(t); printf("%s", t); kodunun çıktısı. :: bAnAnA
+C'de int f(int x) { x *= 2; return x; } ile int a = 3; a = f(a) + f(a); printf("%d", a); kodunun çıktısı. :: 12
+C'de int f(int x) { x = x * 2; return x + 1; } ile int a = 3; int b = f(a); b = b + f(b); printf("%d %d", a, b); kodunun çıktısı. :: 3 22
+C'de çağrı f(B) iken int f(int a[]) içindeki a[1]'in gösterdiği eleman. :: B[1], çağıranın kendi elemanı
+C'de void fill(int A[], int n, int v) { int i; for (i = 0; i < n; i++) A[i] = v * i; } ile int B[5]; fill(B, 5, 3); printf("%d", B[4] - B[1]); kodunun çıktısı. :: 9
+C'de int f(int n) { int s = 0; while (n) { s = s * 10 + n % 10; n /= 10; } return s; } ile printf("%d", f(120)); kodunun çıktısı. :: 21
+C'de int f(int a, int b) { if (a > b) return f(a - b, b); if (a == b) return 0; return a; } ile printf("%d%d", f(17, 5), f(15, 5)); kodunun çıktısı. :: 20
+C'de genel int x = 2; ve int f(int x) { return x * 3; } varken main printf("%d", f(x + 1) + x); çalıştırınca çıktı. :: 11
+C'de int f(int n) { int i, c = 0; for (i = 1; i <= n; i++) if (n % i == 0) c++; return c; } fonksiyonunun f(28) için döndürdüğü değer. :: 6
+C'de void show(int a[], int n) { if (n == 0) return; show(a, n - 1); printf("%d", a[n - 1]); } ile int A[] = {7, 8, 9}; show(A, 3); kodunun çıktısı. :: 789
+C'de void show(int a[], int n) { if (n == 0) return; printf("%d", a[n - 1]); show(a, n - 1); } ile int A[] = {7, 8, 9}; show(A, 3); kodunun çıktısı. :: 987
+C'de int f(int n) { if (n == 0) return 1; return n % 10 * f(n / 10); } ile printf("%d", f(234)); kodunun çıktısı. :: 24
+C'de int acc(int n) { int total = 0; total = total + n; return total; } ile int i, s = 0; for (i = 1; i <= 4; i++) s = acc(i); printf("%d", s); kodunun çıktısı. :: 4
+C'de int f(int a, int b) { if (a < b) return a; return b; } ile printf("%d", f(f(5, 3), f(4, 8))); kodunun çıktısı. :: 3
+C'de void f(int n) { int i; for (i = 0; i < n; i++) printf("%d", n); if (n > 1) f(n - 1); } ile f(3); kodunun çıktısı. :: 333221
+C'de int f(int n) { if (n == 1) return 1; return f(n - 1) + 2 * n - 1; } ile printf("%d", f(6)); kodunun çıktısı. :: 36
+C'de int count(char s[], char c) { int i, k = 0; for (i = 0; s[i]; i++) if (s[i] == c) k++; return k; } ile printf("%d", count("mississippi", 's')); kodunun çıktısı. :: 4
+C'de genel int g = 4; ve int f(int g) { g = g * 2; return g; } varken main printf("%d ", f(g)); printf("%d", g); çalıştırınca çıktı. :: 8 4
+C'de void f(int a[], int n) { int i; for (i = 0; i < n; i++) a[i] = a[i] * a[i]; } ile int A[] = {1, 2, 3}; f(A, 3); f(A, 2); printf("%d%d%d", A[0], A[1], A[2]); kodunun çıktısı. :: 1169
+C'de void f(int a[10]) fonksiyonu int B[3] ile f(B) olarak çağrılırsa ne olur? :: Derlenir: 10 yok sayılır
+C'de int f(int x) { if (x > 0) return x; return -x; } ile printf("%d", f(-7) + f(7)); kodunun çıktısı. :: 14
+C'de double avg(int a[], int n) { int s = 0, i; for (i = 0; i < n; i++) s += a[i]; return s / n; } ile int A[] = {1, 2, 4}; printf("%.2f", avg(A, 3)); kodunun çıktısı. :: 2.00 (önce tamsayı bölmesi yapılır)
+C'de double half(int x) { return x / 2.0; } ile printf("%.1f", half(7)); kodunun çıktısı. :: 3.5
+C'de int f(int a) { return a++ + 1; } ile printf("%d", f(5)); kodunun çıktısı. :: 6
+C'de void f(int a, int b) { printf("%d", a - b); } ile int i = 5; f(i, 2 * i); kodunun çıktısı. :: -5
+
+## 500
+C'de int f(int n) { if (n > 100) return n - 10; return f(f(n + 11)); } ile printf("%d", f(99)); kodunun çıktısı. :: 91
+C'de int f(int m, int n) { if (n == 0) return m; return f(n, m % n); } ile printf("%d", f(1071, 462)); kodunun çıktısı. :: 21
+C'de int f(int n) { if (n <= 1) return 1; return f(n - 1) + f(n - 2); } ile printf("%d", f(6)); kodunun çıktısı. :: 13
+C'de void h(int n, char a, char b, char c) { if (n == 0) return; h(n - 1, a, c, b); printf("%c%c ", a, c); h(n - 1, b, a, c); } ile h(2, 'A', 'B', 'C'); kodunun çıktısı. :: AB AC BC
+C'de int f(int n) { int s = 0; s = s + n; return s; } ile int a = f(1); int b = f(2); int c = f(3); printf("%d", a + b + c); kodunun çıktısı. :: 6
+C'de genel int x = 1; ve int f(void) { x *= 2; return x; } varken main int a = f(); a += f(); a += x; printf("%d", a); çalıştırınca çıktı. :: 10
+C'de void f(int x, int y) { x = x + y; y = x - y; x = x - y; } ile int x = 3; f(x, x); printf("%d", x); kodunun çıktısı. :: 3
+C'de int f(int a[], int n) { int m; if (n == 1) return a[0]; m = f(a, n - 1); if (a[n - 1] > m) return a[n - 1]; return m; } ile int A[] = {3, 9, 2, 7}; printf("%d", f(A, 4)); kodunun çıktısı. :: 9
+C'de int f(int n) { if (n <= 2) return 1; return f(n - 1) + f(n - 3); } ile printf("%d", f(7)); kodunun çıktısı. :: 9
+C'de void f(int n) { if (n < 1) return; f(n - 1); printf("%d", n); f(n - 1); } ile f(3); kodunun çıktısı. :: 1213121
+C'de void f(int n) { if (n < 1) return; f(n - 1); printf("%d", n); f(n - 1); } için f(5)'in yazdırdığı rakam sayısı. :: 31
+C'de int f(int n) { if (n == 0) return 0; return (n % 10 == 7) + f(n / 10); } ile printf("%d", f(77177)); kodunun çıktısı. :: 4
+C'de void rev(char s[], int i) { if (s[i] == '\0') return; rev(s, i + 1); printf("%c", s[i]); } ile rev("Omar", 0); kodunun çıktısı. :: ramO
+C'de int pal(char s[], int i, int j) { if (i >= j) return 1; if (s[i] != s[j]) return 0; return pal(s, i + 1, j - 1); } ile printf("%d%d", pal("level", 0, 4), pal("lever", 0, 4)); kodunun çıktısı. :: 10
+C'de int f(int x) { if (x <= 1) return x; return f(x / 2) * 10 + x % 2; } ile printf("%d", f(6)); kodunun çıktısı. :: 110
+C'de genel int a = 5; void f(int a) { a = 10; } void g() { a = 20; } varken main f(a); printf("%d", a); g(); printf("%d", a); çalıştırınca çıktı. :: 520
+C'de genel int k = 0; ve int f(int n) { k++; if (n < 2) return n; return f(n - 1) + f(n - 2); } varken main f(6); printf("%d", k); çalıştırınca çıktı. :: 25
+C'de int prod(int a[], int n) { if (n == 0) return 1; return a[n - 1] * prod(a, n - 1); } ile int A[] = {2, 4, 6, 8}; printf("%d", prod(A, 3)); kodunun çıktısı. :: 48
+C'de int max(int a, int b) { if (a > b) return a; return b; } ile int i = 5, j = 3; int m = max(i++, j); printf("%d %d", m, i); kodunun çıktısı. :: 5 6
+C'de int f(int n) { if (n == 0) return 1; return f(n / 2) + f(n / 2); } ile printf("%d", f(5)); kodunun çıktısı. :: 8
+C'de void f(int a[], int n) { int i; for (i = 1; i < n; i++) a[i] = a[i - 1] * 2; } ile int A[] = {3, 0, 0, 0}; f(A, 3); printf("%d%d%d%d", A[0], A[1], A[2], A[3]); kodunun çıktısı. :: 36120
+C'de void f(int A[], int B) fonksiyonunun f(A, B[2]) olarak çağrılınca çağıranın A[2]'sini değiştirip B[2]'sini değiştirememesinin nedeni. :: Dizinin adresi aktarılır, tek bir eleman ise değerle (kopya olarak) aktarılır
+C'de genel int x = 5; ve int f(int y) { return x + y; } varken main int x = 100; bildirip sonra printf("%d", f(1)); çalıştırınca çıktı. :: 6
+C'de int f(int a, int b) { a = b * 2; return b + a; } ile int a = 1; a = f(a, a); printf("%d", a); kodunun çıktısı. :: 3
+C'de genel int g = 0; ve int f(int n) { g += n; return g; } varken main int a = f(2); int b = f(a); printf("%d %d", a, b); çalıştırınca çıktı. :: 2 4
+C'de void f(int n) { printf("%d", n); if (n < 3) { f(n + 1); f(n + 1); } } ile f(1); kodunun çıktısı. :: 1233233
+C'de int f(int n) { if (n < 3) return n; return f(n - 1) * f(n - 2); } ile printf("%d", f(6)); kodunun çıktısı. :: 32
+C'de int c(int n, int k) { if (k == 0 || k == n) return 1; return c(n - 1, k - 1) + c(n - 1, k); } ile printf("%d", c(6, 2)); kodunun çıktısı. :: 15
+C'de slaytlardaki int fact(int n) (temp *= i içeren döngü) ile printf("%d", fact(7) / fact(5)); kodunun çıktısı. :: 42
+C'de genel int n = 0; ve int f() { n = n + 1; return n; } varken main int i, s = 0; for (i = 0; i < 4; i++) s = s + f(); printf("%d", s); çalıştırınca çıktı. :: 10
+C'de genel int d = 0; ve void f(int n) { d++; if (n > 0) f(n - 1); else printf("%d", d); } varken main f(4); çalıştırınca çıktı. :: 5
+C'de void f(int a[], int n) { int i, t; for (i = 0; i < n / 2; i++) { t = a[i]; a[i] = a[n-1-i]; a[n-1-i] = t; } } ile int A[] = {1, 2, 3, 4, 5}; f(A, 4); ardından beş elemanın hepsi yazdırılınca çıktı. :: 43215
+C'de void f(int x[], int i) { x[i] = x[i - 1] + x[i + 1]; } ile int A[] = {1, 2, 3, 4}; f(A, 1); f(A, 2); printf("%d%d", A[1], A[2]); kodunun çıktısı. :: 48
+C'de int f(int n) { if (n == 0) return 0; if (n % 2 == 0) return f(n / 2); return 1 + f(n - 1); } ile printf("%d", f(15)); kodunun çıktısı. :: 4
+C'de int f(int n) { if (n < 10) return n; return f(n % 10 + f(n / 10)); } ile printf("%d", f(9875)); kodunun çıktısı. :: 2
+C'de int f(int a, int b) { if (a == 0) return b; return f(a - 1, b + 2); } ile printf("%d", f(4, 1)); kodunun çıktısı. :: 9
+C'de int f(int n) { if (n <= 0) return 0; return n + f(n - 3); } ile printf("%d", f(10)); kodunun çıktısı. :: 22
+C'de void f(char s[], int i) { if (s[i] == '\0') return; f(s, i + 1); if (s[i] == 'a') s[i] = 'o'; } ile char t[] = "banana"; f(t, 0); printf("%s", t); kodunun çıktısı. :: bonono
+C'de int f(int n) { if (n == 1) return 1; if (n % 2) return f(3 * n + 1) + 1; return f(n / 2) + 1; } ile printf("%d", f(3)); kodunun çıktısı. :: 8
+C'de void p(int n) { if (n > 0) { p(n / 3); printf("%d", n % 3); } } ile p(17); kodunun çıktısı. :: 122
+C'de int m(int a[], int lo, int hi) { int mid, x, y; if (lo == hi) return a[lo]; mid = (lo + hi) / 2; x = m(a, lo, mid); y = m(a, mid + 1, hi); if (x < y) return x; return y; } fonksiyonunun {5, 2, 8, 1, 9}, 0, 4 ile çıktısı. :: 1
+C'de mid noktasından bölen ve lo == hi olunca duran böl ve yönet minimum fonksiyonu m(a, 0, 4)'ün ilki de sayılarak yaptığı toplam çağrı sayısı. :: 9
+C'de int f(int n) { int i, s = 0; for (i = 1; i < n; i++) if (n % i == 0) s += i; return s; } ile printf("%d %d", f(28), f(12)); kodunun çıktısı. :: 28 16
+C'de void dbl(int x[], int n) { int i; for (i = 0; i < n; i++) x[i] = x[i] * 2; } ile int A[] = {1, 2, 3}; dbl(A, 2); dbl(A, 1); printf("%d%d%d", A[0], A[1], A[2]); kodunun çıktısı. :: 443
+C'de int f(int a, int b) { if (a == 0) return b; return f(b % a, a); } ile printf("%d", f(12, 18)); kodunun çıktısı. :: 6
+C'de int f(int n) { if (n < 2) return n; return f(n - 1) + f(n - 2) * 2; } ile printf("%d", f(5)); kodunun çıktısı. :: 11
+C'de genel int x = 2; ve int f(int y) { x = x * 3; return y + x; } varken main int r = f(x); printf("%d %d", r, x); çalıştırınca çıktı. :: 8 6
+C'de int A(int m, int n) { if (m == 0) return n + 1; if (n == 0) return A(m - 1, 1); return A(m - 1, A(m, n - 1)); } ile printf("%d", A(2, 2)); kodunun çıktısı. :: 7
+C'de void f(int n) { if (n == 0) return; f(n / 10); printf("%d", n % 10 * 2); } ile f(345); kodunun çıktısı. :: 6810
+C'de int f(int a[], int n, int x) { if (n == 0) return -1; if (a[n - 1] == x) return n - 1; return f(a, n - 1, x); } ile int A[] = {4, 7, 1, 7, 2}; printf("%d", f(A, 5, 7)); kodunun çıktısı. :: 3

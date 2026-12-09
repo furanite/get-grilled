@@ -102,6 +102,8 @@ textarea.input{resize:vertical;min-height:44px}
 .cat-pick[aria-pressed="true"]{border-color:var(--accent);background:color-mix(in oklab,var(--accent) 16%,transparent)}
 .cat-pick b{font-family:var(--fd);font-size:16px}
 .cat-pick small{color:var(--muted);font-size:12px}
+/* A picked category shows its number in the corner: the name keeps clear of it. */
+.cat-pick[aria-pressed="true"]>b{padding-inline-end:28px}
 .cat-pick .order{position:absolute;top:8px;inset-inline-end:10px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:var(--bg);font-weight:700;font-size:13px}
 @keyframes slideIn{from{opacity:0;transform:translateY(10px)}}
 .field{display:flex;flex-direction:column;gap:6px}
@@ -194,6 +196,9 @@ textarea.input{resize:vertical;min-height:44px}
 .judge{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:8px;align-self:stretch}
 .judge .t{display:flex;gap:4px;align-items:center;justify-content:space-between;padding:6px 6px 6px 12px;border-radius:999px;border:1px solid color-mix(in oklab,var(--text) 15%,transparent);min-width:0}
 .judge .t span{font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.judge .t>span:first-child{flex:1 1 auto;min-width:0}
+/* The tick and cross keep their size; only the team's name is cut short. */
+.judge .t>.row{flex:none;overflow:visible}
 .judge .t button{border:0;border-radius:999px;padding:6px 10px;font-size:13px;font-weight:700}
 .judge .ok{background:var(--accent);color:var(--bg)}
 .judge .no{background:color-mix(in oklab,var(--accent2) 25%,transparent);color:var(--text)}
@@ -246,8 +251,8 @@ textarea.input{resize:vertical;min-height:44px}
 :root[data-reduce-fx="on"] #bg{opacity:.55}
 
 /* Terms window, footer, report link */
-.legal-backdrop{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:16px;background:color-mix(in oklab,var(--bg) 78%,transparent);backdrop-filter:blur(6px)}
-.legal-panel{width:min(680px,100%);max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);display:flex;flex-direction:column;border-radius:20px;background:linear-gradient(170deg,var(--bg2),var(--bg));border:1px solid color-mix(in oklab,var(--edge) 45%,transparent);box-shadow:0 0 0 1px rgba(255,255,255,.04),0 30px 80px -20px rgba(0,0,0,.8),0 0 60px -20px var(--glow);color:var(--text);overflow:hidden}
+.legal-backdrop{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:16px;background:color-mix(in oklab,var(--bg) 78%,transparent);backdrop-filter:blur(6px)}
+.legal-panel{width:min(680px,100%);max-height:calc(100vh - 32px);max-height:100%;display:flex;flex-direction:column;border-radius:20px;background:linear-gradient(170deg,var(--bg2),var(--bg));border:1px solid color-mix(in oklab,var(--edge) 45%,transparent);box-shadow:0 0 0 1px rgba(255,255,255,.04),0 30px 80px -20px rgba(0,0,0,.8),0 0 60px -20px var(--glow);color:var(--text);overflow:hidden}
 .legal-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 20px 6px}
 .legal-head h1{margin:0;font-family:var(--fd);font-size:clamp(20px,4vw,26px);letter-spacing:var(--track)}
 .legal-body{overflow:auto;padding:6px 20px 12px;font-size:14px;line-height:1.6}
@@ -289,7 +294,7 @@ textarea.input{resize:vertical;min-height:44px}
 .aud-stage .team span{font-size:clamp(24px,3.4vw,56px)}
 .tile.aud-active{box-shadow:0 0 0 2px var(--accent),0 0 50px -6px var(--glow);transform:scale(1.04)}
 .aud-clue{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:4vh 4vw;background:rgba(0,0,0,.6);backdrop-filter:blur(8px);animation:fadeIn .45s var(--ease) both}
-.aud-card{width:min(1500px,100%);height:min(86vh,900px);box-sizing:border-box;display:flex;flex-direction:column;gap:3vh;padding:5vh 5vw;border-radius:var(--r);border:1px solid var(--edge);background:radial-gradient(120% 90% at 50% 0%,var(--bg2),var(--bg) 75%);box-shadow:0 30px 90px -20px rgba(0,0,0,.85),0 0 90px -10px var(--glow);animation:audIn .6s var(--spring) both}
+.aud-card{width:min(100%,max(1500px,140vh));height:min(86vh,max(900px,78vh));box-sizing:border-box;display:flex;flex-direction:column;gap:3vh;padding:5vh 5vw;border-radius:var(--r);border:1px solid var(--edge);background:radial-gradient(120% 90% at 50% 0%,var(--bg2),var(--bg) 75%);box-shadow:0 30px 90px -20px rgba(0,0,0,.85),0 0 90px -10px var(--glow);animation:audIn .6s var(--spring) both}
 .aud-card .meta{font-size:clamp(14px,1.5vw,26px)}
 .aud-card .q{font-size:clamp(28px,4.6vw,84px)}
 .aud-card .answer{font-size:clamp(26px,3.6vw,64px);min-height:1.4em}
@@ -448,7 +453,9 @@ textarea.input{resize:vertical;min-height:44px}
 .board .cat .sub{font-weight:500;text-shadow:none}
 .board .cat{container-type:inline-size;overflow-wrap:normal;word-break:normal}
 /* Shrinks a title whose longest word would not fit, instead of breaking the word in two */
-.board .cat .main{font-size:min(1em,calc((100cqw - 4px) / (var(--w,8) * .78)))}
+.board .cat .main{font-size:min(1em,calc((100cqw - 4px) / (var(--w,8) * var(--cw,.88))))}
+/* Wide capitals with wide spacing need more room for each letter. */
+:root[data-theme="onyx"]{--cw:1}
 .aud-stage .board .cat{font-size:clamp(16px,2vw,44px);min-height:9vh;border-radius:1vw}
 :root[data-theme="heritage"] .board .cat{border:1px solid color-mix(in oklab,var(--accent) 45%,transparent);border-bottom-width:3px}
 
@@ -584,6 +591,8 @@ textarea.input{resize:vertical;min-height:44px}
 .round-stage{display:flex;flex-direction:column;gap:16px}
 .round-card{display:flex;flex-direction:column;gap:14px;align-items:stretch;padding:clamp(14px,2.6vw,26px);border-radius:18px;border:1px solid color-mix(in oklab,var(--edge) 45%,transparent);background:color-mix(in oklab,var(--bg) 55%,transparent);animation:slideIn .45s var(--spring) both}
 .round-card .q{min-height:3.2em;justify-content:center;text-align:center}
+/* Everything on a round's card sits on the centre line, like its question. */
+.round-card>.label,.round-card>.answer,.round-card>.muted{text-align:center}
 /* Special rounds */
 .mode-item{display:flex;flex-direction:column;gap:12px;align-items:center}
 .mode-cat{align-self:center;opacity:.8}
@@ -607,6 +616,36 @@ textarea.input{resize:vertical;min-height:44px}
 .judge .t button[aria-pressed="true"]{outline:2px solid var(--text);outline-offset:1px}
 .aud-main.round{padding:clamp(16px,3vw,40px);gap:16px;display:flex;flex-direction:column}
 .aud-main.round .q{font-size:clamp(28px,4.4vw,56px)}
+/* On the projector the closing rounds use the whole screen, like the board does, and their type grows with
+   it. The card never scrolls: its text shrinks (--fit, see useFitText) until everything is inside. */
+.aud-main.round{max-width:none;height:100vh;padding:3vh 3vw;gap:2vh;justify-content:flex-start}
+.aud-main.round .round-title{font-size:clamp(26px,min(5vw,8vh),150px);flex:none}
+.aud-main.round>.muted{margin:0;text-align:center;font-size:clamp(14px,min(1.8vw,3vh),48px);flex:none}
+.aud-main.round .round-stage{flex:1;min-height:0;box-sizing:border-box;gap:2vh;padding:2vh 2vw}
+.aud-main.round .round-card{flex:1;min-height:0;min-width:0;justify-content:flex-start;gap:calc(2vh * var(--fit,1));padding:3vh 3vw}
+.aud-main.round .round-card>.label,.aud-main.round .mode-cat{font-size:clamp(11px,min(1.2vw,2vh),30px);text-align:center;flex:none}
+.aud-main.round .q{font-size:calc(clamp(24px,min(4.4vw,7vh),150px) * var(--fit,1));flex:0 0 auto;min-height:0;margin-block:auto}
+.aud-main.round .answer{padding:max(10px,.3em) max(14px,.5em);font-size:calc(clamp(18px,min(3vw,5vh),100px) * var(--fit,1));align-self:center;text-align:center;flex:none}
+.aud-main.round .round-msg,.aud-main.round .final-cat{font-size:calc(clamp(18px,min(3vw,5vh),100px) * var(--fit,1));margin-block:auto}
+.aud-main.round .round-card>.muted{margin:0;text-align:center;font-size:clamp(13px,min(1.6vw,2.6vh),40px);flex:none}
+.aud-main.round .mode-item{flex:1;min-height:0;align-self:stretch;gap:calc(2vh * var(--fit,1))}
+.aud-main.round .mode-item[data-mode="picture"] .q{margin-block:0;font-size:calc(clamp(20px,min(3.2vw,5vh),110px) * var(--fit,1))}
+/* Pictures on the big screen get a height in screen units, scaled with the text (--fit). A height in per cent
+   of a flexible box is worked out differently by Firefox and Safari, which let the picture push the words
+   and the clock out of the card. */
+.aud-main.round .mode-pic{flex:none;height:auto;min-height:0}
+.aud-main.round .mode-pic .q-img,.aud-main.round .mode-pic .q-img.photo{flex:none;height:auto;width:auto;max-width:100%;height:calc(36vh * var(--fit,1));object-fit:contain}
+.aud-card .q-fig{flex:0 1 auto;min-height:0}
+.aud-card .q-fig:has(.q-credit){min-height:0}
+.aud-card .q-fig .q-img,.aud-card .q-fig .q-img.photo{flex:none;height:auto;width:auto;max-width:100%;height:calc(38vh * var(--fit,1));object-fit:contain}
+.aud-main.round .mode-ask{font-size:calc(clamp(15px,min(2vw,3.4vh),60px) * var(--fit,1));flex:none}
+.aud-main.round .mode-clues{margin-block:auto;gap:calc(1.2vh * var(--fit,1))}
+.aud-main.round .mode-clues li,.aud-main.round .mode-odd .chip{font-size:calc(clamp(16px,min(2.6vw,4.2vh),90px) * var(--fit,1));padding:.35em .7em}
+.aud-main.round .mode-odd{margin-block:auto}
+.aud-main.round .scores{margin-top:0;flex:none}
+.aud-main.round .team{padding:1vh 1.4vw}
+.aud-main.round .team b{font-size:clamp(12px,min(1.4vw,2.4vh),52px)}
+.aud-main.round .team span{font-size:clamp(18px,min(3vw,5vh),112px);line-height:1.1}
 
 /* Tournament: game type switch, round plan, round title cards */
 .seg{display:inline-flex;border:1px solid color-mix(in oklab,var(--text) 18%,transparent);border-radius:999px;padding:3px;gap:3px;align-self:start}
@@ -619,8 +658,8 @@ textarea.input{resize:vertical;min-height:44px}
 .plan .input{padding-block:6px}
 .round-pill{font-size:12px;padding:2px 10px}
 .round-intro{display:flex;flex-direction:column;align-items:center;gap:24px;padding-block:24px;text-align:center}
-.round-card{display:flex;flex-direction:column;align-items:center;gap:14px;width:min(100%,820px);animation:slideIn .6s var(--spring) both}
-.round-title{font-family:var(--fd);font-size:clamp(34px,7vw,72px);margin:0;line-height:1.05;background:linear-gradient(100deg,var(--accent),var(--text) 45%,var(--accent2) 60%,var(--accent));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 4s linear infinite}
+.round-card[data-kind]{display:flex;flex-direction:column;align-items:center;gap:14px;width:min(100%,820px);animation:slideIn .6s var(--spring) both}
+.round-card[data-kind] .round-title{font-family:var(--fd);font-size:clamp(34px,7vw,72px);margin:0;line-height:1.05;background:linear-gradient(100deg,var(--accent),var(--text) 45%,var(--accent2) 60%,var(--accent));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 4s linear infinite}
 .round-help{margin:0;max-width:60ch;color:var(--muted);font-size:clamp(15px,1.8vw,19px)}
 .round-line{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
 .round-line li{display:flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border-radius:999px;border:1px solid color-mix(in oklab,var(--text) 14%,transparent);font-size:13px;color:var(--muted)}
@@ -694,7 +733,7 @@ body{overflow-wrap:break-word}
 .q,.answer,.final-cat,.cat-pick b,.cat-pick small,.qrow>div,.round-card p,.vote-voters li,.legal-doc,.toast,.comeback{overflow-wrap:anywhere}
 .final-cat{flex-wrap:wrap;min-width:0}
 /* The second name under a board category shrinks to fit its longest word, like the main name. */
-.board .cat .sub{max-width:100%;font-size:min(.9em,calc((100cqw - 4px) / (var(--sw,8) * .7)))}
+.board .cat .sub{max-width:100%;font-size:min(.9em,calc((100cqw - 4px) / (var(--sw,8) * .8)))}
 /* iPhone Safari zooms the whole page in when a box with text smaller than 16px is tapped, and stays zoomed. */
 @media (pointer:coarse){input,select,textarea,select.input,textarea.input{font-size:max(16px,1em)}}
 /* Shiny gradient titles: leave room so tall letters and Arabic marks are not cut off. */
@@ -781,10 +820,14 @@ body{overflow-wrap:break-word}
 .live-qr svg{width:100%;height:100%;display:block}
 .live-url{font-size:12px;word-break:break-all;color:var(--muted);flex:1 1 200px;min-width:0}
 .audience.remote{min-height:100vh;display:flex;flex-direction:column}
-.audience.remote.team .aud-main{flex:1}
+.audience.remote.seat-team .aud-main{flex:1}
 .remote-bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 16px;border-bottom:1px solid color-mix(in oklab,var(--edge) 60%,transparent);background:color-mix(in oklab,var(--bg) 80%,transparent);position:sticky;top:0;z-index:60}
 .remote-bar b{font-family:var(--fd);font-size:20px}
-.remote-bar .remote-score{font-variant-numeric:tabular-nums;font-size:20px;color:var(--accent);margin-inline-start:auto}
+/* A long team name is cut short with "…" so the score beside it always stays on the screen. */
+.remote-bar .label{flex:none}
+.remote-bar b{flex:1 1 0;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:520px){.remote-bar{gap:4px 10px;padding:8px 12px}.remote-bar .label{flex:1 0 100%;font-size:11px}.remote-bar b{font-size:18px}}
+.remote-bar .remote-score{flex:none;font-variant-numeric:tabular-nums;font-size:20px;color:var(--accent);margin-inline-start:auto}
 .remote-bar.turn{border-bottom-color:var(--accent);box-shadow:0 6px 24px -12px var(--glow)}
 .remote-lost{position:fixed;top:10px;inset-inline-end:10px;z-index:60}
 .remote-final{position:sticky;bottom:0;z-index:60;display:grid;gap:8px;padding:12px 16px;background:color-mix(in oklab,var(--bg) 92%,transparent);border-top:1px solid var(--accent)}
@@ -793,7 +836,21 @@ body{overflow-wrap:break-word}
 .typed-answers{text-align:start;width:100%;margin:6px 0}
 .typed-answers ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:6px}
 .typed-answers li{display:flex;gap:10px;align-items:baseline;padding:6px 10px;border-radius:8px;border:1px solid color-mix(in oklab,var(--edge) 50%,transparent)}
-.remote.team .aud-clue{top:var(--remote-bar,52px)}
+/* (The device's own class is seat-team, not team: .team is a score box, and its rules once leaked onto the whole page here.) */
+.remote.seat-team .aud-clue{top:var(--remote-bar,52px)}
+/* The card fills what is left under the team's bar, also on a short screen such as a phone held sideways. */
+.remote.seat-team .aud-clue{grid-template-rows:minmax(0,1fr)}
+.remote.seat-team .aud-clue .aud-card{height:100%;min-height:0;max-height:min(86vh,900px)}
+/* If a sideways phone still cannot hold it all at the smallest type, the card scrolls instead of losing its last line. */
+@media (max-height:420px){.remote.seat-team .aud-clue .aud-card{overflow-y:auto}}
+/* On that sideways phone the team's board is as tall as it needs (the page scrolls) so every tile keeps its number whole. */
+@media (max-height:420px){.audience.remote.seat-team .aud-main{height:auto}.audience.remote.seat-team .aud-stage .tile{min-height:34px}}
+/* A very short screen (a phone held sideways): less padding and a smaller clock leave room for the words. */
+@media (max-height:420px){.aud-clue{padding:2vh 3vw}.aud-card{gap:1.6vh;padding:3vh 3vw}.aud-card .timer.big .secs{font-size:16px}.aud-card .timer.big .track{height:8px}.aud-result.big{gap:3px;margin-top:0}.aud-result.big .aud-bars{gap:3px}.aud-result.big .aud-bars li{padding-block:1px}}
+/* On a team's own device the closing rounds are as tall as they need to be (the page scrolls), not one screen. */
+.audience.remote.seat-team .aud-main.round{height:auto;min-height:0}
+.audience.remote.seat-team .aud-main.round .round-card{flex:1 0 auto}
+.audience.remote.seat-team .aud-main.round .mode-pic{flex:none}
 
 /* Audience phones (Pi) */
 .live-aud{border:1px solid color-mix(in oklab,var(--edge) 60%,transparent);border-radius:12px;padding:10px 14px;display:grid;gap:8px;margin:6px 0 0}
@@ -803,10 +860,11 @@ body{overflow-wrap:break-word}
 .aud-result{width:100%;margin-top:clamp(8px,1.6vh,18px);display:grid;gap:8px}
 .aud-result-head{margin:0;text-align:center;font-size:16px}
 .aud-result-head b{color:var(--accent);font-size:1.3em}
-.aud-result.big .aud-result-head{font-size:clamp(16px,2.4vh,30px)}
+.aud-result.big .aud-result-head{font-size:calc(clamp(13px,2.4vh,30px) * var(--fit,1))}
+.aud-result.big{flex:none;gap:calc(8px * var(--fit,1));margin-top:calc(clamp(8px,1.6vh,18px) * var(--fit,1))}
 .aud-bars{list-style:none;margin:0 auto;padding:0;display:grid;gap:6px;width:min(100%,900px)}
 .aud-bars li{position:relative;display:flex;align-items:center;gap:12px;padding:6px 12px;border-radius:10px;border:1px solid color-mix(in oklab,var(--edge) 55%,transparent);overflow:hidden;font-size:15px}
-.aud-result.big .aud-bars li{font-size:clamp(14px,2vh,24px)}
+.aud-result.big .aud-bars li{font-size:calc(clamp(12px,2vh,24px) * var(--fit,1));padding-block:calc(6px * var(--fit,1))}
 .aud-bars .aud-bar{position:absolute;inset:0 auto 0 0;width:var(--p);background:color-mix(in oklab,var(--edge) 35%,transparent);transition:width .8s var(--ease,ease)}
 [dir=rtl] .aud-bars .aud-bar{inset:0 0 0 auto}
 .aud-bars li.right{border-color:var(--accent)}
@@ -836,3 +894,5 @@ body{overflow-wrap:break-word}
 .phone-choice.right{border-color:#3ddc84;box-shadow:0 0 0 2px #3ddc84 inset;opacity:1}
 .phone-choice.wrong{border-color:#ff5a5a;box-shadow:0 0 0 2px #ff5a5a inset}
 .phone-n{font-variant-numeric:tabular-nums;color:var(--muted);font-size:14px}
+.lang-select{color:var(--text);cursor:pointer;font-family:inherit;appearance:auto;max-width:12em}
+.lang-select option{background:var(--bg);color:var(--text)}

@@ -19,16 +19,43 @@ export function useFitText(box: RefObject<HTMLElement | null>, deps: DependencyL
       const slack = Math.max(2, parseFloat(win.getComputedStyle(e).fontSize) * 0.33)
       return e.scrollHeight > e.clientHeight + slack || e.scrollWidth > e.clientWidth + slack
     }
-    const over = () => spills(el) || [...el.querySelectorAll('.q, .answer')].some(spills)
-    const set = (v: number) => el.style.setProperty('--fit', String(Math.round(v * 1000) / 1000))
+    // What the box reports as scrolling starts only past its padding, and browsers differ on it (Firefox
+    // counted a clock hanging out of the card as inside), so the box's own children are measured as well:
+    // none may reach below or beside the space inside the box's padding.
+    const outside = (el: HTMLElement) => {
+      const cs = win.getComputedStyle(el)
+      const r = el.getBoundingClientRect()
+      // While the card is still growing into place its padding is scaled like the rest of it.
+      const k0 = el.offsetHeight ? r.height / el.offsetHeight : 1
+      const bottom = r.bottom - (parseFloat(cs.borderBottomWidth) + parseFloat(cs.paddingBottom)) * k0 + 2
+      const left = r.left + (parseFloat(cs.borderLeftWidth) + parseFloat(cs.paddingLeft)) * k0 - 2
+      const right = r.right - (parseFloat(cs.borderRightWidth) + parseFloat(cs.paddingRight)) * k0 + 2
+      for (const k of el.children) {
+        const kc = win.getComputedStyle(k)
+        if (kc.position === 'absolute' || kc.position === 'fixed' || kc.display === 'none') continue
+        const b = k.getBoundingClientRect()
+        if (b.height > 0 && (b.bottom > bottom || b.left < left || b.right > right)) return true
+      }
+      return false
+    }
+    // A round's item fills its card exactly, so whatever hangs out of the item is measured the same way.
+    const over = () => spills(el) || outside(el) || [...el.querySelectorAll<HTMLElement>('.mode-item')].some(outside) || [...el.querySelectorAll('.q, .answer')].some(spills)
+    // Changing the size moves the parts of the box; `quiet` tells those moves from ones that come from outside.
+    let quiet = 0
+    const set = (v: number) => {
+      quiet = Date.now() + 300
+      el.style.setProperty('--fit', String(Math.round(v * 1000) / 1000))
+    }
     const probe = el.querySelector('.q, .answer')
     const size = () => (probe ? parseFloat(win.getComputedStyle(probe).fontSize) : 0)
     let timer = 0
 
     const fit = () => {
       win.clearTimeout(timer)
-      // A window in the background may not lay itself out; fit once it is shown.
-      if (doc.hidden) return
+      delete el.dataset.fitting
+      // A window in the background may not lay itself out; fit once it is shown. One that does lay itself
+      // out (a projector tab behind the host's) is fitted all the same, so it is right when it comes forward.
+      if (doc.hidden && !el.offsetHeight) return
       set(min)
       const small = size()
       set(1)
@@ -51,12 +78,42 @@ export function useFitText(box: RefObject<HTMLElement | null>, deps: DependencyL
       let hi = 1
       let cur = 1
       let n = 0
+      let calm = 0
+      let first = true
+      // Marks the box while this is still under way, so a check can wait for the final size.
+      el.dataset.fitting = '1'
+      const done = () => {
+        delete el.dataset.fitting
+      }
+      let rounds = 0
+      // A step can also be read off a layout that had not caught up, and end on a size that is still too
+      // big: look once more after the last step, and go on down from there if so.
+      const verify = () => {
+        if (!over() || lo <= min + 0.01) return done()
+        hi = lo
+        lo = min
+        n = 0
+        cur = (lo + hi) / 2
+        set(cur)
+        timer = win.setTimeout(step, 120)
+      }
       const step = () => {
         const o = over()
-        if (n === 0 && !o) return
+        if (first && !o) {
+          // Such a window can still be showing its old layout here (a big picture not yet sized): look twice more.
+          if (calm++ < 2) timer = win.setTimeout(step, 250)
+          else done()
+          return
+        }
+        first = false
         if (o) hi = cur
         else lo = cur
-        if (++n > 7) return set(lo)
+        if (++n > 7) {
+          set(lo)
+          if (rounds++ < 3) timer = win.setTimeout(verify, 250)
+          else done()
+          return
+        }
         cur = (lo + hi) / 2
         set(cur)
         timer = win.setTimeout(step, 120)
@@ -73,13 +130,37 @@ export function useFitText(box: RefObject<HTMLElement | null>, deps: DependencyL
     }
     const ro = new win.ResizeObserver(later)
     ro.observe(el)
+    // A part that grows on its own after it was added (results that unfold, a picture that arrives) is seen
+    // here: the box keeps its size, and Firefox and Safari report no change in the box itself.
+    const kids = new win.ResizeObserver(() => {
+      if (Date.now() > quiet) later()
+    })
+    const watch = () => {
+      for (const k of el.children) kids.observe(k)
+    }
+    watch()
+    // Something added to the box later (the audience's results, the buzz order, a picture) changes what
+    // has to fit. The clock's own ticking does not.
+    const mo = new win.MutationObserver((recs) => {
+      watch()
+      if (recs.some((m) => !(m.target instanceof win.Element ? m.target : m.target.parentElement)?.closest('.timer'))) later()
+    })
+    mo.observe(el, { childList: true, subtree: true, characterData: true })
+    // A picture that finishes loading takes its real size only then.
+    el.addEventListener('load', later, true)
     win.addEventListener('resize', later)
     doc.addEventListener('visibilitychange', later)
     doc.fonts?.ready.then(later).catch(() => {})
+    // A font that arrives later (Arabic or the honorific signs, fetched when first needed) changes the line heights.
+    doc.fonts?.addEventListener?.('loadingdone', later)
     return () => {
       ro.disconnect()
+      kids.disconnect()
+      mo.disconnect()
+      el.removeEventListener('load', later, true)
       win.removeEventListener('resize', later)
       doc.removeEventListener('visibilitychange', later)
+      doc.fonts?.removeEventListener?.('loadingdone', later)
       win.clearTimeout(wait)
       win.clearTimeout(timer)
     }

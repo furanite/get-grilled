@@ -1,0 +1,544 @@
+# Turkish for fluids.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Akışkanlar Mekaniği
+## 100
+Kayma gerilmesi altında sürekli şekil değiştiren madde. :: Akışkan
+Akışkan sayılan iki madde hâli. :: Sıvılar ve gazlar
+Birim hacim başına kütle. :: Yoğunluk
+Tatlı suyun kg/m³ cinsinden yoğunluğu, en yakın yüzlüğe yuvarlanmış. :: 1,000 kg/m³
+Bir akışkanın akmaya karşı direnci, balın koyuluğu gibi. :: Viskozite
+Oda sıcaklığında hangisi daha viskozdur: bal mı su mu? :: Bal
+Deniz seviyesinde standart atmosfer basıncı, kilopaskal cinsinden. :: Yaklaşık 101.3 kPa
+Durgun bir sıvıda basınç bu yönde gidildikçe artar. :: Derine (aşağı doğru)
+Atmosfer basıncını ölçen alet. :: Barometre
+Klasik barometrede kullanılan sıvı metal. :: Cıva
+Kaldırma kuvveti ilkesini rivayete göre banyosunda keşfeden Yunan bilgin. :: Arşimet
+Arşimet'in "Buldum!" anlamında haykırdığı söylenen sözcük. :: Evreka (Eureka)
+Yüzen bir gemi, buna eşit ağırlıkta su yerinden eder. :: Kendi ağırlığına
+Bir cismin ortalama yoğunluğu akışkana göre böyleyse cisim yüzer. :: Daha az
+Buz neden suyun üstünde yüzer? :: Buzun yoğunluğu sudan azdır
+Atmosfere göre ölçülen basınç. :: Gösterge (manometrik) basınç
+Mükemmel bir vakuma göre ölçülen basınç. :: Mutlak basınç
+Mutlak basınç, gösterge basıncı artı buna eşittir. :: Atmosfer basıncı
+İçinde madde bulunmayan, basıncı sıfır olan boşluk. :: Vakum
+Basınç farklarını bir sıvı sütunuyla ölçmek için U şeklinde bükülmüş tüp. :: U-tüplü manometre
+Bir sıvıyı hareket ettirmek için ona enerji katan makine. :: Pompa
+Tavandaki gibi, havayı ya da gazı küçük bir basınç artışıyla hareket ettiren makine. :: Fan (vantilatör)
+Bir gazın basıncını büyük ölçüde yükselten makine. :: Kompresör
+Borudaki akışı açan, kapatan ya da kontrol eden düzenek. :: Vana
+Akışın yalnızca tek yöne gitmesine izin veren vana. :: Çek valf (geri dönüşsüz vana)
+Bir noktadan saniyede geçen akışkan hacmi. :: Hacimsel debi
+Hacimsel debinin SI birimi. :: Metreküp bölü saniye (m³/s)
+Paralel katmanlar hâlinde düzgün ve düzenli akış. :: Laminer akış
+Girdaplı, karmakarışık akış. :: Türbülanslı akış
+Yoğunluğu basınçla değişmeyen akışkan. :: Sıkıştırılamaz akışkan
+Çoğu amaç için sıvılar böyle kabul edilir. :: Sıkıştırılamaz
+Akışkanın dönerek çevrildiği, girdap gibi bölge. :: Vorteks (girdap)
+Akışkan içinde hareket eden bir cisme karşı koyan kuvvet. :: Sürükleme (drag)
+Uçağı havada tutan kuvvet. :: Kaldırma kuvveti (lift)
+Uçuştaki bir uçağa etkiyen dört kuvvet. :: Kaldırma, ağırlık, itki, sürükleme
+Kanadın kesit şekli. :: Kanat profili (aerofoil)
+Damla gibi, sürüklemeyi azaltmak için tasarlanmış biçim. :: Aerodinamik (akım çizgili) biçim
+Mühendislerin modellerin üzerine hava üflemek için kullandığı tünel. :: Rüzgâr tüneli
+Bir cismin hızının ses hızına oranı. :: Mach sayısı
+Ses hızından hızlı uçmak. :: Süpersonik
+Süpersonik bir uçak geçerken duyulan yüksek patlama sesi. :: Ses patlaması
+Yaklaşık 20 °C'deki havada ses hızı, m/s cinsinden. :: Yaklaşık 343 m/s
+Böceklerin su üstünde yürümesini sağlayan özellik. :: Yüzey gerilimi
+Bir sıvının ince bir tüpte kendiliğinden yükselmesi. :: Kılcallık
+Cam tüpteki suyun eğri yüzeyi. :: Menisküs
+Hidrolik araba kaldırıcılarının nasıl çalıştığını açıklayan basınç yasası. :: Pascal yasası (ilkesi)
+Kapalı bir akışkana uygulanan basınç bunların hepsine eşit iletilir. :: Yönler
+Gücü iletmek için basınçlı sıvı kullanan sistemler. :: Hidrolik
+Gücü iletmek için basınçlı hava kullanan sistemler. :: Pnömatik
+Otomobil fren sistemlerinde genellikle kullanılan sıvı. :: Fren hidroliği (hidrolik sıvı)
+Bir baraj, bu tür santralde elektrik üretmek için su depolar. :: Hidroelektrik santrali
+Barajlar neden tabanda daha kalındır? :: Su basıncı derinlikte daha yüksektir
+Lastik basıncını gösteren gösterge genellikle bar ya da bu birimdedir. :: psi (inç kare başına libre)
+Bir akışkanın ne kadar hızlı aktığını ölçen cihaz. :: Debimetre (akış ölçer)
+Durgun akışkanları inceleyen bilim dalı. :: Akışkanlar statiği (hidrostatik)
+Hareketli akışkanları inceleyen bilim dalı. :: Akışkanlar dinamiği
+Cisimlerin etrafından akan havayı inceleyen bilim dalı. :: Aerodinamik
+Nehirlerde, borularda ve kanallarda akan suyu inceleyen bilim dalı. :: Hidrolik
+Su burada deniz seviyesinden daha düşük sıcaklıkta kaynar. :: Yüksek rakım (dağlar)
+Durgun bir sıvıda derinlikteki basınç denklemi. :: p = ρgh
+p = ρgh denkleminde ρ harfi bunu ifade eder. :: Yoğunluk
+Yükseğe çıktıkça atmosfer basıncı bunu yapar. :: Azalır
+Rüzgârın bir binaya birim alanda uyguladığı kuvvet. :: Rüzgâr basıncı (rüzgâr yükü)
+Sıvıyı pompasız olarak bir kenarın üstünden aşırıp daha alçak bir seviyeye taşıyan bükük boru. :: Sifon
+Sifonlar bu fark sayesinde çalışır. :: Basınç farkı (yükseklik farkı)
+Depo daha yüksekteyse musluktan suyun daha hızlı akması bu enerjiyi gösterir. :: Potansiyel (yük) enerjisi
+Bir basıncı temsil eden sıvı sütununun yüksekliği. :: Yük (basınç yükü)
+Yol kenarındaki bir ark gibi basit, açık su kanalı. :: Açık kanal (oluk)
+Birbiri ardına dizilmiş borular. :: Seri borular
+Akışı iki ya da daha çok kola bölen borular. :: Paralel borular
+Akışkanı dışa itmek için bir çark döndüren pompa. :: Santrifüj pompa
+Santrifüj pompanın dönen parçası. :: Çark (impeller)
+Piston ya da dişli pompa gibi, sabit hacimlerde akışkan hapseden pompa. :: Pozitif deplasmanlı pompa
+Su türbini bu makinenin tersidir. :: Pompa
+Balıklar ve denizaltılar derinliklerini bunu değiştirerek ayarlar. :: Kaldırma kuvveti (yoğunluk)
+Denizaltının dalmak için su doldurduğu tanklar. :: Balast tankları
+Tuzlu su tatlı sudan yoğun olduğu için gemiler onda böyle yüzer. :: Daha yüksekte
+Suyu o kadar tuzlu ki insanların kolayca yüzdüğü deniz. :: Lut Gölü (Ölü Deniz)
+Havanın paraşüte uyguladığı kuvvet. :: Sürükleme
+Kuşlar kısmen birbirlerinin art izinde enerji tasarrufu yapmak için bu düzende uçar. :: V düzeni
+Kayma hızı ne olursa olsun viskozitesi aynı kalan akışkan. :: Newtonyen akışkan
+Çalkalanınca daha kolay akan ketçap bu tür akışkandır. :: Newtonyen olmayan akışkan
+Vurulunca katılaşan mısır nişastası ve su karışımı bu tür akışkandır. :: Kayma ile kalınlaşan (dilatant)
+Kararlı akışta akışkan parçacıklarının yolunu gösteren akış çizgileri. :: Akım çizgileri
+Mühendislerin görebilmesi için akışa eklenen duman ya da boya. :: Akış görselleştirme
+Çoğu parti balonunu dolduran ve uçmasını sağlayan gaz. :: Helyum
+Sıcak hava balonları sıcak hava bu olduğu için yükselir. :: Soğuk havadan daha az yoğun
+"cP" ya da "Pa·s" ile ölçülen akışkan özelliği. :: Dinamik viskozite
+Şehir şebekesindeki suyu iten su basıncının adı. :: Şebeke basıncı (su basıncı)
+Bir kasabaya yerçekimiyle su basıncı sağlayan yüksek depo. :: Su kulesi
+Yakıtı ince bir sis hâlinde püskürten düzenek. :: Enjektör (atomizör)
+Suyun daha hızlı fışkırması için hortuma takılan boru biçimi. :: Nozul (meme)
+Bir yüzey üzerinden akan sıvı, bu nedenle duvara yapışan ince bir tabaka bırakır. :: Kaymama koşulu (no-slip)
+Basınç, kuvvetin buna bölümüne eşittir. :: Alan
+Helyum balonunu yükselten kuvvet. :: Kaldırma kuvveti
+kPa birimi bunun kısaltmasıdır. :: Kilopaskal
+Bir kilopaskal bu kadar paskala eşittir. :: 1,000
+Bir havuzun dibindeki basınç derinliğe bağlıdır, buna değil. :: Havuzun genişliğine (şekline)
+Okyanus havzaları boyunca sığ su dalgası gibi ilerleyen dev okyanus dalgası. :: Tsunami
+Sıvıların yanı sıra, aktığı için akışkan sayılan diğer madde hâli. :: Gaz
+Bu deponun yan yüzündeki A, B ve C deliklerinden su fışkırıyor. Su en hızlı hangi delikten çıkar? {img:fluids-three-holes.svg} :: C (en derindeki delik)
+## 200
+Bir maddenin yoğunluğunun suyun yoğunluğuna oranı. :: Özgül ağırlık (bağıl yoğunluk)
+Cıvanın özgül ağırlığı (bağıl yoğunluğu), kabaca. :: 13.6
+Birim hacim başına ağırlık. :: Özgül ağırlık (birim hacim ağırlığı)
+Suyun özgül ağırlığı, kN/m³ cinsinden. :: Yaklaşık 9.81 kN/m³
+Dinamik viskozitenin yoğunluğa bölümü. :: Kinematik viskozite
+Kinematik viskozitenin SI birimi. :: m²/s
+Dinamik viskozitenin SI birimi. :: Paskal-saniye (Pa·s)
+0.1 Pa·s'ye eşit, eski dinamik viskozite birimi. :: Poise
+20 °C'de suyun viskozitesi, santipuaz cinsinden, kabaca. :: Yaklaşık 1 cP
+Bir sıvının viskozitesi ısıtıldığında bunu yapar. :: Azalır
+Bir gazın viskozitesi ısıtıldığında bunu yapar. :: Artar
+Newton'un viskozite yasası, kayma gerilmesinin viskozite çarpı buna eşit olduğunu söyler. :: Hız gradyanı (kayma hızı)
+Kütlesel debi, yoğunluk çarpı hız çarpı buna eşittir. :: Alan
+Kararlı akışta giren kütlenin çıkan kütleye eşit olduğunu söyleyen ilke. :: Süreklilik denklemi
+Bir boru kesit alanının yarısına daralırsa sıkıştırılamaz akışın hızı bunu yapar. :: İki katına çıkar
+Bir akım çizgisi boyunca basınç, hız ve yüksekliği ilişkilendiren denklem. :: Bernoulli denklemi
+Bernoulli denklemine göre daha hızlı akış bu demektir. :: Daha düşük basınç
+1738'de Hydrodynamica'yı yayımlayan İsviçreli matematikçi. :: Daniel Bernoulli
+Bernoulli denklemi kararlı, sıkıştırılamaz ve böyle bir akış varsayar. :: Viskoz olmayan (sürtünmesiz)
+h derinliğindeki bir delikten boşalan sıvının hızı. :: √(2gh) (Torricelli yasası)
+1643'te cıvalı barometreyi icat eden İtalyan. :: Evangelista Torricelli
+Akışa doğru yönelen ve durma basıncını ölçen tüp. :: Pitot tüpü
+Uçaklar hava hızını bu cihazla ölçer. :: Pitot-statik tüp
+Akışın durdurulduğu noktadaki basınç. :: Durma (stagnasyon) basıncı
+Yoğunluk çarpı hızın karesinin yarısı. :: Dinamik basınç
+Düzgün, dar bir boğazı olan boru debimetresi. :: Venturi metre
+Delikli ince bir plakadan oluşan debimetre. :: Orifis plakası
+İçindeki şamandıranın akışla yükseldiği konik dikey tüp. :: Rotametre
+Manyetik alan ve iletken sıvılar kullanan debimetre. :: Elektromanyetik (manyetik) debimetre
+Akış yönünde ve akışa karşı gönderilen ses dalgalarının süresini ölçen debimetre. :: Ultrasonik (geçiş süreli) debimetre
+Bir orifisten geçen gerçek debinin ideal debiye oranı. :: Debi katsayısı
+Keskin bir orifisin hemen ardından jetin en dar noktası. :: Vena contracta (daralmış kesit)
+Reynolds sayısı, hız çarpı uzunluğun buna bölümüdür. :: Kinematik viskozite
+Borudaki akış genellikle Reynolds sayısı yaklaşık bunun altındayken laminerdir. :: 2,000 ile 2,300
+Laminer boru akışının parabolik hız profiline bu ad verilir. :: Poiseuille (Hagen-Poiseuille) akışı
+Laminer boru akışında en yüksek hız, ortalamanın bu kadar katıdır. :: 2
+Duvara yakın, viskozitenin akışı yavaşlattığı ince tabaka. :: Sınır tabaka
+Borulardaki sürtünme kaynaklı yük kaybı denklemi. :: Darcy-Weisbach denklemi
+Mühendislerin borulardaki sürtünme katsayısını bulmak için kullandığı diyagram. :: Moody diyagramı
+Laminer boru akışında Darcy sürtünme katsayısı 64 bölü buna eşittir. :: Reynolds sayısı
+Dirsek, vana ve bağlantı parçalarındaki kayıplara bu ad verilir. :: Yerel (minör) kayıplar
+Düz bir boru boyunca duvar sürtünmesinden kaynaklanan kayıplara bu ad verilir. :: Sürekli (majör) kayıplar
+Su şebekelerinde kullanılan, "C" katsayılı ampirik boru akışı formülü. :: Hazen-Williams denklemi
+n pürüzlülük katsayılı açık kanal akışı formülü. :: Manning denklemi
+Türbülanslı boru akışında debiyi iki katına çıkarmak yük kaybını kabaca bu kadarla çarpar. :: Dört
+Laminer akışta basınç düşüşü viskoziteye, uzunluğa, debiye ve bunun dördüncü kuvvetine bağlıdır. :: Boru çapı (yarıçapı)
+Pompaların düşük basınçlı bölgelerinde oluşup çöken küçük buhar kabarcıkları. :: Kavitasyon
+Kavitasyon pompa çarklarına bu tür aşınmayla zarar verir. :: Oyuklanma (pitting)
+Bir sıvının belirli bir sıcaklıkta kaynadığı basınç. :: Buhar basıncı
+Bir pompanın ihtiyaç duyduğu, giriş basıncının buhar basıncı üzerindeki payı. :: NPSH (Net Pozitif Emme Yükü)
+Bir vana hızla kapandığında oluşan ani basınç dalgası. :: Koç darbesi
+Koç darbesini sönümleyen, genellikle uzun açık bir boru olan düzenek. :: Denge bacası (surge tank)
+Pompa basma yüksekliğinin debiye karşı grafiği. :: Pompa karakteristik (performans) eğrisi
+Pompa eğrisinin sistem eğrisiyle kesiştiği nokta. :: Çalışma noktası
+Özdeş iki pompayı paralel bağlamak esas olarak bunu artırır. :: Debi
+Özdeş iki pompayı seri bağlamak esas olarak bunu artırır. :: Basma yüksekliği (basınç)
+Pompa debisini, basma yüksekliğini ve gücünü devir hızıyla ilişkilendiren kurallar. :: Benzerlik yasaları (pompa yasaları)
+Benzerlik yasalarına göre pompa gücü devir hızının bu kuvvetiyle değişir. :: Küp
+Benzerlik yasalarına göre pompa basma yüksekliği devir hızının bu kuvvetiyle değişir. :: Kare
+Bir pompanın hidrolik gücü ρ g Q çarpı buna eşittir. :: Basma yüksekliği (H)
+Akışkanın batmış düzlemsel bir yüzeye uyguladığı kuvvet bu noktada etkir. :: Basınç merkezi
+Düşey bir duvarda basınç merkezi, ağırlık merkezine göre buradadır. :: Altında (daha derinde)
+Yüzen bir cisim, bu nokta ağırlık merkezinin üstündeyse kararlıdır. :: Metasantr
+Ağırlık merkezi ile metasantr arasındaki uzaklık. :: Metasantr yüksekliği
+Yüzen bir cismin yerinden ettiği hacmin merkezi. :: Kaldırma merkezi (yüzme merkezi)
+Küt bir cismin arkasındaki basınç farklarından doğan sürükleme. :: Biçim (basınç) sürüklemesi
+Bir yüzey boyunca kayma gerilmesinden doğan sürükleme. :: Yüzey sürtünme sürüklemesi
+Sürükleme kuvveti, ρ V²'nin yarısı çarpı alan çarpı buna eşittir. :: Sürükleme katsayısı
+Golf toplarında bunun daha erken olması için gamzeler vardır. :: Türbülanslı sınır tabaka (ayrılmayı geciktirir)
+Sınır tabakanın yüzeyden kopması. :: Akış ayrılması
+Kanadın hücum açısı çok büyük olduğunda kaldırmanın aniden düşmesi. :: Perdövites (stall)
+Kanat veteri ile gelen hava arasındaki açı. :: Hücum açısı
+Kaldırma üretmenin getirdiği, kanat ucu girdaplarıyla ilgili ek sürükleme. :: İndüklenmiş sürükleme
+İndüklenmiş sürüklemeyi azaltan yukarı kalkık kanat uçları. :: Winglet (kanatçık uçları)
+Kalkış ve inişte kaldırmayı artıran, firar kenarındaki menteşeli yüzeyler. :: Flaplar
+0.8 ile 1.2 arasındaki Mach sayısı rejimine bu ad verilir. :: Transonik
+Mach 5'in üzeri. :: Hipersonik
+Süpersonik akışta basınç, yoğunluk ve sıcaklığın sıçradığı ince bölge. :: Şok dalgası
+Süpersonik bir cismin arkasındaki koni biçimli şok. :: Mach konisi
+Bir noktadaki özellikleri zamanla değişmeyen akış. :: Kararlı (daimi) akış
+Özellikleri yol boyunca noktadan noktaya değişen akış. :: Üniform olmayan akış
+Tek bir akışkan parçacığının zaman içinde çizdiği yol. :: Yörünge çizgisi (pathline)
+Bir noktadan sürekli enjekte edilen boya çizgisi. :: Çıkış çizgisi (streakline)
+Bir silindirin arkasında kopan, sırayla değişen girdaplar deseni. :: Kármán girdap caddesi
+Gemi ve nehir gibi serbest yüzeyli akışlar için boyutsuz sayı. :: Froude sayısı
+Ataleti yüzey gerilimiyle karşılaştıran boyutsuz sayı. :: Weber sayısı
+Girdap kopmasının boyutsuz frekansı. :: Strouhal sayısı
+Froude sayısı 1'in üzerinde olan açık kanal akışı. :: Süperkritik (sel rejimi) akış
+Hızlı ve sığ akış yavaşladığında su seviyesindeki ani yükselme. :: Hidrolik sıçrama
+Akışı ölçmek ya da kontrol etmek için kanala konan engel. :: Savak
+V çentikli savak bu tür akışı ölçmek için iyidir. :: Küçük debiler
+10 m tatlı su derinliğindeki basınç, gösterge kPa cinsinden, kabaca. :: Yaklaşık 98 kPa (yaklaşık 1 atm)
+Bir atmosfere eşit su sütunu yüksekliği, metre cinsinden. :: Yaklaşık 10.3 m
+Bir emme pompası suyu neden yaklaşık 10 m'den fazla kaldıramaz? :: Atmosfer basıncı yalnızca yaklaşık 10 m su taşıyabilir
+Hidrolik presler kuvveti bu oranla çoğaltır. :: Piston alanlarının oranı
+Rüzgârdaki güç, rüzgâr hızının bu kuvvetiyle değişir. :: Küp
+Duvarlardan uzakta viskoz kuvvetlerin ataletin yanında çok küçük kaldığı akış türü. :: Viskoz olmayan (potansiyel) akış
+Boya gibi, daha hızlı karıştırıldıkça viskozitesi düşen akışkan. :: Kayma ile incelen (psödoplastik)
+Yeterince sert bastırılmadıkça akmayan diş macunu bu tür akışkandır. :: Bingham plastiği
+Bu basınç ölçme cihazının adı nedir? {img:manometer.svg} :: U-tüplü manometre
+Sürükleme ağırlığa eşit olduğunda ulaşılan sabit hız. :: Limit hız (terminal hız)
+Akışkan akışını bilgisayarda bir ağ (mesh) üzerinde çözen sayısal yöntem. :: HAD / CFD (hesaplamalı akışkanlar dinamiği)
+Bir akışkanın sıkıştırılmaya karşı direncini ölçen modül. :: Hacim modülü (bulk modulus)
+Dünya'nın dönüşünden doğan, rüzgârları ve akıntıları saptıran kuvvet. :: Coriolis kuvveti
+Antik çağda icat edilen, boru içindeki eğik bir vidayla su kaldıran pompa. :: Arşimet burgusu
+1883'teki boya deneyleriyle türbülansa geçişi gösteren İngiliz mühendis. :: Osborne Reynolds
+1757'de akışkan hareketinin Euler denklemlerini yazan İsviçreli matematikçi. :: Leonhard Euler
+1653'te basıncın her yöne eşit etkidiğini ortaya koyan Fransız bilim insanı. :: Blaise Pascal
+1887'de süpersonik şok dalgalarını fotoğraflayan Avusturyalı fizikçi. :: Ernst Mach
+Orta şiddette bir rüzgârda tabliyesi bükülerek parçalanırken filme alınan 1940 ABD köprü çöküşü. :: Tacoma Narrows Köprüsü'nün çöküşü
+1901'de kanat biçimlerini denemek için kendi rüzgâr tünellerini yapan kardeşler. :: Wright kardeşler
+Sıvının h derinliğindeki bir delikten √(2gh) hızıyla çıktığını gösteren, Galileo'nun öğrencisi 17. yüzyıl İtalyanı. :: Evangelista Torricelli
+Kayaya oyulmuş su kanalları ve sarnıçlarıyla ünlü, Ürdün'deki antik Nebati şehri. :: Petra
+Antik kuyuları ve mezarlarıyla bilinen, Suudi Arabistan'daki UNESCO mirası Nebati şehri. :: Hegra (Hicr, Medâin-i Salih)
+Deniz suyunu yüksek basınç altında bir zardan geçiren tuzdan arındırma yöntemi. :: Ters ozmoz
+Kanatsız fanları Coandă etkisini kullanan jet-fan mucidi. :: James Dyson
+"Mpemba etkisi", sıcak suyun bunu soğuk sudan daha hızlı yaptığını öne sürer. :: Donar
+Venturi etkisine adını veren İtalyan fizikçi. :: Giovanni Battista Venturi
+Hoover Barajı bu nehir üzerindedir. :: Colorado Nehri
+Kurulu güce göre dünyanın en büyük hidroelektrik barajı, Çin'de. :: Üç Boğaz Barajı
+Su, çapı 10 cm'den 5 cm'ye daralan bu borudan akıyor. Dar kısımda ne hızla akar? {img:fluids-pipe-narrowing.svg} :: 8 m/s
+Hangi panel bir borudaki laminer akışın hız profilini gösteriyor? {img:fluids-velocity-profiles.svg} :: B (parabolik profil)
+Bu su deposunun dibindeki P noktasında gösterge basıncı nedir? Su yoğunluğunu 1,000 kg/m³ ve g = 9.81 m/s² alın. {img:fluids-tank-depth.svg} :: Yaklaşık 49 kPa (49,050 Pa)
+## 300
+Viskoz bir akışkanın hareket denklemleri. :: Navier-Stokes denklemleri
+Navier-Stokes denklemleri bu yasanın bir akışkan elemanına uygulanmasından çıkar. :: Newton'un ikinci yasası
+Viskoz olmayan bir akışkanın hareket denklemleri. :: Euler denklemleri
+Hangi Milenyum Ödülü problemi akışkanlarla ilgilidir? :: Navier-Stokes varlık ve düzgünlük problemi
+Bir Milenyum Ödülü problemini çözene verilen ödül. :: Bir milyon ABD doları
+Bir problemin değişkenlerinden boyutsuz gruplar bulan yöntem. :: Buckingham Pi teoremi
+Küçük bir modelin gerçek boyuttaki gibi davranmasını sağlamak. :: Benzeşim (dinamik benzerlik)
+Gemi modeli deneyleri genellikle bu boyutsuz sayıyı eşleştirir. :: Froude sayısı
+Sıkıştırılabilirlik için en önemli boyutsuz sayı. :: Mach sayısı
+Bu Mach sayısının altında hava akışı genellikle sıkıştırılamaz kabul edilir. :: Yaklaşık 0.3
+Basınç katsayılarında kullanılan, basınç kuvvetinin ataletle oranı. :: Euler sayısı
+Doğal taşınım akışlarında kaldırma kuvvetinin viskoz kuvvetlere oranını veren boyutsuz sayı. :: Grashof sayısı
+Düz bir levha üzerinde laminer sınır tabaka kalınlığı mesafenin bu kuvvetiyle büyür. :: Yarım (√x)
+Laminer düz levha sınır tabakası için tam çözüm. :: Blasius çözümü
+Eksik kütle debisini ölçen sınır tabaka kalınlığı. :: Yer değiştirme kalınlığı
+Eksik momentumu ölçen sınır tabaka kalınlığı. :: Momentum kalınlığı
+Yer değiştirme kalınlığının momentum kalınlığına oranı. :: Şekil faktörü
+Düz bir levhada türbülansa geçiş genellikle bu Reynolds sayısı civarında olur. :: Yaklaşık 500,000
+Sınır tabaka ayrılmasını teşvik eden basınç gradyanı. :: Ters (olumsuz) basınç gradyanı
+Duvar yakınında türbülanslı hızın mesafenin logaritmasıyla değiştiğini söyleyen yasa. :: Duvar yasası (log yasası)
+Duvarın hemen yanında türbülanslı akışta viskozitenin baskın olduğu ince tabaka. :: Viskoz alt tabaka
+Borulardaki türbülanslı sürtünme katsayısı için kapalı (implicit) denklem. :: Colebrook denklemi
+Bir borunun pürüzlülük yüksekliğinin çapına bölümü. :: Bağıl pürüzlülük
+Tam pürüzlü türbülanslı boru akışında sürtünme katsayısı yalnızca buna bağlıdır. :: Bağıl pürüzlülük
+Kesit alanının dört katının ıslak çevreye bölümü. :: Hidrolik çap
+Kenarı a olan kare bir kanalın hidrolik çapı. :: a
+Borular için enerji denklemi bir pompa yükü ekler ve bunu çıkarır. :: Yük kaybı (ve türbin yükü)
+Tam gelişmiş laminer boru akışı için kinetik enerji düzeltme katsayısı. :: 2
+Borudan büyük bir depoya ani çıkış için kayıp katsayısı. :: 1
+Keskin kenarlı boru girişi için kayıp katsayısı, kabaca. :: 0.5
+Halkalı boru şebekelerindeki akışları ardışık düzeltmelerle çözme yöntemi. :: Hardy Cross yöntemi
+Bir kontrol hacmi için momentum denklemi bu ilkeye dayanır. :: Reynolds taşınım teoremi
+Bir boru dirseğine etkiyen kuvvet bunun değişiminden doğar. :: Momentum
+Düz bir levhaya dik çarpan su jetinin kuvveti ρ Q çarpı buna eşittir. :: Jet hızı
+Rotasyoneli sıfır olan alan. :: Dönümsüz (irrotasyonel)
+Potansiyel akışta gradyanı hızı veren fonksiyon. :: Hız potansiyeli
+2B akışta eş değer eğrileri akım çizgileri olan fonksiyon. :: Akım fonksiyonu
+Laplace denklemi bu tür akışı yönetir. :: Potansiyel (dönümsüz, sıkıştırılamaz) akış
+Silindir etrafındaki potansiyel akış artı bu, kaldırma kuvveti verir. :: Sirkülasyon (bir girdap)
+Birim açıklık başına kaldırmanın ρ V Γ'ye eşit olduğunu söyleyen teorem. :: Kutta-Joukowski teoremi
+Keskin firar kenarlı bir kanat profilinde sirkülasyonu belirleyen koşul. :: Kutta koşulu
+Viskoz olmayan akışın bir cisim üzerinde sıfır sürükleme öngördüğü paradoks. :: d'Alembert paradoksu
+İnce kanat profili teorisi kaldırma katsayısı eğimini radyan başına bu kadar öngörür. :: 2π
+Hız alanının rotasyoneli. :: Girdaplılık (vortisite)
+Dönen toplar bu etki yüzünden uçarken eğri çizer. :: Magnus etkisi
+Kapalı bir halka etrafındaki sirkülasyon, halkadan geçen bunun akısına eşittir. :: Girdaplılık (Stokes teoremi)
+Yavaş, küçük bir küre üzerindeki sürükleme 3πμDV'dir; bu sonuç bu kişinin adını taşır. :: George Stokes
+Stokes sürükleme yasası yaklaşık bunun altındaki Reynolds sayılarında geçerlidir. :: 1
+İdeal bir gazda ses hızı bunun kareköküdür. :: γRT
+Durma sıcaklığı, statik sıcaklık artı V²'nin buna bölümüdür. :: 2cp
+Mach konisinin açısı Mach sayısıyla sin μ buna eşit olacak şekilde ilişkilidir. :: 1/M
+Akışa dik bir şok dalgası. :: Normal şok
+Normal şok boyunca Mach sayısı 1'in üstünden buna değişir. :: 1'in altına
+Normal şok boyunca toplam sıcaklık sabit kalsa da bu özellik düşer. :: Durma (toplam) basıncı
+Kama üzerindeki gibi akışa açılı duran şok. :: Eğik şok
+Süpersonik akışı dışbükey bir köşe etrafında döndüren dalga yelpazesi. :: Prandtl-Meyer genişlemesi
+Sabit kesitli bir kanalda sürtünmeli adyabatik akış. :: Fanno akışı
+Sabit kesitli bir kanalda ısı eklenen sürtünmesiz akış. :: Rayleigh akışı
+Pompa özgül hızı bunu seçmek için kullanılır. :: Pompa türü (radyal, karışık veya eksenel)
+Jetlerin çarptığı kepçeleri olan, yüksek düşü ve düşük debi için su türbini. :: Pelton çarkı
+Birçok barajda orta düşüler için kullanılan reaksiyon tipi su türbini. :: Francis türbini
+Düşük düşüler için ayarlanabilir kanatlı, pervaneye benzeyen su türbini. :: Kaplan türbini
+İdeal Pelton çarkı verimi, kepçe hızı jet hızının bu oranında olduğunda en yüksektir. :: Yarısı
+Bir turbomakinenin ideal yükünü kanat hızlarından veren denklem. :: Euler turbomakine denklemi
+Bir turbomakinedeki mutlak, kanat ve bağıl hızların diyagramı. :: Hız üçgeni
+Basıncı geri kazanmak için akışı yavaşlatan genişleyen kanal. :: Difüzör
+Çarktan gelen akışı toplayıp hızı basınca çeviren pompa gövdesi. :: Salyangoz (volüt)
+Kompresör akışının aniden ters dönüp darbelendiği kararsız durum. :: Pompaj (surge)
+Bir borudaki akışın hız profili bu uzunluktan sonra tam gelişmiş olur. :: Giriş uzunluğu
+Laminer akışta giriş uzunluğu yaklaşık 0.06 çarpı Re çarpı budur. :: Çap
+"p + ½ρV² + ρgz = sabit" ifadesindeki terimlerin her biri bu birimdedir. :: Basınç (paskal)
+Bir boru sistemi çiziminde toplam yükü gösteren çizgi. :: Enerji çizgisi (EÇ)
+Basınç artı yükseklik yükünü gösteren çizgi. :: Hidrolik eğim çizgisi (piyezometre çizgisi)
+Enerji çizgisi ile hidrolik eğim çizgisi arasındaki fark. :: Hız yükü (V²/2g)
+Özgül enerjinin en küçük olduğu akış derinliği. :: Kritik derinlik
+Dikdörtgen bir kanalda kritik derinlik, q²'nin buna bölümünün küp köküne eşittir. :: g
+Hidrolik sıçramada mansap derinliğinin memba derinliğine oranı yalnızca buna bağlıdır. :: Memba Froude sayısı
+Açık kanallarda tedricen değişen akış profilleri M, S, C, H ve bu harfle gösterilir. :: A (ters eğim)
+Hidrolik açıdan en uygun dikdörtgen kanalın genişliği derinliğin bu kadar katıdır. :: İki
+Sediment taşınımı, taban kayma gerilmesi bu değeri aştığında başlar. :: Kritik kayma gerilmesi (Shields)
+Binalar etrafında sokak seviyesinde kuvvetli rüzgârlara yol açabilen akış. :: Aşağı akım (rüzgâr tüneli etkisi)
+Girdap kopmasının bir yapıda yol açtığı rezonanslı sarsıntı. :: Girdap kaynaklı titreşim
+Tacoma Narrows Köprüsü'nü yıkan, kendi kendini besleyen aerodinamik kararsızlık. :: Aeroelastik çırpınma (flutter)
+Dar bir tüpteki sıvı sütununun dışarıdakinden daha yüksekte durmasını sağlayan akışkan özelliği. :: Yüzey gerilimi (kılcallık)
+Bir tüpteki kılcal yükselme bununla ters orantılıdır. :: Tüp yarıçapı
+Bir sabun köpüğünün içindeki aşırı basınç, aynı yarıçaplı bir damlacığa göre bu kadardır. :: İki katı
+Eğri bir ara yüz boyunca basınç sıçramasını veren denklem. :: Young-Laplace denklemi
+Zaman ortalamalı denklemleri bir türbülans modeliyle çözen CFD yaklaşımı. :: RANS
+Türbülans kinetik enerjisi ve sönümlenme içeren popüler iki denklemli türbülans modeli. :: k-epsilon modeli
+Büyük girdapları çözüp yalnızca küçükleri modelleyen CFD yöntemi. :: LES (büyük girdap simülasyonu)
+Navier-Stokes denklemlerini hiç türbülans modeli olmadan çözmek. :: DNS (doğrudan sayısal simülasyon)
+Tohumlanmış parçacıkları lazerle fotoğraflayarak hız alanlarını ölçen yöntem. :: PIV (parçacık görüntülemeli hız ölçümü)
+Hızlı hız dalgalanmalarını ölçen ince ısıtılmış tel. :: Sıcak tel anemometresi
+Türbülanslı akış bir ortalama ve buna ayrılabilir. :: Dalgalanan bileşen
+Navier-Stokes denklemlerinin zaman ortalaması alındığında ortaya çıkan ek gerilmeler. :: Reynolds gerilmeleri
+Bir difüzördeki basınç artışının giriş dinamik basıncına bölümü. :: Basınç geri kazanım katsayısı
+cp/cv oranı bu Yunan harfiyle yazılır. :: Gama (γ)
+Debiyi ölçmek için boruyu daraltan bu akış ölçme cihazının adı nedir? {img:venturi.svg} :: Venturi metre
+Bir geminin gövdesine boyanan, güvenli yükleme derinliğini gösteren çizgi. :: Plimsoll çizgisi (yükleme hattı)
+Seyir hâlindeki bir yolcu jetinin kabin basıncı bu irtifadaki gibi tutulur. :: Yaklaşık 1,800 ile 2,400 m (6,000 ile 8,000 ft)
+Sulama kanallarında kullanılan, adını bir ABD'li mühendisten alan debi ölçüm kanalı. :: Parshall kanalı (Parshall flume)
+Sınır tabaka kavramıyla "modern aerodinamiğin babası" denen mühendis. :: Ludwig Prandtl
+Babası Johann'ın hidrolik konusunda onu intihalle suçladığı Hollanda doğumlu İsviçreli aile üyesi. :: Daniel Bernoulli
+1857'de Weisbach ile birlikte "sürtünme katsayısı" içeren basınç kaybı formülünü tanımlayan Fransız mühendis. :: Henry Darcy
+1944'te sürtünme katsayısını Reynolds sayısına karşı çizen diyagramı hazırlayan Amerikalı mühendis. :: Lewis Ferry Moody
+El-Cezerî'nin sırtında bir kâtip ve binicilerin bulunduğu, bu hayvan biçimindeki su saati. :: Fil
+Çoğu zaman uzayın sınırı kabul edilen Kármán hattı bu irtifadadır. :: 100 km
+Bu blok, hacminin %60'ı yüzeyin altında olacak şekilde tatlı suda yüzüyor. Bloğun yoğunluğu nedir? {img:fluids-floating-block.svg} :: 600 kg/m³
+Bu hidrolik preste küçük pistona 100 N'luk kuvvet aşağı doğru bastırıyor. Büyük pistona yukarı doğru etkiyen F kuvveti nedir? {img:fluids-hydraulic-press.svg} :: 5,000 N
+## 400
+En büyük türbülans girdaplarının en küçüklere oranı Re'nin bu kuvvetiyle büyür. :: 3/4
+Türbülansın en küçük ölçekleri bu Rus bilim insanının adını taşır. :: Andrey Kolmogorov
+Kolmogorov'un türbülans ölçekleri üzerine ünlü makalelerinin yılı. :: 1941
+Büyük girdapların enerjiyi daha küçüklere aktardığı süreç. :: Enerji kaskadı (şelalesi)
+Lewis Fry Richardson'ın şiiri: "Big whorls have little whorls that feed on their ___". Boşluğa gelen sözcük ne anlama gelir? :: Hız (velocity)
+Reynolds gerilmelerini bir "karışım uzunluğu"na bağlayan türbülans modeli. :: Prandtl'ın karışım uzunluğu modeli
+Türbülanslı gerilmelerin daha büyük bir viskozite gibi davrandığı varsayımı. :: Boussinesq (girdap viskozitesi) hipotezi
+Ters basınç gradyanları için popüler, k-ω ile k-ε'yi harmanlayan iki denklemli türbülans modeli. :: SST k-omega modeli (Menter)
+Havacılıkta dış akışlar için yaygın kullanılan tek denklemli türbülans modeli. :: Spalart-Allmaras modeli
+Duvar yakınındaki CFD ağını kontrol etmek için kullanılan boyutsuz duvar mesafesi. :: y+ (y artı)
+Log yasasındaki von Kármán sabiti yaklaşık budur. :: 0.41
+Adında "Semi-Implicit" geçen, basınç-hız eşleştirmesi için CFD algoritması. :: SIMPLE
+Akıları hücre hücre koruyan CFD ayrıklaştırma yöntemi. :: Sonlu hacimler yöntemi
+Açık (explicit) CFD'de zaman adımını, hızı ve hücre boyutunu ilişkilendiren kararlılık koşulu. :: CFL (Courant) koşulu
+Açık şemalarda Courant sayısı genellikle bunun altında tutulur. :: 1
+Serbest yüzeyleri her hücredeki akışkan oranıyla izleyen CFD yöntemi. :: Akışkan hacmi (VOF)
+Akışkanları hareketli parçacıklar olarak modelleyen ağsız yöntem. :: SPH (yumuşatılmış parçacık hidrodinamiği)
+Akışkanları bir kafes üzerinde parçacık dağılım fonksiyonlarıyla simüle eden yöntem. :: Lattice Boltzmann yöntemi
+Laminer düşen film ya da eğik düzlemden akış denklemi bu biçimde bir hız profili verir. :: Yarım parabol (parabolik)
+Bir levhanın hareket edip diğerinin sabit durduğu iki levha arasındaki akış. :: Couette akışı
+İki dönen silindir arasında simit biçimli girdaplar oluşturan akış. :: Taylor-Couette akışı
+Ağır bir akışkanın hafif bir akışkanın üstünde durduğu kararsızlık. :: Rayleigh-Taylor kararsızlığı
+Farklı hızlarda hareket eden iki akışkanın ara yüzündeki kararsızlık. :: Kelvin-Helmholtz kararsızlığı
+Alttan ısıtılan bir akışkan tabakasında oluşan taşınım hücreleri. :: Rayleigh-Bénard taşınımı
+İnce bir su akıntısını damlacıklara bölen kararsızlık. :: Plateau-Rayleigh kararsızlığı
+Zemin gibi gözenekli ortamlardan akış yasası. :: Darcy yasası
+Gözenekli bir malzemenin akışkanı ne kadar kolay geçirdiğini ölçen özellik. :: Geçirgenlik (permeabilite)
+Petrol endüstrisinde kullanılan geçirgenlik birimi. :: Darcy
+Parçacıklardan oluşan dolgulu bir yataktaki basınç düşüşü denklemi. :: Ergun denklemi
+Bir parçacık yatağını akışkan gibi davranır hâle getirmek için gereken en düşük gaz hızı. :: Minimum akışkanlaşma hızı
+Gerilmenin K çarpı kayma hızının n'inci kuvvetine eşit olduğu Newtonyen olmayan model. :: Üs yasası (power-law) modeli
+Yoğurt gibi, sabit kaymada viskozitesi zamanla azalan akışkan. :: Tiksotropik
+Sabit kaymada viskozitesi zamanla artan akışkan. :: Reopektik
+Polimer eriyikleri gibi hem viskoz hem elastik davranış gösteren akışkanlar. :: Viskoelastik akışkanlar
+Akışkanın dönen bir çubuk boyunca yukarı tırmandığı polimer çözeltisi etkisi. :: Weissenberg etkisi (çubuğa tırmanma)
+Bir akışkanın gevşeme süresini akış süresiyle karşılaştıran boyutsuz sayı. :: Deborah sayısı
+Çok az polimer eklemenin türbülanslı boru sürtünmesini büyük ölçüde azalttığı etki. :: Sürükleme azaltımı (Toms etkisi)
+Alaska boyunca ham petrol taşıyan, sürükleme azaltıcı katkılar kullanan boru hattı. :: Trans-Alaska Boru Hattı
+Bir kan damarında duvar gerilmesi, basınç ve yarıçapı ilişkilendiren yasa. :: Laplace yasası
+Kan, esas olarak bu hücreler yüzünden kayma ile incelen Newtonyen olmayan bir akışkandır. :: Alyuvarlar (kırmızı kan hücreleri)
+Çok dar tüplerde kanın görünür viskozitesinin düştüğü etki. :: Fåhræus-Lindqvist etkisi
+Atardamarlardaki darbeli akış için boyutsuz sayı. :: Womersley sayısı
+Dönen bir diskin yakınında akışkanı dışa pompalayan akış. :: Von Kármán dönen akışı
+Viskoz olmayan barotropik bir akışkanda sirkülasyonun sabit kaldığını söyleyen teorem. :: Kelvin sirkülasyon teoremi
+Girdap çizgilerinin akışkanla birlikte hareket ettiğini ve içinde sona eremeyeceğini söyleyen teoremler. :: Helmholtz girdap teoremleri
+Elektromanyetizmadan ödünç alınan, bir girdap ipliğinin indüklediği hızı veren denklem. :: Biot-Savart yasası
+Bir kanadı bağlı bir girdap ve arka girdaplarla temsil eden model. :: Prandtl'ın taşıyıcı çizgi teorisi
+Taşıyıcı çizgi teorisinde en az indüklenmiş sürüklemeyi veren kanat planı. :: Eliptik
+Eliptik kanadıyla ünlü savaş uçağı. :: Supermarine Spitfire
+Bir çemberi kanat profiline dönüştüren dönüşüm. :: Joukowski dönüşümü
+4 hanesi kamburluğu, konumunu ve kalınlığı veren NACA kanat profili serisi. :: NACA dört haneli seri
+NACA 2412 kanat profilinde son iki hane bunu ifade eder. :: %12 kalınlık/veter oranı
+Kanat ok açısı yüksek ses altı hızlarda bu etkiyi geciktirir. :: Sıkıştırılabilirlik sürükleme artışı
+Bir kanat üzerinde yerel akışın ilk kez Mach 1'e ulaştığı Mach sayısı. :: Kritik Mach sayısı
+Transonik bir uçağın kesit alanının boyu boyunca düzgün değişmesi gerektiğini söyleyen kural. :: Alan kuralı (Whitcomb)
+Whitcomb'un geliştirdiği, transonik şok oluşumunu geciktirmek için tasarlanmış kanat profili. :: Süperkritik kanat profili
+Hava için akışın ilk kez tıkandığı (choke) lüle basınç oranı. :: Yaklaşık 0.528
+Tıkanmış bir lüleden geçen kütlesel debi durma basıncına, sıcaklığa ve buna bağlıdır. :: Boğaz alanı
+Alan-Mach ilişkisi, ses hızındaki akışın bir lülede yalnızca bu noktada oluşabileceğini gösterir. :: Boğaz (en küçük kesit)
+Aşırı genişlemiş bir lüle egzozunda bu parlak elmas desenini oluşturur. :: Şok elmasları (Mach elmasları)
+Hipersonik akışta kinetik enerjinin ayrışma enerjisine oranı önemlidir, çünkü hava bunu yapar. :: Ayrışır (gerçek gaz etkileri)
+Havayı yalnızca aracın hızıyla sıkıştıran uçak motoru. :: Ramjet
+Süpersonik yanmalı ramjet. :: Scramjet
+2004'te yaklaşık Mach 9.6'da uçan NASA deneysel scramjet'i. :: X-43A
+Aerodinamik yüklerin kanadı o kadar burduğu ki eleron yatış kontrolünün tersine çalıştığı sorun. :: Kontrol (eleron) tersinmesi
+Kanal akışlarının DNS'inde kullanılan, duvar sürtünme hızına dayalı Reynolds sayısı. :: Sürtünme Reynolds sayısı (Re_tau)
+Sürtünme hızı, duvar kayma gerilmesinin buna bölümünün kareköküne eşittir. :: Yoğunluk
+1/7 üs yasası bunu tanımlar. :: Borulardaki türbülanslı hız profili
+Pürüzsüz borular için ampirik f = 0.316/Re^0.25 formülü bu mühendisin adını taşır. :: Blasius
+Laminer akışta bir borudaki basınç düşüşünü debiyle ilişkilendiren denklem. :: Hagen-Poiseuille denklemi
+Rijit bir boruda koç darbesi dalga hızı, hacim modülünün buna bölümünün kareköküne eşittir. :: Yoğunluk
+Koç darbesindeki basınç artışını ρ çarpı dalga hızı çarpı hız değişimi olarak veren denklem. :: Joukowsky denklemi
+Suyun hacim modülü, kabaca, GPa cinsinden. :: Yaklaşık 2.2 GPa
+Sudaki ses hızı, m/s cinsinden, kabaca. :: Yaklaşık 1,480 m/s
+Sığ su dalgaları bunun kareköküne eşit hızla ilerler. :: g çarpı derinlik
+İlk kez 1834'te John Scott Russell'ın bir kanalda gözlemlediği yalnız dalga. :: Soliton
+Derin su dalgalarında olduğu gibi hızı dalga boyuna bağlı olan dalga. :: Dağıtkan (dispersif) dalga
+Derin su dalga hızı, g çarpı dalga boyunun buna bölümünün kareköküne eşittir. :: 2π
+Bir akışta dönmenin önemini gösteren boyutsuz sayı. :: Rossby sayısı
+Basınç ve Coriolis kuvvetleri dengelendiğinde izobarlara paralel esen rüzgâr. :: Jeostrofik rüzgâr
+Rüzgâr ve dönme nedeniyle okyanus yüzey tabakasında hızın oluşturduğu sarmal. :: Ekman sarmalı
+Dönen akışlarda dönen bir cisimle katıymış gibi hareket eden akışkan sütunu. :: Taylor sütunu
+Dönen bir kovadaki sıvının serbest yüzeyinin şekli. :: Paraboloit
+Etekli bir hoverkraftın bir yastık üzerinde süzülmesini sağlayan hava basıncı hilesi. :: Hava yastığı (plenum)
+Bir akışkan jetini kullanarak başka bir akışkanı sürükleyip pompalayan pompa. :: Jet pompası (ejektör)
+Çok düşük Re'de akışlara viskozitenin hâkim olduğu mikroakışkan rejim. :: Stokes (sürünme) akışı
+"Tarak teoremi", düşük Reynolds sayısında bir yüzücünün bu tür hareketle ilerleyemeyeceğini söyler. :: Karşılıklı (zamanda tersinir)
+1976'da ünlü "Life at Low Reynolds Number" konferansını veren fizikçi. :: Edward Purcell
+Su yerine viskoz yağ pompalanırken görülen pompa verimi düşüşü bu ABD kuruluşunun çizelgeleriyle düzeltilir. :: Hydraulic Institute
+Tipik bir kanat profilinin kaldırma katsayısı kabaca bu hücum açısında perdövitese girer. :: Yaklaşık 15 derece
+Kanadın hücum kenarında açıklık oluşturarak perdövitesi geciktiren yüksek kaldırma düzenekleri. :: Slatlar
+Yoğunluk tabakalı akışlarda yerçekimini ataletle karşılaştıran boyutsuz sayı. :: Richardson sayısı
+Bir kanaldaki savak kapağı aniden kapandığında membaya gönderilen dalga. :: Pozitif kabarma dalgası
+Göl ya da liman gibi kapalı bir havzada çalkalanan duran dalga. :: Seiche (göl salınımı)
+Yükselen gelgitle bazı nehirlerin yukarısına koşan keskin su cephesi. :: Gelgit kabarması (tidal bore)
+Colebrook denklemine 1983 tarihli açık (explicit) yaklaşım. :: Haaland denklemi
+İzantropik akışta p0/p, (1 + (γ − 1)M²/2)'nin bu kuvvetine eşittir. :: γ/(γ − 1)
+Belirli bir kama açısı ve Mach sayısı için bağlı eğik şokun zayıf bir çözümü ve bu çözümü vardır. :: Güçlü şok çözümü
+Pompa ve türbinler için NPSH'yi makinenin basma yüksekliğiyle karşılaştıran boyutsuz kavitasyon sayısı. :: Thoma kavitasyon sayısı (σ)
+Süpersonik akışta bir Pitot tüpü, bunun arkasındaki durma basıncını okur. :: Önündeki normal (yay) şok
+Bu cihazın dar kısmında basıncın neden düştüğünü hangi ilke açıklar? {img:venturi.svg} :: Bernoulli ilkesi
+Su, bu açık deponun yüzeyinin 5 m altındaki küçük bir delikten çıkıyor. Kayıplar ihmal edilirse ne hızla çıkar? g = 9.81 m/s² alın. {img:fluids-torricelli.svg} :: Yaklaşık 9.9 m/s
+Bu grafikte pompa ve sistem eğrileri A noktasında kesişiyor. Pompa hangi debiyi verir? {img:fluids-pump-curves.svg} :: 30 L/s (40 m basma yüksekliğinde)
+## 500
+Viskoz akış denklemlerini 1822'de ilk türeten Fransız mühendis. :: Claude-Louis Navier
+Viskoz akış denklemlerini 1845'te bağımsız olarak türeten İrlanda doğumlu matematikçi. :: George Gabriel Stokes
+Tüplerdeki akış üzerine 1839 deneyleri sonradan Poiseuille'ünkilerle birleştirilen Alman fizikçi. :: Gotthilf Hagen
+Kan akışını inceleyen ve adını laminer boru akışına veren Fransız hekim. :: Jean Léonard Marie Poiseuille
+Osborne Reynolds'ın ilk mühendislik profesörü olduğu üniversite. :: Owens College, Manchester
+Prandtl'ın çalışmalarının çoğunu yaptığı üniversite. :: Göttingen Üniversitesi
+Girdap caddelerini açıklayan ve JPL'nin kurucuları arasında yer alan Macar asıllı Amerikalı mühendis. :: Theodore von Kármán
+Sürükleme hakkındaki ünlü paradoksunu 1752'de ortaya koyan Fransız matematikçi. :: Jean le Rond d'Alembert
+Johann Bernoulli'nin oğlununkinden önce yazılmış görünsün diye tarihini geriye attığı kitabı. :: Hydraulica
+1628'de akan su üzerine yazdığı kitapta süreklilik ilkesinin bir biçimini ilk kez ortaya koyan İtalyan bilim insanı. :: Benedetto Castelli
+Henry Darcy'nin halk çeşmelerini tasarladığı ve bunun Darcy yasasına yol açtığı şehir. :: Dijon
+Bugün Darcy'nin adıyla birlikte anılan sürtünme denklemini 1845'te yayımlayan Alman. :: Julius Weisbach
+1939 tarihli formülü pürüzsüz ve pürüzlü boru yasalarını birleştiren İngiliz mühendis. :: Cyril Frank Colebrook
+Pürüzlendirilmiş borulardaki kum tanesi deneyleri 1933'te yayımlanan Alman mühendis. :: Johann Nikuradse
+1889'da dünya çapında kullanılan açık kanal akışı formülünü öneren İrlandalı mühendis. :: Robert Manning
+1870'lerdeki çekme havuzu deneyleri gemi modellerinin ölçeklendirilmesine yol açan İngiliz mühendis. :: William Froude
+Bir kanalda gemi direncini ölçerken yalnız dalgayı gören İskoç mühendis. :: John Scott Russell
+1878'de girdap kopma frekansını ilk ölçen Çek fizikçi. :: Vincenc Strouhal
+1929'da "Mach sayısı" terimini ilk öneren İsviçreli mühendis. :: Jakob Ackeret
+1880'lerde yakınsak-ıraksak buhar lülesini icat eden İsveçli mühendis. :: Gustaf de Laval
+1947'de yatay uçuşta ses duvarını ilk aşan ABD Hava Kuvvetleri pilotu. :: Chuck Yeager
+Yeager'ın Mach 1'i aşarak uçtuğu roket uçağı. :: Bell X-1
+1952'de alan kuralını keşfeden NASA mühendisi. :: Richard Whitcomb
+1907 tarihli Aerodynamics kitabı Prandtl'ın taşıyıcı çizgi teorisini önceden sezen İngiliz mühendis. :: Frederick Lanchester
+Kaldırmanın sirkülasyon teorisinin kaşiflerinden olan, "Rus havacılığının babası" denen Rus bilim insanı. :: Nikolay Jukovski (Joukowski)
+1902 tarihli koşulu bir kanat profilinde sirkülasyonun nasıl oluştuğunu açıklayan Alman matematikçi. :: Martin Kutta
+Klasik Hydrodynamics ders kitabı ilk kez 1879'da daha uzun bir adla çıkan İngiliz matematikçi. :: Horace Lamb
+Belki de uydurma olan ünlü bir sözde Horace Lamb, cennette kuantum elektrodinamiğinin ve bunun açıklanmasını umduğunu söyler. :: Türbülans
+Türbülanslı sınır tabakaların logaritmik örtüşme yasasını ilk tanımlayan ABD'li matematikçi. :: Clark Millikan
+1922'de türbülanslı enerji kaskadı şiirini öneren İngiliz bilim insanı. :: Lewis Fry Richardson
+Richardson'ın sayısal hava tahminini önerdiği 1922 tarihli kitabı. :: Weather Prediction by Numerical Process
+1923 deneyleri dönen silindir akışındaki girdapları gösteren İngiliz fizikçi. :: G. I. Taylor
+G. I. Taylor, boyut analiziyle fotoğraflardan bu 1945 olayının gücünü tahmin etti. :: Trinity atom bombası testi
+İlk Tacoma Narrows Köprüsü'nün lakabı. :: Galloping Gertie (Dörtnala Gertie)
+Tacoma Narrows Köprüsü çöktüğünde onu incelemek için üzerinde bulunan Washington Üniversitesi profesörü. :: Frederick Burt Farquharson
+1871'de yaptığı rüzgâr tüneli tarihte ilk olan İngiliz mühendis. :: Francis Herbert Wenham
+1917'de Virginia'da kurulan, bugün bir NASA merkezi olan NACA laboratuvarı. :: Langley
+NASA Ames'teki dünyanın en büyük rüzgâr tünelinin test bölümü 80'e bu kadar fittir. :: 120
+Buharla çalışan bir reaksiyon türbini olan aeolipile'i tanımlayan 1. yüzyıl Yunan mühendis. :: İskenderiyeli Heron
+Sifonlar ve vanalar içeren Kitâbü'l-Hiyel'i (Ustaca Düzenekler Kitabı) yazan 9. yüzyıl Bağdatlı kardeşler. :: Benû Mûsâ
+İstanbul için Kırkçeşme su sistemini ve su kemerlerini inşa eden Osmanlı mühendisi. :: Mimar Sinan
+İran ve Arabistan'da yeraltı suyunu yerçekimiyle taşıyan geleneksel yeraltı kanalları. :: Kanat (felec, eflâc)
+2006'da UNESCO Dünya Mirası listesine alınan Umman sulama kanalları. :: Eflâc (Aflaj)
+Güney Fransa'daki üç katlı kemerleriyle antik Roma su kemeri köprüsü. :: Pont du Gard
+MS 97'de atanan ve De Aquaeductu'yu yazan Romalı su komiseri. :: Sextus Julius Frontinus
+Maryland'de bir amiral ve gemi mühendisinin adını taşıyan ABD Donanması gemi modeli havuzu. :: David Taylor Model Basin
+Bir yalıçapkınının gagasından esinlenen, sürüklemeyi azaltan "Shinkansen burnunu" tasarlayan Japon mühendis. :: Eiji Nakatsu
+1997'de ses duvarını aşan ilk jet motorlu otomobil. :: ThrustSSC
+1928 St. Francis Barajı yıkımı bu ABD eyaletinde yaşandı. :: Kaliforniya
+Suudi Arabistan'ın Körfez kıyısında, Cübeyl'in kuzeyindeki dev tuzdan arındırma ve enerji santrali. :: Ras El-Hayr (Ras Al-Khair)
+Suudi Tuzlu Su Dönüştürme Kurumu'nun 2023'teki yeni adı. :: Suudi Su Otoritesi
+Deniz suyu ters ozmozu kabaca bu kadar barlık ozmotik basıncı yenmek zorundadır. :: Yaklaşık 25 ile 30 bar
+Dönen seramik kanallar kullanarak ters ozmoz tuzlu atık suyundan enerji geri kazanan düzenek. :: Basınç değiştirici (pressure exchanger)
+Deniz suyunu düşen basınçlarda birçok kademede kaynatan termal tuzdan arındırma yöntemi. :: Çok kademeli ani buharlaştırma (MSF)
+Düz bir koni yerine kıvrımlı bir eğri olan en yaygın roket lülesi biçimi. :: Çan lüle
+Merkezi bir sivri uç kullanarak irtifaya uyum sağlayan roket lülesi tasarımı. :: Aerospike lüle
+Coandă etkisi bu ülkeden bir mühendisin adını taşır. :: Romanya
+Coandă etkisi bir jetin bunu yapma eğilimidir. :: Yakındaki eğri bir yüzeyi takip etmek
+Boyutsuz "Bond sayısı" yerçekimini bununla karşılaştırır. :: Yüzey gerilimi
+Kütlenin taşınımını (adveksiyon) difüzyonla karşılaştıran boyutsuz sayı. :: Péclet sayısı
+Kaplamada kullanılan, viskoz kuvvetleri yüzey gerilimiyle karşılaştıran boyutsuz sayı. :: Kılcallık sayısı
+Reynolds sayısı çarpı Prandtl sayısına eşit boyutsuz sayı. :: Péclet sayısı (ısıl)
+Akışkanların insan kalp-damar sisteminde nasıl aktığını inceleyen bilim. :: Hemodinamik
+Sıvı hareketiyle dönmeyi algılayan kulak yapısı. :: Yarım daire kanalları
+Karıştırılan bir bardakta çay yapraklarının ortada toplanması olayı. :: Çay yaprağı paradoksu (ikincil akış)
+1926'da çay yaprağı paradoksunu ve nehir menderelerini açıklayan fizikçi. :: Albert Einstein
+Ekmeğe dökülen bal gibi, halat gibi kıvrılan ince sıvı akıntısı. :: Sıvı halat kıvrılması
+Leidenfrost etkisi su damlalarının çok sıcak bir tavada bunu yapmasını sağlar. :: Bir buhar tabakası üzerinde kaymak (süzülmek)
+Ünlü hidrodinamik masal: bunu hesaba katmayan hesaplara göre bir bombus arısı "uçamaz". :: Kararsız (girdap) kaldırması
+1883 Reynolds deney düzeneği hâlâ bu üniversitede saklanmaktadır. :: Manchester Üniversitesi
+1858'deki Büyük Koku'dan sonra Londra kanalizasyonunu tasarlayan İngiliz mühendis. :: Joseph Bazalgette
+Basma pompası ve su orgunun mucidi sayılan, MÖ 3. yüzyıl İskenderiyeli Yunan mucit. :: Ktesibios
+1732'de yaptığı tüple bir nehrin akış hızını ölçen Fransız mühendis. :: Henri Pitot
+1887'de ilk pratik Venturi metreyi yapan Amerikalı mühendis. :: Clemens Herschel
+1849'da patentini aldığı içe akışlı su türbini bugünün en yaygın türüne dönüşen Amerikalı değirmen ustası. :: James B. Francis
+1913'te ayarlanabilir kanatlı pervane türbinini icat eden Avusturyalı profesör. :: Viktor Kaplan
+1880'de yarık kepçeli impuls çarkının patentini alan Amerikalı maden mühendisi. :: Lester Pelton
+1827 tarihli su türbini ilk pratik türbin olan Fransız mühendis. :: Benoît Fourneyron
+Pensilvanya, Johnstown'da 2,200'den fazla kişinin ölümüne yol açan 1889 ABD baraj yıkımı. :: South Fork Barajı
+Rijit sınırlar için Rayleigh-Bénard taşınımı yaklaşık bu kritik Rayleigh sayısının üzerinde başlar. :: 1,708
+γ = 1.4 olan havada normal şok boyunca mümkün olan en büyük yoğunluk oranı. :: 6
+Memba Mach sayısı sonsuza giderken havada (γ = 1.4) normal şokun arkasında ulaşılabilecek en düşük Mach sayısı. :: Yaklaşık 0.378
+Kama açısı o Mach sayısı için en büyük sapma açısını aşınca eğik şok ne yapar? :: Ayrılır (eğri bir yay şokuna dönüşür)
+Havada Mach 1'den sonsuza Prandtl-Meyer genişlemesinin en büyük dönme açısı, kabaca. :: Yaklaşık 130.5°
+Türbülanslı sınır tabakanın dış kısmını tanımlayan, Coles'un log yasasına ampirik eki. :: İz yasası (law of the wake)
+Kolmogorov teorisinde ataletsel alt aralıkta enerji spektrumu dalga sayısının bu kuvvetiyle düşer. :: −5/3
+Kolmogorov uzunluk ölçeği (ν³/ε)'nin bu kuvvetine eşittir. :: 1/4
+Paralel viskoz kayma akışındaki küçük bozulmalar için özdeğer denklemi. :: Orr-Sommerfeld denklemi
+Düz levha sınır tabakasının doğal geçişinde ilk ortaya çıkan iki boyutlu ilerleyen dalgalar. :: Tollmien-Schlichting dalgaları
+Squire teoremi, paralel kayma akışında kararsızlığın ilk önce bu tür bozulmalarda ortaya çıktığını söyler. :: İki boyutlu
+Düzlem Poiseuille (kanal) akışı için doğrusal kararlılık teorisinden çıkan kritik Reynolds sayısı. :: Yaklaşık 5,772
+Doğrusal kararlılık teorisi laminer Hagen-Poiseuille boru akışının her Reynolds sayısında böyle olduğunu öngörür. :: Doğrusal olarak kararlı
+Reynolds analojisini Prandtl sayısı 1'den farklı akışkanlara genişleten St·Pr^(2/3) = Cf/2 analojisi. :: Chilton-Colburn analojisi
+Dış hızı x'in bir kuvvetiyle değişen laminer sınır tabakalar için benzerlik çözümleri. :: Falkner-Skan çözümleri
+Momentum kalınlığı büyümesini duvar kayma gerilmesi ve basınç gradyanıyla ilişkilendiren integral denklem. :: Kármán momentum integral denklemi
+Bir girdabı uzatıldıkça güçlendiren, 2B akışta bulunmayan girdaplılık denklemi mekanizması. :: Girdap gerilmesi (vortex stretching)
+İki boyutlu türbülansta enerji, 3B'nin aksine bu yönde akar. :: Daha büyük ölçeklere doğru (ters kaskad)
+Her Reynolds gerilmesi bileşeni için ayrı bir taşınım denklemi çözen türbülans kapanışı. :: Reynolds gerilme modeli (RSM)
+Rayleigh akışında statik sıcaklık bu Mach sayısında en büyüktür. :: 1/√γ (hava için yaklaşık 0.845)
+Rayleigh ölçütü: viskoz olmayan paralel bir akış ancak hız profilinde bu varsa kararsız olabilir. :: Bir büküm (dönüm) noktası
+B paneli, dairesel bir boruda tam gelişmiş laminer akışı gösteriyor. Eksendeki hız 2 m/s ise ortalama akış hızı nedir? {img:fluids-velocity-profiles.svg} :: 1 m/s

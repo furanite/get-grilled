@@ -1,17 +1,26 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { TypedFinalAnswers } from './LiveHost'
 import type { Game, Lang, ModeItem, RoundMode } from '../lib/types'
 import type { Strings } from '../lib/i18n'
 import { num } from '../lib/i18n'
 import { FINAL_SECS, FINAL_VALUE, LIGHTNING_SECS, LIGHTNING_VALUE, MODE_VALUE, addLog, cluePoints, cluesOf, oddItems, score } from '../lib/game'
 import { diagramSrc } from '../lib/diagram'
-import { photoCredit } from '../lib/photos'
+import { creditOf } from '../lib/photos'
 import { HOST_EDITION } from '../lib/edition'
 import { TimerBar } from './Timer'
 import { CatIcon } from './Brand'
 import { sfx } from '../lib/sound'
 import { burstAt } from '../lib/fx'
-import { arDir } from '../lib/textdir'
+import { aOf, nameOf, qOf, itemIn } from '../lib/lang'
+import { textDir } from '../lib/textdir'
+
+/** False for a second tap within half a second of the last one (a double tap), so it can't act on the next, unseen question. */
+function tapOnce(last: { current: number }): boolean {
+  const now = Date.now()
+  if (now - last.current < 500) return false
+  last.current = now
+  return true
+}
 
 interface Props {
   t: Strings
@@ -62,8 +71,8 @@ export function Lightning({ t, lang, game, setGame, onDone, hasFinal }: Props) {
   }, [timeOut, setGame])
 
   const q = list[st.i]
-  const text = q ? (lang === 'ar' && q.qAr ? q.qAr : q.q) : ''
-  const ans = q ? (lang === 'ar' && q.aAr ? q.aAr : q.a) : ''
+  const text = q ? (qOf(q, lang)) : ''
+  const ans = q ? (aOf(q, lang)) : ''
 
   const next = useCallback(
     (g: Game): Game => {
@@ -77,9 +86,11 @@ export function Lightning({ t, lang, game, setGame, onDone, hasFinal }: Props) {
     sfx.lightning()
     setGame((g) => ({ ...g, lightningState: { i: 0, revealed: false, startedAt: Date.now() } }))
   }
+  // A second tap within half a second is a double tap: it must not also score the next, unseen question.
+  const lastTap = useRef(0)
   const right = useCallback(
     (team: number) => {
-      if (!running || team >= game.teams.length) return
+      if (!running || team >= game.teams.length || !tapOnce(lastTap)) return
       sfx.right()
       pop(team)
       setGame((g) => {
@@ -134,10 +145,10 @@ export function Lightning({ t, lang, game, setGame, onDone, hasFinal }: Props) {
             <span className="label">
               {num(st.i + 1, lang)} {t.ofTotal} {num(list.length, lang)}
             </span>
-            <p className="q" dir={arDir(lang === 'ar' && q?.qAr)} data-testid="lightning-q">
+            <p className="q" dir={textDir(q, lang, 'q')} data-testid="lightning-q">
               {text}
             </p>
-            <div className={`answer${st.revealed ? ' show' : HOST_EDITION ? ' peek' : ''}`} dir={arDir(lang === 'ar' && q?.aAr)} data-peek={t.hostOnly} data-testid="lightning-a">
+            <div className={`answer${st.revealed ? ' show' : HOST_EDITION ? ' peek' : ''}`} dir={textDir(q, lang, 'a')} data-peek={t.hostOnly} data-testid="lightning-a">
               {ans}
             </div>
             <div className="row round-actions">
@@ -177,7 +188,7 @@ export function Final({ t, lang, game, setGame, onDone }: Props) {
   const st = game.finalState ?? { step: 'cat' as const, marks: game.teams.map(() => null) }
   const set = (patch: Partial<typeof st>) => setGame((g) => ({ ...g, finalState: { ...(g.finalState ?? st), ...patch } }))
   if (!f) return null
-  const cat = lang === 'ar' && f.cat.nameAr ? f.cat.nameAr : f.cat.name
+  const cat = nameOf(f.cat, lang)
 
   const mark = (team: number, right: boolean) => {
     const prev = st.marks[team] ?? null
@@ -230,8 +241,8 @@ export function Final({ t, lang, game, setGame, onDone }: Props) {
               <span className="label">
                 <CatIcon id={f.cat.id} /> {cat}
               </span>
-              <p className="q" dir={arDir(lang === 'ar' && f.q.qAr)} data-testid="final-q">
-                {lang === 'ar' && f.q.qAr ? f.q.qAr : f.q.q}
+              <p className="q" dir={textDir(f.q, lang, 'q')} data-testid="final-q">
+                {qOf(f.q, lang)}
               </p>
             </>
           )}
@@ -241,8 +252,8 @@ export function Final({ t, lang, game, setGame, onDone }: Props) {
               <p className="muted">{t.finalWrite}</p>
               <TypedFinalAnswers t={t} game={game} showText={false} />
               {HOST_EDITION && (
-                <div className="answer peek" dir={arDir(lang === 'ar' && f.q.aAr)} data-peek={t.hostOnly}>
-                  {lang === 'ar' && f.q.aAr ? f.q.aAr : f.q.a}
+                <div className="answer peek" dir={textDir(f.q, lang, 'a')} data-peek={t.hostOnly}>
+                  {aOf(f.q, lang)}
                 </div>
               )}
               <button
@@ -259,8 +270,8 @@ export function Final({ t, lang, game, setGame, onDone }: Props) {
           )}
           {st.step === 'answer' && (
             <>
-              <div className="answer show" dir={arDir(lang === 'ar' && f.q.aAr)} data-testid="final-a">
-                {lang === 'ar' && f.q.aAr ? f.q.aAr : f.q.a}
+              <div className="answer show" dir={textDir(f.q, lang, 'a')} data-testid="final-a">
+                {aOf(f.q, lang)}
               </div>
               <p className="muted">{t.finalMark}</p>
               <TypedFinalAnswers t={t} game={game} showText />
@@ -299,8 +310,8 @@ export function ModeItemView({ t, mode, item, shown }: { t: Strings; mode: Round
       {item.cat && <span className="label mode-cat">{item.cat}</span>}
       {mode === 'picture' && item.img && (
         <div className="mode-pic">
-          <img className={`q-img${photoCredit(item.img) ? ' photo' : ''}`} src={diagramSrc(item.img)} alt={t.diagramAlt} data-testid="mode-img" />
-          {photoCredit(item.img) && <p className="q-credit">{photoCredit(item.img)}</p>}
+          <img className={`q-img${creditOf(item) ? ' photo' : ''}`} src={diagramSrc(item.img)} alt={t.diagramAlt} data-testid="mode-img" />
+          {creditOf(item) && <p className="q-credit">{creditOf(item)}</p>}
         </div>
       )}
       {mode === 'clues' ? (
@@ -338,7 +349,7 @@ export function ModeRound({ t, lang, game, setGame, onDone, hasFinal }: Props) {
   const items = round?.items ?? []
   const mode = round?.mode ?? 'tf'
   const st = game.modeState
-  const item = st ? items[st.i] : undefined
+  const item = st && items[st.i] ? itemIn(items[st.i], lang) : undefined
   const done = !!st && (st.done || st.i >= items.length)
   const shown = st?.shown ?? 1
   const worth = item ? (mode === 'clues' ? cluePoints(item, st?.revealed ? cluesOf(item).length : shown) : MODE_VALUE) : 0
@@ -355,9 +366,11 @@ export function ModeRound({ t, lang, game, setGame, onDone, hasFinal }: Props) {
     sfx.start()
     setGame((g) => ({ ...g, modeState: { i: 0, revealed: false, shown: 1 } }))
   }
+  // A second tap within half a second is a double tap: it must not also score the next, unseen item.
+  const lastTap = useRef(0)
   const right = useCallback(
     (team: number) => {
-      if (!item || done || team >= game.teams.length) return
+      if (!item || done || team >= game.teams.length || !tapOnce(lastTap)) return
       sfx.right()
       pop(team)
       setGame((g) => step(addLog(score(g, team, worth), { kind: 'mode', team, delta: worth, cat: item.cat, value: worth, q: item.q, a: item.a })))

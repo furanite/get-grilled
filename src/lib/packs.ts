@@ -1,10 +1,13 @@
+import type { Texts } from './lang'
 import type { Category, CategorySummary, ItemMode, ModeItem, Question } from './types'
 
 interface PackFile {
   id: string
   name: string
   nameAr?: string
-  levels: { q: string; a: string; qAr?: string; aAr?: string; img?: string; qk?: string }[][]
+  nameUr?: string
+  nameTr?: string
+  levels: (Texts & { img?: string; qk?: string })[][]
   modes?: Partial<Record<ItemMode, (ModeItem & { qk?: string })[]>>
 }
 
@@ -19,6 +22,8 @@ export function packToCategory(p: PackFile): Category {
     id: p.id,
     name: p.name,
     nameAr: p.nameAr,
+    ...(p.nameUr ? { nameUr: p.nameUr } : {}),
+    ...(p.nameTr ? { nameTr: p.nameTr } : {}),
     builtIn: true,
     levels: p.levels.map((lvl, li) => lvl.map(({ qk, ...x }, qi): Question => ({ id: `${p.id}-${li}-${qk ?? qi}`, ...x }))),
   }
@@ -55,11 +60,17 @@ export interface Night {
   id: string
   name: string
   nameAr?: string
+  nameUr?: string
+  nameTr?: string
   about: string
   aboutAr?: string
+  aboutUr?: string
+  aboutTr?: string
   cats: string[]
   teams?: string[]
   teamsAr?: string[]
+  teamsUr?: string[]
+  teamsTr?: string[]
   /** Draw picture questions wherever a level has them. */
   pictures?: boolean
   extras?: { golden?: number; steal?: number; crowd?: number; streak?: boolean; comeback?: boolean; lightning?: boolean; final?: boolean }

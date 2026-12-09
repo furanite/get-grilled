@@ -21,7 +21,7 @@ The part of the data held back to judge a model on examples it has never seen. :
 Testing a model on every part of a small dataset by rotating which part is held out. :: Cross-validation
 The classification metric that is the fraction of all predictions that are correct. :: Accuracy
 The regression metric that is the average size of the errors. :: MAE (mean absolute error)
-The regression metric that takes the square root of the mean squared error and punishes big misses. :: RMSE (root mean squared error)
+The regression metric the model-choosing slides say punishes big misses. :: RMSE
 The Python library behind the "import sklearn" on the model-choosing slides. :: scikit-learn
 The scikit-learn function that splits data into training and test parts. :: train_test_split
 The scikit-learn method shared by every model that learns from data. :: fit
@@ -29,28 +29,28 @@ The scikit-learn method shared by every model that makes predictions. :: predict
 The baseline classifier on the model-choosing slides, which also gives probabilities. :: Logistic regression
 The baseline model for predicting a number on the model-choosing slides. :: Linear regression
 A model made of one tree of yes/no questions, great for explaining. :: Decision tree
-A model of many decision trees combined, strong on tabular data with little tuning. :: Random forest
+A model of many decision trees combined, strong on tabular data with little tuning. :: Random forest (or boosting)
 The fast classifier the slides call a classic for text and spam. :: Naive Bayes
-The classifier that looks for a clear margin between classes and is powerful with the right kernel. :: SVM (support vector machine)
+The classifier that looks for a clear margin between classes and is powerful with the right kernel. :: SVM
 The model that labels a point by the closest examples to it. :: k-nearest neighbours (k-NN)
 The fast clustering model for blob-like groups when you know roughly how many there are. :: k-means
 The clustering model that finds odd shapes and flags noise points automatically. :: DBSCAN
 The clustering approach that builds a tree of clusters with no need to fix the count first. :: Hierarchical clustering
-The linear method that compresses many features into a few strong ones. :: PCA (principal component analysis)
+The linear method that compresses many features into a few strong ones. :: PCA
 The two methods named on the slides for squeezing high-dimensional data into a 2-D picture. :: t-SNE and UMAP
 The model on the slides that spots unusual points, for anomaly detection. :: Isolation Forest
 The kind of model that pays off on images, audio and text but needs lots of data. :: Neural network (deep learning)
 In machine learning, the input columns a model learns from, written X. :: Features
 In machine learning, the answer column a model learns to predict, written y. :: Target (label)
 A dataset in which one class is far rarer than the other, such as rare machine faults. :: Imbalanced data
-Putting features on similar ranges before training, which k-NN, SVM and k-means need. :: Feature scaling
+The pitfall the slides say hurts k-NN, SVM and k-means: forgetting to ___ the features. :: Scale
 Letting information from the test set slip into training. :: Data leakage
 The two classification metrics the slides say matter when classes are rare or costs differ. :: Precision and recall
 Finding the unusual points in a dataset that do not fit the rest. :: Anomaly detection
-The table that counts true positives, false positives, true negatives and false negatives. :: Confusion matrix
+The cheat-sheet model whose 'best for' entry is readable rules. :: Decision tree
 The regression models on the slides that are linear but tamed for many features. :: Ridge and Lasso
 The regression model that fits a linear model on curved features for gently curved data. :: Polynomial regression
-The family of methods that combine many trees, built one after another to fix earlier mistakes. :: Boosting
+The scikit-learn method, besides fit and predict, that every model shares, per the slides. :: score
 The regression metric the slides describe as the fraction of variation explained. :: R²
 In honest testing, a model is trained on one part of the data and tested on data it has ___. :: Never seen
 The first step of the slides' four-step workflow, before any model. :: Define success first
@@ -74,7 +74,7 @@ The fourth step of the slides' four-step workflow. :: Add complexity only if it 
 The approximate training share in the slides' split of the data. :: About 80%
 The approximate test share in the slides' split of the data. :: About 20%
 The argument of train_test_split that sets the size of the test set. :: test_size
-The argument of train_test_split that makes the split repeatable. :: random_state
+The four variables train_test_split returns in the slides' code, in order. :: X_train, X_test, y_train, y_test
 The value of random_state used in the slides' train_test_split example. :: 42
 Why you should never score a model on its training data, per the slides. :: It flatters the model with inflated scores
 What the slides recommend for testing on small datasets. :: Cross-validation
@@ -91,10 +91,10 @@ The scikit-learn module that holds DecisionTreeClassifier. :: sklearn.tree
 The scikit-learn module that holds KNeighborsClassifier. :: sklearn.neighbors
 The scikit-learn module that holds train_test_split. :: sklearn.model_selection
 The scikit-learn module that holds LogisticRegression. :: sklearn.linear_model
-The option passed as LogisticRegression(max_iter=1000) on the bake-off slide, and what it controls. :: max_iter, the limit on solver iterations
+The dictionary key used for the decision tree in the slides' bake-off code. :: "tree"
 The slides' name for running three models side by side on the same data. :: The bake-off
 The model family the slides call the "best default power" for tabular data. :: Random forest / boosting
-The regression model that can drop useless features by pushing their coefficients to zero. :: Lasso
+The regression model the slides say can drop useless features. :: Lasso
 The explainability the cheat sheet gives linear and logistic regression. :: High
 The explainability the cheat sheet gives SVM and neural networks. :: Low
 The key assumption the cheat sheet gives k-NN. :: Near points are similar
@@ -105,42 +105,42 @@ How unsupervised results are judged, since there is no correct answer to check. 
 One situation from the slides where you should not reach for machine learning. :: A simple formula or rule already solves it
 The kind of data on which forests and boosting usually match or beat neural networks. :: Ordinary tables (tabular data)
 The cost of neural networks that the slides call real in engineering settings. :: They are harder to interpret
-The scikit-learn class that scales each feature to mean 0 and standard deviation 1. :: StandardScaler
-The scikit-learn class that scales each feature to the range 0 to 1. :: MinMaxScaler
+The explainability the cheat sheet gives random forest / boosting. :: Medium
+The 'best for' entry the cheat sheet gives k-means. :: Blob clusters
 The six-step recap on the slides begins with this step: number, category, group or simplify? :: Classify
 The lesson the slides say is learned best by watching a wrong tool fail. :: A model's hidden assumption
 Which panel here shows a model that underfits? {img:ml-fits.svg} :: A (a straight line)
 Which panel here shows a model that overfits? {img:ml-fits.svg} :: C (it bends through every point)
-Sorting points into groups, as in this plot, is which kind of machine-learning problem? {img:ml-classes.svg} :: Classification
+Separating two labelled classes of points with a boundary, as in this plot, is which kind of machine-learning problem? {img:ml-classes.svg} :: Classification
 
 ## 300
-The precision of a classifier with 40 true positives and 10 false positives. :: 0.8
-The recall of a classifier with 40 true positives and 20 false negatives. :: 2/3 (about 0.67)
-The accuracy of a classifier with TP = 40, FP = 10, FN = 20 and TN = 930. :: 0.97
-The formula for precision in terms of true and false positives. :: TP / (TP + FP)
-The formula for recall in terms of true positives and false negatives. :: TP / (TP + FN)
-The formula for accuracy using the four cells of a confusion matrix. :: (TP + TN) / (TP + TN + FP + FN)
-The metric that is the harmonic mean of precision and recall. :: F1 score
-The MAE of a model whose errors are 2, −2, 4 and −4. :: 3
-The RMSE of a model whose errors are 1, −1, 1 and −1. :: 1
-The RMSE of a model whose errors are 0, 0, 0 and 4. :: 2
-The MAE of a model whose errors are 0, 0, 0 and 4. :: 1
-The recall of an "always fine" model on data where 1% of machines are faulty. :: 0 (it catches no faults)
-The metric to watch most when missing a real fault is very costly. :: Recall
-The metric to watch most when false alarms are very costly, such as good mail sent to spam. :: Precision
+A model is right on 180 of 200 test rows. Its accuracy, the slides' 'overall correct' metric. :: 90%
+With train_test_split(X, y, test_size=0.2) on 500 rows, about how many rows are kept for training? :: About 400
+A pass/fail dataset has 70 passes and 30 fails. The accuracy of the dumb baseline that always says pass. :: 70%
+Strength readings are 20, 30 and 40 MPa. What does the slides' dumb regression baseline predict for every new mix? :: 30 MPa (the average)
+The family and starter model for predicting a beam's deflection in millimetres from its load. :: Regression; linear regression
+The family and starter model for labelling each weld 'cracked' or 'sound' from its measurements. :: Classification; logistic regression
+The unsupervised model for grouping vibration readings into about four blob-like regimes. :: k-means
+The slides suggest printing the decision map as this, to trace for every dataset. :: A one-page handout
+The slides' teaching point about a plain if-statement and a model. :: Judgement is knowing when the if-statement beats the model
+The two examples of clustering uses written on the unsupervised slide. :: Customer segments and regimes
+The three examples of regression outputs written on the supervised slide. :: Price, temperature and strength
+On the regression slide, the model tagged 'small & smooth' that needs small, scaled data. :: k-nearest neighbours
+A model scores 0.99 on its training rows and 0.70 on its test rows. Which number should you report, per the slides? :: 0.70, the score on unseen data
+Training error keeps falling as a tree gets deeper, but validation error starts rising. What is happening? :: Overfitting: it is past the sweet spot
 The number of test rows from train_test_split with test_size=0.2 on 1000 rows. :: 200
-The test_size train_test_split uses if you give neither test_size nor train_size. :: 0.25
-The number of times a model is trained in 5-fold cross-validation. :: 5
-The share of the data each fold holds out in 5-fold cross-validation. :: 20%
-The number of rows in each fold of 10-fold cross-validation on 500 rows. :: 50
-The scikit-learn function that runs cross-validation and returns one score per fold. :: cross_val_score
-The number of folds cross_val_score uses by default in current scikit-learn. :: 5
-What model.score returns for a scikit-learn classifier. :: Accuracy
-What model.score returns for a scikit-learn regressor. :: R²
-The argument of train_test_split that keeps the class proportions the same in both parts. :: stratify
-The default number of neighbours in KNeighborsClassifier. :: 5
-The scikit-learn class that builds a baseline classifier for comparison. :: DummyClassifier
-The scikit-learn class that builds a baseline regressor, by default predicting the mean. :: DummyRegressor
+In the slides' train_test_split code, the value passed as test_size. :: 0.2
+In the slides' bake-off loop over three models, how many lines does print output? :: 3
+In the slides' bake-off loop, the two things each print line shows. :: The model's name and its test score
+In the slides' three-line pattern, the comment written beside model.fit(X_train, y_train). :: # 2. learn
+In the slides' three-line pattern, the variable that stores model.predict(X_test). :: preds
+Per the slides, why you should not use ML when there is no clear metric. :: You cannot measure success
+Two of the slides' reasons not to reach for ML that concern the data itself. :: Very little data, or poor-quality data
+Why the slides say ML shines for spam, images, forecasting and recommendations. :: The rules are too many, too fuzzy or unknown
+In the slides' rules-by-hand spam code, a message is flagged if it contains this word. :: prize
+In the slides' learned-from-data spam code, the two arguments passed to model.fit. :: examples and labels
+Per the slides, should you use ML when a wrong prediction's cost is unacceptable and unchecked? :: No
+Per the slides, the three things you still do yourself in machine learning. :: Choose the model, prepare the data, judge the result
 The family and starter model for predicting the strength of concrete from its mix. :: Regression; linear regression
 The family and model to report for sorting parts into pass or fail, starting simple. :: Classification; logistic regression
 The family for compressing 64 sensor readings into 3 for a plot. :: Dimensionality reduction (e.g. PCA)
@@ -153,8 +153,8 @@ The slides' fix for leaking test information into training. :: Split before you 
 What you see if you fit a straight line to obviously curved data. :: Underfitting
 What you see if you train a very deep decision tree and then test it. :: Overfitting (great on training, poor on test)
 What k-means does to non-blob shapes, such as two crescents. :: Splits them wrongly
-The rule for fitting a scaler so test information does not leak into training. :: Fit it on the training set only, then transform the test set
-The scikit-learn tool that chains a scaler and a model so they are fitted together. :: Pipeline (make_pipeline)
+Before using k-NN or SVM on features of very different sizes, the slides say not to forget this step. :: Scaling the features
+Per the slides, how many lines of code it costs to swap one scikit-learn model for another. :: One
 The pitfall of reaching for the fanciest model first, and the slides' fix. :: Start with a baseline, then justify complexity
 The questions on the slides that pick a model: output type, amount of data, number of features, linearity, and this. :: Must it be explainable?
 The kind of model the slides favour when an answer must be explainable for safety. :: Transparent models (linear, logistic, shallow tree)
@@ -162,94 +162,94 @@ What a few rows of data favour, according to the slides' questions. :: Simple mo
 What the slides say many features need. :: Care: regularization or reduction
 The kind of model the slides suggest when relationships twist rather than run straight. :: Trees
 Why comparing models in scikit-learn is easy, per the slides. :: Every model shares the same fit / predict / score interface
-The name for a setting, such as k in k-NN or tree depth, that you choose before training. :: Hyperparameter
-The separate slice of data used to tune hyperparameters before the final test. :: Validation set
+The slides say deep learning should be treated as this in an intro course. :: A later course, not the default
+On the slides' complexity plot, the label of the region to the right of the sweet spot. :: Overfitting
 Which panel here would most likely predict new data best? {img:ml-fits.svg} :: B
 
 ## 400
-The F1 score for precision 0.8 and recall 2/3, to two decimals. :: 0.73
-The F1 score when precision and recall are both 0.5. :: 0.5
-The F1 score for precision 1.0 and recall 0.5, to two decimals. :: 0.67
-The precision, recall and accuracy for TP = 9, FP = 1, FN = 1, TN = 89. :: Precision 0.9, recall 0.9, accuracy 0.98
-The precision of a model that flags 20 machines as faulty when only 5 of them are. :: 0.25
-The recall of a model that catches 5 of the 10 faulty machines. :: 0.5
-The specificity, TN / (TN + FP), for TN = 90 and FP = 10. :: 0.9
-The RMSE of a model whose errors are 3, −4, 0 and 0, to two decimals. :: 2.5
-The MAE and RMSE for errors 2, 2, 2 and 2. :: Both 2
-The relationship between RMSE and MAE that always holds for the same errors. :: RMSE ≥ MAE
-When RMSE equals MAE exactly. :: When every error has the same size
-Why RMSE is much bigger than MAE for errors 0, 0, 0 and 10. :: Squaring makes the one big miss dominate (RMSE 5 vs MAE 2.5)
-The MSE of a model whose errors are 1, 2 and 3, to two decimals. :: 4.67
-The number of test rows train_test_split gives with test_size=0.25 on 10 rows. :: 3 (the test size is rounded up)
-The number of training rows train_test_split gives with test_size=0.2 on 442 rows. :: 353 (test gets 89, rounded up)
-The total number of model fits when 5-fold cross-validation tries 4 settings of k. :: 20
-The number of model fits in leave-one-out cross-validation on 30 rows. :: 30
+Out of 1000 parts, 20 are defective. The accuracy of a model that always says 'not defective'. :: 98%
+A three-class dataset has 600, 300 and 100 rows. The accuracy of the most-common-class baseline. :: 60%
+Models A and B score 0.81 and 0.83 on training rows but 0.80 and 0.62 on test rows. Which should you pick? :: A: 0.80 on unseen data beats 0.62
+Validation errors at tree depths 1 to 5 are 9, 6, 4, 5 and 7. Which depth should you pick, per the slides? :: Depth 3 (lowest validation error)
+Training errors at depths 1–5 are 8, 5, 3, 2, 1; validation errors 9, 6, 4, 5, 7. Which depths overfit? :: Depths 4 and 5 (validation rises as training falls)
+A forest beats linear regression by a tiny margin on a fair test, but is much harder to explain. The slides' advice? :: Keep the simpler model; complexity must earn its keep
+A model's test accuracy is 95%, but the most-common-class baseline also scores 95%. What has it achieved? :: Nothing: it has not beaten the baseline
+Temperatures of 18, 22, 20 and 24 °C: the value the slides' dumb baseline predicts for tomorrow. :: 21 °C (the average)
+train_test_split with test_size=0.2 gave 50 test rows. About how many rows did the full dataset have? :: About 250
+In the slides' bake-off, the one model given an extra argument, and the argument. :: LogisticRegression, max_iter=1000
+The three dictionary keys in the slides' bake-off models dictionary. :: "logreg", "tree" and "knn"
+Inside the slides' bake-off loop, the two model methods called on each model. :: fit and score
+The three steps of the slides' six-step recap that come before 'Split & score'. :: Classify, baseline, start simple
+Per the slides, why k-means is a poor choice for two crescent-shaped groups. :: It suits blob-like groups; non-blobs get split wrongly
+Predicting a motor's remaining life in hours from 3 sensors, with 40 rows and a safety review: family and model? :: Regression; linear regression (simple, explainable)
+A model must give the probability that a part will fail and be easy to explain. The slides' starter model? :: Logistic regression
+A dataset has 300 features and training is slow. Which unsupervised slide method compresses them? :: PCA
 The accuracy of always predicting "no fault" when 3 of 200 machines are faulty. :: 98.5%
 The accuracy of a model that catches all 3 faults among 200 machines but raises 7 false alarms. :: 96.5%
-Why the second model, with lower accuracy, can still be the better fault detector. :: Its recall is 1.0; the 98.5% model catches nothing
-The precision of a model that catches all 3 faults among 200 machines with 7 false alarms. :: 0.3
-What happens to a k-NN classifier as k goes from 1 to a very large value. :: It moves from overfitting toward underfitting
-The k in k-NN that makes every training point classify itself perfectly. :: k = 1
-Why a decision tree with no depth limit tends to overfit. :: It can keep splitting until it memorises every training point
-The parameter that limits how deep a scikit-learn decision tree can grow. :: max_depth
-Why distance-based models fail when one feature is in metres and another in millimetres. :: The large-number feature dominates the distance
-The scaled value of 30 when a feature has mean 20 and standard deviation 5, using StandardScaler. :: 2
-The min-max scaled value of 30 for a feature ranging from 10 to 50. :: 0.5
-The error in scaling the whole dataset before calling train_test_split. :: Test statistics leak into training
-The regularization in Ridge regression, in terms of the penalty on coefficients. :: L2 (sum of squared coefficients)
-The regularization in Lasso regression, in terms of the penalty on coefficients. :: L1 (sum of absolute coefficients)
-The parameter in scikit-learn's Ridge and Lasso that sets how strongly coefficients are shrunk. :: alpha
-The difference between bagging, as in random forests, and boosting. :: Bagging trains trees independently and votes; boosting trains them in sequence
-The error type that a too-simple model shows: high bias or high variance. :: High bias
-The error type that an overfitting model shows: high bias or high variance. :: High variance
+Why the second model, with lower accuracy, can still be the better fault detector. :: It catches all 3 faults; the 98.5% model catches none
+Among 500 parts, 5 are faulty. A model flags all 5 plus 15 good parts. Its accuracy. :: 97% (485 of 500 correct)
+The same 500 parts with 5 faulty: the accuracy of a model that flags nothing. :: 99%
+A model scores 50% on a 50/50 pass/fail test. Which step of the slides' four-step workflow has it failed? :: Step 2: it has not beaten the dumb baseline
+Why a decision tree with no depth limit tends to overfit. :: It grows too complex and memorizes the noise
+A deep decision tree scores 100% on its training rows and 70% on test rows. Which slide panel does it match? :: Overfitting: it memorizes noise
+On the slides' complexity plot, the label of the region to the left of the sweet spot. :: Underfitting
+The cheat-sheet models rated 'Medium' for explainability. :: Random forest/boosting, k-NN, k-means and PCA
+The cheat-sheet model that is best for small, low-dimensional data. :: k-NN
+Why the slides say testing on the training data gives inflated, meaningless scores. :: The model has already seen those rows
+The five questions that pick the model, per the slides. :: Output? Data size? Features? Explainable? Linear or messy?
+Why the slides prefer forests and boosting over neural networks on ordinary tables. :: They match or beat them with far less fuss
+Per the slides' questions, what lots of data unlocks. :: Complex models
+The weakness of a decision tree used alone, per the regression slide. :: It can overfit
+The tag shared by linear regression and logistic regression on the regression and classification slides. :: start here
+What the 'just right' panel's curve does on the underfitting-vs-overfitting slide. :: Captures the trend and ignores the noise
 The sign of overfitting when you compare training and test scores. :: Training score high, test score much lower
 The sign of underfitting when you compare training and test scores. :: Both scores are low
-The standard plot for choosing k in k-means by looking for a bend. :: The elbow plot
-The scikit-learn tool that tries every combination of hyperparameters with cross-validation. :: GridSearchCV
-The classification problem type when there are more than two classes, such as ten digits. :: Multiclass classification
-The method for turning a category such as red, green, blue into 0/1 columns. :: One-hot encoding
+You need a guaranteed, explainable answer every time from a safety controller. Per the slides, ML or not? :: Not ML
+A colleague explored the test set while choosing features, then reported 99%. Which slide pitfall is this? :: Leaking test info into training
+Predicting whether a beam passes a load test: family, and the metrics the slides pair with it. :: Classification; accuracy, precision, recall
+Predicting a beam's deflection in mm: family, and the three metrics the slides pair with it. :: Regression; MAE, RMSE, R²
 Why a high training accuracy alone proves nothing about a model. :: It may have memorised the data; only unseen data shows generalisation
 Why the slides say model selection is "an argument, not a lookup". :: You decide by evidence from fair tests, not by a fixed table
-The type of data that needs the train/test split to respect time order, such as sensor logs. :: Time series
-The danger of shuffling time-series data before splitting it. :: The model sees the future, so the test score is too optimistic
-The quantity PCA's first component captures the most of. :: Variance
-The scikit-learn PCA attribute that tells you how much variance each component keeps. :: explained_variance_ratio_
-What predict returns for an Isolation Forest point it judges an anomaly. :: −1
+Per the slides, what the output type decides for a supervised problem. :: The model family and the metric
+In the slides' code, which variables go into model.fit and which into model.score? :: X_train, y_train to fit; X_test, y_test to score
+The tag the unsupervised slide gives PCA. :: reduce / speed up
+The three 'let the wrong tool fail' demonstrations on the slides. :: Line on curved data, k-means on non-blobs, deep tree tested
+The tag the classification slide gives Naive Bayes. :: text baseline
 The family and metric for the slides' question about 99% accuracy on rare machine faults. :: Imbalanced classification; use precision and recall
 The step of the slides' recap that tests on unseen data with the right metric. :: Split and score
 
 ## 500
-The accuracy, precision and recall of a model that predicts "faulty" for all 100 machines when 10 are faulty. :: Accuracy 0.1, precision 0.1, recall 1.0
-The F1 score of a model that predicts "faulty" for all 100 machines when 10 are faulty, to two decimals. :: 0.18
-The precision of a model that never predicts the positive class at all. :: Undefined (0 / 0); scikit-learn reports 0 with a warning
-The recall and accuracy for 1000 parts with 50 defective, when the model flags 40 parts and 30 of them are defective. :: Recall 0.6, accuracy 0.97
-The precision for 1000 parts with 50 defective, when the model flags 40 parts and 30 of them are defective. :: 0.75
-The number of true negatives for 1000 parts with 50 defective, when the model flags 40 parts and 30 are defective. :: 940
-The F1 score for TP = 30, FP = 10, FN = 20, to two decimals. :: 0.67
-The RMSE and MAE for errors 1, −1, 1, −1, 6, to two decimals. :: RMSE 2.83, MAE 2
-The MAE of predicting the mean every time for the targets 2, 4, 6 and 8. :: 2
-The RMSE of predicting the mean every time for the targets 2, 4, 6 and 8, to two decimals. :: 2.24 (√5)
-The MAE of predicting the median every time for the targets 1, 2, 3 and 10. :: 2.5 (median 2.5)
-The constant prediction that gives the lowest MAE, and the one that gives the lowest RMSE. :: The median for MAE; the mean for RMSE
-The number of test rows from train_test_split with test_size=0.3 on 569 rows. :: 171 (170.7 is rounded up)
-The number of training rows when train_test_split uses test_size=0.25 on 442 rows. :: 331 (test gets 111)
-The total fits for a grid of 3 alphas × 4 depths with 5-fold cross-validation, before the final refit. :: 60
-The fraction of the data each model is trained on in 10-fold cross-validation. :: 90%
-Why cross-validation scores are usually reported as a mean and a spread. :: Scores vary between folds; the spread shows how stable the model is
-What goes wrong if you pick the model with the best test score out of 50 tries and report that score. :: The test set has been used for selection, so the score is optimistic
-Why a model with 99% accuracy can have zero recall. :: It never predicts the rare class, which is only 1% of the data
-What a classification threshold lowered from 0.5 to 0.2 usually does to recall and precision. :: Recall rises; precision falls
-The curve that plots the true positive rate against the false positive rate across thresholds. :: ROC curve
-The AUC of a classifier that ranks at random, and of a perfect one. :: 0.5 and 1.0
-The scikit-learn option that makes a classifier weigh rare classes more heavily. :: class_weight='balanced'
-Why stratify=y matters most when one class is only 2% of the data. :: A random split could leave few or no rare cases in the test set
-Why a fitted StandardScaler must not be refitted on the test set. :: The test set must be transformed with training statistics only
-Why PCA should be fitted inside the cross-validation loop, not before it. :: Fitting it on all data leaks information from the held-out folds
-What happens to k-means if one feature is 1000 times larger in scale than the others. :: Clusters split almost only along that one feature
-Why k-means cannot separate two interleaving crescents however you set k = 2. :: It assumes round, blob-like clusters around centres
-Why DBSCAN can find the crescents that k-means misses. :: It groups points by density, so clusters can take any shape
-The two DBSCAN settings that control what counts as a dense region. :: eps and min_samples
-The label DBSCAN gives to points it treats as noise. :: −1
+Of 100 machines, 10 are faulty. The accuracy of a model calling every machine faulty, and of one calling none. :: 10% and 90%
+A classifier gets 940 of 1000 parts right; always picking the majority class would get 950. Has it earned its place? :: No: it scores below the 95% baseline
+Validation errors: linear 10, shallow tree 8, forest 7.9, deep tree 12. Which do the slides' rules favour? :: The shallow tree: the forest's gain is tiny; deep tree overfits
+1000 parts, 50 defective; a model flags 40 parts and 30 of them are truly defective. Its accuracy. :: 97% (970 correct)
+Same 1000 parts with 50 defective: the accuracy of always saying 'good', versus the 97% model. :: 95%; the model beats it by only 2 points
+Training targets 2, 4, 6, 8; test targets 3 and 9. The dumb baseline's prediction and its two error sizes. :: Predicts 5; errors 2 and 4
+A model is trained on 80% of 1200 rows and tested on the rest. How many test rows and how many training rows? :: 240 test, 960 training
+Two models score 0.91 and 0.88 on the same test set; the baseline scores 0.90. Which earns its place? :: Only the 0.91 model beats the baseline
+Validation errors at complexities 1–6 are 11, 8, 6, 6.5, 8, 10. Which complexity is the sweet spot? :: 3 (validation error 6 is lowest)
+Predicting tomorrow's power demand in MW from 60 rows, and explaining it to a regulator: family and starting model? :: Regression; linear regression
+900 emails are not spam and 100 are spam. Accuracy of a filter that never flags spam, and what to report instead. :: 90%; precision and recall
+One model scores 100% on training and 60% on test; another 85% and 83%. Which overfits, and which to pick? :: The first overfits; pick the second
+With test_size=0.2 on 2,000 rows, about how many rows does the model never see during fit? :: About 400
+Classify each: predicting a pump's flow rate; labelling a bolt pass or fail; grouping welds with no labels. :: Regression; classification; clustering
+Predicting the number of cycles before a spring breaks: number or category, and the metric the slides call easy to explain? :: A number (regression); MAE
+An engineer has 30 rows, 2 features and a straight-line trend. Three slide clues that point to linear regression. :: Few rows, few features, a linear relationship
+In the bake-off code, what must change to add a fourth model to the comparison? :: Only one new dictionary entry; the loop stays the same
+The slides say a model is only as good as the test behind it. The two things an honest test needs. :: The right metric, and data the model has never seen
+Of 400 turbine blades, 8 are cracked. The accuracy of a model that always says 'fine'. :: 98%
+Same 400 blades with 8 cracked: a model catches all 8 but raises 12 false alarms. Its accuracy. :: 97% (388 correct)
+A forest beats the baseline by 0.1% and a shallow tree by 0.09%; the tree is far easier to explain. The slides' pick? :: The tree: complexity must earn its keep
+The only unsupervised models on the cheat sheet, and their explainability. :: k-Means and PCA, both Medium
+The cheat-sheet rows rated 'High' for explainability. :: Linear / logistic regression and decision tree
+The two cheat-sheet models rated 'Low', with their key assumptions. :: SVM (a good margin exists); neural network (lots of data)
+You need a 2-D picture of 40-feature sensor data and, later, faster training. Which slide tools for each? :: t-SNE/UMAP for the picture; PCA to reduce and speed up
+Unlabelled readings form blobs, and you also need odd readings flagged. Which two slide models? :: k-means for the blobs; Isolation Forest for the odd ones
+A colleague wants ML to predict a sensor value from just 5 rows. Per the slides, ML or not, and why? :: Not ML: very little data
+Why k-means cannot separate two interleaving crescents however you set k = 2. :: It suits blob-like groups; non-blob shapes get split wrongly
+Why DBSCAN can find the crescents that k-means misses. :: It finds odd shapes and flags noise automatically
+Predicting which of 3 suppliers a part came from, using 50 labelled rows: family and a simple starter model. :: Classification; logistic regression or a shallow tree
+A colleague jumps straight to boosting on 20 rows. Two slide rules they break. :: Fanciest model first; few rows favour simple models
 The model choice for 200 labelled rows, 5 numeric features and a required explanation for a safety review. :: Linear or logistic regression, or a shallow tree
 The model choice for millions of labelled images of defects. :: A neural network (deep learning)
 The point at which the slides allow moving from a simple model to forests or boosting. :: When a fair test shows a real improvement
@@ -257,15 +257,15 @@ The accuracy of a baseline that always predicts the most common class when three
 Why the slides warn that "accuracy lies" on 99% not-faulty data. :: A model that always says fine scores 99% and catches nothing
 The order of the six steps on the slides' recap. :: Classify, baseline, start simple, split & score, compare, add complexity
 Why training error always falls with complexity but cannot pick the model. :: A complex model can fit noise; only validation error shows generalisation
-The bias–variance tradeoff in one sentence. :: Simpler models err by bias, complex ones by variance; the best balances both
-The cross-validation variant that keeps class proportions in every fold. :: Stratified k-fold
-The silhouette score range and what a value near 1 means. :: −1 to 1; near 1 means tight, well-separated clusters
+Too simple versus too complex, in the slides' words: what each gets wrong. :: Too simple misses the pattern; too complex fits random wiggles
+The four steps of the slides' workflow, in order. :: Define success, dumb baseline, start simple, add complexity if earned
+The two questions, in order, that place a problem on the slides' map. :: Labeled examples? Then: number, category, grouping or simpler view?
 Why an unsupervised clustering cannot be scored with accuracy. :: There are no true labels to compare against
-The outcome of calling predict on a scikit-learn model before calling fit. :: An error: the model is not fitted yet (NotFittedError)
-Why a single train/test split on 50 rows gives an unreliable score. :: The test set is tiny, so the score depends heavily on which rows land there
+Why the slides tell you to prepare X and y only once. :: The same X and y are reused for every model
+With only 40 rows, why the slides suggest cross-validation instead of one train/test split. :: Small data: cross-validation tests on every part
 The accuracy of a classifier that is right on 45 of 50 test rows, and how much one more mistake changes it. :: 90%; one more mistake drops it to 88%
-The precision and recall when a model flags exactly the same set as the true positives, with none missed. :: Both 1.0
-The metric that stays the same when you swap which class is called positive: accuracy or precision. :: Accuracy
-Why leaking the target into a feature, such as "repair cost" when predicting faults, gives near-perfect scores. :: The feature already contains the answer, which is unknown at prediction time
+Predicting tomorrow's temperature: the slides' family, starter model and dumb baseline. :: Regression; linear regression; predict the average
+Spam filtering: the family, the slides' text baseline model, and the metrics to report if spam is rare. :: Classification; Naive Bayes; precision and recall
+Why a neural network is a poor first choice for a 500-row table of test results, per the slides. :: Needs lots of data; forests match it; harder to interpret
 Why the slides prefer "run a few, let evidence decide" over picking the best-known model. :: The best model depends on the data; only a fair comparison shows it
 The two things to state beside a model's score to make it honest, per the slides' method. :: The baseline's score and that it was measured on unseen data

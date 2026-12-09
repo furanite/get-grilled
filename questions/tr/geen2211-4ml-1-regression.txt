@@ -1,0 +1,261 @@
+# Turkish for geen2211-4ml-1-regression.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: ML: Doğrusal Regresyon
+## 100
+Doğrusal regresyonda ölçülen değer ile doğrunun tahmin ettiği değer arasındaki fark. :: Artık (residual)
+Artıkların karelerinin toplamı en küçük olan doğruyu seçen regresyon yöntemi. :: En küçük kareler
+y = mx + c doğru denkleminde eğimi gösteren harf. :: m
+y = mx + c doğru denkleminde kesişimi (sabit terimi) gösteren harf. :: c
+Uydurulmuş bir doğruda x'teki her birimlik değişim için y'nin değişme miktarı. :: Eğim
+Uydurulmuş bir doğrunun x = 0'da y eksenini kestiği yer. :: Kesişim (y-kesişimi)
+Gerilme-şekil değiştirme (stress-strain) doğrusunun eğiminin verdiği malzeme özelliği. :: Young modülü (E)
+Uydurulmuş bir doğrunun verideki değişimin ne kadarını açıkladığını söyleyen, 0 ile 1 arasındaki sayı. :: R² (belirleme katsayısı)
+Uydurulmuş doğruyu, ölçtüğünüz noktaların arasındaki bir değeri tahmin etmek için kullanmak. :: İnterpolasyon (ara değer bulma)
+Uydurulmuş doğruyu, ölçtüğünüz aralığın dışındaki bir değeri tahmin etmek için kullanmak. :: Ekstrapolasyon (dış değer bulma)
+İnterpolasyon ve ekstrapolasyondan, regresyon dersinin güvenli dediği. :: İnterpolasyon
+Dersin var olan en basit model dediği makine öğrenmesi modeli: veriden geçen düz bir doğru. :: Doğrusal regresyon
+Python'da düz bir doğru uydurmak için kullanılan scikit-learn sınıfı. :: LinearRegression
+LinearRegression sınıfının içe aktarıldığı scikit-learn modülü. :: sklearn.linear_model
+Verdiğiniz veriye en iyi doğruyu bulan scikit-learn metodu. :: .fit()
+Uydurulmuş doğruyu yeni bir soruyu yanıtlamak için kullanan scikit-learn metodu. :: .predict()
+Uydurulmuş bir LinearRegression nesnesinde eğimi tutan öznitelik. :: coef_
+Uydurulmuş bir LinearRegression nesnesinde kesişimi tutan öznitelik. :: intercept_
+Regresyon dersinin doğru uydurmanın hızlı yolu dediği MATLAB fonksiyonu. :: polyfit
+Doğru uydurup tam bir istatistiksel özet yazdıran MATLAB fonksiyonu. :: fitlm
+MATLAB'deki polyfit(strain, stress, 1) çağrısında 1'in anlamı. :: 1. derece, yani düz bir doğru
+Makine öğrenmesinde modelin kullandığı girdi değişkeni; derste strain (şekil değiştirme) gibi. :: Öznitelik (feature)
+Makine öğrenmesinde modelin tahmin ettiği çıktı değişkeni; derste stress (gerilme) gibi. :: Etiket (label, hedef)
+Doğrusal regresyonda artık = ölçülen değer eksi ___. :: Doğrunun tahmin ettiği değer
+Doğrusal regresyonda sıfır artık, doğrunun o noktada ne yaptığını gösterir? :: Tam olarak noktadan geçer
+Doğrusal regresyonda pozitif artık, doğrunun o noktada fazla ___ kaldığını gösterir. :: Alçakta
+Doğrusal regresyonda negatif artık, doğrunun o noktada fazla ___ kaldığını gösterir. :: Yüksekte
+Artıkları bir doğru için tek bir puana çevirmek için önce karelerini alır, sonra bunu yaparsınız. :: Toplarsınız
+En küçük kareler yönteminde en iyi doğru, ___ puana sahip olandır. :: En düşük
+1'e çok yakın bir R², noktaların neredeyse tam olarak ___ durduğu anlamına gelir. :: Doğrunun üzerinde
+Dört regresyon tuzağının hepsini yakalayan alışkanlık: ölçtüğünüz noktaların üzerine bunu çizin. :: Uydurulmuş doğruyu
+Regresyon dersinin uyarısı: "Korelasyon bir ___ değildir." :: Mekanizma (neden-sonuç kanıtı değildir)
+Diğer bütün ölçümlerden çok uzakta duran tek bir ölçüm. :: Aykırı değer (outlier)
+Her zaman kusursuz bir doğru ve 1'lik R² veren nokta sayısı. :: İki
+Dersteki çekme deneyinde x ekseninde yer alan büyüklük. :: Şekil değiştirme (strain)
+Dersteki çekme deneyinde y ekseninde yer alan büyüklük. :: Gerilme (stress)
+Dersteki çekme deneyi verisinde gerilmenin birimi. :: MPa (megapaskal)
+Dersteki çekme deneyi veri setindeki ölçüm sayısı. :: Dört
+Regresyon kodunda np olarak içe aktarılan Python kütüphanesi. :: NumPy
+Regresyon dersinde kullanılan, 442 hastalık scikit-learn veri seti. :: Diyabet veri seti (load_diabetes)
+Auto MPG ve Concrete laboratuvar veri setlerinin indirildiği çevrimiçi depo. :: UCI Machine Learning Repository
+Regresyon laboratuvarında indirilen CSV dosyasını okumak için pd olarak içe aktarılan Python kütüphanesi. :: pandas
+Regresyon laboratuvarı kodunda indirilen CSV dosyasını df içine okuyan pandas fonksiyonu. :: pd.read_csv
+Bir fitlm modelinden tahmin almak için ___(mdl, 2.5) şeklinde yazılan MATLAB fonksiyonu. :: predict
+"Model uydurmak", puanın eğime karşı çizildiği bu eğrinin en alt noktasını bulmak demektir. :: Vadi (minimum nokta)
+Artıkların karesini almak, pozitif ve negatif sapmaların bunu yapmasını engeller. :: Birbirini götürmesini
+Şekil değiştirme yoksa gerilme de olmayacağı için, gerilme-şekil değiştirme uydurmasında ideal kesişim. :: Sıfır
+Uydurulmuş bir LinearRegression için R² döndüren scikit-learn metodu. :: .score()
+Elektrik örneğinde, direncin sıcaklığa karşı eğiminin adı. :: Sıcaklık katsayısı
+Regresyon dersine göre bir doğru uydurmanın aldığı Python kodu satırı sayısı. :: Üç
+Bu grafikteki uydurulmuş doğruyu kullanarak x = 4 iken y'yi tahmin edin. {img:ml-fit-line.svg} :: 9
+Bu grafikteki uydurulmuş doğrunun eğimi nedir? {img:ml-fit-line.svg} :: 2
+Bu grafikteki uydurulmuş doğrunun y-kesişimi nedir? {img:ml-fit-line.svg} :: 1
+## 200
+Ölçülen gerilme 420 MPa, doğrunun tahmini 400 MPa iken artık. :: +20 MPa
+Ölçülen gerilme 610 MPa, doğrunun tahmini 618 MPa iken artık. :: −8 MPa
+−12'lik bir artığın karesi. :: 144
+Artıkları 0, 20, 10 ve 30 olan bir doğrunun en küçük kareler puanı. :: 1400
+Artıkları −6, +8, −8 ve +6 olan bir doğrunun en küçük kareler puanı. :: 200
+Dersteki tablodaki 200, 203, 206, 209 ve 212 aday eğimlerinden puanı en düşük olan. :: 206
+stress = 200 × strain doğrusunun 3 şekil değiştirmede tahmin ettiği gerilme. :: 600 MPa
+Dersin 206 eğimini kullanarak 2.5 şekil değiştirmede tahmin ettiği gerilme. :: 515 MPa
+Dersteki doğrunun (eğim 206, kesişim yok) 40 şekil değiştirmede tahmin ettiği gerilme. :: 8240 MPa
+Dersin, 40 şekil değiştirmedeki 8240 MPa tahminini reddetme nedeni. :: Ekstrapolasyondur; çelik çok daha önce kırılır
+Eğimi 200 olan doğru için 4 şekil değiştirmedeki (ölçülen 830 MPa) artık. :: +30 MPa
+Eğimi 206 olan doğru için 1 şekil değiştirmedeki (ölçülen 200 MPa) artık. :: −6 MPa
+Regresyon dersinin artıkları toplamadan önce karesini almak için verdiği ilk neden. :: + ve − sapmalar birbirini götürmesin diye
+10'luk bir sapmanın katkısı 100 iken, tek bir 30'luk sapmanın kareli katkısı. :: 900
+Regresyon dersine göre yaklaşık 0.7'lik bir R²'nin anlamı. :: Gerçek bir eğilim, gerçek bir saçılmayla
+Regresyon dersine göre yaklaşık 0.1'lik bir R²'nin anlamı. :: Neredeyse ilişki yok; doğru muhtemelen yanlış seçim
+MATLAB'de p = polyfit(x, y, 1) sonrasında p(1)'in tuttuğu değer. :: Eğim
+MATLAB'de p = polyfit(x, y, 1) sonrasında p(2)'nin tuttuğu değer. :: Kesişim
+Bir fitlm modeli mdl için veriyi, uydurulmuş doğruyu ve güven bandını çizen MATLAB çağrısı. :: plot(mdl)
+Dersin Python kodunda strain dizisinin yanına, oynadığı rolü belirtmek için yazılan yorum. :: # feature
+Dersin Python kodunda, hiç ölçülmemiş bir gerilmeyi sormak için model.predict'e verilen şekil değiştirme değeri. :: 2.5
+Dersin Python kodunda print(model.intercept_) satırının yanına yazılan yorum. :: small, near zero
+Derse göre, gerilme-şekil değiştirme uydurmasında büyük bir kesişimin sizi uyardığı durum. :: Bir kalibrasyon kayması ya da hatalı veri seti
+Dersin diyabet örneğinde hastalık ilerlemesine karşı uydurulan öznitelik. :: Vücut kitle indeksi (BMI)
+Dersin BMI'ye karşı diyabet ilerlemesi için bildirdiği R². :: 0.344
+Derse göre 0.344 gibi düşük bir R²'nin asıl anlamı. :: Başka etkenler de önemli; orada hiçbir şey yok demek değil
+Dersin tümör verisinde ortalama alana karşı ortalama yarıçap için bildirdiği R². :: 0.975
+Dersin ikinci veri setinde tümör alanı ile yarıçap arasındaki gerçek ilişki. :: Kuadratik: alan = pi × yarıçap²
+Ders, tümör alanını yarıçapın karesine karşı uydurduktan sonra hangi R²'yi bildirir? :: 0.998
+İyi bir uydurmanın artıkları grafikte nasıl görünmelidir? :: Rastgele, hiçbir desen olmadan
+Dersin ikinci gerçek veri setindeki tümör taraması sayısı. :: 569
+Auto MPG verisinde araç ağırlığına karşı yakıt verimliliği için beklenen eğimin işareti. :: Negatif
+Su–çimento oranına karşı beton dayanımı eğiminin işareti. :: Negatif
+Dersin ortam sıcaklığı ile santral çıkış gücü arasında beklediği ilişki. :: Güçlü negatif, saçılma çok düşük
+Combined Cycle Power Plant veri setindeki yaklaşık satır sayısı. :: Yaklaşık 10.000
+Derse göre Energy Efficiency veri setinin göstermeye uygun olduğu şey. :: Birkaç öznitelik, tek bir öznitelikten daha iyidir
+Young modülünü bulmak için gerilme-şekil değiştirme eğrisinin uydurulması gereken bölgesi. :: Elastik bölge (akmadan önce)
+İnşaat örneğinde, dayanımın su–çimento oranına karşı negatif eğiminin ölçtüğü şey. :: Her ek birim suyun dayanımdan ne kadar götürdüğü
+Regresyon dersinin ilk tuzağı: veri ___ değildir. :: Düz (doğrusal)
+Dersin aykırı bir değerle ilgili tavsiyesi. :: İnceleyin; sessizce silmeyin
+Diyabet veri setinde hasta başına ölçüm sayısı. :: On
+Derste Mühendis C'nin 212 eğimli doğrusunun sorunu. :: Çok dik; her noktayı aşıyor
+Derste Mühendis A'nın 200 eğimli doğrusunun sorunu. :: Çok yatık; sonraki noktaların altında kalıyor
+Derse göre bilgisayarın eğimleri tek tek denemek yerine yaptığı şey. :: Minimumu doğrudan çözer
+Derse göre gerçek ölçümlerde 0.35'lik bir R² başarısız bir deney midir? :: Hayır; yine de gerçek ve yararlı bir ilişki olabilir
+Regresyon dersinde scikit-learn içinden internetsiz yüklenen iki gerçek veri seti. :: Diyabet ve tümör taraması veri seti
+Eğimi 203 olan doğru için 2 şekil değiştirmedeki (ölçülen 420 MPa) artık. :: +14 MPa
+stress = 206 × strain doğrusunun 1.5 şekil değiştirmede tahmin ettiği gerilme. :: 309 MPa
+MATLAB'in fprintf('slope = %.1f\n', 206) için yazdırdığı çıktı. :: slope = 206.0
+Derste listelendiği gibi, bir fitlm modeli için disp(mdl)'nin gösterdiği üç şey. :: Eğim, kesişim ve R-kare
+Bu grafikteki uydurulmuş doğruyu kullanarak x = 10 iken y'yi tahmin edin. {img:ml-fit-line.svg} :: 21
+## 300
+y = 2x doğrusunun (1, 3), (2, 4) ve (3, 7) noktaları üzerindeki en küçük kareler puanı. :: 2 (artıklar +1, 0, +1)
+Eğimi 203 olan doğrunun ders verisindeki en küçük kareler puanı; artıklar −3, +14, +1, +18. :: 530
+Eğimi 209 olan doğrunun ders verisindeki en küçük kareler puanı; artıklar −9, +2, −17, −6. :: 410
+(0, 1), (1, 3) ve (2, 5) noktalarından geçen en küçük kareler doğrusunun eğimi ve kesişimi. :: Eğim 2, kesişim 1
+stress = 205 × strain doğrusunun dersteki 1, 2, 3 ve 4 şekil değiştirme değerlerindeki artıkları. :: −5, +10, −5, +10
+stress = 205 × strain doğrusunun dersteki dört çekme ölçümü üzerindeki en küçük kareler puanı. :: 250
+(1, 3) ve (3, 7) noktalarından geçen doğrunun eğimi ve kesişimi. :: Eğim 2, kesişim 1
+Uydurulmuş y = 2x + 1 doğrusunun x = 10'daki tahmini. :: 21
+(1, 4), (2, 6) ve (3, 10) noktaları için en küçük kareler açısından y = 3x ile y = 3x + 1'den daha iyisi. :: y = 3x + 1 (puan 1'e karşı 2)
+stress = 206 × strain doğrusunun 3.5 şekil değiştirmedeki tahmini ve 1–4 arası veri için bunun interpolasyon olup olmadığı. :: 721 MPa; evet, interpolasyon
+Bir termistör 20 °C ile 80 °C arasında kalibre edildi. 50 °C'de okumak interpolasyon mu, ekstrapolasyon mu? :: İnterpolasyon
+Artıkları +3, −4, 0 ve +12 olan bir doğrunun en küçük kareler puanı. :: 169
+Ölçülen değer 75 ve doğru y = 10x + 5 iken x = 7'deki artık. :: 0 (doğru tam olarak noktadan geçer)
+direnç = 0.5 × T + 80 kalibrasyon doğrusunun T = 0 °C'de verdiği direnç (ohm). :: 80 Ω (kesişim)
+Regresyonda, doğru 515 MPa tahmin ederken 500 MPa ölçtüyseniz artık ve işaretinin anlamı. :: −15 MPa; doğru orada fazla yüksekte kaldı
+Birim şekil değiştirme başına 200 MPa eğimli bir doğruda, şekil değiştirme 2'den 3.5'e çıkınca tahmin edilen gerilmenin artışı. :: 300 MPa
+MATLAB'de tam olarak y = 4x + 7 üzerindeki noktalarda p = polyfit(x, y, 1) sonrasında p(2)'nin değeri. :: 7
+Python'da tam olarak y = 3x + 2 üzerindeki noktalara LinearRegression uydurulduktan sonra model.coef_[0] değeri. :: 3
+LinearRegression().fit(X, y) çağrısının döndürdüğü ve tek satırda zincirlemeyi sağlayan şey. :: Uydurulmuş modelin kendisi
+MATLAB'de p = polyfit(t, R, 1), tam olarak R = 100 + 0.4t üzerindeki direnç ölçümlerinde çalıştırılıyor. p(1)'in değeri. :: 0.4
+Kare alma 10'luk sapmayı 100'e çevirir. 20'lik sapmayı neye çevirir ve bu kaç kat büyüktür? :: 400; dört kat büyük
+Bir artık grafiğindeki U biçimli desenin size söylediği. :: İlişki eğriseldir; düz doğru yanlıştır
+Gerçekten doğrusal bir ilişki elde etmek için tümör alanını karşısına uydurmanız gereken öznitelik. :: Yarıçapın karesi
+"Neden var" slaytı, tekrarlanan ölçümlerin biraz farklı çıktığını söylüyor. Uydurulmuş bir doğru bu gürültüye ne yapar? :: Gürültünün ortalamasını alıp onu yok eder
+1 ile 4 arası şekil değiştirmelerde ölçülen veri için 0.5 şekil değiştirme interpolasyon mu, ekstrapolasyon mu? :: Ekstrapolasyon (test aralığının altında)
+Ohm cinsinden direnç, °C cinsinden sıcaklığa karşı uydurulduğunda eğimin birimi. :: °C başına ohm
+Her artık iki katına çıkarsa doğrunun en küçük kareler puanına ne olur? :: Dört kat büyür
+Kaç tane 10'luk artık, tek bir 40'lık artıkla aynı kareler puanını verir? :: 16
+Düz toplamı sıfır olan +50 ve −50 artıkları için en küçük kareler puanı. :: 5000
+Dersin diyabet kodunun BMI için bildirdiği eğim, m.coef_[0]. :: 949.4
+Alan-yarıçap uydurmasında dersin orta boy tümörler için bildirdiği ortalama artık. :: −31
+R² = 0.975 olan tümör uydurmasının yine de yanlış olmasının nedeni. :: Artıkları rastgele gürültü değil, bir desen izliyor
+Regresyon dersine göre yüksek bir R²'nin size söylemediği iki şey. :: Fiziksel olarak gerçek olup olmadığı ve test aralığı dışında geçerliliği
+R² = 1 olan iki noktalı bir uydurmanın size hiçbir şey söylememesinin nedeni. :: İki nokta her zaman bir doğruya kusursuz uyar
+Derse göre bir termistör kalibrasyon doğrusunun kullanım amacı. :: Termistörü bir termometre gibi okumak
+Dersteki aday doğrular tablosunda yer alan 206 eğiminin anlamı, sözcüklerle ve birimleriyle. :: Her 0.001 şekil değiştirme için 206 MPa gerilme
+Dersteki şekil değiştirmeler 1–4 yerine 0.001–0.004 olarak yazılsaydı uydurmanın bildireceği eğim. :: Yaklaşık 206.000 MPa (1000 kat büyük)
+10 °C'de 104 Ω'dan 30 °C'de 112 Ω'a yükselen bir direnç doğrusunun eğimi. :: °C başına 0.4 Ω
+Bir doğru, 0.4 su–çimento oranında 30 MPa beton dayanımı tahmin ediyor; eğim birim oran başına −50 MPa. 0.5 oranındaki tahmin. :: 25 MPa
+Bir doğru dört ölçümü +10, −10, +10 ve −10 farkla ıskalıyor. En küçük kareler puanı. :: 400
+Dersin, slaytta yazıldığı biçimiyle eğimi p'den yazdıran MATLAB satırı. :: fprintf('slope = %.1f\n', p(1))
+Dersin aday eğimlerinden puanı 410 ve 530 olan ikisi. :: 209 (410) ve 203 (530)
+Tek bir hatalı ölçümün dört tuzaktan hangisini örneklediği. :: Tek bir kötü nokta doğruyu sürükler
+Derse göre tek bir kötü noktanın en küçük kareler doğrusunu sürükleyebilmesinin nedeni. :: Kare alma büyük sapmaları ağır cezalandırır, doğru ona yaklaşır
+Regresyon dersinin beş cümlelik özeti şöyle biter: "Veri noktalarınızın arasında ona güvenin. Onların ___ şüphe edin." :: Ötesinde ona
+Auto MPG laboratuvar kodunda öznitelik X olarak kullanılan df sütunu. :: weight
+y = 1.5x + 2/3 doğrusunun x = 4'teki uydurulmuş değeri, iki ondalık basamakla. :: 6.67
+Ders verisinde eğim 206 için en küçük kareler puanı; eğim 200 için puan 1400'dü. :: 200
+Yeni bir malzeme için gerilmeyi şekil değiştirmeye karşı uydururken ölçtüğünüz fiziksel sabit. :: Young modülü
+En küçük kareler hangisini tercih eder: artıkları 0, 0, 0, 14 olan doğruyu mu, 6, 6, 6, 6 olanı mı? :: 6, 6, 6, 6 olanı (144'e karşı 196)
+## 400
+stress = 207 × strain doğrusunun 1–4 şekil değiştirmelerdeki 200, 420, 610 ve 830 MPa ders ölçümleri üzerindeki en küçük kareler puanı. :: 210 (artıklar −7, +6, −11, +2)
+stress = 208 × strain − 5 doğrusunun 1, 2, 3 ve 4 şekil değiştirmelerindeki artıkları. :: −3, +9, −9, +3
+stress = 208 × strain − 5 doğrusunun ders verisindeki artık kareleri toplamı. :: 180
+Dersin çekme verisinde hangisi daha düşük puan alır: stress = 206 × strain mi, stress = 208 × strain − 5 mi? :: 208 × strain − 5 (180'e karşı 200)
+stress = 210 × strain − 10 doğrusunun dersteki dört çekme ölçümü üzerindeki en küçük kareler puanı. :: 200 (artıklar 0, +10, −10, 0)
+stress = 208 × strain − 5 doğrusu 2.5 şekil değiştirmede ne tahmin eder? Eğimi 206 olan doğru 515 MPa veriyordu. :: 515 MPa, aynısı
+stress = 208 × strain − 5 doğrusunun 40 şekil değiştirmedeki tahmini. :: 8315 MPa
+Python'da tam olarak y = 4x − 1 üzerindeki noktalara uydurulmuş bir LinearRegression için model.predict([[3]]). :: 11
+(1, 104), (2, 212) ve (3, 312) noktaları için orijinden geçen 100, 105 ve 110 eğimlerinden en küçük kareler açısından en iyisi. :: 105 (puan 14)
+y = 0.5x + 1 doğrusunun (1, 1), (2, 3) ve (3, 2) noktalarındaki artıkları ve puanı. :: −0.5, +1, −0.5; puan 1.5
+y = x + 0.5 doğrusunun (1, 1), (2, 3), (3, 2) üzerindeki puanı ve puanı 1.5 olan y = 0.5x + 1'i geçip geçmediği. :: 2.75; hayır, daha kötü
+(1, 2), (2, 4), (3, 6), (4, 20) noktaları: y = 2x'in puanı ve puanın tamamından sorumlu tek ölçüm. :: 144, tamamı (4, 20) noktasından
+stress = 208 × strain − 5 doğrusu 4.5 şekil değiştirmede: tahmini ve 1–4 arası veri için interpolasyon olup olmadığı. :: 931 MPa; hayır, ekstrapolasyon
+Durma mesafesi verisine uydurulan bir doğru, düşükten yükseğe hızlarda +12, −8, −9, +11 artık bırakıyor. Bu neyi gösterir? :: Gürültü değil desen: veri eğrisel, doğru yanlış
+(−1, 1), (0, 0) ve (1, 1) noktaları için hangisi daha düşük puan alır: y = 0 mı, y = 2/3 mü? :: y = 2/3 (yaklaşık 0.67'ye karşı 2)
+stress = 208 × strain − 5 doğrusunun artıkları −3, +9, −9, +3. 180'lik puanın çoğunu hangi ölçümler verir? :: 2 ve 3 şekil değiştirmeleri (her biri 81)
+Diyabet uydurmasında eğim m.coef_[0] = 949.4. İşareti BMI ile hastalık ilerlemesi hakkında ne söyler? :: Pozitif: BMI arttıkça ilerleme artar
+Bir direnç–sıcaklık uydurmasında eğim °C başına 0.4 Ω, kesişim 100 Ω. 25 °C'de tahmin edilen direnç. :: 110 Ω
+Bir test uydurmasında eğim 0.001 şekil değiştirme başına 70 MPa, kesişim 0. 3 (×10⁻³) şekil değiştirmedeki gerilme ve 1–5 arası testler için güvenli mi? :: 210 MPa; evet, interpolasyon
+Bir doğru +4, +4, +4, +4 artık bırakıyor. Puanı sıfıra indirmek için doğru ne kadar yukarı kaydırılmalı? :: 4
+Ders verisinde eğimi 209 olan doğrunun en kötü ölçümü ve onun artığının karesi. :: Şekil değiştirme 3 (−17), 289
+Orijinden geçen bir doğru için en küçük kareler puanının eğime karşı çizildiğinde aldığı şekil. :: Bir vadi: tek en düşük noktalı U biçimli eğri
+Eğim 212 ders verisinde 1160 puan alıyor. Eğim 215'in puanını bulun ve vadinin hangi tarafında olduğunu söyleyin. :: 2450; dik yamaçta daha yukarıda
+Dersteki uydurmada BMI'nin açıkladığı hastalık ilerlemesi değişiminin oranı. :: Yaklaşık %34
+Alan-yarıçap verisinden geçen düz bir doğrunun iki uçta da alçakta kalmasının nedeni. :: Gerçek ilişki kuadratik (alan = pi × yarıçap²), asla doğrusal değil
+Dersteki tümör verisinde küçük, orta ve büyük yarıçap için ortalama artıklar. :: +39, −31, +33
+Alan-yarıçap uydurmasında dersin küçük yarıçaplı tümörler için verdiği ortalama artık. :: +39
+"Neden var" slaytındaki, tek bir düz doğru uydurmanın yanıtladığı üç sorun. :: Boşluk, sabit ve gürültü
+Dersin "alışkanlık" dediği adım: her uydurmadan sonra yapmanız gereken. :: Uydurulmuş doğruyu ölçülen noktaların üzerine çizip bakmak
+Bir makine mühendisi E'yi uydururken akma noktasından sonraki veriyi nasıl ele almalı? :: Dışarıda bırakmalı; akmadan sonra veri doğrusal değil
+fitlm ile aynı doğruyu istatistiksel rapor olmadan veren MATLAB yolu. :: polyfit(x, y, 1)
+Derste diyabet uydurmasının R² değerini almak için kullanılan scikit-learn metot adı ve argümanları. :: m.score(X, y)
+Diyabet kodunda X = d.data[:, [2]] ifadesinin seçtiği şey. :: Her hastanın 2. sütunu, yani BMI ölçümü
+Dersin diyabet kodunda hastalık ilerlemesini tutan değişken. :: y (y = d.target)
+Regresyon laboratuvarı kodunda Auto MPG dosyasından df'yi oluşturan ifadenin tüm sağ tarafı. :: pd.read_csv("auto-mpg.csv").dropna()
+Dersin beş aday doğru arasında 200'ü kazanan puan saymasının nedeni. :: Sütundaki diğer bütün puanlardan küçük
+Eğimi 212 olan doğrunun ders verisindeki en küçük kareler puanı. :: 1160
+Eğimi 212 olan doğrunun ders verisindeki artıkları. :: −12, −4, −26, −18
+Her noktadan geçen kusursuz bir uydurmanın artık kareleri toplamı. :: 0
+Her noktaya tam olarak uyan bir doğrunun R² değeri. :: 1
+x ekseni aday eğim olan bir "vadi" grafiğinin y eksenindeki büyüklük. :: Puan (artık kareleri toplamı)
+Bir Auto MPG uydurması pound başına yaklaşık −0.008 mpg eğim verirse, 1000 pound ek ağırlık için yakıt verimliliğindeki değişim. :: Yaklaşık 8 mpg daha düşük
+Temiz, kalibre edilmiş bir testte gerilme-şekil değiştirme uydurmasında intercept_'in anlamı. :: Sıfıra yakın bir değer
+Dersin, eğimi bildirmeden önce her zaman kendi birimlerinizle ifade edin demesinin nedeni. :: Fiziksel anlamı olmayan bir eğim, yanlış şeyi uydurduğunuzu gösterir
+Dersin tablosunda elle puanladığı aday eğim sayısı. :: Beş
+stress = 208 × strain − 5 doğrusunun sıfır gerilme tahmin ettiği şekil değiştirme, üç ondalık basamakla. :: Yaklaşık 0.024
+(1, 4), (2, 6), (3, 8) ve (4, 10) noktalarından geçen en küçük kareler doğrusu ve R² değeri. :: y = 2x + 2, R² = 1
+y = 1.5x + 0.5 doğrusunun (1, 2), (2, 4) ve (3, 5) noktaları üzerindeki en küçük kareler puanı. :: 0.25
+y = 0.6x + 0.5 doğrusunun (1, 1), (2, 2), (3, 2) ve (4, 3) noktalarındaki artıkları. :: −0.1, +0.3, −0.3, +0.1
+stress = 217 × strain − 20 doğrusunun 2.5 şekil değiştirmede tahmin ettiği gerilme. :: 522.5 MPa
+## 500
+(1, 3), (2, 6), (3, 7), (4, 10) noktaları için en küçük kareler açısından hangi doğru kazanır: y = 2x + 1 mi, y = 2x + 1.5 mi? :: y = 2x + 1.5 (puan 1'e karşı 2)
+1–4 şekil değiştirmelerde gerilmeler 210, 400, 620, 800 MPa: 200 ve 205 eğimlerini (kesişimsiz) puanlayın. Hangisi kazanır? :: Eğim 200 (500'e karşı 550)
+stress = 206 × strain + 2 ve 206 × strain − 2 doğrularının dersin çekme verisindeki en küçük kareler puanları. :: İkisi de 216, kesişimsiz 200'den kötü
+Dersin kod yorumunun model.coef_ için 'your Young's modulus' demesinin nedeni. :: coef_ uydurulan eğimdir; gerilme-şekil değiştirme eğimi de E'dir
+(1, 2), (2, 4), (3, 6), (4, 20) noktaları: y = 2x ve y = 5x − 4 puanları. Bu neyi gösterir? :: 144 ve 46; tek kötü nokta en iyi doğruyu dikleştirir
+y = 2x üzerindeki noktalar arasındaki tek bir (4, 20) ölçümü, neden y = 5x − 4'ün y = 2x'ten iyi puan almasına yol açar? :: Kare alma, onun tek 12'lik sapmasını (144) çok ağır cezalandırır
+x = 1–5 için y = x² verisine y = 6x − 7 doğrusu uydurulduğunda artık kareleri toplamı. :: 14
+x = 1, 2, 3, 4, 5'te y = 6x − 7 doğrusunun y = x²'ye göre artıkları. :: +2, −1, −2, −1, +2 (U biçimli desen)
+(−2, 4), (−1, 1), (0, 0), (1, 1), (2, 4) noktalarından geçen yatay y = 2 doğrusunun artık kareleri toplamı. :: 14
+(−2, 4), (−1, 1), (0, 0), (1, 1), (2, 4) için y = 2 ve y = x + 2 doğrularının puanları. Hangi doğru daha iyi? :: 14 ve 24; y = 2 daha iyi
+Orijinden geçen, eğimi 206 olan doğrunun ders verisindeki artıklarının (−6, +8, −8, +6) toplamı. :: 0
+Eğim 206'nın artıkları −6, +8, −8, +6; eğim 203 ise 3 şekil değiştirmeyi +1 ile tutturuyor. Ders neden yine de 206'yı seçer? :: Toplam puanı daha düşük: 530'a karşı 200
+Eğimi 206 ve 212 olan doğruların 4 şekil değiştirmedeki tahminleri ve 830 MPa'ya göre artıkları. :: 824 (+6) ve 848 (−18)
+Eğimi 207.5 olan doğrunun (kesişimsiz) dersin çekme verisindeki en küçük kareler puanı. :: 237.5
+Dersteki 830 MPa ölçümü 860 MPa olsaydı, eğimi 206 olan doğrunun yeni puanı. :: 1460 (son artık +36 olur)
+Yalnızca (2, 420) ve (3, 610) noktalarından geçen en küçük kareler doğrusu ve R² değeri. :: Eğim 190, kesişim 40, R² = 1
+(2, 420) ve (3, 610) noktalarından geçen iki noktalı uydurma hakkında R²'nin söylediği. :: Hiçbir şey: iki nokta her zaman R² = 1 verir
+(2, 420) ve (3, 610) noktalarından geçen iki noktalı doğrunun 4 şekil değiştirmedeki tahmini, ölçülen 830'a karşı. :: 800 MPa, +30'luk artık
+(1, 3), (2, 5), (3, 8) noktaları için hangisi daha düşük puan alır: y = 2.5x + 0.3 mü, y = 2x + 1 mi? :: y = 2.5x + 0.3 (0.17'ye karşı 1)
+(0, 0), (1, 1), (2, 2), (10, 0) noktaları: y = x doğrusunun ve yatay y = 0.5 doğrusunun puanları. :: 100'e karşı 3; kötü ölçüm en iyi doğruyu yataylaştırır
+(1, 10), (2, 8), (3, 6), (4, 4) noktaları y = 12 − 2x üzerinde. x = 2.5 ve x = 10'daki tahminleri ve hangisine güvenileceği. :: 7 ve −8; 7'ye güvenin (interpolasyon)
+(1, 3), (2, 5), (3, 7) verisi için y = 2x doğrusunun puanı ve en küçük kareler doğrusunun puanı. :: y = 2x için 3; y = 2x + 1 için 0
+Orijinden geçen y = 2.4x doğrusunun (1, 3), (2, 5) ve (3, 7) üzerindeki en küçük kareler puanı. :: 0.44
+Tek bir 40'lık sapmaya karşı dört 10'luk sapma: kareler toplamları ve puanın hangisini daha çok önemsediği. :: 1600'e karşı 400; tek 40'lık sapma
+Dersin ikinci tuzağına göre aynı kare almanın başlıca dezavantajı. :: Tek bir kötü nokta bütün doğruyu sürükleyebilir
+Bir uydurma stress = 210 × strain − 30 veriyor. Sıfır şekil değiştirmedeki gerilmesi ve dersin bunu yorumlayışı. :: −30 MPa; uyarı: kalibrasyon kayması ya da hatalı veri
+stress = 205 × strain + 5 ve stress = 205 × strain doğrularının ders verisindeki en küçük kareler puanları. :: İkisi de 250
+Orijinden geçen 205 ve 207 eğimlerinden hangisi dersin çekme verisinde daha düşük puan alır, ne kadar farkla? :: 207, 40 farkla (250'ye karşı 210)
+Mühendis C'nin eğimi 212 olan doğrusu: 3 şekil değiştirmedeki artığı ve dersin onu neden çok dik bulduğu. :: −26 MPa; tüm artıklar negatif, hepsini aşıyor
+Tümör uydurmasının ortalama artıkları küçük, orta ve büyük yarıçap için +39, −31, +33. Doğru nerede fazla yüksekte kalıyor? :: Ortada (negatif artık, fazla yüksek demektir)
+Diyabet eğimi 949.4 kullanılarak, standartlaştırılmış BMI −0.1'den +0.1'e çıkınca ilerlemede tahmin edilen değişim. :: Yaklaşık 190 daha yüksek
+Dersteki, modeli tek seferde oluşturup uyduran tek Python satırı. :: model = LinearRegression().fit(strain, stress)
+Tam olarak y = 206x üzerindeki noktalara uydurulmuş bir LinearRegression predict([[0.5], [5]]) çalıştırıyor. İki gerilme ve 1–4 arası veri için güvenli mi? :: 103 ve 1030; ikisi de ekstrapolasyon
+Dersin 2.5 şekil değiştirmedeki üç adımlı tahmini: ne sorarsınız, doğru ne yanıt verir, ne raporlarsınız. :: Strain 2.5; 206 × 2.5 = 515; 515 MPa ± saçılma
+Eğimi 206 ve 212 olan doğruların tahminleri 40 şekil değiştirmede ve 2.5 şekil değiştirmede ne kadar farklı? :: 40'ta 240 MPa, 2.5'te yalnızca 15 MPa
+R²'nin bir doğru uydurması hakkında bir şey söyleyebilmesi için gereken en az nokta sayısı. :: Üç (iki nokta her zaman tam uyar)
+(1, 10), (2, 8), (3, 6), (4, 4) için en küçük kareler eğimi. :: −2
+(1, 10), (2, 8), (3, 6), (4, 4) noktalarından geçen en küçük kareler doğrusunun kesişimi. :: 12
+y = 12 − 2x doğrusunun sıfır tahmin ettiği x değeri ve x = 1–4 arası veri için bunu kullanmanın güvenli olup olmadığı. :: x = 6; hayır, ekstrapolasyon
+Dersteki dört regresyon tuzağı, sırasıyla. :: Doğrusal değil; tek kötü nokta; korelasyon mekanizma değil; az nokta
+30'luk bir sapmanın kareli cezasının 10'luk sapmanınkine oranı. :: 9
+Bir termistör doğrusu R = 2000 − 25T, 10 °C ile 50 °C arasında uyduruluyor. 30 °C ve 90 °C'deki direnç ve reddedilmesi gereken. :: 1250 Ω ve −250 Ω; 90 °C'yi reddedin (ekstrapolasyon)
+Eğimi 200 olan doğrunun puanının, tek en kötü noktasından gelen kesri. :: 900 / 1400, yaklaşık %64
+Dersin çekme verisinde orijinden geçen eğimi 207'den 208'e çıkarmak puanı yükseltir mi, düşürür mü? :: Yükseltir, 210'dan 280'e
+(1, 5), (2, 5), (3, 5) için en küçük kareler doğrusunun eğimi. :: 0 (yatay doğru, y = 5)
+(1, 5), (2, 5), (3, 5) noktaları için y = 5 ve y = x + 3 doğrularının puanları. :: 0 ve 2
+(1, 1), (2, 2), (3, 2), (4, 3) için y = 0.6x + 0.5 ve y = 0.5x + 0.75 puanları. Hangisi daha iyi? :: 0.2 ve 0.25; y = 0.6x + 0.5
+Dersteki 830 MPa ölçümü 860 MPa olsaydı hangisi daha düşük puan alırdı: eğim 206 mı, eğim 212 mi? :: Eğim 212 (1460'a karşı 980)
+(1, 2), (2, 2), (3, 5) noktaları: y = 1.5x ve y = x + 1 puanları ve kazanan. :: 1.5 ve 2; y = 1.5x kazanır
+y = 0.5x + 1 doğrusu x = 1–3 arası veriye uyduruldu. x = 6'daki tahmini ve ona ne kadar güvenilebileceği. :: 4; pek güvenilmez, çünkü x = 6 ekstrapolasyondur

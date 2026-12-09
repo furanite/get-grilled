@@ -1,0 +1,636 @@
+# Turkish for turkish.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+# Türkçe paketi Türkçeye: yalnızca bir Türkçe kelimenin anlamını soran sorular kendini cevaplayacağı için, bu satırlarda kelimenin İngilizce karşılığı sorulur.
+name: Türkçe
+## 100
+Türkçe bu ülkenin resmî dilidir. :: Türkiye
+Türkçe, Rumcayla birlikte bu ada ülkesinin de resmî dilidir. :: Kıbrıs
+Türkçe bugün bu alfabeyle yazılır. :: Latin alfabesi
+Türkçe bu yönde yazılır. :: Soldan sağa
+"Merhaba" kelimesinin İngilizce karşılığı. :: Hello (selamlaşma)
+"Teşekkürler" kelimesinin İngilizce karşılığı. :: Thank you (teşekkür)
+"Evet" kelimesinin İngilizce karşılığı. :: Yes (onay)
+"Hayır" kelimesinin İngilizce karşılığı. :: No (ret)
+Arapçadan gelen "lütfen" kelimesinin İngilizce karşılığı. :: Please (rica sözü)
+"Su" kelimesinin İngilizce karşılığı. :: Water (su)
+"Ekmek" kelimesinin İngilizce karşılığı. :: Bread (ekmek)
+"Çay" kelimesinin İngilizce karşılığı. :: Tea (çay)
+"Kahve" kelimesinin İngilizce karşılığı. :: Coffee (kahve)
+"Süt" kelimesinin İngilizce karşılığı. :: Milk (süt)
+"Et" kelimesinin İngilizce karşılığı. :: Meat (et)
+"Tavuk" kelimesinin İngilizce karşılığı. :: Chicken (tavuk)
+"Balık" kelimesinin İngilizce karşılığı. :: Fish (balık)
+"Pilav" kelimesinin İngilizce karşılığı. :: Rice (pişmiş pirinç yemeği)
+"Peynir" kelimesinin İngilizce karşılığı. :: Cheese (peynir)
+"Yumurta" kelimesinin İngilizce karşılığı. :: Egg (yumurta)
+"Elma" meyvesinin İngilizce adı. :: Apple (elma)
+"Muz" meyvesinin İngilizce adı. :: Banana (muz)
+Adını bir ülkeden alan "portakal" meyvesinin İngilizce adı. :: Orange (adı Portekiz'den gelir)
+"Karpuz" meyvesinin İngilizce adı. :: Watermelon (karpuz)
+"Şeker" kelimesinin İngilizce karşılığı. :: Sugar (ayrıca tatlı, şekerleme)
+"Tuz" kelimesinin İngilizce karşılığı. :: Salt (tuz)
+"Ev" kelimesinin İngilizce karşılığı. :: House (ev)
+"Okul" kelimesinin İngilizce karşılığı. :: School (okul)
+Arapçadan gelen "kitap" kelimesinin İngilizce karşılığı. :: Book (kitap)
+Arapçadan gelen "kalem" kelimesinin İngilizce karşılığı. :: Pen (kurşun kalem: pencil)
+"Öğretmen" kelimesinin İngilizce karşılığı. :: Teacher (öğretmen)
+"Öğrenci" kelimesinin İngilizce karşılığı. :: Student (öğrenci)
+"Arkadaş" kelimesinin İngilizce karşılığı. :: Friend (arkadaş)
+"Anne" kelimesinin İngilizce karşılığı. :: Mother (anne)
+"Baba" kelimesinin İngilizce karşılığı. :: Father (baba)
+"Kardeş" kelimesinin İngilizce karşılığı. :: Brother or sister, sibling (kardeş)
+"Abla" kelimesinin İngilizce karşılığı. :: Elder sister (büyük kız kardeş)
+"Ağabey" (abi) kelimesinin İngilizce karşılığı. :: Elder brother (büyük erkek kardeş)
+"Çocuk" kelimesinin İngilizce karşılığı. :: Child (çocuk)
+"Bir" sayısının İngilizce adı. :: One (bir)
+"İki" sayısının İngilizce adı. :: Two (iki)
+"Üç" sayısının İngilizce adı. :: Three (üç)
+"Dört" sayısının İngilizce adı. :: Four (dört)
+"Beş" sayısının İngilizce adı. :: Five (beş)
+"On" sayısının İngilizce adı. :: Ten (on)
+"Yüz" sayısının İngilizce adı. :: One hundred (yüz)
+"Bin" sayısının İngilizce adı. :: One thousand (bin)
+"Kırmızı" renginin İngilizce adı. :: Red (kırmızı)
+"Mavi" renginin İngilizce adı. :: Blue (mavi)
+"Yeşil" renginin İngilizce adı. :: Green (yeşil)
+"Sarı" renginin İngilizce adı. :: Yellow (sarı)
+"Beyaz" renginin İngilizce adı. :: White (beyaz)
+"Siyah" (ya da "kara") renginin İngilizce adı. :: Black (siyah)
+"Gün" kelimesinin İngilizce karşılığı. :: Day (gün)
+"Gece" kelimesinin İngilizce karşılığı. :: Night (gece)
+Arapçadan gelen "sabah" kelimesinin İngilizce karşılığı. :: Morning (sabah)
+"Akşam" kelimesinin İngilizce karşılığı. :: Evening (akşam)
+"Bugün" kelimesinin İngilizce karşılığı. :: Today (bugün)
+"Yarın" kelimesinin İngilizce karşılığı. :: Tomorrow (yarın)
+"Dün" kelimesinin İngilizce karşılığı. :: Yesterday (dün)
+"Yıl" kelimesinin İngilizce karşılığı. :: Year (yıl)
+"Ay" kelimesi hem "month" (takvim ayı) hem de bunun İngilizcesidir. :: Moon (gökteki ay)
+"Güneş" kelimesinin İngilizce karşılığı. :: Sun (güneş)
+"Yıldız" kelimesinin İngilizce karşılığı. :: Star (yıldız)
+"Deniz" kelimesinin İngilizce karşılığı. :: Sea (deniz)
+"Dağ" kelimesinin İngilizce karşılığı. :: Mountain (dağ)
+"Ağaç" kelimesinin İngilizce karşılığı. :: Tree (ağaç)
+"Çiçek" kelimesinin İngilizce karşılığı. :: Flower (çiçek)
+"Kedi" hayvanının İngilizce adı. :: Cat (kedi)
+"Köpek" hayvanının İngilizce adı. :: Dog (köpek)
+"At" hayvanının İngilizce adı. :: Horse (at)
+"Kuş" hayvanının İngilizce adı. :: Bird (kuş)
+"Büyük" kelimesinin İngilizce karşılığı. :: Big (büyük)
+"Küçük" kelimesinin İngilizce karşılığı. :: Small (küçük)
+"Güzel" kelimesinin İngilizce karşılığı. :: Beautiful, nice (güzel)
+"İyi" kelimesinin İngilizce karşılığı. :: Good (iyi)
+"Kötü" kelimesinin İngilizce karşılığı. :: Bad (kötü)
+"Sıcak" kelimesinin İngilizce karşılığı. :: Hot (sıcak)
+"Soğuk" kelimesinin İngilizce karşılığı. :: Cold (soğuk)
+"Yeni" kelimesinin İngilizce karşılığı. :: New (yeni)
+"Eski" kelimesinin İngilizce karşılığı. :: Old (eşya için eski)
+Vücudun bu bölümü "baş"ın İngilizce adı. :: Head (baş)
+Vücudun bu bölümü "göz"ün İngilizce adı. :: Eye (göz)
+Vücudun bu bölümü "el"in İngilizce adı. :: Hand (el)
+Vücudun bu bölümü "ayak"ın İngilizce adı. :: Foot (ayak)
+Arapçadan gelen "kalp" kelimesinin İngilizce karşılığı. :: Heart (kalp)
+"Nasılsın?" sorusunun İngilizce karşılığı. :: How are you? (hâl hatır sorma)
+"İyiyim" sözünün İngilizce karşılığı. :: I am fine (iyiyim)
+"Benim adım ..." sözünün İngilizce karşılığı. :: My name is ... (kendini tanıtma)
+"Hoş geldiniz" sözünün İngilizce karşılığı. :: Welcome (karşılama)
+"Hoş bulduk" bu selama verilen cevaptır. :: Hoş geldiniz
+"Günaydın" sözünün İngilizce karşılığı. :: Good morning (sabah selamı)
+"İyi geceler" sözünün İngilizce karşılığı. :: Good night (gece vedası)
+"Güle güle"yi bunu yapan kişi söyler. :: Kalan kişi (gidene söyler)
+"Hoşça kal"ı bunu yapan kişi söyler. :: Giden kişi
+"Afiyet olsun" bu anda söylenir. :: Yemekte (yemeğin tadını çıkar)
+"Kolay gelsin" bunu yapan birine söylenir. :: Çalışan birine (işin kolay olsun)
+"Geçmiş olsun" böyle birine söylenir. :: Hasta ya da sıkıntı yaşamış birine (acil şifalar)
+Arapçadan gelen "cami" kelimesinin İngilizce karşılığı. :: Mosque (cami)
+"Allah" kelimesi Arapçadaki gibi yazılır; "inşallah" sözünün İngilizce karşılığı. :: If Allah wills (Allah dilerse)
+"Bayram" kelimesinin İngilizce karşılığı. :: Festival, Eid (bayram)
+"Ramazan Bayramı"nın Arapça adı. :: Îdü'l-Fıtr (Eid al-Fitr)
+"Kurban Bayramı"nın Arapça adı. :: Îdü'l-Adhâ (Eid al-Adha)
+Türkiye'nin en büyük şehri. :: İstanbul
+Türkiye'nin başkenti. :: Ankara
+Türkiye'nin para birimi. :: Lira (Türk lirası)
+Hamur katları, ceviz ya da fıstık ve şerbetle yapılan ünlü Türk tatlısı. :: Baklava
+Çoğu zaman pudra şekerine bulanan yumuşak küp tatlılar. :: Lokum
+"Döner" kelimesi aslında bunu anlatır. :: Dönen (kendi etrafında dönen)
+"Kebap" kelimesi aslında bunu anlatır. :: Izgarada ya da ateşte kızartılmış et
+"Türk pizzası" da denen, kıymalı ince Türk yassı ekmeği. :: Lahmacun
+Tuzlu Türk yoğurt içeceği. :: Ayran
+Noktalı "i"den farklı olan Türkçe "ı" harfinin adı. :: Noktasız ı
+Türkçe "ç" harfi bu İngilizce sese benzer. :: "ch" (church kelimesindeki gibi)
+Türkçe "ş" harfi bu İngilizce sese benzer. :: "sh" (ship kelimesindeki gibi)
+Türkçe "c" harfi bu İngilizce sese benzer. :: "j" (jam kelimesindeki gibi)
+Türkçe "ğ" harfinin adı. :: Yumuşak ge
+Türkçe "ü" harfi, bu dildeki "über" kelimesinin "u"su gibidir. :: Almanca
+Türk alfabesinde bu kadar harf vardır. :: 29
+Türk alfabesinde Q, W ve bu harf yoktur. :: X
+Türkçe "imam" bunu kıldırır. :: Namaz
+"Kuran" kelimesinin İngilizce yazımı. :: The Quran (Kur'an-ı Kerim)
+"Hac" kelimesinin İngilizce yazımı. :: Hajj (hac ibadeti)
+"Zekât" kelimesinin İngilizce yazımı ve anlamı. :: Zakat (farz sadaka, obligatory charity)
+"Helal" kelimesinin İngilizce karşılığı. :: Permitted (halal; dinen serbest)
+"Haram" kelimesinin İngilizce karşılığı. :: Forbidden (haram; dinen yasak)
+Arapçadan gelen "iman" kelimesinin İngilizce karşılığı. :: Faith (iman)
+"Fizik" kelimesinin İngilizce karşılığı. :: Physics (fizik)
+"Matematik" kelimesinin İngilizce karşılığı. :: Mathematics (matematik)
+Adını güney Türkiye'deki bir şehirden alan acılı kıyma kebabı. :: Adana kebap
+Osmanlıca "hamam" kelimesinin İngilizce karşılığı. :: A bathhouse (hamam)
+## 200
+"Merhaba" kelimesi bu dilden gelir. :: Arapça (marhaba)
+Arapçadan gelen "selam" kelimesinin İngilizce karşılığı. :: Peace, hello (barış, esenlik)
+Arapçadan gelen "dünya" kelimesinin İngilizce karşılığı. :: The world (dünya)
+Arapçadan gelen "vakit" kelimesinin İngilizce karşılığı. :: Time (zaman)
+Arapçadan gelen "ilim" kelimesinin İngilizce karşılığı. :: Knowledge, science (bilgi, bilim)
+Arapçadan gelen "akıl" kelimesinin İngilizce karşılığı. :: Mind, reason (us)
+Arapçadan gelen "fikir" kelimesinin İngilizce karşılığı. :: Idea (düşünce)
+Arapçadan gelen "hayat" kelimesinin İngilizce karşılığı. :: Life (yaşam)
+Arapçadan gelen "insan" kelimesinin İngilizce karşılığı. :: Human being (insan)
+Arapçadan gelen "millet" kelimesinin İngilizce karşılığı. :: Nation, people (ulus)
+Arapçadan gelen "devlet" kelimesinin İngilizce karşılığı. :: State, government (devlet)
+Arapça ve Yunancadan gelen "kanun" kelimesinin İngilizce karşılığı. :: Law (yasa)
+Arapçadan gelen "hukuk" kelimesinin İngilizce karşılığı. :: Law, legal studies (hukuk)
+Arapçadan gelen "mahkeme" kelimesinin İngilizce karşılığı. :: Court (mahkeme)
+Mahkemedeki "hâkim"in İngilizce karşılığı. :: Judge (yargıç)
+Fransızcadan gelen "avukat" kelimesinin İngilizce karşılığı. :: Lawyer (avukat)
+"Doktor" kelimesi Türkçeye bu dilden geldi. :: Fransızca (ve Latince)
+"Hastane" kelimesinin İngilizce karşılığı. :: Hospital (hastane)
+Farsçadan gelen "hasta" kelimesinin İngilizce karşılığı. :: Ill, a patient (hasta)
+"İlaç" kelimesinin İngilizce karşılığı. :: Medicine (ilaç)
+"Eczane" kelimesinin İngilizce karşılığı. :: Pharmacy (eczane)
+"Otobüs" kelimesinin İngilizce karşılığı. :: Bus (otobüs)
+"Tren" kelimesinin İngilizce karşılığı. :: Train (tren)
+"Uçak" kelimesinin İngilizce karşılığı. :: Aeroplane (uçak)
+"Gemi" kelimesinin İngilizce karşılığı. :: Ship (gemi)
+"Araba" kelimesinin İngilizce karşılığı. :: Car (otomobil)
+"Yol" kelimesinin İngilizce karşılığı. :: Road, way (yol)
+"Köprü" kelimesinin İngilizce karşılığı. :: Bridge (köprü)
+Farsçadan gelen "şehir" kelimesinin İngilizce karşılığı. :: City (kent)
+"Köy" kelimesinin İngilizce karşılığı. :: Village (köy)
+Farsçadan gelen "çarşı" kelimesinin İngilizce karşılığı. :: Market, bazaar (pazar yeri)
+İstanbul'un ünlü üstü kapalı çarşısı. :: Kapalıçarşı (Grand Bazaar)
+Baharatlarıyla ünlü, adı Mısır'la anılan İstanbul çarşısı. :: Mısır Çarşısı (Spice Bazaar)
+"Fiyat" kelimesinin İngilizce karşılığı. :: Price (fiyat)
+"Ne kadar?" sorusunun İngilizce karşılığı. :: How much? (fiyat sorma)
+"Bu ne?" sorusunun İngilizce karşılığı. :: What is this? (bu nedir)
+"Nerede?" sorusunun İngilizce karşılığı. :: Where? (yer sorma)
+"Ne zaman?" sorusunun İngilizce karşılığı. :: When? (zaman sorma)
+"Neden?" sorusunun İngilizce karşılığı. :: Why? (sebep sorma)
+"Kim?" sorusunun İngilizce karşılığı. :: Who? (kişi sorma)
+"Anlamadım" sözünün İngilizce karşılığı. :: I did not understand (anlamadım)
+"Özür dilerim" sözünün İngilizce karşılığı. :: I am sorry (özür)
+"Affedersiniz" sözünün İngilizce karşılığı. :: Excuse me (pardon)
+"Tamam" sözünün İngilizce karşılığı. :: Okay (peki)
+"Maşallah" bunu göstermek için söylenir. :: Beğeni (Allah'ın dilediği oldu)
+"Tebrikler" sözünün İngilizce karşılığı. :: Congratulations (kutlama)
+İyi bir haber üzerine söylenen "Hayırlı olsun"un İngilizce karşılığı. :: May it be blessed (hayır getirsin)
+"Bayramınız mübarek olsun" sözünün İngilizce karşılığı. :: Eid Mubarak, blessed Eid (bayram tebriki)
+"Allah'a emanet ol" sözünün İngilizce karşılığı. :: Go with Allah's protection (veda sözü)
+"Kusura bakma" sözünün İngilizce karşılığı. :: Don't mind it, sorry (özür)
+Arapçadan gelen, haftanın beşinci günü "cuma"nın Arapçası. :: Jumu'a (cuma)
+"Pazartesi" gününün İngilizce adı. :: Monday (pazartesi)
+"Pazar yeri günü" anlamına gelen "Pazar" gününün İngilizce adı. :: Sunday (pazar)
+"Cumartesi" gününün İngilizce adı. :: Saturday (cumartesi)
+"Cumartesi", cumanın Arapça kökenli adıyla Türkçe "ertesi"yi birleştirir; birlikte bu anlama gelir. :: Cumadan sonraki gün
+"Yirmi" sayısının İngilizce adı. :: Twenty (yirmi)
+"Elli" sayısının İngilizce adı. :: Fifty (elli)
+"Milyon" sayısının İngilizce adı. :: Million (milyon)
+Arapçadan gelen "sıfır" kelimesinin İngilizce karşılığı. :: Zero (sıfır)
+Türkçe kelimelere ekler ekler, bu yüzden bu tür bir dil denir. :: Eklemeli (bitişken) dil
+Eklerdeki ünlülerin kelimedeki ünlülere uyması kuralı. :: Ünlü uyumu (büyük ünlü uyumu)
+Türkçe çoğul eki. :: -ler ya da -lar
+"Kitaplar" kelimesinin İngilizce karşılığı. :: Books (kitaplar)
+"Evler" kelimesinin İngilizce karşılığı. :: Houses (evler)
+Türkçede yüklem genellikle cümlenin bu yerinde bulunur. :: Sonunda
+Türkçede bu kadar dil bilgisi cinsiyeti vardır. :: Hiç yoktur
+Türkçe "o" İngilizcedeki bu üç zamirin hepsini karşılar. :: He, she ya da it
+"Ben" zamirinin İngilizcesi. :: I (ben)
+"Sen" zamirinin İngilizcesi. :: You (tek bir arkadaşa)
+Kibarlık ya da çoğul bildiren "siz" zamirinin İngilizcesi. :: You (kibar ya da çoğul)
+"Biz" zamirinin İngilizcesi. :: We (biz)
+"Onlar" zamirinin İngilizcesi. :: They (onlar)
+Türkçede "-ci" ya da "-cı" eki bu anlamda bir kelime yapar. :: Bir işi meslek edinen kişi
+"Kitapçı" kelimesinin İngilizce karşılığı. :: Bookseller, bookshop (kitap satıcısı)
+"Balıkçı" kelimesinin İngilizce karşılığı. :: Fisherman, fishmonger (balık tutan ya da satan)
+"Simitçi" kelimesinin İngilizce karşılığı. :: Simit seller (simit satan)
+Türkçede "-li" ya da "-lı" eki bu anlamı verir. :: İle birlikte (ya da bir yerden olma)
+"İstanbullu" kelimesinin İngilizce karşılığı. :: A person from Istanbul (İstanbul'dan biri)
+Türkçede "-siz" ya da "-sız" eki bu anlamı verir. :: Olmadan (yokluk)
+"Şekersiz" kelimesinin İngilizce karşılığı. :: Without sugar (şeker katılmamış)
+"Sütlü" kelimesinin İngilizce karşılığı. :: With milk (süt katılmış)
+"Türkçe" kelimesinin İngilizce karşılığı. :: The Turkish language (Türk dili)
+"İngilizce" kelimesinin İngilizce karşılığı. :: English language (İngiliz dili)
+"Arapça" kelimesinin İngilizce karşılığı. :: Arabic language (Arap dili)
+İlahi aşkı sade Türkçe şiirlerle anlatan, 1200'lerin ünlü Türk şairi ve velisi. :: Yunus Emre ﵀
+Türk millî marşının sözlerini yazan şair. :: Mehmet Akif Ersoy ﵀
+Türk millî marşının adı. :: İstiklal Marşı
+Mesnevi'yi Farsça yazan büyük Konyalı âlim ve şair. :: Mevlânâ Celâleddin Rûmî ﵀
+Mevlânâ'nın türbesi bu Türk şehrindedir. :: Konya
+Semazenler bu tarikatla bağlantılıdır. :: Mevlevîlik
+Türk halk hikâyelerinin eşeğe binen, esprili ve bilge kahramanı. :: Nasreddin Hoca
+İki ana karakteri olan geleneksel Türk gölge oyunu. :: Karagöz ve Hacivat
+Dede Korkut destanı bunlardan oluşan bir derlemedir. :: Hikâyeler (Oğuz Türklerinin anlatıları)
+Türkçenin ait olduğu dil ailesi. :: Türk dilleri
+Azerbaycan'da konuşulan, Türkiye Türkçesine çok yakın Türk dili. :: Azerbaycan Türkçesi
+1990'lardan beri Latin harfleriyle yazılan, Taşkent'te konuşulan Orta Asya Türk dili. :: Özbekçe
+Kazakistan'ın Türk dili. :: Kazakça
+En çok konuşanı olan Türk dili. :: Türkçe (Türkiye Türkçesi)
+Boğaz kıyısındaki bu tür eve "yalı" denir. :: Su kıyısındaki konak
+İstanbul'un içinden geçen boğaz. :: İstanbul Boğazı (Boğaziçi)
+"Boğaz" kelimesinin iki anlamının İngilizcesi. :: Throat, strait (gırtlak ve deniz boğazı)
+"Karadeniz"in İngilizce adı. :: The Black Sea (Karadeniz)
+"Akdeniz"in İngilizce adı. :: The Mediterranean (Akdeniz)
+"Ada" kelimesinin İngilizce karşılığı. :: Island (ada)
+"Göl" kelimesinin İngilizce karşılığı. :: Lake (göl)
+Arapçadan gelen "kale" kelimesinin İngilizce karşılığı. :: Castle, fortress (hisar)
+Farsçadan gelen "saray" kelimesinin İngilizce karşılığı. :: Palace (saray)
+Adı "top kapısı" anlamına gelen İstanbul'daki ünlü Osmanlı sarayı. :: Topkapı Sarayı
+"Kapı" kelimesinin İngilizce karşılığı. :: Door, gate (kapı)
+Farsçadan gelen "pencere" kelimesinin İngilizce karşılığı. :: Window (pencere)
+"Oda" kelimesinin İngilizce karşılığı. :: Room (oda)
+İtalyanca ya da Rumcadan gelen "masa" kelimesinin İngilizce karşılığı. :: Table (masa)
+Rumcadan gelen "sandalye" kelimesinin İngilizce karşılığı. :: Chair (sandalye)
+"Anahtar" kelimesinin İngilizce karşılığı. :: Key (anahtar)
+"Kahvaltı" kelimesinin İngilizce karşılığı. :: Breakfast (sabah kahvaltısı)
+Tel kadayıf ve peynirle yapılan Türk tatlısı. :: Künefe
+"Köfte" kelimesinin İngilizce karşılığı. :: Meatballs (köfte)
+İstanbul'un eski Arapça adı. :: El-Kustantîniyye
+Kıbrıs'ta konuşulan Türkçeye verilen ad. :: Kıbrıs Türkçesi
+Arapçadan gelen "mümkün" kelimesinin İngilizce karşılığı. :: Possible (olanaklı)
+"İmkânsız" kelimesinin İngilizce karşılığı. :: Impossible (olanaksız)
+Arapçadan gelen "lazım" kelimesinin İngilizce karşılığı. :: Necessary (gerekli)
+Arapçadan gelen "istiklal" kelimesinin İngilizce karşılığı. :: Independence (bağımsızlık)
+Arapçadan gelen "cumhuriyet" kelimesinin İngilizce karşılığı. :: Republic (cumhuriyet)
+Arapçadan gelen "hürriyet" kelimesinin İngilizce karşılığı. :: Freedom (özgürlük)
+Arapçadan gelen "adalet" kelimesinin İngilizce karşılığı. :: Justice (adalet)
+Arapçadan gelen "medeniyet" kelimesinin İngilizce karşılığı. :: Civilisation (uygarlık)
+Arapçadan gelen "seyahat" kelimesinin İngilizce karşılığı. :: Travel (yolculuk)
+Arapçadan gelen "ticaret" kelimesinin İngilizce karşılığı. :: Trade (alışveriş, ticaret)
+Arapçadan gelen "ziraat" kelimesinin İngilizce karşılığı. :: Agriculture (tarım)
+Arapçadan gelen "tıp" kelimesinin İngilizce karşılığı. :: Medicine, the science (hekimlik)
+Arapçadan gelen "mimar" kelimesinin İngilizce karşılığı. :: Architect (mimar)
+Cuma namazındaki vaaz için kullanılan Osmanlıca kelime. :: Hutbe
+Osmanlıca "kervansaray" kelimesinin İngilizce karşılığı. :: Caravanserai (tüccar hanı)
+"Teşekkür" kelimesi bu Arapça kökten gelir. :: Şükr (şükür)
+Arapçadan gelen "müdür" kelimesinin İngilizce karşılığı. :: Director, manager (yönetici)
+"Hava" kelimesi hem "weather" (hava durumu) hem de bunun İngilizcesidir. :: Air (soluduğumuz hava)
+## 300
+"Kalem" kelimesi Arapça "qalam"dan gelir; o da bu daha eski dilden gelmiştir. :: Yunanca (kalamos, kamış)
+"Kitap" kelimesinde Arapçadaki "b" bu harfe dönüşmüştür. :: P
+Arapça "maktub"dan gelen "mektup" kelimesinin İngilizce karşılığı. :: Letter, mail (mektup)
+Arapça "maktab"dan gelen "mektep" kelimesinin anlamı. :: Okul (eski kelime)
+"Medrese" kelimesinin İngilizce karşılığı. :: Madrasa, religious college (dinî yüksekokul)
+"Hoca" kelimesinin İngilizce karşılığı. :: Teacher, religious teacher (öğretmen, din hocası)
+"Müezzin" bunu okur. :: Ezan
+Namaza çağrı için kullanılan kelimenin Arapçası. :: Adhan (ezan)
+Namaz anlamındaki "namaz" kelimesi bu dilden gelir. :: Farsça
+"Oruç" kelimesinin İngilizce karşılığı. :: Fasting (oruç)
+Farsçadan gelen "abdest" kelimesinin Arapça karşılığı. :: Vudû (wudu)
+"Hafız" kelimesi böyle birini anlatır. :: Kur'an'ı ezberlemiş kişi
+"Hacı" kelimesi böyle birini anlatır. :: Haccını yapmış kişi
+"Sadaka" kelimesinin İngilizce karşılığı. :: Voluntary charity (gönüllü bağış)
+Arapçadan gelen "sabır" kelimesinin İngilizce karşılığı. :: Patience (sabır)
+Arapçadan gelen "şükür" kelimesinin İngilizce karşılığı. :: Gratitude (şükran)
+Arapçadan gelen "ahlak" kelimesinin İngilizce karşılığı. :: Morals, manners (ahlak)
+Arapçadan gelen "edebiyat" kelimesinin İngilizce karşılığı. :: Literature (yazın)
+Arapçadan gelen "tarih" kelimesinin iki anlamının İngilizcesi. :: History, date (geçmiş ve takvim tarihi)
+"Coğrafya" kelimesinin İngilizce karşılığı. :: Geography (coğrafya)
+"Kimya" kelimesinin İngilizce karşılığı. :: Chemistry (kimya)
+Arapçadan gelen "felsefe" kelimesinin İngilizce karşılığı. :: Philosophy (felsefe)
+"Üniversite" kelimesi bu dilden gelir. :: Fransızca
+"Otobüs", "tren" ve "kuaför" gibi pek çok modern Türkçe kelime bu dilden gelir. :: Fransızca
+"İskele" ve "fırtına" gibi denizle ilgili pek çok Türkçe kelime bu dilden gelir. :: İtalyanca (ve Rumca)
+"Banka" kelimesi bu dilden gelir. :: İtalyanca
+"Fabrika" kelimesi bu dilden gelir. :: İtalyanca
+"Pasta" kelimesi bu dilden gelir. :: İtalyanca
+Yeni türetilmiş "bilgisayar" kelimesinin İngilizce karşılığı. :: Computer (bilgisayar)
+"Okul" kelimesi bu eski Arapça kökenli kelimenin yerine türetildi. :: Mektep
+1932'de kurulan, Türk diline yön veren kurum. :: Türk Dil Kurumu (TDK)
+Türk alfabesi bu yıl Arap harflerinden Latin harflerine geçti. :: 1928
+Eski Osmanlı dili bu yazıyla yazılırdı. :: Arap (Fars-Arap) yazısı
+Osmanlı dili Türkçeyi bu iki dille karıştırıyordu. :: Arapça ve Farsça
+Bu dilin Osmanlıca adı. :: Lisan-ı Osmani (Osmanlıca)
+Osmanlı Türkçesi bugün bazı okullarda böyle okutulur. :: Seçmeli ders olarak
+"Padişah" kelimesinin İngilizce karşılığı. :: Sultan, emperor (hükümdar)
+"Sadrazam" kelimesinin İngilizce karşılığı. :: Grand vizier (vezîriâzam)
+"Paşa" bu kişilerin unvanıydı. :: Generaller ve üst düzey yöneticiler
+"Bey" kelimesi bugün bu İngilizce unvanın karşılığıdır. :: Mr (erkeklere hitap)
+"Hanım" kelimesi bugün bu İngilizce unvanın karşılığıdır. :: Mrs, Ms (kadınlara hitap)
+"Ahmet Bey" İngilizcede böyle söylenir. :: Mr Ahmet
+"Ayşe Hanım" İngilizcede böyle söylenir. :: Mrs (Ms) Ayşe
+"Efendi" kelimesinin İngilizce karşılığı. :: Sir, master (beyefendi)
+"Ağa" bunun unvanıydı. :: Bir önder (toprak sahibi ya da subay)
+"Kaymakam" kelimesinin bugünkü İngilizce karşılığı. :: District governor (ilçe yöneticisi)
+"Vali" kelimesinin İngilizce karşılığı. :: Provincial governor (il yöneticisi)
+"Belediye" kelimesinin İngilizce karşılığı. :: Municipality (belediye)
+Arapçadan gelen "meclis" kelimesinin İngilizce karşılığı. :: Assembly, parliament (meclis)
+"Seçim" kelimesinin İngilizce karşılığı. :: Election (seçim)
+"Ordu" kelimesinin İngilizce karşılığı. :: Army (ordu)
+İngilizce "horde" kelimesi bu Türkçe kelimeden gelir. :: Ordu (ordugâh)
+İngilizce "yoghurt" kelimesi bu dilden gelir. :: Türkçe
+İngilizce "kiosk" kelimesi, bu anlama gelen Türkçe "köşk"ten gelir. :: Bir kameriye (köşk)
+İngilizce "coffee" kelimesi Türkçe "kahve" yoluyla bu dilden gelmiştir. :: Arapça (qahwa)
+İngilizce "tulip" (lale) kelimesi bunu anlatan bir Türkçe kelimeden gelir. :: Sarık (tülbent)
+İngilizce "caviar" kelimesi, bu anlama gelen Türkçe "havyar"dan gelmiş olabilir. :: Balık yumurtası
+İngilizce "divan" (kanepe) kelimesi Türkçe ve Farsçadan gelir; orada bu anlama geliyordu. :: Bir meclis (minderli toplantı odası)
+İngilizce "turquoise" (turkuaz) kelimesi bu anlama gelir. :: Türk (taşı)
+Türk tatlısı "lokum" bu anlama gelen Arapça kelimeden gelir. :: Bir lokma (luqma)
+"Afiyet olsun"daki Arapça "afiyet" kelimesi bu anlama gelir. :: Sağlık (esenlik)
+"Kolay gelsin" sözünün İngilizce kelimesi kelimesine çevirisi. :: May it come easy (kolay olsun)
+Aşçıya söylenen "Ellerinize sağlık" sözünün İngilizce kelimesi kelimesine çevirisi. :: Health to your hands (eline emeğine sağlık)
+"Başın sağ olsun" bu durumda söylenir. :: Biri vefat ettiğinde (taziye)
+"Çok yaşa" biri bunu yaptığında söylenir. :: Hapşırdığında
+"Çok yaşa"ya verilen cevap. :: Sen de gör
+"Kolay gelsin" ve "Hayırlı işler" bu yerdeki insanlara söylenir. :: İş yerinde (dükkânlar, çalışanlar)
+"Hayırlı işler" sözünün İngilizce karşılığı. :: May your work be blessed (işin bereketli olsun)
+"Sıhhatler olsun" bundan sonra söylenir. :: Tıraştan ya da banyodan sonra (sağlık dileği)
+"Nazar boncuğu" bunu önlediğine inanılan mavi bir cam boncuktur. :: Nazar (kem göz)
+"Selamün aleyküm" selamına böyle karşılık verilir. :: Aleyküm selam
+Sözlükte mastar bildiren Türkçe fiil eki. :: -mek ya da -mak
+"Gitmek" fiilinin İngilizce karşılığı. :: To go (gitmek)
+"Gelmek" fiilinin İngilizce karşılığı. :: To come (gelmek)
+"Yemek" hem "yemek yemek" hem de bu anlama gelir. :: Yiyecek (öğün)
+"İçmek" fiilinin İngilizce karşılığı. :: To drink (içmek)
+"Okumak" fiilinin İngilizce karşılığı. :: To read, to study (okumak)
+"Yazmak" fiilinin İngilizce karşılığı. :: To write (ayrıca "yaz" mevsimi: summer)
+"Görmek" fiilinin İngilizce karşılığı. :: To see (görmek)
+"Konuşmak" fiilinin İngilizce karşılığı. :: To speak (konuşmak)
+"Bilmek" fiilinin İngilizce karşılığı. :: To know (bilmek)
+"Sevmek" fiilinin İngilizce karşılığı. :: To love, to like (sevmek)
+"Seni seviyorum" sözünün İngilizce karşılığı. :: I love you (sevgi sözü)
+"Türkçe biliyor musun?" sorusunun İngilizce karşılığı. :: Do you know Turkish? (Türkçe bilgisini sorma)
+"Biraz" kelimesinin İngilizce karşılığı. :: A little (azıcık)
+"Çok" kelimesinin İngilizce karşılığı. :: Very, a lot (fazla)
+"Ama" kelimesinin İngilizce karşılığı. :: But (fakat)
+Arapçadan gelen "ve" bağlacının İngilizce karşılığı. :: And (ve)
+"Veya" bağlacının İngilizce karşılığı. :: Or (ya da)
+Farsçadan gelen "çünkü" bağlacının İngilizce karşılığı. :: Because (zira)
+Farsçadan gelen "eğer" kelimesinin İngilizce karşılığı. :: If (şayet)
+"Belki" kelimesinin İngilizce karşılığı. :: Maybe (olabilir)
+"Hemen" kelimesinin İngilizce karşılığı. :: Right away (derhal)
+"Şimdi" kelimesinin İngilizce karşılığı. :: Now (şu an)
+"Sonra" kelimesinin İngilizce karşılığı. :: Later, after (ardından)
+"Önce" kelimesinin İngilizce karşılığı. :: Before, first (evvel)
+"Hep" ya da "her zaman" sözünün İngilizce karşılığı. :: Always (daima)
+"Hiç" kelimesinin olumsuz cümledeki İngilizce karşılığı. :: Never, not at all (asla)
+Türkçe soru eki "mi" böyle yazılır. :: Ayrı, sorduğu kelimeden sonra
+"-de" ya da "-da" ekinin İngilizce karşılığı. :: In, at, on (bulunma)
+"Evde" kelimesinin İngilizce karşılığı. :: At home (evde)
+"İstanbul'da" kelimesinin İngilizce karşılığı. :: In Istanbul (İstanbul'da)
+"-den" ya da "-dan" ekinin İngilizce karşılığı. :: From (ayrılma)
+"Ankara'dan" kelimesinin İngilizce karşılığı. :: From Ankara (Ankara'dan)
+"-e" ya da "-a" ekinin İngilizce karşılığı. :: To, towards (yönelme)
+"Eve" kelimesinin İngilizce karşılığı. :: To the house, home (eve doğru)
+"Kitabım"daki "-ım" ekinin İngilizce karşılığı. :: My (benim)
+"Kitabım" kelimesinin İngilizce karşılığı. :: My book (benim kitabım)
+"Evimiz" kelimesinin İngilizce karşılığı. :: Our house (bizim evimiz)
+1500'lerde "Leyla ile Mecnun"u Türkçe yazan şair. :: Fuzûlî ﵀
+Kanuni Sultan Süleyman döneminde "Sultanü'ş-şuarâ" (şairler sultanı) denen Osmanlı şairi. :: Bâkî ﵀
+İstanbul bahçelerini anlatan Lale Devri şiirleriyle tanınan Osmanlı şairi. :: Nedîm ﵀
+Lale Devri bu yüzyıldaydı. :: 18. yüzyıl
+On ciltlik seyahat kitabı "Seyahatname"yi yazan Osmanlı âlimi. :: Evliya Çelebi ﵀
+Denizcilik ve haritalar üzerine "Kitab-ı Bahriye"yi yazan Osmanlı âlimi. :: Pîrî Reis ﵀
+Bir kitaplar listesi olan "Keşfü'z-Zunûn"u yazan Osmanlı âlimi. :: Kâtip Çelebi ﵀
+İlk Türkçe sözlük "Dîvânu Lugâti't-Türk"ü Arapça yazan Türk âlimi. :: Kâşgarlı Mahmud ﵀
+"Dîvânu Lugâti't-Türk", Türkçe kelimeleri bu dili konuşanlara açıkladı. :: Arapça
+Moğolistan'daki taş anıtlarda bulunan en eski Türkçe yazıt. :: Orhun Yazıtları
+Orhun Yazıtları bu tür bir yazı kullanır. :: Eski Türk (Göktürk) yazısı
+"Mutluluk veren bilgi" anlamındaki "Kutadgu Bilig" şiirini bu âlim yazdı. :: Yusuf Has Hâcib ﵀
+## 400
+"Damlaya damlaya göl olur" atasözünün verdiği ders. :: Küçük birikimler zamanla büyür (drop by drop, a lake forms)
+"Ağaç yaşken eğilir" atasözünün verdiği ders. :: Eğitime küçük yaşta başlanmalı
+"Bir elin nesi var, iki elin sesi var" atasözünün verdiği ders. :: Birlikte çalışmak fark yaratır (tek el şaklamaz)
+"Sakla samanı, gelir zamanı" atasözünün verdiği ders. :: Hiçbir şeyi israf etme; her şeyin bir gün işe yarar
+"Dost acı söyler" atasözünün verdiği ders. :: Gerçek dost, acı da olsa doğruyu söyler
+"Komşu komşunun külüne muhtaçtır" atasözünün verdiği ders. :: Komşular en küçük şeyde bile birbirine muhtaçtır
+"Ayağını yorganına göre uzat" atasözünün verdiği ders. :: Gelirine göre yaşa
+"Sabrın sonu selamettir" atasözünün verdiği ders. :: Sabreden sonunda kurtuluşa erer
+"Acele işe şeytan karışır" atasözünün verdiği ders. :: Aceleyle yapılan iş bozulur
+"Bin bilsen de bir bilene danış" atasözünün verdiği ders. :: Ne kadar bilsen de bilen birine danış
+"Tatlı dil yılanı deliğinden çıkarır" atasözünün verdiği ders. :: Güzel sözle en zor iş bile başarılır
+"İşleyen demir ışıldar" atasözünün verdiği ders. :: Çalışan kişi gelişir ve parlar
+"Üzüm üzüme baka baka kararır" atasözünün verdiği ders. :: İnsan çevresindekilerin alışkanlıklarını edinir
+"Bir fincan kahvenin kırk yıl hatırı vardır" atasözünün verdiği ders. :: Küçük bir iyilik bile uzun yıllar unutulmaz
+"Ne ekersen onu biçersin" atasözünün verdiği ders. :: Her davranışın karşılığını görürsün
+"Gülü seven dikenine katlanır" atasözünün verdiği ders. :: Bir şeyi seven, zahmetine de katlanır
+"Az olsun, öz olsun" atasözünün verdiği ders. :: Nicelikten çok nitelik önemlidir
+"Ateş olmayan yerden duman çıkmaz" atasözünün verdiği ders. :: Her söylentinin bir aslı vardır
+"Su uyur, düşman uyumaz" atasözünün verdiği ders. :: Her zaman tetikte ol
+"Ak akçe kara gün içindir" atasözünün verdiği ders. :: Zor günler için para biriktir
+"Her yokuşun bir inişi vardır" atasözünün verdiği ders. :: Her zorluğun bir sonu vardır
+"Ağlamayan çocuğa meme vermezler" atasözünün verdiği ders. :: İhtiyacını dile getirmeyen ona kavuşamaz
+"Keskin sirke küpüne zarar" atasözünün verdiği ders. :: Öfke en çok öfkelenene zarar verir
+"Mum dibine ışık vermez" atasözünün verdiği ders. :: İnsan çoğu zaman en yakınına faydalı olamaz
+"Etekleri zil çalmak" deyiminin anlamı. :: Çok sevinmek
+"Gözden düşmek" deyiminin anlamı. :: Değerini, itibarını yitirmek
+"Kulak vermek" deyiminin anlamı. :: Dikkatle dinlemek
+"Ağzı kulaklarında" deyiminin anlamı. :: Çok sevinçli, gülümseyen
+"Pireyi deve yapmak" deyiminin anlamı. :: Küçük bir şeyi çok büyütmek
+"Kafayı yemek" deyiminin anlamı. :: Aklını kaçırmak
+"Eli açık" deyimi böyle birini anlatır. :: Cömert
+"Eli sıkı" deyimi böyle birini anlatır. :: Cimri
+"Burnu havada" deyimi böyle birini anlatır. :: Kibirli
+"Dili uzun" deyimi böyle birini anlatır. :: Saygısız (sivri dilli)
+"Kılı kırk yarmak" deyiminin anlamı. :: Aşırı titiz davranmak
+"Taş çatlasa" deyiminin anlamı. :: En fazla (olsa olsa)
+"Gözü yemek" deyiminin anlamı. :: Göze almak (cesaret etmek)
+"Ayağını denk almak" deyiminin anlamı. :: Dikkatli davranmak
+"İki dirhem bir çekirdek" deyimi böyle birini anlatır. :: Çok şık giyinmiş
+"Su gibi" deyiminin anlamı (örneğin "su gibi okumak"). :: Akıcı biçimde, takılmadan
+Yunus Emre'nin ünlü "Gelin tanış olalım" dizesi insanları buna çağırır. :: Birbirini tanımaya
+Yunus Emre'nin, yaratılanı "Yaratan'dan ötürü" sevmeyi anlatan ünlü dizesi. :: Yaratılanı severiz Yaratandan ötürü
+Yunus Emre'nin türbesini birkaç yer sahiplenir; en bilineni bu bölgededir. :: Eskişehir (Sarıköy)
+2021 yılı UNESCO tarafından bu şairin anma yılı ilan edildi. :: Yunus Emre ﵀ (vefatının 700. yılı)
+Mehmet Akif Ersoy'un ﵀ şiir derlemesi. :: Safahat
+Türk millî marşı bu yıl kabul edildi. :: 1921
+Türk millî marşı bu kelimeyle başlar. :: Korkma
+Dede Korkut hikâyelerinde yer alan Türk destan kahramanı. :: Deli Dumrul (ve Bamsı Beyrek gibi başkaları)
+1600'lerde saz çalan halk şairi. :: Karacaoğlan ﵀
+Uzun saplı Türk telli çalgısı. :: Bağlama (saz)
+Saz çalan Türk halk şairine verilen ad. :: Âşık (ozan)
+Arap-Fars veznini kullanan Osmanlı şiir ölçüsü. :: Aruz
+Hece sayan Türk halk şiiri ölçüsü. :: Hece ölçüsü
+Bir Osmanlı şairinin şiir derlemesine verilen ad. :: Divan
+Osmanlı saray şiirinin Türkçedeki adı. :: Divan edebiyatı
+Seyyah Evliya Çelebi ﵀ bu şehirde doğdu. :: İstanbul
+Pîrî Reis ﵀ 1513'te bu kıtanın bir bölümünü gösteren ünlü bir harita çizdi. :: Amerika (Güney Amerika)
+Arapçadan gelen "sanat" kelimesinin İngilizce karşılığı. :: Art, craft (zanaat)
+Kâğıdı desenlerle renklendiren Türk sanatı. :: Ebru
+El yazmalarını altınla süsleyen Türk sanatı. :: Tezhip
+Türk güzel yazı sanatına verilen ad. :: Hat
+Hattatın kamış kalemi. :: Kamış kalem
+Osmanlı hattatı Hafız Osman ﵀, Kur'an nüshaları ve bununla ünlüdür. :: Hilye (Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ vasıfları)
+Osmanlı padişahlarının hat sanatıyla yazılmış imzası. :: Tuğra
+"Çini" kelimesinin İngilizce karşılığı. :: Glazed tile (sırlı karo)
+Çinileriyle ünlü Türk şehri. :: İznik
+"Halı" kelimesinin İngilizce karşılığı. :: Carpet (halı)
+"Kilim" bu tür bir dokumadır. :: Düz dokuma, havsız yaygı
+"Kahvaltı", bu anlama gelen "kahve altı"ndan gelir. :: Kahveden önce (kahvenin altına yenen)
+Türk kahvesi bu küçük kapta pişirilir. :: Cezve
+Türk çayı bu tür bardakta sunulur. :: İnce belli (lale biçimli) bardak
+İki katlı Türk çaydanlığı. :: Çaydanlık
+Asma yaprağına sarılan Türk yemeği. :: Dolma (sarma)
+"Dolma" kelimesinin İngilizce karşılığı. :: Stuffed, filled (doldurulmuş)
+Yoğurtla yenen Türk hamur yemeği. :: Mantı
+Türk mercimek çorbası. :: Mercimek çorbası
+Farsçadan gelen "çorba" kelimesinin İngilizce karşılığı. :: Soup (çorba)
+Susamlı halka Türk ekmeği. :: Simit
+Türk sütlü tatlısı (pirinçli). :: Sütlaç
+"Pide" bu tür bir ekmektir. :: Kayık biçimli yassı ekmek
+Uzayan Türk dondurması. :: Maraş dondurması
+"Meze" kelimesinin İngilizce karşılığı. :: Small starter dishes (soğuk başlangıçlar)
+"Börek" kelimesinin İngilizce karşılığı. :: Filled pastry (içli hamur işi)
+"Şiş" kelimesinin İngilizce karşılığı. :: Skewer (kebap şişi)
+"İskender kebap" bu şehirdendir. :: Bursa
+"Baklava" bu şehrin Osmanlı saray mutfağıyla anılır. :: İstanbul (Topkapı)
+Fıstıklı baklavasıyla ünlü Türk şehri. :: Gaziantep
+Türkçe "ğ" harfi hiçbir zaman bunu başlatmaz. :: Bir kelimeyi
+Türkçe "ğ" harfi genellikle kendinden önceki ünlüye bunu yapar. :: Uzatır
+Türkçedeki noktalı büyük "İ" ve noktasız küçük "ı", bunlar için ünlü bir sorundur. :: Bilgisayarlar (büyük-küçük harf dönüşümü)
+Osmanlı döneminde İstanbul'un bir başka adı. :: Kostantiniyye (Dersaadet)
+İlk kuşatmalardan birine katılan ve İstanbul surlarının yakınına defnedilen sahabe. :: Hz. Ebû Eyyûb el-Ensârî ﵁
+Adını Hz. Ebû Eyyûb el-Ensârî'den ﵁ alan İstanbul ilçesi. :: Eyüp (Eyüpsultan)
+"Söz gümüşse sükût altındır" atasözünün verdiği ders. :: Gereksiz konuşmaktansa susmak daha değerlidir
+"Ak koyunun kara kuzusu da olur" atasözünün verdiği ders. :: İyi bir aileden de kötü huylu biri çıkabilir
+"Lafla peynir gemisi yürümez" atasözünün verdiği ders. :: Yalnız konuşarak iş başarılmaz
+"Göz görmeyince gönül katlanır" atasözünün verdiği ders. :: Görülmeyen şeyin özlemi azalır (gözden ırak, gönülden ırak)
+"Her işte bir hayır vardır" atasözünün verdiği ders. :: Kötü görünen şeyde bile bir iyilik vardır
+"Çam devirmek" deyiminin anlamı. :: Farkında olmadan kaba bir hata yapmak
+"Hapı yutmak" deyiminin anlamı. :: Başı büyük belaya girmek
+"Kulağına küpe olmak" deyiminin anlamı. :: Bir olaydan ders almak
+## 500
+Türkçe, bazı dilbilimcilerin tartıştığı bu daha büyük dil ailesine dahil edilir. :: Altay dilleri (tartışmalı)
+Çin'deki Uygurların Türk dili bu yazıyla yazılır. :: Arap yazısı
+Rusya'daki Tataristan'ın Türk dili. :: Tatarca
+Bulgarların ölü Türk dili bu dilde yaşamaya devam eder. :: Çuvaşça
+Türkmenistan'da konuşulan, Türkiye Türkçesiyle aynı Oğuz kolundaki Türk dili. :: Türkmence
+Balkanlardaki Osmanlı Müslümanlarının Türkçesi başka ülkelerin yanında bu ülkede yaşar. :: Bulgaristan (ve Kuzey Makedonya, Yunanistan)
+Türkçede ünlü uyumunun iki türü vardır; bunlara dayanır. :: Kalınlık-incelik (ve düzlük-yuvarlaklık)
+İkili ünlü uyumu -ler ya da -lar ekini verir. "e, i, ö, ü" ünlülü kelimeler bunu alır. :: -ler
+Dörtlü ünlü uyumu -im, -ım, -um ya da bu eki verir. :: -üm
+"Muvaffakiyet" üzerine uzun bir ek zinciriyle kurulan, sık anılan en uzun Türkçe kelime. :: Muvaffakiyetsizleştiricileştiriveremeyebileceklerimizdenmişsinizcesine
+Türkçede "-iyor" zaman eki bunu gösterir. :: Şimdiki zaman
+Türkçede "-ecek" ya da "-acak" eki bunu gösterir. :: Gelecek zaman
+Türkçede "-di" eki bunu gösterir. :: Görülen geçmiş zaman
+Türkçede "-miş" eki bunu gösterir. :: Öğrenilen (duyulan ya da şaşırılan) geçmiş zaman
+"Gelmiş" kelimesinin İngilizce karşılığı. :: He or she has apparently come (gelmiş, duyulan)
+"Diyor ki"deki "ki" kelimesi bu dilden alınmıştır. :: Farsça
+"Bile" kelimesinin İngilizce karşılığı. :: Even (dahi)
+"Henüz" kelimesinin İngilizce karşılığı. :: Yet, just (daha)
+"Artık" kelimesinin İngilizce karşılığı. :: Anymore, from now on (bundan sonra)
+Arapçadan gelen "zaten" kelimesinin İngilizce karşılığı. :: Already, anyway (esasen)
+Arapçadan gelen "galiba" kelimesinin İngilizce karşılığı. :: Probably (herhalde)
+Arapçadan gelen "nihayet" kelimesinin İngilizce karşılığı. :: Finally (sonunda)
+"Aslında" kelimesinin İngilizce karşılığı. :: Actually (gerçekte)
+Arapçadan gelen "maalesef" kelimesinin İngilizce karşılığı. :: Unfortunately (ne yazık ki)
+Arapçadan gelen "mecburiyet" kelimesinin İngilizce karşılığı. :: Obligation (zorunluluk)
+Arapçadan gelen "istikbal" kelimesinin İngilizce karşılığı. :: The future (gelecek)
+Arapçadan gelen "inkılap" kelimesinin İngilizce karşılığı. :: Reform, revolution (devrim)
+"Cumhuriyet", bu anlama gelen Arapça "cumhur" kelimesinden gelir. :: Halk (kamu)
+Arapçadan gelen "sanayi" kelimesinin İngilizce karşılığı. :: Industry (endüstri)
+Arapça ve Farsçadan gelen "mühendis" kelimesinin İngilizce karşılığı. :: Engineer (mühendis)
+"Kütüphane" kelimesinin İngilizce karşılığı. :: Library (kitaplık)
+"Kütüphane", Arapça "kutub" ile ev anlamındaki bu Farsça kelimeyi birleştirir. :: Hane (khane)
+"Postane" kelimesinin İngilizce karşılığı. :: Post office (PTT şubesi)
+"Pastane" kelimesinin İngilizce karşılığı. :: Cake shop, patisserie (pasta dükkânı)
+"Dershane" kelimesinin İngilizce karşılığı. :: Study centre, cram school (özel kurs)
+TDK'nin pek çok yeni kelimesi Arapça olanların yerini aldı. Yeni "sözlük" kelimesi bunun yerini aldı. :: Lügat
+Yeni "uçak" kelimesi, uçak için kullanılan bu Osmanlıca kelimenin yerini aldı. :: Tayyare
+"Okul" Arapça kökenli "mektep"in yerini aldı. Yeni "öğretmen" kelimesi bunun yerini aldı. :: Muallim
+Yeni "sınav" kelimesi, sınav için kullanılan bu Arapça kelimenin yerini aldı. :: İmtihan
+Yeni "yanıt" kelimesi, cevap için kullanılan bu Arapça kelimenin yerine türetildi. :: Cevap
+Yeni "soru" kelimesi, soru için kullanılan bu Arapça kelimeyle yan yana kullanılır. :: Sual
+Yeni "örnek" kelimesi, örnek için kullanılan bu Arapça kelimenin yerini aldı. :: Misal
+Yeni "doğa" kelimesi, doğa için kullanılan bu Arapça kelimenin yerini aldı. :: Tabiat
+Yeni "bilim" kelimesi, bilim için kullanılan bu Arapça kelimenin yerini aldı. :: İlim
+Yeni "düşünce" kelimesi, düşünce için kullanılan bu Arapça kelimeyle yan yana kullanılır. :: Fikir
+Yeni "olanak" kelimesi, olanak için kullanılan bu Arapça kelimeyle yan yana kullanılır. :: İmkân
+Yeni "sorun" kelimesi, sorun için kullanılan bu Arapça kelimeyle yan yana kullanılır. :: Mesele
+Arapça ve Farsça kelimeleri dilden çıkarmayı amaçlayan dil hareketinin adı. :: Öztürkçe (arı Türkçe)
+Osmanlı âlimi Ahmed Cevdet Paşa ﵀ bu medeni kanunun yazımına önderlik etti. :: Mecelle
+Mecelle bu İslam hukuku mezhebine dayanıyordu. :: Hanefî mezhebi
+Türkiye'nin din işleri kurumunun adı. :: Diyanet
+Osmanlıca "ferman" kelimesinin anlamı. :: Padişah buyruğu
+Osmanlıca "berat" kelimesinin anlamı. :: Padişah izin belgesi (ruhsat)
+Osmanlıca "vakıf" kelimesinin anlamı. :: Hayır amaçlı bağış kurumu
+Osmanlıca "imaret" kelimesinin anlamı. :: Halka yemek dağıtılan aşevi
+Osmanlıca "külliye" kelimesinin anlamı. :: Medrese, aşevi ve hamamı olan cami yapı topluluğu
+Osmanlıca "darüşşifa" kelimesinin anlamı. :: Hastane (şifa evi)
+Osmanlıca "sebil" kelimesinin anlamı. :: Halkın su içtiği çeşme yapısı
+Osmanlıca "han" kelimesi kasabalarda bunu anlatır. :: Konaklama ya da ticaret yapısı
+Osmanlıca "bedesten" kelimesinin anlamı. :: Değerli malların satıldığı kapalı çarşı
+1400'lerde Osmanlı nesih üslubunu kuran Türk hattat. :: Şeyh Hamdullah ﵀
+Osmanlı şairi Şeyh Gâlib ﵀ bu ünlü alegorik şiiri yazdı. :: Hüsn ü Aşk
+Şeyh Gâlib ﵀ bu tarikata bağlıydı. :: Mevlevîlik
+Şair Fuzûlî ﵀ Türkçe, Arapça ve bu dilde yazdı. :: Farsça
+Fuzûlî ﵀ bu ülkede yaşadı. :: Irak (Bağdat ve Kerbela)
+Çağatay Türkçesiyle yazan ve Türk dilini öven 15. yüzyıl şairi. :: Ali Şîr Nevâî ﵀
+Ali Şîr Nevâî ﵀ Türkçeyi bu dille karşılaştıran bir kitap yazdı. :: Farsça
+Nevâî'nin "Muhâkemetü'l-Lugateyn" kitabının anlamı. :: İki Dilin Muhakemesi (karşılaştırılması)
+Çağatay dili bu bölgede kullanıldı. :: Orta Asya
+Kâşgarlı Mahmud ﵀ sözlüğünü yaklaşık bu yılda tamamladı. :: 1074
+Orhun Yazıtları bu yüzyıldandır. :: 8. yüzyıl
+Anadolu Selçuklularının Türkçesine verilen ad. :: Eski Anadolu Türkçesi
+"Türk" kelimesi yazıda ilk kez bu tür kaynaklarda görülür. :: Çin kayıtları ve Orhun Yazıtları
+"Kendi Gök Kubbemiz" derlemesinin şairi. :: Yahya Kemal Beyatlı
+Yahya Kemal bu şehir hakkındaki şiirleriyle ünlüdür. :: İstanbul
+"Saatleri Ayarlama Enstitüsü"nün romancısı. :: Ahmet Hamdi Tanpınar ﵀
+"Çalıkuşu"nun yazarı. :: Reşat Nuri Güntekin ﵀
+Ünlü Türk şairi Cahit Sıtkı Tarancı ﵀, 35 yaşına girmek üzerine bu şiiri yazdı. :: Otuz Beş Yaş
+"Tebrik" kelimesi bu Arapça kökten gelir. :: Bereket (baraka)
+Arapçadan gelen "müracaat" kelimesinin İngilizce karşılığı. :: Application (başvuru)
+Arapçadan gelen "memur" kelimesinin İngilizce karşılığı. :: Civil servant, official (devlet görevlisi)
+Arapçadan gelen "rica" kelimesinin İngilizce karşılığı. :: Request (istek)
+"Rica ederim" buna cevap olarak söylenir. :: Teşekküre (bir şey değil)
+Arapçadan gelen "teşkilat" kelimesinin İngilizce karşılığı. :: Organisation (örgüt)
+Arapçadan gelen "nüfus" kelimesinin İngilizce karşılığı. :: Population (insan sayısı)
+Kitap → kitabı örneğindeki gibi, sondaki p, ç, t, k'nin ünlüden önce b, c, d, ğ olduğu ses olayı. :: Ünsüz yumuşaması
+"Kitapta" örneğindeki gibi -da ekinin sert ünsüzden sonra -ta olduğu ses olayı. :: Ünsüz benzeşmesi (sertleşmesi)
+"Çünkü" kelimesi bu dilden gelir. :: Farsça
+"Gitmeliyim"deki "-meli" ya da "-malı" eki bunu anlatır. :: Gereklilik
+"Gelebilir"deki "-ebil" ya da "-abil" eki bunu anlatır. :: Yeterlilik ya da olasılık
+"Hayır" kelimesi bu anlamdaki bir Arapça kelimeden gelir. :: İyilik (hayr)
+Alışkanlıklar ve genel doğrular için kullanılan, "her gün gelir"deki zaman. :: Geniş zaman
+"İkişer"deki gibi sayılardan sonra gelen "-er" ya da "-ar" eki bu anlamı verir. :: Üleştirme (her birine ikişer)
+"Birinci"deki "-inci" eki bu tür bir sayı yapar. :: Sıra sayıları
+"Çocukken"deki "-ken" eki bu anlamı verir. :: İken (-dığı sırada)
+"Öl"den gelen "öldür"deki "-dür" eki bu tür bir fiil yapar. :: Ettirgen fiil
+"Yazıldı"daki "-il" eki bu çatıyı gösterir. :: Edilgen çatı
+"Efendi" kelimesi Türkçeye bu dilden geldi. :: Yunanca (Rumca)
+Türkçede -(y)ı belirtme durumu eki nesneye ancak nesne böyleyse gelir. :: Belirli
+"Dolma" yemek adı, bu anlama gelen "dolmak" fiilinden gelir. :: Dolu hâle gelmek (dolmak)
+## translate
+Merhaba :: İngilizcesi: Hello (selamlaşma)
+Teşekkür ederim :: İngilizcesi: Thank you (teşekkür)
+Nasılsınız? :: İngilizcesi: How are you? (hâl hatır sorma)
+İyiyim, teşekkürler :: İngilizcesi: I am fine, thank you (iyi olduğunu söyleme)
+Hoş geldiniz :: İngilizcesi: Welcome (karşılama)
+Günaydın :: İngilizcesi: Good morning (sabah selamı)
+İyi akşamlar :: İngilizcesi: Good evening (akşam selamı)
+Afiyet olsun :: İngilizcesi: Enjoy your meal (yemek dileği)
+Kolay gelsin :: İngilizcesi: May your work be easy (çalışana dilek)
+Geçmiş olsun :: İngilizcesi: Get well soon (hastaya dilek)
+Ne kadar? :: İngilizcesi: How much? (fiyat sorma)
+Su istiyorum :: İngilizcesi: I want water (su isteme)
+Bir çay lütfen :: İngilizcesi: One tea, please (çay isteme)
+Anlamadım :: İngilizcesi: I did not understand (anlamadığını söyleme)
+Türkçe bilmiyorum :: İngilizcesi: I don't speak Turkish (Türkçe bilmediğini söyleme)
+Benim adım Ahmet :: İngilizcesi: My name is Ahmet (kendini tanıtma)
+Nerelisiniz? :: İngilizcesi: Where are you from? (memleket sorma)
+Suudi Arabistan'danım :: İngilizcesi: I am from Saudi Arabia (memleketini söyleme)
+Tuvalet nerede? :: İngilizcesi: Where is the toilet? (lavabo sorma)
+Çok güzel :: İngilizcesi: Very beautiful (beğeni)
+Allah'a emanet ol :: İngilizcesi: Go with Allah's protection (veda)
+Bayramınız mübarek olsun :: İngilizcesi: Blessed Eid to you (bayram tebriki)
+Damlaya damlaya göl olur :: İngilizcesi: Drop by drop, a lake forms (atasözü)
+Ellerinize sağlık :: İngilizcesi: Health to your hands (emeğe teşekkür)
+Görüşürüz :: İngilizcesi: See you (veda)
+## odd
+Kitap | Kalem | Fikir | Ekmek :: Ekmek (ötekiler Arapçadan gelir)
+Otobüs | Tren | Kuaför | Kapı :: Kapı (ötekiler Fransızcadan gelir)
+Baklava | Lokum | Künefe | Ayran :: Ayran (ötekiler tatlıdır)
+Yunus Emre | Fuzûlî | Bâkî | Mirza Gâlib :: Mirza Gâlib (ötekiler Türkçe yazdı)
+Ankara | İstanbul | Konya | Tebriz :: Tebriz (ötekiler Türkiye'dedir)
+Ç | Ş | Ğ | Q :: Q (ötekiler Türk alfabesinin harfleridir)
+## clues
+Konya | Farsça | Mesnevi | Sema :: Mevlânâ Celâleddin Rûmî ﵀
+On yedinci yüzyıl | On cilt | Seyahat kitabı | İstanbul doğumlu :: Evliya Çelebi ﵀
+1928 | Latin harfleri | 29 harf | Q, W ve X yok :: Türk alfabesi
+Eşek | Bilge | Komik | Hoca :: Nasreddin Hoca

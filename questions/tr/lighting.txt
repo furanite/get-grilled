@@ -1,0 +1,526 @@
+# Turkish for lighting.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Aydınlatma ve Renk
+## 100
+Binaların içinde kullanılan güneş ışığı. :: Gün ışığı
+Lambalardan gelen ışık. :: Yapay ışık
+Işık veren araç. :: Lamba
+Lambayı taşıyan gövde. :: Aydınlatma armatürü
+Işık yayan diyotlardan yapılan lambalar. :: LED'ler
+LED'in açılımı. :: Işık yayan diyot (light-emitting diode)
+Akkor tel ile yanan eski tip ampul. :: Akkor ampul
+Eski ampulün içindeki ince tel. :: Flaman
+Pratik ampulle en çok anılan mucit. :: Thomas Edison
+Gazla parlayan uzun cam tüp lamba. :: Floresan lamba
+Eski araba farlarında kullanılan, parlak gazlı lamba. :: Halojen lamba
+Dükkân tabelalarında renkli gaz kullanan ışıklar. :: Neon ışıklar
+Masa üzerinde duran lamba. :: Masa lambası
+Yerde duran lamba. :: Lambader
+Tavandan kabloyla sarkan lamba. :: Sarkıt lamba (pandant)
+Tavandan sarkan, çok kollu aydınlatma. :: Avize
+Duvara sabitlenen lamba. :: Aplik
+Tavana gömülü lambalar. :: Gömme spotlar (downlight)
+Ray üzerinde yönlendirilebilen lamba. :: Ray spot
+Tek bir nesneye düşen dar ışık hüzmesi. :: Spot ışığı
+Bütün odayı aydınlatan ışık. :: Genel aydınlatma
+Okuma gibi işler için kullanılan ışık. :: Görev aydınlatması
+Sanat eserlerini veya öğeleri öne çıkaran ışık. :: Vurgu aydınlatması
+Işığın parlaklığını değiştiren anahtar. :: Dimmer (ışık ayarlayıcı)
+Biri hareket edince yanan lamba. :: Hareket sensörlü lamba
+Telefon uygulamasıyla kontrol edilen lambalar. :: Akıllı lambalar
+Bir lambanın ne kadar parlak olduğunu gösteren birim. :: Lümen
+Elektrik gücü birimi. :: Watt
+LED lambalar eski ampullerden çok daha az bunu kullanır. :: Elektrik (enerji)
+Sarı ve sıcak hissettiren ışık. :: Sıcak ışık
+Beyaz veya mavimsi hissettiren ışık. :: Soğuk ışık
+Bu resimde soldaki grubun adı nedir? {img:colour-warm-cool.svg} :: Sıcak renkler
+Gökkuşağının renkleri sırasıyla. :: Kırmızı, turuncu, sarı, yeşil, mavi, çivit mavisi, mor
+Beyaz ışık prizmadan geçince bunu gösterir. :: Tayf (gökkuşağı)
+Beyaz ışığı prizmayla ayrıştıran bilim insanı. :: Isaac Newton
+Okul resim dersindeki boyanın üç ana rengi. :: Kırmızı, sarı ve mavi
+Işığın üç ana rengi. :: Kırmızı, yeşil ve mavi
+Üst üste binen ışıkları gösteren bu resmin adı nedir? {img:colour-rgb.svg} :: Toplamalı renk (RGB ışık)
+Kırmızı ve yeşil ışık karışınca bu oluşur. :: Sarı
+Işığın üç ana rengi birlikte karışınca bu oluşur. :: Beyaz
+Baskı mürekkeplerinin üç ana rengi. :: Camgöbeği, macenta ve sarı
+Üst üste binen mürekkepleri gösteren bu resmin adı nedir? {img:colour-cmy.svg} :: Çıkarmalı renk (CMY mürekkepler)
+Renkli baskıda kullanılan dört mürekkep. :: CMYK (camgöbeği, macenta, sarı, siyah)
+CMYK'daki K bunun kısaltmasıdır. :: Key (anahtar renk: siyah)
+Renkleri sırayla gösteren daire. :: Renk çemberi
+Bu aracın adı nedir? {img:colour-wheel.svg} :: Renk çemberi
+İki ana rengin karışımıyla elde edilen renkler. :: Ara renkler (ikincil renkler)
+Mavi ve sarı boya karışınca bu oluşur. :: Yeşil
+Kırmızı ve sarı boya karışınca bu oluşur. :: Turuncu
+Kırmızı ve mavi boya karışınca bu oluşur. :: Mor
+Renk çemberinde karşı karşıya duran renkler. :: Tamamlayıcı (zıt) renkler
+Bu çemberde işaretlenen renk düzeninin adı nedir? {img:colour-complementary.svg} :: Tamamlayıcı
+Kırmızının tamamlayıcı rengi. :: Yeşil
+Mavinin tamamlayıcı rengi. :: Turuncu
+Sarının tamamlayıcı rengi. :: Mor
+Renk çemberinde yan yana duran renkler. :: Komşu (analog) renkler
+Bu çemberde işaretlenen renk düzeninin adı nedir? {img:colour-analogous.svg} :: Komşu (analog)
+Renk çemberinde eşit aralıklı üç renk. :: Üçlü (triadik) düzen
+Bu çemberde işaretlenen renk düzeninin adı nedir? {img:colour-triadic.svg} :: Üçlü (triadik)
+Tek bir rengin açık ve koyu tonlarını kullanan düzen. :: Tek renkli (monokromatik)
+Tek bir rengin giderek açıldığı bu dizinin adı nedir? {img:colour-tints.svg} :: Açık tonlar (monokromatik dizi)
+Beyazla karıştırılmış renk. :: Açık ton (tint)
+Siyahla karıştırılmış renk. :: Koyu ton (shade)
+Kırmızı, turuncu ve sarı gibi renkler. :: Sıcak renkler
+Mavi, yeşil ve mor gibi renkler. :: Soğuk renkler
+Siyah, beyaz ve gri bu adla anılır. :: Nötr renkler (akromatik)
+İnsanları sakinleştirdiği söylenen renk. :: Mavi (veya yeşil)
+Çoğu zaman tehlike ve aciliyetle ilişkilendirilen renk. :: Kırmızı
+Trafikte "geç" anlamına gelen işaretlerin rengi. :: Yeşil
+Siyah çizgilerle güvenlik uyarılarında kullanılan renk. :: Sarı
+Suudi Arabistan bayrağının rengi. :: Yeşil
+Açık gökyüzünün rengi; bu ışık saçılmasından kaynaklanır. :: Mavi (Rayleigh saçılması)
+Gün batımında gökyüzü kırmızı görünür çünkü ışık bundan daha uzun yol geçer. :: Hava (atmosfer)
+Bir renge uzun süre baktıktan sonra görülen renk. :: Ardıl görüntü
+Bazı renkleri ayırt edemeyen insanlarda bu vardır. :: Renk körlüğü
+En yaygın renk körlüğü bu iki renk arasındadır. :: Kırmızı ve yeşil
+Gözün rengi gören hücrelerinin bulunduğu kısmı. :: Retina (koniler)
+Gözde loş ışıkta gören hücreler. :: Çubuklar
+Gözde rengi gören hücreler. :: Koniler
+Işık yaklaşık bu hızla yol alır. :: Saniyede 300,000 km
+Görebildiğimiz en uzun dalga boylu ışığın rengi. :: Kırmızı
+Görebildiğimiz en kısa dalga boylu ışığın rengi. :: Mor
+Morun ötesindeki göremediğimiz ışık. :: Morötesi (ultraviyole)
+Kırmızının ötesindeki göremediğimiz ışık. :: Kızılötesi
+Işığı geri yansıtan parlak yüzey. :: Ayna (yansıma)
+Işığın havadan suya geçerken kırılması. :: Kırılma
+Abajurda açılıp desen yansıtan biçim. :: Işık deseni (gölge)
+Pencereden giren güneş ışığı yerde bunları oluşturur. :: Işık lekeleri (ve gölgeler)
+Çatıdaki pencere. :: Çatı penceresi (tepe ışığı)
+Cam tuğlalar ışığı geçirir ama bunu korur. :: Mahremiyet
+Buzlu cam ışığı içeri alır ama bunu bulanıklaştırır. :: Görüntü (manzara)
+Gözlere gelen aşırı parlak ışık. :: Kamaşma
+Lambanın ışığını yumuşatan örtü. :: Abajur (difüzör)
+Karanlık kışlarda yardımcı olmak için gün ışığını taklit eden lamba. :: Gün ışığı lambası (ışık terapisi lambası)
+Geceleri binaların dışındaki ışıklar. :: Cephe aydınlatması
+Bahçe ve parklardaki ışıklar. :: Peyzaj aydınlatması
+Gece gökyüzünü bozan ışık. :: Işık kirliliği
+Gündüz kapanarak enerji tasarrufu sağlayan ışıklar. :: Gün ışığı sensörleri
+Süsleme için kullanılan küçük ışık dizileri. :: Dekoratif ışık zinciri
+Ramazan için geleneksel fener. :: Fanus
+Riyad'da ışık sanatıyla düzenlenen ışık festivali. :: Nur Riyad (Noor Riyadh)
+Van Gogh'un ayçiçeklerinin rengi. :: Sarı
+İlk kez 2021'de düzenlenen Riyad ışık festivali. :: Nur Riyad (Noor Riyadh)
+Birçok şehir sodyum sokak lambalarını bunlarla değiştiriyor. :: LED'ler
+Arap çarşılarında renkli camlı geleneksel pirinç fener. :: Fanus
+Ünlü "Nur âyeti" (35. âyet) Kur'an'ın bu suresindedir. :: Nûr Suresi
+İslam sanatında İslam ve cennetle ilişkilendirilen renk. :: Yeşil
+Kâbe örtüsünün (kisve) rengi. :: Siyah (altın işlemeli)
+Özel araçlar için Suudi plakalarının rengi. :: Beyaz
+Burj Khalifa'daki rekor kıran ışık gösterisi her yıl bu gece yapılır. :: Yılbaşı gecesi
+Işığın parçacığı. :: Foton
+Kuzey ışıklarının adı. :: Aurora borealis
+Bu soy gaz klasik cam tabela tüplerine kırmızı-turuncu parıltısını verir. :: Neon
+Times Meydanı'nın ünlü ışıklı tabelaları bu şehirdedir. :: New York
+## 200
+Renk sıcaklığı bu birimle ölçülür. :: Kelvin
+Sıcak beyaz ışığın renk sıcaklığı yaklaşık budur. :: 2700 ile 3000 K
+Nötr beyaz ışığın renk sıcaklığı yaklaşık budur. :: Yaklaşık 4000 K
+Gün ışığı beyazının renk sıcaklığı yaklaşık budur. :: 5000 ile 6500 K
+Bu ölçeğin adı nedir? {img:colour-temperature.svg} :: Renk sıcaklığı
+Bir mum alevinin renk sıcaklığı yaklaşık budur. :: 1800 ile 1900 K
+Kelvin değeri yükseldikçe ışık böyle görünür. :: Daha soğuk (daha mavi)
+Bir ışığın gerçek renkleri ne kadar iyi gösterdiğinin ölçüsü. :: CRI (renksel geri verim indeksi)
+Mümkün olan en iyi CRI. :: 100
+Gün ışığının ve akkor lambaların CRI değeri yaklaşık budur. :: 100
+Bir yüzeye düşen ışık bu birimle ölçülür. :: Lüks
+Bir lüks, bunun başına bir lümene eşittir. :: Metrekare
+Yüzeydeki ışık için Amerikan birimi. :: Foot-candle (ayak-mum)
+Bir yüzeyin göz tarafından algılanan parlaklığı. :: Parıltı (lüminans)
+Parıltı bu birimle ölçülür. :: Metrekare başına kandela (nit)
+Tek bir yöndeki ışık şiddetinin birimi. :: Kandela
+Kandela bir zamanlar bunun ışığına dayanıyordu. :: Mum
+Bir lambanın watt başına verdiği lümen. :: Işık verimi (etkinlik)
+LED'ler watt başına yaklaşık bu kadar lümen verir. :: Yaklaşık 100 ile 200
+Eski akkor ampuller watt başına yaklaşık bu kadar lümen verirdi. :: Yaklaşık 15
+Oturma odası için ışık düzeyi yaklaşık budur. :: 100 ile 200 lüks
+Ofis masası için ışık düzeyi yaklaşık budur. :: 300 ile 500 lüks
+Ameliyat gibi ayrıntılı işler için ışık düzeyi yaklaşık budur. :: 1,000 lüksün üzerinde
+Parlak yaz güneşi yaklaşık bu kadar lüks verir. :: 100,000'e kadar
+Kapalı bir gün yaklaşık bu kadar lüks verir. :: Yaklaşık 1,000 ile 10,000
+Ay ışığı bundan daha azını verir. :: 1 lüks
+Işığın uzaklığın karesiyle azaldığını söyleyen yasa. :: Ters kare yasası
+Lambaya olan uzaklığı iki katına çıkarırsanız ışık bu hâle gelir. :: Dörtte bir parlaklıkta
+Bir spot ışığının hüzme açısı. :: Işın (hüzme) açısı
+Işığı yukarı, tavana gönderen lamba. :: Uplight (yukarı aydınlatıcı)
+Işığı aşağı gönderen lamba. :: Downlight (aşağı aydınlatıcı)
+Bir duvarı eşit şekilde yıkayan aydınlatma. :: Duvar yıkama
+Dokusunu göstermek için duvara yakın yerleştirilen aydınlatma. :: Sıyırma (grazing) aydınlatma
+Bir çıkıntının arkasına veya bir kovaya gizlenen ışık. :: Gizli (kove) aydınlatma
+Mutfak üst dolaplarının altındaki aydınlatma. :: Dolap altı aydınlatma
+Bir kanal içindeki LED şeritler. :: Şerit LED aydınlatma
+Bir nesnenin arkasından gelip parıltı oluşturan ışık. :: Arka aydınlatma
+Bir nesnenin dış hatlarını parlak bir arka plana karşı öne çıkaran ışık. :: Siluet
+Üç noktalı aydınlatma sisteminde ana ışık, dolgu ışığı ve bu vardır. :: Arka ışık (kontur ışığı)
+Fotoğraf ve filmde ana ışık. :: Anahtar ışık
+Gölgeleri yumuşatan ışık. :: Dolgu ışığı
+Göze ulaşmadan önce yüzeylerden yansıyan ışık. :: Dolaylı ışık
+Doğrudan lambadan gelen ışık. :: Doğrudan ışık
+Bazı lambaların titremesi buna neden olabilir. :: Baş ağrısı (göz yorgunluğu)
+Titreşen ışık altında hareketli makinelerin duruyormuş gibi görünmesi. :: Stroboskopik etki
+Suudi Arabistan'da titremeyi etkileyen standart şebeke frekansı. :: 60 Hz
+Lambanın gövdesi, optiği ve sürücüsünün tamamı için aydınlatma terimi. :: Armatür
+LED'e güç veren elektronik parça. :: Sürücü (driver)
+Floresan lambalarda akımı kontrol eden parça. :: Balast
+Bir LED'in ömrü çoğu zaman yaklaşık bu kadar saattir. :: 25,000 ile 50,000 saat
+LED ömrü, ışık akısının buna düştüğü an olarak tanımlanır. :: %70 (L70)
+Binalarda kullanılan aydınlatma kontrol standardı. :: DALI
+Birçok akıllı lambanın kullandığı kablosuz protokol. :: Zigbee (veya Bluetooth, Wi-Fi)
+Philips'in akıllı lamba markası. :: Philips Hue
+İnsan sağlığı ve biyolojik saat için aydınlatma yaklaşımı. :: Sirkadiyen (insan odaklı) aydınlatma
+Vücudun 24 saatlik saati. :: Sirkadiyen ritim
+Geceleri mavi ışık bu hormonun salgılanmasını geciktirebilir. :: Melatonin
+Bir ışık altında aynı, başka bir ışık altında farklı görünen renkler için terim. :: Metamerizm
+Kırmızı veya mavi gibi bir rengin adı. :: Renk tonu (hue)
+Bir rengin açıklığı veya koyuluğu. :: Değer (açıklık)
+Bir rengin gücü veya saflığı. :: Doygunluk (kroma)
+Yazıcıların kullandığı renk modeli. :: CMYK
+Ekranların kullandığı renk modeli. :: RGB
+Ton, doygunluk ve açıklığa dayanan renk modeli. :: HSL
+Web sitelerinde #FF0000 gibi yazılan renk kodu. :: Hex (onaltılık) kod
+Hex kodu #FFFFFF olan renk. :: Beyaz
+Hex kodu #000000 olan renk. :: Siyah
+Hex kodu #FF0000 olan renk. :: Kırmızı
+Baskı ve modada kullanılan, numaralı renk kartelalı sistem. :: Pantone
+Albert Munsell'in Amerikan renk sisteminde ton, değer ve bu vardır. :: Kroma
+CIE'nin 1976'da L, a ve b ile oluşturduğu renk uzayı. :: CIELAB
+Uluslararası aydınlatma kuruluşu. :: CIE (Uluslararası Aydınlatma Komisyonu)
+Birçok ankette en çok sevilen renk olduğu söylenen renk. :: Mavi
+"Uluslararası Klein Mavisi"nin patentini bu sanatçı aldı. :: Yves Klein
+Bir zamanlar ezilmiş lapis lazuliden yapılan mavi pigment. :: Lacivert (ultramarin)
+Lapis lazuli esas olarak bu ülkede çıkarılırdı. :: Afganistan
+İmparatorların giydiği, deniz salyangozlarından elde edilen mor boya. :: Tyros moru
+Kot pantolonlar için mavi boya yapılan bitki. :: Çivit (indigo)
+Ezilmiş yaprakları ellerdeki desenler için turuncu-kırmızı boya veren bitki. :: Kına
+Altın sarısı renk veren baharat. :: Safran (veya zerdeçal)
+1856'da William Perkin'in yaptığı ilk sentetik boya. :: Mauvein (leylak moru)
+Saf ana renkler ve ızgaralardan oluşan resimleriyle ünlü Hollandalı ressam. :: Piet Mondrian
+"Siyah Kare"nin Rus ressamı. :: Kazimir Malevich
+Büyük yumuşak dikdörtgenli renk alanı resimlerinin sanatçısı. :: Mark Rothko
+Albers'in kareler içinde karelerden oluşan resim serisi. :: Kareye Saygı (Homage to the Square)
+Bir markanın, insanlar tanısın diye tekrar tekrar kullandığı renk. :: Marka rengi
+Saudi Aramco logosunun renkleri. :: Mavi ve yeşil
+Gölgenin en karanlık kısmının adı. :: Tam gölge (umbra)
+Gölgenin daha açık dış kısmının adı. :: Yarı gölge (penumbra)
+Yumuşak ışık bu tür kenarları olan gölgeler oluşturur. :: Yumuşak (bulanık) kenarlar
+Küçük bir kaynaktan gelen sert ışık bu tür kenarları olan gölgeler oluşturur. :: Keskin kenarlar
+Renkleri ilk kez bir daire içinde düzenleyen İngiliz bilim insanı. :: Isaac Newton
+"Kitâbü'l-Menâzır"ı (Optik Kitabı) yazan İslam âlimi. :: İbnü'l-Heysem ﵀
+Açık havada değişen ışığı resmeden Fransız sanat akımı. :: Empresyonizm (İzlenimcilik)
+Saman yığınlarını ve Rouen Katedrali'ni farklı ışıklarda defalarca resmeden empresyonist ressam. :: Claude Monet
+Ürdün'deki kırmızı taş şehir. :: Petra
+Louvre'da cam arkasında özel aydınlatmayla sergilenen ünlü tablo. :: Mona Lisa
+Kur'an sayfalarını süslemek için kullanılan altın, bu adla anılan ince yapraklar hâlinde uygulanır. :: Varak altın
+Karanlık oda (camera obscura) üzerine çalışan ve Kahire'de yaşayan İslam âlimi. :: İbnü'l-Heysem ﵀
+Einstein'ın ışığı kuantumlar olarak ele alan 1905 makalesi bu etkiyi açıkladı. :: Fotoelektrik etki
+En sıcak yıldızların rengi. :: Mavi
+Ateşböcekleri bu süreçle ışık üretir. :: Biyolüminesans
+Her akşam gaz sokak lambalarını elle yakan kişi. :: Lambacı (fenerci)
+Kisve bu metallerin iplikleriyle işlenir. :: Altın ve gümüş
+## 300
+Newton tayfta kaç renk adlandırdı? :: Yedi
+1810'da bir "Renk Kuramı" yazan Alman şair. :: Johann Wolfgang von Goethe
+1839'da eşzamanlı kontrast üzerine yazan Fransız kimyager. :: Michel Eugène Chevreul
+Eşzamanlı kontrast, bir rengin bu yüzden farklı görünmesi demektir. :: Çevresindeki renkler
+Yedi renk kontrastını tanımlayan Bauhaus hocası. :: Johannes Itten
+Itten'in yedi kontrastı: ton, açık-koyu, soğuk-sıcak, tamamlayıcı, eşzamanlı, doygunluk ve bu. :: Miktar (oran) kontrastı
+Üç tür koni ile renk görme kuramı. :: Üç renk (Young-Helmholtz) kuramı
+Kırmızı-yeşil gibi karşıt çiftlerle renk görme kuramı. :: Karşıt süreç kuramı
+Karşıt süreç kuramını öne süren Alman bilim insanı. :: Ewald Hering
+Gözün, farklı ışıklarda beyazı beyaz görecek şekilde uyum sağlaması. :: Kromatik adaptasyon
+İnsanların mavi/siyah mı beyaz/altın mı diye tartıştığı 2015'in viral fotoğrafı. :: Elbise (the dress)
+"Elbise" tartışması bu yüzden yaşanır. :: Aydınlatma hakkındaki farklı varsayımlar (renk sabitliği)
+Değişen ışık altında renklerin sabit görünmesine verilen ad. :: Renk sabitliği
+Loş ışıkta duyarlılığın maviye doğru hafifçe kaymasına verilen ad. :: Purkinje etkisi
+CIE 1931 renklilik diyagramı bu biçimdedir. :: At nalı (dil biçimi)
+Renklilik diyagramında sıcak cisimlerin renklerini gösteren eğri. :: Planck (kara cisim) eğrisi
+Sıcak bir cisim olmayan lambanın renk sıcaklığı için terim. :: İlişkili renk sıcaklığı (CCT)
+CRI'yi geliştiren yeni renk kalitesi ölçüsü. :: TM-30 (doğruluk ve gamut)
+CRI'deki R9 değeri, bir lambanın bu rengi ne kadar iyi gösterdiğini ölçer. :: Doygun kırmızı
+R9 değeri yüksek bir lamba bunları göstermek için iyidir. :: Ten renkleri, et ve meyveler
+Eski ampuller gibi kısıldıkça sıcaklaşan LED. :: Kısıldıkça ısınan (dim-to-warm) LED
+Avrupa'da akkor ampulleri aşamalı olarak kaldıran verimlilik yasağı bu yıl başladı. :: 2009
+Lambadan çalışma düzlemine ulaşan ışık payının adı. :: Kullanım faktörü
+Lambalar ve odalar kirlendikçe kaybolan ışık için terim. :: Bakım faktörü (ışık kayıp faktörü)
+En düşük ışık düzeyinin ortalama ışık düzeyine oranı. :: Düzgünlük
+Ofislerde kamaşma için kullanılan değer. :: UGR (birleşik kamaşma değeri)
+Ofisler için genellikle bunun altında bir UGR gerekir. :: 19
+İşyerlerinin aydınlatması için Avrupa standardı. :: EN 12464-1
+Aydınlatma tasarım yazılımı. :: DIALux (veya Relux, AGi32)
+Bir lambanın ışık dağılımını tanımlayan dosya türü. :: IES (veya LDT) fotometrik dosya
+Bir lambanın ışık dağılımını gösteren diyagram. :: Polar eğri (kandela dağılımı)
+Gün ışığı için kural olarak sık kullanılan pencere alanının döşeme alanına oranı. :: Yaklaşık 1:10 ile 1:5
+Kapalı bir günde iç ve dış ışığı karşılaştıran gün ışığı ölçüsü. :: Gün ışığı faktörü
+Gün ışığı faktörünün %2'nin üzerinde olması odanın böyle olduğunu gösterir. :: Yeterince gün ışığı alıyor
+Gün ışığını tavana yansıtan raf. :: Işık rafı
+Güneş ışığını karanlık bir odaya taşıyan boru. :: Işık tüpü (güneş tüpü)
+Gün ışığını yeniden yönlendiren cam prizma panel. :: Prizmatik panel
+Elektrikle kendiliğinden renk alan cam. :: Elektrokromik (akıllı) cam
+Güneş ışığında kararan cam. :: Fotokromik cam
+Gün ışığını süzen bu kafes perdenin adı nedir? {img:pattern-mashrabiya.svg} :: Meşrebiye
+Institut du Monde Arabe'nin pencereleri bu fotoğraf makinesi parçaları gibi çalışır. :: Diyaframlar
+Louvre Abu Dabi kubbesi bu adla anılan bir desen oluşturur. :: Işık yağmuru
+Pantheon'un tek ışık kaynağı. :: Okulus (tepe açıklığı)
+Haç biçimli yarıklı "Işık Kilisesi" ile ünlü Japon mimar. :: Tadao Ando
+Işıktan yapılmış "skyspace"leriyle ünlü Amerikalı sanatçı. :: James Turrell
+James Turrell'in Arizona'da bir volkan kraterindeki dev eseri. :: Roden Krateri
+Tate Modern'deki "The Weather Project" güneşinin Danimarkalı-İzlandalı sanatçısı. :: Olafur Eliasson
+Lyon'da her aralık düzenlenen ışık festivali. :: Fête des Lumières
+el-Ula'da çölde sanatla yapılan ışık gösterisi. :: Desert X AlUla (ve Tantora Kışı festivali)
+Sidney'deki ışık, müzik ve fikir festivali. :: Vivid Sydney
+Tiyatrolar ve gösteriler için aydınlatma tasarımı. :: Sahne aydınlatması
+Keskin kenarlı ve kepenkli sahne ışığı. :: Profil (elipsoidal) spot
+Yumuşak kenarlı, ayarlanabilir hüzmeli sahne ışığı. :: Fresnel
+Deniz fenerlerinde kullanılan, halkalardan oluşan hafif mercek. :: Fresnel merceği
+Bu merceği deniz fenerleri için icat eden Fransız fizikçi. :: Augustin-Jean Fresnel
+Antik dünyanın en eski deniz feneri bu şehirdeydi. :: İskenderiye
+İskenderiye Feneri bu adadaydı. :: Faros
+Sodyum buharlı sokak lambaları bu rengi verir. :: Turuncu-sarı
+Cıva buharlı sokak lambaları bu rengi verir. :: Mavimsi beyaz
+Işığın yukarı, gökyüzüne sızmasına verilen ad. :: Gökyüzü parlaması
+Karanlık Gökyüzü Yerleri'ni sertifikalandıran kuruluş. :: DarkSky International
+Camilerin gece aydınlatması çoğu zaman bu öğeleri öne çıkarır. :: Minareler ve kubbeler
+Mekke'deki Mescid-i Haram gece aydınlatmayla bu kadar parlak hâle getirilir. :: Gündüz kadar aydınlık
+Arapça "fanus" kelimesinin anlamı. :: Fener
+Memlükler döneminde camiler için yapılan, İslam sanatında ünlü emaye camlı lamba. :: Cami kandili
+Nur âyeti Allah'ın nurunu bunun içindeki bir kandile benzetir. :: Bir kandillik (içinde parlak bir yıldız gibi cam bulunan)
+Memlük cam cami kandillerinin üzerine çoğu zaman bu âyet yazılırdı. :: Nur âyeti (Nûr Suresi 35)
+Büyük halkalar hâlinde asılan Osmanlı cami kandilleri. :: Kandil halkaları (avizeler)
+İbnü'l-Heysem ﵀, görmemizin ışığın buna girmesiyle olduğunu gösterdi. :: Göz
+İbnü'l-Heysem ﵀, fotoğraf makinesinin atası olan bu düzeneği tarif etti. :: Karanlık oda (camera obscura)
+İbnü'l-Heysem ﵀ çoğu zaman bunun babası olarak anılır. :: Optik (ve bilimsel yöntem)
+BM'nin 2015'i Uluslararası Işık Yılı ilan ederek kısmen onurlandırdığı âlim. :: İbnü'l-Heysem ﵀
+Gökkuşağını cam kürelerle yaptığı deneylerle açıklayan İranlı âlim. :: Kemâleddin el-Fârisî ﵀
+Fotoğrafçıların gün doğumundan sonraki ve gün batımından önceki saate verdiği ad. :: Altın saat
+Gün batımından hemen sonra gökyüzünün koyu mavi olduğu zaman. :: Mavi saat
+Renkleri ışık kaynağına göre düzelten fotoğraf ayarı. :: Beyaz dengesi
+Objektiften fotoğraf makinesi sensörüne ne kadar ışık ulaşacağını kontrol eden ayar. :: Diyafram açıklığı (f-stop)
+Fotoğraf makinesi deklanşörünün açık kaldığı süre. :: Enstantane (deklanşör hızı)
+Fotoğraf makinesinin ışığa duyarlılığı. :: ISO
+Fotoğraf stüdyolarında kullanılan büyük, yumuşak ışık kaynağı. :: Softbox
+Stüdyo ışığını yumuşatıp yaymak için kullanılan şemsiye. :: Fotoğraf şemsiyesi (yansıtıcı şemsiye)
+Işığı bir nesneye yansıtan beyaz veya gümüş panel. :: Reflektör (yansıtıcı)
+Portrelerde gölgede kalan yanakta küçük bir ışık üçgeni oluşturan aydınlatma üslubu. :: Rembrandt aydınlatması
+Burnun altında gölge oluşturan, doğrudan önden ve yukarıdan gelen portre aydınlatması. :: Kelebek (Paramount) aydınlatması
+Yüzün yarısının aydınlık, yarısının gölgede olduğu aydınlatma üslubu. :: Bölünmüş (split) aydınlatma
+Komedilerde kullanılan, az gölgeli parlak ve eşit aydınlatma. :: Yüksek anahtar (high-key) aydınlatma
+Gerilim filmlerinde kullanılan, güçlü gölgeli karanlık aydınlatma. :: Düşük anahtar (low-key) aydınlatma
+Düşük anahtar aydınlatmasıyla ünlü 1940'ların film türü. :: Kara film (film noir)
+Sahnenin üstünde ve önündeki tiyatro aydınlatma konumu. :: Salon önü (front of house)
+Sahne ışıklarının önüne konan renkli filtreler. :: Jelatinler (geller)
+Bir sanatçıyı takip eden sahne ışığı. :: Takip spotu (followspot)
+Işık hüzmeleri görünsün diye havayı ince bir sisle dolduran makine. :: Sis (pus) makinesi
+Erken bir ampul de yapan İngiliz mucit. :: Joseph Swan
+Renk görmeyi renkli noktalarla kontrol eden test. :: Ishihara testi
+Rømer bu gezegenin uydularını kullandı. :: Jüpiter
+Bir temel renk ile tamamlayıcısının iki yanındaki renklerden oluşan renk düzeni. :: Bölünmüş tamamlayıcı
+Renk çemberinde dikdörtgen oluşturan dört renkli düzen. :: Dörtlü (çift tamamlayıcı)
+Parlak ışığın objektif içinde saçılmasıyla fotoğrafta oluşan çizgi, halka veya pus. :: Objektif parlaması (lens flare)
+"E27" lamba duy kodundaki sayı, vida tabanının çapını bu birimle verir. :: Milimetre
+Ezilmiş böceklerden yapılan kırmızı pigment. :: Karmin (koşnil)
+## 400
+Gözün duyarlılığına göre ağırlıklandırılmış ışık gücünün fotometrik büyüklüğü. :: Işık akısı
+Göz gün ışığında yaklaşık bu dalga boyundaki ışığa en duyarlıdır. :: 555 nanometre (yeşil-sarı)
+Gözün gün ışığındaki duyarlılık eğrisinin adı. :: Fotopik eğri (V-lambda)
+Gözün karanlıktaki duyarlılık eğrisinin adı. :: Skotopik eğri
+Sokak lambaları altındaki gibi gündüz ile gece arasındaki görme. :: Mezopik görme
+555 nm'de ışığın en yüksek ışık verimi. :: Watt başına 683 lümen
+Kusursuz bir kara cismin ışıması yalnızca buna bağlıdır. :: Sıcaklığına
+Planck yasası bunun tayfını tanımlar. :: Kara cisim
+Wien yasasına göre kara cismin tepe dalga boyu bu arttıkça azalır. :: Sıcaklık
+Güneşin rengini belirleyen yüzey sıcaklığı. :: Yaklaşık 5,800 K
+Beyaz LED'ler çoğunlukla mavi bir LED ile bunu kullanır. :: Sarı fosfor
+2014 Nobel Fizik Ödülü bu buluş için verildi. :: Verimli mavi LED
+Mavi LED için ödülü kazanan üç bilim insanı. :: Isamu Akasaki, Hiroshi Amano ve Shuji Nakamura
+İlk görünür LED'i (kırmızı) 1962'de bu kişi yaptı. :: Nick Holonyak
+Mavi LED'lerde kullanılan malzeme. :: Galyum nitrür
+OLED'in açılımı. :: Organik ışık yayan diyot (organic light-emitting diode)
+Büyük düz bir panelden gelen ışık için aydınlatma terimi. :: Alan (panel) aydınlatması
+Işığın çoğunlukla aşağı gittiği ışık dağılımı. :: Doğrudan dağılım
+Işığın çoğunlukla yukarı gittiği ışık dağılımı. :: Dolaylı dağılım
+Işığın her yöne yayıldığı lambalar için terim. :: Yayınık (genel yayınık) dağılım
+Bir armatürün kesme açısı bunu kontrol eder. :: Kamaşma
+Yatay düzlemin üstüne hiç ışık göndermeyen armatürler için terim. :: Tam kesmeli (full cut-off)
+Beyaz bir tavanın yansıtma oranı yaklaşık budur. :: Yaklaşık %80
+Koyu bir döşemenin yansıtma oranı yaklaşık budur. :: Yaklaşık %10 ile 20
+Lümen yöntemi lamba sayısını alan, lüks ve bunlardan hesaplar. :: Lamba lümenleri, kullanım ve bakım faktörleri
+Bir lambanın altındaki bir noktada lüks formülü: ışık şiddetinin buna bölümü. :: Uzaklığın karesi
+Aydınlatmanın kosinüs yasasına göre eğik bir yüzeydeki ışık bununla azalır. :: Açının kosinüsü
+1760'ta aydınlatmanın kosinüs yasasını yazan İsviçre doğumlu bilim insanı. :: Johann Heinrich Lambert
+Her açıdan eşit parlaklıkta görünen yüzey. :: Lambert yüzeyi
+Boya kartelalarında gösterilen, bir boyanın yansıttığı ışığın oranı. :: LRV (ışık yansıtma değeri)
+LRV'nin 100 olması bunu gösterir. :: Saf beyaz (ışığın tamamı yansıtılır)
+Az gören kişiler için yüzeyler arasındaki kontrast en az bu kadar LRV puanı olmalıdır. :: Yaklaşık 30
+Az gören kişiler için tasarım üzerine İngiliz standardı. :: BS 8300
+Renkleri renk körü kullanıcılar için uygun tasarlamanın adı. :: Renk körü dostu (erişilebilir) tasarım
+Kırmızı-yeşil renk körü erkeklerin payı. :: Yaklaşık %8
+Kırmızı-yeşil renk körü kadınların payı. :: Yaklaşık %0.5
+Kırmızı konilerin çalışmadığı renk körlüğü türü. :: Protanopi
+Yeşil konilerin çalışmadığı tür. :: Döteranopi
+Mavi konilerin çalışmadığı tür. :: Tritanopi
+Noktalı levha testini geliştiren Japon göz doktoru. :: Shinobu Ishihara
+1794'te kendi renk körlüğünü yazan ünlü kimyager. :: John Dalton
+Renk körlüğüne eskiden onun adıyla bu denirdi. :: Daltonizm
+Sesleri duyunca renkleri görmeye verilen ad. :: Sinestezi
+Renkleri müzikle ilişkilendiren Rus ressam. :: Wassily Kandinsky
+Kandinsky'nin sanat ve renk üzerine kitabı. :: Sanatta Ruhsallık Üzerine
+"Işığın ressamı" denen, ışık ve fırtınaları resmeden İngiliz ressam. :: J. M. W. Turner
+Saf renkli küçük noktalardan oluşan resim tekniği. :: Noktacılık (puantilizm)
+"La Grande Jatte Adası'nda Bir Pazar Öğleden Sonrası"nın ressamı. :: Georges Seurat
+Matisse'in önderlik ettiği, cesur ve doğal olmayan renkler kullanan sanat akımı. :: Fovizm
+Güçlü ışık-gölge karşıtlığı için kullanılan İtalyanca adlı resim tekniği. :: Klarobskür (chiaroscuro)
+Dramatik klarobskürüyle ünlü İtalyan ressam. :: Caravaggio
+Caravaggio'daki gibi çok güçlü ışık-gölge karşıtlığı. :: Tenebrizm
+"Sütçü Kız"daki pencereden gelen ışıkla ünlü Hollandalı ressam. :: Johannes Vermeer
+Renklerin ruh hâlini ve davranışı nasıl etkilediğini inceleyen alan. :: Renk psikolojisi
+"Baker-Miller pembesi" cezaevlerinde bunu yapmak için denendi. :: Saldırgan davranışı yatıştırmak
+Hastanelerdeki yeşil ameliyat önlükleri bunu azaltır. :: Kırmızı kanın ardıl görüntüleri
+Kruithof eğrisi ışık düzeyini bununla ilişkilendirir. :: Renk sıcaklığı (hoş kombinasyonlar)
+Kruithof eğrisine göre düşük ışık düzeyleri bu tür ışıkla en iyi görünür. :: Sıcak ışık
+İstanbul'daki Sultanahmet (Mavi) Camii'nin mavi çinileri bu kasabadan gelir. :: İznik
+İsfahan'daki Şah Camii bu renk çinileriyle ünlüdür. :: Mavi (turkuaz ve kobalt)
+Adını bir taştan alan İran mavi-yeşil rengi. :: Turkuaz
+"Turquoise" kelimesi Fransızcada bu anlama gelir. :: Türk
+Fas'taki Majorelle Bahçesi duvarlarının rengi. :: Majorelle mavisi (kobalt mavisi)
+Şefşavan eski şehrinin rengi. :: Mavi
+el-Ula'daki Fil Kayası'nın rengi. :: Kızıl kahverengi (kumtaşı)
+Riyad Metrosu buna yardım etmek için renkler kullanır. :: Yön bulma
+Bir yüzeye birim alan başına düşen ışık miktarı (lüks cinsinden). :: Aydınlık düzeyi (aydınlık şiddeti)
+Tek bir yönde yayılan ışık miktarı (kandela cinsinden). :: Işık şiddeti
+Armatürden çıkan ışık akısının lambalarınkine oranı. :: Işık çıkış oranı
+Bir lambanın ışık çıkışının zamanla azalmasına verilen ad. :: Lümen değer kaybı
+Bir LED'in renginin ömrü boyunca kaymasına verilen ad. :: Renk kayması
+LED "binning" işlemi LED'leri bunlara göre gruplar. :: Renk ve parlaklık
+MacAdam elipsi renk tutarlılığını bu adımlarla ölçer. :: SDCM adımları
+3 adımlı MacAdam elipsi, farkların böyle olduğu anlamına gelir. :: Neredeyse fark edilmez
+Bir görüntünün en parlak ve en karanlık kısımlarının oranı. :: Kontrast oranı (parıltı oranı)
+Göz karanlığa yaklaşık bu sürede tamamen uyum sağlar. :: 20 ile 30 dakika
+Göz bebeği parlak ışıkta bunu yapmak için küçülür. :: Daha az ışık almak
+Gözün kamaşıp göremez hâle gelmesine verilen ad. :: Görmeyi engelleyen (yetiyi bozan) kamaşma
+Rahatsız eden ama görmeyi engellemeyen kamaşma. :: Rahatsızlık veren kamaşma
+Lambaların ekranlardaki yansımalarına verilen ad. :: Örtücü yansımalar
+Ekran başı çalışma aydınlatmasında monitörlerde bunlardan kaçınılmalıdır. :: Parlak yansımalar
+Tabloları korumak için müze aydınlatması kuralı çoğu zaman yaklaşık bu kadar lükstür. :: 50 ile 200 lüks
+Müzelerdeki kâğıt ve tekstiller çoğu zaman yalnızca yaklaşık bu kadar lüksle aydınlatılır. :: 50
+Müzelerde morötesi ışık buna yol açar. :: Solma (hasar)
+Müzelerde kullanılan, neredeyse hiç UV yaymayan lamba türü. :: LED
+Kış depresyonu için ışık terapisi lambaları yaklaşık bu kadar lüks verir. :: 10,000
+Karanlık kışlarda görülen çökkün ruh hâli. :: Mevsimsel duygudurum bozukluğu (SAD)
+Hastaneler buna yardım etmek için gün boyu değişen dinamik aydınlatma kullanabilir. :: Hastaların uykusu (biyolojik saat)
+Bir odadaki en parlak ve en karanlık noktalardaki ışığın oranı. :: Düzgünlük oranı
+Geceleri yatak odaları için önerilen renk sıcaklığı. :: Sıcak (3000 K'nin altında)
+Uyanıklık için fabrika ve hastanelerde sık kullanılan renk sıcaklığı. :: Soğuk (4000 ile 6500 K)
+Bir foot-candle yaklaşık bu kadar lükstür. :: 10.76
+Mavi ışığa tepki verip biyolojik saati ayarlayan göz hücreleri. :: ipRGC'ler (doğal ışığa duyarlı retina gangliyon hücreleri)
+Pantone'un 2025 Yılın Rengi. :: Mocha Mousse
+Pantone'un 2024 Yılın Rengi. :: Peach Fuzz
+Pantone'un 2023 Yılın Rengi. :: Viva Magenta
+Mango yapraklarıyla beslenen ineklerin idrarından yapılan sarı pigment. :: Hint sarısı
+Lümenin tanımında kullanılan katı açı birimi. :: Steradyan
+Fotoğraf makinesi sensörünün Bayer filtresinde bu rengin pikselleri diğerlerinin iki katıdır. :: Yeşil
+Helmholtz ve Kohlrausch'un adını taşıyan etki, doygun renklerin böyle görünmesiyle ilgilidir. :: Daha parlak
+"Renklerin Etkileşimi" kitabını yazan Bauhaus sanatçısı. :: Josef Albers
+## 500
+Renklerin ışık ile karanlığın karışımından doğduğunu söyleyen Antik Yunan filozofu. :: Aristoteles
+Aristoteles'in renk kuramı bu bilim insanına kadar sürdü. :: Isaac Newton
+Newton'ın 1704'te yayımlanan ışık ve renk kitabı. :: Opticks
+1861'de ilk renkli fotoğrafı çeken İskoç fizikçi. :: James Clerk Maxwell
+Maxwell'in renkli fotoğrafı bu nesneyi gösteriyordu. :: Ekose desenli bir kurdele
+Maxwell'in renk üçgeni bunların karışımlarını gösterir. :: Üç ana ışık rengi
+Young'ın üç renk kuramını geliştiren Alman fizyolog. :: Hermann von Helmholtz
+1802'de üç renk alıcısını ilk kez öne süren İngiliz bilim insanı. :: Thomas Young
+1905'te Munsell renk sistemini oluşturan Amerikalı sanatçı. :: Albert Munsell
+Çift koni biçimli bir renk sistemi geliştiren Alman kimyager. :: Wilhelm Ostwald
+İnsanların rengi nasıl gördüğüne dayanan İsveç renk sistemi. :: NCS (Natural Colour System)
+NCS altı temel renge dayanır: beyaz, siyah, sarı, kırmızı, mavi ve bu. :: Yeşil
+1927'de kurulan Alman renk standardı. :: RAL
+"Trafik kırmızısı" renginin RAL kodu. :: RAL 3020
+Pantone renk sistemi bu yıl kuruldu. :: 1963
+Pantone Eşleştirme Sistemi'nin kurucusu. :: Lawrence Herbert
+CIE bu yıl kuruldu. :: 1913
+CIE standart gözlemcisi bu yıl tanımlandı. :: 1931
+Renk sıcaklığı 6500 K olan CIE standart gün ışığı. :: D65
+Akkor ışık için CIE standart aydınlatıcısı. :: Aydınlatıcı A (Illuminant A)
+Delta E (ΔE) bunu ölçer. :: İki renk arasındaki farkı
+Yaklaşık bunun altındaki bir ΔE zor fark edilir. :: 1 (çoğu insan için yaklaşık 2)
+Çoğu web görselinin kullandığı renk uzayı. :: sRGB
+sRGB 1996'da HP ve bu şirket tarafından oluşturuldu. :: Microsoft
+Apple ekranlarının kullandığı daha geniş renk uzayı. :: Display P3
+Profesyonel fotoğraf düzenleme için renk uzayı. :: Adobe RGB
+Ultra HD televizyon için renk uzayı. :: Rec. 2020
+Bir cihazın gösterebildiği renk aralığına verilen ad. :: Gamut
+Ekranların doğru renkleri göstermesini sağlama işlemi. :: Renk kalibrasyonu
+Ekranları kalibre etmek için kullanılan cihaz. :: Kolorimetre (veya spektrofotometre)
+Renk profilleri için uluslararası standart. :: ICC profilleri
+Önceden karıştırılmış özel mürekkepler kullanan baskı yöntemi. :: Spot renk baskı
+Renkleri dört mürekkepten oluşturan baskı yöntemi. :: Dört renk (proses) baskı
+Fotoğraf basımında kullanılan küçük nokta deseni. :: Raster (yarım ton)
+İki raster ızgarası çakıştığında ortaya çıkan desen. :: Moiré (hare)
+Titanyumdan yapılan boya pigmenti. :: Titanyum beyazı
+Eski boyalarda kullanılan zehirli beyaz pigment. :: Kurşun beyazı
+1800'lerde popüler olan arsenikli yeşil pigment. :: Scheele yeşili (Paris yeşili)
+1706 civarında Berlin'de tesadüfen bulunan mavi pigment. :: Prusya mavisi
+Surrey NanoSystems'in 2014'te piyasaya sürdüğü, karbon nanotüplerden yapılan ünlü ultra siyah kaplama. :: Vantablack
+Vantablack ışığın yaklaşık bu kadarını soğurur. :: %99.96
+Vantablack'in sanatsal kullanım haklarını tek başına satın alan sanatçı. :: Anish Kapoor
+2009'da Oregon Eyalet Üniversitesi'nde bulunan mavi pigment. :: YInMn Mavisi
+Mısır mavisi pigmenti, bunun yaptığı en eski pigmentlerden biridir. :: İnsanlar (sentetik pigment)
+Mısır mavisi bu tür ışık altında parlar. :: Kızılötesi
+Eski Çin lakelerinde kullanılan, cıvadan elde edilen kırmızı pigment. :: Zincifre (vermilyon)
+İran el yazmalarında kullanılan arsenikten elde edilen sarı pigment. :: Zırnık (orpiment)
+İslam el yazmalarını altın ve renklerle süsleme sanatı. :: Tezhip
+El yazması süslemesi için Farsça kökenli kelime. :: Tezhip
+Osmanlı Türkiyesi'nde ebrulu kâğıt sanatı. :: Ebru
+Ebru, renklerin bunun üzerinde yüzdürülmesiyle yapılır. :: Kıvamlı su (kitre ile)
+Yemen evlerindeki renkli camlı alçı pencereler. :: Kameriye
+İran'ın renkli camlı ahşap pencereleri. :: Orosi
+Şiraz'daki Nasırülmülk Camii bununla ünlüdür. :: Vitraylardan gelen renkli ışık
+Nasırülmülk Camii'nin diğer adı. :: Pembe Cami
+Burj Khalifa'nın LED cephesinde yaklaşık bu kadar ışık vardır. :: Yaklaşık 1.2 milyon
+İbnü'l-Heysem ﵀ bu şehirde doğdu. :: Basra
+İbnü'l-Heysem'in ﵀ Optik Kitabı'nın Arapça adı. :: Kitâbü'l-Menâzır
+İbnü'l-Heysem'in ﵀ yuvarlak aynada yansımayla ilgili probleminin adı. :: Alhazen problemi
+Kitâbü'l-Menâzır Latinceye bu başlıkla çevrildi. :: De aspectibus (Perspectiva)
+İranlı âlim İbn Sehl ﵀ Snell'den yüzyıllar önce bunun yasasını tarif etti. :: Kırılma
+Kırılma yasası genellikle bu Hollandalı bilim insanının adıyla anılır. :: Willebrord Snell
+İranlı âlim Kemâleddin el-Fârisî ﵀ su dolu bir cam küreyle bunu açıkladı. :: Gökkuşağı
+Işınların gözden çıktığı kuramına bu Yunan inanıyordu. :: Öklid (ve Batlamyus)
+1676'da ışık hızını ilk kez tahmin eden Danimarkalı gökbilimci. :: Ole Rømer
+Işığın "korpüskül" denen parçacıklardan oluştuğunu söyleyen bilim insanı. :: Isaac Newton
+Çift yarık deneyinde ışığın dalga gibi davrandığını gösteren bilim insanı. :: Thomas Young
+Işığın elektromanyetik bir dalga olduğunu gösteren İskoç fizikçi. :: James Clerk Maxwell
+Yaklaşık 1000°C'deki sıcak demirden gelen ışığın rengi. :: Turuncu-kırmızı
+En soğuk yıldızların rengi. :: Kırmızı
+Kutup ışıklarının yeşil rengi bu gazdan gelir. :: Oksijen
+Başında parlayan bir yem taşıyan derin deniz balığı. :: Fener balığı
+Morötesi ışık altında parlayan mineral. :: Floresan mineral (florit gibi)
+"Floresans" kelimesi bu mineralden gelir. :: Florit
+Karanlıkta parlayan oyuncaklardaki gibi, ışık kaynağı kalktıktan sonra da süren parıltı. :: Fosforesans
+Tabelalardaki mavi tüplerde cıvayla karıştırılan gaz. :: Argon
+Piramidinden çıkan ışık hüzmesi Dünya'nın en parlaklarından biri olan Las Vegas oteli. :: Luxor
+New York'ta her 11 Eylül'de yapılan ışık kulesi enstalasyonu. :: Tribute in Light
+Bu Amerikalı minimalistin floresan tüplerden yaptığı ışık eserleri. :: Dan Flavin
+Suudi ışık festivali Nur Riyad bu programın parçasıdır. :: Riyadh Art (Riyad Sanat)
+Antik Roma kandilleri çoğunlukla bundan yapılırdı. :: Kil (pişmiş toprak)
+Antik Orta Doğu'da çoğu kandilin yakıtı. :: Zeytinyağı
+1807'den itibaren Londra sokaklarını aydınlatan gaz lambaları bunu yakardı. :: Havagazı (kömür gazı)
+1878'de elektrikli sokak lambalarını yaygın olarak kullanan ilk şehir. :: Paris
+Edison'ın ilk ticari elektrik santrali 1882'de bu şehirde açıldı. :: New York (Pearl Street)
+Cidde'de gemilere yol gösteren ünlü ışık kulesi. :: Cidde Feneri (en yüksek deniz feneri)
+Cidde Feneri yaklaşık bu yüksekliktedir. :: 133 metre
+Bir iskelenin ucundaki, dünyanın en yüksek deniz feneri. :: Cidde Feneri
+el-Fârisî ﵀ bu âlimin öğrencisiydi. :: Kutbüddin eş-Şîrâzî ﵀
+Jaipur'daki binaların 1876'da karşılanması için pembeye boyandığı prens. :: Galler Prensi (Albert Edward)
+u′ ve v′ koordinatlarını kullanan, 1931'e göre algısal olarak daha düzgün CIE 1976 renklilik diyagramı. :: CIE 1976 UCS (u′v′) diyagramı
+u′v′ diyagramında bir lambanın Planck eğrisinin ne kadar üstünde veya altında olduğunu gösteren ölçü. :: Duv
+Parıltıya eşit olacak şekilde seçilen CIE 1931 üç uyarıcı değeri. :: Y
+ΔE'yi açıklık, kroma ve mavi tonlar için düzelten 2000 tarihli CIE renk farkı formülü. :: CIEDE2000 (ΔE00)
+CIE'nin 2002'de önerdiği renk görünüm modeli. :: CIECAM02
+SMPTE ST 2084'teki, insan kontrast duyarlılığına dayanan HDR aktarım fonksiyonu. :: PQ (Perceptual Quantizer)
+BBC ve NHK'nın geliştirdiği, SDR ekranlarda da çalışan HDR aktarım fonksiyonu. :: HLG (Hybrid Log-Gamma)
+Sağlığı korumak için LED titremesine önerilen sınırları veren IEEE standardı. :: IEEE 1789
+Renk eşleşmelerinin doğrusal ve toplamalı olduğunu belirten 1853 yasaları. :: Grassmann yasaları
+Biyolojik saat üzerindeki etkileri değerlendirmek için gözün melanopsin tepkisine göre ağırlıklandırılmış ışık ölçüsü. :: Melanopik EDI (eşdeğer gün ışığı aydınlık düzeyi)

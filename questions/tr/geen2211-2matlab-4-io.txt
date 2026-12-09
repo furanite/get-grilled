@@ -1,0 +1,258 @@
+# Turkish for geen2211-2matlab-4-io.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: MATLAB: Girdi ve Çıktı
+## 100
+MATLAB'de bir istem (prompt) gösterip kullanıcının bir değer yazmasını bekleyen fonksiyon. :: input
+MATLAB'in input fonksiyonuna, yazılanı değerlendirmek yerine metin olarak döndürmesi için verilen ikinci argüman. :: 's'
+MATLAB'de bir değeri veya metni, değişkenin adını yazdırmadan gösteren basit fonksiyon. :: disp
+MATLAB'de name = input('Enter your name: ', 's') komutundan sonra name değişkeninin tuttuğu değerin türü. :: Metin (yazılan karakterler)
+MATLAB fprintf fonksiyonunda tam sayı için kullanılan biçim belirteci. :: %d
+MATLAB'de slaytta kullanıcının yaşını sorarken gösterilen istem metni. :: Enter your age: 
+MATLAB fprintf fonksiyonunda metin için kullanılan biçim belirteci. :: %s
+MATLAB'de slaytlarda 'Enter your name: ' gibi metinleri çevreleyen tırnak işareti türü. :: Tek tırnak
+MATLAB'de slayttaki satırda fprintf fonksiyonunun %s ve %d belirteçlerini name ve age ile doldurma sırası. :: Soldan sağa: name %s'yi, age %d'yi doldurur
+MATLAB fprintf biçim dizgesinde yeni satır başlatan kaçış dizisi. :: \n
+MATLAB'de slaytlarda 'Hello, %s!' gibi biçimlendirilmiş metin yazdıran fonksiyon. :: fprintf
+MATLAB'de slaytlardaki yankı (echo) programında yanıtı gösteren fonksiyon. :: disp
+MATLAB'de fprintf('Hello, %s!\n', name) içinde name değişkenindeki metinle değiştirilen biçim belirteci. :: %s
+MATLAB'de kullanıcı 20 yazdığında, age = input('Enter your age: ') komutundan sonra age değişkeninin tuttuğu değerin türü. :: Bir sayı (20)
+MATLAB'de L = input('Enter the mass: ') çalıştığında kullanıcıya gösterilen metin. :: Enter the mass:
+MATLAB'de fprintf('Year: %d\n', 354) kodunun çıktısı. :: Year: 354
+MATLAB'de fprintf('%d\n', 78) kodunun çıktısı. :: 78
+MATLAB slaytındaki fprintf('Hello, %s! You are %d years old.\n', name, age) satırında name değişkeninin doldurduğu belirteç. :: %s
+MATLAB slaytındaki fprintf('Hello, %s! You are %d years old.\n', name, age) satırında age değişkeninin doldurduğu belirteç. :: %d
+MATLAB'de fprintf('Hi, %s!\n', 'Omar') kodunun çıktısı. :: Hi, Omar!
+MATLAB fprintf biçim dizgesinde her biçim belirtecini başlatan karakter. :: % (yüzde işareti)
+MATLAB'de disp('Hello') komutunun yazdırdığı çıktı. :: Hello
+MATLAB'de disp(7) komutunun yazdırdığı çıktı. :: 7
+MATLAB'de fprintf('%d\n', 12) kodunun çıktısı. :: 12
+MATLAB'in input fonksiyonunun kullanıcıya gösterdiği 'Enter your age: ' gibi mesajın adı. :: İstem (prompt)
+MATLAB'de disp('Test passed') komutunun gösterdiği metin. :: Test passed
+MATLAB'de n = input('Enter the width: ') çalıştığında kullanıcıya gösterilen metin. :: Enter the width:
+MATLAB'de fprintf('Count: %d\n', 338) kodunun çıktısı. :: Count: 338
+MATLAB'de fprintf('%d\n', 16) kodunun çıktısı. :: 16
+MATLAB'de fprintf('Salam, %s!\n', 'Sara') kodunun çıktısı. :: Salam, Sara!
+MATLAB'de L = input('Enter your city: ') çalıştığında kullanıcıya gösterilen metin. :: Enter your city:
+MATLAB'de fprintf('Year: %d\n', 421) kodunun çıktısı. :: Year: 421
+MATLAB'de bir yorumu başlatan sembol. :: %
+MATLAB'de fprintf('%s\n', 'MATLAB') kodunun çıktısı. :: MATLAB
+MATLAB'de fprintf('%d\n', 388) kodunun çıktısı. :: 388
+MATLAB'de fprintf('Hello, %s!\n', 'Omar') kodunun çıktısı. :: Hello, Omar!
+MATLAB'de disp('Next step') komutunun gösterdiği metin. :: Next step
+MATLAB'de k = input('Enter the score: ', 's') çalıştığında kullanıcıya gösterilen metin. :: Enter the score:
+MATLAB'de fprintf('Year: %d\n', 157) kodunun çıktısı. :: Year: 157
+MATLAB'de fprintf('%d\n', 323) kodunun çıktısı. :: 323
+MATLAB'de fprintf('Hello, %s!\n', 'Ada') kodunun çıktısı. :: Hello, Ada!
+MATLAB'de disp('All set') komutunun gösterdiği metin. :: All set
+MATLAB'de n = input('How many items? ', 's') çalıştığında kullanıcıya gösterilen metin. :: How many items?
+MATLAB'de fprintf('Total: %d\n', 333) kodunun çıktısı. :: Total: 333
+MATLAB'de fprintf('%d\n', 573) kodunun çıktısı. :: 573
+MATLAB'de fprintf('Welcome, %s!\n', 'Omar') kodunun çıktısı. :: Welcome, Omar!
+MATLAB'de disp('Loading') komutunun gösterdiği metin. :: Loading
+MATLAB'de disp('2 + 3') komutunun yazdırdığı çıktı. :: 2 + 3
+MATLAB'de disp(2 + 3) komutunun yazdırdığı çıktı. :: 5
+MATLAB fprintf biçim dizgesindeki %d gibi bir yer tutucunun adı. :: Biçim belirteci (format specifier)
+## 200
+MATLAB'de fprintf('%d / %d\n', 64, 10) kodunun çıktısı. :: 64 / 10
+MATLAB'de fprintf('Ready\nFinished\nSaved\n') komutunun yazdırdığı satır sayısı. :: 3
+MATLAB'de fprintf('Ready'); fprintf(' Welcome\n'); kodunun çıktısı. :: Ready Welcome (tek satırda)
+MATLAB'de fprintf('%s has %d\n', 'Omar', 59) kodunun çıktısı. :: Omar has 59
+MATLAB'de kullanıcı Sara yazdığında, name = input('Name: ', 's'); fprintf('Hi %s\n', name); kodunun çıktısı. :: Hi Sara
+MATLAB'de fprintf('%d apples\n', 3) kodunun çıktısı. :: 3 apples
+MATLAB'de kullanıcı 22 yazdığında, age = input('Enter your age: '); komutundan sonra age + 1 ifadesinin değeri. :: 23
+MATLAB'de fprintf('%d, %d\n', 43, 85) kodunun çıktısı. :: 43, 85
+MATLAB'de fprintf('Try again\nNext step\nLoading\n') komutunun yazdırdığı satır sayısı. :: 3
+MATLAB'de fprintf('All set'); fprintf(' Ready\n'); kodunun çıktısı. :: All set Ready (tek satırda)
+MATLAB'de fprintf('%s ran %d\n', 'Sara', 49) kodunun çıktısı. :: Sara ran 49
+MATLAB'de kullanıcı Lina yazdığında, name = input('Name: ', 's'); fprintf('Welcome %s\n', name); kodunun çıktısı. :: Welcome Lina
+MATLAB'de kullanıcı 50 yazdığında, age = input('Enter your age: '); komutundan sonra age + 17 ifadesinin değeri. :: 67
+MATLAB'de fprintf('%d / %d\n', 11, 39) kodunun çıktısı. :: 11 / 39
+MATLAB'de fprintf('Well done\nStart\n') komutunun yazdırdığı satır sayısı. :: 2
+MATLAB'de fprintf('Ready'); fprintf(' Well done\n'); kodunun çıktısı. :: Ready Well done (tek satırda)
+MATLAB'de fprintf('%s ran %d\n', 'Sara', 84) kodunun çıktısı. :: Sara ran 84
+MATLAB'de kullanıcı Omar yazdığında, name = input('Name: ', 's'); fprintf('Thanks %s\n', name); kodunun çıktısı. :: Thanks Omar
+MATLAB'de kullanıcı 41 yazdığında, age = input('Enter your age: '); komutundan sonra age + 14 ifadesinin değeri. :: 55
+MATLAB'de fprintf('%d and %d\n', 24, 70) kodunun çıktısı. :: 24 and 70
+MATLAB'de fprintf('Test passed\nWell done\nLoading\n') komutunun yazdırdığı satır sayısı. :: 3
+MATLAB'de fprintf('Test passed'); fprintf(' Ready\n'); kodunun çıktısı. :: Test passed Ready (tek satırda)
+MATLAB'de fprintf('%s has %d\n', 'Lina', 100) kodunun çıktısı. :: Lina has 100
+MATLAB'de kullanıcı 37 yazdığında, age = input('Enter your age: '); komutundan sonra age + 14 ifadesinin değeri. :: 51
+MATLAB'de fprintf('%d and %d\n', 2, 46) kodunun çıktısı. :: 2 and 46
+MATLAB'de fprintf('Welcome\nWell done\nStart\nLab open\n') komutunun yazdırdığı satır sayısı. :: 4
+MATLAB'de fprintf('Lab open'); fprintf(' All set\n'); kodunun çıktısı. :: Lab open All set (tek satırda)
+MATLAB'de fprintf('Hello'); fprintf('World\n') kodunun çıktısı. :: HelloWorld
+MATLAB'de fprintf('%s ran %d\n', 'Ada', 54) kodunun çıktısı. :: Ada ran 54
+MATLAB'de kullanıcı Ada yazdığında, name = input('Name: ', 's'); fprintf('Bye %s\n', name); kodunun çıktısı. :: Bye Ada
+MATLAB'de kullanıcı 52 yazdığında, age = input('Enter your age: '); komutundan sonra age + 12 ifadesinin değeri. :: 64
+MATLAB'de fprintf('%d, %d\n', 6, 53) kodunun çıktısı. :: 6, 53
+MATLAB'de fprintf('Saved\nDone\nNext step\n') komutunun yazdırdığı satır sayısı. :: 3
+MATLAB'de fprintf('Finished'); fprintf(' Well done\n'); kodunun çıktısı. :: Finished Well done (tek satırda)
+MATLAB'de fprintf('%s ran %d\n', 'Omar', 91) kodunun çıktısı. :: Omar ran 91
+MATLAB'de kullanıcı 11 yazdığında, age = input('Enter your age: '); komutundan sonra age + 8 ifadesinin değeri. :: 19
+MATLAB'de fprintf('%d %d\n', 89, 58) kodunun çıktısı. :: 89 58
+MATLAB'de fprintf('Test passed\nDone\nStart\nNext step\n') komutunun yazdırdığı satır sayısı. :: 4
+MATLAB'de fprintf('%s solved %d\n', 'Ada', 87) kodunun çıktısı. :: Ada solved 87
+MATLAB'de kullanıcı Sara yazdığında, name = input('Name: ', 's'); fprintf('Welcome %s\n', name); kodunun çıktısı. :: Welcome Sara
+MATLAB'de kullanıcı 43 yazdığında, age = input('Enter your age: '); komutundan sonra age + 12 ifadesinin değeri. :: 55
+MATLAB'de fprintf('%d %d\n', 31, 31) kodunun çıktısı. :: 31 31
+MATLAB'de fprintf('Goodbye\nDone\nStart\n') komutunun yazdırdığı satır sayısı. :: 3
+MATLAB'de fprintf('Finished'); fprintf(' Start\n'); kodunun çıktısı. :: Finished Start (tek satırda)
+MATLAB'de fprintf('%s solved %d\n', 'Omar', 97) kodunun çıktısı. :: Omar solved 97
+MATLAB'de kullanıcı Lina yazdığında, name = input('Name: ', 's'); fprintf('Bye %s\n', name); kodunun çıktısı. :: Bye Lina
+MATLAB'de kullanıcı 14 yazdığında, age = input('Enter your age: '); komutundan sonra age + 5 ifadesinin değeri. :: 19
+MATLAB'de fprintf('%d / %d\n', 40, 62) kodunun çıktısı. :: 40 / 62
+MATLAB'de fprintf('Finished\nAll set\nLoading\nNext step\n') komutunun yazdırdığı satır sayısı. :: 4
+MATLAB'de fprintf('Well done'); fprintf(' Lab open\n'); kodunun çıktısı. :: Well done Lab open (tek satırda)
+## 300
+MATLAB'de kullanıcı önce Sara, sonra 24 yazdığında slayttaki kodun yazdırdığı çıktı. :: Hello, Sara! You are 24 years old.
+MATLAB'de fprintf('%s\n%s\n', 'Saved', 'Welcome') kodunun çıktısı. :: Saved, ardından alt satırda Welcome
+MATLAB'de fprintf('%s bought %d boxes.\n', 'Ada', 9) kodunun çıktısı. :: Ada bought 9 boxes.
+MATLAB'de kullanıcı 15 yazdığında, x = input('x = '); fprintf('%d squared is %d\n', x, x^2); kodunun çıktısı. :: 15 squared is 225
+MATLAB'de kullanıcı Chemical yazdığında, reply = input('Your choice: ', 's'); disp(reply) kodunun gösterdiği metin. :: Chemical
+MATLAB'de kullanıcı 28 yazdığında, n = input('Enter n: '); fprintf('Result: %d\n', n * 4); kodunun çıktısı. :: Result: 112
+MATLAB'de fprintf('%d', 6); fprintf('%d\n', 55); kodunun çıktısı. :: 655
+MATLAB'de kullanıcı önce Sara, sonra 25 yazdığında slayttaki kodun yazdırdığı çıktı. :: Hello, Sara! You are 25 years old.
+MATLAB'de fprintf('%s\n%s\n', 'Test passed', 'Try again') kodunun çıktısı. :: Test passed, ardından alt satırda Try again
+MATLAB'de fprintf('%s bought %d boxes.\n', 'Ada', 20) kodunun çıktısı. :: Ada bought 20 boxes.
+MATLAB'de kullanıcı 5 yazdığında, x = input('x = '); fprintf('%d squared is %d\n', x, x^2); kodunun çıktısı. :: 5 squared is 25
+MATLAB'de kullanıcı Jeddah yazdığında, reply = input('Your choice: ', 's'); disp(reply) kodunun gösterdiği metin. :: Jeddah
+MATLAB'de kullanıcı 13 yazdığında, n = input('Enter n: '); fprintf('Result: %d\n', n * 5); kodunun çıktısı. :: Result: 65
+MATLAB'de fprintf('%d', 8); fprintf('%d\n', 28); kodunun çıktısı. :: 828
+MATLAB'de kullanıcı önce Lina, sonra 28 yazdığında slayttaki kodun yazdırdığı çıktı. :: Hello, Lina! You are 28 years old.
+MATLAB'de fprintf('%s\n%s\n', 'Next step', 'Try again') kodunun çıktısı. :: Next step, ardından alt satırda Try again
+MATLAB'de fprintf('%s bought %d boxes.\n', 'Ada', 13) kodunun çıktısı. :: Ada bought 13 boxes.
+MATLAB'de kullanıcı 28 yazdığında, x = input('x = '); fprintf('%d squared is %d\n', x, x^2); kodunun çıktısı. :: 28 squared is 784
+MATLAB'de kullanıcı Jubail yazdığında, reply = input('Your choice: ', 's'); disp(reply) kodunun gösterdiği metin. :: Jubail
+MATLAB'de kullanıcı 16 yazdığında, n = input('Enter n: '); fprintf('Result: %d\n', n * 3); kodunun çıktısı. :: Result: 48
+MATLAB'de fprintf('%d', 1); fprintf('%d\n', 12); kodunun çıktısı. :: 112
+MATLAB'de kullanıcı önce Omar, sonra 19 yazdığında slayttaki kodun yazdırdığı çıktı. :: Hello, Omar! You are 19 years old.
+MATLAB'de fprintf('%s\n%s\n', 'Finished', 'Good luck') kodunun çıktısı. :: Finished, ardından alt satırda Good luck
+MATLAB'de fprintf('%s bought %d bolts.\n', 'Ada', 11) kodunun çıktısı. :: Ada bought 11 bolts.
+MATLAB'de kullanıcı 4 yazdığında, x = input('x = '); fprintf('%d squared is %d\n', x, x^2); kodunun çıktısı. :: 4 squared is 16
+MATLAB'de kullanıcı 31 yazdığında, n = input('Enter n: '); fprintf('Result: %d\n', n * 3); kodunun çıktısı. :: Result: 93
+MATLAB'de fprintf('%d', 5); fprintf('%d\n', 25); kodunun çıktısı. :: 525
+MATLAB'de kullanıcı önce Ada, sonra 21 yazdığında slayttaki kodun yazdırdığı çıktı. :: Hello, Ada! You are 21 years old.
+MATLAB'de fprintf('%s\n%s\n', 'Goodbye', 'Test passed') kodunun çıktısı. :: Goodbye, ardından alt satırda Test passed
+MATLAB'de fprintf('%s bought %d boxes.\n', 'Omar', 11) kodunun çıktısı. :: Omar bought 11 boxes.
+MATLAB'de kullanıcı 27 yazdığında, x = input('x = '); fprintf('%d squared is %d\n', x, x^2); kodunun çıktısı. :: 27 squared is 729
+MATLAB'de kullanıcı 49 yazdığında, n = input('Enter n: '); fprintf('Result: %d\n', n * 5); kodunun çıktısı. :: Result: 245
+MATLAB'de fprintf('%d', 8); fprintf('%d\n', 32); kodunun çıktısı. :: 832
+MATLAB'de kullanıcı önce Omar, sonra 26 yazdığında slayttaki kodun yazdırdığı çıktı. :: Hello, Omar! You are 26 years old.
+MATLAB'de fprintf('%s bought %d chairs.\n', 'Lina', 21) kodunun çıktısı. :: Lina bought 21 chairs.
+MATLAB'de kullanıcı 8 yazdığında, x = input('x = '); fprintf('%d squared is %d\n', x, x^2); kodunun çıktısı. :: 8 squared is 64
+MATLAB'de kullanıcı Mechanical yazdığında, reply = input('Your choice: ', 's'); disp(reply) kodunun gösterdiği metin. :: Mechanical
+MATLAB'de kullanıcı 46 yazdığında, n = input('Enter n: '); fprintf('Result: %d\n', n * 5); kodunun çıktısı. :: Result: 230
+MATLAB'de fprintf('%d', 1); fprintf('%d\n', 87); kodunun çıktısı. :: 187
+MATLAB'de kullanıcı önce Sara, sonra 19 yazdığında slayttaki kodun yazdırdığı çıktı. :: Hello, Sara! You are 19 years old.
+MATLAB'de fprintf('%s\n%s\n', 'Good luck', 'Start') kodunun çıktısı. :: Good luck, ardından alt satırda Start
+MATLAB'de fprintf('%d %s\n', 3, 'cats') kodunun çıktısı. :: 3 cats
+MATLAB'de fprintf('%s bought %d boxes.\n', 'Sara', 10) kodunun çıktısı. :: Sara bought 10 boxes.
+MATLAB'de kullanıcı Khobar yazdığında, reply = input('Your choice: ', 's'); disp(reply) kodunun gösterdiği metin. :: Khobar
+MATLAB'de kullanıcı 32 yazdığında, n = input('Enter n: '); fprintf('Result: %d\n', n * 5); kodunun çıktısı. :: Result: 160
+MATLAB'de fprintf('%d', 9); fprintf('%d\n', 84); kodunun çıktısı. :: 984
+MATLAB'de kullanıcı önce Ada, sonra 30 yazdığında slayttaki kodun yazdırdığı çıktı. :: Hello, Ada! You are 30 years old.
+MATLAB'de fprintf('%s\n%s\n', 'Ready', 'All set') kodunun çıktısı. :: Ready, ardından alt satırda All set
+MATLAB'de fprintf('%s bought %d tests.\n', 'Omar', 23) kodunun çıktısı. :: Omar bought 23 tests.
+MATLAB'de kullanıcı 20 yazdığında, x = input('x = '); fprintf('%d squared is %d\n', x, x^2); kodunun çıktısı. :: 20 squared is 400
+## 400
+MATLAB'de fprintf('%s was born in %d\n', 'Ada', 2003); fprintf('%s turns %d in 2021\n', 'Ada', 18); kodunun çıktısı. :: Ada was born in 2003, ardından alt satırda Ada turns 18 in 2021
+MATLAB'de kullanıcı y yazdığında slayttaki yankı (echo) programının gösterdiği çıktı. :: y
+MATLAB'de fprintf('%s=%d\n', 'x', 5) kodunun çıktısı. :: x=5
+MATLAB'de kullanıcı önce 2, sonra 36 yazdığında, a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); kodunun çıktısı. :: 2 + 36 = 38
+MATLAB'de kullanıcı önce 15, sonra 15 yazdığında, w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); kodunun çıktısı. :: Area = 225
+MATLAB'de fprintf('%d\n%d\n', 11, 3) kodunun çıktısı. :: 11, ardından alt satırda 3
+MATLAB'de kullanıcı Lina yazdığında, s = input('Name: ', 's'); if strcmp(s, 'Sara'), fprintf('Welcome back, %s\n', s); end kodunun çıktısı. :: Hiçbir şey (çıktı yok)
+MATLAB'de fprintf('%s was born in %d\n', 'Sara', 2001); fprintf('%s turns %d in 2020\n', 'Sara', 19); kodunun çıktısı. :: Sara was born in 2001, ardından alt satırda Sara turns 19 in 2020
+MATLAB'de kullanıcı yes yazdığında slayttaki yankı (echo) programının gösterdiği çıktı. :: Hiçbir şey (çıktı yok)
+MATLAB'de kullanıcı önce 11, sonra 44 yazdığında, a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); kodunun çıktısı. :: 11 + 44 = 55
+MATLAB'de kullanıcı önce 14, sonra 13 yazdığında, w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); kodunun çıktısı. :: Area = 182
+MATLAB'de fprintf('%d\n%d\n', 94, 61) kodunun çıktısı. :: 94, ardından alt satırda 61
+MATLAB'de kullanıcı Lina yazdığında, s = input('Name: ', 's'); if strcmp(s, 'Omar'), fprintf('Welcome back, %s\n', s); end kodunun çıktısı. :: Hiçbir şey (çıktı yok)
+MATLAB'de fprintf('%s was born in %d\n', 'Omar', 2010); fprintf('%s turns %d in 2028\n', 'Omar', 18); kodunun çıktısı. :: Omar was born in 2010, ardından alt satırda Omar turns 18 in 2028
+MATLAB'de kullanıcı önce 41, sonra 12 yazdığında, a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); kodunun çıktısı. :: 41 + 12 = 53
+MATLAB'de kullanıcı önce 14, sonra 6 yazdığında, w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); kodunun çıktısı. :: Area = 84
+MATLAB'de fprintf('%d\n%d\n', 99, 31) kodunun çıktısı. :: 99, ardından alt satırda 31
+MATLAB'de kullanıcı Lina yazdığında, s = input('Name: ', 's'); if strcmp(s, 'Ada'), fprintf('Welcome back, %s\n', s); end kodunun çıktısı. :: Hiçbir şey (çıktı yok)
+MATLAB'de fprintf('%s was born in %d\n', 'Lina', 2000); fprintf('%s turns %d in 2015\n', 'Lina', 15); kodunun çıktısı. :: Lina was born in 2000, ardından alt satırda Lina turns 15 in 2015
+MATLAB'de kullanıcı önce 48, sonra 7 yazdığında, a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); kodunun çıktısı. :: 48 + 7 = 55
+MATLAB'de kullanıcı önce 14, sonra 10 yazdığında, w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); kodunun çıktısı. :: Area = 140
+MATLAB'de fprintf('%d\n%d\n', 99, 13) kodunun çıktısı. :: 99, ardından alt satırda 13
+MATLAB'de kullanıcı Ada yazdığında, s = input('Name: ', 's'); if strcmp(s, 'Ada'), fprintf('Welcome back, %s\n', s); end kodunun çıktısı. :: Welcome back, Ada
+MATLAB'de fprintf('%s was born in %d\n', 'Lina', 2002); fprintf('%s turns %d in 2018\n', 'Lina', 16); kodunun çıktısı. :: Lina was born in 2002, ardından alt satırda Lina turns 16 in 2018
+MATLAB'de kullanıcı n yazdığında slayttaki yankı (echo) programının gösterdiği çıktı. :: Hiçbir şey (çıktı yok)
+MATLAB'de kullanıcı önce 26, sonra 43 yazdığında, a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); kodunun çıktısı. :: 26 + 43 = 69
+MATLAB'de fprintf('%d\n%d\n', 12, 20) kodunun çıktısı. :: 12, ardından alt satırda 20
+MATLAB'de kullanıcı Omar yazdığında, s = input('Name: ', 's'); if strcmp(s, 'Sara'), fprintf('Welcome back, %s\n', s); end kodunun çıktısı. :: Hiçbir şey (çıktı yok)
+MATLAB'de fprintf('%s was born in %d\n', 'Ada', 2007); fprintf('%s turns %d in 2027\n', 'Ada', 20); kodunun çıktısı. :: Ada was born in 2007, ardından alt satırda Ada turns 20 in 2027
+MATLAB'de kullanıcı no yazdığında slayttaki yankı (echo) programının gösterdiği çıktı. :: Hiçbir şey (çıktı yok)
+MATLAB'de kullanıcı önce 4, sonra 32 yazdığında, a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); kodunun çıktısı. :: 4 + 32 = 36
+MATLAB'de fprintf('%d\n', 3.0) kodunun çıktısı. :: 3
+MATLAB'de kullanıcı önce 8, sonra 12 yazdığında, w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); kodunun çıktısı. :: Area = 96
+MATLAB'de fprintf('%d\n%d\n', 59, 36) kodunun çıktısı. :: 59, ardından alt satırda 36
+MATLAB'de kullanıcı Sara yazdığında, s = input('Name: ', 's'); if strcmp(s, 'Ada'), fprintf('Welcome back, %s\n', s); end kodunun çıktısı. :: Hiçbir şey (çıktı yok)
+MATLAB'de fprintf('%s was born in %d\n', 'Ada', 2003); fprintf('%s turns %d in 2023\n', 'Ada', 20); kodunun çıktısı. :: Ada was born in 2003, ardından alt satırda Ada turns 20 in 2023
+MATLAB'de kullanıcı önce 7, sonra 12 yazdığında, a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); kodunun çıktısı. :: 7 + 12 = 19
+MATLAB'de kullanıcı önce 8, sonra 15 yazdığında, w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); kodunun çıktısı. :: Area = 120
+MATLAB'de fprintf('%d\n%d\n', 26, 95) kodunun çıktısı. :: 26, ardından alt satırda 95
+MATLAB'de fprintf('%s was born in %d\n', 'Sara', 2002); fprintf('%s turns %d in 2018\n', 'Sara', 16); kodunun çıktısı. :: Sara was born in 2002, ardından alt satırda Sara turns 16 in 2018
+MATLAB'de kullanıcı önce 5, sonra 40 yazdığında, a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); kodunun çıktısı. :: 5 + 40 = 45
+MATLAB'de kullanıcı önce 11, sonra 10 yazdığında, w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); kodunun çıktısı. :: Area = 110
+MATLAB'de fprintf('%d\n%d\n', 58, 94) kodunun çıktısı. :: 58, ardından alt satırda 94
+MATLAB'de kullanıcı Omar yazdığında, s = input('Name: ', 's'); if strcmp(s, 'Omar'), fprintf('Welcome back, %s\n', s); end kodunun çıktısı. :: Welcome back, Omar
+MATLAB'de kullanıcı önce 21, sonra 40 yazdığında, a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); kodunun çıktısı. :: 21 + 40 = 61
+MATLAB'de kullanıcı önce 10, sonra 15 yazdığında, w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); kodunun çıktısı. :: Area = 150
+MATLAB'de fprintf('%d\n%d\n', 9, 34) kodunun çıktısı. :: 9, ardından alt satırda 34
+MATLAB'de fprintf('%s was born in %d\n', 'Sara', 2008); fprintf('%s turns %d in 2028\n', 'Sara', 20); kodunun çıktısı. :: Sara was born in 2008, ardından alt satırda Sara turns 20 in 2028
+MATLAB'de kullanıcı önce 19, sonra 36 yazdığında, a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); kodunun çıktısı. :: 19 + 36 = 55
+MATLAB'de kullanıcı önce 4, sonra 9 yazdığında, w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); kodunun çıktısı. :: Area = 36
+MATLAB'de fprintf('%d\n%d\n', 84, 17) kodunun çıktısı. :: 84, ardından alt satırda 17
+## 500
+MATLAB'de kullanıcı Omar yazdığında, n = input('Name: ', 's'); disp(n); disp('Welcome'); kodunun çıktısı. :: Omar, ardından alt satırda Welcome
+MATLAB'de for k = 2:4, fprintf('Lap %d\n', k); end kodunun çıktısı. :: Lap 2, Lap 3, Lap 4 (her biri ayrı satırda)
+MATLAB'de for k = 1:4, fprintf('%d', k); end; fprintf('\n'); kodunun çıktısı. :: 1234 (tek satırda)
+MATLAB'de kullanıcı 6 yazdığında, n = input('n: '); p = n^3; fprintf('%d^3 = %d\n', n, p); kodunun çıktısı. :: 6^3 = 216
+MATLAB'de kullanıcı önce Sara, sonra 2 yazdığında, name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d chairs.\n', name, k * 2); kodunun çıktısı. :: Sara has 4 chairs.
+MATLAB'de kullanıcı y yazdığında, r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Test passed'), else, disp('Start'), end kodunun çıktısı. :: Test passed
+MATLAB'de i = 1; while i <= 3, fprintf('Pass = %d\n', i); i = i + 1; end kodunun çıktısı. :: Pass = 1, Pass = 2, Pass = 3 (her biri ayrı satırda)
+MATLAB'de kullanıcı 25 yazdığında, x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); kodunun çıktısı. :: Root of 625 is 25
+MATLAB'de kullanıcı Lina yazdığında, n = input('Name: ', 's'); disp(n); disp('Lab open'); kodunun çıktısı. :: Lina, ardından alt satırda Lab open
+MATLAB'de for k = 3:5, fprintf('Row %d\n', k); end kodunun çıktısı. :: Row 3, Row 4, Row 5 (her biri ayrı satırda)
+MATLAB'de kullanıcı 7 yazdığında, n = input('n: '); p = n^3; fprintf('%d^3 = %d\n', n, p); kodunun çıktısı. :: 7^3 = 343
+MATLAB'de kullanıcı önce Ada, sonra 3 yazdığında, name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d bolts.\n', name, k * 5); kodunun çıktısı. :: Ada has 15 bolts.
+MATLAB'de kullanıcı y yazdığında, r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Ready'), else, disp('Welcome'), end kodunun çıktısı. :: Ready
+MATLAB'de i = 1; while i <= 2, fprintf('Pass = %d\n', i); i = i + 1; end kodunun çıktısı. :: Pass = 1, ardından alt satırda Pass = 2
+MATLAB'de kullanıcı 3 yazdığında, x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); kodunun çıktısı. :: Root of 9 is 3
+MATLAB'de for k = 2:5, fprintf('Step %d\n', k); end kodunun çıktısı. :: Step 2, Step 3, Step 4, Step 5 (her biri ayrı satırda)
+MATLAB'de for k = 3:7, fprintf('%d', k); end; fprintf('\n'); kodunun çıktısı. :: 34567 (tek satırda)
+MATLAB'de kullanıcı 6 yazdığında, n = input('n: '); p = n^4; fprintf('%d^4 = %d\n', n, p); kodunun çıktısı. :: 6^4 = 1296
+MATLAB'de kullanıcı önce Lina, sonra 8 yazdığında, name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d cars.\n', name, k * 5); kodunun çıktısı. :: Lina has 40 cars.
+MATLAB'de kullanıcı y yazdığında, r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('All set'), else, disp('Test passed'), end kodunun çıktısı. :: All set
+MATLAB'de kullanıcı 6 yazdığında, x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); kodunun çıktısı. :: Root of 36 is 6
+MATLAB'de kullanıcı Ada yazdığında, n = input('Name: ', 's'); disp(n); disp('All set'); kodunun çıktısı. :: Ada, ardından alt satırda All set
+MATLAB'de for k = 1:4, fprintf('Step %d\n', k); end kodunun çıktısı. :: Step 1, Step 2, Step 3, Step 4 (her biri ayrı satırda)
+MATLAB'de for k = 1:5, fprintf('%d', k); end; fprintf('\n'); kodunun çıktısı. :: 12345 (tek satırda)
+MATLAB'de kullanıcı 4 yazdığında, n = input('n: '); p = n^4; fprintf('%d^4 = %d\n', n, p); kodunun çıktısı. :: 4^4 = 256
+MATLAB'de kullanıcı önce Omar, sonra 2 yazdığında, name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d bolts.\n', name, k * 4); kodunun çıktısı. :: Omar has 8 bolts.
+MATLAB'de kullanıcı n yazdığında, r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Well done'), else, disp('Loading'), end kodunun çıktısı. :: Loading
+MATLAB'de i = 1; while i <= 3, fprintf('Count = %d\n', i); i = i + 1; end kodunun çıktısı. :: Count = 1, Count = 2, Count = 3 (her biri ayrı satırda)
+MATLAB'de kullanıcı 8 yazdığında, x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); kodunun çıktısı. :: Root of 64 is 8
+MATLAB'de for k = 4:7, fprintf('Row %d\n', k); end kodunun çıktısı. :: Row 4, Row 5, Row 6, Row 7 (her biri ayrı satırda)
+MATLAB'de for k = 2:4, fprintf('%d', k); end; fprintf('\n'); kodunun çıktısı. :: 234 (tek satırda)
+MATLAB'de kullanıcı 2 yazdığında, n = input('n: '); p = n^2; fprintf('%d^2 = %d\n', n, p); kodunun çıktısı. :: 2^2 = 4
+MATLAB'de kullanıcı önce Sara, sonra 9 yazdığında, name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d bolts.\n', name, k * 4); kodunun çıktısı. :: Sara has 36 bolts.
+MATLAB'de kullanıcı y yazdığında, r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Saved'), else, disp('Good luck'), end kodunun çıktısı. :: Saved
+MATLAB'de i = 1; while i <= 4, fprintf('Count = %d\n', i); i = i + 1; end kodunun çıktısı. :: Count = 1, Count = 2, Count = 3, Count = 4 (her biri ayrı satırda)
+MATLAB'de kullanıcı 5 yazdığında, x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); kodunun çıktısı. :: Root of 25 is 5
+MATLAB'de kullanıcı Sara yazdığında, n = input('Name: ', 's'); disp(n); disp('Try again'); kodunun çıktısı. :: Sara, ardından alt satırda Try again
+MATLAB'de for k = 1:3, fprintf('Lap %d\n', k); end kodunun çıktısı. :: Lap 1, Lap 2, Lap 3 (her biri ayrı satırda)
+MATLAB'de kullanıcı önce Ada, sonra 7 yazdığında, name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d bolts.\n', name, k * 5); kodunun çıktısı. :: Ada has 35 bolts.
+MATLAB'de kullanıcı y yazdığında, r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Test passed'), else, disp('Saved'), end kodunun çıktısı. :: Test passed
+MATLAB'de i = 1; while i <= 4, fprintf('Pass = %d\n', i); i = i + 1; end kodunun çıktısı. :: Pass = 1, Pass = 2, Pass = 3, Pass = 4 (her biri ayrı satırda)
+MATLAB'de kullanıcı 27 yazdığında, x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); kodunun çıktısı. :: Root of 729 is 27
+MATLAB'de kullanıcı Omar yazdığında, n = input('Name: ', 's'); disp(n); disp('All set'); kodunun çıktısı. :: Omar, ardından alt satırda All set
+MATLAB'de for k = 1:4, fprintf('Row %d\n', k); end kodunun çıktısı. :: Row 1, Row 2, Row 3, Row 4 (her biri ayrı satırda)
+MATLAB'de for k = 3:6, fprintf('%d', k); end; fprintf('\n'); kodunun çıktısı. :: 3456 (tek satırda)
+MATLAB'de kullanıcı 3 yazdığında, n = input('n: '); p = n^4; fprintf('%d^4 = %d\n', n, p); kodunun çıktısı. :: 3^4 = 81
+MATLAB'de kullanıcı önce Omar, sonra 2 yazdığında, name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d pens.\n', name, k * 3); kodunun çıktısı. :: Omar has 6 pens.
+MATLAB'de kullanıcı y yazdığında, r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Try again'), else, disp('Ready'), end kodunun çıktısı. :: Try again
+MATLAB'de kullanıcı 18 yazdığında, x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); kodunun çıktısı. :: Root of 324 is 18
+MATLAB'de kullanıcı Lina yazdığında, n = input('Name: ', 's'); disp(n); disp('Finished'); kodunun çıktısı. :: Lina, ardından alt satırda Finished

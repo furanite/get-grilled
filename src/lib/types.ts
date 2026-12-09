@@ -1,6 +1,19 @@
 export const VALUES = [100, 200, 300, 400, 500] as const
 export const LEVEL_NAMES = ['Warm-up', 'Easy', 'Medium', 'Hard', 'Expert'] as const
 export const LEVEL_NAMES_AR = ['تمهيدي', 'سهل', 'متوسط', 'صعب', 'خبير'] as const
+export const LEVEL_NAMES_UR = ['ابتدائی', 'آسان', 'درمیانہ', 'مشکل', 'ماہر'] as const
+export const LEVEL_NAMES_TR = ['Isınma', 'Kolay', 'Orta', 'Zor', 'Uzman'] as const
+/** The five level names in the chosen language. */
+export const levelNamesOf = (l: Lang): readonly string[] => (l === 'ar' ? LEVEL_NAMES_AR : l === 'ur' ? LEVEL_NAMES_UR : l === 'tr' ? LEVEL_NAMES_TR : LEVEL_NAMES)
+
+/** A category's id and names, as a game keeps them. */
+export interface CatRef {
+  id: string
+  name: string
+  nameAr?: string
+  nameUr?: string
+  nameTr?: string
+}
 
 export interface Question {
   id: string
@@ -8,8 +21,14 @@ export interface Question {
   a: string
   qAr?: string
   aAr?: string
+  qUr?: string
+  aUr?: string
+  qTr?: string
+  aTr?: string
   /** A picture or diagram shown with the clue: a data: URL for host-made questions, or a path for built-in ones. */
   img?: string
+  /** Photo credit, sent with the question to the room's devices on the Raspberry Pi (see lib/photos.ts) */
+  credit?: string
   /** Seconds for this question only, overriding the game's setting. */
   secs?: number
 }
@@ -29,6 +48,8 @@ export interface Category {
   id: string
   name: string
   nameAr?: string
+  nameUr?: string
+  nameTr?: string
   builtIn: boolean
   levels: Question[][]
   /** The study file this category came from (one subcategory of it), shown as a group in setup */
@@ -50,11 +71,21 @@ export interface ModeItem {
   id?: string
   q: string
   a: string
+  qAr?: string
+  aAr?: string
+  qUr?: string
+  aUr?: string
+  qTr?: string
+  aTr?: string
   img?: string
+  credit?: string
   v?: 0 | 1
   k?: 'true' | 'halal' | 'legal'
   /** The category it came from (name shown with the item, and its id) */
   cat?: string
+  catAr?: string
+  catUr?: string
+  catTr?: string
   from?: string
 }
 
@@ -70,6 +101,8 @@ export interface CategorySummary {
   id: string
   name: string
   nameAr?: string
+  nameUr?: string
+  nameTr?: string
   group?: PackGroup
   builtIn: boolean
   counts: number[]
@@ -170,7 +203,7 @@ export interface FinalState {
 }
 
 export interface Game {
-  cats: { id: string; name: string; nameAr?: string }[]
+  cats: CatRef[]
   /** clues[category][level] */
   clues: Clue[][]
   teams: Team[]
@@ -188,7 +221,7 @@ export interface Game {
   lightning?: Question[]
   lightningState?: LightningState
   /** The final question and the category it comes from */
-  final?: { cat: { id: string; name: string; nameAr?: string }; q: Question }
+  final?: { cat: CatRef; q: Question }
   finalState?: FinalState
   /** The special round's items and where it is */
   modeRound?: { mode: RoundMode; items: ModeItem[] }
@@ -202,7 +235,7 @@ export interface Game {
   /** A tournament: several rounds of different kinds, with scores carried from one to the next */
   tournament?: Tournament
   /** Sudden-death questions kept back for a tie at the top, each with its category */
-  tiebreak?: { cat: { id: string; name: string; nameAr?: string }; q: Question }[]
+  tiebreak?: { cat: CatRef; q: Question }[]
   tieState?: TieState
   /** Every point won or lost, in order, for the game log and the judges' sheet */
   log?: LogEntry[]
@@ -252,7 +285,7 @@ export interface TourStep {
 /** One round of a tournament in play, with what it was drawn with when the game was made. */
 export interface TourRound extends TourStep {
   /** Board rounds: the categories and the clues */
-  cats?: { id: string; name: string; nameAr?: string }[]
+  cats?: CatRef[]
   clues?: Clue[][]
   /** Special rounds: the items */
   items?: ModeItem[]
@@ -267,5 +300,5 @@ export interface Tournament {
 }
 
 export type ThemeId = 'amethyst' | 'emerald' | 'neon' | 'onyx' | 'rivals' | 'ember' | 'heritage'
-export type Lang = 'en' | 'ar'
+export type Lang = 'en' | 'ar' | 'ur' | 'tr'
 export type Screen = 'home' | 'setup' | 'intro' | 'game' | 'mode' | 'lightning' | 'final' | 'results' | 'builder' | 'round' | 'study' | 'tiebreak' | 'practice' | 'bracket' | 'lobby'

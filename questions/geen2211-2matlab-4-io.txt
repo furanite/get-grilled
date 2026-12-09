@@ -9,259 +9,259 @@ sub: MATLAB
 The MATLAB function that shows a prompt and waits for the user to type a value. :: input
 The second argument you give MATLAB's input so that it returns the typed text instead of evaluating it. :: 's'
 The simple MATLAB function that shows a value or text without printing the variable's name. :: disp
-The MATLAB function that prints formatted text using placeholders like %d and %f. :: fprintf
+In MATLAB, the type of value name holds after name = input('Enter your name: ', 's'). :: Text (the characters typed)
 The MATLAB fprintf format specifier for a whole number (integer). :: %d
-The MATLAB fprintf format specifier for a fixed-point decimal number. :: %f
+In MATLAB, the prompt the slide shows when asking for the user's age. :: Enter your age: 
 The MATLAB fprintf format specifier for text. :: %s
-The MATLAB fprintf format specifier for scientific (exponential) notation. :: %e
-The MATLAB fprintf format specifier that chooses the more compact of %f and %e. :: %g
+In MATLAB, the kind of quotation marks that surround text such as 'Enter your name: ' in the slides. :: Single quotes
+In MATLAB, the order in which fprintf fills %s and %d with name and age in the slide line. :: Left to right: name fills %s, age fills %d
 The escape sequence that starts a new line in a MATLAB fprintf format. :: \n
-The escape sequence for a horizontal tab in a MATLAB fprintf format. :: \t
-The MATLAB function that turns the number 42 into the text '42'. :: num2str
-The MATLAB function that works like fprintf but returns the formatted text instead of printing it. :: sprintf
-The punctuation at the end of a MATLAB statement that hides its result. :: Semicolon (;)
-In MATLAB, text written in single quotes, such as 'hello', has this type. :: Character array (char)
-In MATLAB, text written in double quotes, such as "hello", has this type. :: string
-The MATLAB window where input prompts appear and where fprintf prints by default. :: Command Window
+In MATLAB, the function in the slides that prints formatted text such as 'Hello, %s!'. :: fprintf
+In MATLAB, the function in the slides that shows the reply in the echo program. :: disp
+In MATLAB, the format specifier in fprintf('Hello, %s!\n', name) that is replaced by the text in name. :: %s
+In MATLAB, the type of value age holds after age = input('Enter your age: ') when the user types 20. :: A number (20)
+In MATLAB, the text shown to the user when L = input('Enter the mass: ') runs. :: Enter the mass:
+In MATLAB, the output of fprintf('Year: %d\n', 354). :: Year: 354
+In MATLAB, the output of fprintf('%d\n', 78). :: 78
 In the MATLAB slide line fprintf('Hello, %s! You are %d years old.\n', name, age), the specifier that name fills. :: %s
 In the MATLAB slide line fprintf('Hello, %s! You are %d years old.\n', name, age), the specifier that age fills. :: %d
-The MATLAB function that converts the text '3.5' into the number 3.5, giving NaN if it cannot. :: str2double
+In MATLAB, the output of fprintf('Hi, %s!\n', 'Omar'). :: Hi, Omar!
 The character that begins every format specifier in a MATLAB fprintf format. :: % (percent sign)
 What MATLAB prints for disp('Hello'). :: Hello
 What MATLAB prints for disp(7). :: 7
 The output of fprintf('%d\n', 12) in MATLAB. :: 12
 The word for the message, such as 'Enter your age: ', that MATLAB's input shows the user. :: Prompt
-The MATLAB function that converts text to capital letters. :: upper
-The MATLAB function that converts text to small letters. :: lower
-The MATLAB function that gives the number of characters in the char array 'hello'. :: length (or numel)
-Besides square brackets, the MATLAB function that joins char arrays end to end. :: strcat
-The result of ['Hi' ' there'] in MATLAB. :: 'Hi there'
-The MATLAB command that clears all text from the Command Window. :: clc
-The MATLAB function that reports a variable's type, such as 'char' or 'double'. :: class
+In MATLAB, what disp('Test passed') shows. :: Test passed
+In MATLAB, the text shown to the user when n = input('Enter the width: ') runs. :: Enter the width:
+In MATLAB, the output of fprintf('Count: %d\n', 338). :: Count: 338
+In MATLAB, the output of fprintf('%d\n', 16). :: 16
+In MATLAB, the output of fprintf('Salam, %s!\n', 'Sara'). :: Salam, Sara!
+In MATLAB, the text shown to the user when L = input('Enter your city: ') runs. :: Enter your city:
+In MATLAB, the output of fprintf('Year: %d\n', 421). :: Year: 421
 The symbol that starts a comment in MATLAB. :: %
 The output of fprintf('%s\n', 'MATLAB') in MATLAB. :: MATLAB
-The MATLAB function that stops a program and shows a message in red. :: error
-The MATLAB function that prints a caution message but lets the program keep running. :: warning
-The MATLAB command that switches the display to about 15 digits after the decimal point. :: format long
-The MATLAB command that returns the display to the default 4 digits after the decimal point. :: format short
-The MATLAB variable that holds the result of an expression typed without assigning it. :: ans
-The MATLAB function that opens a file and returns a file identifier. :: fopen
-The MATLAB function that closes a file opened with fopen. :: fclose
-The MATLAB command that writes workspace variables to a .mat file. :: save
-The MATLAB command that reads variables back from a .mat file. :: load
-In MATLAB, the type of value age = input('Enter your age: ') holds when the user types 20. :: double (a number)
-In MATLAB, the type of value name = input('Enter your name: ', 's') holds. :: char (character array)
-The MATLAB function that turns the character code 65 into 'A'. :: char
-The MATLAB function that turns the character 'A' into its code 65. :: double
+In MATLAB, the output of fprintf('%d\n', 388). :: 388
+In MATLAB, the output of fprintf('Hello, %s!\n', 'Omar'). :: Hello, Omar!
+In MATLAB, what disp('Next step') shows. :: Next step
+In MATLAB, the text shown to the user when k = input('Enter the score: ', 's') runs. :: Enter the score:
+In MATLAB, the output of fprintf('Year: %d\n', 157). :: Year: 157
+In MATLAB, the output of fprintf('%d\n', 323). :: 323
+In MATLAB, the output of fprintf('Hello, %s!\n', 'Ada'). :: Hello, Ada!
+In MATLAB, what disp('All set') shows. :: All set
+In MATLAB, the text shown to the user when n = input('How many items? ', 's') runs. :: How many items?
+In MATLAB, the output of fprintf('Total: %d\n', 333). :: Total: 333
+In MATLAB, the output of fprintf('%d\n', 573). :: 573
+In MATLAB, the output of fprintf('Welcome, %s!\n', 'Omar'). :: Welcome, Omar!
+In MATLAB, what disp('Loading') shows. :: Loading
 What MATLAB prints for disp('2 + 3'). :: 2 + 3
 What MATLAB prints for disp(2 + 3). :: 5
 The name for a placeholder like %d inside a MATLAB fprintf format string. :: Format specifier
 
 ## 200
-The output of fprintf('%.2f\n', 3.14159) in MATLAB. :: 3.14
-The output of fprintf('%.3f\n', 2/3) in MATLAB. :: 0.667
-The output of fprintf('%f\n', 5) in MATLAB. :: 5.000000
-The output of fprintf('%e\n', 1500) in MATLAB. :: 1.500000e+03
-The output of fprintf('%g\n', 2.5) in MATLAB. :: 2.5
+In MATLAB, the output of fprintf('%d / %d\n', 64, 10). :: 64 / 10
+In MATLAB, the number of lines printed by fprintf('Ready\nFinished\nSaved\n'). :: 3
+In MATLAB, the output of fprintf('Ready'); fprintf(' Welcome\n'); :: Ready Welcome (on one line)
+In MATLAB, the output of fprintf('%s has %d\n', 'Omar', 59). :: Omar has 59
+In MATLAB, the output of name = input('Name: ', 's'); fprintf('Hi %s\n', name); when the user types Sara. :: Hi Sara
 The output of fprintf('%d apples\n', 3) in MATLAB. :: 3 apples
-The text returned by sprintf('%d + %d = %d', 2, 3, 5) in MATLAB. :: '2 + 3 = 5'
-The text returned by num2str(42) in MATLAB. :: '42'
-The text returned by num2str(pi) in MATLAB. :: '3.1416'
-What MATLAB prints for disp(['Score: ' num2str(90)]). :: Score: 90
-The result of class('hello') in MATLAB. :: 'char'
-The result of class("hello") in MATLAB. :: 'string'
-The result of length('MATLAB') in MATLAB. :: 6
-The result of strlength("MATLAB") in MATLAB. :: 6
-The result of "Good" + " day" in MATLAB. :: "Good day"
-The result of double('a') in MATLAB. :: 97
-The result of char(66) in MATLAB. :: 'B'
-The result of upper('matlab') in MATLAB. :: 'MATLAB'
-What MATLAB prints for disp('It''s') (the apostrophe is typed twice). :: It's
-How you write a literal percent sign in a MATLAB fprintf format. :: %%
-How you write a literal backslash in a MATLAB fprintf format. :: \\
-In the MATLAB specifier %8.3f, what the 8 sets. :: Field width (at least 8 characters)
-In the MATLAB specifier %8.3f, what the 3 sets. :: Precision (3 digits after the decimal point)
-The result of str2double('12.5') + 1 in MATLAB. :: 13.5
-The result of str2double('abc') in MATLAB. :: NaN
-In MATLAB, the value of x after x = input('Enter: ') when the user types 3*4. :: 12
-In MATLAB, the value of x after x = input('Enter: ', 's') when the user types 3*4. :: '3*4' (text)
+In MATLAB, the value of age + 1 after age = input('Enter your age: '); when the user types 22. :: 23
+In MATLAB, the output of fprintf('%d, %d\n', 43, 85). :: 43, 85
+In MATLAB, the number of lines printed by fprintf('Try again\nNext step\nLoading\n'). :: 3
+In MATLAB, the output of fprintf('All set'); fprintf(' Ready\n'); :: All set Ready (on one line)
+In MATLAB, the output of fprintf('%s ran %d\n', 'Sara', 49). :: Sara ran 49
+In MATLAB, the output of name = input('Name: ', 's'); fprintf('Welcome %s\n', name); when the user types Lina. :: Welcome Lina
+In MATLAB, the value of age + 17 after age = input('Enter your age: '); when the user types 50. :: 67
+In MATLAB, the output of fprintf('%d / %d\n', 11, 39). :: 11 / 39
+In MATLAB, the number of lines printed by fprintf('Well done\nStart\n'). :: 2
+In MATLAB, the output of fprintf('Ready'); fprintf(' Well done\n'); :: Ready Well done (on one line)
+In MATLAB, the output of fprintf('%s ran %d\n', 'Sara', 84). :: Sara ran 84
+In MATLAB, the output of name = input('Name: ', 's'); fprintf('Thanks %s\n', name); when the user types Omar. :: Thanks Omar
+In MATLAB, the value of age + 14 after age = input('Enter your age: '); when the user types 41. :: 55
+In MATLAB, the output of fprintf('%d and %d\n', 24, 70). :: 24 and 70
+In MATLAB, the number of lines printed by fprintf('Test passed\nWell done\nLoading\n'). :: 3
+In MATLAB, the output of fprintf('Test passed'); fprintf(' Ready\n'); :: Test passed Ready (on one line)
+In MATLAB, the output of fprintf('%s has %d\n', 'Lina', 100). :: Lina has 100
+In MATLAB, the value of age + 14 after age = input('Enter your age: '); when the user types 37. :: 51
+In MATLAB, the output of fprintf('%d and %d\n', 2, 46). :: 2 and 46
+In MATLAB, the number of lines printed by fprintf('Welcome\nWell done\nStart\nLab open\n'). :: 4
+In MATLAB, the output of fprintf('Lab open'); fprintf(' All set\n'); :: Lab open All set (on one line)
 The output of fprintf('Hello'); fprintf('World\n') in MATLAB. :: HelloWorld
-Of MATLAB's disp and fprintf, the one that adds a new line automatically. :: disp
-What MATLAB shows after typing x = 5 with no semicolon. :: x = 5
-The output of fprintf('%c%c\n', 72, 105) in MATLAB. :: Hi
-The text returned by sprintf('%5d', 42) in MATLAB. :: '   42' (3 spaces, then 42)
-The text returned by sprintf('%-5d|', 42) in MATLAB. :: '42   |' (42, 3 spaces, bar)
-The text returned by sprintf('%05d', 42) in MATLAB. :: '00042'
-The text returned by sprintf('%+d', 8) in MATLAB. :: '+8'
-The output of fprintf('%d\n', 'A') in MATLAB. :: 65
-The result of strtrim('  hi  ') in MATLAB. :: 'hi'
-The result of strrep('cat', 'c', 'b') in MATLAB. :: 'bat'
-The result of fliplr('abc') in MATLAB. :: 'cba'
-The value MATLAB's fopen returns when it cannot open the file. :: -1
-What the permission 'w' means in MATLAB's fopen(name, 'w'). :: Write (create or overwrite the file)
-What the permission 'a' means in MATLAB's fopen(name, 'a'). :: Append (add to the end of the file)
-In MATLAB, the screen output that fprintf(1, 'Hi\n') writes to. :: Standard output (the Command Window)
-The text returned by int2str(3.7) in MATLAB. :: '4'
-The text returned by mat2str([1 2 3]) in MATLAB. :: '[1 2 3]'
-The result of string(25) in MATLAB. :: "25"
-The MATLAB function that cuts the text 'a,b,c' into pieces at each comma. :: strsplit
-The result of strjoin({'a', 'b'}, '-') in MATLAB. :: 'a-b'
-How MATLAB displays x = 1/3 in the default format short. :: 0.3333
-The MATLAB function that converts the text '42' into a number, besides str2double. :: str2num
+In MATLAB, the output of fprintf('%s ran %d\n', 'Ada', 54). :: Ada ran 54
+In MATLAB, the output of name = input('Name: ', 's'); fprintf('Bye %s\n', name); when the user types Ada. :: Bye Ada
+In MATLAB, the value of age + 12 after age = input('Enter your age: '); when the user types 52. :: 64
+In MATLAB, the output of fprintf('%d, %d\n', 6, 53). :: 6, 53
+In MATLAB, the number of lines printed by fprintf('Saved\nDone\nNext step\n'). :: 3
+In MATLAB, the output of fprintf('Finished'); fprintf(' Well done\n'); :: Finished Well done (on one line)
+In MATLAB, the output of fprintf('%s ran %d\n', 'Omar', 91). :: Omar ran 91
+In MATLAB, the value of age + 8 after age = input('Enter your age: '); when the user types 11. :: 19
+In MATLAB, the output of fprintf('%d %d\n', 89, 58). :: 89 58
+In MATLAB, the number of lines printed by fprintf('Test passed\nDone\nStart\nNext step\n'). :: 4
+In MATLAB, the output of fprintf('%s solved %d\n', 'Ada', 87). :: Ada solved 87
+In MATLAB, the output of name = input('Name: ', 's'); fprintf('Welcome %s\n', name); when the user types Sara. :: Welcome Sara
+In MATLAB, the value of age + 12 after age = input('Enter your age: '); when the user types 43. :: 55
+In MATLAB, the output of fprintf('%d %d\n', 31, 31). :: 31 31
+In MATLAB, the number of lines printed by fprintf('Goodbye\nDone\nStart\n'). :: 3
+In MATLAB, the output of fprintf('Finished'); fprintf(' Start\n'); :: Finished Start (on one line)
+In MATLAB, the output of fprintf('%s solved %d\n', 'Omar', 97). :: Omar solved 97
+In MATLAB, the output of name = input('Name: ', 's'); fprintf('Bye %s\n', name); when the user types Lina. :: Bye Lina
+In MATLAB, the value of age + 5 after age = input('Enter your age: '); when the user types 14. :: 19
+In MATLAB, the output of fprintf('%d / %d\n', 40, 62). :: 40 / 62
+In MATLAB, the number of lines printed by fprintf('Finished\nAll set\nLoading\nNext step\n'). :: 4
+In MATLAB, the output of fprintf('Well done'); fprintf(' Lab open\n'); :: Well done Lab open (on one line)
 
 ## 300
-The text returned by sprintf('%6.2f|', pi) in MATLAB. :: '  3.14|' (2 spaces, 3.14, bar)
-The text returned by sprintf('%.3e', 12346) in MATLAB. :: '1.235e+04'
-The text returned by sprintf('%g', 100000) in MATLAB. :: '100000'
-The text returned by sprintf('%g', 1000000) in MATLAB. :: '1e+06'
-The text returned by sprintf('%g', 0.0001) in MATLAB. :: '0.0001'
-The text returned by sprintf('%g', 0.00001) in MATLAB. :: '1e-05'
-The output of fprintf('%d, ', 1:3) in MATLAB. :: 1, 2, 3,
-The number of lines printed by fprintf('%d\n', [4 5 6]) in MATLAB. :: 3 (the format is reused for each value)
-The text returned by sprintf('%d', [1 2 3]) in MATLAB. :: '123'
-The output of fprintf('%d-%d\n', 1:4) in MATLAB. :: 1-2 on one line, then 3-4
-The text returned by sprintf('%s', 'ab', 'cd') in MATLAB. :: 'abcd'
-The text returned by sprintf('%.2s', 'hello') in MATLAB. :: 'he'
-The text returned by sprintf('%5s|', 'ab') in MATLAB. :: '   ab|' (3 spaces, ab, bar)
-The text returned by sprintf('%-5s|', 'ab') in MATLAB. :: 'ab   |' (ab, 3 spaces, bar)
-The text returned by sprintf('%x', 255) in MATLAB. :: 'ff'
-The text returned by sprintf('%o', 8) in MATLAB. :: '10'
-The text returned by sprintf('%X', 255) in MATLAB. :: 'FF'
-The text returned by sprintf('%3d', 12345) in MATLAB. :: '12345' (the width is only a minimum)
-The text returned by num2str(pi, 8) in MATLAB. :: '3.1415927'
-The text returned by num2str(1/3) in MATLAB. :: '0.33333'
-The text returned by num2str(3.14159, 3) in MATLAB. :: '3.14'
-What MATLAB prints for disp(pi) in format short. :: 3.1416
-How MATLAB displays pi after the command format long. :: 3.141592653589793
-What MATLAB prints for disp(2.5) in format short. :: 2.5000
-The result of '5' + 1 in MATLAB. :: 54
-The result of '7' - '0' in MATLAB. :: 7
-The result of 'abc' + 1 in MATLAB. :: [98 99 100]
-The result of char('abc' + 1) in MATLAB. :: 'bcd'
-The result of double('42') in MATLAB. :: [52 50] (the character codes)
-The result of double("42") in MATLAB. :: 42 (the number)
-The result of length("hello") in MATLAB, where "hello" is a string scalar. :: 1
-The result of size('hello') in MATLAB. :: [1 5] (1 row, 5 columns)
-The result of strlength("") in MATLAB. :: 0
-The result of numel(["ab" "cd"]) in MATLAB. :: 2
-The result of numel(['ab' 'cd']) in MATLAB. :: 4
-The result of strcat('Hi ', 'there') in MATLAB, with char inputs. :: 'Hithere' (trailing space removed)
-The result of strcat("Hi ", "there") in MATLAB, with string inputs. :: "Hi there" (space kept)
-What MATLAB prints for disp('a\nb'). :: a\nb (disp does not process escapes)
-In MATLAB, x = input('Enter: ', 's') and the user types 42; the result of x + 1. :: [53 51]
-In MATLAB, x = input('Enter: ') and the user types [1 2 3]; the result of numel(x). :: 3
-In MATLAB, what x = input('Enter: ') stores when the user just presses Enter. :: [] (an empty array)
+In MATLAB, the slide code prints this when the user types Sara and then 24. :: Hello, Sara! You are 24 years old.
+In MATLAB, the output of fprintf('%s\n%s\n', 'Saved', 'Welcome'). :: Saved, then Welcome on the next line
+In MATLAB, the output of fprintf('%s bought %d boxes.\n', 'Ada', 9). :: Ada bought 9 boxes.
+In MATLAB, the output of x = input('x = '); fprintf('%d squared is %d\n', x, x^2); when the user types 15. :: 15 squared is 225
+In MATLAB, what reply = input('Your choice: ', 's'); disp(reply) shows when the user types Chemical. :: Chemical
+In MATLAB, the output of n = input('Enter n: '); fprintf('Result: %d\n', n * 4); when the user types 28. :: Result: 112
+In MATLAB, the output of fprintf('%d', 6); fprintf('%d\n', 55); :: 655
+In MATLAB, the slide code prints this when the user types Sara and then 25. :: Hello, Sara! You are 25 years old.
+In MATLAB, the output of fprintf('%s\n%s\n', 'Test passed', 'Try again'). :: Test passed, then Try again on the next line
+In MATLAB, the output of fprintf('%s bought %d boxes.\n', 'Ada', 20). :: Ada bought 20 boxes.
+In MATLAB, the output of x = input('x = '); fprintf('%d squared is %d\n', x, x^2); when the user types 5. :: 5 squared is 25
+In MATLAB, what reply = input('Your choice: ', 's'); disp(reply) shows when the user types Jeddah. :: Jeddah
+In MATLAB, the output of n = input('Enter n: '); fprintf('Result: %d\n', n * 5); when the user types 13. :: Result: 65
+In MATLAB, the output of fprintf('%d', 8); fprintf('%d\n', 28); :: 828
+In MATLAB, the slide code prints this when the user types Lina and then 28. :: Hello, Lina! You are 28 years old.
+In MATLAB, the output of fprintf('%s\n%s\n', 'Next step', 'Try again'). :: Next step, then Try again on the next line
+In MATLAB, the output of fprintf('%s bought %d boxes.\n', 'Ada', 13). :: Ada bought 13 boxes.
+In MATLAB, the output of x = input('x = '); fprintf('%d squared is %d\n', x, x^2); when the user types 28. :: 28 squared is 784
+In MATLAB, what reply = input('Your choice: ', 's'); disp(reply) shows when the user types Jubail. :: Jubail
+In MATLAB, the output of n = input('Enter n: '); fprintf('Result: %d\n', n * 3); when the user types 16. :: Result: 48
+In MATLAB, the output of fprintf('%d', 1); fprintf('%d\n', 12); :: 112
+In MATLAB, the slide code prints this when the user types Omar and then 19. :: Hello, Omar! You are 19 years old.
+In MATLAB, the output of fprintf('%s\n%s\n', 'Finished', 'Good luck'). :: Finished, then Good luck on the next line
+In MATLAB, the output of fprintf('%s bought %d bolts.\n', 'Ada', 11). :: Ada bought 11 bolts.
+In MATLAB, the output of x = input('x = '); fprintf('%d squared is %d\n', x, x^2); when the user types 4. :: 4 squared is 16
+In MATLAB, the output of n = input('Enter n: '); fprintf('Result: %d\n', n * 3); when the user types 31. :: Result: 93
+In MATLAB, the output of fprintf('%d', 5); fprintf('%d\n', 25); :: 525
+In MATLAB, the slide code prints this when the user types Ada and then 21. :: Hello, Ada! You are 21 years old.
+In MATLAB, the output of fprintf('%s\n%s\n', 'Goodbye', 'Test passed'). :: Goodbye, then Test passed on the next line
+In MATLAB, the output of fprintf('%s bought %d boxes.\n', 'Omar', 11). :: Omar bought 11 boxes.
+In MATLAB, the output of x = input('x = '); fprintf('%d squared is %d\n', x, x^2); when the user types 27. :: 27 squared is 729
+In MATLAB, the output of n = input('Enter n: '); fprintf('Result: %d\n', n * 5); when the user types 49. :: Result: 245
+In MATLAB, the output of fprintf('%d', 8); fprintf('%d\n', 32); :: 832
+In MATLAB, the slide code prints this when the user types Omar and then 26. :: Hello, Omar! You are 26 years old.
+In MATLAB, the output of fprintf('%s bought %d chairs.\n', 'Lina', 21). :: Lina bought 21 chairs.
+In MATLAB, the output of x = input('x = '); fprintf('%d squared is %d\n', x, x^2); when the user types 8. :: 8 squared is 64
+In MATLAB, what reply = input('Your choice: ', 's'); disp(reply) shows when the user types Mechanical. :: Mechanical
+In MATLAB, the output of n = input('Enter n: '); fprintf('Result: %d\n', n * 5); when the user types 46. :: Result: 230
+In MATLAB, the output of fprintf('%d', 1); fprintf('%d\n', 87); :: 187
+In MATLAB, the slide code prints this when the user types Sara and then 19. :: Hello, Sara! You are 19 years old.
+In MATLAB, the output of fprintf('%s\n%s\n', 'Good luck', 'Start'). :: Good luck, then Start on the next line
 The output of fprintf('%d %s\n', 3, 'cats') in MATLAB. :: 3 cats
-The output of fprintf('%.1f%%\n', 45.67) in MATLAB. :: 45.7%
-The text returned by sprintf('%d', 2.5) in MATLAB, where %d gets a non-integer. :: '2.500000e+00'
-The text returned by sprintf('%i', 9) in MATLAB. :: '9' (%i is the same as %d)
-The output of fprintf('Total: %8.2f\n', 1234.5) in MATLAB. :: Total:  1234.50 (two spaces)
-The text returned by sprintf('%e', 0.5) in MATLAB. :: '5.000000e-01'
-The result of [num2str(3) num2str(4)] in MATLAB. :: '34'
-The result of str2double('3e2') in MATLAB. :: 300
-The result of string(3) + 4 in MATLAB. :: "34"
+In MATLAB, the output of fprintf('%s bought %d boxes.\n', 'Sara', 10). :: Sara bought 10 boxes.
+In MATLAB, what reply = input('Your choice: ', 's'); disp(reply) shows when the user types Khobar. :: Khobar
+In MATLAB, the output of n = input('Enter n: '); fprintf('Result: %d\n', n * 5); when the user types 32. :: Result: 160
+In MATLAB, the output of fprintf('%d', 9); fprintf('%d\n', 84); :: 984
+In MATLAB, the slide code prints this when the user types Ada and then 30. :: Hello, Ada! You are 30 years old.
+In MATLAB, the output of fprintf('%s\n%s\n', 'Ready', 'All set'). :: Ready, then All set on the next line
+In MATLAB, the output of fprintf('%s bought %d tests.\n', 'Omar', 23). :: Omar bought 23 tests.
+In MATLAB, the output of x = input('x = '); fprintf('%d squared is %d\n', x, x^2); when the user types 20. :: 20 squared is 400
 
 ## 400
-The output of fprintf('%d %d\n', [1 2; 3 4]) in MATLAB. :: 1 3, then 2 4 (column order)
-The text returned by sprintf('%d,', [1 2; 3 4]) in MATLAB. :: '1,3,2,4,'
+In MATLAB, the output of fprintf('%s was born in %d\n', 'Ada', 2003); fprintf('%s turns %d in 2021\n', 'Ada', 18); :: Ada was born in 2003, then Ada turns 18 in 2021 on the next line
+In MATLAB, what the slide echo program shows when the user types y. :: y
 The output of fprintf('%s=%d\n', 'x', 5) in MATLAB. :: x=5
-The text returned by sprintf('%d%%', 50) in MATLAB. :: '50%'
-The text returned by sprintf('%7.3f', -2.5) in MATLAB. :: ' -2.500' (one leading space)
-The text returned by sprintf('%08.3f', 3.14159) in MATLAB. :: '0003.142'
-The text returned by sprintf('%-8.2f|', 3.14159) in MATLAB. :: '3.14    |' (3.14, 4 spaces, bar)
-The text returned by sprintf('%.2g', 12345) in MATLAB. :: '1.2e+04'
-The text returned by sprintf('%.3g', 3.14159) in MATLAB. :: '3.14'
-The text returned by sprintf('%g', 123456789) in MATLAB. :: '1.23457e+08'
-The text returned by sprintf('%g', 1/3) in MATLAB. :: '0.333333'
-What MATLAB prints for disp(num2str(7) + 1). :: 56
-In MATLAB, x = '12'; the result of x * 2. :: [98 100]
-The result of str2double('12') * 2 in MATLAB. :: 24
-The result of length(['abc'; 'def']) in MATLAB. :: 3
-The result of size(['abc'; 'def']) in MATLAB. :: [2 3]
-What happens in MATLAB with ['abc'; 'de']. :: Error: the rows have different lengths
-The result of size(char('abc', 'de')) in MATLAB. :: [2 3] (char pads 'de' with a space)
-The result of numel("hello world") in MATLAB. :: 1
-The result of strlength("hello world") in MATLAB. :: 11
-In MATLAB, s = "abc"; the result of s(1). :: "abc" (the whole string)
-In MATLAB, s = 'abc'; the result of s(1). :: 'a'
-The result of 'abc' == "abc" in MATLAB. :: 1 (logical true, one value)
-The type of text returned by sprintf("%d", 5) in MATLAB, with a double-quoted format. :: string
-The type of text returned by sprintf('%d', 5) in MATLAB, with a single-quoted format. :: char
-In MATLAB, the value of n after n = fprintf('abc\n'). :: 4 (bytes written)
-In MATLAB, x = input('Enter: ') and the user types hello without quotes; what happens. :: An error (hello is read as an undefined name), and it asks again
-In MATLAB, x = input('Enter: ') and the user types 'hello' with quotes; the value of x. :: The char array 'hello'
-In MATLAB, x = input('Enter: ') and the user types 2:2:8; the value of x. :: [2 4 6 8]
-In MATLAB, x = input('Enter: ') and the user types 1:4; the result of sum(x). :: 10
-The output of fprintf('%5.1f\n', [1.26 2.5]) in MATLAB. :: '  1.3' and '  2.5' on two lines
+In MATLAB, the output of a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); when the user types 2 and then 36. :: 2 + 36 = 38
+In MATLAB, the output of w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); when the user types 15 and then 15. :: Area = 225
+In MATLAB, the output of fprintf('%d\n%d\n', 11, 3). :: 11, then 3 on the next line
+In MATLAB, the output of s = input('Name: ', 's'); if strcmp(s, 'Sara'), fprintf('Welcome back, %s\n', s); end when the user types Lina. :: Nothing
+In MATLAB, the output of fprintf('%s was born in %d\n', 'Sara', 2001); fprintf('%s turns %d in 2020\n', 'Sara', 19); :: Sara was born in 2001, then Sara turns 19 in 2020 on the next line
+In MATLAB, what the slide echo program shows when the user types yes. :: Nothing
+In MATLAB, the output of a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); when the user types 11 and then 44. :: 11 + 44 = 55
+In MATLAB, the output of w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); when the user types 14 and then 13. :: Area = 182
+In MATLAB, the output of fprintf('%d\n%d\n', 94, 61). :: 94, then 61 on the next line
+In MATLAB, the output of s = input('Name: ', 's'); if strcmp(s, 'Omar'), fprintf('Welcome back, %s\n', s); end when the user types Lina. :: Nothing
+In MATLAB, the output of fprintf('%s was born in %d\n', 'Omar', 2010); fprintf('%s turns %d in 2028\n', 'Omar', 18); :: Omar was born in 2010, then Omar turns 18 in 2028 on the next line
+In MATLAB, the output of a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); when the user types 41 and then 12. :: 41 + 12 = 53
+In MATLAB, the output of w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); when the user types 14 and then 6. :: Area = 84
+In MATLAB, the output of fprintf('%d\n%d\n', 99, 31). :: 99, then 31 on the next line
+In MATLAB, the output of s = input('Name: ', 's'); if strcmp(s, 'Ada'), fprintf('Welcome back, %s\n', s); end when the user types Lina. :: Nothing
+In MATLAB, the output of fprintf('%s was born in %d\n', 'Lina', 2000); fprintf('%s turns %d in 2015\n', 'Lina', 15); :: Lina was born in 2000, then Lina turns 15 in 2015 on the next line
+In MATLAB, the output of a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); when the user types 48 and then 7. :: 48 + 7 = 55
+In MATLAB, the output of w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); when the user types 14 and then 10. :: Area = 140
+In MATLAB, the output of fprintf('%d\n%d\n', 99, 13). :: 99, then 13 on the next line
+In MATLAB, the output of s = input('Name: ', 's'); if strcmp(s, 'Ada'), fprintf('Welcome back, %s\n', s); end when the user types Ada. :: Welcome back, Ada
+In MATLAB, the output of fprintf('%s was born in %d\n', 'Lina', 2002); fprintf('%s turns %d in 2018\n', 'Lina', 16); :: Lina was born in 2002, then Lina turns 16 in 2018 on the next line
+In MATLAB, what the slide echo program shows when the user types n. :: Nothing
+In MATLAB, the output of a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); when the user types 26 and then 43. :: 26 + 43 = 69
+In MATLAB, the output of fprintf('%d\n%d\n', 12, 20). :: 12, then 20 on the next line
+In MATLAB, the output of s = input('Name: ', 's'); if strcmp(s, 'Sara'), fprintf('Welcome back, %s\n', s); end when the user types Omar. :: Nothing
+In MATLAB, the output of fprintf('%s was born in %d\n', 'Ada', 2007); fprintf('%s turns %d in 2027\n', 'Ada', 20); :: Ada was born in 2007, then Ada turns 20 in 2027 on the next line
+In MATLAB, what the slide echo program shows when the user types no. :: Nothing
+In MATLAB, the output of a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); when the user types 4 and then 32. :: 4 + 32 = 36
 The output of fprintf('%d\n', 3.0) in MATLAB. :: 3
-The output of fprintf('%d\n', int8(200)) in MATLAB. :: 127 (int8 saturates)
-The output of fprintf('%d %f\n', 1, 2, 3, 4) in MATLAB. :: 1 2.000000, then 3 4.000000
-The result of char([72 105]) in MATLAB. :: 'Hi'
-The result of upper('a1b2') in MATLAB. :: 'A1B2'
-The result of strrep('banana', 'an', 'AN') in MATLAB. :: 'bANANa'
-The result of num2str(0.1 + 0.2 == 0.3) in MATLAB. :: '0'
-The result of "abc" + 1 in MATLAB. :: "abc1"
-The result of string(pi) in MATLAB. :: "3.1416"
-The result of "Total: " + 2.5 in MATLAB. :: "Total: 2.5"
-The result of ['Total: ' 65] in MATLAB. :: 'Total: A' (65 becomes a character)
-The result of numel(strsplit('1,2,3', ',')) in MATLAB. :: 3
-The result of str2double(strsplit('1,2,3', ',')) in MATLAB. :: [1 2 3]
-The result of isspace('a b') in MATLAB. :: [0 1 0]
-The text returned by num2str(5, '%04d') in MATLAB. :: '0005'
-The text returned by sprintf('%6.3s|', 'abcdef') in MATLAB. :: '   abc|' (3 spaces, abc, bar)
-The text returned by sprintf('%.1e', 0.000123) in MATLAB. :: '1.2e-04'
-Of MATLAB's fgetl and fgets, the one that reads a line of a file and drops the newline. :: fgetl
-The output stream that fprintf(2, 'Oops\n') writes to in MATLAB. :: Standard error (shown in red)
-What MATLAB prints for disp([]). :: Nothing
+In MATLAB, the output of w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); when the user types 8 and then 12. :: Area = 96
+In MATLAB, the output of fprintf('%d\n%d\n', 59, 36). :: 59, then 36 on the next line
+In MATLAB, the output of s = input('Name: ', 's'); if strcmp(s, 'Ada'), fprintf('Welcome back, %s\n', s); end when the user types Sara. :: Nothing
+In MATLAB, the output of fprintf('%s was born in %d\n', 'Ada', 2003); fprintf('%s turns %d in 2023\n', 'Ada', 20); :: Ada was born in 2003, then Ada turns 20 in 2023 on the next line
+In MATLAB, the output of a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); when the user types 7 and then 12. :: 7 + 12 = 19
+In MATLAB, the output of w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); when the user types 8 and then 15. :: Area = 120
+In MATLAB, the output of fprintf('%d\n%d\n', 26, 95). :: 26, then 95 on the next line
+In MATLAB, the output of fprintf('%s was born in %d\n', 'Sara', 2002); fprintf('%s turns %d in 2018\n', 'Sara', 16); :: Sara was born in 2002, then Sara turns 16 in 2018 on the next line
+In MATLAB, the output of a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); when the user types 5 and then 40. :: 5 + 40 = 45
+In MATLAB, the output of w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); when the user types 11 and then 10. :: Area = 110
+In MATLAB, the output of fprintf('%d\n%d\n', 58, 94). :: 58, then 94 on the next line
+In MATLAB, the output of s = input('Name: ', 's'); if strcmp(s, 'Omar'), fprintf('Welcome back, %s\n', s); end when the user types Omar. :: Welcome back, Omar
+In MATLAB, the output of a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); when the user types 21 and then 40. :: 21 + 40 = 61
+In MATLAB, the output of w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); when the user types 10 and then 15. :: Area = 150
+In MATLAB, the output of fprintf('%d\n%d\n', 9, 34). :: 9, then 34 on the next line
+In MATLAB, the output of fprintf('%s was born in %d\n', 'Sara', 2008); fprintf('%s turns %d in 2028\n', 'Sara', 20); :: Sara was born in 2008, then Sara turns 20 in 2028 on the next line
+In MATLAB, the output of a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); when the user types 19 and then 36. :: 19 + 36 = 55
+In MATLAB, the output of w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); when the user types 4 and then 9. :: Area = 36
+In MATLAB, the output of fprintf('%d\n%d\n', 84, 17). :: 84, then 17 on the next line
 
 ## 500
-The text returned by sprintf('%d', 'hi') in MATLAB. :: '104105'
-The result of length(num2str(pi)) in MATLAB. :: 6
-The result of length(num2str(1/3)) in MATLAB. :: 7
-The result of length(sprintf('%8.3f', pi)) in MATLAB. :: 8
-The result of length(sprintf('%.3e', 5)) in MATLAB. :: 9 ('5.000e+00')
-The result of length(sprintf('%d\n', 12)) in MATLAB. :: 3 (the newline is one character)
-The result of length('a\nb') in MATLAB, with no sprintf. :: 4 (single quotes keep \n as 2 characters)
-The result of length(sprintf('a\nb')) in MATLAB. :: 3
-The result of strlength("a\nb") in MATLAB. :: 4 (double quotes do not process escapes either)
-The result of sum('abc') in MATLAB. :: 294
-The result of char('a' + 25) in MATLAB. :: 'z'
-The result of char('A' + 32) in MATLAB. :: 'a'
-In MATLAB, x = input('Enter: ', 's') and the user types 7; the result of x * 2. :: 110 ('7' has code 55)
-The result of double(string('7')) * 2 in MATLAB. :: 14
-The output of fprintf('%d\n', [1 2; 3 4]') in MATLAB. :: 1, 2, 3, 4, each on its own line
-The text returned by sprintf('%d', [1 2; 3 4]) in MATLAB. :: '1324'
-The text returned by sprintf('%d', magic(3)) in MATLAB. :: '834159672'
-The text returned by sprintf('%c', [72 101 108 108 111]) in MATLAB. :: 'Hello'
-The text returned by num2str(3.0) in MATLAB. :: '3'
-The text returned by num2str(-0.5) in MATLAB. :: '-0.5'
-The text returned by sprintf('%.2f', 1e-3) in MATLAB. :: '0.00'
-The text returned by sprintf('%5.2f', 123.456) in MATLAB. :: '123.46' (wider than 5 is allowed)
-The text returned by sprintf('%e', 0) in MATLAB. :: '0.000000e+00'
-The result of numel('') in MATLAB. :: 0
-The result of size("") in MATLAB. :: [1 1] (one empty string)
-The result of numel(["a" 'bc']) in MATLAB. :: 2 (a string array of "a" and "bc")
-The result of "a" + 'bc' in MATLAB. :: "abc"
-The result of 'ab' + 'cd' in MATLAB. :: [196 198]
-What happens in MATLAB with 'ab' + 'cde'. :: Error: the sizes do not match
-The result of dec2hex(255) in MATLAB. :: 'FF'
-The result of dec2bin(5) in MATLAB. :: '101'
-The result of str2num('2+3') in MATLAB. :: 5 (str2num evaluates the text)
-The result of str2double('2+3') in MATLAB. :: NaN
-The result of str2double('1,200') in MATLAB. :: 1200 (thousands commas are allowed)
-The output of fprintf('%s\n', 'abc', 'de') in MATLAB. :: abc, then de on the next line
-The output of fprintf('%d\n', true) in MATLAB. :: 1
-The output of fprintf('%.2f\n', 1/0) in MATLAB. :: Inf
-The output of fprintf('%f\n', -1/0) in MATLAB. :: -Inf
-The output of fprintf('%.1f\n', 0.1 + 0.2) in MATLAB. :: 0.3
-In MATLAB, the value of n after n = fprintf('%5.2f', pi). :: 5
-The text returned by sprintf('%*d', 5, 42) in MATLAB, where * takes the width from the arguments. :: '   42' (width 5)
-What MATLAB prints for disp(1e-5) in format short. :: 1.0000e-05
-What MATLAB prints for disp(int8(127) + 1). :: 127
-The result of class(['a' 66]) in MATLAB. :: 'char'
-The result of str2double(fliplr(num2str(1230))) in MATLAB. :: 321
-The result of sum(num2str(123) - '0') in MATLAB. :: 6
-The result of length(num2str(2^10)) in MATLAB. :: 4
-The text returned by mat2str([1 2; 3 4]) in MATLAB. :: '[1 2;3 4]'
-The result of strjoin(string(1:3), ', ') in MATLAB. :: "1, 2, 3"
-The result of join(["a" "b"]) in MATLAB, with the default delimiter. :: "a b"
+In MATLAB, the output of n = input('Name: ', 's'); disp(n); disp('Welcome'); when the user types Omar. :: Omar, then Welcome on the next line
+In MATLAB, the output of for k = 2:4, fprintf('Lap %d\n', k); end :: Lap 2, Lap 3, Lap 4 (one per line)
+In MATLAB, the output of for k = 1:4, fprintf('%d', k); end; fprintf('\n'); :: 1234 (on one line)
+In MATLAB, the output of n = input('n: '); p = n^3; fprintf('%d^3 = %d\n', n, p); when the user types 6. :: 6^3 = 216
+In MATLAB, the output of name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d chairs.\n', name, k * 2); when the user types Sara and then 2. :: Sara has 4 chairs.
+In MATLAB, the output of r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Test passed'), else, disp('Start'), end when the user types y. :: Test passed
+In MATLAB, the output of i = 1; while i <= 3, fprintf('Pass = %d\n', i); i = i + 1; end :: Pass = 1, Pass = 2, Pass = 3 (one per line)
+In MATLAB, the output of x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); when the user types 25. :: Root of 625 is 25
+In MATLAB, the output of n = input('Name: ', 's'); disp(n); disp('Lab open'); when the user types Lina. :: Lina, then Lab open on the next line
+In MATLAB, the output of for k = 3:5, fprintf('Row %d\n', k); end :: Row 3, Row 4, Row 5 (one per line)
+In MATLAB, the output of n = input('n: '); p = n^3; fprintf('%d^3 = %d\n', n, p); when the user types 7. :: 7^3 = 343
+In MATLAB, the output of name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d bolts.\n', name, k * 5); when the user types Ada and then 3. :: Ada has 15 bolts.
+In MATLAB, the output of r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Ready'), else, disp('Welcome'), end when the user types y. :: Ready
+In MATLAB, the output of i = 1; while i <= 2, fprintf('Pass = %d\n', i); i = i + 1; end :: Pass = 1, then Pass = 2 on the next line
+In MATLAB, the output of x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); when the user types 3. :: Root of 9 is 3
+In MATLAB, the output of for k = 2:5, fprintf('Step %d\n', k); end :: Step 2, Step 3, Step 4, Step 5 (one per line)
+In MATLAB, the output of for k = 3:7, fprintf('%d', k); end; fprintf('\n'); :: 34567 (on one line)
+In MATLAB, the output of n = input('n: '); p = n^4; fprintf('%d^4 = %d\n', n, p); when the user types 6. :: 6^4 = 1296
+In MATLAB, the output of name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d cars.\n', name, k * 5); when the user types Lina and then 8. :: Lina has 40 cars.
+In MATLAB, the output of r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('All set'), else, disp('Test passed'), end when the user types y. :: All set
+In MATLAB, the output of x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); when the user types 6. :: Root of 36 is 6
+In MATLAB, the output of n = input('Name: ', 's'); disp(n); disp('All set'); when the user types Ada. :: Ada, then All set on the next line
+In MATLAB, the output of for k = 1:4, fprintf('Step %d\n', k); end :: Step 1, Step 2, Step 3, Step 4 (one per line)
+In MATLAB, the output of for k = 1:5, fprintf('%d', k); end; fprintf('\n'); :: 12345 (on one line)
+In MATLAB, the output of n = input('n: '); p = n^4; fprintf('%d^4 = %d\n', n, p); when the user types 4. :: 4^4 = 256
+In MATLAB, the output of name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d bolts.\n', name, k * 4); when the user types Omar and then 2. :: Omar has 8 bolts.
+In MATLAB, the output of r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Well done'), else, disp('Loading'), end when the user types n. :: Loading
+In MATLAB, the output of i = 1; while i <= 3, fprintf('Count = %d\n', i); i = i + 1; end :: Count = 1, Count = 2, Count = 3 (one per line)
+In MATLAB, the output of x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); when the user types 8. :: Root of 64 is 8
+In MATLAB, the output of for k = 4:7, fprintf('Row %d\n', k); end :: Row 4, Row 5, Row 6, Row 7 (one per line)
+In MATLAB, the output of for k = 2:4, fprintf('%d', k); end; fprintf('\n'); :: 234 (on one line)
+In MATLAB, the output of n = input('n: '); p = n^2; fprintf('%d^2 = %d\n', n, p); when the user types 2. :: 2^2 = 4
+In MATLAB, the output of name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d bolts.\n', name, k * 4); when the user types Sara and then 9. :: Sara has 36 bolts.
+In MATLAB, the output of r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Saved'), else, disp('Good luck'), end when the user types y. :: Saved
+In MATLAB, the output of i = 1; while i <= 4, fprintf('Count = %d\n', i); i = i + 1; end :: Count = 1, Count = 2, Count = 3, Count = 4 (one per line)
+In MATLAB, the output of x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); when the user types 5. :: Root of 25 is 5
+In MATLAB, the output of n = input('Name: ', 's'); disp(n); disp('Try again'); when the user types Sara. :: Sara, then Try again on the next line
+In MATLAB, the output of for k = 1:3, fprintf('Lap %d\n', k); end :: Lap 1, Lap 2, Lap 3 (one per line)
+In MATLAB, the output of name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d bolts.\n', name, k * 5); when the user types Ada and then 7. :: Ada has 35 bolts.
+In MATLAB, the output of r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Test passed'), else, disp('Saved'), end when the user types y. :: Test passed
+In MATLAB, the output of i = 1; while i <= 4, fprintf('Pass = %d\n', i); i = i + 1; end :: Pass = 1, Pass = 2, Pass = 3, Pass = 4 (one per line)
+In MATLAB, the output of x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); when the user types 27. :: Root of 729 is 27
+In MATLAB, the output of n = input('Name: ', 's'); disp(n); disp('All set'); when the user types Omar. :: Omar, then All set on the next line
+In MATLAB, the output of for k = 1:4, fprintf('Row %d\n', k); end :: Row 1, Row 2, Row 3, Row 4 (one per line)
+In MATLAB, the output of for k = 3:6, fprintf('%d', k); end; fprintf('\n'); :: 3456 (on one line)
+In MATLAB, the output of n = input('n: '); p = n^4; fprintf('%d^4 = %d\n', n, p); when the user types 3. :: 3^4 = 81
+In MATLAB, the output of name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d pens.\n', name, k * 3); when the user types Omar and then 2. :: Omar has 6 pens.
+In MATLAB, the output of r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Try again'), else, disp('Ready'), end when the user types y. :: Try again
+In MATLAB, the output of x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); when the user types 18. :: Root of 324 is 18
+In MATLAB, the output of n = input('Name: ', 's'); disp(n); disp('Finished'); when the user types Lina. :: Lina, then Finished on the next line

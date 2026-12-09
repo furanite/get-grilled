@@ -1,0 +1,555 @@
+# Turkish for acct.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Finansal Muhasebe
+## 100
+Temel muhasebe denklemi: Varlıklar = Yükümlülükler + ___. :: Özkaynak (sermaye)
+Bir dönemin gelirlerinden giderlerin düşüldüğünü gösteren finansal tablo. :: Gelir tablosu (kâr-zarar tablosu)
+Belirli bir tarihteki varlıkları, yükümlülükleri ve özkaynağı listeleyen finansal tablo. :: Bilanço
+Bir müşterinin, teslim edilmiş mallar için işletmeye borçlu olduğu para. :: Ticari alacaklar
+Bir işletmenin veresiye aldığı mallar için tedarikçilerine borçlu olduğu para. :: Ticari borçlar
+T-hesabının sol tarafı. :: Borç
+T-hesabının sağ tarafı. :: Alacak
+Toplam gelir toplam giderden büyükse işletme bunu elde etmiştir. :: Kâr (net kâr)
+Toplam gider toplam gelirden büyükse işletme bunu etmiştir. :: Zarar (net zarar)
+Her işlemin en az iki hesaba kaydedildiği defter tutma sistemi. :: Çift taraflı kayıt sistemi
+Bir mağazanın müşterilere satmak için elinde tuttuğu mallar. :: Stoklar (envanter)
+Nakit, stoklar ve alacaklar bilançodaki bu tür kalemlere örnektir. :: Varlıklar (aktifler)
+Şirketin geri ödemesi gereken bir banka kredisi bu tür bir kalemdir. :: Yükümlülük (borç)
+İşlemlerin ilk olarak tarih sırasına göre kaydedildiği defter. :: Yevmiye defteri
+İşlemleri hesaplara göre gruplayan defter. :: Defter-i kebir (büyük defter)
+Borçların alacaklara eşit olduğunu kontrol etmek için kullanılan tüm hesap bakiyelerinin listesi. :: Mizan
+Bir şirketin hesaplarını inceleyip görüş bildiren meslek mensubu. :: Denetçi
+Giren ve çıkan nakdi gösteren tablo. :: Nakit akış tablosu
+Bir işletmenin mal veya hizmet satarak kazandığı para. :: Hasılat (satışlar)
+Kira, maaşlar ve elektrik faturaları bunlara örnektir. :: Giderler
+Bir makinenin yıprandıkça kayıtlı değerinde yapılan yıllık azalma. :: Amortisman
+Bir şirketin hissedarlarına dağıttığı kâr. :: Temettü (kâr payı)
+Bir şirketin hesapları için kullandığı 12 aylık dönem. :: Mali yıl (hesap dönemi)
+Arazi, binalar ve makineler bu tür varlıklardır. :: Duran varlıklar (sabit varlıklar)
+Bir yıl içinde nakde dönmesi beklenen varlıklar. :: Dönen varlıklar
+Bir yıl içinde vadesi gelen borçlar. :: Kısa vadeli yükümlülükler
+Vadesi bir yıldan sonra gelen borçlar. :: Uzun vadeli yükümlülükler
+Bir mağazanın yıl içinde fiilen sattığı malların maliyeti. :: Satılan malın maliyeti (SMM)
+Hasılat eksi satılan malın maliyeti. :: Brüt kâr
+Bir satışı kanıtlamak için tutulan, alıcıyı, kalemleri ve fiyatı gösteren belge. :: Fatura (satış faturası)
+İşletme sahibinin kişisel kullanım için işletmeden çektiği nakdin adı. :: Şahsi çekişler
+Sahiplerin işletmeye koyduğu para. :: Sermaye
+Tek bir kişinin sahip olduğu ve yönettiği işletme. :: Şahıs işletmesi (ferdi işletme)
+International Financial Reporting Standards ifadesinin kısaltması. :: IFRS (UFRS)
+ABD'deki "Generally Accepted Accounting Principles" ifadesinin kısaltması. :: GAAP
+Ofiste kullanılan kalem, kâğıt ve yazıcı mürekkebi bunlar olarak kaydedilir. :: Büro malzemeleri (kırtasiye gideri)
+Taksi ücreti gibi küçük ödemeler için küçük bir kutuda tutulan nakit. :: Küçük kasa
+Bir hesabın yatırma ve çekme işlemlerini listeleyen banka belgesi. :: Banka hesap özeti (ekstre)
+Şirketin kasa/banka defterini banka hesap özetiyle karşılaştırıp eşleştirme. :: Banka mutabakatı
+Gelecek yıl için peşin ödenen kira bu tür bir varlıktır. :: Peşin ödenmiş gider (gelecek aylara ait gider)
+Personelin hak ettiği ama yıl sonunda henüz ödenmemiş maaşlar. :: Gider tahakkukları (tahakkuk etmiş giderler)
+Bir işletmeden veresiye mal alan kişi veya şirketin adı. :: Borçlu (müşteri)
+Bir işletmenin para borçlu olduğu kişi veya şirketin adı. :: Alacaklı (tedarikçi)
+Tüm giderler, faiz ve vergiden sonraki kâr. :: Net kâr (net gelir)
+Muhasebecilerin "son satır" (bottom line) dediği kalem. :: Net kâr (net gelir)
+Gelir tablosunun en üst satırı. :: Hasılat (satışlar)
+QuickBooks veya Xero gibi, küçük işletmelerin kayıt tutmak için kullandığı bilgisayar programı. :: Muhasebe yazılımı
+Nakit gibi borç bakiyesi veren bir hesap normalde bu gruba aittir. :: Varlıklar (veya giderler)
+Banka kredisi gibi alacak bakiyesi veren bir hesap normalde bu gruba aittir. :: Yükümlülükler (veya özkaynak ya da gelir)
+Bir varlık hesabındaki artış bu tarafa kaydedilir. :: Borç
+Bir yükümlülük hesabındaki artış bu tarafa kaydedilir. :: Alacak
+Gelirdeki artış bu tarafa kaydedilir. :: Alacak
+Bir giderdeki artış bu tarafa kaydedilir. :: Borç
+900 varlık ve 400 yükümlülük, bu kadar özkaynak bırakır. :: 500
+1,000 gelir ve 700 gider, bu kadar net kâr verir. :: 300
+800 satış ve 500 satılan malın maliyeti, bu kadar brüt kâr verir. :: 300
+Bir şirket başka bir şirketi net varlıklarından fazlasına satın aldığında ortaya çıkan marka veya itibar değeri. :: Şerefiye
+Patentler, ticari markalar ve telif hakları bu tür varlıklardır. :: Maddi olmayan duran varlıklar
+10,000'e alınan, 5 yıl kullanılacak ve hurda değeri olmayan bir makine: doğrusal yöntemle yıllık amortisman. :: 2,000
+İşletmenin tahsil etmeyi beklemediği müşteri borçları. :: Şüpheli/değersiz alacaklar
+Yıl sonunda sayılan satılmamış malların muhasebe terimi. :: Dönem sonu stok
+Hisseleri borsada işlem gören bir şirket her yıl bunu yayımlamak zorundadır. :: Faaliyet raporu (yıllık rapor)
+Bilançonun sermaye ve dağıtılmamış kârları gösteren bölümü. :: Özkaynaklar
+Bir şirketin dağıtmak yerine elinde tuttuğu kâr. :: Dağıtılmamış kârlar (geçmiş yıl kârları)
+Suudi Arabistan'da şirketleri tescil eden resmi kurum: Bu alanın Bakanlığı. :: Ticaret
+CPA kısaltmasının açılımı. :: Certified Public Accountant (yeminli/serbest muhasebeci)
+Bir işletmenin kullandığı tüm hesapların numaralarıyla birlikte listesi. :: Hesap planı
+İş yapılmadan önce alınan ve yükümlülük olarak kaydedilen para. :: Ertelenmiş gelir (gelecek aylara ait gelir)
+Çoğu mal ve hizmet üzerinden alınan ve işletmelerce tahsil edilen Suudi vergisi. :: KDV (katma değer vergisi)
+Temmuz 2020'den beri Suudi Arabistan'daki KDV oranı. :: 15%
+Suudi ve Körfez ülkeleri sermayeli şirketlerin gelir vergisi yerine ZATCA'ya ödediği, matrahın yaklaşık %2.5'i olan yıllık farz sadaka. :: Zekât
+İşletmenin sahibinden ayrı bir varlık olduğu muhasebe fikri. :: Kişilik (ayrı kişilik) kavramı
+İşletmenin öngörülebilir gelecekte faaliyetini sürdüreceği muhasebe fikri. :: İşletmenin sürekliliği
+Her yıl aynı yöntemlerin kullanılması gerektiği fikri. :: Tutarlılık
+Gelirin nakit geldiğinde değil, kazanıldığında kaydedilmesi fikri. :: Tahakkuk esası (dönemsellik)
+Gelir ve giderleri yalnızca nakit el değiştirdiğinde kaydetme. :: Nakit esaslı muhasebe
+Varlıkları satın alındıkları maliyetle kaydetme ilkesi. :: Tarihi maliyet
+Okuyucunun kararını değiştirmeyecek küçük bir hataya bu değildir denir. :: Önemli (önemlilik)
+Bir satışı yanlışlıkla iki kez kaydetmek geliri bu şekilde gösterir. :: Olduğundan fazla (şişirilmiş)
+Her ortağın payının yıl içinde ne kadar değiştiğini gösteren özet. :: Özkaynak değişim tablosu
+Finansal tabloların sonundaki bu açıklamalar rakamları izah eder. :: Dipnotlar (finansal tablo dipnotları)
+Küçük bir işletmenin günlük kayıtlarını tutan kişi. :: Defter tutucu (muhasebe elemanı)
+Şirket içinde çalışıp yöneticilerin maliyetleri planlamasına ve kontrol etmesine yardım eden muhasebeci. :: Yönetim muhasebecisi (maliyet muhasebecisi)
+Yatırımcılar ve kredi verenler gibi dışarıdakilere yönelik raporlar için muhasebe. :: Finansal muhasebe
+Şirket içindeki yöneticilere yönelik raporlar için muhasebe. :: Yönetim muhasebesi
+Bir kargo şirketinin kullandığı araç bu tür bir varlık olarak sınıflandırılır. :: Duran varlık (sabit varlık)
+Bankadaki nakit bu tür bir varlık olarak sınıflandırılır. :: Dönen varlık
+Veresiye alan bir müşterinin ödemesi, belirtilen sayıda bunun içinde yapılmalıdır. :: Gün (vade/kredi koşulları)
+"2/10, net 30" koşulu, 10 gün içinde ödemede yüzde kaç indirim sunar? :: 2%
+Yıl sonunda gelir ve gider hesaplarının kapatılması bakiyelerini bu hesaba aktarır. :: Dağıtılmamış kârlar (veya dönem kâr/zarar hesabı)
+Sigortasız bir yangın zararı bunu düşürür. :: Kâr (ve varlıklar)
+Şirketin ihraç ettiği hisseler bu hesaba kaydedilir. :: Sermaye (ödenmiş sermaye)
+Nakitle makine satın almak toplam varlıkları bu kadar değiştirir. :: Sıfır (değişmez)
+Bir tedarikçiye nakitle ödeme yapmak varlıkları ve bunu azaltır. :: Yükümlülükler
+Bir şirketin yıllık kâr raporu genellikle bu dış meslek mensubu tarafından incelenip onaylanır. :: Bağımsız denetçi
+Dört Büyük (Big Four) denetim firması: Deloitte, EY, KPMG ve bu. :: PwC (PricewaterhouseCoopers)
+Paranın alındığını teyit etmek için müşteriye verilen belge. :: Makbuz (tahsilat makbuzu)
+Kârını paylaşan iki veya daha fazla kişinin sahip olduğu işletme. :: Ortaklık (şahıs şirketi)
+Müşterilerin iade ettiği mallar bu hesaba kaydedilir. :: Satıştan iadeler
+Müşterinin veresiye değil hemen ödediği satışlar. :: Peşin satışlar
+Bu Kasa T-hesabında 5,000, 2,000 ve 1,500'ü tutan sol tarafa ___ tarafı denir. {img:acct-t-account.svg} :: Borç
+Bu başabaş grafiğinde hangi çizgi toplam geliri gösterir? {img:acct-break-even.svg} :: A
+## 200
+Varlıklar eksi yükümlülükler. :: Net varlıklar (özkaynağa eşittir)
+Brüt kârın hasılata bölümü. :: Brüt kâr marjı
+Net kârın hasılata bölümü. :: Net kâr marjı
+Dönen varlıkların kısa vadeli yükümlülüklere bölümü. :: Cari oran
+Dönen varlıklardan stoklar çıkarılıp kısa vadeli yükümlülüklere bölünmesi. :: Asit-test oranı (likidite oranı)
+Dönen varlıklar eksi kısa vadeli yükümlülükler. :: Net işletme sermayesi
+En eski malların ilk satıldığının varsayıldığı stok yöntemi. :: FIFO (ilk giren ilk çıkar)
+En yeni malların ilk satıldığının varsayıldığı stok yöntemi. :: LIFO (son giren ilk çıkar)
+IFRS'nin izin vermediği stok yöntemi. :: LIFO
+Tüm birimler için ortalama maliyet kullanan stok yöntemi. :: Ağırlıklı ortalama maliyet
+Her yıl aynı tutarı gider yazan amortisman yöntemi. :: Doğrusal (eşit tutarlı) yöntem
+Azalan defter değerine sabit bir yüzde uygulayan amortisman yöntemi. :: Azalan bakiyeler yöntemi
+Maliyet eksi birikmiş amortisman. :: Defter değeri (net defter değeri)
+Bir varlığın faydalı ömrü sonundaki tahmini değeri. :: Kalıntı değer (hurda değeri)
+Birikmiş amortisman gibi, başka bir hesabı azaltan hesap. :: Düzenleyici (karşı) hesap
+Tahmini şüpheli alacakları tutan düzenleyici varlık hesabı. :: Şüpheli alacaklar karşılığı
+Karşılık yöntemiyle değersiz bir alacağı silmek bu hesabı borçlandırır. :: Şüpheli alacaklar karşılığı
+Tedarikçiden gelen, iade edilen mallar için fiyat indirimini gösteren belge. :: Alacak dekontu (credit note)
+Alıcının malları iade ederken satıcıya gönderdiği belge. :: Borç dekontu (debit note)
+Dönem sonunda tahakkukları, peşin ödemeleri ve amortismanı kaydetmek için yapılan kayıtlar. :: Düzeltme kayıtları (dönem sonu kayıtları)
+Yeni dönemin başında geçen yılın bazı düzeltme kayıtlarını iptal eden kayıtlar. :: Ters kayıtlar
+Düzeltme kayıtları işlendikten sonraki bakiyeler listesi. :: Düzeltilmiş mizan
+Denk çıkan bir mizan bile, bir kaydın tamamen atlandığı bu hatayı gizleyebilir. :: Unutma (kayıt dışı bırakma) hatası
+Yanlış müşteri gibi, aynı türden yanlış bir hesabı borçlandırmak. :: İşlem (kayıt) hatası
+Onarımları makine olarak kaydetmek gibi, bir gideri varlık olarak kaydetmek. :: İlke hatası
+Ters taraflarda birbirini götüren iki eşit hata. :: Telafi eden (dengeleyici) hata
+Hata bulunurken mizanı denkleştirmek için kullanılan geçici hesap. :: Askı hesabı
+Mal satışından ve personel ödemelerinden doğan nakit akışları nakit akış tablosunun bu bölümüne girer. :: İşletme (esas) faaliyetleri
+Makine satın almak nakit akış tablosunun bu bölümüne girer. :: Yatırım faaliyetleri
+IFRS'ye göre borç almak veya temettü ödemek nakit akış tablosunun bu bölümüne girer. :: Finansman faaliyetleri (ödenen temettü işletme faaliyeti de olabilir)
+Nakit akış tablosuna net kârdan başlayıp nakit dışı kalemleri düzeltmek bu yöntemdir. :: Dolaylı yöntem
+Müşterilerden fiilen alınan ve tedarikçilere ödenen nakdi listelemek bu yöntemdir. :: Doğrudan yöntem
+Dolaylı yöntemde amortisman geri eklenir, çünkü bu değildir. :: Nakit çıkışı (nakit dışı giderdir)
+Dolaylı yöntemde alacaklardaki artış çıkarılır, çünkü bu henüz alınmamıştır. :: Nakit
+Faiz ve vergi öncesi kâr, genellikle bu dört harfle anılır. :: EBIT (FVÖK)
+Faiz, vergi, amortisman ve itfa öncesi kâr. :: EBITDA (FAVÖK)
+Maddi olmayan bir varlığın maliyetinin ömrü boyunca dağıtılması. :: İtfa
+Bir varlığın defter değerinden daha az etmesi nedeniyle defter değerinin düşürülmesi. :: Değer düşüklüğü
+Piyasa katılımcıları arasında olağan bir işlemde bir varlığın satışından elde edilecek fiyat. :: Gerçeğe uygun değer
+Stoklar maliyet ile bunun düşük olanıyla değerlenir. :: Net gerçekleşebilir değer
+Kendisini kontrol eden başka bir şirketin elinde hisseleri bulunan şirket. :: Bağlı ortaklık
+Bir bağlı ortaklığı kontrol eden şirket. :: Ana ortaklık (holding şirketi)
+Ana ortaklık ile bağlı ortaklıklarını tek bir işletme gibi birleştiren tablolar. :: Konsolide finansal tablolar
+Bağlı ortaklığın özkaynağının ana ortaklığa ait olmayan kısmı. :: Kontrol gücü olmayan paylar (azınlık payları)
+Yatırımcının önemli etkisinin olduğu, çoğu kez oy hakkının %20 ile %50'sine sahip olunan şirket. :: İştirak
+İştiraklerin muhasebeleştirilmesinde kullanılan yöntem. :: Özkaynak yöntemi
+IFRS standartlarını yayımlayan kurul. :: IASB (Uluslararası Muhasebe Standartları Kurulu)
+ABD'de US GAAP'i belirleyen kurul. :: FASB (Finansal Muhasebe Standartları Kurulu)
+Halka açık şirketlerin hesaplarını sunmasını zorunlu tutan ABD düzenleyicisi. :: SEC (Menkul Kıymetler ve Borsa Komisyonu)
+CMA harfleriyle bilinen Suudi sermaye piyasası düzenleyicisi. :: Sermaye Piyasası Kurumu (Capital Market Authority)
+Suudi Arabistan'ın menkul kıymetler borsası. :: Suudi Borsası (Tadawul)
+Hesapların gerçeğe uygun ve doğru bir görünüm sunduğunu söyleyen denetim görüşü türü. :: Olumlu (şartsız) görüş
+"Bir sorun dışında" hesapların doğru olduğunu söyleyen denetim görüşü. :: Şartlı görüş
+Hesapların hiç doğru olmadığını söyleyen denetim görüşü. :: Olumsuz görüş
+Herhangi bir görüş verecek kadar kanıt toplayamayan denetçi bunu verir. :: Görüş bildirmekten kaçınma
+Denetçiler, hesapların "gerçek ve ___ bir görünüm" (true and fair view) sunduğunu söyler. :: Dürüst (fair)
+Enron skandalından sonra şirket raporlamasını sıkılaştırmak için çıkarılan 2002 tarihli ABD yasası. :: Sarbanes-Oxley Yasası
+2001'deki çöküşü denetçisi Arthur Andersen'i de batıran enerji şirketi. :: Enron
+2002'deki muhasebe hilesinde olağan hat maliyetlerini aktifleştiren ABD telekom şirketi. :: WorldCom
+Bir maliyeti gider yerine varlık olarak işlemeye bu denir. :: Aktifleştirme
+Bir varlığın maliyeti, fiyatına ek olarak onu çalışır hâle getirmek için yapılan bu maliyetleri içerir. :: Doğrudan ilişkilendirilebilen maliyetler (nakliye, kurulum)
+%15 KDV dahil 1,150'lik bir mal satışında KDV tutarı. :: 150
+İşletmenin alışlarında ödediği ve genellikle geri talep edebildiği KDV. :: İndirilecek KDV
+İşletmenin satışlarında müşteriden aldığı KDV. :: Hesaplanan KDV
+İşletme vergi dairesine hesaplanan KDV eksi bunu öder. :: İndirilecek KDV
+Stokların bir yılda kaç kez satılıp yenilendiği. :: Stok devir hızı
+Müşterilerin ödeme yaptığı ortalama gün sayısı. :: Alacak tahsil süresi (DSO)
+Şirketin tedarikçilerine ödeme yaptığı ortalama gün sayısı. :: Borç ödeme süresi (DPO)
+Toplam yükümlülüklerin toplam özkaynağa bölümü. :: Borç/özkaynak oranı
+Net kârın toplam varlıklara bölümü. :: Aktif kârlılığı (ROA)
+Net kârın hissedarların özkaynağına bölümü. :: Özkaynak kârlılığı (ROE)
+Net kârın adi hisse sayısına bölümü. :: Hisse başına kâr (EPS)
+Hisse fiyatının hisse başına kâra bölümü. :: Fiyat/kazanç oranı (F/K oranı)
+ROE'nin marj, varlık devir hızı ve kaldıraç olarak ayrıştırılması bu şirketin adını taşır. :: DuPont
+Hiç gerçekleşmeyebileceği için yalnızca dipnotlarda gösterilen ödeme yükümlülüğü. :: Koşullu yükümlülük
+Zamanlaması veya tutarı belirsiz olan, ama muhtemel ve tahmin edilebilir bir yükümlülük. :: Karşılık
+Belirsiz bir gelecek olaya bağlı olan ve kayda alınmayan olası varlık. :: Koşullu varlık
+Yıl sonundan sonra olan ve yıl sonundaki koşullar hakkında ek kanıt sağlayan olaylar. :: Düzeltme gerektiren olaylar
+%6 basit faizle yarım yıllığına alınan 10,000'lik kredinin faizi. :: 300
+Zararların erken, kazançların ise ancak kesinleşince tanınması fikri. :: İhtiyatlılık (temkinlilik)
+Giderlerin, kazanılmasına yardım ettikleri gelirle aynı dönemde kaydedilmesi kavramı. :: Gelir-gider denkliği (eşleştirme) ilkesi
+Bilginin yalnızca hukuki biçimi değil ekonomik gerçekliği göstermesi fikri. :: Özün önceliği (biçim yerine öz)
+IFRS Kavramsal Çerçevesi'nde yararlı bilginin iki temel niteliği. :: İhtiyaca uygunluk ve gerçeğe uygun sunum
+Karşılaştırılabilirlik, doğrulanabilirlik, zamanında sunum ve anlaşılabilirliğe bu nitelikler denir. :: Destekleyici niteliksel özellikler
+Bir makinenin maliyeti 50,000, kalıntı değeri 5,000 ve ömrü 9 yıl. Doğrusal yöntemle yıllık amortisman. :: 5,000
+10,000'lik bir makineye %20 azalan bakiyeler yöntemi uygulanırsa ikinci yılın amortismanı. :: 1,600
+Bir varlık için şimdiye kadar ayrılmış tüm amortismanın toplamı. :: Birikmiş amortisman
+Bir varlığı defter değerinden yüksek bir fiyata satmak bunu doğurur. :: Elden çıkarma kazancı (satış kârı)
+Genel defterden ayrı tutulan, her müşterinin bakiyesinin kaydı. :: Müşteri alt defteri (alacaklar yardımcı defteri)
+Genel defterde bir alt defteri toplayan tek hesap. :: Kontrol hesabı
+Bir şirketin geri satın alıp elinde tuttuğu kendi hisselerinin adı. :: Geri alınmış paylar (hazine hisseleri)
+Mevcut hissedarlara yedeklerden bedelsiz verilen yeni hisseler. :: Bedelsiz sermaye artırımı (hisse senedi temettüsü)
+Mevcut hissedarlara payları oranında indirimli fiyatla sunulan hisseler. :: Rüçhan hakkı ile ihraç (bedelli sermaye artırımı)
+Adi hissedarlardan önce sabit temettü alan hisseler. :: İmtiyazlı hisseler
+Hisse senedinin üzerinde yazan değer; par değer de denir. :: Nominal değer
+Hisseler için nominal değerin üstünde alınan para bu hesaba gider. :: Hisse senedi ihraç primi
+Yıllık raporda yöneticilerin sonuçları tartıştığı bölüm; ABD'de MD&A denir. :: Yönetimin değerlendirmesi ve analizi
+Üç aylık sonuçları kapsayan rapor. :: Çeyrek dönem raporu (ara dönem raporu)
+Stoklar için ödeme yapılmasından müşterilerden nakit tahsiline kadar geçen süre. :: Nakit dönüşüm süresi (faaliyet döngüsü)
+ZATCA harfleriyle bilinen, zekât, vergi ve gümrük tahsil eden Suudi kurumu. :: Zekât, Vergi ve Gümrük Kurumu
+Denetçinin, kullanıcıların kararlarını etkileyecek hatalar için kullandığı eşik. :: Önemlilik
+Net kâr 500; 250 hisse. Hisse başına kâr. :: 2
+Hisse fiyatı 30; hisse başına kâr 2. F/K oranı. :: 15
+Her satıştan sonra stok kayıtlarını güncelleyen stok sistemi. :: Sürekli envanter sistemi
+Stokları yalnızca dönem sonunda sayan stok sistemi. :: Aralıklı envanter sistemi
+US GAAP'e göre kiracılar için kiralamalar finansal kiralama veya bu olarak sınıflandırılır. :: Faaliyet kiralaması
+IFRS 16'ya göre kiraya verenler kiralamaları hâlâ finansal kiralama veya bu olarak sınıflandırır. :: Faaliyet kiralaması
+Oy haklarının bu oranından fazlasına sahip olmanın önemli etki sağladığı varsayılır. :: 20%
+Bir şirketin faizini ödeyip ödeyemeyeceğini ölçen oran: FVÖK bölü faiz gideri. :: Faiz karşılama oranı
+FAVÖK'ü 200 ve net borcu 600 olan bir şirketin net borç/FAVÖK oranı. :: 3 kat
+Aynı işlemin farklı şirketlerce aynı şekilde raporlanması fikri. :: Karşılaştırılabilirlik
+Maliyet-fayda ilkesine göre bilgi, ancak faydaları bunu aşarsa sunulmalıdır. :: Maliyeti
+Bir şirketin hesaplarında 'Dağıtılmamış kârlar 400, sermaye 100, yeniden değerleme fazlası 50' yazıyor. Toplam özkaynak. :: 550
+Arap âlim İbn Haldun ﵀ devlet gelirleri ve vergilendirme hakkında bu ünlü kitapta yazdı. :: Mukaddime
+Brüt marjı %40 ve satışları 500 olan bir şirketin satışların maliyeti. :: 300
+2019'daki halka arzı o zamana kadarki dünyanın en büyüğü olan Suudi şirketi. :: Saudi Aramco
+2002'de çöken Beş Büyük denetim firması. :: Arthur Andersen
+Üçlü sorumluluğun (triple bottom line) üç bileşeni. :: İnsan, gezegen, kâr
+Bu bilançoda eksik olan özkaynak tutarı nedir? {img:acct-balance-sheet.svg} :: 30,000
+Bu başabaş grafiğinde hangi çizgi sabit maliyetleri gösterir? {img:acct-break-even.svg} :: C
+## 300
+Müşterilerle yapılan sözleşmelerden hasılata ilişkin IFRS standardı. :: IFRS 15
+IFRS 15 hasılat modelindeki adım sayısı. :: Beş
+IFRS 15 modelinin ilk adımı. :: Müşteriyle yapılan sözleşmenin belirlenmesi
+Bir sözleşmede ayrı bir mal veya hizmeti devretme taahhüdü. :: Edim yükümlülüğü
+IFRS 15'te fiyatın edim yükümlülüklerine bölüştürüldüğü adım. :: İşlem bedelinin dağıtılması
+İşlem bedeli, göreli tek başına ___ oranında dağıtılır. :: Satış fiyatları
+2019'da yürürlüğe giren kiralamalara ilişkin IFRS standardı. :: IFRS 16
+IFRS 16'ya göre kiracı, bir kira yükümlülüğü ve bu varlığı kaydeder. :: Kullanım hakkı varlığı
+IFRS 16'nın kiracılara tanıdığı iki muafiyet: kısa vadeli kiralamalar ve bunların kiralanması. :: Düşük değerli varlıklar
+Finansal araçlara ilişkin IFRS standardı. :: IFRS 9
+IFRS 9 değer düşüklüğü, eski "gerçekleşmiş zarar" modeli yerine bu modeli kullanır. :: Beklenen kredi zararı modeli
+IFRS 9'a göre finansal varlıkların üç sınıfı: itfa edilmiş maliyet, FVOCI ve bu. :: Gerçeğe uygun değer farkı kâr/zarara yansıtılan (FVTPL)
+Nakit akışlarının yalnızca anapara ve faiz ödemelerinden oluşup oluşmadığına dair IFRS 9 testi. :: SPPI testi
+İşletme birleşmelerine ilişkin IFRS standardı. :: IFRS 3
+Konsolide finansal tablolara ilişkin IFRS standardı. :: IFRS 10
+IFRS 10'da kontrolün üç unsuru: güç, değişken getirilere maruz kalma ve bu. :: Getirileri etkilemek için gücü kullanabilme (güç ile getiri arasındaki bağ)
+Gerçeğe uygun değer ölçümüne ilişkin IFRS standardı. :: IFRS 13
+Gerçeğe uygun değer hiyerarşisinde 1. seviye girdiler bunlardır. :: Aynı varlıklar için aktif piyasalarda kote fiyatlar
+Gerçeğe uygun değer hiyerarşisinde 3. seviye girdiler bunlardır. :: Gözlemlenemeyen girdiler
+2023'te IFRS 4'ün yerini alan sigorta sözleşmelerine ilişkin IFRS standardı. :: IFRS 17
+Stoklara ilişkin IAS standardı. :: IAS 2
+Maddi duran varlıklara ilişkin IAS standardı. :: IAS 16
+Varlıklarda değer düşüklüğüne ilişkin IAS standardı. :: IAS 36
+Karşılıklar, koşullu yükümlülükler ve koşullu varlıklara ilişkin IAS standardı. :: IAS 37
+Maddi olmayan duran varlıklara ilişkin IAS standardı. :: IAS 38
+Gelir vergilerine ilişkin IAS standardı. :: IAS 12
+Nakit akış tablosuna ilişkin IAS standardı. :: IAS 7
+Hisse başına kazanca ilişkin IAS standardı. :: IAS 33
+İlişkili taraf açıklamalarına ilişkin IAS standardı. :: IAS 24
+IAS 38'e göre araştırma maliyetleri bu şekilde işlenir. :: Gider yazılır
+IAS 38'e göre katı kriterleri karşılayan geliştirme maliyetleri bu şekilde işlenir. :: Aktifleştirilir
+Diğer varlıklardan büyük ölçüde bağımsız nakit girişi yaratan varlık grubu. :: Nakit yaratan birim
+Şerefiye en az bu sıklıkta değer düşüklüğü testine tabi tutulmalıdır. :: Yılda bir kez
+İşletme birleşmesinde edinilen şerefiye IFRS'ye göre itfa edilmez, bunun yerine şuna tabi tutulur. :: Değer düşüklüğü testi
+Bir satın almada net varlıkların gerçeğe uygun değerinden daha az ödemek bunu doğurur. :: Pazarlıklı satın alma kazancı (negatif şerefiye)
+Defter değerleri ile vergi matrahları arasındaki farkların vergi etkisi. :: Ertelenmiş vergi
+Gelecekte vergilendirilebilir tutar yaratacak bir fark bunu doğurur. :: Ertelenmiş vergi yükümlülüğü
+Tahvilleri nakit akışlarının ilk efektif faiz oranıyla bugünkü değerinden ölçen yöntem. :: İtfa edilmiş maliyet (etkin faiz yöntemi)
+Nominal değerinin altında ihraç edilen tahvil böyle ihraç edilmiştir. :: İskontolu
+Yeniden değerleme artışları gibi kârı atlayıp doğrudan özkaynağa giden kazanç ve kayıplar. :: Diğer kapsamlı gelir (DKG)
+Arazi ve binaların gerçeğe uygun değerle izlenmesine izin veren IAS 16 modeli. :: Yeniden değerleme modeli
+Bir gayrimenkuldeki yeniden değerleme artışı buna alacak kaydedilir. :: Yeniden değerleme fazlası (DKG'de)
+Kira geliri elde etmek veya değer artışı için tutulan gayrimenkul. :: Yatırım amaçlı gayrimenkul
+Yatırım amaçlı gayrimenkullere ilişkin IAS standardı. :: IAS 40
+Satılmakta veya kapatılmakta olan ve ayrı gösterilen faaliyet. :: Durdurulan faaliyet
+Satış amaçlı elde tutulan duran varlıklar ve durdurulan faaliyetlere ilişkin IFRS standardı. :: IFRS 5
+Satış amaçlı elde tutulan varlıklar defter değeri ile bunun düşük olanıyla ölçülür. :: Satış maliyetleri düşülmüş gerçeğe uygun değer
+Faaliyet bölümlerine ilişkin IFRS standardı. :: IFRS 8
+IFRS 8'de bölümler, faaliyetlerle ilgili karar almaya yetkili merciin incelediklerine göre belirlenir; bu yaklaşımın adı. :: Yönetim yaklaşımı
+Muhasebe politikaları, tahminlerdeki değişiklikler ve hatalara ilişkin IAS standardı. :: IAS 8
+Muhasebe politikasındaki bir değişiklik bu şekilde uygulanır. :: Geriye dönük olarak
+Faydalı ömür gibi bir muhasebe tahminindeki değişiklik bu şekilde uygulanır. :: İleriye dönük olarak
+Önceki döneme ait bir hata bu şekilde düzeltilir. :: Geriye dönük olarak (karşılaştırmalılar yeniden düzenlenerek)
+Özellikli bir varlığın inşasındaki borçlanma maliyetleri bu şekilde işlenmelidir. :: Aktifleştirilir
+Çalışanlara sağlanan faydalara ilişkin IAS standardı. :: IAS 19
+İşverenin maaşa dayalı belirli bir emekli aylığı taahhüt ettiği emeklilik planı. :: Tanımlanmış fayda planı
+İşverenin yalnızca sabit katkı payı ödediği emeklilik planı. :: Tanımlanmış katkı planı
+Hisse bazlı ödemelere ilişkin IFRS standardı. :: IFRS 2
+Kur değişimlerinin etkilerine ilişkin IAS standardı. :: IAS 21
+Bir işletmenin faaliyet gösterdiği temel ekonomik çevrenin para birimi. :: Fonksiyonel para birimi
+Finansal tabloların sunulduğu para birimi. :: Sunum para birimi
+Yabancı bir bağlı ortaklığın hesaplarının çevriminden doğan kazanç ve kayıplar buraya gider. :: Diğer kapsamlı gelir (yabancı para çevrim yedeği)
+Daha küçük özel şirketler için IFRS versiyonu. :: KOBİ'ler için IFRS (IFRS for SMEs)
+IFRS Vakfı'nın sürdürülebilirlik açıklama standartlarını belirlemek için 2021'de kurduğu kurul. :: ISSB (Uluslararası Sürdürülebilirlik Standartları Kurulu)
+2023'te yayımlanan ilk iki ISSB standardı. :: IFRS S1 ve IFRS S2
+IFRS S2 bu konudaki açıklamalarla ilgilidir. :: İklimle ilgili riskler
+Konsolidasyonda yalnızca ana ortaklığın sahiplik paylarının önemli olduğunu savunan teori. :: Ana ortaklık teorisi (mülkiyet teorisi)
+Konsolidasyonda grup şirketleri arasındaki satışların çıkarılmasına bu denir. :: Grup içi işlemlerin elimine edilmesi
+Grup içinde satılan ama yıl sonunda hâlâ stokta bulunan mallardan doğan kâr. :: Gerçekleşmemiş kâr (gerçekleşmemiş kâr karşılığı)
+Tarafların net varlıklar üzerinde hak sahibi olduğu müşterek düzenleme. :: İş ortaklığı (joint venture)
+IFRS 11'e göre iş ortaklıkları için kullanılan yöntem. :: Özkaynak yöntemi
+Tarafların varlıklar üzerinde hak ve yükümlülüklerden sorumluluk sahibi olduğu müşterek düzenleme. :: Müşterek faaliyet
+Sahibine, yükümlülükler düşüldükten sonra varlıklarda kalan payı veren finansal araç. :: Özkaynak aracı
+Nakit olarak geri alınması zorunlu olan imtiyazlı hisse bu şekilde sınıflandırılır. :: Finansal yükümlülük
+Opsiyonların ve dönüştürülebilir menkul kıymetlerin hisse başına kâr üzerindeki ek etkisi. :: Sulandırma (sulandırılmış hisse başına kâr)
+Hisse opsiyonlarını sulandırılmış hisse başına kâra dahil etmek için kullanılan yöntem. :: Hazine hissesi yöntemi
+Stok: 10'dan 100 birim ve 12'den 100 birim; 150 birim satıldı. FIFO'ya göre dönem sonu stok değeri. :: 600
+Aynı alışlar: 10'dan 100, 12'den 100, 150 satıldı. Ağırlıklı ortalamaya göre dönem sonu stok değeri. :: 550
+Beş orandan iflası tahmin eden Altman modeli. :: Altman Z-skoru
+Sonuçları yıllar içinde daha düzgün göstermek için muhasebe tercihlerini kullanmak. :: Kâr yönetimi (kâr düzleştirme)
+Mallar sevk edilmeden önce satışları kaydetme hilesi. :: Erken hasılat tanıma (kanal doldurma benzer bir hiledir)
+Satışları şişirmek için yıl sonunda distribütörlere fazladan mal göndermek. :: Kanal doldurma (channel stuffing)
+Sarbanes-Oxley ile kurulan, halka açık şirketler için denetim standartlarını belirleyen ABD kurumu. :: PCAOB (Halka Açık Şirketler Muhasebe Gözetim Kurulu)
+Sarbanes-Oxley'in yönetimin iç kontrol hakkında rapor vermesini zorunlu kılan bölümü. :: Section 404 (Bölüm)
+Denetim riski modeli: denetim riski = doğal risk x kontrol riski x bu. :: Tespit riski
+Müşterilere bakiyelerini teyit için mektup gönderme denetim prosedürü. :: Dış teyit (mutabakat mektubu)
+Denetçinin tek tek işlemleri ve bakiyeleri test etmesi. :: Maddi doğrulama prosedürü
+Denetçinin kontrollerin işleyip işlemediğini test etmesi. :: Kontrol testi
+Varlıkların onaylanması, kaydedilmesi ve muhafazasının farklı kişilere ayrılması. :: Görevler ayrılığı
+Beş bileşenli, 1992 tarihli iç kontrol çerçevesi. :: COSO çerçevesi
+Beş COSO bileşeni: kontrol ortamı, risk değerlendirmesi, kontrol faaliyetleri, bilgi ve iletişim ve bu. :: İzleme faaliyetleri
+Faaliyetlerden elde edilen nakit akışının kısa vadeli yükümlülüklere oranı. :: Faaliyet nakit akışı oranı
+Faaliyetlerden elde edilen nakit eksi yatırım harcamaları. :: Serbest nakit akışı
+Dönem başı ve dönem sonu dağıtılmamış kârları birbirine bağlayan denklem. :: Dönem başı dağıtılmamış kâr + kâr - temettü = dönem sonu dağıtılmamış kâr
+Nakit 50, alacaklar 80, stoklar 70 ve kısa vadeli yükümlülükler 100. Cari oran. :: 2
+Hasılat 2,000; ortalama toplam varlıklar 1,000. Aktif devir hızı. :: 2 kat
+Net kâr 120; özkaynak 600. Özkaynak kârlılığı. :: 20%
+%25 azalan bakiyeler yöntemiyle amortismana tabi 4,000'lik bir varlık. İki yıl sonraki defter değeri. :: 2,250
+Aralıklı envanter sistemi kullanan bir şirkette, mal alındığında borçlandırılan ve malların maliyetini kaydeden hesap. :: Alışlar
+Müşteriye iade hakkı tanıyarak mal satmak, IFRS 15'e göre bu tahmini gerektirir. :: Değişken bedel (iade yükümlülüğü)
+Satıcının malları alıcı adına hâlâ elinde tuttuğu satış. :: Faturala ve tut (bill-and-hold) düzenlemesi
+Uzun bir inşaat sözleşmesinde iş ilerledikçe tanınan hasılat bu şekilde tanınır. :: Zamana yayılı olarak
+Girdi yöntemi ilerlemeyi, katlanılan maliyetlerin bunlara oranıyla ölçer. :: Toplam beklenen maliyetler
+IFRS 15'e göre bir sadakat puanı satma taahhüdü böyle işlenir. :: Ayrı bir edim yükümlülüğü (önemli hak)
+Malları müşteriye devretmeden önce kontrol eden ve hasılatı brüt kaydeden taraf. :: Asil (principal)
+Malların başkası tarafından tedarikini ayarlayan ve yalnızca komisyonunu kaydeden taraf. :: Aracı (acente)
+XBRL formatı bunun için kullanılır. :: Elektronik (makinece okunabilir) finansal raporlama
+1494'te çift taraflı kayıt sisteminin ilk basılı tanımını yayımlayan İtalyan rahip. :: Luca Pacioli
+SOCPA harfleriyle bilinen, Krallık için muhasebe standartlarını belirleyen Suudi kurumu. :: Suudi Yeminli ve Profesyonel Muhasebeciler Örgütü (SOCPA)
+ACCA harfleriyle bilinen İngiliz yeminli muhasebeciler kuruluşu. :: Association of Chartered Certified Accountants (ACCA)
+Suudi Arabistan'ın Aralık 2021'den itibaren uygulanan elektronik fatura sistemine genellikle bu ad verilir. :: FATOORAH (e-fatura)
+%10 faizle bir yıl sonra alınacak 1,000'in bugünkü değeri. :: 909.09
+Bir şirket bir varlığın faydalı ömrünü 10 yıldan 8 yıla değiştiriyor. Bu tür bir değişikliği raporlar. :: Muhasebe tahmini değişikliği
+IFRS'ye göre şerefiyedeki bir değer düşüklüğü zararı kaç kez geri çevrilebilir? :: Hiçbir zaman
+Piyasa değerinin özkaynağın defter değerine oranı. :: Piyasa değeri/defter değeri oranı (PD/DD)
+%8 ile 1,000'lik sürekli bir ödemenin (perpetüite) bugünkü değeri. :: 12,500
+Cebir kitabında miras hesaplamalarına uzun bir bölüm ayıran 9. yüzyıl Bağdat âlimi. :: Harezmî (el-Hârizmî)
+Muhasebeyi "iş dünyasının dili" diye tanımladığı sıkça aktarılan yatırımcı. :: Warren Buffett (söz yaygın olarak ona atfedilir)
+Bir şirketin temettüyü yalnızca bunlardan ödeyebileceği kuralı. :: Dağıtılabilir kârlar (dağıtılmamış kârlar)
+Bu Kasa T-hesabının bakiyesi nedir ve borç mu alacak bakiyesi mi? {img:acct-t-account.svg} :: 4,300 borç
+Bu başabaş grafiğinde başabaş için kaç birim satılmalıdır? {img:acct-break-even.svg} :: 5,000 birim
+A çizgisi bir makinenin doğrusal amortismana göre defter değerini gösteriyor. Yıllık amortisman gideri nedir? {img:acct-depreciation.svg} :: 2,000 riyal
+## 400
+Ocak 2023'te yürürlüğe giren Suudi Şirketler Kanunu bu yıl çıkarıldı. :: 2022
+Suudi zekât kurallarına göre bir şirketin zekât matrahına uygulanan zekât oranı. :: 2.5% (Miladi yıl esasına göre 2.5775%)
+Bir şirket kârının yabancı payına uygulanan Suudi kurumlar vergisi oranı. :: 20%
+Suudi Arabistan'ın yerleşik olmayan kişiye ödenen temettüler üzerindeki stopaj oranı. :: 5%
+Ocak 2023'te başlayan ve mükelleflerin sistemlerini ZATCA'ya bağlayan e-fatura aşaması. :: İkinci aşama (entegrasyon aşaması)
+ZATCA'nın e-fatura entegrasyon platformuna verdiği ad. :: FATOORA platformu
+Suudi halka açık şirketleri IFRS'yi bu kurumun onayladığı haliyle uygular. :: SOCPA
+2020'de 1.9 milyar euroluk nakdin muhtemelen hiç var olmadığını kabul eden Alman ödeme şirketi. :: Wirecard
+2018'deki çöküşü denetçisi KPMG'nin eleştirilmesine yol açan İngiliz inşaat şirketi. :: Carillion
+Kurucusu 2009'da büyük bir muhasebe hilesini itiraf eden Hint bilişim şirketi. :: Satyam Computer Services
+2003'teki çöküşü 14 milyar euroluk bir açığı ortaya çıkaran İtalyan süt ürünleri şirketi. :: Parmalat
+2013 entegre raporlama çerçevesinin altı sermayesi: finansal, üretilmiş, entelektüel, insan, sosyal ve ilişki ve bu. :: Doğal sermaye
+SEC'i kuran 1934 tarihli ABD yasası. :: Securities Exchange Act of 1934 (Menkul Kıymetler Borsası Yasası)
+IFRS 15'in karşılığı olan hasılat standardını belirleyen ABD düzenlemesi. :: ASC 606
+IFRS 16'nın karşılığı olan ABD kiralama standardı. :: ASC 842
+Zımni faiz oranı bilinmediğinde kiracının kira ödemelerini iskonto etmek için kullandığı oran. :: Alternatif borçlanma faiz oranı
+IFRS 9'da kredi riski önemli ölçüde artmış ama kredi değer düşüklüğüne uğramamış finansal varlıkların aşaması. :: 2. Aşama
+IFRS 9'a göre 1. Aşama varlıklar, bu kadar aylık beklenen kredi zararına eşit bir zarar karşılığı taşır. :: 12
+2. ve 3. Aşama varlıklar bu beklenen kredi zararlarına eşit karşılık taşır. :: Ömür boyu beklenen kredi zararları
+IFRS 9 riskten korunma muhasebesi türleri: gerçeğe uygun değer riskinden korunma, nakit akış riskinden korunma ve bu. :: Yurt dışındaki işletmeye ilişkin net yatırım riskinden korunma
+Nakit akış riskinden korunmanın etkin kısmındaki kazançlar önce buraya gider. :: Nakit akış riskinden korunma yedeği (DKG)
+Bir ana sözleşmeyi türev özellikle birleştiren sözleşme. :: Hibrit sözleşme (saklı türev)
+Edinilen işletmeyi edinim tarihinde gerçeğe uygun değerle kaydeden konsolidasyon yöntemi. :: Satın alma yöntemi
+Kontrol gücü olmayan payları gerçeğe uygun değerle ölçmek bu tür şerefiye verir. :: Tam şerefiye
+Kontrol gücü olmayan payları net varlıklardaki payıyla ölçmek bu tür şerefiye verir. :: Kısmi şerefiye
+Aşamalı olarak gerçekleşen bir işletme birleşmesi eski payı gerçeğe uygun değerle yeniden ölçer; buna denir. :: Aşamalı satın alma
+Bir satın almadan sonra geçici tutarların düzeltilebildiği en fazla bir yıllık süre. :: Ölçüm dönemi
+Bireysel finansal tablolara ilişkin IAS standardı. :: IAS 27
+İştirakler ve iş ortaklıklarındaki yatırımlara ilişkin IAS standardı. :: IAS 28
+Diğer işletmelerdeki paylara ilişkin açıklamalar hakkındaki IFRS standardı. :: IFRS 12
+2027'den itibaren IAS 1'in yerini alarak tek tip bir temel finansal tablo formatı getiren IFRS standardı. :: IFRS 18
+IFRS 18 iki yeni zorunlu ara toplam ekler: faaliyet kârı ve bu. :: Finansman ve gelir vergileri öncesi kâr
+IFRS 18, bu harflerle bilinen yönetim tanımlı performans ölçülerinin açıklanmasını ister. :: MPMs
+2024'te yayımlanan, kamuya hesap verme yükümlülüğü olmayan bağlı ortaklıklar için azaltılmış açıklamalara izin veren IFRS standardı. :: IFRS 19
+IFRS'nin ilk kez uygulanmasına ilişkin standart. :: IFRS 1
+IFRS 9'un beklenen zarar yaklaşımına benzeyen ABD kredi zararı modeli. :: CECL (cari beklenen kredi zararı)
+Beklenen kredi zararı = temerrüt olasılığı x temerrüt hâlinde kayıp x bu. :: Temerrüt tutarı (EAD)
+Kimin kontrol ettiğine karar verirken oy haklarının ana etken olmadığı şekilde tasarlanmış işletme. :: Yapılandırılmış işletme (özel amaçlı işletme)
+Enron'un borçları bilanço dışında saklamak için kullandığı yapılar. :: Özel amaçlı işletmeler (SPE)
+Bir kiralama, bunların neredeyse tamamını devrediyorsa kiraya veren için finansal kiralamadır. :: Sahipliğe ilişkin riskler ve getiriler
+Zararlara ilişkin ertelenmiş vergi varlıkları ancak bu muhtemelse kayda alınır. :: Gelecekte vergilendirilebilir kâr
+Şerefiyenin ilk kayda alınmasından doğan ertelenmiş vergi yükümlülüğü böyledir. :: Kayda alınmaz (ilk kayda alma istisnası)
+Geçici farklar, defter değeri bundan farklı olduğunda ortaya çıkar. :: Vergi matrahı (vergiye esas değer)
+IAS 19'a göre tanımlanmış fayda planlarındaki yeniden ölçüm kazanç ve kayıpları buraya gider. :: Diğer kapsamlı gelir
+Çalışanların hak ettiği gelecekteki emeklilik ödemelerinin bugünkü değeri. :: Tanımlanmış fayda yükümlülüğü
+Tanımlanmış fayda yükümlülüklerini ölçmek için kullanılan yöntem. :: Öngörülen birim kredi yöntemi
+1'e 3 hisse bölünmesi hisse sayısını üçe katlar ve hisse başına kârın karşılaştırmalı tutarlarını bu şekilde değiştirir. :: Yeniden düzenlenir (üçe bölünür)
+Yılın ortasında 600 hisselik ihraçla 1,000 hisse 1,600'e çıkarsa ağırlıklı ortalama hisse sayısı. :: 1,300
+Dönüştürülebilir tahvil bir yükümlülük ve bu bileşene ayrılır. :: Özkaynak bileşeni
+Beneish M-skoru bunu tespit etmek için kullanılır. :: Kâr manipülasyonu
+Benford yasası denetimde bunu fark etmek için kullanılır. :: Olağandışı rakam örüntüleri (olası hile)
+Benford yasasına göre ilk basamak olarak 1 yaklaşık bu sıklıkta görülür. :: 30% (30.1%)
+IAASB'nin yayımladığı denetim standartları. :: ISA'lar (Uluslararası Denetim Standartları)
+Denetçi görüşüne ilişkin ISA. :: ISA 700
+Kilit denetim konularının bildirilmesini zorunlu kılan ISA. :: ISA 701
+Kilit denetim konuları bu şirketlerin denetimlerinde raporlanır. :: Halka açık (borsada işlem gören) işletmeler
+İşletmenin sürekliliğine ilişkin ISA. :: ISA 570
+Denetçinin hileyle ilgili sorumluluklarına ilişkin ISA. :: ISA 240
+Bir dikkat çekilen husus (emphasis of matter) paragrafı, hesaplarda bu şekilde ele alınmış bir konuya dikkat çeker. :: Hesaplarda sunulmuş veya açıklanmış
+IESBA kuralları meslek mensubu muhasebeciler için bunları belirler. :: Etik (Etik Kurallar)
+IESBA kurallarındaki beş temel ilke: dürüstlük, tarafsızlık, mesleki yeterlilik ve özen, gizlilik ve bu. :: Mesleki davranış
+Denetçi kendi işini incelediğinde bağımsızlığa yönelik tehdit. :: Kendi kendini denetleme tehdidi
+Denetçi uzun süreli bir müşteriye fazla yakınlık duyduğunda oluşan tehdit. :: Yakınlık tehdidi
+AB'de kamu yararını ilgilendiren kuruluşların denetim firmaları (uzatmalar hariç) en fazla bu kadar yıl sonra değişmelidir. :: 10
+Yılda 8 kez stok devri, stokun yaklaşık bu kadar gün elde tutulduğu anlamına gelir. :: 45 ila 46 gün (365/8)
+Alacak tahsil süresi 30, stokta kalma süresi 60, borç ödeme süresi 40 gün. Nakit dönüşüm süresi. :: 50 gün
+Bir şirketin başkasının borcuna garanti vermesinden doğan bilanço dışı yükümlülüğün adı. :: Finansal garanti
+Belirli bir anda tanınan hasılat, bunun müşteriye devredilmesini gerektirir. :: Kontrol
+IFRS 15'teki kontrol devri göstergeleri arasında yasal mülkiyet, fiziki zilyetlik ve bu vardır. :: Mevcut ödeme hakkı (veya riskler ve getiriler ya da müşteri kabulü)
+Önemli bir finansman bileşeni içeren bir sözleşmenin hasılatı buna göre düzeltilir. :: Paranın zaman değeri
+Kolaylaştırıcı uygulama, ödeme ile devir bu süre içindeyse finansmanı göz ardı etmeye izin verir. :: Bir yıl
+Vergisiz bir dünyada 400 amortisman ayrılmış 1,000'lik bir makine 700'e satılırsa sonuç. :: 100 kazanç
+IFRS 3'ün zorunlu tuttuğu, birleşmede yalnızca bir işletmenin edinen olarak kabul edildiği muhasebe yaklaşımı. :: Satın alma yöntemi (çıkarların birleşmesi yok)
+2001'de kaldırılan, defter değerlerini birleştiren eski ABD birleşme yöntemi. :: Çıkarların birleşmesi (pooling of interests)
+İslam devlet maliyesinde kullanılan muhasebe defterleri için 14. yüzyıldan Farsça kelime. :: Defter
+İslam döneminde siyakat yazısıyla yapılan muhasebe yöntemi bu idari sistemde kullanılırdı. :: Divan (devlet muhasebesi)
+Merkezi Bahreyn'de bulunan, İslami finans kuruluşları için şer'i ve muhasebe standartları yayımlayan kuruluş. :: AAOIFI
+30 gün iade hakkıyla yapılan ve malların %5'inin geri gelmesi beklenen satışta hasılat bu oran için kaydedilir. :: 95% (geri kalanı için iade yükümlülüğü ile)
+Başlangıçta zarar etmesi beklenen bir sigorta sözleşmeleri grubu için IFRS terimi. :: Ekonomik açıdan dezavantajlı (ağır yüklü) grup
+Faaliyet kârının kullanılan sermayeye oranı. :: ROCE (kullanılan sermayenin getirisi)
+Kullanılan sermaye genellikle toplam varlıklar eksi budur. :: Kısa vadeli yükümlülükler
+Stoklar 100'den 140'a yükseldi, satışların maliyeti 720. Yılın alışları. :: 760
+IAASB ve IESBA'yı destekleyen Uluslararası Muhasebeciler Federasyonu bu harflerle bilinir. :: IFAC
+İşletmenin sürekliliği hakkında önemli bir belirsizlik olduğunda eklenen denetim görüşü paragrafı. :: İşletmenin sürekliliğine ilişkin önemli belirsizlik
+Şirketten yöneticilere borç verip bunu gizleme hilesinin adı. :: Açıklanmamış ilişkili taraf kredileri
+IFRS'de, elden çıkarma maliyetleri düşülmüş gerçeğe uygun değer ile kullanım değerinden yüksek olanı. :: Geri kazanılabilir tutar
+Suudi halka açık şirketler bu yıl tam IFRS'ye (SOCPA onaylı) geçti. :: 2017
+Yüksek enflasyonlu ekonomilere ilişkin IAS standardı. :: IAS 29
+Borçlanma maliyetlerine ilişkin IAS standardı. :: IAS 23
+Devlet teşviklerine ilişkin IAS standardı. :: IAS 20
+Raporlama döneminden sonraki olaylara ilişkin IAS standardı. :: IAS 10
+IAS 16'nın gerektirdiği gibi, bir varlığın faydalı ömrü farklı olan her önemli parçasının ayrı ayrı amortismana tabi tutulması. :: Bileşen bazlı amortisman
+Tarımsal faaliyetler ve canlı varlıklara ilişkin IAS standardı. :: IAS 41
+Maden kaynaklarının araştırılması ve değerlendirilmesine ilişkin IFRS standardı. :: IFRS 6
+Finansal araçların yükümlülük veya özkaynak olarak sunulmasına ilişkin IAS standardı. :: IAS 32
+Finansal araçlara ilişkin açıklamalar hakkındaki IFRS standardı. :: IFRS 7
+Denetim kanıtıyla ilgili ISA. :: ISA 500
+Denetçi görüşünün değiştirilmesine (şartlı, olumsuz, görüş bildirmekten kaçınma) ilişkin ISA. :: ISA 705
+IAS 10'a göre raporlama tarihinden sonra ilan edilen temettü yıl sonunda böyle işlenir. :: Yükümlülük olarak kaydedilmez (dipnotta açıklanır)
+IAS 37'ye göre kaynak çıkışı bu durumda "muhtemel" sayılır. :: Gerçekleşme ihtimali gerçekleşmeme ihtimalinden yüksekse
+Bu başabaş grafiğinde 10,000 birim satıldığında kâr nedir? {img:acct-break-even.svg} :: 20,000 riyal
+Bir çizgi doğrusal amortismanı, diğeri çift azalan bakiyeler yöntemini gösteriyor. Hangi harf çift azalan bakiyelerdir? {img:acct-depreciation.svg} :: B
+Bu bilançoda dönen varlıklar nakit ve stoklardır; tek kısa vadeli yükümlülük ticari borçlardır. Cari oran nedir? {img:acct-balance-sheet.svg} :: 2.5
+## 500
+Saudi Aramco'nun Aralık 2019'daki halka arzı, ek satış (greenshoe) dahil yaklaşık bu kadar ABD doları topladı. :: 29.4 milyar (ek satış öncesi 25.6 milyar)
+AAOIFI'nin murabaha için finansal muhasebe standardının numarası. :: FAS 28 (eski adıyla FAS 2)
+AAOIFI'nin 2021'de yürürlüğe giren icâre standardı. :: FAS 32
+AAOIFI'nin zekâta ilişkin muhasebe standardı. :: FAS 9
+AAOIFI'nin yatırım hesaplarına (kısıtsız ve kısıtlı) ilişkin 2018 standardı. :: FAS 27
+Cenova'dan 1340 tarihli İtalyan tüccar defteri, bunun günümüze ulaşan en eski örnekleri arasındadır. :: Çift taraflı kayıt sistemi
+1887'de Amerikan Kamu Muhasebecileri Derneği'nin kurulması bu modern kuruluşa yol açtı. :: AICPA (Amerikan Yeminli Mali Müşavirler Enstitüsü)
+1854'te bu şehirde resmi statü alan ilk profesyonel muhasebe kuruluşu. :: Edinburgh (Society of Accountants in Edinburgh)
+Şirketlerin hesaplarını ilk kez denetletmesini zorunlu kılan 1844 tarihli İngiliz yasası. :: Joint Stock Companies Act 1844 (Anonim Şirketler Yasası)
+IASB'nin öncülü IASC bu yıl kuruldu. :: 1973
+IASB bu yıl IASC'nin yerini aldı. :: 2001
+Avrupa Birliği halka açık şirketlerin konsolide hesaplarında bu yıldan itibaren IFRS kullanmasını zorunlu kıldı. :: 2005
+Lehman Brothers'ın 2008'de çeyrek sonlarında 50 milyar dolarlık borcu gizlemek için kullandığı muhasebe tekniği. :: Repo 105
+2020'de yaklaşık 2.2 milyar yuanlık satışı uydurduğunu kabul eden Çinli kahve zinciri. :: Luckin Coffee
+CEO'sunun istifasına yol açan Toshiba muhasebe skandalı bu yıl ortaya çıktı. :: 2015
+2014'te tedarikçi gelirlerini erken kaydederek kârını 263 milyon sterlin fazla gösteren İngiliz perakendeci. :: Tesco
+2017'deki sadeleştirmeden sonra US GAAP'e göre şerefiye değer düşüklüğü testindeki adım sayısı. :: Bir (ikinci adım testi kaldırıldı)
+IAS 36'ya göre kullanım değeri için iskonto oranı bu tür bir orandır. :: Vergi öncesi
+IFRS 16'daki uyarlanmış geriye dönük yaklaşım, ilk uygulama tarihinde bunu düzeltir. :: Dönem başı dağıtılmamış kârlar (karşılaştırmalılar yeniden düzenlenmez)
+IFRS 17'de bir sigorta sözleşmeleri grubundaki kazanılmamış kâr. :: Sözleşmeye dayalı hizmet marjı (CSM)
+IFRS 17'de kısa sözleşmeler için basitleştirilmiş yaklaşım. :: Prim dağıtım yaklaşımı (PAA)
+IFRS 17'de doğrudan katılım özellikli katılımlı sözleşmeler için kullanılan model. :: Değişken ücret yaklaşımı
+IFRS 17 genel modelinin diğer adı. :: Yapı taşı yaklaşımı (building block approach)
+IFRS 9 riskten korunma muhasebesi ekonomik bir ilişki, baskın olmayan kredi riski ve tutarlı bir ___ gerektirir. :: Korunma oranı
+Muhasebe uyumsuzluğunu gidermek için bir finansal varlığın FVTPL olarak tanımlanmasına izin veren seçeneğin adı. :: Gerçeğe uygun değer opsiyonu
+IFRS 9'a göre FVOCI olarak tanımlanan özkaynak yatırımlarındaki kazançlar satıldığında şöyle işlenir. :: Asla kâr veya zarara aktarılmaz (recycle edilmez)
+LIBOR'un yerini alan gösterge faiz reformu bu IFRS değişikliklerini tetikledi. :: IBOR reformu değişiklikleri (1. ve 2. Aşama)
+LIBOR panelinin çoğu vade için yayımlanması bu yılın sonunda durdu. :: 2021
+LIBOR'un yerini alan ABD doları faiz oranı. :: SOFR (Teminatlı Gecelik Finansman Oranı)
+OECD'nin küresel asgari vergisi (İkinci Sütun) bu asgari efektif oranı belirler. :: 15%
+IAS 12, 2023'te bunun için ertelenmiş vergiden geçici bir istisna tanıyacak şekilde değiştirildi. :: İkinci Sütun tamamlayıcı vergileri
+2018 Kavramsal Çerçevesi ekonomik kaynağı, bunu taşıyan bir hak olarak tanımlar. :: Ekonomik fayda yaratma potansiyeli
+2018 Kavramsal Çerçevesi yükümlülüğü, bunu devretmeye yönelik mevcut bir zorunluluk olarak tanımlar. :: Ekonomik bir kaynak
+Tobin'in q oranında piyasa değeri bununla karşılaştırılır. :: Varlıkların yenileme maliyeti
+İslami muhasebe raporlarında mudarebe yatırım hesapları, yükümlülükler ile bunun arasında yer alır. :: Özkaynak (yarı özkaynak)
+Zekât matrahının cari piyasa değerini kullandığı zekât muhasebesindeki genel ilkeye bu yöntem denir. :: Net varlıklar yöntemi
+Özkaynak ve uzun vadeli fonlardan başlayıp duran varlıkları ve uzun vadeli yatırımları düşen zekât yöntemi. :: Net yatırılmış fonlar yöntemi
+Muhasebeciler için Küresel Etik Kuralları'nı yayımlayan kuruluş. :: IESBA (Uluslararası Muhasebeciler Etik Standartları Kurulu)
+ISA 320'ye göre uygulama önemliliği, bunu azaltmak için önemliliğin altında belirlenir. :: Toplulaştırma riski
+2023'ten itibaren revize edilen, grup denetimlerine ilişkin ISA. :: ISA 600
+ISQM 1, kalite kontrole ilişkin bu standardın yerini aldı. :: ISQC 1
+Bu dört harfle bilinen Avrupa Birliği sürdürülebilirlik raporlama standartları. :: ESRS
+Büyük şirketlerin ESRS'ye göre raporlama yapmasını zorunlu kılan AB direktifi. :: CSRD (Kurumsal Sürdürülebilirlik Raporlaması Direktifi)
+CSRD'deki 'çifte önemlilik' finansal önemliliği ve bunu kapsar. :: Etki önemliliği
+Kapsam 3 sera gazı emisyonları bunlardır. :: Değer zincirindeki dolaylı emisyonlar
+Kapsam 2 sera gazı emisyonları bundan kaynaklanır. :: Satın alınan enerji (elektrik, ısı, buhar)
+10'dan 100 birimlik stok, sonra 13'ten 50 birim alındı, sonra 120 birim satıldı. FIFO'ya göre satılan malın maliyeti. :: 1,260
+Aynı işlemler, alıştan sonra sürekli ağırlıklı ortalama ile. Satılan malın maliyeti. :: 1,320
+%5 kuponlu 1,000'lik tahvil 960'a ihraç edildi; efektif faiz %6. İlk yılın faiz gideri. :: 57.60
+%5 kuponlu 1,000'lik tahvil 960'a ihraç edildi; efektif faiz %6. İlk yıl itfa edilen iskonto. :: 7.60
+%10 ile, 3 yıl boyunca yıl sonunda ödenen yıllık 100'lük kira. İlk kira yükümlülüğü. :: 248.69
+Bir şirket hedef şirketin %80'ini 900'e satın aldı. Hedefin net varlıklarının gerçeğe uygun değeri 1,000. Kısmi KGOP ile şerefiye. :: 100
+Aynı işlem: KGOP'nin gerçeğe uygun değeri 220. Tam şerefiye. :: 120
+Muhasebe kârı 1,000, vergi oranı %20, gider yazılamayan cezalar 50. Cari vergi. :: 210
+Defter değeri 800 ve vergi matrahı 500 olan bir makine, %20 vergi oranında bu kadar ertelenmiş vergi yükümlülüğü yaratır. :: 60
+el-Mazenderânî'nin muhasebe üzerine yazdığı 14. yüzyıl İlhanlı el kitabının adı. :: Risale-i Felekiyye
+Arap rakamları ve kelimelerinden uyarlanmış Osmanlı muhasebe yazısı. :: Siyakat
+1929'da Amerikan Muhasebeciler Enstitüsü, "Verification of Financial Statements" yayınını çıkarmak için bu kurumla çalıştı. :: Federal Rezerv Kurulu
+Pacioli'den önce çift taraflı kayda değinen 1458 tarihli "Ticaret Sanatı Üzerine Kitap"ı yazan Raguzalı (Dubrovnik) tüccar. :: Benedetto Cotrugli
+Pacioli'nin çift taraflı kayıt olarak bilinen yöntem için kullandığı terim. :: Venedik usulü (alla veneziana)
+Varlıklar = Yükümlülükler + Özkaynak muhasebe özdeşliği, mülkiyet görüşünün bu 19. yüzyıl kuramcısına atfedilir. :: Charles Sprague
+Muhasebede mülkiyet teorisi yerine işletme (kişilik) teorisiyle anılan Amerikalı kuramcı William ___. :: Paton
+1940 tarihli "An Introduction to Corporate Accounting Standards" monografisini Paton ile bu yazar yazdı. :: A. C. Littleton
+İngiltere'de Muhasebe Standartları Yönlendirme Komitesi'nin kullanıcı ihtiyaçlarına dair 1975 belgesi. :: The Corporate Report
+1973 tarihli raporu finansal tabloların amaçlarını belirleyen Amerikan çalışma grubu. :: Trueblood Komitesi
+1938 tarihli Amerikan yayını "A Statement of Accounting Principles"ı Sanders, Hatfield ve bu yazar yazdı. :: Moore
+Ernst & Young iki firmanın birleşmesiyle bu yıl kuruldu. :: 1989
+Carillion denetimleri nedeniyle 2023'te rekor 21 milyon sterlin para cezasına çarptırılan denetim firması. :: KPMG
+Bu modelde bir firmanın değeri, defter değeri artı beklenen anormal kazançların bugünkü değerine eşittir. :: Artık gelir modeli (Ohlson modeli)
+Kâr 120, dönem başı defter değeri 1,000, özkaynak maliyeti %10. Artık gelir. :: 20
+Temiz fazla (clean surplus) ilişkisine göre defter değerindeki değişim, kâr eksi buna eşittir. :: Temettüler (net dağıtımlar)
+Sloan'ın 1996'da bulduğu, tahakkukları yüksek firmaların sonradan daha düşük hisse getirisi elde ettiği bulgu. :: Tahakkuk anomalisi
+Jones modeli bu tahakkukları tahmin eder. :: İsteğe bağlı tahakkuklar
+(Net kâr eksi faaliyetlerden nakit) bölü ortalama toplam varlıklar oranı bunu ölçer. :: Tahakkuk oranı (kâr kalitesi)
+Piotroski skoru bu kadar muhasebe sinyali kullanır. :: Dokuz (F-skoru)
+1970'lerde ABD havayolu şirketleri muhasebe tartışması bilanço dışında tutulan kiralamalarla ilgiliydi ve bu ABD standardına yol açtı. :: FAS 13
+Çalışan hisse opsiyonlarının gider yazılmasına dair 1990'lardaki ABD tartışması 2004'te bu standartla sona erdi. :: FAS 123R
+Suudi şirketlerinin bir zamanlar kârların %10'undan ayırarak sermayenin bu oranına ulaşana kadar biriktirmek zorunda olduğu 'yasal yedek'. :: 30% (2022 Şirketler Kanunu ile kaldırıldı)
+'Üçlü sorumluluk' (triple bottom line) terimini 1994'te ilk kullanan İngiliz firma. :: SustainAbility (John Elkington)
+İslam geleneğinde çarşıları ve doğru tartıları denetleyen görevli. :: Muhtesip (hisbe)
+Bakara Suresi'nde müminlere borçları yazmalarını emreden ayet bu adla bilinir. :: Müdâyene (borç) ayeti (2:282)
+Müdâyene ayeti Kur'an-ı Kerim'in en uzun ayetidir. Bakara Suresi'ndeki numarası. :: 282
+IASB'nin fiyatı düzenlemeye tabi faaliyetler projesi bu geçici standardın yerini almayı amaçlıyor. :: IFRS 14 (Düzenlemeye Dayalı Erteleme Hesapları)
+IASB'nin 2024 değişiklikleri ÇSY bağlantılı özellikleri olan finansal varlıkların sınıflandırılmasını netleştirdi. Bu iki standardı değiştirir. :: IFRS 9 ve IFRS 7
+IFRS Yorumlar Komitesi'nin eski adı. :: IFRIC (daha önce SIC, Daimi Yorumlar Komitesi)
+IFRIC 23 bu konudaki belirsizlikle ilgilidir. :: Gelir vergisi uygulamaları
+Ara dönem finansal raporlamaya ilişkin IFRS standardı. :: IAS 34
+Ball ve Brown'un 1968'de test ettiği, piyasaların muhasebe bilgisini hızla yansıttığını öne süren ekonomik teori. :: Etkin piyasa hipotezi (yarı güçlü form)
+Ball ve Brown'un 1968 çalışması hisse fiyatlarının bunun açıklanmasından önce hareket ettiğini gösterdi. :: Yıllık kâr
+Nakit olarak ödenen bir hisse değer artış hakkı, bunların her birinde gerçeğe uygun değerle ölçülür. :: Raporlama tarihleri (ödeme yapılana kadar)
+IFRS 2'ye göre özkaynağa dayalı hisse opsiyonları bu tarihteki gerçeğe uygun değerle ölçülür. :: Hak tanıma tarihi
+Suudi kurumu SOCPA, bu yılın Yeminli Mali Müşavirler Kanunu ile kuruldu. :: 1991 (1412 H)
+Luca Pacioli'nin çift taraflı kaydı anlattığı 1494 tarihli kitabı. :: Summa de arithmetica, geometria, proportioni et proportionalita
+Japon fotoğraf makinesi üreticisi Olympus'taki muhasebe skandalı bu yıl ortaya çıktı. :: 2011
+IFRS 16'daki bir sat ve geri kirala işleminde satıcı-kiracı, yalnızca bu tarafa devredilen haklara ilişkin kazancı tanır. :: Alıcı-kiraya veren
+Bir şirketin kayda alabileceği net tanımlanmış fayda varlığına IAS 19'un getirdiği sınır. :: Varlık tavanı
+IFRS 9'daki 3. Aşama varlıklar için faiz geliri bu tutar üzerinden hesaplanır. :: İtfa edilmiş maliyet (zarar karşılığı düşülmüş)
+Değişken bedeli ancak önemli bir hasılat iptali çok düşük ihtimalliyse dahil eden IFRS 15 kuralı. :: Değişken bedel kısıtlaması
+IAS 39'un, IFRS 9'un kaldırdığı kesin riskten korunma etkinlik aralığı. :: 80% ila 125%
+2,000'lik bir varlık, kalıntı değersiz 5 yılda doğrusal amortismana tabi; 2 yıl sonra 1,800'e yeniden değerleniyor. Yeniden değerleme fazlası. :: 600
+Bu başabaş grafiğinde B çizgisi toplam maliyettir. Birim başına değişken maliyet nedir? {img:acct-break-even.svg} :: 6 riyal

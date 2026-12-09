@@ -1,3 +1,4 @@
+import FitBox from './FitBox'
 import { useCallback, useEffect } from 'react'
 import type { Game, Lang } from '../lib/types'
 import type { Strings } from '../lib/i18n'
@@ -7,7 +8,8 @@ import { HOST_EDITION } from '../lib/edition'
 import { CatIcon } from './Brand'
 import { sfx } from '../lib/sound'
 import { burstAt } from '../lib/fx'
-import { arDir } from '../lib/textdir'
+import { aOf, nameOf, qOf } from '../lib/lang'
+import { textDir } from '../lib/textdir'
 
 interface Props {
   t: Strings
@@ -83,9 +85,9 @@ export function TieBreak({ t, lang, game, setGame, onDone }: Props) {
       </main>
     )
   }
-  const cat = lang === 'ar' && item.cat.nameAr ? item.cat.nameAr : item.cat.name
-  const q = lang === 'ar' && item.q.qAr ? item.q.qAr : item.q.q
-  const a = lang === 'ar' && item.q.aAr ? item.q.aAr : item.q.a
+  const cat = nameOf(item.cat, lang)
+  const q = qOf(item.q, lang)
+  const a = aOf(item.q, lang)
 
   return (
     <main className="round stack" data-testid="tiebreak">
@@ -110,10 +112,10 @@ export function TieBreak({ t, lang, game, setGame, onDone }: Props) {
             </>
           ) : (
             <>
-              <p className="q" dir={arDir(lang === 'ar' && item.q.qAr)} data-testid="tie-q">
+              <p className="q" dir={textDir(item.q, lang, 'q')} data-testid="tie-q">
                 {q}
               </p>
-              <div className={`answer${st.revealed ? ' show' : HOST_EDITION ? ' peek' : ''}`} dir={arDir(lang === 'ar' && item.q.aAr)} data-peek={t.hostOnly} data-testid="tie-a">
+              <div className={`answer${st.revealed ? ' show' : HOST_EDITION ? ' peek' : ''}`} dir={textDir(item.q, lang, 'a')} data-peek={t.hostOnly} data-testid="tie-a">
                 {a}
               </div>
               {winner === undefined && (
@@ -178,26 +180,26 @@ export function TieBreakView({ t, lang, game }: { t: Strings; lang: Lang; game: 
   const st = game.tieState
   const item = st ? game.tiebreak?.[st.i] : undefined
   if (!st || !item) return null
-  const cat = lang === 'ar' && item.cat.nameAr ? item.cat.nameAr : item.cat.name
+  const cat = nameOf(item.cat, lang)
   return (
     <main className="aud-main round" data-testid="audience-tiebreak">
       <h1 className="round-title">{t.tb.title}</h1>
       <p className="muted">{names(game, st.teams)}</p>
       <section className="stage round-stage">
-        <div className="round-card" key={st.i}>
+        <FitBox className="round-card" key={st.i} deps={[st.i, st.shown, st.revealed, st.winner, lang]}>
           <span className="label">
             <CatIcon id={item.cat.id} /> {cat}
           </span>
           {st.shown && item.q.q ? (
-            <p className="q" dir={arDir(lang === 'ar' && item.q.qAr)} data-testid="audience-tie-q">
-              {lang === 'ar' && item.q.qAr ? item.q.qAr : item.q.q}
+            <p className="q" dir={textDir(item.q, lang, 'q')} data-testid="audience-tie-q">
+              {qOf(item.q, lang)}
             </p>
           ) : (
             <p className="round-msg">{t.tb.help}</p>
           )}
           {st.revealed && item.q.a ? (
-            <div className="answer show" dir={arDir(lang === 'ar' && item.q.aAr)} data-testid="audience-tie-a">
-              {lang === 'ar' && item.q.aAr ? item.q.aAr : item.q.a}
+            <div className="answer show" dir={textDir(item.q, lang, 'a')} data-testid="audience-tie-a">
+              {aOf(item.q, lang)}
             </div>
           ) : (
             <div className="answer aud-hidden" aria-hidden="true" />
@@ -207,7 +209,7 @@ export function TieBreakView({ t, lang, game }: { t: Strings; lang: Lang; game: 
               {game.teams[st.winner]?.name} {t.tb.won}
             </p>
           )}
-        </div>
+        </FitBox>
       </section>
     </main>
   )

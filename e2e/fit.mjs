@@ -86,7 +86,7 @@ async function run(size, lang, theme) {
   const has = async (id) => (await page.getByTestId(id).count()) > 0
   const home = async () => { await tap('.brand'); await page.waitForSelector('.logo-card, [data-testid="study-files"]') }
   // The built-in categories with the longest names (playable ones only).
-  const longest = async (n) => page.$$eval('.cat-pick[data-cat]:not([disabled])', (els, n) => els.map((e) => [e.dataset.cat, e.textContent.length]).filter(([id]) => !id.startsWith('c-')).sort((a, b) => b[1] - a[1]).slice(0, n).map(([id]) => id), n)
+  const longest = async (n) => page.$$eval('.cat-pick[data-cat]:not([disabled])', (els, n) => els.filter((e) => !e.closest('details:not([open])') && e.getClientRects().length).map((e) => [e.dataset.cat, e.textContent.length]).filter(([id]) => !id.startsWith('c-')).sort((a, b) => b[1] - a[1]).slice(0, n).map(([id]) => id), n)
   const newGame = async () => { await page.getByTestId('new-game').or(page.getByRole('button', { name: /new game|لعبة جديدة/i })).first().click(); await page.waitForSelector('.cat-pick') }
 
   try {
@@ -100,7 +100,7 @@ async function run(size, lang, theme) {
     }
     await check('home')
     if (await has('study-files')) { await page.getByTestId('study-files').click(); await page.waitForSelector('[data-testid="study"]'); await check('question files'); await home() }
-    await page.getByRole('button', { name: /category builder|منشئ الفئات|الفئات/i }).first().click(); await page.waitForTimeout(400); await check('builder'); await home()
+    await page.getByTestId('open-builder').click(); await page.waitForTimeout(400); await check('builder'); await home()
 
     // Single game, with every long name and the fun extras on.
     await newGame()
@@ -127,13 +127,36 @@ async function run(size, lang, theme) {
     }
     await page.getByTestId('end').click(); await page.getByTestId('end-confirm').click()
     // Closing rounds may come first; skip through them to the results.
-    for (let i = 0; i < 6 && !(await page.getByTestId('winner').count()); i++) {
+    // The closing rounds are played through (start, question, answer, end) so each of their states is checked.
+    for (let i = 0; i < 8 && !(await has('winner')); i++) {
       await page.waitForTimeout(600)
-      for (const id of ['lightning-skip', 'mode-skip']) if (await page.getByTestId(id).count()) { await check(id.split('-')[0] + ' round'); await page.getByTestId(id).click() }
-      if (await page.getByTestId('final').count()) { await check('final question'); await page.evaluate(() => { const g = JSON.parse(localStorage.getItem('gg.game.v1')); g.finalState = { step: 'answer', marks: g.teams.map(() => null) }; localStorage.setItem('gg.game.v1', JSON.stringify(g)) }); await page.reload(); await page.getByRole('button', { name: /resume|متابعة|استئناف/i }).first().click(); await page.getByTestId('final-done').click() }
+      if (await has('mode-go')) {
+        await check('mode round')
+        await page.getByTestId('mode-go').click(); await page.waitForSelector('[data-testid="mode-a"]'); await check('mode round question')
+        for (let k = 0; k < 6 && (await has('mode-more')) && (await page.getByTestId('mode-more').isEnabled()); k++) await page.getByTestId('mode-more').click()
+        await page.getByTestId('mode-reveal').click(); await check('mode round answer')
+        for (let k = 0; k < 80 && (await has('mode-next')); k++) await page.getByTestId('mode-next').click()
+        await page.waitForSelector('[data-testid="mode-done"]'); await check('mode round over'); await page.getByTestId('mode-done').click()
+      } else if (await has('lightning-go')) {
+        await check('lightning round')
+        await page.getByTestId('lightning-go').click(); await page.waitForSelector('[data-testid="lightning-q"]'); await check('lightning question')
+        await page.locator('.round-actions .btn.alt').first().click(); await check('lightning answer')
+        for (let k = 0; k < 80 && (await has('lightning-next')); k++) await page.getByTestId('lightning-next').click()
+        await page.waitForSelector('[data-testid="lightning-done"]'); await check('lightning over'); await page.getByTestId('lightning-done').click()
+      } else if (await has('final-show')) {
+        await check('final category')
+        await page.getByTestId('final-show').click(); await page.waitForSelector('[data-testid="final-reveal"]'); await check('final question')
+        await page.getByTestId('final-reveal').click(); await page.waitForSelector('[data-testid="final-done"]'); await check('final answer')
+        await page.getByTestId('final-done').click()
+      }
     }
     await page.waitForSelector('[data-testid="winner"]'); await page.waitForTimeout(1200)
     await check('results')
+    // Nobody scored, so the teams are level: play the tie-break too.
+    if (await has('tie-start')) {
+      await page.getByTestId('tie-start').click(); await page.waitForSelector('[data-testid="tiebreak"]'); await check('tie-break')
+      if (await has('tie-show')) { await page.getByTestId('tie-show').click(); await page.waitForSelector('[data-testid="tie-q"]'); await check('tie-break question') }
+    }
 
     await home(); await newGame()
     const hasVote = (await page.locator('#vote').count()) > 0
@@ -162,6 +185,7 @@ async function run(size, lang, theme) {
     await check('tournament standings')
     await page.getByTestId('round-start').click(); await page.waitForTimeout(900)
     await check('picture round')
+    if (await has('mode-go')) { await page.getByTestId('mode-go').click(); await page.waitForSelector('[data-testid="mode-a"]'); await check('picture round question'); await page.getByTestId('mode-reveal').click(); await check('picture round answer') }
     }
   } catch (e) {
     await page.screenshot({ path: `${SHOTS}/${BROWSER}-${size}-${lang}-${theme}-error.png` }).catch(() => {})

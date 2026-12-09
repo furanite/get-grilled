@@ -1,0 +1,534 @@
+# Turkish for softeng.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Yazılım Mühendisliği
+## 100
+Yazılım geliştirmeye mühendislik yöntemlerini uygulayan alan. :: Yazılım mühendisliği
+Bir programın yanlış davranmasına yol açan hata. :: Bug (hata)
+Koddaki hataları bulup düzeltme süreci. :: Hata ayıklama (debugging)
+Bir yazılım ürününü gerçekte kullanacak kişiler. :: Kullanıcılar (son kullanıcılar)
+Bir sistemin yapması gerekenlerin yazılı listesi. :: Gereksinimler
+"Kullanıcılar giriş yapabilir" gibi, sistemin ne yaptığını anlatan gereksinim. :: İşlevsel gereksinim
+Hız ya da güvenlik gibi niteliklerle ilgili gereksinim. :: İşlevsel olmayan gereksinim
+Fikirden emekli edilen ürüne kadar adım adım aşamalar, dört harfle kısaltılır. :: SDLC (yazılım geliştirme yaşam döngüsü)
+Her aşamanın bir sonraki başlamadan bittiği klasik model. :: Şelale modeli (waterfall)
+Yazılımı küçük ve sık adımlarla teslim eden yöntemler ailesi. :: Çevik (Agile)
+Sprint'lerle çalışan popüler çevik çerçeve. :: Scrum
+Scrum'da genellikle iki ila dört hafta süren sabit zaman kutusu. :: Sprint
+Kısa günlük Scrum toplantısı. :: Günlük ayak üstü toplantı (daily scrum)
+Ürün iş listesinin sahibi olan Scrum rolü. :: Ürün sahibi (product owner)
+Takıma koçluk yapan ve engelleri kaldıran Scrum rolü. :: Scrum master
+Bir üründe yapılabilecek her şeyin sıralı listesi. :: Ürün iş listesi (product backlog)
+Bir özelliğin kullanıcının bakış açısından kısa tanımı. :: Kullanıcı hikâyesi (user story)
+Kullanıcı hikâyesi genellikle "Bir ... olarak, ... istiyorum, böylece ..." diye okunur. "Böylece" kısmı bunu verir. :: Fayda (gerekçe)
+Yapılacak, Yapılıyor ve Bitti gibi sütunları olan pano. :: Kanban panosu
+Görsel bir iş akışı yönteminin adı olan, "tabela" anlamındaki Japonca sözcük. :: Kanban
+Bir ürünün ilk, kaba çalışan modeli. :: Prototip
+Tasarımdan önce bir ekran düzeninin basit çizimi. :: Tel kafes (wireframe)
+Gerçek kullanıcılarla denemeye yetecek kadar özelliği olan ürün, üç harfle kısaltılır. :: MVP (minimum uygulanabilir ürün)
+Yazılımın doğru çalıştığını denetleme. :: Test etme
+Küçük bir kod parçasının tek başına sınanması. :: Birim testi (unit test)
+Parçaların birlikte nasıl çalıştığını denetleyen test. :: Entegrasyon testi
+Ürünü kabul edip etmemeye karar vermek için müşterinin yaptığı test. :: Kabul testi
+Yeni değişikliklerin bir şeyi bozmadığından emin olmak için eski testleri yeniden çalıştırma. :: Regresyon testi
+İçerideki koda bakmadan yapılan test. :: Kara kutu testi
+İçerideki kodun tamamen bilindiği test. :: Beyaz kutu testi
+Alfa'dan sonra, resmî sürümden önce gerçek kullanıcıların yaptığı test. :: Beta testi
+Dosyalardaki her değişikliği zaman içinde izleyen sistem. :: Sürüm denetimi (version control)
+Linus Torvalds'ın yaptığı en popüler sürüm denetim sistemi. :: Git
+Git depolarını barındıran, Microsoft'a ait web sitesi. :: GitHub
+Git tarafından izlenen proje klasörü. :: Depo (repository)
+Git'te değişikliklerin kaydedilmiş bir anlık görüntüsü. :: Commit (işleme)
+Git'te ayrı bir geliştirme hattı. :: Dal (branch)
+GitHub 2020'den beri yeni bir deponun varsayılan dalına bu adı veriyor. :: main
+Commit'leri uzak depoya yükleyen Git komutu. :: git push
+Uzak değişiklikleri indirip birleştiren Git komutu. :: git pull
+İki kişi aynı satırları değiştirdiğinde ve Git bunları kendi başına birleştiremediğinde oluşan durum. :: Birleştirme çakışması (merge conflict)
+Bir projeyi açıklayan, genellikle Markdown biçimindeki düz metin dosyası. :: README
+Kodun ne yaptığını açıklayan, bilgisayarın görmezden geldiği notlar. :: Yorumlar
+Yazılımın nasıl çalıştığını ya da nasıl kullanılacağını anlatan yazılı kılavuzlar. :: Dokümantasyon (belgeleme)
+Ne yaptığını değiştirmeden kodun yapısını iyileştirme. :: Yeniden düzenleme (refactoring)
+2.1.0 gibi numaralandırılmış yazılım sürümü. :: Sürüm
+MAJOR.MINOR.PATCH sürümleme şeması. :: Anlamsal sürümleme (semantic versioning)
+Yeni yazılımı kullanıcılar için canlıya alma. :: Dağıtım (deployment)
+Gerçek kullanıcıların kullandığı canlı sistem. :: Üretim ortamı (production)
+Son denetimler için kullanılan üretim ortamı kopyası. :: Hazırlık ortamı (staging)
+Kaynak kodu makine koduna dönüştüren bilgisayar programı. :: Derleyici (compiler)
+Düzenleyici, derleyici ve hata ayıklayıcıyı bir araya getiren yazılım araçları, üç harfle kısaltılır. :: IDE
+Herkesin okuyup değiştirebileceği şekilde serbestçe erişilebilen kod. :: Açık kaynak
+Yazılımın nasıl kullanılabileceğini belirten yasal izin. :: Yazılım lisansı
+Adını Massachusetts'teki bir üniversiteden alan çok serbest açık kaynak lisansı. :: MIT Lisansı
+Linux'un kullandığı "copyleft" lisans. :: GNU GPL
+Bir programın mantığının kutular ve oklarla çizimi. :: Akış şeması
+Kodlamadan önce bir algoritmayı anlatan sade dildeki adımlar. :: Sözde kod (pseudocode)
+Yazılım için standart görsel modelleme dili, üç harfle kısaltılır. :: UML
+Aktörleri ve bunların sistemle neler yapabileceğini gösteren UML diyagramı. :: Kullanım durumu (use case) diyagramı
+Sınıfları ve aralarındaki ilişkileri gösteren UML diyagramı. :: Sınıf diyagramı
+Kullanım durumu diyagramında yazılımı kullanan, onun dışındaki kişi ya da sistem. :: Aktör
+Yazılımın kullanıcının gördüğü ve dokunduğu kısmı, iki harfle kısaltılır. :: UI (kullanıcı arayüzü)
+Yazılımın ne kadar kolay ve keyifli kullanıldığı, iki harfle kısaltılır. :: UX (kullanıcı deneyimi)
+Bir web uygulamasının tarayıcıda çalışan kısmı. :: Ön yüz (front end)
+Bir web uygulamasının sunucuda çalışan kısmı. :: Arka uç (back end)
+Hem ön yüzde hem arka uçta çalışan geliştirici. :: Full-stack geliştirici
+Programların birbiriyle konuşmasını sağlayan kurallar kümesi, üç harfle kısaltılır. :: API
+Bir yazılım projesinin takvimini ve bütçesini yöneten kişi. :: Proje yöneticisi
+Bir işin ne kadar süreceğine dair kaba tahmin. :: Tahmin (estimate)
+Bir işin bitmesi gereken planlanmış tarih. :: Son teslim tarihi (deadline)
+Bir proje planındaki önemli kontrol noktası. :: Kilometre taşı (milestone)
+Bir proje takvimini zaman içinde göstermek için kullanılan çubuk grafik. :: Gantt şeması
+Bir projenin özgün planının ötesinde büyümeye devam etmesi. :: Kapsam kayması (scope creep)
+Bir projede ters gidebilecek şey. :: Risk
+Müşteri ya da yönetici gibi bir projede çıkarı olan kişi. :: Paydaş (stakeholder)
+Sprint sonunda takımın nasıl gelişebileceğini düşündüğü toplantı. :: Sprint retrospektifi
+Sprint sonunda takımın yapılan işi gösterdiği toplantı. :: Sprint gözden geçirmesi (sprint review)
+Bir hikâyenin bitmiş sayılması için karşılanması gereken, üzerinde anlaşılmış kontrol listesi. :: Bitti tanımı (definition of done)
+Biri yazıp diğeri gözden geçirirken tek bilgisayarı paylaşan iki programcı. :: Eşli programlama (pair programming)
+Birleştirilmeden önce sorunları bulmak için başka bir geliştiricinin kodunuzu okuması. :: Kod incelemesi (code review)
+GitHub'da bir dalı birleştirme isteği, iki harfle kısaltılır. :: PR (pull request)
+Her değişikliği otomatik olarak derleyip test etme, iki harfle kısaltılır. :: CI (sürekli entegrasyon)
+Geliştirme ve operasyon ekiplerini birleştiren uygulama. :: DevOps
+İnternet üzerinden sunucu ve hizmet kiralama. :: Bulut bilişim
+Amazon'un bulut platformu, üç harfle kısaltılır. :: AWS
+Microsoft'un bulut platformu. :: Azure
+Gmail gibi çevrim içi hizmet olarak satılan yazılım için terim, dört harfle kısaltılır. :: SaaS
+Virüs gibi bir bilgisayarı zararlı hâle getiren yazılım. :: Kötü amaçlı yazılım (malware)
+Bir güvenlik açığını kapatan küçük güncelleme. :: Güvenlik yaması
+Yazılımı birçok dilde ve bölgede çalışır hâle getirme süreci. :: Yerelleştirme
+Arapça metnin yazılış yönü. :: Sağdan sola
+Adlandırma, boşluk ve düzen kurallarını belirleyen kodlama standardı. :: Stil kılavuzu (kodlama kuralları)
+userName gibi sözcükleri büyük harflerle birleştiren adlandırma. :: camelCase
+user_name gibi sözcükleri alt çizgiyle birleştiren adlandırma. :: snake_case
+"Don't Repeat Yourself" (Kendini Tekrar Etme) ilkesinin kısaltması. :: DRY
+"Keep it simple" (basit tut) tasarım kuralı, bu dört harfli kısaltmayla bilinir. :: KISS
+"You Aren't Gonna Need It" (Buna İhtiyacın Olmayacak) ilkesinin kısaltması. :: YAGNI
+Değiştirmesi zor ama hâlâ kullanılan eski kod. :: Eski (legacy) kod
+Kodda ileride ek işe mal olacak kestirmeler. :: Teknik borç
+"Dörtlü Çete"deki (Gang of Four) yazar sayısı. :: 4
+Bu UML sınıf kutusunun orta bölmesinde ne listelenir? {img:softeng-class-box.svg} :: Nitelikler (attributes)
+Bu Şelale modelinde, tasarım ile test arasında C noktasında hangi aşama var? {img:softeng-waterfall.svg} :: Gerçekleştirme (kodlama)
+
+## 200
+Barry Boehm'in önerdiği, geliştirmenin her döngüsüne risk analizi ekleyen model. :: Spiral model
+Her geliştirme aşamasını karşılık gelen bir test aşamasıyla eşleştiren model. :: V-modeli
+Yazılımı her biri bir öncekini iyileştiren tekrarlı döngülerle geliştirme. :: Yinelemeli (iterative) geliştirme
+Çevik hareketi başlatan 2001 tarihli belge. :: Çevik Manifesto (Agile Manifesto)
+Çevik Manifesto çalışan yazılıma bundan daha çok değer verir. :: Kapsamlı dokümantasyon
+Çevik Manifesto müşteriyle iş birliğine bundan daha çok değer verir. :: Sözleşme pazarlığı
+Çevik Manifesto değişime yanıt vermeye bundan daha çok değer verir. :: Bir plana uymak
+Kent Beck'in eşli programlama ve TDD içeren çevik yöntemi, iki harfle kısaltılır. :: XP (Extreme Programming)
+Scrum'da bir hikâyenin eforunu saat yerine tahmin etmek için kullanılan birim. :: Hikâye puanı (story points)
+Hikâye puanları için sık kullanılan sayı dizisi. :: Fibonacci dizisi
+Takım üyelerinin kartlarını aynı anda açtığı tahmin oyunu. :: Planlama pokeri
+Bir Scrum takımının bir sprintte bitirdiği, planlamada kullanılan iş miktarı. :: Hız (velocity)
+Bir sprint boyunca kalan işi gösteren grafik. :: Kalan iş grafiği (burndown chart)
+Mevcut sprint için seçilen öğelerin listesi. :: Sprint iş listesi (sprint backlog)
+Tek bir sprint için fazla büyük olan geniş kullanıcı hikâyesi. :: Epik (epic)
+Bir kullanıcı hikâyesinin kabul edilmesi için karşılaması gereken ölçütler. :: Kabul kriterleri
+İyi kullanıcı hikâyeleri için kısaltma: Independent, Negotiable, Valuable, Estimable, Small ve Testable. :: INVEST
+Kanban'da aynı anda süren iş sayısını sınırlayan kural, üç harfle kısaltılır. :: WIP limiti
+Bir iş üzerinde çalışmanın başlamasından bitmesine kadar geçen süre. :: Döngü süresi (cycle time)
+Must, Should, Could ve Won't içeren önceliklendirme yöntemi. :: MoSCoW
+Tüm yazılım gereksinimlerini listeleyen belge, üç harfle kısaltılır. :: SRS
+Görüşmeler, anketler ve çalıştaylar gibi gereksinim toplama yolları. :: Gereksinim çıkarma (elicitation)
+Gereksinimlerin doğru ve eksiksiz olduğunu paydaşlarla denetleme. :: Gereksinim geçerlemesi (validation)
+"Ürünü doğru mu yapıyoruz?" sorusu. :: Doğrulama (verification)
+"Doğru ürünü mü yapıyoruz?" sorusu. :: Geçerleme (validation)
+Her gereksinimi tasarımına ve testlerine bağlayan tablo. :: İzlenebilirlik matrisi
+Önce başarısız bir test, sonra kod yazan, ardından yeniden düzenleyen test yaklaşımı. :: TDD (test güdümlü geliştirme)
+Üç adımlı TDD döngüsü. :: Kırmızı, yeşil, yeniden düzenle (refactor)
+Testleri sade dilde Given, When, Then biçiminde yazan yaklaşım. :: BDD (davranış güdümlü geliştirme)
+Gherkin dilinde yazılmış BDD senaryolarını çalıştıran araç. :: Cucumber
+Kodun testlerce çalıştırılan oranı. :: Kod kapsamı (code coverage)
+Her if ve else sonucunun çalıştırıldığını denetleyen kapsam. :: Dal kapsamı (branch coverage)
+Bir testte nasıl çağrıldığını kaydeden sahte nesne. :: Mock
+Bir testte sabit yanıtlar döndüren basit sahte nesne. :: Stub
+Uygulamanın tamamını kullanıcı arayüzünden veritabanına kadar test etme. :: Uçtan uca test
+Tabanında çok sayıda birim testi, tepesinde az sayıda arayüz testi olan test modeli. :: Test piramidi
+Bir derlemeden sonra temel işlevlerin çalıştığını denetleyen hızlı test. :: Duman testi (smoke test)
+Bir sistemin beklenen kullanıcı sayısı altında nasıl davrandığını test etme. :: Yük testi
+Nasıl çöktüğünü görmek için bir sistemi sınırlarının ötesinde test etme. :: Stres testi
+İzin verilen aralıkların kenarlarındaki değerleri test etme. :: Sınır değer analizi
+Girdileri aynı davranması beklenen gruplara ayırıp her birinden birini test etme. :: Denklik bölümlemesi (equivalence partitioning)
+Çökmeleri bulmak için rastgele ya da bozuk girdiler verme. :: Fuzz testi (fuzzing)
+Kodu çalıştırmadan denetleme. :: Statik analiz
+Koddaki stil sorunlarını ve olası hataları işaretleyen araç. :: Linter
+JavaScript için popüler linter. :: ESLint
+Adı "Unit" ile biten Java test çerçevesi. :: JUnit
+Düz assert ifadeleri kullanan Python test çerçevesi. :: pytest
+Meta'nın JavaScript test çerçevesi. :: Jest
+Testleri geçen her değişikliği otomatik olarak üretime çıkarma uygulaması. :: Sürekli dağıtım (continuous deployment)
+Her değişikliği her an çıkarılmaya hazır tutma; canlıya alma adımı elle yapılır. :: Sürekli teslim (continuous delivery)
+Otomatik derleme, test ve dağıtım adımları dizisi, kısaltmasıyla. :: CI/CD hattı (pipeline)
+GitHub'ın yerleşik otomasyon hizmeti. :: GitHub Actions
+Java ile yazılmış, adını bir uşaktan alan açık kaynak otomasyon sunucusu. :: Jenkins
+Bir uygulamayı çalışması için gereken her şeyle birlikte bir konteynerde paketleyen araç. :: Docker
+Bir Docker imajının nasıl oluşturulacağını tanımlayan dosya. :: Dockerfile
+Başka bir bilgisayar üzerinde çalışan, eksiksiz benzetilmiş bilgisayar. :: Sanal makine
+Sunucuları elle kurmak yerine kod dosyalarıyla yönetme, üç harfle kısaltılır. :: IaC (kod olarak altyapı)
+HashiCorp'un kod olarak altyapı aracı. :: Terraform
+Uzak bir deponun kopyasını çıkaran Git komutu. :: git clone
+Değişen dosyaları gösteren Git komutu. :: git status
+Commit geçmişini gösteren Git komutu. :: git log
+Değişiklikleri hazırlık alanına (staging area) koyan Git komutu. :: git add
+Commit edilmemiş değişiklikleri geçici olarak rafa kaldıran Git komutu. :: git stash
+Commit'leri yeni bir tabana taşıyan Git komutu. :: git rebase
+GitHub'da başkasının deposunun kendi hesabınız altındaki kopyası. :: Fork (çatal)
+Git'in izlememesi gereken dosyaları listeleyen dosya. :: .gitignore
+main, develop, feature, release ve hotfix dalları olan dallanma modeli. :: Git flow
+Yeni bir özellik için kısa ömürlü dal. :: Özellik dalı (feature branch)
+Üretime yapılan, çoğu zaman kendi dalında duran acil düzeltme. :: Acil düzeltme (hotfix)
+Git'te v1.0 gibi bir sürümü işaretleyen etiket. :: Tag (etiket)
+Bitmemiş özellikleri üretimde gizleyip sonradan açabilme yolu. :: Özellik bayrağı (feature flag)
+Yeni bir sürümü önce küçük bir kullanıcı grubuna çıkarma. :: Kanarya sürümü (canary release)
+İki özdeş üretim ortamı çalıştırıp trafiği aralarında değiştirme. :: Mavi–yeşil dağıtım (blue–green)
+Kötü bir sürümden sonra önceki sürüme dönme. :: Geri alma (rollback)
+Bir sistemin her bölümünün diğer bölümlere ne kadar bağımlı olduğu. :: Bağlaşım (coupling)
+Tek bir modül içindeki görevlerin birbirine ne kadar ait olduğu. :: Uyum (cohesion)
+İyi tasarımın hedefi: düşük bağlaşım ve bu. :: Yüksek uyum
+Bir programı bağımsız parçalara bölme. :: Modülerlik
+Bir şeyin nasıl çalıştığının ayrıntılarını basit bir arayüzün arkasına gizleme. :: Soyutlama (abstraction)
+Veriyi ve onu değiştiren kodu bir arada tutup iç ayrıntıları gizleme. :: Kapsülleme (encapsulation)
+"Dörtlü Çete"nin (Gang of Four) 1994'te yayımlanan kitabı. :: Design Patterns (Tasarım Kalıpları)
+Bir sınıfın yalnızca tek bir örneği olmasını sağlayan kalıp. :: Singleton (tekil nesne)
+Nesneleri tam sınıflarını belirtmeden oluşturan kalıp. :: Factory (fabrika)
+Bir arayüzü başka bir arayüze dönüştüren kalıp. :: Adapter (adaptör)
+Bir nesneyi sarmalayarak ona davranış ekleyen kalıp. :: Decorator (dekoratör)
+Biri değiştiğinde birçok nesneye haber veren kalıp. :: Observer (gözlemci)
+Bir algoritmanın çalışma anında değiştirilebilmesini sağlayan kalıp. :: Strategy (strateji)
+Bir uygulamayı Model, View ve Controller olarak bölen mimari. :: MVC
+İstemcinin istediği ve sunucunun yanıt verdiği mimari. :: İstemci–sunucu
+Kaynaklar üzerinde HTTP fiillerini kullanan web API tarzı. :: REST
+Tek büyük birim olarak kurulup birlikte dağıtılan uygulama. :: Monolit
+Ayrı ayrı dağıtılan çok sayıda küçük servisten oluşan mimari. :: Mikroservisler
+Bir şeyin çalışmasının ne kadar sürdüğünü ölçen kod. :: Kıyaslama testi (benchmark)
+Çalışan bir programdaki olayları ve hataları kaydetme. :: Günlük tutma (logging)
+Canlı sistemleri hatalar, yavaşlamalar ve kesintiler için izleme. :: İzleme (monitoring)
+Bir hizmetin çalışır olduğu zamanın oranı; çoğu zaman "dokuzların" sayısıyla verilir. :: Erişilebilirlik (çalışma süresi, uptime)
+Hizmetin çalışma süresi üzerine yazılı anlaşma, üç harfle kısaltılır. :: SLA
+Bir kesintinin nedenini ve düzeltmelerini suçlama yapmadan kaydeden rapor. :: Olay sonrası analiz (postmortem)
+Yılları iki basamakla saklamaktan doğan ve 1999'da dünyayı endişelendiren sorun. :: Y2K hatası
+Üretim sistemi yalın yazılım geliştirmeye ilham veren otomobil üreticisi. :: Toyota
+Kullanıcıları uyardıktan sonra bir özelliği yavaş yavaş kaldırma süreci. :: Kullanımdan kaldırma (deprecation)
+Geriye uyumsuz bir değişiklikte artması gereken anlamsal sürümleme bölümü. :: Ana sürüm (major)
+n kişilik bir takımda n(n − 1)/2 iletişim yolu vardır. 10 kişi için yol sayısı. :: 45
+Knuth'un sözüne göre erken optimizasyon bütün bunların köküdür. :: Kötülükler
+Yaklaşık 8.5 milyon Windows makinesini çökerten 2024 kesintisi bu şirketin bir güncellemesinden kaynaklandı. :: CrowdStrike
+C++'ı yaratan Bell Labs mühendisi. :: Bjarne Stroustrup
+Kodu satır satır bir oyuncağa anlatma hata ayıklama yöntemi. :: Lastik ördek (rubber duck) hata ayıklama
+A ile işaretli çizgi ucu hangi UML ilişkisini gösterir? {img:softeng-uml-arrows.svg} :: Kalıtım (genelleme)
+Bu UML sınıf kutusunda balance'ın önündeki eksi işareti ne anlama gelir? {img:softeng-class-box.svg} :: Private (özel)
+Bu V-modelinde, modül tasarımıyla eşleşen A noktasındaki test aşaması hangisi? {img:softeng-v-model.svg} :: Birim testi
+Bu Şelale modelinde, yazılım yayımlandıktan sonraki son aşama E nedir? {img:softeng-waterfall.svg} :: Bakım
+
+## 300
+1970 tarihli makalesi çoğu zaman Şelale modelinin kaynağı olarak gösterilen ABD'li mühendis. :: Winston Royce
+1960'larda geciken, bütçeyi aşan, güvenilmez yazılım sorunları için kullanılan terim. :: Yazılım krizi
+Apollo sırasında "yazılım mühendisliği" terimini ortaya attığı sıkça söylenen MIT mühendisi. :: Margaret Hamilton
+Fred Brooks'un IBM OS/360 projesinin yönetimi üzerine 1975 tarihli kitabı. :: The Mythical Man-Month
+Brooks yasası: geciken bir yazılım projesine insan eklemek onu bu hâle getirir. :: Daha geç (daha çok geciktirir)
+Fred Brooks'un hiçbir tekniğin tek başına on kat kazanç sağlamayacağını söyleyen 1986 tarihli makalesi. :: No Silver Bullet (Gümüş Kurşun Yok)
+Sistemlerin, onları yapan kuruluşların iletişim yapısını yansıttığını söyleyen yasa. :: Conway yasası
+İşin, ona ayrılan süreyi dolduracak kadar genişlediğini söyleyen yasa. :: Parkinson yasası
+Kodun ilk %90'ının sürenin %90'ını, son %10'unun da öbür %90'ını aldığını söyleyen kural. :: Doksan-doksan kuralı
+Bir API'nin gözlemlenebilen her davranışına birinin bağımlı olacağını söyleyen yasa. :: Hyrum yasası
+"Gönderdiğinde tutucu, kabul ettiğinde hoşgörülü ol" ilkesi. :: Sağlamlık ilkesi (Postel yasası)
+Bir modülün diğer modüllerin iç yapısı hakkında olabildiğince az şey bilmesi gerektiği ilkesi. :: Demeter yasası
+Sınıfların genişletmeye açık ama değiştirmeye kapalı olması gerektiğini söyleyen SOLID ilkesi. :: Açık–kapalı ilkesi
+Alt türlerin, temel türlerinin beklendiği her yerde kullanılabilmesi gerektiğini söyleyen SOLID ilkesi. :: Liskov yerine geçme ilkesi
+İstemcilerin kullanmadıkları metotlara bağımlı olmaması gerektiğini söyleyen SOLID ilkesi. :: Arayüz ayrımı ilkesi
+Üst düzey modüllerin ayrıntılara değil soyutlamalara bağımlı olması gerektiğini söyleyen SOLID ilkesi. :: Bağımlılığın tersine çevrilmesi ilkesi
+SOLID ilkelerini bir araya getiren, "Uncle Bob" (Bob Amca) diye bilinen mühendis. :: Robert C. Martin
+Robert C. Martin'in okunabilir kod yazma üzerine 2008 tarihli kitabı. :: Clean Code (Temiz Kod)
+Martin Fowler'ın kod kokularını ve çözümlerini kataloglayan 1999 tarihli kitabı. :: Refactoring
+Çok uzun bir metot gibi, daha derin bir soruna işaret edebilecek koddaki belirti. :: Kod kokusu (code smell)
+Çok fazla şey bilen ve yapan sınıfın kod kokusu. :: Tanrı nesnesi (God object)
+Tek bir değişikliğin birçok sınıfta çok sayıda küçük düzenleme gerektirdiği koku. :: Av tüfeği ameliyatı (shotgun surgery)
+"___ yerine kompozisyonu tercih et" tasarım önerisi. :: Kalıtım
+Karmaşık bir alt sisteme sadeleştirilmiş bir arayüz sağlayan tasarım kalıbı. :: Facade (cephe)
+Bir isteği nesne olarak sarıp geri alma ve kuyrukları mümkün kılan kalıp. :: Command (komut)
+Karmaşık bir nesneyi adım adım kuran kalıp. :: Builder (kurucu)
+Var olan bir nesneyi kopyalayarak nesne oluşturan kalıp. :: Prototype (prototip)
+Örneğin tembel yükleme için başka bir nesneye erişimi denetleyen kalıp. :: Proxy (vekil)
+Tek nesneleri ve grupları bir ağaçta aynı şekilde ele alan kalıp. :: Composite (bileşik)
+Bir algoritmanın iskeletini tanımlayıp adımları alt sınıflara bırakan kalıp. :: Template method (şablon metot)
+Bir nesnenin iç durumu değiştiğinde sınıfı değişmiş gibi göründüğü tasarım kalıbı. :: State (durum)
+Bir isteği bir işleyiciler zinciri boyunca aktaran kalıp. :: Chain of responsibility (sorumluluk zinciri)
+Bir koleksiyonun yapısını açığa çıkarmadan üzerinde gezinen kalıp. :: Iterator (yineleyici)
+Bellekten tasarruf için birçok küçük nesneyi paylaştıran kalıp. :: Flyweight (sinek siklet)
+Bir sınıf hiyerarşisini değiştirmeden ona yeni işlemler ekleyen kalıp. :: Visitor (ziyaretçi)
+Nesnelerin doğrudan değil, merkezi bir nesne üzerinden konuşmasını sağlayan kalıp. :: Mediator (arabulucu)
+Bir nesnenin önceki durumunu saklayıp geri yükleyen kalıp. :: Memento (hatıra)
+Dörtlü Çete kalıplarının üç grubu: yaratımsal, yapısal ve bu. :: Davranışsal
+Tekrarlayan bir soruna yaygın ama kötü çözüm. :: Anti-kalıp (anti-pattern)
+Birbirine dolanmış, yapısız kod anti-kalıbı. :: Spagetti kod
+Sunum, iş mantığı ve veri katmanlarından oluşan mimari. :: Üç katmanlı (katmanlı) mimari
+Alistair Cockburn'ün "portlar ve adaptörler" de denen mimarisi. :: Altıgen (hexagonal) mimari
+Eric Evans'ın ortak bir iş dili etrafında kurulan tasarım yaklaşımı. :: Alan güdümlü tasarım (DDD)
+DDD'de geliştiriciler ile alan uzmanları arasındaki ortak sözcük dağarcığı. :: Her yerde geçerli dil (ubiquitous language)
+DDD'de belirli bir modelin geçerli olduğu sınır. :: Sınırlı bağlam (bounded context)
+Veriyi değiştiren komutları, onu okuyan sorgulardan ayıran kalıp. :: CQRS
+Yalnızca mevcut durumu değil, her değişikliği bir olay olarak saklama. :: Olay kaynaklı tasarım (event sourcing)
+Bileşenlerin yayımlanan olaylara tepki verdiği mimari. :: Olay güdümlü mimari
+Mikroservislerin önünde durup istekleri onlara yönlendiren servis. :: API ağ geçidi (API gateway)
+Hata veren bir servise yapılan çağrıları bir süre durduran kalıp. :: Devre kesici (circuit breaker)
+Bir servis ağında (service mesh) her servisin yanında çalışan yardımcı süreç. :: Sidecar (yan araç)
+Sunucuları yönetmeden kodu fonksiyonlar olarak çalıştırma. :: Sunucusuz (serverless)
+12 faktörlü uygulama ilkesine göre yapılandırma burada saklanmalıdır. :: Ortam değişkenlerinde
+Thomas McCabe'in koddaki bağımsız yolları sayan ölçütü. :: Çevrimsel karmaşıklık (cyclomatic complexity)
+Hiç dallanması olmayan bir fonksiyonun çevrimsel karmaşıklığı. :: 1
+Çevrimsel karmaşıklık formülü E − N + 2P'de E kenarlar, N düğümler, P ise bunlardır. :: Bağlı bileşenler
+Barry Boehm'in tahmin modeli, altı harfle kısaltılır. :: COCOMO
+Girdilere, çıktılara, dosyalara ve sorgulara dayanan yazılım boyutu ölçüsü. :: Fonksiyon noktaları (function points)
+Kod satırlarını sayan boyut ölçüsü, dört harfle kısaltılır. :: SLOC (KLOC)
+İyimser, olası ve kötümser tahminler kullanan planlama tekniği. :: PERT
+PERT tahmin formülü: (O + 4M + P) bölü bu. :: 6
+En kısa proje süresini belirleyen, birbirine bağımlı görevlerin en uzun zinciri. :: Kritik yol
+Bir görevin projeyi geciktirmeden kayabileceği süre. :: Bolluk (float, slack)
+Proje üçgeninde kapsam, zaman ve bu vardır. :: Maliyet
+Bir projenin daha küçük teslim edilebilirlere ayrılması, üç harfle kısaltılır. :: WBS (iş kırılım yapısı)
+Yazılım süreçleri için beş olgunluk düzeyli model, kısaltmasıyla. :: CMMI
+CMMI'deki olgunluk düzeyi sayısı. :: 5
+Yazılım ürün kalitesi için uluslararası standart: ISO/IEC 250 ve bu sayı. :: 10
+Yazılım gereksinim belirtimleri için IEEE standardının numarası. :: 830
+Linux çekirdeğinin Git'ten önceki sürüm denetim sistemi. :: BitKeeper
+Git'in ilk kez yayımlandığı yıl. :: 2005
+Git'in commit'leri üst commit'lerine bağlamak için kullandığı veri yapısı. :: Yönlü döngüsüz çizge (DAG)
+Git'in nesneleri adlandırmak için geleneksel olarak kullandığı özet (hash) algoritması. :: SHA-1
+Hatayı getiren commit'i ikili aramayla bulan Git komutu. :: git bisect
+Seçilen tek bir commit'i başka bir dala uygulayan Git komutu. :: git cherry-pick
+Her satırı en son kimin değiştirdiğini gösteren Git komutu. :: git blame
+HEAD'in her hareketini kaydeden, kurtarma için yararlı Git komutu. :: git reflog
+HEAD'in bir dal yerine bir commit'i gösterdiği Git durumu. :: Detached HEAD (kopuk HEAD)
+Herkesin sık sık tek bir ana dala commit yaptığı dallanma tarzı. :: Gövde tabanlı geliştirme (trunk-based)
+"feat:" ve "fix:" gibi commit mesajları için biçim. :: Conventional Commits
+Testlerin yakalayıp yakalamadığını görmek için kodu biraz değiştiren test türü. :: Mutasyon testi
+Kod değişmeden rastgele geçip kalan testler. :: Kararsız testler (flaky tests)
+Genel kuralların sağlandığını denetlemek için çok sayıda rastgele girdi üreten test türü. :: Özellik tabanlı test (property-based testing)
+Özellik tabanlı testi ortaya koyan Haskell kütüphanesi. :: QuickCheck
+Görsel değişiklikleri yakalamak için ekran görüntülerini karşılaştıran test türü. :: Görsel regresyon testi
+Microsoft'un 2020'de yayımladığı tarayıcı otomasyon aracı. :: Playwright
+WebDriver API'si olan daha eski tarayıcı otomasyon projesi. :: Selenium
+En kritik aviyonik yazılım için zorunlu kapsam ölçütü, dört harfle kısaltılır. :: MC/DC
+Havadaki (uçuş) yazılımı için güvenlik standardı. :: DO-178C
+Karayolu araçları için işlevsel güvenlik standardı. :: ISO 26262
+Yazılım hataları 1980'lerde ölümcül radyasyon aşırı dozlarına yol açan tıbbi cihaz. :: Therac-25
+64 bitten 16 bite dönüştürme hatası yüzünden patlayan 1996 tarihli roket. :: Ariane 5
+Metrik ve İngiliz birimlerinin karıştırılması yüzünden kaybedilen 1999 tarihli NASA sondası. :: Mars Climate Orbiter
+İşaretli 32 bitlik Unix zamanının taşacağı 2038'deki tarih. :: 19 Ocak 2038
+Çevik Manifesto'daki değer ifadesi sayısı. :: 4
+Çevik Manifesto'nun arkasındaki ilke sayısı. :: 12
+Extreme Programming'i yaratan yazılım mühendisi. :: Kent Beck
+Çevik süreçte belirsizliği azaltmak için yapılan kısa, zaman kutulu araştırma. :: Spike
+Amazon kuralına göre bir takım bu kadar pizzayla doyurulabilecek kadar küçük olmalıdır. :: 2
+Bir sınıfın değişmek için tek bir nedeni olması gerektiğini söyleyen SOLID ilkesi. :: Tek sorumluluk ilkesi
+Dolu bir elmasla biten, B ile işaretli çizgi ucu hangi UML ilişkisini gösterir? {img:softeng-uml-arrows.svg} :: Kompozisyon (bileşim)
+İçi boş bir elmasla biten, C ile işaretli çizgi ucu hangi UML ilişkisini gösterir? {img:softeng-uml-arrows.svg} :: Kümeleme (aggregation)
+Bu UML sınıf kutusunda owner'ın önündeki # işareti ne anlama gelir? {img:softeng-class-box.svg} :: Protected (korumalı)
+Bu V-modelinde, gereksinimlerle eşleşen D noktasındaki test aşaması hangisi? {img:softeng-v-model.svg} :: Kabul testi
+Bu UML sıralama diyagramında A ile işaretli kesikli dikey çizginin adı nedir? {img:softeng-sequence.svg} :: Yaşam çizgisi (lifeline)
+
+## 400
+David Parnas'ın sistemleri modüllere ayırma üzerine 1972 tarihli makalesi bu fikri ortaya koydu. :: Bilgi gizleme (information hiding)
+Dijkstra'nın 1968'de Communications of the ACM'deki mektubu: "Go To Statement Considered ___". :: Harmful (zararlı)
+Böhm ve Jacopini'nin, her programın yalnızca sıra, seçim ve yineleme kullanabileceğini söyleyen teoremi. :: Yapısal program teoremi
+Programların doğruluğunu ön koşullar ve son koşullarla kanıtlayan, adını Tony Hoare'dan alan yöntem. :: Hoare mantığı
+Hoare mantığında üç parçalı {P} C {Q} biçimi. :: Hoare üçlüsü
+Bertrand Meyer'in ön koşullar, son koşullar ve değişmezler kullanan programlama yaklaşımı. :: Sözleşmeyle tasarım (design by contract)
+Bertrand Meyer'in yarattığı, sözleşmeleri yerleşik olan dil. :: Eiffel
+Oxford'dan çıkan, küme kuramına dayanan, şema denen kutularla yazılan biçimsel belirtim dili. :: Z gösterimi (Z notation)
+Leslie Lamport'un eşzamanlı sistemleri belirtmek için geliştirdiği biçimsel yöntem. :: TLA+
+Bir sistem modelinin erişilebilir her durumunu bir özelliğe karşı otomatik olarak denetleme. :: Model denetimi (model checking)
+Model denetimi için 2007 Turing Ödülü'nü Clarke ve Emerson ile paylaşan Fransız araştırmacı. :: Joseph Sifakis
+Gerard Holzmann'ın Bell Labs'te geliştirdiği model denetleyici. :: SPIN
+Sürücüsüz Paris Metrosu 14. hattını doğrulamak için kullanılan Fransız biçimsel yöntemi. :: B yöntemi
+Doğrulanmış CompCert C derleyicisini kurmak için kullanılan ispat yardımcısı. :: Coq (Rocq)
+2009'da Avustralyalı araştırmacıların doğruluğunu kanıtladığı doğrulanmış mikroçekirdek. :: seL4
+Barry Boehm'in COCOMO'yu tanıttığı 1981 tarihli kitabı. :: Software Engineering Economics
+COCOMO formülü: efor = a × (KLOC)^b. Tanıdık projelerdeki küçük takımlar için kip budur. :: Organik
+COCOMO'da organik dışındaki iki kip. :: Yarı ayrık (semi-detached) ve gömülü (embedded)
+Carnegie Mellon'daki SEI Yetenek Olgunluk Modeli'ni yarattı; SEI'nin açılımı budur. :: Software Engineering Institute
+Süreçlerin istatistiklerle ölçülüp denetlendiği CMMI düzeyi. :: Düzey 4 (nicel olarak yönetilen)
+En yüksek CMMI olgunluk düzeyi. :: Optimize eden (optimising)
+Watts Humphrey'nin bireysel mühendis disiplini için yarattığı yöntem, üç harfle kısaltılır. :: PSP (Personal Software Process)
+Büyük ölçekli çevik çerçeve, dört harfle kısaltılır. :: SAFe
+Scrum kılavuzunu Ken Schwaber ve bu kişi yazdı. :: Jeff Sutherland
+Rugby benzetmesiyle Scrum'a adını veren 1986 tarihli Harvard Business Review makalesi: "The New New Product Development ___". :: Game (oyun)
+1986 tarihli o makalenin iki Japon yazarı. :: Takeuchi ve Nonaka
+Yalın yaklaşımın yedi israfı arasında yazılıp hiç yayımlanmayan kod için olan budur. :: Yarım kalmış iş (stok)
+Bir isteğin teslime kadar ne kadar sürdüğünü gösteren değer akışı ölçüsü. :: Teslim süresi (lead time)
+Little yasası: ortalama süren iş, verim (throughput) çarpı buna eşittir. :: Ortalama döngü süresi (teslim süresi)
+Dört DORA ölçütü: dağıtım sıklığı, değişiklik teslim süresi, değişiklik başarısızlık oranı ve bu. :: Hizmeti geri getirme süresi (MTTR)
+Bir SLO altında izin verilen güvenilmezlik miktarı için SRE terimi. :: Hata bütçesi (error budget)
+Yazılım mühendisliğini operasyona uygulayan Google uygulaması, üç harfle kısaltılır. :: SRE
+Otomatikleştirilmesi gereken, tekrarlı ve elle yapılan operasyon işi için SRE terimi. :: Angarya (toil)
+SLI, SLO ve SLA arasındaki fark: SLO budur. :: Bir hizmet düzeyi göstergesi için hedef değer
+"Beş dokuz" erişilebilirlik yılda yaklaşık bu kadar dakika kesintiye izin verir. :: 5.26
+Gözlemlenebilirliğin üç ayağı: günlükler (logs), ölçütler (metrics) ve bu. :: İzler (traces)
+İz, ölçüt ve günlük toplamak için açık standart, beş harfle kısaltılır. :: OTel (OpenTelemetry)
+Dayanıklılığı sınamak için üretimdeki örnekleri rastgele kapatan Netflix aracı. :: Chaos Monkey
+Güven oluşturmak için sistemlere bilerek arıza enjekte etme uygulaması. :: Kaos mühendisliği
+Heroku'nun bulut uygulamaları için 12 kuraldan oluşan 2011 tarihli yöntemi. :: Twelve-Factor App (On İki Faktörlü Uygulama)
+Güncellendiğinde değiştirilmeyip yenisiyle değiştirilen altyapı için terim. :: Değişmez altyapı (immutable infrastructure)
+İstenen durumu Git'te saklayıp otomatik eşitleyerek dağıtımları yönetme. :: GitOps
+Eski örnekleri yenileriyle yavaş yavaş değiştiren dağıtım stratejisi. :: Kademeli güncelleme (rolling update)
+Eski bir sistemi parça parça değiştirme kalıbı; Martin Fowler adını bir bitkiden verdi. :: Boğucu incir kalıbı (strangler fig)
+Yolsuzluk önleyici katman (anti-corruption layer), bununla entegrasyonda kullanılan bir DDD kalıbıdır. :: Eski ya da dış bir sistem
+DDD'de tek bir kökü olan ve tek birim olarak ele alınan nesne kümesi. :: Küme (aggregate)
+DDD'de bir kimlikle değil, nitelikleriyle tanımlanan nesne. :: Değer nesnesi (value object)
+Dağıtık işlemleri telafi edici eylemlere sahip yerel adımlar dizisi olarak yürüten kalıp. :: Saga kalıbı
+Bir mesajı aynı işlem (transaction) içinde bir veritabanı tablosuna yazıp sonra yayımlayan kalıp. :: Transactional outbox (işlemsel giden kutusu)
+Çoğu mesaj kuyruğunun sunduğu, tüketicilerin yinelenen mesajları ele almasını gerektiren garanti. :: En az bir kez teslim (at-least-once)
+Tekrarlandığında aynı sonucu veren bir işlemin özelliği. :: Eş güçlülük (idempotence)
+Her mikroservisin verisini kendine özel tutma kalıbı. :: Servis başına veritabanı
+Bir servisin tüketicilerinin beklentilerini hâlâ karşıladığını denetleyen testler. :: Tüketici güdümlü sözleşme testleri
+Adını anlaşma anlamına gelen bir sözcükten alan sözleşme testi aracı. :: Pact
+Yeni ve eski sürümleri, kullanıcılar yeni çıktıyı görmeden canlı trafikte karşılaştırma uygulaması. :: Gölge (karanlık) yayın (shadow launch)
+1990'ların, bir kurumsal veri yoluyla bağlanan yeniden kullanılabilir servislerden kurulan mimari tarzı, üç harfle kısaltılır. :: SOA
+REST'i tanımlayan 2000 tarihli doktora tezinin yazarı. :: Roy Fielding
+Her isteğin işlenmesi için gereken tüm bilgiyi taşıdığı REST kısıtı. :: Durumsuzluk (statelessness)
+0'dan 3'e düzeyleri olan REST olgunluk modelinin adını aldığı kişi. :: Leonard Richardson
+Richardson olgunluk modelinin yanıtlarda bağlantılar kullanan en üst düzeyi. :: HATEOAS
+Eskiden Swagger denen, REST API'lerini tanımlama belirtimi. :: OpenAPI
+Google'ın protocol buffers kullanan RPC çerçevesi. :: gRPC
+npm projelerinde bağımlılık sürümlerini tam olarak sabitleyen dosya. :: package-lock.json
+11 satırlık bir paketin kaldırılmasının pek çok derlemeyi bozduğu 2016 npm olayı. :: left-pad
+CVSS puanı 10 olan 2021 tarihli Java günlük kütüphanesi açığı. :: Log4Shell
+Bir yazılımdaki tüm bileşenlerin listesi, dört harfle kısaltılır. :: SBOM
+SolarWinds'in ürününün güncellemelerine kötü amaçlı yazılım gizleyen 2020 saldırısı. :: Orion (SolarWinds tedarik zinciri saldırısı)
+Çoğu Linux dağıtımına ulaşmadan bir sıkıştırma kütüphanesinde bulunan 2024 arka kapısı. :: XZ Utils arka kapısı
+Güvenliği geliştirmenin her aşamasına yerleştirme uygulaması, üç harfle kısaltılır. :: SSDLC (güvenli SDLC)
+Microsoft'un altı kategorili, bir kısaltmayla adlandırılan tehdit modelleme yöntemi. :: STRIDE
+STRIDE'daki "R". :: Repudiation (inkâr)
+En kritik web uygulaması güvenlik risklerinin OWASP listesi. :: OWASP Top 10
+2021 OWASP Top 10'daki bir numaralı risk. :: Bozuk erişim denetimi (broken access control)
+Bir uygulamanın kaynak kodunu güvenlik açıkları için test etme, dört harfle kısaltılır. :: SAST
+Çalışan bir uygulamayı dışarıdan güvenlik açıkları için test etme, dört harfle kısaltılır. :: DAST
+Glenford Myers'ın yazılım testi üzerine 1979 tarihli kitabı. :: The Art of Software Testing
+1988'de rastgele girdili test için "fuzz" terimini ortaya atan Wisconsin'li profesör. :: Barton Miller
+Google'dan Michał Zalewski'nin genetik algoritmalar kullanan fuzzer'ı, üç harfle kısaltılır. :: AFL (American Fuzzy Lop)
+Testi ölçmek için kullanılan, sürümden önce bulunan kusurların tüm kusurlara oranı. :: Kusur giderme verimliliği
+Arızalar arası ortalama süre için yazılım güvenilirlik ölçütü, dört harfle kısaltılır. :: MTBF
+IBM'den 1976 tarihli Fagan yöntemi, bunun biçimsel bir türüdür. :: Kod denetimi (code inspection)
+Yazarın gözden geçirenleri kodda adım adım gezdirdiği inceleme okuma tekniği. :: Adım adım inceleme (walkthrough)
+Google'ın araştırmasına göre etkili takımlar için en önemli takım etkeni. :: Psikolojik güvenlik
+GitHub ve Microsoft'un geliştirici üretkenliği çerçevesi, beş harfle kısaltılır. :: SPACE
+SonarSource'un çevrimsel karmaşıklığa alternatif olarak yarattığı, kodun anlaşılmasının ne kadar zor olduğunu ölçen ölçüt. :: Bilişsel karmaşıklık (cognitive complexity)
+WMC, DIT, NOC, CBO, RFC ve LCOM'dan oluşan ölçüt takımı. :: CK ölçütleri (Chidamber ve Kemerer)
+CK ölçütü DIT'deki "D". :: Depth (kalıtım ağacının derinliği)
+Robert Martin'in, bir modüle ne kadar bağımlı olunduğuna karşılık onun başkalarına ne kadar bağımlı olduğunu ölçen ölçütü. :: Kararsızlık (instability)
+İşleçlere ve işlenenlere dayanan 1977 tarihli yazılım bilimi ölçütleri. :: Halstead ölçütleri
+Halstead hacmini, çevrimsel karmaşıklığı ve kod satırlarını birleştiren indeks. :: Bakım yapılabilirlik indeksi (maintainability index)
+Dört bakım türü: düzeltici, uyarlayıcı, mükemmelleştirici ve bu. :: Önleyici
+Lehman yasaları yazılımın zaman içindeki bu yönünü anlatır. :: Yazılım evrimi
+Bir sistemin karmaşıklığının, azaltmak için çaba gösterilmedikçe arttığını söyleyen Lehman yasası. :: Artan karmaşıklık
+Yazılım mimarilerini kalite hedeflerine göre değerlendiren SEI yöntemi, dört harfle kısaltılır. :: ATAM
+Yazılım mimarisi için 1995 tarihli "4+1" görünüm modelinin yazarı. :: Philippe Kruchten
+Rational Software'in başlangıç, ayrıntılandırma, inşa ve geçiş aşamalı süreci. :: RUP (Rational Unified Process)
+UML'nin "Üç Ahbap"ı Grady Booch, James Rumbaugh ve bu kişiydi. :: Ivar Jacobson
+Çevik Manifesto'nun yazıldığı ABD kayak merkezi. :: Snowbird, Utah
+"Yazılım mühendisliği" teriminin yaygınlaştığı 1968 NATO konferansının yeri. :: Garmisch, Almanya
+SRE uyarılarında bir servisin hata bütçesini SLO'nun izin verdiği hıza göre ne kadar hızlı tükettiği. :: Yanma hızı (burn rate)
+D ile işaretli, açık ok uçlu kesikli çizgi hangi UML ilişkisini gösterir? {img:softeng-uml-arrows.svg} :: Bağımlılık (dependency)
+Bu UML sıralama diyagramında Server çizgisi üzerindeki B ile işaretli ince dikdörtgenin adı nedir? {img:softeng-sequence.svg} :: Etkinlik çubuğu (yürütme oluşumu, activation bar)
+
+## 500
+Brooks'un 1987 tarihli makalesi özsel (essential) karmaşıklığı bu türden ayırdı. :: Arızi (accidental) karmaşıklık
+Brooks'un, tek bir zihnin taşıdığı zarif tasarım için kullandığı ve sistem tasarımında en önemli husus saydığı terim. :: Kavramsal bütünlük (conceptual integrity)
+Brooks'un bir cerrah ve destek ekibi örnek alınarak kurulan takım yapısı. :: Cerrahi takım
+Brooks'un "nasılsa yapacaksınız" diyerek planlanmasını öğütlediği şey. :: Birini çöpe atmak (throw one away)
+Parnas ve Clements'in 1986 tarihli makalesi: "A Rational Design Process: How and Why to" bunu yapmak. :: Fake It (taklit etmek)
+IBM System/360 ve The Mythical Man-Month için 1999 Turing Ödülü'nü alan yazılım mühendisi. :: Fred Brooks
+Barry Boehm'in spiral modeli IEEE Computer'da yayımladığı yıl. :: 1988
+Boehm eğrisine göre işletimde düzeltilen bir gereksinim hatası, erken düzeltmeye göre bu kata kadar pahalı olabilir. :: 100
+Boehm'in IEEE Transactions on Computers'ta yayımlanan, adı yalnızca bu olan 1976 tarihli makalesi. :: Software Engineering
+COCOMO II'de takımın benzer geçmiş işlere aşinalığını ödüllendiren ölçek etkeni, dört harfle kısaltılır. :: PREC (precedentedness, emsal varlığı)
+PSP0'dan yukarı sayıldığında Personal Software Process'in en üst düzeyi. :: PSP3
+Fonksiyon noktası yöntemini 1979'da IBM'de bu kişi tanıttı. :: Allan Albrecht
+COSMIC işlevsel boyut ölçümü için ISO/IEC standardının numarası. :: 19761
+Adını bir Yunan kâhininden alan, Boehm'in geliştirdiği anonim uzman turları tahmin yöntemi. :: Wideband Delphi
+Bir proje ilerledikçe tahminlerin 4x'ten 1x'e daraldığını gösteren koni. :: Belirsizlik konisi
+Putnam'ın yazılım efor modeli bir eğriden dolayı bu adla da anılır. :: SLIM (Rayleigh eğrisi)
+Standish Group'un kaç BT projesinin başarısız olduğuna dair 1994 raporu. :: CHAOS raporu
+Erikson ve Grant ile birlikte programcı üretkenliğinde büyük farklar bulan 1968 araştırmasını yöneten araştırmacı. :: Harold Sackman
+"Tek bir iş yapan ve onu iyi yapan programlar yaz" Unix felsefesi kuralı bu kişiye atfedilir. :: Doug McIlroy
+Stuart Feldman'ın 1976'da yazdığı, yalnızca değişen dosyaları yeniden derleyen Unix derleme aracı. :: Make
+Donald Knuth'un 1974 Turing Ödülü konuşması: "Computer Programming as an ___". :: Art (sanat)
+Knuth'un kodu ve açıklamayı tek belgede birleştiren 1984 tarihli yaklaşımı. :: Okuryazar programlama (literate programming)
+Dijkstra'nın 1972 Turing konuşmasının başlığı. :: The Humble Programmer (Alçakgönüllü Programcı)
+Dijkstra'nın sözü: test, hataların varlığını gösterebilir ama asla bunu gösteremez. :: Yokluklarını
+Tony Hoare'ın 1980 Turing konuşması: "The Emperor's Old ___". :: Clothes (giysiler)
+Hoare: "Bir yol, onu açıkça hiçbir ___ olmayacak kadar basit yapmaktır; diğer yol ise hiçbir belirgin ___ olmayacak kadar karmaşık yapmaktır." :: Eksiklik (deficiencies)
+Wirth'ün 1971 tarihli makalesi: "Program Development by Stepwise ___". :: Refinement (adım adım iyileştirme)
+Wirth yasası: yazılım, bunun hızlanmasından daha hızlı yavaşlıyor. :: Donanım
+Lehman'ın 1980'de programları S, P ve bu türe ayıran sınıflandırması. :: E (gerçek dünyaya gömülü)
+Bir programın davranışına ilişkin önemsiz olmayan herhangi bir özelliğe karar vermenin imkânsız olduğunu söyleyen teorem. :: Rice teoremi
+En zayıf ön koşul hesabını 1975'te bu kişi tanıttı. :: Edsger Dijkstra
+Robert Floyd'un program doğrulamasını kuran 1967 tarihli makalesi: "Assigning Meanings to ___". :: Programs (programlar)
+Amir Pnueli'nin 1977'de bilgisayar bilimine kazandırdığı zamansal mantık, üç harfle kısaltılır. :: LTL (doğrusal zamansal mantık)
+Zamansal mantıkta "iyi bir şey eninde sonunda olur" diyen özellik türü. :: Canlılık (liveness)
+"Kötü bir şey asla olmaz" diyen özellik türü. :: Güvenlik (safety)
+Model denetiminde durum sayısının bileşenlerle üstel olarak arttığı 1980'lerin sorunu. :: Durum patlaması (state explosion)
+1990'da model denetleyicilerin 10^20 durumu ele almasını sağlayan, BDD kullanan teknik. :: Sembolik model denetimi
+Mühendisleri 2014'te S3 ve DynamoDB'deki ince hataları bulmak için TLA+ kullandıklarını bildiren şirket. :: Amazon Web Services
+Windows aygıt sürücülerini doğrulayan Microsoft aracı, üç harfle kısaltılır. :: SLAM (Static Driver Verifier)
+Facebook'un ayırma mantığına dayanan statik çözümleyicisi. :: Infer
+John Reynolds ve Peter O'Hearn'ün 2000 civarında geliştirdiği, Infer'in arkasındaki mantık. :: Ayırma mantığı (separation logic)
+Xavier Leroy'nın Coq ile yazdığı doğrulanmış C derleyicisi. :: CompCert
+Bir programı somut girdiler yerine sembolik girdilerle çalıştıran test yaklaşımı. :: Sembolik yürütme
+Somut ve sembolik yürütmenin birleşimi. :: Konkolik (concolic) test
+Stanford'un LLVM üzerine kurulu sembolik yürütme motoru. :: KLEE
+Mutasyon testi 1978'de DeMillo, Sayward ve bu bilgisayar bilimci tarafından tanıtıldı. :: Richard Lipton
+Mutasyon testinde programcıların neredeyse doğru programlar yazdığı varsayımı. :: Yetkin programcı hipotezi
+Mutasyon testinde karmaşık hataların basit hatalarla bağlantılı olduğu varsayımı. :: Bağlaşım etkisi (coupling effect)
+Özgün programla tamamen aynı davranan mutantın adı. :: Eşdeğer mutant
+Bir testin çıktısının doğru olup olmadığına karar verme sorunu. :: Kâhin sorunu (oracle problem)
+Tam bir kâhin yerine ilişkili girdilerin çıktıları arasındaki ilişkileri kullanan test türü. :: Metamorfik test
+Parametre değerlerinin her çiftini kapsayan bir matris kullanan test tasarım tekniği. :: İkili (pairwise, all-pairs) test
+Mark Weiser'ın 1981'de bulduğu, yalnızca seçilen bir değişkeni etkileyen ifadeleri tutan teknik. :: Program dilimleme (program slicing)
+Bir tanımdan her kullanıma giden her yolu kapsayan veri akışı kapsam ölçütü. :: All-du-paths (tüm tanım-kullanım yolları)
+Satırları başarısız testlerde ne sıklıkla çalıştıklarına göre sıralayan hata yerelleştirme tekniği. :: Spektrum tabanlı hata yerelleştirme
+Adını 2002 tarihli bir araçtan alan, hata yerelleştirme için iyi bilinen şüphelilik formülü. :: Tarantula
+Andreas Zeller'in hataya yol açan girdiyi en aza indiren delta hata ayıklama algoritması. :: ddmin
+İncelemeye çalıştığınızda kaybolur gibi görünen kusur için terim. :: Heisenbug
+Ancak biri kodu okuyup bunun hiç çalışmaması gerektiğini fark ettikten sonra ortaya çıkan hata için terim. :: Schrödinbug
+ABD'nin kuzeydoğusundaki 2003 elektrik kesintisi bu şirketin alarm yazılımındaki bir yarış durumuyla ağırlaştı. :: General Electric (XA/21)
+2012'de kötü bir dağıtımdan sonra 45 dakikada 440 milyon dolar kaybeden alım satım şirketi. :: Knight Capital
+2018 ve 2019'daki Boeing 737 MAX kazaları bu otomatik sistemle ilişkilendirildi. :: MCAS
+1991'de Dahran'daki Patriot füzesi başarısızlığına 100 saat boyunca biriken bu tür hata yol açtı. :: Saat kayması (kayan nokta yuvarlama hatası)
+Google'ın makine öğrenmesindeki teknik borç üzerine 2015 makalesi: "Hidden Technical Debt in Machine Learning ___". :: Systems (sistemler)
+"Teknik borç" terimini 1992'de bu Çevik Manifesto imzacısı ortaya attı. :: Ward Cunningham
+Ward Cunningham 1995'te bu tür web sitesini de icat etti. :: Wiki
+Yazılım kalıplarına ilham veren, binalar için tasarım kalıplarını ilk tanımlayan kişi. :: Christopher Alexander
+Christopher Alexander'ın kalıplar hareketine ilham veren 1977 tarihli kitabı. :: A Pattern Language
+Active Record ve Data Mapper'a adını veren 2002 tarihli Martin Fowler kitabı. :: Patterns of Enterprise Application Architecture
+Gregor Hohpe ve Bobby Woolf'un mesajlaşma kalıpları üzerine 2003 tarihli kitabı. :: Enterprise Integration Patterns
+Design Patterns'in dört yazarı: Gamma, Helm, Johnson ve bu kişi. :: John Vlissides
+Fowler'ın bir veritabanı satırını alan mantığıyla saran nesne için verdiği kalıp adı. :: Active Record
+Metot yürütmesini çağrıdan kendi iş parçacığıyla ayıran eşzamanlılık kalıbı. :: Active object (etkin nesne)
+Giderek uzayan beklemeler ve rastgelelikle yeniden deneme bulut kalıbı. :: Jitter ile üstel geri çekilme (exponential backoff)
+PACELC'in genişlettiği teorem: bölünme yoksa sistem gecikmeyi buna karşı takas eder. :: Tutarlılık (consistency)
+Daniel Abadi'nin 2012 tarihli makalesi CAP teoreminin bu genişlemesini önerdi. :: PACELC
+"Dağıtık hesaplamanın yanılgıları" listesi bu yanılgıyla başlar. :: Ağ güvenilirdir
+Dağıtık hesaplamanın yanılgılarını listeleyen Sun Microsystems mühendisi. :: Peter Deutsch
+Google'ın dev tek deposunu (monorepo) tutan iç sürüm denetim sistemi. :: Piper
+Google'ın 2015'te açık kaynak yaptığı derleme sistemi. :: Bazel
+Google'ın 2020 tarihli kitabına göre "yazılım mühendisliği, ___ boyunca entegre edilmiş programlamadır". :: Zaman
+Google'ın şirket içinde kullandığı kod inceleme aracı. :: Critique
+Facebook'un sonradan açık kaynak yapılan, Differential diye de anılan kod inceleme aracı. :: Phabricator
+Microsoft'ta kod incelemesi üzerine 2013 araştırması, ana yararın kusur bulmak değil bu olduğunu buldu. :: Bilgi aktarımı
+Forsgren, Humble ve Kim'in DORA ölçütlerini tanıtan 2018 tarihli kitabı. :: Accelerate
+Gene Kim, Kevin Behr ve George Spafford'un DevOps üzerine 2013 tarihli romanı. :: The Phoenix Project
+DevOps'un Üç Yolu: akış, geri bildirim ve bu. :: Sürekli öğrenme ve deney
+Allspaw ve Hammond'ın DevOps'u ateşleyen 2009 Velocity konuşması, Flickr'da günde bu kadar dağıtım yapıldığını bildirdi. :: 10
+2009'da DevOpsDays'i düzenleyerek DevOps'a adını veren Belçikalı danışman. :: Patrick Debois
+1967'de sınıfları ve nesneleri tanıtan, Ole-Johan Dahl ve Kristen Nygaard'ın dili. :: Simula
+Eric Raymond'ın iki açık kaynak geliştirme tarzını karşılaştıran 1997 tarihli makalesi. :: The Cathedral and the Bazaar (Katedral ve Pazar)
+Linus yasası: yeterince göz olduğunda bütün hatalar budur. :: Sığ (kolayca bulunur)
+Chaos Monkey'i de içeren Netflix arıza enjeksiyon araçları takımı. :: Simian Army
+DRY ilkesini tanıtan, Andrew Hunt ve David Thomas'ın 1999 tarihli kitabı. :: The Pragmatic Programmer
+Biyolojiden ödünç alınan, hatalı satırları çoğu zaman Tarantula'dan daha iyi sıralayan hata yerelleştirme formülü. :: Ochiai
+Robert Martin'in "ana diziden uzaklık" ölçütü kararsızlığı bu paket ölçütüyle birleştirir. :: Soyutluk (abstractness)
+Clarke ve Emerson'ın 1981'de tanıttığı dallanan zamanlı zamansal mantık, üç harfle kısaltılır. :: CTL (hesaplama ağacı mantığı)
+Barbara Liskov'un yerine geçme fikrini tanıttığı 1987 OOPSLA açılış konuşması: "Data Abstraction and ___". :: Hierarchy (hiyerarşi)
+Bir modülün başka bir modülün iç verisini değiştirdiği, en sıkı ve en kötü bağlaşım türü. :: İçerik bağlaşımı (content coupling)
+Gerald Weinberg'in "egosuz programlama" kavramını tanıtan 1971 tarihli kitabı. :: The Psychology of Computer Programming
+Bir sınıf bir arayüzü gerçekleştirdiğinde kullanılan, E ile işaretli kesikli çizgi hangi UML ilişkisini gösterir? {img:softeng-uml-arrows.svg} :: Gerçekleştirme (realisation)
+Bu kontrol akış grafiğinin çevrimsel karmaşıklığı nedir? {img:softeng-cfg.svg} :: 3

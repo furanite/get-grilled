@@ -1,0 +1,195 @@
+id: portraits
+name: Famous Faces
+group: general
+# Every question is a portrait (who is this?), or for medieval scholars, a page from their own work (no real portraits of them exist). Photos and paintings come from Wikimedia Commons under free licences, credited in questions/img/credits.json.
+# English only. Public figures only. Owner's rule (2026-12-05): Muslims appear only if they are scientists, and only after the owner approves each name.
+# Muslims from the last 80 years get no honorifics unless known for their piety (owner, 2026-12-05).
+
+## 100
+Who is this famous physicist? {img:pp-einstein.jpg} :: Albert Einstein
+Who is this famous scientist? {img:pp-newton.jpg} :: Isaac Newton
+Who is this famous writer? {img:pp-shakespeare.jpg} :: William Shakespeare
+Who is this US president? {img:pp-lincoln.jpg} :: Abraham Lincoln
+Who is this US president? {img:pp-washington.jpg} :: George Washington
+Who is this French emperor? {img:pp-napoleon.jpg} :: Napoleon Bonaparte
+Who is this famous scientist? {img:pp-curie.jpg} :: Marie Curie
+Who is this famous inventor? {img:pp-edison.jpg} :: Thomas Edison
+Who is this famous inventor? {img:pp-tesla.jpg} :: Nikola Tesla
+Who is this famous naturalist? {img:pp-darwin.jpg} :: Charles Darwin
+Who is this Indian leader? {img:pp-gandhi.jpg} :: Mahatma Gandhi
+Who is this South African president? {img:pp-mandela.jpg} :: Nelson Mandela
+Who is this British prime minister? {img:pp-churchill.jpg} :: Winston Churchill
+Who is this famous civil rights leader? {img:pp-mlk.jpg} :: Martin Luther King Jr.
+Who is this famous footballer? {img:pp-messi.jpg} :: Lionel Messi
+Who is this famous footballer? {img:pp-ronaldo.jpg} :: Cristiano Ronaldo
+Who is this co-founder of Apple? {img:pp-jobs.jpg} :: Steve Jobs
+Who is this co-founder of Microsoft? {img:pp-gates.jpg} :: Bill Gates
+Who is this famous businessman? {img:pp-musk.jpg} :: Elon Musk
+Who is this famous astronaut? {img:pp-armstrong.jpg} :: Neil Armstrong
+Which painter made this self-portrait? {img:pp-van-gogh.jpg} :: Vincent van Gogh
+Who is this famous physicist? {img:pp-hawking.jpg} :: Stephen Hawking
+Who is this US president? {img:pp-obama.jpg} :: Barack Obama
+Who is this famous footballer? {img:pp-pele.jpg} :: Pelé
+Who is this famous actor? {img:pp-chaplin.jpg} :: Charlie Chaplin
+Who is this famous animator? {img:pp-disney.jpg} :: Walt Disney
+Who is this artist and inventor, drawn in red chalk? {img:pp-da-vinci.jpg} :: Leonardo da Vinci
+Who is this famous astronomer? {img:pp-galileo.jpg} :: Galileo Galilei
+Who is this famous inventor? {img:pp-bell.jpg} :: Alexander Graham Bell
+Who is this famous martial artist and actor? {img:pp-bruce-lee.jpg} :: Bruce Lee
+Who is this famous actor? {img:pp-jackie-chan.jpg} :: Jackie Chan
+Who is this comic actor? {img:pp-mr-bean.jpg} :: Rowan Atkinson (Mr. Bean)
+Who is this famous footballer? {img:pp-beckham.jpg} :: David Beckham
+Who is this famous basketball player? {img:pp-lebron.jpg} :: LeBron James
+
+## 200
+Who is this aviation pioneer, one of two famous brothers? {img:pp-wright.jpg} :: Orville Wright
+Who is this founder of Facebook? {img:pp-zuckerberg.jpg} :: Mark Zuckerberg
+Who is this founder of Amazon? {img:pp-bezos.jpg} :: Jeff Bezos
+Who is this famous basketball player? {img:pp-jordan.jpg} :: Michael Jordan
+Who is this famous tennis player? {img:pp-federer.jpg} :: Roger Federer
+Who is this famous tennis player? {img:pp-nadal.jpg} :: Rafael Nadal
+Who is this famous American inventor and statesman? {img:pp-franklin.jpg} :: Benjamin Franklin
+Who is this famous nurse? {img:pp-nightingale.jpg} :: Florence Nightingale
+Who is this famous painter? {img:pp-picasso.jpg} :: Pablo Picasso
+Who is this famous writer? {img:pp-dickens.jpg} :: Charles Dickens
+Who is this famous writer? {img:pp-twain.jpg} :: Mark Twain
+Who is this famous cosmonaut? {img:pp-gagarin.jpg} :: Yuri Gagarin
+Who is this famous inventor? {img:pp-nobel.jpg} :: Alfred Nobel
+Who is this famous carmaker? {img:pp-ford.jpg} :: Henry Ford
+Who is this famous engineer? {img:pp-eiffel.jpg} :: Gustave Eiffel
+Who is this famous computer scientist? {img:pp-turing.jpg} :: Alan Turing
+Who is this British queen? {img:pp-victoria.jpg} :: Queen Victoria
+Who is this US president? {img:pp-jfk.jpg} :: John F. Kennedy
+Who is this inventor of the Web? {img:pp-berners-lee.jpg} :: Tim Berners-Lee
+Who is this famous footballer? {img:pp-neymar.jpg} :: Neymar
+Who is this famous racing driver? {img:pp-hamilton.jpg} :: Lewis Hamilton
+Who is this famous writer? {img:pp-verne.jpg} :: Jules Verne
+Who is this famous writer? {img:pp-tolstoy.jpg} :: Leo Tolstoy
+Who is this famous artist? {img:pp-michelangelo.jpg} :: Michelangelo
+Who is this British king? {img:pp-charles-iii.jpg} :: King Charles III
+Who is this famous investor? {img:pp-buffett.jpg} :: Warren Buffett
+Who is this famous naturalist and broadcaster? {img:pp-attenborough.jpg} :: David Attenborough
+Who is this famous YouTuber? {img:pp-mrbeast.jpg} :: MrBeast (Jimmy Donaldson)
+Who is this famous basketball player? {img:pp-kobe.jpg} :: Kobe Bryant
+Who is this famous swimmer? {img:pp-phelps.jpg} :: Michael Phelps
+Who is this famous footballer? {img:pp-ronaldinho.jpg} :: Ronaldinho
+Who is this famous film director? {img:pp-spielberg.jpg} :: Steven Spielberg
+Who is this famous chess champion? {img:pp-carlsen.jpg} :: Magnus Carlsen
+Who is this famous actor? {img:pp-stallone.jpg} :: Sylvester Stallone
+
+## 300
+Who is this famous scientist? {img:pp-faraday.jpg} :: Michael Faraday
+Who is this famous astronomer? {img:pp-copernicus.jpg} :: Nicolaus Copernicus
+Who is this famous chemist? {img:pp-mendeleev.jpg} :: Dmitri Mendeleev
+Who is this famous physicist? {img:pp-planck.jpg} :: Max Planck
+Who is this famous physicist? {img:pp-bohr.jpg} :: Niels Bohr
+Who is this famous physicist? {img:pp-feynman.jpg} :: Richard Feynman
+Who is this famous computer scientist? {img:pp-hopper.jpg} :: Grace Hopper
+Who is this NASA mathematician? {img:pp-k-johnson.jpg} :: Katherine Johnson
+Who is this famous astronomer? {img:pp-sagan.jpg} :: Carl Sagan
+Who is this famous writer? {img:pp-hemingway.jpg} :: Ernest Hemingway
+Which painter made this self-portrait? {img:pp-rembrandt.jpg} :: Rembrandt
+Who is this famous painter? {img:pp-monet.jpg} :: Claude Monet
+Who is this famous aviator? {img:pp-earhart.jpg} :: Amelia Earhart
+Who is this creator of Linux? {img:pp-torvalds.jpg} :: Linus Torvalds
+Who is this co-founder of Google? {img:pp-page.jpg} :: Larry Page
+Who is this French president? {img:pp-de-gaulle.jpg} :: Charles de Gaulle
+Who is this famous footballer? {img:pp-maradona.jpg} :: Diego Maradona
+Who is this famous footballer? {img:pp-cruyff.jpg} :: Johan Cruyff
+Who is this famous radio pioneer? {img:pp-marconi.jpg} :: Guglielmo Marconi
+Who is this famous writer? {img:pp-tolkien.jpg} :: J. R. R. Tolkien
+Who is this famous chef? {img:pp-gordon-ramsay.jpg} :: Gordon Ramsay
+Who is this famous racing driver? {img:pp-verstappen.jpg} :: Max Verstappen
+Who is this famous footballer? {img:pp-haaland.jpg} :: Erling Haaland
+Who is this famous footballer? {img:pp-modric.jpg} :: Luka Modrić
+Who is this famous golfer? {img:pp-tiger-woods.jpg} :: Tiger Woods
+Who is this famous film director? {img:pp-hitchcock.jpg} :: Alfred Hitchcock
+Who is this famous writer? {img:pp-dahl.jpg} :: Roald Dahl
+Who is this Soviet leader? {img:pp-gorbachev.jpg} :: Mikhail Gorbachev
+Who is this German chancellor? {img:pp-merkel.jpg} :: Angela Merkel
+Who is this US president? {img:pp-reagan.jpg} :: Ronald Reagan
+Who is this Apple boss who followed Steve Jobs as CEO in 2011? {img:pp-cook-tim.jpg} :: Tim Cook
+Who is this founder of Nvidia? {img:pp-jensen-huang.jpg} :: Jensen Huang
+Who is this boss of Google? {img:pp-sundar.jpg} :: Sundar Pichai
+Who is this boss of OpenAI? {img:pp-altman.jpg} :: Sam Altman
+Who is this Egyptian chemist who won the 1999 Nobel Prize? {img:pp-zewail.jpg} :: Ahmed Zewail
+Who is this Indian aerospace scientist? {img:pp-kalam.jpg} :: A. P. J. Abdul Kalam
+Which engineer drew this castle water clock in his 1206 book of ingenious machines? {img:pp-jazari.jpg} :: al-Jazari ﵀
+This diagram comes from the algebra book of which 9th-century Baghdad scholar? {img:pp-khwarizmi.jpg} :: al-Khwarizmi ﵀
+
+## 400
+Who is this famous engineer? {img:pp-watt.jpg} :: James Watt
+Who is this famous explorer? {img:pp-amundsen.jpg} :: Roald Amundsen
+Who is this South American liberator? {img:pp-bolivar.jpg} :: Simón Bolívar
+Who is this famous car pioneer? {img:pp-benz.jpg} :: Karl Benz
+Who is this famous engineer? {img:pp-diesel.jpg} :: Rudolf Diesel
+Who is this famous inventor? {img:pp-morse.jpg} :: Samuel Morse
+Who is this famous scientist? {img:pp-mendel.jpg} :: Gregor Mendel
+Who is this famous physicist? {img:pp-maxwell.jpg} :: James Clerk Maxwell
+Who is this famous physicist? {img:pp-heisenberg.jpg} :: Werner Heisenberg
+Who is this famous physicist? {img:pp-schrodinger.jpg} :: Erwin Schrödinger
+Who is this famous physicist? {img:pp-fermi.jpg} :: Enrico Fermi
+Who is this famous physicist? {img:pp-oppenheimer.jpg} :: J. Robert Oppenheimer
+Who is this famous scientist? {img:pp-fleming.jpg} :: Alexander Fleming
+Who is this famous inventor? {img:pp-braille.jpg} :: Louis Braille
+Who is this famous physicist? {img:pp-meitner.jpg} :: Lise Meitner
+Who is this famous mathematician? {img:pp-noether.jpg} :: Emmy Noether
+Who is this famous mathematician? {img:pp-von-neumann.jpg} :: John von Neumann
+Who is this famous engineer? {img:pp-shannon.jpg} :: Claude Shannon
+Who is this famous software engineer? {img:pp-m-hamilton.jpg} :: Margaret Hamilton
+Who is this famous engineer? {img:pp-brunel.jpg} :: Isambard Kingdom Brunel
+Who is this famous architect? {img:pp-flw.jpg} :: Frank Lloyd Wright
+Who is this famous architect? {img:pp-gaudi.jpg} :: Antoni Gaudí
+Who is this famous explorer? {img:pp-cook.jpg} :: James Cook
+Who is this famous explorer? {img:pp-shackleton.jpg} :: Ernest Shackleton
+Who is this famous physicist? {img:pp-rontgen.jpg} :: Wilhelm Röntgen
+Who is this famous computer scientist? {img:pp-ritchie.jpg} :: Dennis Ritchie
+Who is this famous chemist? {img:pp-pauling.jpg} :: Linus Pauling
+Who is this famous scientist? {img:pp-r-franklin.jpg} :: Rosalind Franklin
+Who is this co-founder of Apple? {img:pp-wozniak.jpg} :: Steve Wozniak
+Who is this co-founder of Microsoft? {img:pp-paul-allen.jpg} :: Paul Allen
+Who is this founder of Wikipedia? {img:pp-jimmy-wales.jpg} :: Jimmy Wales
+Who is this boss of Microsoft? {img:pp-nadella.jpg} :: Satya Nadella
+Who is this famous runner? {img:pp-bannister.jpg} :: Roger Bannister
+Who is this Turkish chemist who won the 2015 Nobel Prize? {img:pp-sancar.jpg} :: Aziz Sancar
+Who is this chemist who won the 2025 Nobel Prize? {img:pp-yaghi.jpg} :: Omar Yaghi
+Who is this Saudi biotechnologist? {img:pp-sindi.jpg} :: Hayat Sindi
+Which geographer made this world map for King Roger II of Sicily in 1154? {img:pp-idrisi.jpg} :: al-Idrisi ﵀
+Which Ottoman admiral drew this world map in 1513? {img:pp-piri.jpg} :: Piri Reis ﵀
+
+## 500
+Who is this famous doctor? {img:pp-jenner.jpg} :: Edward Jenner
+Who is this famous doctor and scientist? {img:pp-koch.jpg} :: Robert Koch
+Who is this famous mathematician? {img:pp-euler.jpg} :: Leonhard Euler
+Who is this famous mathematician? {img:pp-gauss.jpg} :: Carl Friedrich Gauss
+Who is this famous physicist? {img:pp-volta.jpg} :: Alessandro Volta
+Who is this famous physicist? {img:pp-ampere.jpg} :: André-Marie Ampère
+Who is this famous physicist? {img:pp-ohm.jpg} :: Georg Ohm
+Who is this famous physicist? {img:pp-hertz.jpg} :: Heinrich Hertz
+Who is this famous mathematician? {img:pp-pascal.jpg} :: Blaise Pascal
+Who is this famous mathematician and philosopher? {img:pp-descartes.jpg} :: René Descartes
+Who is this famous mathematician? {img:pp-fermat.jpg} :: Pierre de Fermat
+Who is this famous mathematician? {img:pp-riemann.jpg} :: Bernhard Riemann
+Who is this famous mathematician? {img:pp-ramanujan.jpg} :: Srinivasa Ramanujan
+Who is this famous mathematician? {img:pp-hilbert.jpg} :: David Hilbert
+Who is this famous logician? {img:pp-godel.jpg} :: Kurt Gödel
+Who is this famous physicist? {img:pp-dirac.jpg} :: Paul Dirac
+Who is this famous physicist? {img:pp-rutherford.jpg} :: Ernest Rutherford
+Who is this famous physicist? {img:pp-thomson.jpg} :: J. J. Thomson
+Who is this famous chemist? {img:pp-lavoisier.jpg} :: Antoine Lavoisier
+Who is this famous chemist? {img:pp-dalton.jpg} :: John Dalton
+Who is this famous scientist? {img:pp-avogadro.jpg} :: Amedeo Avogadro
+Who is this famous surgeon? {img:pp-lister.jpg} :: Joseph Lister
+Who is this famous mathematician? {img:pp-babbage.jpg} :: Charles Babbage
+Who is this famous mathematician? {img:pp-boole.jpg} :: George Boole
+Who is this famous computer scientist? {img:pp-dijkstra.jpg} :: Edsger Dijkstra
+Who is this famous computer scientist? {img:pp-knuth.jpg} :: Donald Knuth
+Who is this famous computer scientist? {img:pp-mccarthy.jpg} :: John McCarthy
+Who is this famous internet pioneer? {img:pp-cerf.jpg} :: Vint Cerf
+Who is this famous physicist? {img:pp-joule.jpg} :: James Prescott Joule
+Who is this famous physicist? {img:pp-kelvin.jpg} :: Lord Kelvin (William Thomson)
+Who is this famous mathematician? {img:pp-laplace.jpg} :: Pierre-Simon Laplace
+Who is this Egyptian NASA geologist who helped choose the Apollo landing sites? {img:pp-el-baz.jpg} :: Farouk El-Baz
+Who is this Turkish mathematician, shown on a banknote? {img:pp-arf.jpg} :: Cahit Arf
+Who is this Egyptian physicist? {img:pp-mosharafa.jpg} :: Ali Moustafa Mosharafa
+Which scholar drew this map of land and sea in 1029, with south at the top? {img:pp-biruni.jpg} :: al-Biruni ﵀

@@ -189,7 +189,9 @@ class HostLive {
     })
     es.addEventListener('msg', (e) => {
       try {
-        const m = JSON.parse((e as MessageEvent).data) as TeamMsg
+        // Stamp with this browser's clock: the Pi's clock can be far off (no internet time on an
+        // offline router), and the final question compares this time with the host's start time.
+        const m = { ...(JSON.parse((e as MessageEvent).data) as TeamMsg), at: Date.now() }
         this.msgs = [...this.msgs.filter((x) => !(x.team === m.team && x.type === m.type)), m]
         this.changed()
       } catch {
@@ -275,7 +277,8 @@ export async function claim(tokenStr: string): Promise<ClaimResult> {
   try {
     const r = await post<{ kind: 'team' | 'screen'; index: number; error?: string }>('claim', { token: tokenStr })
     if (r.ok) return { ok: true, kind: r.data.kind, index: r.data.index }
-    return { ok: false, reason: r.status === 409 ? 'taken' : 'invalid' }
+    // A busy or briefly unreachable Pi (rate limit, server error) is worth another try; anything else is a bad link.
+    return { ok: false, reason: r.status === 409 ? 'taken' : r.status === 429 || r.status >= 500 ? 'offline' : 'invalid' }
   } catch {
     return { ok: false, reason: 'offline' }
   }

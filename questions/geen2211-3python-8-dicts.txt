@@ -13,7 +13,7 @@ The kind of brackets used to write a Python dictionary. :: Curly braces { }
 In a Python dictionary, the symbol that separates a key from its value. :: Colon (:)
 In Python, the way to write an empty dictionary. :: {}
 In Python, a collection that holds only unique values and keeps no order. :: Set
-In Python, the way to make an empty set, since {} makes a dictionary. :: set()
+In Python, the value of {"name": "Sara", "age": 20, "major": "CE"}["major"]. :: 'CE'
 In Python, the value of {"name": "Sara", "age": 20}["name"]. :: 'Sara'
 In Python, the statement that adds juice with price 6 to the dictionary prices. :: prices["juice"] = 6
 In Python, the keyword that removes the "tea" pair from prices, as in ___ prices["tea"]. :: del
@@ -31,30 +31,30 @@ In Python, the name of the set operation written with &. :: Intersection
 In Python, the name of the set operation written with |. :: Union
 In Python, the name of the set operation written with -. :: Difference
 In Python, what print({3, 1, 3, 2, 1}) shows. :: {1, 2, 3}
-In Python, the value of len({3, 1, 3, 2, 1}). :: 3
+In Python, the value of 5 in {3, 1, 3, 2, 1}. :: False
 In Python, the value of 2 in {1, 2, 3}. :: True
 In Python, the value of {1, 2, 3} & {2, 3, 4}. :: {2, 3}
 In Python, the value of {"tea": 5, "coffee": 8}["coffee"]. :: 8
 In Python, the value of "cocoa" in {"tea": 5, "coffee": 8}. :: False
-The Python error raised when you look up a key that is not in a dictionary. :: KeyError
-In Python, the value of len({"a": 1, "b": 2}). :: 2
-In Python, the built-in you pass a list to so that its repeated values are dropped. :: set()
+In Python, the value of "tea" in {"tea": 5, "coffee": 8}. :: True
+In Python, the statement that removes the key "coffee" from the dictionary prices. :: del prices["coffee"]
+In Python, the statement that adds 7 to the set nums. :: nums.add(7)
 Besides fast membership tests, the main use of Python sets named in the course. :: Removing repeats (duplicates)
 In Python, the statement that changes tea's price to 4 in the dictionary prices. :: prices["tea"] = 4
 In Python, what assigning to a key that already exists in a dictionary does. :: Updates (replaces) its value
 In Python, what assigning to a key that does not exist yet in a dictionary does. :: Adds a new pair
-In Python, the value of {"tea": 5}.get("tea"). :: 5
+In Python, the value of {"tea": 5}.get("tea", 0). :: 5
 In Python, the value of {"tea": 5}.get("milk", 0). :: 0
-In Python, the value of {"tea": 5}.get("milk"). :: None
+In Python, the value of {1, 2} | {3}. :: {1, 2, 3}
 In Python, the loop header that gives key k and value v from the dictionary d. :: for k, v in d.items():
-The Python set method that removes an item and raises KeyError if it is missing. :: remove()
-The Python set method that removes an item quietly, with no error if it is missing. :: discard()
-The Python built-in that builds a dictionary, as in ___(a=1, b=2). :: dict
-The Python dictionary method that removes a key and returns its value. :: pop()
-The Python dictionary method that merges another dictionary's pairs into it. :: update()
-The Python dictionary method that removes every pair. :: clear()
-In Python, the name of the set operator ^, giving items in exactly one of two sets. :: Symmetric difference
-In Python, the built-in type of a set that can never be changed. :: frozenset
+In Python, the value of {1, 2, 3} - {3}. :: {1, 2}
+In Python, what print(student["name"]) shows for the course's student dictionary. :: Sara
+In Python, the number of key-value pairs in the course's student dictionary with name, age and major. :: 3
+Of Python's dictionaries and sets, the one that stores key-value pairs. :: Dictionary
+In Python, what a set does with a repeated value such as the second 3 in {3, 1, 3}. :: Keeps only one copy (drops the repeat)
+In Python, what a dictionary uses to look up a value instead of a numeric position. :: A key
+In Python, the value of {"a": 1, "b": 2}["b"]. :: 2
+In Python, the value of counts.get("to", 0) for counts = {"to": 2, "be": 2}. :: 2
 The missing operator in the course's word-count line counts[word] = counts.get(word, 0) ___ 1. :: +
 
 ## 200
@@ -69,202 +69,202 @@ In Python, the value of nums after nums = {1, 2, 3}; nums.add(2). :: {1, 2, 3}
 In Python, the value of {1, 2, 3} | {2, 3, 4}. :: {1, 2, 3, 4}
 In Python, the value of {1, 2, 3} - {2, 3, 4}. :: {1}
 In Python, the value of {2, 3, 4} - {1, 2, 3}. :: {4}
-In Python, the value of {1, 2, 3} ^ {2, 3, 4}. :: {1, 4}
-In Python, the value of len(set("banana")). :: 3
-In Python, the value of sorted(set([3, 1, 3, 2])). :: [1, 2, 3]
-In Python, the value of list({"a": 1, "b": 2}). :: ['a', 'b']
-In Python, the value of list({"a": 1, "b": 2}.values()). :: [1, 2]
-In Python, the value of sum({"a": 1, "b": 2}.values()). :: 3
+In Python, the value of prices after prices = {"tea": 5}; prices["milk"] = 3. :: {'tea': 5, 'milk': 3}
+In Python, the value of prices after prices = {"tea": 5, "milk": 3}; del prices["milk"]. :: {'tea': 5}
+In Python, the value of prices after prices = {"tea": 5}; prices["tea"] = prices["tea"] + 1. :: {'tea': 6}
+In Python, the value of prices["juice"] after prices = {"tea": 5}; prices["juice"] = 6. :: 6
+In Python, the value of "juice" in prices after prices = {"tea": 5}; prices["juice"] = 6. :: True
+In Python, the value of "tea" in prices after prices = {"tea": 5, "coffee": 8}; del prices["tea"]. :: False
 In Python, the value of 1 in {"a": 1}. :: False (in checks the keys)
 In Python, the value of "a" in {"a": 1}. :: True
 In Python, the type of the value {}. :: dict
 In Python, the type of the value {1, 2}. :: set
-In Python, the value of {"x": 1, "x": 2}. :: {'x': 2}
-In Python, the value of len({"x": 1, "x": 2}). :: 1
+In Python, the value of {5, 6} & {6, 7}. :: {6}
+In Python, the value of {5, 6} | {6, 7}. :: {5, 6, 7}
 In Python, the value of student["age"] + 1 for student = {"name": "Sara", "age": 20}. :: 21
-In Python, the value of dict(a=1, b=2). :: {'a': 1, 'b': 2}
-In Python, the value of {"a": 1, "b": 2}.pop("a"). :: 1
-In Python, the value of d after d = {"a": 1}; d.update({"b": 2}). :: {'a': 1, 'b': 2}
-In Python, the value of d after d = {"a": 1}; d.update({"a": 9}). :: {'a': 9}
-In Python, the value of {1, 2} == {2, 1}. :: True
-In Python, the value of {"a": 1, "b": 2} == {"b": 2, "a": 1}. :: True
-In Python, the value of max({"a": 3, "b": 1}). :: 'b'
+In Python, the value of {5, 6} - {6, 7}. :: {5}
+In Python, what print({4, 4, 4}) shows. :: {4}
+In Python, the value of nums after nums = {1, 2}; nums.add(3); nums.add(1). :: {1, 2, 3}
+In Python, the value of 4 in nums after nums = {1, 2, 3}; nums.add(4). :: True
+In Python, the two lines printed by for k in {"pen": 2, "ink": 4}: print(k). :: pen, then ink
+In Python, the second line printed by for item, cost in {"tea": 5, "coffee": 8}.items(): print(item, "costs", cost). :: coffee costs 8
+In Python, the output of for item, cost in {"pen": 2}.items(): print(item, cost * 2). :: pen 4
 In Python, the value of {"a": 3, "b": 1}["a"] * 2. :: 6
-In Python, the value of {1, 2, 3}.issubset({1, 2, 3, 4}). :: True
-In Python, the value of {1, 2} <= {1, 2, 3}. :: True
-In Python, the value of {1, 2}.isdisjoint({3, 4}). :: True
-In Python, the value of sorted(set("hello")). :: ['e', 'h', 'l', 'o']
-In Python, the value of len({"a": [1, 2, 3]}). :: 1
+In Python, the value of student["name"] + " " + student["major"] for student = {"name": "Sara", "age": 20, "major": "CE"}. :: 'Sara CE'
+In Python, the value of capitals["Oman"] for capitals = {"Oman": "Muscat", "Egypt": "Cairo"}. :: 'Muscat'
+In Python, the value of counts.get("or", 0) for the course's word-count result {"to": 2, "be": 2, "or": 1, "not": 1}. :: 1
+In Python, the value of counts.get("is", 0) for the course's word-count result {"to": 2, "be": 2, "or": 1, "not": 1}. :: 0
+In Python, the value of {"a": 1, "b": 2}["a"] + {"a": 1, "b": 2}["b"]. :: 3
 In Python, the value of len({"a": [1, 2, 3]}["a"]). :: 3
 In Python, the value of {"a": [1, 2, 3]}["a"][-1]. :: 3
 In Python, the value of {"pt": (3, 4)}["pt"][0]. :: 3
-In Python, the value of nums after nums = {1, 2, 3}; nums.discard(9). :: {1, 2, 3}
-In Python, the error from {1, 2, 3}.remove(9). :: KeyError
-In Python, the error from {1, 2, 3}[0]. :: TypeError (sets cannot be indexed)
+In Python, the value of prices["tea"] * 2 after prices = {"tea": 5}; prices["tea"] = 4. :: 8
+In Python, the output of for v in {"a": 1, "b": 2}.values(): print(v, end=" "). :: 1 2
+In Python, the output of for k in {"a": 1, "b": 2}.keys(): print(k, end=" "). :: a b
 In Python, the reason a set cannot be indexed like s[0]. :: A set keeps no order (no positions)
-In Python, the value of dict(zip(["a", "b"], [1, 2])). :: {'a': 1, 'b': 2}
-In Python, the value of list({"tea": 5, "coffee": 8}.items())[0]. :: ('tea', 5)
+In Python, the value of "CE" in {"name": "Sara", "major": "CE"}. :: False (in checks the keys)
+In Python, the value of {"CS", "MA"} & {"MA", "PH"}. :: {'MA'}
 In Python, the value of {"tea": 5, "coffee": 8}.get("coffee", 0) + 1. :: 9
-In Python, the value of {x: x * x for x in range(3)}. :: {0: 0, 1: 1, 2: 4}
-In Python, the name for the construct {x: x * x for x in range(3)}. :: Dictionary comprehension
-In Python, the value of {x % 3 for x in range(10)}. :: {0, 1, 2}
-In Python, the value of len(set([1, 1, 1])). :: 1
+In Python, the value of {"CS", "MA"} - {"MA", "PH"}. :: {'CS'}
+In Python, the value of {10, 20} | {20, 30}. :: {10, 20, 30}
+In Python, the value of counts after counts = {}; counts["a"] = counts.get("a", 0) + 1. :: {'a': 1}
+In Python, the value of counts after counts = {"a": 1}; counts["a"] = counts.get("a", 0) + 1. :: {'a': 2}
 
 ## 300
 In Python, what the course's word-frequency code prints for the text "a b a". :: {'a': 2, 'b': 1}
 In Python, the value of counts["be"] after the course's word count of "to be or not to be". :: 2
 In Python, the number of keys made by the course's word count of "to be or not to be". :: 4
 In Python, the value of counts after counts = {}, then for ch in "hello": counts[ch] = counts.get(ch, 0) + 1. :: {'h': 1, 'e': 1, 'l': 2, 'o': 1}
-In Python, the error from counts = {}; counts["x"] += 1. :: KeyError
+In Python, the value of counts after the course's word-count loop runs on the text "go go stop". :: {'go': 2, 'stop': 1}
 In Python, the value of {"a": 1, "b": 2}.get("c", "none"). :: 'none'
-In Python, the value of max(d, key=d.get) for d = {"Sara": 88, "Omar": 95, "Lina": 72}. :: 'Omar'
-In Python, the value of min(d.values()) for d = {"Sara": 88, "Omar": 95, "Lina": 72}. :: 72
-In Python, the value of sorted({"b": 1, "a": 2}). :: ['a', 'b']
-In Python, the value of sorted({"b": 1, "a": 2}.values()). :: [1, 2]
+In Python, the value of counts["l"] after counting the letters of "hello" with counts[ch] = counts.get(ch, 0) + 1. :: 2
+In Python, the value of counts after counting the letters of "noon" with counts[ch] = counts.get(ch, 0) + 1, starting from {}. :: {'n': 2, 'o': 2}
+In Python, the value of counts["to"] + counts["not"] after the course's word count of "to be or not to be". :: 3
+In Python, the top scorer found by looping over marks.items() and keeping the highest mark, for marks = {"Sara": 88, "Omar": 95, "Lina": 72}. :: Omar
 In Python, the value of [k for k, v in {"a": 1, "b": 5, "c": 7}.items() if v > 3]. :: ['b', 'c']
-In Python, the value of {v: k for k, v in {"a": 1, "b": 2}.items()}. :: {1: 'a', 2: 'b'}
-In Python, the value of {w: len(w) for w in ["hi", "sun"]}. :: {'hi': 2, 'sun': 3}
-In Python, the value of {x for x in "banana"} == {"a", "b", "n"}. :: True
-In Python, the value of len({1, 2, 3} | {3, 4, 5}). :: 5
-In Python, the value of len({1, 2, 3} & {4, 5}). :: 0
-In Python, the value of {1, 2} & {2, 3} | {9}. :: {2, 9}
+In Python, the value of total after total = 0; for v in {"Sara": 88, "Omar": 95, "Lina": 72}.values(): total += v. :: 255
+In Python, the value of total after total = 0; for item, cost in {"tea": 5, "coffee": 8}.items(): total += cost. :: 13
+In Python, the two lines printed by for item, cost in {"tea": 5, "coffee": 8}.items(): print(f"{item}: {cost}"). :: tea: 5, then coffee: 8
+In Python, the value of [k for k in {"a": 1, "b": 5, "c": 7}]. :: ['a', 'b', 'c']
+In Python, the value of [v * 2 for v in {"a": 1, "b": 5}.values()]. :: [2, 10]
+In Python, the value of [k for k, v in {"tea": 5, "coffee": 8, "juice": 6}.items() if v < 7]. :: ['tea', 'juice']
 In Python, the value of {1, 2, 3, 4} - {2} - {4}. :: {1, 3}
-In Python, the value of sorted({"CS101", "MA201"} & {"MA201", "PH110"}). :: ['MA201']
-In Python, the value of len(set([4, 4, 7, 1, 7, 4])). :: 3
-In Python, the value of sorted(set([4, 4, 7, 1, 7, 4])). :: [1, 4, 7]
-In Python, the value of len(set("Mississippi")). :: 4
-In Python, the value of len(set("AaBb".lower())). :: 2
+In Python, the value of prices after prices = {"tea": 5, "coffee": 8}; prices["juice"] = 6; prices["tea"] = 4; del prices["coffee"]. :: {'tea': 4, 'juice': 6}
+In Python, the value of prices after prices = {"tea": 5}; prices["tea"] = 4; prices["tea"] = 3. :: {'tea': 3}
+In Python, the value of d after d = {"a": 1}; d["b"] = d["a"] * 5; del d["a"]. :: {'b': 5}
+In Python, the value of {1, 2, 3, 4} & {2, 4, 6} & {4, 8}. :: {4}
+In Python, the value of {1, 2} | {3} | {1, 4}. :: {1, 2, 3, 4}
 In Python, the value of d after d = {"a": 1}; d["b"] = d["a"] + 1. :: {'a': 1, 'b': 2}
-In Python, the value of d after d = {"a": 1, "b": 2}; d.pop("b"); d["c"] = 3. :: {'a': 1, 'c': 3}
-In Python, the value of {"a": 1, "b": 2}.pop("z", 0). :: 0
-In Python, the value of d after d = {}; d.setdefault("k", []).append(5). :: {'k': [5]}
-In Python 3.9 and later, the value of {"a": 1} | {"b": 2}. :: {'a': 1, 'b': 2}
-In Python 3.9 and later, the value of {"a": 1, "b": 2} | {"a": 5}. :: {'a': 5, 'b': 2}
+In Python, the value of ({1, 2, 3} - {1}) | {9}. :: {2, 3, 9}
+In Python, the value of {1, 2, 3} - ({1, 2} & {2, 3}). :: {1, 3}
+In Python, the value of nums after nums = {3, 1, 3, 2, 1}; nums.add(5); nums.add(3). :: {1, 2, 3, 5}
+In Python, the value of 1 in (a & b) for a = {1, 2, 3} and b = {2, 3, 4}. :: False
+In Python, the value of {"CS101", "MA201", "PH110"} & {"MA201", "PH110", "EN100"}. :: {'MA201', 'PH110'}
 In Python, the output of for k in {"x": 1, "y": 2}: print(k, end=""). :: xy
 In Python, the output of for k, v in {"x": 1, "y": 2}.items(): print(v, end=""). :: 12
-In Python, the value of list(enumerate({"a": 9, "b": 8})). :: [(0, 'a'), (1, 'b')]
-In Python 3.7 and later, the order a dictionary keeps its keys in. :: Insertion order
-In Python, the kind of values that can be dictionary keys or set items. :: Hashable (immutable) values
-In Python, the error from {[1, 2]: "a"}. :: TypeError (a list is unhashable)
-In Python, which of list or tuple can be used as a dictionary key. :: Tuple
-In Python, the value of {(1, 2): "A"}[(1, 2)]. :: 'A'
+In Python, the value of {"CS101", "MA201"} | {"MA201"}. :: {'CS101', 'MA201'}
+In Python, the value of capitals["Japan"] after capitals = {"France": "Paris"}; capitals["Japan"] = "Tokyo". :: 'Tokyo'
+In Python, the value of "Japan" in capitals after capitals = {"France": "Paris", "Japan": "Tokyo"}; del capitals["Japan"]. :: False
+In Python, the output of for k in {"x": 1, "y": 2}: print(k.upper(), end=""). :: XY
+In Python, the two lines printed by for k, v in {"x": 1, "y": 2}.items(): print(k, v + 10). :: x 11, then y 12
+In Python, the value of counts after counts = {}, then for n in [3, 1, 3]: counts[n] = counts.get(n, 0) + 1. :: {3: 2, 1: 1}
 In Python, the value of capitals["France"] for capitals = {"France": "Paris", "Japan": "Tokyo"}. :: 'Paris'
-In Python, the value of len(c) after c = {"France": "Paris"}; c["Japan"] = "Tokyo"; c["France"] = "Paris". :: 2
-In Python, the value of {1, 2, 3} > {1, 2}. :: True
-In Python, the value of {1, 2} < {1, 2}. :: False
-In Python, the value of {1, 2}.union([2, 3]). :: {1, 2, 3}
-In Python, the value of {1, 2, 3}.intersection([2, 3, 4], [3]). :: {3}
-In Python, the value of {1, 2, 3}.difference({1}). :: {2, 3}
-In Python, the value of nums after nums = {1, 2}; nums.update([2, 3, 4]). :: {1, 2, 3, 4}
+In Python, the value of student["age"] after student = {"name": "Sara", "age": 20}; student["age"] += 2. :: 22
+In Python, the value of student after student = {"name": "Sara"}; student["major"] = "CE". :: {'name': 'Sara', 'major': 'CE'}
+In Python, the value of [student[k] for k in ["name", "major"]] for student = {"name": "Sara", "age": 20, "major": "CE"}. :: ['Sara', 'CE']
+In Python, the value of {"a": 0}.get("b", 5) + {"a": 0}["a"]. :: 5
+In Python, the value of prices.get("cocoa", 0) + prices.get("tea", 0) for prices = {"tea": 5, "coffee": 8}. :: 5
+In Python, the value of sum([v for v in {"a": 3, "b": 10}.values()]). :: 13
+In Python, the value of [k for k, v in {"Sara": 88, "Omar": 95, "Lina": 72}.items() if v >= 80]. :: ['Sara', 'Omar']
 In Python, the value of {"a": 0}.get("a", 5). :: 0
-In Python, the value of d["Omar"]["major"] for d = {"Omar": {"major": "CE", "year": 2}}. :: 'CE'
-In Python, a dictionary whose values are themselves dictionaries. :: Nested dictionary
-In Python, the value of len({"a": 1, "b": 2, "c": 3}) - len({"a", "b"}). :: 1
-In Python, the value of sum(len(k) for k in {"tea": 5, "coffee": 8}). :: 9
-In Python, the value of dict([("a", 1), ("b", 2)])["b"]. :: 2
+In Python, the value of [w for w in "to be or not to be".split() if w in {"to", "be"}]. :: ['to', 'be', 'to', 'be']
+In Python, the value of {"red", "blue"} | {"blue", "green"}. :: {'red', 'blue', 'green'}
+In Python, the value of [x for x in [1, 2, 3, 4] if x in {2, 4, 6}]. :: [2, 4]
+In Python, the value of counts after counting the letters of "abca" with counts[ch] = counts.get(ch, 0) + 1, starting from {}. :: {'a': 2, 'b': 1, 'c': 1}
+In Python, the value of capitals["Egypt"] for capitals = {"France": "Paris", "Egypt": "Cairo", "Japan": "Tokyo"}. :: 'Cairo'
 
 ## 400
 In Python, the value of counts after counting the letters of "banana" with counts[ch] = counts.get(ch, 0) + 1. :: {'b': 1, 'a': 3, 'n': 2}
-In Python, the value of max(counts, key=counts.get) after the course's word count of "to be or not to be". :: 'to' (the first of the tied keys)
-In Python, the value of sorted(counts.items(), key=lambda p: p[1])[0] for counts = {"a": 3, "b": 1, "c": 2}. :: ('b', 1)
-In Python, the value of {k: v for k, v in {"a": 1, "b": 2, "c": 3}.items() if v % 2}. :: {'a': 1, 'c': 3}
-In Python, the value of {ch: "banana".count(ch) for ch in "ban"}. :: {'b': 1, 'a': 3, 'n': 2}
-In Python, the value of {n: n % 2 == 0 for n in range(3)}. :: {0: True, 1: False, 2: True}
-In Python, the value of len({x * 0 for x in range(100)}). :: 1
-In Python, the value of len({x % 4 for x in range(-5, 5)}). :: 4
-In Python, the value of {len(w) for w in "to be or not to be".split()}. :: {2, 3}
-In Python, the value of sorted({1: "a", 3: "b", 2: "c"}.items())[1]. :: (2, 'c')
-In Python, the value of list(dict.fromkeys([3, 1, 3, 2, 1])). :: [3, 1, 2]
-In Python, the value of dict.fromkeys("ab", 0). :: {'a': 0, 'b': 0}
-In Python, the value of len({"a": 1, "b": 2}.keys() & {"b", "c"}). :: 1
-In Python, the output of d = {"a": 1}; e = d; e["b"] = 2; print(d). :: {'a': 1, 'b': 2}
-In Python, the output of d = {"a": 1}; e = d.copy(); e["b"] = 2; print(d). :: {'a': 1}
-In Python, the error from d = {"a": 1}, then for k in d: d["b"] = 2. :: RuntimeError (dictionary changed size during iteration)
-In Python, the value of {"a": 1, "b": 2}.popitem(). :: ('b', 2)
-In Python, the value of d after d = {"x": 1}; d.setdefault("x", 5). :: {'x': 1}
-In Python, the value of {"x": 1}.setdefault("y", 5). :: 5
-In Python, the value of {"a": [1]}["a"] * 3. :: [1, 1, 1]
-In Python, the value of d["k"] after d = {"k": [1]}; d["k"].append(2); d["k"] += [3]. :: [1, 2, 3]
-In Python, the value of {1: "a", 1.0: "b"}. :: {1: 'b'}
-In Python, the value of len({0, False, "", None}). :: 3
-In Python, the value of {1, 2, 3} - {3, 4} | {4}. :: {1, 2, 4}
-In Python, the value of {1, 2, 3} ^ {3, 4} ^ {4, 5}. :: {1, 2, 5}
+In Python, the value of counts after counting the letters of "level" with counts[ch] = counts.get(ch, 0) + 1, starting from {}. :: {'l': 2, 'e': 2, 'v': 1}
+In Python, the value of counts after the course's word-count loop runs on "the cat and the hat". :: {'the': 2, 'cat': 1, 'and': 1, 'hat': 1}
+In Python, the value of counts["a"] after counting the letters of "Banana".lower() with counts[ch] = counts.get(ch, 0) + 1. :: 3
+In Python, the value of counts after counting the letters of "Aa" without lower(), using counts[ch] = counts.get(ch, 0) + 1, starting from {}. :: {'A': 1, 'a': 1}
+In Python, the top scorer found by looping over marks.items() and keeping the highest mark, for marks = {"Ada": 70, "Lina": 91, "Omar": 85}. :: Lina
+In Python, the lowest mark found by low = 100, then for m in marks.values(): if m < low: low = m, with marks = {"Ada": 70, "Lina": 91, "Omar": 85}. :: 70
+In Python, the value of total / n after total = 0; n = 0; for m in marks.values(): total += m; n += 1, with marks = {"Ada": 70, "Lina": 91, "Omar": 85}. :: 82.0
+In Python, the two lines printed by prices = {"tea": 5, "coffee": 8}; prices["tea"] = 4; for item, cost in prices.items(): print(item, cost). :: tea 4, then coffee 8
+In Python, the value of [k for k, v in counts.items() if v == 2] after the course's word count of "to be or not to be". :: ['to', 'be']
+In Python, the value of [w for w in counts if counts[w] == 1] after the course's word count of "to be or not to be". :: ['or', 'not']
+In Python, the value of sum([v for v in counts.values()]) after the course's word count of "to be or not to be". :: 6
+In Python, the value of counts after counting the words of "a b a" with counts.get, then counts["c"] = counts.get("c", 10). :: {'a': 2, 'b': 1, 'c': 10}
+In Python, the value of d after d = {"x": 1, "y": 2}; d["x"] = d["y"]; d["y"] = 0. :: {'x': 2, 'y': 0}
+In Python, the value of d after d = {"x": 1}; d["y"] = d.get("x", 0) + d.get("z", 5). :: {'x': 1, 'y': 6}
+In Python, the value of d after d = {"a": 1, "b": 2}; del d["a"]; d["c"] = d["b"] * 3. :: {'b': 2, 'c': 6}
+In Python, the value of stock after stock = {"pen": 10}; stock["pen"] -= 3; stock["ink"] = stock["pen"] + 1. :: {'pen': 7, 'ink': 8}
+In Python, the value of ({1, 2, 3} | {3, 4, 5}) - ({2, 3} & {3, 4}). :: {1, 2, 4, 5}
+In Python, the value of ({1, 2} & {2, 4}) | {5}. :: {2, 5}
+In Python, the value of (a | b) - (a & b) for a = {1, 2, 3} and b = {2, 3, 4}. :: {1, 4}
+In Python, the value of (a - b) | (b - a) for a = {"x", "y"} and b = {"y", "z"}. :: {'x', 'z'}
+In Python, the value of (a & b) & c for a = {1, 2, 3}, b = {2, 3, 4} and c = {3, 4, 5}. :: {3}
+In Python, the value of tags after tags = {"a"}; tags.add("b"); tags.add("a"). :: {'a', 'b'}
+In Python, the value of [n for n in [4, 4, 7, 1, 7] if n in {4, 7}]. :: [4, 4, 7, 7]
+In Python, the number of different words in "to be or not to be", found by adding each word to a set. :: 4
 In Python, the value of ({1, 2} | {3}) & {2, 3, 4}. :: {2, 3}
-In Python, the value of sorted(set("hello world") - set("lo ")). :: ['d', 'e', 'h', 'r', 'w']
-In Python, the value of len(set("to be or not to be".split())). :: 4
-In Python, the value of len(set("to be or not to be")). :: 7
+In Python, the number of different letters in the word "Mississippi" (case matters). :: 4
+In Python, the value of seen after seen = {0}; for n in [3, 1, 3]: seen.add(n). :: {0, 1, 3}
+In Python, the value printed by seen = {0}, then for n in [3, 1, 3]: if n in seen: print(n), then seen.add(n), inside the loop. :: 3
 In Python, the number of different letters in the word "engineering". :: 5
-In Python, the value of {1, 2} == {1, 2, 2.0}. :: True
+In Python, the value of [k for k in {"b": 2, "a": 1, "c": 3} if k != "a"]. :: ['b', 'c']
 In Python, the value of [k for k in {"b": 2, "a": 1}]. :: ['b', 'a']
-In Python, the value of sorted(d, key=d.get, reverse=True) for d = {"Sara": 88, "Omar": 95, "Lina": 72}. :: ['Omar', 'Sara', 'Lina']
-In Python, the value of sum(d.values()) / len(d) for d = {"Sara": 88, "Omar": 95, "Lina": 72}. :: 85.0
-In Python, the value of {k: v * 2 for k, v in zip("ab", [5, 6])}. :: {'a': 10, 'b': 12}
-In Python, the value of dict(zip("abc", range(2))). :: {'a': 0, 'b': 1}
+In Python, the value of [v for k, v in {"b": 2, "a": 1, "c": 3}.items() if v > 1]. :: [2, 3]
+In Python, the value of [k + str(v) for k, v in {"a": 1, "b": 2}.items()]. :: ['a1', 'b2']
+In Python, the value of [f"{k}={v}" for k, v in {"x": 3, "y": 4}.items()]. :: ['x=3', 'y=4']
+In Python, the value of d["Omar"] after d = {}; for name, mark in [("Sara", 88), ("Omar", 95)]: d[name] = mark. :: 95
 In Python, the value of d.get("a", 0) + d.get("z", 10) for d = {"a": 1}. :: 11
-In Python, the value of {"a": 0}.get("a") or 5. :: 5
-In Python, the value of len({"x": {"y": 1, "z": 2}}). :: 1
+In Python, the value of d after d = {}; for i, ch in enumerate("abc"): d[ch] = i. :: {'a': 0, 'b': 1, 'c': 2}
+In Python, the value of d after d = {}; for w in ["hi", "sun", "ok"]: d[w] = len(w). :: {'hi': 2, 'sun': 3, 'ok': 2}
 In Python, the value of [d["n"] for d in [{"n": 1}, {"n": 2}]]. :: [1, 2]
-In Python, the value of sum(d["n"] for d in [{"n": 1}, {"n": 4}]). :: 5
-In Python, the value of {**{"a": 1}, "b": 2}. :: {'a': 1, 'b': 2}
-In Python, the value of {**{"a": 1, "b": 2}, "a": 9}. :: {'a': 9, 'b': 2}
-In Python, the value of {"a", "b"} <= {"a": 1, "b": 2}.keys(). :: True
-In Python, the value of frozenset({1, 2}) == {1, 2}. :: True
-In Python, the error from s = frozenset({1}); s.add(2). :: AttributeError
-In Python, the value of {frozenset({1, 2}): "pair"}[frozenset({2, 1})]. :: 'pair'
-In Python, the value of sorted({(2, "b"), (1, "a")})[0]. :: (1, 'a')
-In Python, the value of set() == {}. :: False
-In Python, the value of len(set()) + len({}). :: 0
-In Python, the value of list({3: "c", 1: "a"}.keys())[0]. :: 3
+In Python, the value of d after d = {}; for n in range(1, 4): d[n] = n * n. :: {1: 1, 2: 4, 3: 9}
+In Python, the value of [d[k] for k in "ca"] for d = {"a": 1, "b": 2, "c": 3}. :: [3, 1]
+In Python, the value of d.get("b", 0) * 2 + d["a"] for d = {"a": 1, "b": 2}. :: 5
+In Python, the value of [counts.get(w, 0) for w in ["to", "is", "be"]] after the course's word count of "to be or not to be". :: [2, 0, 2]
+In Python, the output of the course's word-frequency program when text = "be be be". :: {'be': 3}
+In Python, the value of "be" in counts and "is" in counts after the course's word count of "to be or not to be". :: False
+In Python, the value of total after total = 0; for k in {"tea": 5, "coffee": 8}: total += len(k). :: 9
+In Python, the value of codes after codes = {"CS101", "MA201"}; codes.add("PH110"); codes = codes & {"PH110", "CS101"}. :: {'CS101', 'PH110'}
+In Python, the value of s after s = {1, 2, 3}; s = s - {2}; s.add(2); s = s | {4}. :: {1, 2, 3, 4}
+In Python, the value of [n for n in range(10) if n in ({1, 2, 3} | {8})]. :: [1, 2, 3, 8]
+In Python, the value of [len(v) for v in {"a": "xyz", "b": "hi"}.values()]. :: [3, 2]
 
 ## 500
-In Python, the value of {True, 1, 1.0}. :: {True}
-In Python, the value of {1: "a", True: "b"}. :: {1: 'b'}
-In Python, the value of {0: "x", False: "y", 0.0: "z"}. :: {0: 'z'}
-In Python, the value of len({1, True, 2, 2.0, "2"}). :: 3
+In Python, the value of counts after counting the letters of "Mississippi".lower() with counts[ch] = counts.get(ch, 0) + 1, starting from {}. :: {'m': 1, 'i': 4, 's': 4, 'p': 2}
+In Python, the value of counts["s"] - counts["p"] after counting the letters of "Mississippi" with counts.get. :: 2
+In Python, the most common word found by looping over counts.items() and keeping the first strictly larger count, after the course's word count of "a b b c c c". :: c
+In Python, the output of the course's word-frequency program for text = "red blue red green blue red". :: {'red': 3, 'blue': 2, 'green': 1}
 In Python, the value of counts after counting the words of "a b a c b a" with counts[w] = counts.get(w, 0) + 1. :: {'a': 3, 'b': 2, 'c': 1}
-In Python, the value of max(counts.items(), key=lambda p: p[1]) for counts = {"to": 2, "be": 2, "or": 1}. :: ('to', 2)
-In Python, the value of sorted(counts, key=lambda k: (-counts[k], k)) for counts = {"to": 2, "be": 2, "or": 1}. :: ['be', 'to', 'or']
-In Python, the value of {k: len(v) for k, v in {"a": "xyz", "b": ""}.items() if v}. :: {'a': 3}
-In Python, the value of {c: i for i, c in enumerate("abca")}. :: {'a': 3, 'b': 1, 'c': 2}
-In Python, the value of {i: c for i, c in enumerate("abca")}[3]. :: 'a'
-In Python, the value of dict(zip("aab", [1, 2, 3])). :: {'a': 2, 'b': 3}
-In Python, the value of len(dict.fromkeys("Mississippi")). :: 4
-In Python, the value of "".join(dict.fromkeys("banana")). :: 'ban'
-In Python, the value of d after d = dict.fromkeys("ab", []); d["a"].append(1). :: {'a': [1], 'b': [1]}
-In Python, the output of d = {"a": [1]}; e = d.copy(); e["a"].append(2); print(d). :: {'a': [1, 2]}
-In Python, the output of d = {"a": 1}; e = d.copy(); e["a"] = 2; print(d["a"]). :: 1
-In Python, the value of d after d = {}; d[1] = "a"; d[1.0] = "b"; d[True] = "c". :: {1: 'c'}
-In Python, the value of {1, 2, 3} & {2, 3} ^ {3}. :: {2}
-In Python, the value of {1, 2} | {3} & {3, 4}. :: {1, 2, 3}
-In Python, the value of {1, 2, 3} - {1} ^ {1}. :: {1, 2, 3}
-In Python, the value of len({c for c in "Hello World".lower() if c.isalpha()}). :: 7
-In Python, the value of sorted({x // 3 for x in range(10)}). :: [0, 1, 2, 3]
-In Python, the value of sorted({x ** 2 % 5 for x in range(10)}). :: [0, 1, 4]
-In Python, the value of {1, 2, 3} < {1, 2, 3} | set(). :: False
-In Python, the value of {1, 2}.issuperset(set()). :: True
-In Python, the value of len({1, 2, 3} ^ {1, 2, 3}). :: 0
-In Python, the value of [k for k, v in sorted({"b": 1, "a": 1, "c": 0}.items(), key=lambda p: p[1])]. :: ['c', 'b', 'a']
-In Python, the value of {"a": 1, "b": 2}.keys() - {"a"}. :: {'b'}
-In Python, the value of list({"a": 1, "b": 2}.items() & {("b", 2), ("c", 3)}). :: [('b', 2)]
-In Python, the value of d after d = {"a": 1, "b": 2}; d = {v: k for k, v in d.items()}; d[3] = d.pop(1). :: {2: 'b', 3: 'a'}
-In Python, the value of {v: k for k, v in {"a": 1, "b": 1}.items()}. :: {1: 'b'}
-In Python, the value of sum({1: 10, 2: 20}). :: 3
-In Python, the value of max({"apple": 1, "fig": 9}). :: 'fig'
-In Python, the value of max({"apple": 1, "fig": 9}, key=len). :: 'apple'
-In Python, the value of sorted({"b": 2, "a": 3}.items(), key=lambda p: p[1], reverse=True)[0][0]. :: 'a'
+In Python, the value of counts after the course's word count runs on "To be to Be" with no lower() call. :: {'To': 1, 'be': 1, 'to': 1, 'Be': 1}
+In Python, the value of counts after the course's word count runs on "To be to Be".lower(). :: {'to': 2, 'be': 2}
+In Python, the value of [w for w, c in counts.items() if c > 1] after the course's word count of "x y z x y x". :: ['x', 'y']
+In Python, the value of counts after counts = {}; for n in [1, 2, 1, 3, 1]: counts[n % 2] = counts.get(n % 2, 0) + 1. :: {1: 4, 0: 1}
+In Python, the value of groups after groups = {}; for w in ["ant", "bee", "ape"]: groups[w[0]] = groups.get(w[0], "") + w. :: {'a': 'antape', 'b': 'bee'}
+In Python, the value of lengths after lengths = {}; for w in "to be or not".split(): lengths[len(w)] = lengths.get(len(w), 0) + 1. :: {2: 3, 3: 1}
+In Python, the value of d after d = {"a": 1, "b": 2}; for k in ["a", "c"]: d[k] = d.get(k, 0) + 10. :: {'a': 11, 'b': 2, 'c': 10}
+In Python, the value of stock after stock = {"pen": 5, "ink": 2}; for item in ["pen", "ink", "pen"]: stock[item] -= 1. :: {'pen': 3, 'ink': 1}
+In Python, the value of total after prices = {"tea": 5, "coffee": 8, "juice": 6}; total = 0; for item in ["tea", "juice", "tea"]: total += prices[item]. :: 16
+In Python, the value of total after prices = {"tea": 5, "coffee": 8}; total = 0; for item in ["tea", "cocoa"]: total += prices.get(item, 0). :: 5
+In Python, the value of [i for i in ["tea", "cocoa", "juice"] if prices.get(i, 0) == 0] for prices = {"tea": 5}. :: ['cocoa', 'juice']
+In Python, the value of best after marks = {"Sara": 88, "Omar": 95, "Lina": 72}; best = "Sara"; for name in marks: if marks[name] > marks[best]: best = name. :: 'Omar'
+In Python, the value of best after marks = {"Sara": 88, "Omar": 88, "Lina": 72}; best = "Lina"; for name in marks: if marks[name] > marks[best]: best = name. :: 'Sara'
+In Python, the value of [n for n, m in marks.items() if m >= 60] for marks = {"Sara": 88, "Omar": 55, "Lina": 72}. :: ['Sara', 'Lina']
+In Python, the value of marks after marks = {"Sara": 88, "Omar": 55}; for n in marks: marks[n] = marks[n] + 5. :: {'Sara': 93, 'Omar': 60}
+In Python, the value of inverse after inverse = {}; for k, v in {"a": 1, "b": 2}.items(): inverse[v] = k. :: {1: 'a', 2: 'b'}
+In Python, the value of inverse after inverse = {}; for k, v in {"a": 1, "b": 1}.items(): inverse[v] = k. :: {1: 'b'}
+In Python, the value of (a | b) - c for a = {1, 2}, b = {2, 3} and c = {3}. :: {1, 2}
+In Python, the value of ((a | b) - (a & b)) & {1, 2} for a = {1, 2, 3} and b = {2, 3, 4}. :: {1}
+In Python, the courses common to a = {"CS", "MA", "PH"}, b = {"MA", "PH", "EN"} and c = {"PH", "MA"}, as a & b & c. :: {'MA', 'PH'}
+In Python, the courses Sara takes that Omar does not, as sara - omar, for sara = {"CS", "MA", "PH"} and omar = {"MA", "EN"}. :: {'CS', 'PH'}
+In Python, the value of unique after unique = {0}; for n in [5, 5, 6, 0, 6]: unique.add(n). :: {0, 5, 6}
+In Python, the value of repeats after seen = {0}; repeats = []; for n in [5, 5, 6, 0, 6]: (if n in seen: repeats.append(n)), then seen.add(n). :: [5, 0, 6]
+In Python, the value of [n for n in [4, 9, 4, 2] if n in ({2, 4} & {4, 9})]. :: [4, 4]
+In Python, the value of letters after letters = {"x"}; for ch in "banana": letters.add(ch). :: {'x', 'b', 'a', 'n'}
+In Python, the number of items in letters after letters = {"a"}; for ch in "Mississippi".lower(): letters.add(ch). :: 5
+In Python, the value of "b" in s after s = {"a", "b"}; s = s - {"b"}; s.add("c"). :: False
+In Python, the value of [k for k in d if d[k] in {1, 3}] for d = {"a": 1, "b": 2, "c": 3}. :: ['a', 'c']
+In Python, the value of [k for k in d if k in {"b", "z"}] for d = {"a": 1, "b": 2, "c": 3}. :: ['b']
+In Python, the value of sum([d[k] for k in d if k != "b"]) for d = {"a": 1, "b": 2, "c": 3}. :: 4
 In Python, the value of {"a": 0}.get("a", 5) + {"a": 0}.get("b", 5). :: 5
-In Python, the value of d after d = {"x": 1}; d.update(x=2, y=3). :: {'x': 2, 'y': 3}
-In Python, the value of (lambda d: d.pop("a") + len(d))({"a": 5, "b": 6}). :: 6
-In Python, the value of len({"a": 1, **{"a": 2, "b": 3}}). :: 2
-In Python, the value of g["Lina"] after g = {"Sara": 88}; g.setdefault("Lina", 70); g.setdefault("Lina", 99). :: 70
+In Python, the value of d["row2"][1] + d["row1"][-1] for d = {"row1": [1, 2, 3], "row2": [4, 5, 6]}. :: 8
+In Python, the value of {"pt": (3, 4)}["pt"][0] * {"pt": (3, 4)}["pt"][1]. :: 12
+In Python, the value of x + y after x, y = {"pt": (3, 4)}["pt"]. :: 7
+In Python, the output of student = {"name": "Sara", "age": 20}; student["age"] += 1; print(f"{student['name']} is {student['age']}"). :: Sara is 21
 In Python, the value of [d.get(k, "?") for k in "abc"] for d = {"a": 1, "c": 3}. :: [1, '?', 3]
-In Python, the value of {k: v for k, v in [("a", 1), ("a", 2)]}. :: {'a': 2}
-In Python, the value of len({tuple(sorted(p)) for p in [(1, 2), (2, 1), (3, 1)]}). :: 2
-In Python, the output of s = {1, 2, 3}, then for x in s.copy(): s.discard(x + 1), then print(s). :: {1}
-In Python, the error from s = {1, 2}, then for x in s: s.add(x + 10). :: RuntimeError (set changed size during iteration)
-In Python, the value of {"a": [1, 2]} == {"a": (1, 2)}. :: False
-In Python, the value of len({frozenset("ab"), frozenset("ba")}). :: 1
-In Python, the value of sorted({w[0] for w in "to be or not to be".split()}). :: ['b', 'n', 'o', 't']
-In Python, the value of len({}.fromkeys(range(5), 0)). :: 5
-In Python, the value of d after d = {"a": 1}; d["a"], d["b"] = d.get("b", 0), d["a"]. :: {'a': 0, 'b': 1}
-In Python, the value of {}.get("x", {}).get("y", "none"). :: 'none'
+In Python, the value of student after student = {"name": "Sara", "age": 20, "major": "CE"}; del student["age"]; student["major"] = "EE". :: {'name': 'Sara', 'major': 'EE'}
+In Python, the output of for item, cost in {"tea": 5, "coffee": 8}.items(): if cost > 6: print(item, "costs", cost). :: coffee costs 8
+In Python, the value of prices after prices = {"tea": 5, "coffee": 8}, then for item in prices: prices[item] = prices[item] * 2. :: {'tea': 10, 'coffee': 16}
+In Python, the value of capitals.get("Peru", "unknown") + "/" + capitals["Oman"] for capitals = {"Oman": "Muscat"}. :: 'unknown/Muscat'
+In Python, the value of counts after counting the characters of "a a" (including the space) with counts[ch] = counts.get(ch, 0) + 1, starting from {}. :: {'a': 2, ' ': 1}
+In Python, the value of counts after counting the characters of str(1221) with counts[ch] = counts.get(ch, 0) + 1, starting from {}. :: {'1': 2, '2': 2}
+In Python, the value of counts["1"] after counting the characters of str(2 ** 10) with counts.get. :: 1
+In Python, the output of the course's word-frequency program if the get line is replaced by counts[word] = 1, for "to be or not to be". :: {'to': 1, 'be': 1, 'or': 1, 'not': 1}
+In Python, the value of d after d = {}; for w in "aa b".split(): d[w] = d.get(w, 0) + len(w). :: {'aa': 2, 'b': 1}
+In Python, the value of [len(w) for w in counts] after the course's word count of "to be or not to be". :: [2, 2, 2, 3]

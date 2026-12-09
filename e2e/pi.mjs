@@ -138,6 +138,39 @@ try {
     assert(!tablet.errors.length, tablet.errors.join(' | '))
   })
 
+  await test('built-in pictures reach team devices under random names, still show, and keep their credit', async () => {
+    // The tablet's own copy of the view, as the room sees it now.
+    const view = await tablet.evaluate(
+      () =>
+        new Promise((ok) => {
+          const es = new EventSource('/api/dev/events')
+          es.addEventListener('view', (e) => (es.close(), ok(JSON.parse(e.data).view)))
+        }),
+    )
+    const before = JSON.parse(JSON.stringify(view))
+    const publish = (v) => host.evaluate(async (v) => (await fetch('/api/host/publish', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-GG': '1' }, body: JSON.stringify({ view: v, sentAt: Date.now() }) })).status, v)
+    // A photo question open on the board (what the host's screen sends, credit included).
+    view.screen = 'game'
+    view.live = { c: 0, l: 0, revealed: false }
+    view.game.clues[0][0] = { id: 't0-0', q: 'Which landmark is this?', a: '', img: 'packs/img/lm-big-ben.jpg', credit: 'Photo: test credit', value: 100, golden: false }
+    const status = await publish(view)
+    assert(status === 200, 'publish: ' + status)
+    const img = tablet.getByTestId('audience-img')
+    await img.waitFor()
+    const src = await img.getAttribute('src')
+    assert(/packs\/img\/z[0-9a-f]{32}\.jpg$/.test(src), 'picture name on the tablet: ' + src)
+    assert(!(await tablet.content()).includes('big-ben'), 'real picture name somewhere on the tablet')
+    await tablet.waitForFunction(() => document.querySelector('[data-testid="audience-img"]')?.naturalWidth > 0)
+    assert((await tablet.getByTestId('photo-credit').textContent()) === 'Photo: test credit', 'credit line')
+    // The random name only works for a picture the host has shown; a made-up one is not found.
+    assert((await raw('/packs/img/z' + '0'.repeat(32) + '.jpg')).status === 404, 'made-up random name')
+    assert((await raw('/' + src.replace(/^\.?\//, ''))).status === 200, 'random name served')
+    // Back to the real board for the next tests.
+    assert((await publish(before)) === 200, 'publish the board again')
+    await tablet.getByTestId('audience-img').waitFor({ state: 'detached' })
+    assert(!tablet.errors.length, tablet.errors.join(' | '))
+  })
+
   await test('the projector shows the question but never the answer until the host reveals it', async () => {
     projector = await newPage({ width: 1280, height: 720 })
     await projector.goto(await linkOf(host, 'seat-screen-0'))
@@ -286,6 +319,38 @@ try {
     for (const ph of phones) assert(!ph.errors.length, ph.errors.join(' | '))
     for (const ph of phones) await ph.context().close()
     assert(!h.errors.length && !projector.errors.length, [...h.errors, ...projector.errors].join(' | '))
+    await h.context().close()
+  })
+
+  await test('the Pi sends the tablets and projector a view only when it changed', async () => {
+    const h = await newPage()
+    await hostIn(h)
+    // Count the views the projector receives.
+    await projector.addInitScript(() => {
+      const ES = window.EventSource
+      window.__views = 0
+      window.EventSource = class extends ES {
+        constructor(u, o) {
+          super(u, o)
+          this.addEventListener('view', () => window.__views++)
+        }
+      }
+    })
+    await projector.reload()
+    await projector.waitForFunction(() => window.__views >= 1)
+    await h.waitForTimeout(800)
+    const views = () => projector.evaluate(() => window.__views)
+    const pub = (v) => h.evaluate(async (v) => (await fetch('/api/host/publish', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-GG': '1' }, body: JSON.stringify({ view: v, sentAt: Date.now() }) })).status, v)
+    const v = { screen: 'home', theme: 'neon', lang: 'en', reduceFx: true }
+    const n0 = await views()
+    assert((await pub(v)) === 200, 'publish')
+    await projector.waitForFunction((n) => window.__views === n + 1, n0)
+    assert((await pub(v)) === 200, 'publish the same view again')
+    await h.waitForTimeout(800)
+    assert((await views()) === n0 + 1, 'the same view was sent again: ' + ((await views()) - n0))
+    assert((await pub({ ...v, theme: 'amethyst' })) === 200, 'publish a changed view')
+    await projector.waitForFunction((n) => window.__views === n + 2, n0)
+    assert(!projector.errors.length && !h.errors.length, [...projector.errors, ...h.errors].join(' | '))
     await h.context().close()
   })
 

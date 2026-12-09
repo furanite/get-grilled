@@ -1,0 +1,258 @@
+# Urdu for geen2211-2matlab-4-io.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: MATLAB: ان پٹ اور آؤٹ پٹ
+## 100
+MATLAB کا وہ فنکشن جو prompt دکھا کر صارف کے قدر ٹائپ کرنے کا انتظار کرتا ہے۔ :: input
+MATLAB کے input کو دیا جانے والا دوسرا argument تاکہ وہ ٹائپ شدہ متن کو evaluate کرنے کے بجائے متن ہی واپس کرے۔ :: 's'
+MATLAB کا سادہ فنکشن جو متغیر کا نام پرنٹ کیے بغیر قدر یا متن دکھاتا ہے۔ :: disp
+MATLAB میں name = input('Enter your name: ', 's') کے بعد name میں کس قسم کی قدر ہوتی ہے؟ :: متن (ٹائپ کیے گئے حروف)
+MATLAB کے fprintf میں پورے عدد (integer) کا format specifier۔ :: %d
+MATLAB میں صارف کی عمر پوچھتے وقت سلائیڈ کون سا prompt دکھاتی ہے؟ :: Enter your age: 
+MATLAB کے fprintf میں متن کا format specifier۔ :: %s
+MATLAB کی سلائیڈز میں 'Enter your name: ' جیسے متن کو گھیرنے والے quotation marks کی قسم۔ :: سنگل quotes ( ' ' )
+MATLAB میں سلائیڈ کی لائن میں fprintf کس ترتیب سے %s اور %d کو name اور age سے بھرتا ہے؟ :: بائیں سے دائیں: name سے %s اور age سے %d بھرتا ہے
+MATLAB کے fprintf format میں نئی لائن شروع کرنے والا escape sequence۔ :: \n
+MATLAB میں سلائیڈز کا وہ فنکشن جو 'Hello, %s!' جیسا formatted متن پرنٹ کرتا ہے۔ :: fprintf
+MATLAB میں سلائیڈز کا وہ فنکشن جو echo پروگرام میں جواب دکھاتا ہے۔ :: disp
+MATLAB میں fprintf('Hello, %s!\n', name) کا وہ format specifier جس کی جگہ name کا متن آتا ہے۔ :: %s
+جب صارف 20 ٹائپ کرے تو MATLAB میں age = input('Enter your age: ') کے بعد age میں کس قسم کی قدر ہوتی ہے؟ :: عدد (20)
+MATLAB میں جب L = input('Enter the mass: ') چلے تو صارف کو کون سا متن دکھایا جاتا ہے؟ :: Enter the mass:
+MATLAB میں fprintf('Year: %d\n', 354) کا آؤٹ پٹ۔ :: Year: 354
+MATLAB میں fprintf('%d\n', 78) کا آؤٹ پٹ۔ :: 78
+MATLAB کی سلائیڈ لائن fprintf('Hello, %s! You are %d years old.\n', name, age) میں name کون سا specifier بھرتا ہے؟ :: %s
+MATLAB کی سلائیڈ لائن fprintf('Hello, %s! You are %d years old.\n', name, age) میں age کون سا specifier بھرتا ہے؟ :: %d
+MATLAB میں fprintf('Hi, %s!\n', 'Omar') کا آؤٹ پٹ۔ :: Hi, Omar!
+MATLAB کے fprintf format میں ہر format specifier کو شروع کرنے والا حرف۔ :: % (فیصد کا نشان)
+MATLAB میں disp('Hello') کیا پرنٹ کرتا ہے؟ :: Hello
+MATLAB میں disp(7) کیا پرنٹ کرتا ہے؟ :: 7
+MATLAB میں fprintf('%d\n', 12) کا آؤٹ پٹ۔ :: 12
+'Enter your age: ' جیسا پیغام جو MATLAB کا input صارف کو دکھاتا ہے، کیا کہلاتا ہے؟ :: Prompt (اشارہ پیغام)
+MATLAB میں disp('Test passed') کیا دکھاتا ہے؟ :: Test passed
+MATLAB میں جب n = input('Enter the width: ') چلے تو صارف کو کون سا متن دکھایا جاتا ہے؟ :: Enter the width:
+MATLAB میں fprintf('Count: %d\n', 338) کا آؤٹ پٹ۔ :: Count: 338
+MATLAB میں fprintf('%d\n', 16) کا آؤٹ پٹ۔ :: 16
+MATLAB میں fprintf('Salam, %s!\n', 'Sara') کا آؤٹ پٹ۔ :: Salam, Sara!
+MATLAB میں جب L = input('Enter your city: ') چلے تو صارف کو کون سا متن دکھایا جاتا ہے؟ :: Enter your city:
+MATLAB میں fprintf('Year: %d\n', 421) کا آؤٹ پٹ۔ :: Year: 421
+MATLAB میں تبصرہ (comment) شروع کرنے والی علامت۔ :: %
+MATLAB میں fprintf('%s\n', 'MATLAB') کا آؤٹ پٹ۔ :: MATLAB
+MATLAB میں fprintf('%d\n', 388) کا آؤٹ پٹ۔ :: 388
+MATLAB میں fprintf('Hello, %s!\n', 'Omar') کا آؤٹ پٹ۔ :: Hello, Omar!
+MATLAB میں disp('Next step') کیا دکھاتا ہے؟ :: Next step
+MATLAB میں جب k = input('Enter the score: ', 's') چلے تو صارف کو کون سا متن دکھایا جاتا ہے؟ :: Enter the score:
+MATLAB میں fprintf('Year: %d\n', 157) کا آؤٹ پٹ۔ :: Year: 157
+MATLAB میں fprintf('%d\n', 323) کا آؤٹ پٹ۔ :: 323
+MATLAB میں fprintf('Hello, %s!\n', 'Ada') کا آؤٹ پٹ۔ :: Hello, Ada!
+MATLAB میں disp('All set') کیا دکھاتا ہے؟ :: All set
+MATLAB میں جب n = input('How many items? ', 's') چلے تو صارف کو کون سا متن دکھایا جاتا ہے؟ :: How many items?
+MATLAB میں fprintf('Total: %d\n', 333) کا آؤٹ پٹ۔ :: Total: 333
+MATLAB میں fprintf('%d\n', 573) کا آؤٹ پٹ۔ :: 573
+MATLAB میں fprintf('Welcome, %s!\n', 'Omar') کا آؤٹ پٹ۔ :: Welcome, Omar!
+MATLAB میں disp('Loading') کیا دکھاتا ہے؟ :: Loading
+MATLAB میں disp('2 + 3') کیا پرنٹ کرتا ہے؟ :: 2 + 3
+MATLAB میں disp(2 + 3) کیا پرنٹ کرتا ہے؟ :: 5
+MATLAB کی fprintf format string کے اندر %d جیسے placeholder کا نام۔ :: Format specifier (فارمیٹ کی علامت)
+## 200
+MATLAB میں fprintf('%d / %d\n', 64, 10) کا آؤٹ پٹ۔ :: 64 / 10
+MATLAB میں fprintf('Ready\nFinished\nSaved\n') سے پرنٹ ہونے والی لائنوں کی تعداد۔ :: 3
+MATLAB میں fprintf('Ready'); fprintf(' Welcome\n'); کا آؤٹ پٹ۔ :: Ready Welcome (ایک ہی لائن پر)
+MATLAB میں fprintf('%s has %d\n', 'Omar', 59) کا آؤٹ پٹ۔ :: Omar has 59
+جب صارف Sara ٹائپ کرے تو MATLAB میں name = input('Name: ', 's'); fprintf('Hi %s\n', name); کا آؤٹ پٹ۔ :: Hi Sara
+MATLAB میں fprintf('%d apples\n', 3) کا آؤٹ پٹ۔ :: 3 apples
+جب صارف 22 ٹائپ کرے تو MATLAB میں age = input('Enter your age: '); کے بعد age + 1 کی قدر۔ :: 23
+MATLAB میں fprintf('%d, %d\n', 43, 85) کا آؤٹ پٹ۔ :: 43, 85
+MATLAB میں fprintf('Try again\nNext step\nLoading\n') سے پرنٹ ہونے والی لائنوں کی تعداد۔ :: 3
+MATLAB میں fprintf('All set'); fprintf(' Ready\n'); کا آؤٹ پٹ۔ :: All set Ready (ایک ہی لائن پر)
+MATLAB میں fprintf('%s ran %d\n', 'Sara', 49) کا آؤٹ پٹ۔ :: Sara ran 49
+جب صارف Lina ٹائپ کرے تو MATLAB میں name = input('Name: ', 's'); fprintf('Welcome %s\n', name); کا آؤٹ پٹ۔ :: Welcome Lina
+جب صارف 50 ٹائپ کرے تو MATLAB میں age = input('Enter your age: '); کے بعد age + 17 کی قدر۔ :: 67
+MATLAB میں fprintf('%d / %d\n', 11, 39) کا آؤٹ پٹ۔ :: 11 / 39
+MATLAB میں fprintf('Well done\nStart\n') سے پرنٹ ہونے والی لائنوں کی تعداد۔ :: 2
+MATLAB میں fprintf('Ready'); fprintf(' Well done\n'); کا آؤٹ پٹ۔ :: Ready Well done (ایک ہی لائن پر)
+MATLAB میں fprintf('%s ran %d\n', 'Sara', 84) کا آؤٹ پٹ۔ :: Sara ran 84
+جب صارف Omar ٹائپ کرے تو MATLAB میں name = input('Name: ', 's'); fprintf('Thanks %s\n', name); کا آؤٹ پٹ۔ :: Thanks Omar
+جب صارف 41 ٹائپ کرے تو MATLAB میں age = input('Enter your age: '); کے بعد age + 14 کی قدر۔ :: 55
+MATLAB میں fprintf('%d and %d\n', 24, 70) کا آؤٹ پٹ۔ :: 24 and 70
+MATLAB میں fprintf('Test passed\nWell done\nLoading\n') سے پرنٹ ہونے والی لائنوں کی تعداد۔ :: 3
+MATLAB میں fprintf('Test passed'); fprintf(' Ready\n'); کا آؤٹ پٹ۔ :: Test passed Ready (ایک ہی لائن پر)
+MATLAB میں fprintf('%s has %d\n', 'Lina', 100) کا آؤٹ پٹ۔ :: Lina has 100
+جب صارف 37 ٹائپ کرے تو MATLAB میں age = input('Enter your age: '); کے بعد age + 14 کی قدر۔ :: 51
+MATLAB میں fprintf('%d and %d\n', 2, 46) کا آؤٹ پٹ۔ :: 2 and 46
+MATLAB میں fprintf('Welcome\nWell done\nStart\nLab open\n') سے پرنٹ ہونے والی لائنوں کی تعداد۔ :: 4
+MATLAB میں fprintf('Lab open'); fprintf(' All set\n'); کا آؤٹ پٹ۔ :: Lab open All set (ایک ہی لائن پر)
+MATLAB میں fprintf('Hello'); fprintf('World\n') کا آؤٹ پٹ۔ :: HelloWorld
+MATLAB میں fprintf('%s ran %d\n', 'Ada', 54) کا آؤٹ پٹ۔ :: Ada ran 54
+جب صارف Ada ٹائپ کرے تو MATLAB میں name = input('Name: ', 's'); fprintf('Bye %s\n', name); کا آؤٹ پٹ۔ :: Bye Ada
+جب صارف 52 ٹائپ کرے تو MATLAB میں age = input('Enter your age: '); کے بعد age + 12 کی قدر۔ :: 64
+MATLAB میں fprintf('%d, %d\n', 6, 53) کا آؤٹ پٹ۔ :: 6, 53
+MATLAB میں fprintf('Saved\nDone\nNext step\n') سے پرنٹ ہونے والی لائنوں کی تعداد۔ :: 3
+MATLAB میں fprintf('Finished'); fprintf(' Well done\n'); کا آؤٹ پٹ۔ :: Finished Well done (ایک ہی لائن پر)
+MATLAB میں fprintf('%s ran %d\n', 'Omar', 91) کا آؤٹ پٹ۔ :: Omar ran 91
+جب صارف 11 ٹائپ کرے تو MATLAB میں age = input('Enter your age: '); کے بعد age + 8 کی قدر۔ :: 19
+MATLAB میں fprintf('%d %d\n', 89, 58) کا آؤٹ پٹ۔ :: 89 58
+MATLAB میں fprintf('Test passed\nDone\nStart\nNext step\n') سے پرنٹ ہونے والی لائنوں کی تعداد۔ :: 4
+MATLAB میں fprintf('%s solved %d\n', 'Ada', 87) کا آؤٹ پٹ۔ :: Ada solved 87
+جب صارف Sara ٹائپ کرے تو MATLAB میں name = input('Name: ', 's'); fprintf('Welcome %s\n', name); کا آؤٹ پٹ۔ :: Welcome Sara
+جب صارف 43 ٹائپ کرے تو MATLAB میں age = input('Enter your age: '); کے بعد age + 12 کی قدر۔ :: 55
+MATLAB میں fprintf('%d %d\n', 31, 31) کا آؤٹ پٹ۔ :: 31 31
+MATLAB میں fprintf('Goodbye\nDone\nStart\n') سے پرنٹ ہونے والی لائنوں کی تعداد۔ :: 3
+MATLAB میں fprintf('Finished'); fprintf(' Start\n'); کا آؤٹ پٹ۔ :: Finished Start (ایک ہی لائن پر)
+MATLAB میں fprintf('%s solved %d\n', 'Omar', 97) کا آؤٹ پٹ۔ :: Omar solved 97
+جب صارف Lina ٹائپ کرے تو MATLAB میں name = input('Name: ', 's'); fprintf('Bye %s\n', name); کا آؤٹ پٹ۔ :: Bye Lina
+جب صارف 14 ٹائپ کرے تو MATLAB میں age = input('Enter your age: '); کے بعد age + 5 کی قدر۔ :: 19
+MATLAB میں fprintf('%d / %d\n', 40, 62) کا آؤٹ پٹ۔ :: 40 / 62
+MATLAB میں fprintf('Finished\nAll set\nLoading\nNext step\n') سے پرنٹ ہونے والی لائنوں کی تعداد۔ :: 4
+MATLAB میں fprintf('Well done'); fprintf(' Lab open\n'); کا آؤٹ پٹ۔ :: Well done Lab open (ایک ہی لائن پر)
+## 300
+جب صارف پہلے Sara اور پھر 24 ٹائپ کرے تو MATLAB میں سلائیڈ کا کوڈ یہ پرنٹ کرتا ہے۔ :: Hello, Sara! You are 24 years old.
+MATLAB میں fprintf('%s\n%s\n', 'Saved', 'Welcome') کا آؤٹ پٹ۔ :: Saved، پھر اگلی لائن پر Welcome
+MATLAB میں fprintf('%s bought %d boxes.\n', 'Ada', 9) کا آؤٹ پٹ۔ :: Ada bought 9 boxes.
+جب صارف 15 ٹائپ کرے تو MATLAB میں x = input('x = '); fprintf('%d squared is %d\n', x, x^2); کا آؤٹ پٹ۔ :: 15 squared is 225
+جب صارف Chemical ٹائپ کرے تو MATLAB میں reply = input('Your choice: ', 's'); disp(reply) کیا دکھاتا ہے؟ :: Chemical
+جب صارف 28 ٹائپ کرے تو MATLAB میں n = input('Enter n: '); fprintf('Result: %d\n', n * 4); کا آؤٹ پٹ۔ :: Result: 112
+MATLAB میں fprintf('%d', 6); fprintf('%d\n', 55); کا آؤٹ پٹ۔ :: 655
+جب صارف پہلے Sara اور پھر 25 ٹائپ کرے تو MATLAB میں سلائیڈ کا کوڈ یہ پرنٹ کرتا ہے۔ :: Hello, Sara! You are 25 years old.
+MATLAB میں fprintf('%s\n%s\n', 'Test passed', 'Try again') کا آؤٹ پٹ۔ :: Test passed، پھر اگلی لائن پر Try again
+MATLAB میں fprintf('%s bought %d boxes.\n', 'Ada', 20) کا آؤٹ پٹ۔ :: Ada bought 20 boxes.
+جب صارف 5 ٹائپ کرے تو MATLAB میں x = input('x = '); fprintf('%d squared is %d\n', x, x^2); کا آؤٹ پٹ۔ :: 5 squared is 25
+جب صارف Jeddah ٹائپ کرے تو MATLAB میں reply = input('Your choice: ', 's'); disp(reply) کیا دکھاتا ہے؟ :: Jeddah
+جب صارف 13 ٹائپ کرے تو MATLAB میں n = input('Enter n: '); fprintf('Result: %d\n', n * 5); کا آؤٹ پٹ۔ :: Result: 65
+MATLAB میں fprintf('%d', 8); fprintf('%d\n', 28); کا آؤٹ پٹ۔ :: 828
+جب صارف پہلے Lina اور پھر 28 ٹائپ کرے تو MATLAB میں سلائیڈ کا کوڈ یہ پرنٹ کرتا ہے۔ :: Hello, Lina! You are 28 years old.
+MATLAB میں fprintf('%s\n%s\n', 'Next step', 'Try again') کا آؤٹ پٹ۔ :: Next step، پھر اگلی لائن پر Try again
+MATLAB میں fprintf('%s bought %d boxes.\n', 'Ada', 13) کا آؤٹ پٹ۔ :: Ada bought 13 boxes.
+جب صارف 28 ٹائپ کرے تو MATLAB میں x = input('x = '); fprintf('%d squared is %d\n', x, x^2); کا آؤٹ پٹ۔ :: 28 squared is 784
+جب صارف Jubail ٹائپ کرے تو MATLAB میں reply = input('Your choice: ', 's'); disp(reply) کیا دکھاتا ہے؟ :: Jubail
+جب صارف 16 ٹائپ کرے تو MATLAB میں n = input('Enter n: '); fprintf('Result: %d\n', n * 3); کا آؤٹ پٹ۔ :: Result: 48
+MATLAB میں fprintf('%d', 1); fprintf('%d\n', 12); کا آؤٹ پٹ۔ :: 112
+جب صارف پہلے Omar اور پھر 19 ٹائپ کرے تو MATLAB میں سلائیڈ کا کوڈ یہ پرنٹ کرتا ہے۔ :: Hello, Omar! You are 19 years old.
+MATLAB میں fprintf('%s\n%s\n', 'Finished', 'Good luck') کا آؤٹ پٹ۔ :: Finished، پھر اگلی لائن پر Good luck
+MATLAB میں fprintf('%s bought %d bolts.\n', 'Ada', 11) کا آؤٹ پٹ۔ :: Ada bought 11 bolts.
+جب صارف 4 ٹائپ کرے تو MATLAB میں x = input('x = '); fprintf('%d squared is %d\n', x, x^2); کا آؤٹ پٹ۔ :: 4 squared is 16
+جب صارف 31 ٹائپ کرے تو MATLAB میں n = input('Enter n: '); fprintf('Result: %d\n', n * 3); کا آؤٹ پٹ۔ :: Result: 93
+MATLAB میں fprintf('%d', 5); fprintf('%d\n', 25); کا آؤٹ پٹ۔ :: 525
+جب صارف پہلے Ada اور پھر 21 ٹائپ کرے تو MATLAB میں سلائیڈ کا کوڈ یہ پرنٹ کرتا ہے۔ :: Hello, Ada! You are 21 years old.
+MATLAB میں fprintf('%s\n%s\n', 'Goodbye', 'Test passed') کا آؤٹ پٹ۔ :: Goodbye، پھر اگلی لائن پر Test passed
+MATLAB میں fprintf('%s bought %d boxes.\n', 'Omar', 11) کا آؤٹ پٹ۔ :: Omar bought 11 boxes.
+جب صارف 27 ٹائپ کرے تو MATLAB میں x = input('x = '); fprintf('%d squared is %d\n', x, x^2); کا آؤٹ پٹ۔ :: 27 squared is 729
+جب صارف 49 ٹائپ کرے تو MATLAB میں n = input('Enter n: '); fprintf('Result: %d\n', n * 5); کا آؤٹ پٹ۔ :: Result: 245
+MATLAB میں fprintf('%d', 8); fprintf('%d\n', 32); کا آؤٹ پٹ۔ :: 832
+جب صارف پہلے Omar اور پھر 26 ٹائپ کرے تو MATLAB میں سلائیڈ کا کوڈ یہ پرنٹ کرتا ہے۔ :: Hello, Omar! You are 26 years old.
+MATLAB میں fprintf('%s bought %d chairs.\n', 'Lina', 21) کا آؤٹ پٹ۔ :: Lina bought 21 chairs.
+جب صارف 8 ٹائپ کرے تو MATLAB میں x = input('x = '); fprintf('%d squared is %d\n', x, x^2); کا آؤٹ پٹ۔ :: 8 squared is 64
+جب صارف Mechanical ٹائپ کرے تو MATLAB میں reply = input('Your choice: ', 's'); disp(reply) کیا دکھاتا ہے؟ :: Mechanical
+جب صارف 46 ٹائپ کرے تو MATLAB میں n = input('Enter n: '); fprintf('Result: %d\n', n * 5); کا آؤٹ پٹ۔ :: Result: 230
+MATLAB میں fprintf('%d', 1); fprintf('%d\n', 87); کا آؤٹ پٹ۔ :: 187
+جب صارف پہلے Sara اور پھر 19 ٹائپ کرے تو MATLAB میں سلائیڈ کا کوڈ یہ پرنٹ کرتا ہے۔ :: Hello, Sara! You are 19 years old.
+MATLAB میں fprintf('%s\n%s\n', 'Good luck', 'Start') کا آؤٹ پٹ۔ :: Good luck، پھر اگلی لائن پر Start
+MATLAB میں fprintf('%d %s\n', 3, 'cats') کا آؤٹ پٹ۔ :: 3 cats
+MATLAB میں fprintf('%s bought %d boxes.\n', 'Sara', 10) کا آؤٹ پٹ۔ :: Sara bought 10 boxes.
+جب صارف Khobar ٹائپ کرے تو MATLAB میں reply = input('Your choice: ', 's'); disp(reply) کیا دکھاتا ہے؟ :: Khobar
+جب صارف 32 ٹائپ کرے تو MATLAB میں n = input('Enter n: '); fprintf('Result: %d\n', n * 5); کا آؤٹ پٹ۔ :: Result: 160
+MATLAB میں fprintf('%d', 9); fprintf('%d\n', 84); کا آؤٹ پٹ۔ :: 984
+جب صارف پہلے Ada اور پھر 30 ٹائپ کرے تو MATLAB میں سلائیڈ کا کوڈ یہ پرنٹ کرتا ہے۔ :: Hello, Ada! You are 30 years old.
+MATLAB میں fprintf('%s\n%s\n', 'Ready', 'All set') کا آؤٹ پٹ۔ :: Ready، پھر اگلی لائن پر All set
+MATLAB میں fprintf('%s bought %d tests.\n', 'Omar', 23) کا آؤٹ پٹ۔ :: Omar bought 23 tests.
+جب صارف 20 ٹائپ کرے تو MATLAB میں x = input('x = '); fprintf('%d squared is %d\n', x, x^2); کا آؤٹ پٹ۔ :: 20 squared is 400
+## 400
+MATLAB میں fprintf('%s was born in %d\n', 'Ada', 2003); fprintf('%s turns %d in 2021\n', 'Ada', 18); کا آؤٹ پٹ۔ :: Ada was born in 2003، پھر اگلی لائن پر Ada turns 18 in 2021
+جب صارف y ٹائپ کرے تو MATLAB میں سلائیڈ کا echo پروگرام کیا دکھاتا ہے؟ :: y
+MATLAB میں fprintf('%s=%d\n', 'x', 5) کا آؤٹ پٹ۔ :: x=5
+جب صارف پہلے 2 اور پھر 36 ٹائپ کرے تو MATLAB میں a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); کا آؤٹ پٹ۔ :: 2 + 36 = 38
+جب صارف پہلے 15 اور پھر 15 ٹائپ کرے تو MATLAB میں w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); کا آؤٹ پٹ۔ :: Area = 225
+MATLAB میں fprintf('%d\n%d\n', 11, 3) کا آؤٹ پٹ۔ :: 11، پھر اگلی لائن پر 3
+جب صارف Lina ٹائپ کرے تو MATLAB میں s = input('Name: ', 's'); if strcmp(s, 'Sara'), fprintf('Welcome back, %s\n', s); end کا آؤٹ پٹ۔ :: کچھ نہیں (کچھ بھی پرنٹ نہیں ہوتا)
+MATLAB میں fprintf('%s was born in %d\n', 'Sara', 2001); fprintf('%s turns %d in 2020\n', 'Sara', 19); کا آؤٹ پٹ۔ :: Sara was born in 2001، پھر اگلی لائن پر Sara turns 19 in 2020
+جب صارف yes ٹائپ کرے تو MATLAB میں سلائیڈ کا echo پروگرام کیا دکھاتا ہے؟ :: کچھ نہیں (کچھ بھی پرنٹ نہیں ہوتا)
+جب صارف پہلے 11 اور پھر 44 ٹائپ کرے تو MATLAB میں a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); کا آؤٹ پٹ۔ :: 11 + 44 = 55
+جب صارف پہلے 14 اور پھر 13 ٹائپ کرے تو MATLAB میں w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); کا آؤٹ پٹ۔ :: Area = 182
+MATLAB میں fprintf('%d\n%d\n', 94, 61) کا آؤٹ پٹ۔ :: 94، پھر اگلی لائن پر 61
+جب صارف Lina ٹائپ کرے تو MATLAB میں s = input('Name: ', 's'); if strcmp(s, 'Omar'), fprintf('Welcome back, %s\n', s); end کا آؤٹ پٹ۔ :: کچھ نہیں (کچھ بھی پرنٹ نہیں ہوتا)
+MATLAB میں fprintf('%s was born in %d\n', 'Omar', 2010); fprintf('%s turns %d in 2028\n', 'Omar', 18); کا آؤٹ پٹ۔ :: Omar was born in 2010، پھر اگلی لائن پر Omar turns 18 in 2028
+جب صارف پہلے 41 اور پھر 12 ٹائپ کرے تو MATLAB میں a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); کا آؤٹ پٹ۔ :: 41 + 12 = 53
+جب صارف پہلے 14 اور پھر 6 ٹائپ کرے تو MATLAB میں w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); کا آؤٹ پٹ۔ :: Area = 84
+MATLAB میں fprintf('%d\n%d\n', 99, 31) کا آؤٹ پٹ۔ :: 99، پھر اگلی لائن پر 31
+جب صارف Lina ٹائپ کرے تو MATLAB میں s = input('Name: ', 's'); if strcmp(s, 'Ada'), fprintf('Welcome back, %s\n', s); end کا آؤٹ پٹ۔ :: کچھ نہیں (کچھ بھی پرنٹ نہیں ہوتا)
+MATLAB میں fprintf('%s was born in %d\n', 'Lina', 2000); fprintf('%s turns %d in 2015\n', 'Lina', 15); کا آؤٹ پٹ۔ :: Lina was born in 2000، پھر اگلی لائن پر Lina turns 15 in 2015
+جب صارف پہلے 48 اور پھر 7 ٹائپ کرے تو MATLAB میں a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); کا آؤٹ پٹ۔ :: 48 + 7 = 55
+جب صارف پہلے 14 اور پھر 10 ٹائپ کرے تو MATLAB میں w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); کا آؤٹ پٹ۔ :: Area = 140
+MATLAB میں fprintf('%d\n%d\n', 99, 13) کا آؤٹ پٹ۔ :: 99، پھر اگلی لائن پر 13
+جب صارف Ada ٹائپ کرے تو MATLAB میں s = input('Name: ', 's'); if strcmp(s, 'Ada'), fprintf('Welcome back, %s\n', s); end کا آؤٹ پٹ۔ :: Welcome back, Ada
+MATLAB میں fprintf('%s was born in %d\n', 'Lina', 2002); fprintf('%s turns %d in 2018\n', 'Lina', 16); کا آؤٹ پٹ۔ :: Lina was born in 2002، پھر اگلی لائن پر Lina turns 16 in 2018
+جب صارف n ٹائپ کرے تو MATLAB میں سلائیڈ کا echo پروگرام کیا دکھاتا ہے؟ :: کچھ نہیں (کچھ بھی پرنٹ نہیں ہوتا)
+جب صارف پہلے 26 اور پھر 43 ٹائپ کرے تو MATLAB میں a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); کا آؤٹ پٹ۔ :: 26 + 43 = 69
+MATLAB میں fprintf('%d\n%d\n', 12, 20) کا آؤٹ پٹ۔ :: 12، پھر اگلی لائن پر 20
+جب صارف Omar ٹائپ کرے تو MATLAB میں s = input('Name: ', 's'); if strcmp(s, 'Sara'), fprintf('Welcome back, %s\n', s); end کا آؤٹ پٹ۔ :: کچھ نہیں (کچھ بھی پرنٹ نہیں ہوتا)
+MATLAB میں fprintf('%s was born in %d\n', 'Ada', 2007); fprintf('%s turns %d in 2027\n', 'Ada', 20); کا آؤٹ پٹ۔ :: Ada was born in 2007، پھر اگلی لائن پر Ada turns 20 in 2027
+جب صارف no ٹائپ کرے تو MATLAB میں سلائیڈ کا echo پروگرام کیا دکھاتا ہے؟ :: کچھ نہیں (کچھ بھی پرنٹ نہیں ہوتا)
+جب صارف پہلے 4 اور پھر 32 ٹائپ کرے تو MATLAB میں a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); کا آؤٹ پٹ۔ :: 4 + 32 = 36
+MATLAB میں fprintf('%d\n', 3.0) کا آؤٹ پٹ۔ :: 3
+جب صارف پہلے 8 اور پھر 12 ٹائپ کرے تو MATLAB میں w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); کا آؤٹ پٹ۔ :: Area = 96
+MATLAB میں fprintf('%d\n%d\n', 59, 36) کا آؤٹ پٹ۔ :: 59، پھر اگلی لائن پر 36
+جب صارف Sara ٹائپ کرے تو MATLAB میں s = input('Name: ', 's'); if strcmp(s, 'Ada'), fprintf('Welcome back, %s\n', s); end کا آؤٹ پٹ۔ :: کچھ نہیں (کچھ بھی پرنٹ نہیں ہوتا)
+MATLAB میں fprintf('%s was born in %d\n', 'Ada', 2003); fprintf('%s turns %d in 2023\n', 'Ada', 20); کا آؤٹ پٹ۔ :: Ada was born in 2003، پھر اگلی لائن پر Ada turns 20 in 2023
+جب صارف پہلے 7 اور پھر 12 ٹائپ کرے تو MATLAB میں a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); کا آؤٹ پٹ۔ :: 7 + 12 = 19
+جب صارف پہلے 8 اور پھر 15 ٹائپ کرے تو MATLAB میں w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); کا آؤٹ پٹ۔ :: Area = 120
+MATLAB میں fprintf('%d\n%d\n', 26, 95) کا آؤٹ پٹ۔ :: 26، پھر اگلی لائن پر 95
+MATLAB میں fprintf('%s was born in %d\n', 'Sara', 2002); fprintf('%s turns %d in 2018\n', 'Sara', 16); کا آؤٹ پٹ۔ :: Sara was born in 2002، پھر اگلی لائن پر Sara turns 16 in 2018
+جب صارف پہلے 5 اور پھر 40 ٹائپ کرے تو MATLAB میں a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); کا آؤٹ پٹ۔ :: 5 + 40 = 45
+جب صارف پہلے 11 اور پھر 10 ٹائپ کرے تو MATLAB میں w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); کا آؤٹ پٹ۔ :: Area = 110
+MATLAB میں fprintf('%d\n%d\n', 58, 94) کا آؤٹ پٹ۔ :: 58، پھر اگلی لائن پر 94
+جب صارف Omar ٹائپ کرے تو MATLAB میں s = input('Name: ', 's'); if strcmp(s, 'Omar'), fprintf('Welcome back, %s\n', s); end کا آؤٹ پٹ۔ :: Welcome back, Omar
+جب صارف پہلے 21 اور پھر 40 ٹائپ کرے تو MATLAB میں a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); کا آؤٹ پٹ۔ :: 21 + 40 = 61
+جب صارف پہلے 10 اور پھر 15 ٹائپ کرے تو MATLAB میں w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); کا آؤٹ پٹ۔ :: Area = 150
+MATLAB میں fprintf('%d\n%d\n', 9, 34) کا آؤٹ پٹ۔ :: 9، پھر اگلی لائن پر 34
+MATLAB میں fprintf('%s was born in %d\n', 'Sara', 2008); fprintf('%s turns %d in 2028\n', 'Sara', 20); کا آؤٹ پٹ۔ :: Sara was born in 2008، پھر اگلی لائن پر Sara turns 20 in 2028
+جب صارف پہلے 19 اور پھر 36 ٹائپ کرے تو MATLAB میں a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); کا آؤٹ پٹ۔ :: 19 + 36 = 55
+جب صارف پہلے 4 اور پھر 9 ٹائپ کرے تو MATLAB میں w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); کا آؤٹ پٹ۔ :: Area = 36
+MATLAB میں fprintf('%d\n%d\n', 84, 17) کا آؤٹ پٹ۔ :: 84، پھر اگلی لائن پر 17
+## 500
+جب صارف Omar ٹائپ کرے تو MATLAB میں n = input('Name: ', 's'); disp(n); disp('Welcome'); کا آؤٹ پٹ۔ :: Omar، پھر اگلی لائن پر Welcome
+MATLAB میں for k = 2:4, fprintf('Lap %d\n', k); end کا آؤٹ پٹ۔ :: Lap 2, Lap 3, Lap 4 (ہر ایک الگ لائن پر)
+MATLAB میں for k = 1:4, fprintf('%d', k); end; fprintf('\n'); کا آؤٹ پٹ۔ :: 1234 (ایک ہی لائن پر)
+جب صارف 6 ٹائپ کرے تو MATLAB میں n = input('n: '); p = n^3; fprintf('%d^3 = %d\n', n, p); کا آؤٹ پٹ۔ :: 6^3 = 216
+جب صارف پہلے Sara اور پھر 2 ٹائپ کرے تو MATLAB میں name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d chairs.\n', name, k * 2); کا آؤٹ پٹ۔ :: Sara has 4 chairs.
+جب صارف y ٹائپ کرے تو MATLAB میں r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Test passed'), else, disp('Start'), end کا آؤٹ پٹ۔ :: Test passed
+MATLAB میں i = 1; while i <= 3, fprintf('Pass = %d\n', i); i = i + 1; end کا آؤٹ پٹ۔ :: Pass = 1, Pass = 2, Pass = 3 (ہر ایک الگ لائن پر)
+جب صارف 25 ٹائپ کرے تو MATLAB میں x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); کا آؤٹ پٹ۔ :: Root of 625 is 25
+جب صارف Lina ٹائپ کرے تو MATLAB میں n = input('Name: ', 's'); disp(n); disp('Lab open'); کا آؤٹ پٹ۔ :: Lina، پھر اگلی لائن پر Lab open
+MATLAB میں for k = 3:5, fprintf('Row %d\n', k); end کا آؤٹ پٹ۔ :: Row 3, Row 4, Row 5 (ہر ایک الگ لائن پر)
+جب صارف 7 ٹائپ کرے تو MATLAB میں n = input('n: '); p = n^3; fprintf('%d^3 = %d\n', n, p); کا آؤٹ پٹ۔ :: 7^3 = 343
+جب صارف پہلے Ada اور پھر 3 ٹائپ کرے تو MATLAB میں name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d bolts.\n', name, k * 5); کا آؤٹ پٹ۔ :: Ada has 15 bolts.
+جب صارف y ٹائپ کرے تو MATLAB میں r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Ready'), else, disp('Welcome'), end کا آؤٹ پٹ۔ :: Ready
+MATLAB میں i = 1; while i <= 2, fprintf('Pass = %d\n', i); i = i + 1; end کا آؤٹ پٹ۔ :: Pass = 1، پھر اگلی لائن پر Pass = 2
+جب صارف 3 ٹائپ کرے تو MATLAB میں x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); کا آؤٹ پٹ۔ :: Root of 9 is 3
+MATLAB میں for k = 2:5, fprintf('Step %d\n', k); end کا آؤٹ پٹ۔ :: Step 2, Step 3, Step 4, Step 5 (ہر ایک الگ لائن پر)
+MATLAB میں for k = 3:7, fprintf('%d', k); end; fprintf('\n'); کا آؤٹ پٹ۔ :: 34567 (ایک ہی لائن پر)
+جب صارف 6 ٹائپ کرے تو MATLAB میں n = input('n: '); p = n^4; fprintf('%d^4 = %d\n', n, p); کا آؤٹ پٹ۔ :: 6^4 = 1296
+جب صارف پہلے Lina اور پھر 8 ٹائپ کرے تو MATLAB میں name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d cars.\n', name, k * 5); کا آؤٹ پٹ۔ :: Lina has 40 cars.
+جب صارف y ٹائپ کرے تو MATLAB میں r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('All set'), else, disp('Test passed'), end کا آؤٹ پٹ۔ :: All set
+جب صارف 6 ٹائپ کرے تو MATLAB میں x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); کا آؤٹ پٹ۔ :: Root of 36 is 6
+جب صارف Ada ٹائپ کرے تو MATLAB میں n = input('Name: ', 's'); disp(n); disp('All set'); کا آؤٹ پٹ۔ :: Ada، پھر اگلی لائن پر All set
+MATLAB میں for k = 1:4, fprintf('Step %d\n', k); end کا آؤٹ پٹ۔ :: Step 1, Step 2, Step 3, Step 4 (ہر ایک الگ لائن پر)
+MATLAB میں for k = 1:5, fprintf('%d', k); end; fprintf('\n'); کا آؤٹ پٹ۔ :: 12345 (ایک ہی لائن پر)
+جب صارف 4 ٹائپ کرے تو MATLAB میں n = input('n: '); p = n^4; fprintf('%d^4 = %d\n', n, p); کا آؤٹ پٹ۔ :: 4^4 = 256
+جب صارف پہلے Omar اور پھر 2 ٹائپ کرے تو MATLAB میں name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d bolts.\n', name, k * 4); کا آؤٹ پٹ۔ :: Omar has 8 bolts.
+جب صارف n ٹائپ کرے تو MATLAB میں r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Well done'), else, disp('Loading'), end کا آؤٹ پٹ۔ :: Loading
+MATLAB میں i = 1; while i <= 3, fprintf('Count = %d\n', i); i = i + 1; end کا آؤٹ پٹ۔ :: Count = 1, Count = 2, Count = 3 (ہر ایک الگ لائن پر)
+جب صارف 8 ٹائپ کرے تو MATLAB میں x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); کا آؤٹ پٹ۔ :: Root of 64 is 8
+MATLAB میں for k = 4:7, fprintf('Row %d\n', k); end کا آؤٹ پٹ۔ :: Row 4, Row 5, Row 6, Row 7 (ہر ایک الگ لائن پر)
+MATLAB میں for k = 2:4, fprintf('%d', k); end; fprintf('\n'); کا آؤٹ پٹ۔ :: 234 (ایک ہی لائن پر)
+جب صارف 2 ٹائپ کرے تو MATLAB میں n = input('n: '); p = n^2; fprintf('%d^2 = %d\n', n, p); کا آؤٹ پٹ۔ :: 2^2 = 4
+جب صارف پہلے Sara اور پھر 9 ٹائپ کرے تو MATLAB میں name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d bolts.\n', name, k * 4); کا آؤٹ پٹ۔ :: Sara has 36 bolts.
+جب صارف y ٹائپ کرے تو MATLAB میں r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Saved'), else, disp('Good luck'), end کا آؤٹ پٹ۔ :: Saved
+MATLAB میں i = 1; while i <= 4, fprintf('Count = %d\n', i); i = i + 1; end کا آؤٹ پٹ۔ :: Count = 1, Count = 2, Count = 3, Count = 4 (ہر ایک الگ لائن پر)
+جب صارف 5 ٹائپ کرے تو MATLAB میں x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); کا آؤٹ پٹ۔ :: Root of 25 is 5
+جب صارف Sara ٹائپ کرے تو MATLAB میں n = input('Name: ', 's'); disp(n); disp('Try again'); کا آؤٹ پٹ۔ :: Sara، پھر اگلی لائن پر Try again
+MATLAB میں for k = 1:3, fprintf('Lap %d\n', k); end کا آؤٹ پٹ۔ :: Lap 1, Lap 2, Lap 3 (ہر ایک الگ لائن پر)
+جب صارف پہلے Ada اور پھر 7 ٹائپ کرے تو MATLAB میں name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d bolts.\n', name, k * 5); کا آؤٹ پٹ۔ :: Ada has 35 bolts.
+جب صارف y ٹائپ کرے تو MATLAB میں r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Test passed'), else, disp('Saved'), end کا آؤٹ پٹ۔ :: Test passed
+MATLAB میں i = 1; while i <= 4, fprintf('Pass = %d\n', i); i = i + 1; end کا آؤٹ پٹ۔ :: Pass = 1, Pass = 2, Pass = 3, Pass = 4 (ہر ایک الگ لائن پر)
+جب صارف 27 ٹائپ کرے تو MATLAB میں x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); کا آؤٹ پٹ۔ :: Root of 729 is 27
+جب صارف Omar ٹائپ کرے تو MATLAB میں n = input('Name: ', 's'); disp(n); disp('All set'); کا آؤٹ پٹ۔ :: Omar، پھر اگلی لائن پر All set
+MATLAB میں for k = 1:4, fprintf('Row %d\n', k); end کا آؤٹ پٹ۔ :: Row 1, Row 2, Row 3, Row 4 (ہر ایک الگ لائن پر)
+MATLAB میں for k = 3:6, fprintf('%d', k); end; fprintf('\n'); کا آؤٹ پٹ۔ :: 3456 (ایک ہی لائن پر)
+جب صارف 3 ٹائپ کرے تو MATLAB میں n = input('n: '); p = n^4; fprintf('%d^4 = %d\n', n, p); کا آؤٹ پٹ۔ :: 3^4 = 81
+جب صارف پہلے Omar اور پھر 2 ٹائپ کرے تو MATLAB میں name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d pens.\n', name, k * 3); کا آؤٹ پٹ۔ :: Omar has 6 pens.
+جب صارف y ٹائپ کرے تو MATLAB میں r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Try again'), else, disp('Ready'), end کا آؤٹ پٹ۔ :: Try again
+جب صارف 18 ٹائپ کرے تو MATLAB میں x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); کا آؤٹ پٹ۔ :: Root of 324 is 18
+جب صارف Lina ٹائپ کرے تو MATLAB میں n = input('Name: ', 's'); disp(n); disp('Finished'); کا آؤٹ پٹ۔ :: Lina، پھر اگلی لائن پر Finished

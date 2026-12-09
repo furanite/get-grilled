@@ -16,9 +16,8 @@
 // They are shown nested in setup (course, then part, then chapter), need fewer questions per level,
 // and the build also makes one pack per part ("GEEN2211 C: all") and one for the whole course,
 // mixing every chapter's questions. File names sort the chapters into teaching order.
-// Arabic: questions/ar/<same file name> has the same ## headings and one
-// "ClueAr :: AnswerAr" line per question, in the same order as the English file. A line that is just
-// "=" keeps that question in English in the Arabic game.
+// Translations: questions/ar|ur|tr/<same file name> has the same ## headings and one
+// "Clue :: Answer" line per question, in the same order as the English file (see mergeLang).
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync, cpSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { createHash } from 'node:crypto'
@@ -81,7 +80,7 @@ export function parsePack(text, file = 'pack') {
       if (cur < 0) errors.push(`${at} unknown level "${v}"`)
       return
     }
-    const m = /^(id|name|nameAr|group|course|courseName|sub):\s*(.+)$/.exec(line)
+    const m = /^(id|name|nameAr|nameUr|nameTr|group|course|courseName|sub):\s*(.+)$/.exec(line)
     if (m && cur < 0) { meta[m[1]] = m[2].trim(); return }
     if (cur < 0) { errors.push(`${at} question before any "## level" heading`); return }
     const parts = line.split(/(?<=^|\s)::(?=\s|$)/)
@@ -170,19 +169,18 @@ export function questionKey({ q, img }, code = false) {
 
 const digits = (s) => (s.replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x660)).match(/\d+/g) ?? []).sort().join(',')
 
-// Reads an Arabic file and pairs it with the parsed English levels.
-// Latin inside an Arabic line ("الوزن 100 N على", "الحرف A؟", "R = 10 kΩ وC = 100 µF") is wrapped in Unicode
-// isolates (LRI … PDI), so each run keeps its own left-to-right order and the Arabic punctuation around it
+// Latin inside an Arabic-script line ("الوزن 100 N على", "الحرف A؟", "R = 10 kΩ وC = 100 µF") is wrapped in
+// Unicode isolates (LRI … PDI), so each run keeps its own left-to-right order and the punctuation around it
 // lands on the correct side. Runs of only digits ("عام 2016", "6 أيام") are left as they are.
-const LRI = '⁦', PDI = '⁩'
-const ARABIC_RUN_END = /[؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿]/
-const LATIN_LETTER = /[A-Za-zÀ-ɏͰ-Ͽₐ-ₜ]/
+const LRI = '\u2066', PDI = '\u2069'
+const ARABIC_RUN_END = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/
+const LATIN_LETTER = /[A-Za-z\u00C0-\u024F\u0370-\u03FF\u2090-\u209C]/
 export function isolateLatin(s) {
   if (!ARABIC_RUN_END.test(s) || s.includes(LRI)) return s
   let out = '', i = 0
   while (i < s.length) {
     const rest = s.slice(i)
-    const m = /^[−+-]?[A-Za-z0-9À-ɏͰ-Ͽ₀-ₜµ]/.exec(rest)
+    const m = /^[−+-]?[A-Za-z0-9\u00C0-\u024F\u0370-\u03FF\u2080-\u209C\u00B5]/.exec(rest)
     if (!m || (i > 0 && /[A-Za-z0-9]/.test(s[i - 1]))) { out += s[i++]; continue }
     let j = i
     while (j < s.length && !ARABIC_RUN_END.test(s[j])) j++
@@ -202,39 +200,89 @@ export function isolateLatin(s) {
   return out
 }
 
-export function mergeArabic(levels, text, file = 'ar') {
+/** The other languages a question can carry, the field suffix each uses, and the folder its file lives in. */
+export const LANGS = { ar: 'Ar', ur: 'Ur', tr: 'Tr' }
+const LANG_NAMES = { ar: 'Arabic', ur: 'Urdu', tr: 'Turkish' }
+
+/**
+ * Reads a translation file (questions/ar|ur|tr/<same file name>) and pairs it with the parsed English.
+ * It has the same "## level" headings and one "Clue :: Answer" line per English question, in the same order.
+ * It may start with a "name:" line (the category's name in that language) and may add the special-round
+ * sections ("## tf" and so on), each with one line per English item; a section it leaves out stays English.
+ * A line that is just "=" keeps that question in English in that language.
+ * In Arabic and Urdu, Latin runs inside a line are wrapped in Unicode isolates (see isolateLatin).
+ */
+export function mergeLang(levels, text, file = 'ar', lang = 'ar', modes = undefined) {
+  const suf = LANGS[lang]
   const errors = []
-  const ar = LEVELS.map(() => [])
+  const tx = LEVELS.map(() => [])
+  const txModes = {}
+  let name
   let cur = -1
+  let mode = null
   text.split(/\r?\n/).forEach((raw, i) => {
     const line = raw.trim()
     const at = `${file}:${i + 1}`
     if (!line || (line.startsWith('#') && !line.startsWith('##'))) return
     if (line.startsWith('##')) {
-      cur = LEVELS.indexOf(line.slice(2).trim())
+      const v = line.slice(2).trim()
+      mode = MODES.includes(v) ? v : null
+      if (mode) {
+        if (!modes?.[mode]) errors.push(`${at} the English file has no "## ${v}" section`)
+        txModes[mode] = txModes[mode] ?? []
+        cur = 0
+        return
+      }
+      cur = LEVELS.indexOf(v)
       if (cur < 0) errors.push(`${at} unknown level`)
       return
     }
+    const nm = /^name:\s*(.+)$/.exec(line)
+    if (nm && cur < 0 && !mode) { name = nm[1].trim(); return }
     if (cur < 0) { errors.push(`${at} line before any "## level" heading`); return }
-    // A line that is just "=" keeps that question in English in the Arabic game (owner, 2026-12-01: no new
-    // translations, so new picture questions in the older Arabic packs stay English).
-    if (line === '=') { ar[cur].push({ same: true, at }); return }
+    if (line === '=' && !mode) { tx[cur].push({ same: true, at }); return }
     const parts = line.split(/(?<=^|\s)::(?=\s|$)/)
     if (parts.length !== 2 || !parts[0].trim() || !parts[1].trim()) { errors.push(`${at} needs "clue :: answer"`); return }
-    ar[cur].push({ qAr: parts[0].trim(), aAr: parts[1].trim(), at })
+    ;(mode ? txModes[mode] : tx[cur]).push({ q: parts[0].trim(), a: parts[1].trim(), at })
   })
   const out = levels.map((lvl, li) => {
-    if (ar[li].length !== lvl.length) {
-      errors.push(`${file}: level ${LEVELS[li]} has ${ar[li].length} Arabic lines but ${lvl.length} English questions`)
+    if (tx[li].length !== lvl.length) {
+      errors.push(`${file}: level ${LEVELS[li]} has ${tx[li].length} ${LANG_NAMES[lang]} lines but ${lvl.length} English questions`)
       return lvl
     }
     return lvl.map((qa, qi) => {
-      const t = ar[li][qi]
+      const t = tx[li][qi]
       if (t.same) return qa
-      if (digits(qa.a) !== digits(t.aAr)) errors.push(`${t.at} numbers in the answer differ from the English (${qa.a}), lines may be out of step`)
-      return { ...qa, qAr: isolateLatin(t.qAr), aAr: isolateLatin(t.aAr) }
+      if (digits(qa.a) !== digits(t.a)) errors.push(`${t.at} numbers in the answer differ from the English (${qa.a}), lines may be out of step`)
+      const fix = lang === 'ar' || lang === 'ur' ? isolateLatin : (x) => x
+      return { ...qa, [`q${suf}`]: fix(t.q), [`a${suf}`]: fix(t.a) }
     })
   })
+  let outModes = modes
+  if (modes && Object.keys(txModes).length) {
+    outModes = { ...modes }
+    for (const [m, list] of Object.entries(txModes)) {
+      const en = modes[m]
+      if (!en) continue
+      if (list.length !== en.length) {
+        errors.push(`${file}: the "## ${m}" section has ${list.length} ${LANG_NAMES[lang]} lines but ${en.length} English items`)
+        continue
+      }
+      outModes[m] = en.map((item, k) => {
+        const t = list[k]
+        const n = (s) => s.split(' | ').length
+        if ((m === 'clues' || m === 'odd') && n(t.q) !== n(item.q)) errors.push(`${t.at} needs ${n(item.q)} parts separated by " | ", like the English`)
+        if (m === 'odd' && !t.q.split(' | ').some((x) => t.a.toLowerCase().startsWith(x.trim().toLowerCase()))) errors.push(`${t.at} the odd-one-out answer must start with one of the items`)
+        return { ...item, [`q${suf}`]: t.q, [`a${suf}`]: t.a }
+      })
+    }
+  }
+  return { levels: out, modes: outModes, name, errors }
+}
+
+/** Arabic only, kept for older callers: see mergeLang. */
+export function mergeArabic(levels, text, file = 'ar') {
+  const { levels: out, errors } = mergeLang(levels, text, file, 'ar')
   return { levels: out, errors }
 }
 
@@ -275,7 +323,7 @@ export function coursePacks(chapters, errors = []) {
 }
 
 // Themed nights: questions/nights.json, a list of ready-made game setups.
-//   { "id", "name", "nameAr"?, "about", "aboutAr"?, "cats": [1 to 6 category ids], "teams"?: [2 to 4 names], "teamsAr"?, "pictures"?: true (draw picture questions where a level has them),
+//   { "id", "name", "nameAr"?, "nameUr"?, "nameTr"?, "about", "aboutAr"?, "aboutUr"?, "aboutTr"?, "cats": [1 to 6 category ids], "teams"?: [2 to 4 names], "teamsAr"?, "teamsUr"?, "teamsTr"?, "pictures"?: true (draw picture questions where a level has them),
 //     "extras"?: { "golden": 0-3, "steal": 0-3, "crowd": 0-2, "streak", "comeback", "lightning", "final": true/false } }
 export function checkNights(nights, ids) {
   const errors = []
@@ -289,9 +337,11 @@ export function checkNights(nights, ids) {
     else seen.add(n.id)
     if (typeof n.name !== 'string' || !n.name.trim() || n.name.length > 40) errors.push(`${at} needs a "name" of up to 40 characters`)
     if (typeof n.about !== 'string' || n.about.length > 200) errors.push(`${at} needs an "about" of up to 200 characters`)
+    for (const k of ['nameAr', 'nameUr', 'nameTr']) if (n[k] !== undefined && (typeof n[k] !== 'string' || !n[k].trim() || n[k].length > 40)) errors.push(`${at} "${k}" must be up to 40 characters`)
+    for (const k of ['aboutAr', 'aboutUr', 'aboutTr']) if (n[k] !== undefined && (typeof n[k] !== 'string' || n[k].length > 200)) errors.push(`${at} "${k}" must be up to 200 characters`)
     if (!Array.isArray(n.cats) || n.cats.length < 1 || n.cats.length > 6) errors.push(`${at} needs 1 to 6 "cats"`)
     else for (const c of n.cats) if (!ids.includes(c)) errors.push(`${at} unknown category "${c}"`)
-    for (const k of ['teams', 'teamsAr']) if (n[k] !== undefined && (!Array.isArray(n[k]) || n[k].length < 2 || n[k].length > 4 || n[k].some((t) => typeof t !== 'string' || !t.trim() || t.length > 24))) errors.push(`${at} "${k}" must be 2 to 4 names of up to 24 characters`)
+    for (const k of ['teams', 'teamsAr', 'teamsUr', 'teamsTr']) if (n[k] !== undefined && (!Array.isArray(n[k]) || n[k].length < 2 || n[k].length > 4 || n[k].some((t) => typeof t !== 'string' || !t.trim() || t.length > 24))) errors.push(`${at} "${k}" must be 2 to 4 names of up to 24 characters`)
     if (n.pictures !== undefined && typeof n.pictures !== 'boolean') errors.push(`${at} "pictures" must be true or false`)
     const x = n.extras ?? {}
     for (const [k, max] of [['golden', 3], ['steal', 3], ['crowd', 2]]) if (x[k] !== undefined && !(Number.isInteger(x[k]) && x[k] >= 0 && x[k] <= max)) errors.push(`${at} extras.${k} must be 0 to ${max}`)
@@ -311,29 +361,36 @@ function main() {
     let { meta, levels, modes, errors: errs } = parsePack(readFileSync(join(srcDir, f), 'utf8'), f)
     errors = errors.concat(errs)
     if (errs.length) continue
-    let arCount = 0
-    const arPath = join(srcDir, 'ar', f)
-    if (existsSync(arPath)) {
-      const m = mergeArabic(levels, readFileSync(arPath, 'utf8'), `ar/${f}`)
+    const counts = {}
+    let bad = false
+    for (const lang of Object.keys(LANGS)) {
+      const path = join(srcDir, lang, f)
+      if (!existsSync(path)) continue
+      const m = mergeLang(levels, readFileSync(path, 'utf8'), `${lang}/${f}`, lang, modes)
       errors = errors.concat(m.errors)
-      if (m.errors.length) continue
+      if (m.errors.length) { bad = true; continue }
       levels = m.levels
-      arCount = levels.reduce((s, l) => s + l.length, 0)
+      modes = m.modes
+      const key = `name${LANGS[lang]}`
+      if (m.name && !meta[key]) meta[key] = m.name
+      counts[lang] = levels.reduce((s, l) => s + l.length, 0)
     }
+    if (bad) continue
     // Each question gets a key made from its own words, so adding, removing or moving lines in a file
     // doesn't change which question a saved "already played" or "taken out of play" mark points to.
     levels = levels.map((l) => l.map((x) => ({ ...x, qk: questionKey(x, !!meta.course) })))
     if (modes) modes = Object.fromEntries(Object.entries(modes).map(([m, l]) => [m, l.map((x) => ({ ...x, qk: questionKey(x) }))]))
-    const pack = { id: meta.id, name: meta.name, nameAr: meta.nameAr, group: meta.group, levels, ...(modes ? { modes } : {}) }
+    const names = Object.fromEntries(['nameAr', 'nameUr', 'nameTr'].filter((k) => meta[k]).map((k) => [k, meta[k]]))
+    const pack = { id: meta.id, name: meta.name, ...names, group: meta.group, levels, ...(modes ? { modes } : {}) }
     writeFileSync(join(outDir, `${meta.id}.json`), JSON.stringify(pack))
-    const entry = { id: meta.id, name: meta.name, nameAr: meta.nameAr, group: meta.group, ...(meta.course ? { course: meta.course, ...(meta.courseName ? { courseName: meta.courseName } : {}), ...(meta.sub ? { sub: meta.sub } : {}) } : {}), counts: levels.map((l) => l.length) }
+    const entry = { id: meta.id, name: meta.name, ...names, group: meta.group, ...(meta.course ? { course: meta.course, ...(meta.courseName ? { courseName: meta.courseName } : {}), ...(meta.sub ? { sub: meta.sub } : {}) } : {}), counts: levels.map((l) => l.length) }
     if (meta.course) chapters.push({ meta, levels })
     if (modes) entry.modes = Object.fromEntries(Object.entries(modes).map(([m, l]) => [m, l.length]))
     // How many picture questions the category has, for the picture round
     const pics = levels.reduce((n, l) => n + l.filter((q) => q.img).length, 0)
     if (pics) entry.pics = pics
     index.push(entry)
-    console.log(`${meta.id.padEnd(18)} ${levels.map((l) => String(l.length).padStart(4)).join(' ')}  total ${levels.reduce((s, l) => s + l.length, 0)}  arabic ${arCount}`)
+    console.log(`${meta.id.padEnd(18)} ${levels.map((l) => String(l.length).padStart(4)).join(' ')}  total ${levels.reduce((s, l) => s + l.length, 0)}  ${Object.keys(LANGS).map((l) => `${l} ${counts[l] ?? 0}`).join('  ')}`)
   }
   for (const m of coursePacks(chapters, errors)) {
     writeFileSync(join(outDir, `${m.pack.id}.json`), JSON.stringify(m.pack))

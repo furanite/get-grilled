@@ -1,0 +1,265 @@
+# Turkish for cs1-7-arrays.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: CS1: Tek Boyutlu Diziler
+## 100
+Java'da aynı tipte verilerden oluşan bir topluluğu tutan veri yapısı. :: Dizi (array)
+Java'da myList adlı double dizi değişkenini tanımlamanın tercih edilen yolu. :: double[] myList;
+Java'da bir dizi oluşturan anahtar kelime: myList = ___ double[10];. :: new
+Java'da bir dizinin ilk elemanının indeksi. :: 0
+Java'da bir dizideki eleman sayısını veren özellik. :: length
+Java'da a adlı bir dizinin son elemanının indeksi. :: a.length - 1
+Java'da yeni bir int dizisinin elemanlarının varsayılan değeri. :: 0
+Java'da yeni bir boolean dizisinin elemanlarının varsayılan değeri. :: false
+Java'da yeni bir char dizisinin elemanlarının varsayılan değeri. :: '\u0000'
+Java'da yeni bir double dizisinin elemanlarının varsayılan değeri. :: 0.0
+Java'da tek bir dizi elemanına ulaşmak için köşeli parantez içine yazılan sayı. :: İndeks (alt simge)
+Java'da arrayRefVar[index] biçiminde yazılan dizi elemanının adı. :: İndisli değişken (indexed variable)
+Java'da bir dizinin boyutu, oluşturulduktan sonra değiştirilemediği için böyle nitelenir. :: Sabit
+Java'da bir diziyi tek deyimde tanımlayıp oluşturan ve dolduran {1.9, 2.9, 3.4, 3.5} kısa yazımı. :: Dizi başlatıcı (array initializer)
+Java'da for (double value : myList) döngüsünün adı. :: Gelişmiş for döngüsü (for-each döngüsü)
+Java'da for-each döngüsünü getiren JDK sürümü. :: JDK 1.5
+Java'da bir dizinin bir kısmını başka bir diziye kopyalayan System metodu. :: System.arraycopy
+Java'da hiçbir değişkenin başvurmadığı, new int[]{3, 1, 2} biçiminde oluşturulmuş dizi. :: Anonim dizi
+Java'da JVM'in dizileri sakladığı bellek alanı. :: Yığın bellek (heap)
+Java'da anahtarı sırayla her elemanla karşılaştıran arama. :: Doğrusal arama (linear search)
+Java'da slaytlardaki doğrusal aramanın anahtar bulunamadığında döndürdüğü değer. :: -1
+Java'da sıralı bir dizinin kalan kısmını her adımda yarıya bölen arama. :: İkili arama (binary search)
+Java'da ikili aramanın çalışması için dizinin sağlaması gereken koşul. :: Sıralı olmalı
+Java'da diziler için sort ve toString metotlarını içeren java.util sınıfı. :: Arrays
+Java'da bir sayı dizisini artan sırada sıralayan metot. :: Arrays.sort
+Java'da bir diziyi birden çok işlemci çekirdeği kullanarak sıralayan Java 8 metodu. :: Arrays.parallelSort
+Java'da bir dizi için [1, 2, 3] gibi bir string döndüren metot. :: Arrays.toString
+Java'da main metodunun komut satırı argümanlarını tutan parametresi. :: args (String[] args)
+Java'da main'in args dizisindeki her elemanın tipi. :: String
+Java'da args dizisinin ilk komut satırı argümanını tutan elemanı. :: args[0]
+Java'da bir arama algoritmasının aradığı değer. :: Anahtar (key)
+Java'da ders kitabındaki, kalan en küçük elemanı tekrar tekrar bulup yerine takas eden sıralama. :: Seçmeli sıralama (selection sort)
+Java'da 0 ile length - 1 dışındaki bir indeks için fırlatılan istisna. :: ArrayIndexOutOfBoundsException
+Java'da new double[10] dizisindeki eleman sayısı. :: 10
+Java'da myList = new double[10] dizisinin son elemanının indeksi. :: 9
+Java'da myList adlı double dizisini tanımlamanın izin verilen ama tercih edilmeyen biçimi. :: double myList[];
+Java'da yeni bir String dizisinin elemanlarının varsayılan değeri. :: null
+Java'da bir dizi değişkeninin, dizinin kendisi yerine aslında tuttuğu şey. :: Diziye bir referans
+Java'nın diziler dahil her argümanı bir metoda geçirme biçimi. :: Değerle geçirme (pass by value)
+Java'da slaytların bir double dizisine her değeri okumak için kullandığı Scanner metodu. :: nextDouble()
+Java'da slaytların bir diziyi 0'dan 100'e kadar rastgele değerlerle doldurmak için kullandığı ifade. :: Math.random() * 100
+Java'da {1.9, 2.9, 3.4, 3.5} içindeki eleman sayısı. :: 4
+Java'da elemanları rastgele bir sıraya karıştıran dizi işlemi. :: Rastgele karıştırma (random shuffling)
+Java'da her elemanı bir konum sola veya sağa taşıyan dizi işlemi. :: Elemanları kaydırma (shifting)
+Java'da list2 = list1 ifadesinde elemanları değil yalnızca referansı kopyalayan operatör. :: Atama (=)
+Java'da her elemanı tek bir değere ayarlayan Arrays metodu. :: Arrays.fill
+Java'da iki dizinin içeriğinin eşit olup olmadığını söyleyen Arrays metodu. :: Arrays.equals
+Java'da ders kitabındaki, 100 sayı okuyup kaçının ortalamanın üstünde olduğunu sayan program. :: AnalyzeNumbers
+Java'da ders kitabındaki, bir desteden rastgele dört kart seçen vaka çalışması. :: DeckOfCards
+Java'da DeckOfCards dizisindeki kart sayısı. :: 52
+Java'da bir int dizisi için public static void printArray(___ array) içindeki parametre tipi. :: int[]
+Burada çizilen Java dizisi için scores.length nedir? {img:arr-java.svg} :: 6
+Burada çizilen Java dizisi için scores[1] + scores[2] nedir? {img:arr-java.svg} :: 12
+## 200
+Java'da int[] a = {5, 6, 7}; için a.length değeri. :: 3
+Java'da int[] a = {5, 6, 7, 8}; için a[2] değeri. :: 7
+Java'da int[] a = {5, 6, 7, 8}; için a[a.length - 1] değeri. :: 8
+Java'da double[] myList; myList = {1.9, 2.9, 3.4}; kodundaki hata. :: Sözdizimi hatası (başlatıcı tanımlamada olmalı)
+Java'da önceden tanımlanmış myList'e tek satırda 1.9 ve 2.9 değerlerini vermenin doğru yolu. :: myList = new double[]{1.9, 2.9};
+Java'da slaytlardaki int[] values = new int[5]; for (int i = 1; i < 5; i++) values[i] = i + values[i-1]; izlemesinden sonra values[1] değeri. :: 1
+Java'da slaytlardaki int[] values = new int[5]; for (int i = 1; i < 5; i++) values[i] = i + values[i-1]; izlemesinden sonra values[2] değeri. :: 3
+Java'da slaytlardaki int[] values = new int[5]; for (int i = 1; i < 5; i++) values[i] = i + values[i-1]; izlemesinden sonra values[3] değeri. :: 6
+Java'da slaytlardaki int[] values = new int[5]; for (int i = 1; i < 5; i++) values[i] = i + values[i-1]; izlemesinden sonra values[4] değeri. :: 10
+Java'da int[] a = new int[5]; sonrasında, başka hiçbir şey yapılmadan a[3] değeri. :: 0
+Java'da şunun çıktısı: int[] a = {1, 2, 3}; int s = 0; for (int x : a) s += x; System.out.print(s);. :: 6
+Java'da şunun çıktısı: int[] a = {3, 1, 4}; System.out.print(a[0] + a[2]);. :: 7
+Java'da int[] a = {1, 2, 3} için a[3] okumanın sonucu. :: ArrayIndexOutOfBoundsException
+Java'da slaytlardaki {6, 4, 1, 9, 7, 3, 2, 8} listesinde 4 anahtarı için doğrusal aramanın döndürdüğü indeks. :: 1
+Java'da slaytlardaki {6, 4, 1, 9, 7, 3, 2, 8} listesinde 3 anahtarı için doğrusal aramanın döndürdüğü indeks. :: 5
+Java'da slaytlardaki {6, 4, 1, 9, 7, 3, 2, 8} listesinde 5 anahtarı için doğrusal aramanın döndürdüğü değer. :: -1
+Java'da doğrusal aramanın {6, 4, 1, 9, 7, 3, 2, 8} içinde 3'ü bulmak için yaptığı karşılaştırma sayısı. :: 6
+Java'da şunun çıktısı: System.out.print(java.util.Arrays.toString(new int[]{1, 2, 3}));. :: [1, 2, 3]
+Java'da slaytlardaki {6.0, 4.4, 1.9, 2.9, 3.4, 3.5} dizisinin Arrays.sort sonrasındaki ilk elemanı. :: 1.9
+Java'da slaytlardaki {6.0, 4.4, 1.9, 2.9, 3.4, 3.5} dizisinin Arrays.sort sonrasındaki son elemanı. :: 6.0
+Java'da slaytlardaki {'a', 'A', '4', 'F', 'D', 'P'} dizisinin Arrays.sort sonrasındaki ilk elemanı. :: '4'
+Java'da slaytlardaki {'a', 'A', '4', 'F', 'D', 'P'} dizisinin Arrays.sort sonrasındaki son elemanı. :: 'a'
+Java'da slaytlardaki printArray(new int[]{3, 1, 2, 6, 4, 2}) çağrısının çıktısı. :: 3 1 2 6 4 2
+Java'da slaytlardaki, m(x, y)'nin number = 1001 yaptığı ve x'in 1'den başladığı örnekte x için yazdırılan değer. :: 1
+Java'da slaytlardaki, m(x, y)'nin numbers[0] = 5555 yaptığı örnekte y[0] için yazdırılan değer. :: 5555
+Java'da slaytlardaki reverse metodunun {1, 2, 3, 4, 5, 6} için döndürdüğü dizi. :: {6, 5, 4, 3, 2, 1}
+Java'da slaytlardaki reverse döngüsünde 6 elemanlı bir liste için i ve j'nin başlangıç değerleri. :: i = 0 ve j = 5
+Java'da public static int[] reverse(int[] list) metodunun dönüş tipi. :: int[]
+Java'da sourceArray'in tamamını targetArray'e 0. indeksten başlayarak kopyalayan çağrı. :: System.arraycopy(sourceArray, 0, targetArray, 0, sourceArray.length)
+Java'da System.arraycopy'nin beş argümanının sırası. :: Kaynak, kaynak konumu, hedef, hedef konumu, uzunluk
+Java'da java TestMain argümansız çalıştırılınca args.length değeri. :: 0
+Java'da java Calculator 2 + 3 için args.length değeri. :: 3
+Java'da java Calculator 2 + 3 için args[1] değeri. :: "+"
+Java'da şunun çıktısı: int[] a = {1, 2, 3}; a[1] = a[0] + a[2]; System.out.print(a[1]);. :: 4
+Java'da slaytlardaki en büyüğü bulma döngüsünün {4, 9, 2, 7} için verdiği değer. :: 9
+Java'da slaytlardaki en büyüğü bulma döngüsünde max'in başlangıç değeri. :: myList[0]
+Java'da slaytlardaki tüm elemanları toplama döngüsünde total'ın başlangıç değeri. :: 0
+Java'da max zaten myList[0]'ı tuttuğu için slaytlardaki en büyüğü bulma döngüsünün başladığı indeks. :: 1
+Java'da şunun çıktısı: boolean[] b = new boolean[2]; System.out.print(b[1]);. :: false
+Java'da şunun çıktısı: double[] d = new double[2]; System.out.print(d[0]);. :: 0.0
+Java'da elemanlar toplanıp length'e bölünerek bulunan {2, 4, 6, 8} dizisinin ortalaması. :: 5
+Java'da {1, 2, 3, 4, 10} içinde ortalamanın üstündeki eleman sayısı. :: 1
+Java'da şunun çıktısı: int[] a = {5, 3, 8}; for (int i = a.length - 1; i >= 0; i--) System.out.print(a[i]);. :: 835
+Java'da slaytlara göre for-each yerine indeksli döngü kullanmanın nedeni. :: Elemanları değiştirmek veya farklı bir sırayla gezmek
+Java'da scores adlı 100 int'lik bir dizi oluşturan deyim. :: int[] scores = new int[100];
+Java'da {3, 1, 2} üzerinde Arrays.sort sonucu. :: [1, 2, 3]
+Java'da int[] list1 = {1, 2}; int[] list2 = list1; list2[0] = 9; sonrasında list1[0] değeri. :: 9
+Java'da low 0 ve high 6 iken 7 elemanlı bir dizide ikili aramanın ilk baktığı orta indeks. :: 3
+Java'da şunun çıktısı: String[] s = {"Sara", "Omar"}; System.out.print(s[1]);. :: Omar
+Java'da şunun çıktısı: System.out.print(new int[5].length);. :: 5
+Java'da şunun çıktısı: char[] c = {'J', 'a', 'v', 'a'}; System.out.print(c.length);. :: 4
+Burada çizilen Java dizisi için scores[scores.length - 1] nedir? {img:arr-java.svg} :: 5
+Burada çizilen Java dizisi en büyük değerini hangi indekste tutar? {img:arr-java.svg} :: 4
+## 300
+Java'da slaytlardaki izlemenin sonunda, values[0] = values[1] + values[4] sonrasında values[0] değeri. :: 11
+Java'da şunun çıktısı: int[] a = {1, 2, 3, 4, 5}; int s = 0; for (int i = 0; i < a.length; i += 2) s += a[i]; System.out.print(s);. :: 9
+Java'da şunun çıktısı: int[] a = {4, 7, 1, 9, 3}; int m = a[0]; for (int x : a) if (x < m) m = x; System.out.print(m);. :: 1
+Java'da {1, 5, 3, 4, 5, 5} içindeki en büyük elemanın en küçük indeksi. :: 1
+Java'da {1, 2, 3, 4} dizisi, her eleman bir sola kaydırılıp ilk eleman sona geçince. :: {2, 3, 4, 1}
+Java'da {1, 2, 3, 4} dizisi, her eleman bir sağa kaydırılıp son eleman başa geçince. :: {4, 1, 2, 3}
+Java'da int[] a = {1, 2, 3}; int[] b = new int[3]; System.arraycopy(a, 0, b, 0, 3); b[0] = 100; sonrasında a[0] değeri. :: 1
+Java'da list2 = list1 sonrasında, başka hiçbir şey ona başvurmuyorsa list2'nin eski dizisine ne olur? :: Çöp olur ve JVM onu geri kazanır
+Java'da JVM'in artık başvurulmayan belleği otomatik olarak geri kazanması. :: Çöp toplama (garbage collection)
+Java'da şunun çıktısı: int[] a = {1, 2, 3}; int[] b = {1, 2, 3}; System.out.print(a == b);. :: false
+Java'da a = {1, 2, 3} ve b = {1, 2, 3} için Arrays.equals(a, b) değeri. :: true
+Java'da şunun çıktısı: int[] t = new int[5]; System.arraycopy(new int[]{1, 2, 3}, 0, t, 2, 3); System.out.print(Arrays.toString(t));. :: [0, 0, 1, 2, 3]
+Java'da şunun çıktısı: int[] a = {10, 20, 30, 40}; System.out.print(a[a.length / 2]);. :: 30
+Java'da şunun çıktısı: int[] a = {1, 2, 3, 4}; for (int i = 1; i < a.length; i++) a[i] += a[i - 1]; System.out.print(a[3]);. :: 10
+Java'da şunun çıktısı: int[] a = {5, 2, 8, 1}; java.util.Arrays.sort(a); System.out.print(a[1]);. :: 2
+Java'da şunun çıktısı: int[] count = new int[3]; for (int x : new int[]{0, 2, 2, 1, 2}) count[x]++; System.out.print(count[2]);. :: 3
+Java'da int[] a = {1, 2, 3}; for (int x : a) x = 0; sonrasında a[0] değeri. :: 1 (döngü yalnızca bir kopyayı değiştirir)
+Java'da {2, 9, 5, 4, 8, 1, 6} dizisi, seçmeli sıralamanın ilk geçişinden sonra. :: {1, 9, 5, 4, 8, 2, 6}
+Java'da seçmeli sıralamanın n elemanlı bir dizi için gereken geçiş sayısı. :: n - 1
+Java'da ikili aramanın orta indeks için kullandığı formül. :: mid = (low + high) / 2
+Java'da {2, 4, 7, 10, 11, 45, 50, 59, 60, 66, 69, 70, 79} içinde 11 aranırken ikili aramanın baktığı indeksler. :: 6, 2, 4
+Java'da şu ifadenin değeri: Arrays.binarySearch(new int[]{2, 4, 7, 10}, 7). :: 2
+Java'da şu ifadenin değeri: Arrays.binarySearch(new int[]{2, 4, 7, 10}, 5). :: -3
+Java'da m(int[] x) { x[0] = 9; } iken int[] a = {1, 2, 3}; m(a); System.out.print(a[0]); çıktısı. :: 9
+Java'da m(int[] x) { x = new int[]{9, 9}; } iken int[] a = {1, 2, 3}; m(a); System.out.print(a[0]); çıktısı. :: 1
+Java'da şunun çıktısı: String[] s = new String[2]; System.out.print(s[0]);. :: null
+Java'da şunun çıktısı: int[] a = {3, 6, 9}; int s = 0; for (int x : a) s += x; System.out.print(s / a.length);. :: 6
+Java'da şunun çıktısı: double[] d = {1, 2}; System.out.print(d[0] + d[1]);. :: 3.0
+Java'da şunun çıktısı: int[] a = new int[4]; for (int i = 0; i < a.length; i++) a[i] = i * i; System.out.print(Arrays.toString(a));. :: [0, 1, 4, 9]
+Java'da int[] a = new int[-1]; deyiminin sonucu. :: NegativeArraySizeException
+Java'da şunun çıktısı: int[] a = {}; System.out.print(a.length);. :: 0
+Java'da şunun çıktısı: char[] c = {'a', 'b', 'c'}; System.out.print(c);. :: abc
+Java'da şunun çıktısı: System.out.print(new int[]{2, 4}[1]);. :: 4
+Java'da komut satırına java Calculator 2 * 3 yazmanın sorunu. :: Kabuk * işaretini dosya adlarına genişletir
+Java'da Calculator programının args[0]'ı int'e çevirmek için kullandığı metot. :: Integer.parseInt
+Java'da tam sayı bölmesi kullanan java Calculator 2 / 3 çıktısı. :: 2 / 3 = 0
+Java'da myList karıştırılırken rastgele bir indeks veren ifade. :: (int)(Math.random() * myList.length)
+Java'da 1000 elemanlı bir dizide bulunmayan bir anahtar için doğrusal aramanın yaptığı karşılaştırma sayısı. :: 1000
+Java'da n elemanlı bir dizide bulunan bir anahtarı bulmak için doğrusal aramanın ortalama karşılaştırma sayısı. :: Yaklaşık n / 2
+Java'da log2(n) + 1 kullanılarak, 1024 elemanlı sıralı bir dizi için ikili aramanın en fazla karşılaştırma sayısı. :: 11
+Java'da şunun çıktısı: int[] a = {1, 2, 3}; a = new int[2]; System.out.print(a.length);. :: 2
+Java'da şunun çıktısı: int[] a = {9, 8, 7}; System.out.print(a[a[2] - 6]);. :: 8
+Java'da şunun çıktısı: int[] a = {1, 1, 1}; for (int i = 0; i < a.length; i++) a[i] = i + a[i]; System.out.print(a[0] + a[1] + a[2]);. :: 6
+Java'da DeckOfCards'ta, renkler Spades, Hearts, Diamonds, Clubs ve suit = cardNumber / 13 iken 13 numaralı kartın rengi. :: Hearts (Kupa)
+Java'da DeckOfCards'ta, değerler Ace ile başlayıp rank = cardNumber % 13 iken 13 numaralı kartın değeri. :: Ace (As)
+Java'da DeckOfCards'ta, renkler Spades, Hearts, Diamonds, Clubs ve değerler Ace'ten King'e iken 51 numaralı kart. :: King of Clubs (Sinek Papazı)
+Java'da numbers adlı istenen sayıda double alan bir metodun parametre tanımı. :: double... numbers
+Java'da int... nums olarak tanımlanmış bir parametre, metodun içinde nasıl ele alınır? :: Bir int dizisi olarak
+Java'da değişken uzunluklu bir parametrenin parametre listesinde yer alabileceği yerle ilgili kural. :: Son parametre olmalı
+Java'da şunun çıktısı: String[] w = {"b", "a", "c"}; Arrays.sort(w); System.out.print(w[0]);. :: a
+Burada çizilen Java dizisi için kod scores[6] okuyunca ne olur? {img:arr-java.svg} :: ArrayIndexOutOfBoundsException
+## 400
+Java'da int[] a = {1, 2, 3, 4, 5}; for (int i = 0; i < a.length / 2; i++) { int t = a[i]; a[i] = a[a.length - 1 - i]; a[a.length - 1 - i] = t; } ardından Arrays.toString(a) çıktısı. :: [5, 4, 3, 2, 1]
+Java'da int[] a = {1, 2, 3, 4, 5}; for (int i = 0; i < a.length; i++) { int t = a[i]; a[i] = a[a.length - 1 - i]; a[a.length - 1 - i] = t; } ardından Arrays.toString(a) çıktısı. :: [1, 2, 3, 4, 5] (iki kez ters çevirir)
+Java'da şunun çıktısı: int[] a = {1, 2, 3, 4}; for (int i = 1; i < a.length; i++) a[i] = a[i - 1]; System.out.print(Arrays.toString(a));. :: [1, 1, 1, 1]
+Java'da şunun çıktısı: int[] a = {1, 2, 3, 4}; for (int i = a.length - 1; i > 0; i--) a[i] = a[i - 1]; System.out.print(Arrays.toString(a));. :: [1, 1, 2, 3]
+Java'da şunun çıktısı: int[] a = {1, 2, 3}; int[] b = a; a = new int[]{7, 8, 9}; System.out.print(b[0]);. :: 1
+Java'da slaytlardaki reverse ve list1 = {1, 2, 3, 4, 5, 6} ile int[] list2 = reverse(list1); sonrasında list1[0] + list2[0] değeri. :: 7
+Java'da 6 elemanlı bir liste için slaytlardaki reverse döngüsü biter bitmez i ve j'nin değerleri. :: i = 6 ve j = -1
+Java'da {2, 9, 5, 4, 8, 1, 6} dizisi, seçmeli sıralamanın iki geçişinden sonra. :: {1, 2, 5, 4, 8, 9, 6}
+Java'da {2, 4, 7, 10, 11, 45, 50, 59, 60, 66, 69, 70, 79} içinde 70 aranırken ikili aramanın baktığı indeksler. :: 6, 9, 11
+Java'da {2, 4, 7, 10, 11, 45, 50, 59, 60, 66, 69, 70, 79} içinde 12 için Arrays.binarySearch'ün döndürdüğü değer. :: -6
+Java'da şunun çıktısı: int[] a = new int[5]; a[a.length - 1] = a.length; System.out.print(Arrays.toString(a));. :: [0, 0, 0, 0, 5]
+Java'da şunun çıktısı: int[] f = new int[10]; f[1] = 1; for (int i = 2; i < 10; i++) f[i] = f[i-1] + f[i-2]; System.out.print(f[9]);. :: 34
+Java'da int[] a = {2, 7, 1, 8, 2, 8}; int c = 0; for (int i = 1; i < a.length; i++) if (a[i] > a[i-1]) c++; sonrasında c'nin değeri. :: 3
+Java'da şunun çıktısı: String[] s = {"x", "y"}; for (String t : s) t = t + "!"; System.out.print(s[0]);. :: x
+Java'da int[] a = {1, 2, 3}; System.out.print(a); kodunun verdiği çıktı türü. :: [I@1b6d3586 gibi bir şey (tip kodu ve hash kodu)
+Java'da şunun çıktısı: System.out.print(Arrays.toString(new double[2]));. :: [0.0, 0.0]
+Java'da şunun çıktısı: System.out.print(Arrays.toString(new String[2]));. :: [null, null]
+Java'da şunun çıktısı: System.out.print(Arrays.toString(new char[]{'b', 'a'}));. :: [b, a]
+Java'da şunun çıktısı: System.out.print(Arrays.toString(Arrays.copyOfRange(new int[]{1, 2, 3, 4, 5, 6}, 1, 4)));. :: [2, 3, 4]
+Java'da şunun çıktısı: System.out.print(Arrays.toString(Arrays.copyOf(new int[]{1, 2}, 4)));. :: [1, 2, 0, 0]
+Java'da şunun çıktısı: int[] a = new int[3]; Arrays.fill(a, 7); System.out.print(a[0] + a[1] + a[2]);. :: 21
+Java'da static int sum(int... n) argümanlarını topluyorsa System.out.print(sum() + sum(1, 2, 3)) çıktısı. :: 6
+Java'da a 5 elemanlı ama b yalnızca 3 elemanlıyken System.arraycopy(a, 0, b, 0, 5) sonucu. :: ArrayIndexOutOfBoundsException
+Java'da System.arraycopy hedef diziyi sizin için oluşturur mu? :: Hayır, hedef dizi önceden var olmalı
+Java'da şunun çıktısı: int[] a = {1, 2, 3, 4, 5}; System.arraycopy(a, 0, a, 1, 4); System.out.print(Arrays.toString(a));. :: [1, 1, 2, 3, 4]
+Java'da şunun çıktısı: int[] a = {5, 1, 4}; Arrays.sort(a, 0, 2); System.out.print(Arrays.toString(a));. :: [1, 5, 4]
+Java'da şunun çıktısı: int[] a = {3, 3, 3}; System.out.print(Arrays.binarySearch(a, 3) >= 0);. :: true
+Java'da 1,000,000 elemanlı sıralı bir dizi için ikili aramanın yaklaşık en fazla karşılaştırma sayısı. :: Yaklaşık 20
+Java'da seçmeli sıralamanın n eleman üzerinde yaptığı toplam karşılaştırma sayısı. :: n(n - 1) / 2
+Java'da seçmeli sıralamanın 10 eleman üzerinde yaptığı toplam karşılaştırma sayısı. :: 45
+Java'da inc dizisinin her elemanına 1 ekliyorsa int[] x = {1, 2}; inc(x); inc(x); System.out.print(x[0] + x[1]); çıktısı. :: 7
+Java'da static int[] make() { return new int[]{4, 5}; } iken System.out.print(make()[1] * make().length) çıktısı. :: 10
+Java'da şunun çıktısı: int[] a = {1, 2, 3}; int[] b = a.clone(); b[0] = 9; System.out.print(a[0]);. :: 1
+Java'da şunun çıktısı: int[] a = {1, 2, 3, 4}; int s = 0; for (int x : a) s += x; System.out.print(s / a.length);. :: 2
+Java'da şunun çıktısı: int[] a = {1, 2, 3, 4}; int s = 0; for (int x : a) s += x; System.out.print((double) s / a.length);. :: 2.5
+Java'da DeckOfCards'ta cardNumber'ın rengini veren ifade. :: suits[cardNumber / 13]
+Java'da DeckOfCards'ta cardNumber'ın değerini veren ifade. :: ranks[cardNumber % 13]
+Java'da DeckOfCards'ta, renkler Spades, Hearts, Diamonds, Clubs ve değerler Ace'ten King'e iken 38 numaralı kart. :: King of Diamonds (Karo Papazı)
+Java'da DeckOfCards'ta, renkler Spades, Hearts, Diamonds, Clubs ve değerler Ace'ten King'e iken 26 numaralı kart. :: Ace of Diamonds (Karo Ası)
+Java'da int[] a = {30, 10, 30}; int idx = 0; for (int i = 1; i < a.length; i++) if (a[i] > a[idx]) idx = i; sonrasında idx değeri. :: 0
+Java'da int[] a = {30, 10, 30}; int idx = 0; for (int i = 1; i < a.length; i++) if (a[i] >= a[idx]) idx = i; sonrasında idx değeri. :: 2
+Java'da java TestMain "Hello World" Java için args.length değeri. :: 2 (tırnak içindeki kelimeler tek argüman sayılır)
+Java'da java Test 2 3 için args[0] + args[1] değeri. :: "23"
+Java'da java Test 2 3 için Integer.parseInt(args[0]) + Integer.parseInt(args[1]) değeri. :: 5
+Java'da şunun çıktısı: int[] a = {1, 2, 3, 4, 5, 6}; int s = 0; for (int i = a.length - 1; i >= 0; i -= 2) s += a[i]; System.out.print(s);. :: 12
+Java'da şunun çıktısı: char[] c = "hello".toCharArray(); System.out.print(c.length + "" + c[1]);. :: 5e
+Java'da şunun çıktısı: int[] a = {1, 2, 3}; System.out.print(a[1]++ + a[1]);. :: 5
+Java'da şunun çıktısı: int[] a = {5, 4, 3, 2, 1}; int c = 0; for (int i = 0; i < a.length; i++) if (a[i] == i + 1) c++; System.out.print(c);. :: 1
+Java'da int[] a = {9, 3, 7, 1}; int min = 0; for (int i = 1; i < a.length; i++) if (a[i] < a[min]) min = i; sonra a[0] ile a[min] takas edilip Arrays.toString(a) yazdırılınca çıktı. :: [1, 3, 7, 9]
+Java'da şunun çıktısı: int[] a = {1, 2, 3}; int[] r = new int[3]; for (int i = 0, j = 2; i < 3; i++, j--) r[j] = a[i] * 10; System.out.print(Arrays.toString(r));. :: [30, 20, 10]
+## 500
+Java'da şunun çıktısı: int[] a = {3, 5, 7}; int i = 0; a[i] = i = 2; System.out.print(Arrays.toString(a));. :: [2, 5, 7]
+Java'da şunun çıktısı: int[] a = {4, 3, 2, 1}; for (int i = 0; i < a.length; i++) a[i] = a[a[i] - 1]; System.out.print(Arrays.toString(a));. :: [1, 2, 2, 1]
+Java'da şunun çıktısı: int[] a = new int[3]; int i = 0; for (int x : a) a[i++] = i; System.out.print(Arrays.toString(a));. :: [1, 2, 3]
+Java'da şunun çıktısı: int[] a = {0, 1, 2}; a[a[1]] = a[a[2]] = 5; System.out.print(Arrays.toString(a));. :: [0, 5, 5]
+Java'da şunun çıktısı: int[] a = {1, 2, 3}; int i = 0; a[i++] = a[i] + 10; System.out.print(Arrays.toString(a));. :: [12, 2, 3]
+Java'da şunun çıktısı: int[] a = {1, 2, 3, 4}; for (int i = 0; i < a.length; i++) a[i] = a[(i + 1) % a.length]; System.out.print(Arrays.toString(a));. :: [2, 3, 4, 2]
+Java'da swap(int[] a, int i, int j), a[i] ile a[j]'yi takas ediyorsa int[] x = {1, 2}; swap(x, 0, 1); System.out.print(Arrays.toString(x)); çıktısı. :: [2, 1]
+Java'da swap(int a, int b) iki parametresini takas ediyorsa int[] x = {1, 2}; swap(x[0], x[1]); System.out.print(x[0]); çıktısı. :: 1
+Java'da static void m(int[] a) { a[0] = 5; a = new int[]{9}; a[0] = 7; } iken int[] x = {1}; m(x); System.out.print(x[0]); çıktısı. :: 5
+Java'da {64, 25, 12, 22, 11} dizisi, seçmeli sıralamanın iki geçişinden sonra. :: {11, 12, 25, 22, 64}
+Java'da {2, 4, 7, 10, 11, 45, 50, 59, 60, 66, 69, 70, 79} içinde 2 aranırken ikili aramanın baktığı indeksler. :: 6, 2, 0
+Java'da şu ifadenin değeri: Arrays.binarySearch(new int[]{2, 4, 7, 10}, 100). :: -5
+Java'da şu ifadenin değeri: Arrays.binarySearch(new int[]{2, 4, 7, 10}, 1). :: -1
+Java'da ikili aramada bulunamayan bir anahtarın -insertionPoint değil -(insertionPoint + 1) vermesinin nedeni. :: Ekleme noktası 0 iken eşleşme gibi görünen 0 değil, -1 çıksın diye
+Java'da int[] a = new int[3]; for (int i = 0; i <= a.length; i++) a[i] = i; kodunun sonucu. :: ArrayIndexOutOfBoundsException (i 3'e ulaşır)
+Java'da System.out.print("" + new char[]{'h', 'i'}); kodunun verdiği çıktı türü. :: hi değil, [C@ ve bir hash kodu gibi bir şey
+Java'da static double avg(double... d) değerleri toplayıp s / d.length döndürüyorsa System.out.print(avg()) çıktısı. :: NaN
+Java'da static int f(int... n) { return n.length; } iken System.out.print(f(new int[]{1, 2, 3}) + f(1, 2) + f()) çıktısı. :: 5
+Java'da bir metot f(int... a, int... b) gibi iki değişken uzunluklu parametreye sahip olabilir mi? :: Hayır (yalnızca bir tane, o da sonda olmalı)
+Java'da şunun çıktısı: int[] a = {3, 1, 2}; int[] b = a; Arrays.sort(b); System.out.print(a[0]);. :: 1
+Java'da şunun çıktısı: int[] a = {3, 1, 2}; int[] b = a.clone(); Arrays.sort(b); System.out.print(a[0] + "" + b[0]);. :: 31
+Java'da şunun çıktısı: int[] a = {1, 2, 3, 4, 5}; System.arraycopy(a, 1, a, 0, 4); System.out.print(Arrays.toString(a));. :: [2, 3, 4, 5, 5]
+Java'da AnalyzeNumbers'ın 5, 5, 5, 5 girdisi için saydığı ortalamanın üstündeki değer sayısı. :: 0
+Java'da int[] a = null; System.out.print(a.length); kodunun sonucu. :: NullPointerException
+Java'da şunun çıktısı: int[] a = new int[0]; System.out.print(a.length + " " + Arrays.toString(a));. :: 0 []
+Java'da şunun çıktısı: int[] a = {1, 2, 3, 4, 5, 6}; for (int i = 0, j = a.length - 1; i < j; i++, j--) a[i] += a[j]; System.out.print(Arrays.toString(a));. :: [7, 7, 7, 4, 5, 6]
+Java'da şunun çıktısı: int[] h = new int[5]; for (int x : new int[]{4, 1, 4, 3, 4, 1}) h[x]++; System.out.print(Arrays.toString(h));. :: [0, 2, 0, 1, 3]
+Java'da şunun çıktısı: String[] w = {"banana", "Apple", "cherry"}; Arrays.sort(w); System.out.print(w[0]);. :: Apple
+Java'da şunun çıktısı: char[] c = {'b', 'B', '1'}; Arrays.sort(c); System.out.print(c);. :: 1Bb
+Java'da şunun çıktısı: int[] a = {1, 2, 3}; int[] b = {1, 2, 3}; System.out.print(a.equals(b));. :: false (dizilerde equals referansları karşılaştırır)
+Java'da şunun çıktısı: System.out.print(Arrays.equals(new int[]{1, 2}, new int[]{2, 1}));. :: false
+Java'da slaytlardaki myList[i] = Math.random() * 100 rastgele doldurmasının asla üretemeyeceği değer. :: 100.0
+Java'da slaytlardaki reverse döngüsünün n uzunluklu bir liste için yineleme sayısı. :: n
+Java'da şunun çıktısı: int[] a = {1, 2, 3}; for (int i = 0; i < a.length; i++) a[i] = a[a.length - 1 - i]; System.out.print(Arrays.toString(a));. :: [3, 2, 3]
+Java'da şunun çıktısı: int[] a = {2, 3, 5}; int p = 1; for (int x : a) p *= x; System.out.print(p % 7);. :: 2
+Java'da {1, 2, 3, 4, 5} dizisi, sarmalı sola kaydırma (ilk eleman sona geçer) 7 kez yapılınca. :: {3, 4, 5, 1, 2}
+Java'da şunun çıktısı: int[] a = new int[5]; for (int i = 0; i < 5; i++) a[i] = 2 * i; System.out.print(Arrays.binarySearch(a, 5));. :: -4
+Java'da grow dizisini iki kat uzun yeni bir diziye kopyalıyorsa System.out.print(Arrays.toString(grow(new int[]{1, 2}))) çıktısı. :: [1, 2, 0, 0]
+Java'da şunun çıktısı: int[] a = {1, 2, 3}; int[] b = a; b[0] = a[1] + b[2]; System.out.print(a[0]);. :: 5
+Java'da şunun çıktısı: double[] d = {0.1, 0.2}; System.out.print(d[0] + d[1] == 0.3);. :: false
+Java'da int[] a = new int[Integer.MAX_VALUE]; deyiminin standart bir JVM'de verdiği hata. :: OutOfMemoryError (istenen dizi boyutu VM sınırını aşar)
+Java'da şunun çıktısı: int[] a = {4, 8, 15, 16, 23, 42}; int c = 0; for (int x : a) if (x % 2 == 0) c += x; System.out.print(c);. :: 70
+Java'da şunun çıktısı: int i = 0; int[] a = new int[3]; a[i] = ++i + i++; System.out.print(Arrays.toString(a));. :: [2, 0, 0]
+Java'da ders kitabındaki, çarpma için nokta kullanan java Calculator 2 . 3 çıktısı. :: 2 . 3 = 6
+Java'da ders kitabındaki Calculator'ın çarpma için * yerine nokta kullanmasının nedeni. :: Kabuk * işaretini dosya adlarına genişletirdi
+Java'da DeckOfCards'ta, renkler Spades, Hearts, Diamonds, Clubs ve değerler Ace'ten King'e iken Queen of Hearts (Kupa Kızı) kartının numarası. :: 24
+Java'da DeckOfCards'ta, renkler Spades, Hearts, Diamonds, Clubs ve değerler Ace'ten King'e iken 10 of Clubs (Sinek 10'lusu) kartının numarası. :: 48
+Java'da floor(log2 n) + 1 kullanılarak, 13 elemanlı {2, 4, 7, ..., 79} listesi için ikili aramanın en fazla karşılaştırma sayısı. :: 4
+Java'da büyük low ve high değerleri için taşmayan ikili arama orta nokta formülü. :: low + (high - low) / 2
+Java'da low = 2000000000 ve high = 2100000000 için (low + high) / 2 değeri. :: -97483648 (int taşması)
+Java'da args.length != 3 denetimi yapan bir programda, tırnaklı tek argümanla java Calculator "2 + 3" çalıştırmanın sonucu. :: Kullanım mesajını yazdırıp çıkar (args.length 1'dir)

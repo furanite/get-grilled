@@ -1,0 +1,534 @@
+# Turkish for ai.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Yapay Zekâ
+## 100
+Bilgisayarlara normalde insan zekâsı gerektiren işleri yaptırma alanı, iki harfle kısaltılır (İngilizce). :: AI (yapay zekâ, YZ)
+Bilgisayarların sabit kurallar yerine veriden öğrendiği yapay zekâ dalı. :: Makine öğrenmesi
+Çok katmanlı sinir ağlarıyla makine öğrenmesi. :: Derin öğrenme
+Beynin nöronlarından gevşekçe esinlenen hesaplama modeli. :: Sinir ağı (yapay sinir ağı)
+Bir makine öğrenmesi modelini eğitmek için kullanılan veri. :: Eğitim verisi
+Bir modeli veriyle öğretme süreci. :: Eğitim
+Doğru yanıtlarıyla birlikte gelen örneklerden öğrenme. :: Denetimli öğrenme
+Doğru yanıtları verilmemiş veriden öğrenme. :: Denetimsiz öğrenme
+Ödüller ve cezalarla deneme yanılma yoluyla öğrenme. :: Pekiştirmeli öğrenme
+Bir eğitim örneğine eklenen doğru yanıt. :: Etiket
+"Spam" ya da "spam değil" gibi bir kategori tahmin etme. :: Sınıflandırma
+Ev fiyatı gibi bir sayı tahmin etme. :: Regresyon (bağlanım)
+Benzer öğeleri etiket olmadan bir araya toplama. :: Kümeleme
+İnsanlarla doğal dilde sohbet eden program. :: Sohbet botu (chatbot)
+İnsan dilini anlamakla uğraşan yapay zekâ alanı, üç harfle kısaltılır. :: NLP (doğal dil işleme)
+Bilgisayarların görüntüleri ve videoları anlamasını sağlayan yapay zekâ alanı. :: Bilgisayarlı görü
+Konuşulan sözcükleri metne dönüştürme. :: Konuşma tanıma
+Yazılı metni konuşmaya dönüştürme. :: Metinden konuşmaya (text-to-speech)
+Dil üretmek için devasa miktarda metinle eğitilmiş büyük yapay zekâ modeli, üç harfle kısaltılır. :: LLM (büyük dil modeli)
+OpenAI'ın Kasım 2022'de yayımladığı sohbet botu. :: ChatGPT
+Anthropic'in yaptığı yapay zekâ asistanı. :: Claude
+Google'ın Bard'dan sonra gelen yapay zekâ modelleri ailesi. :: Gemini
+Yeni metin, görüntü ya da müzik oluşturan yapay zekâ. :: Üretken yapay zekâ
+Üretken bir yapay zekâ modeline talimat vermek için yazdığınız metin. :: İstem (prompt)
+Bir yapay zekânın yanlış bir şeyi kendinden emin biçimde söylemesi. :: Halüsinasyon
+Apple'ın sesli asistanı. :: Siri
+Amazon'un sesli asistanı. :: Alexa
+Bir makinenin sohbette insanı taklit edip edemeyeceğini ölçmek için 1950'de önerilen test. :: Turing testi
+Taklit oyununu öneren İngiliz matematikçi. :: Alan Turing
+1997'de satranç şampiyonu Garry Kasparov'u yenen IBM bilgisayarı. :: Deep Blue
+2011'de bir Amerikan televizyon bilgi yarışmasının iki şampiyonunu yenen IBM sistemi. :: Watson
+2016'da Go şampiyonu Lee Sedol'u yenen DeepMind programı. :: AlphaGo
+AlphaGo'yu yaratan, Google'a ait şirket. :: DeepMind
+Protein şekillerini tahmin eden DeepMind sistemi. :: AlphaFold
+AlphaGo'nun insan şampiyonları yendiği kadim masa oyunu. :: Go
+Fiziksel dünyada algılayabilen, düşünebilen ve hareket edebilen makine. :: Robot
+2017'de Suudi vatandaşlığı verilen insansı robot. :: Sophia
+Kendi kendini süren otomobil. :: Sürücüsüz (otonom) otomobil
+Elon Musk'ın Autopilot sürücü destek sistemine sahip şirketi. :: Tesla
+Bir kişiyi yüz görüntüleriyle tanımlama. :: Yüz tanıma
+Bir metin fotoğrafındaki harfleri algılayıp metne dönüştürme, üç harfle kısaltılır. :: OCR (optik karakter tanıma)
+Beğenebileceğiniz filmleri ya da ürünleri öneren sistem. :: Öneri sistemi
+İstenmeyen e-postaları ayıklamak için makine öğrenmesi kullanan filtre. :: Spam filtresi
+Gerçek kişilerin gerçekçi sahte videolarını üreten yapay zekâ. :: Deepfake (derin sahte)
+OpenAI'ın metin açıklamalarından görüntü üreten yapay zekâ modeli. :: DALL·E
+Bağımsız bir laboratuvarın yaptığı, Discord'da popüler görüntü üreticisi. :: Midjourney
+Stability AI'ın 2022'de yayımladığı açık görüntü üretim modeli. :: Stable Diffusion
+Bir LLM'nin okuduğu, çoğu zaman bir sözcüğün parçası olan metin birimi. :: Token (belirteç)
+ChatGPT'deki "GPT", Generative Pre-trained ve bunun kısaltmasıdır. :: Transformer
+ChatGPT'yi yapan şirket. :: OpenAI
+Yapay zekâ eğitiminde kullanılan yongaların çoğunu üreten şirket. :: NVIDIA
+Sinir ağlarını eğitmek için en çok kullanılan işlemci türü, üç harfle kısaltılır. :: GPU
+Google'ın özel yapay zekâ yongası, üç harfle kısaltılır. :: TPU
+Yapay zekâ ve veri bilimi için popüler programlama dili. :: Python
+Google'ın açık kaynak makine öğrenmesi kütüphanesi. :: TensorFlow
+Meta'nın açık kaynak derin öğrenme kütüphanesi. :: PyTorch
+Klasik makine öğrenmesi için basit araçlar sunan Python kütüphanesi. :: scikit-learn
+Binlerce açık yapay zekâ modelini barındıran, adını bir emojiden alan web sitesi. :: Hugging Face
+Google'a ait, veri bilimi yarışmalarına ev sahipliği yapan web sitesi. :: Kaggle
+Bir modeli eğitmek için kullanılan, satır ve sütunlardan oluşan veri tablosu. :: Veri kümesi (dataset)
+Yaş ya da boy gibi verinin ölçülebilir tek bir özelliği. :: Öznitelik (feature)
+Eğitim verisini ezberleyip yeni veride kötü sonuç veren model durumu. :: Aşırı öğrenme (overfitting)
+Verideki örüntüyü yakalayamayacak kadar basit model durumu. :: Eksik öğrenme (underfitting)
+Bir modelin yeni örneklerde ne kadar iyi çalıştığını denetlemek için ayrılan veri. :: Test kümesi
+Bir modelin doğru yaptığı tahminlerin oranı. :: Doğruluk (accuracy)
+Bir modelin çarpık veriden öğrendiği adaletsiz örüntüler. :: Yanlılık (bias)
+Adil, güvenli ve hesap verebilir yapay zekâ sistemleri için kullanılan terim. :: Sorumlu yapay zekâ (yapay zekâ etiği)
+Bir noktayı en yakın komşularının oylarıyla sınıflandıran algoritma. :: k-en yakın komşu (k-NN)
+Evet/hayır sorularından oluşan bir akış şeması biçimindeki model. :: Karar ağacı
+Birlikte oy kullanan çok sayıda karar ağacından oluşan topluluk. :: Rastgele orman (random forest)
+Noktaları k merkez etrafında gruplayan kümeleme algoritması. :: k-means (k-ortalamalar)
+Veri noktalarından geçen en iyi düz çizgiyi çizme yöntemi. :: Doğrusal regresyon
+Bir sinir ağında eğitim sırasında ayarlanan bağlantılar. :: Ağırlıklar
+Bir sinir ağının ham veriyi alan katmanı. :: Giriş katmanı
+Bir sinir ağının son yanıtı veren katmanı. :: Çıkış katmanı
+Bir sinir ağında giriş ile çıkış arasındaki katmanlar. :: Gizli katmanlar
+En çok görüntülerle bilinen sinir ağı türü, üç harfle kısaltılır. :: CNN (evrişimli sinir ağı)
+Ünlü bir yıllık yarışmada kullanılan dev etiketli görüntü veritabanı. :: ImageNet
+Yapay zekâya olan finansmanın ve ilginin keskin biçimde düştüğü dönemler. :: Yapay zekâ kışları
+Kurallar kullanarak bir insan uzmanın kararlarını taklit eden program. :: Uzman sistem
+Suudi Arabistan'ın veri ve yapay zekâ otoritesi, beş harfle kısaltılır. :: SDAIA
+Kamu Yatırım Fonu'nun 2025'te kurduğu Suudi yapay zekâ şirketi. :: HUMAIN
+SDAIA'nın Riyad'da düzenlediği, ilki 2020'de yapılan uluslararası yapay zekâ konferansı. :: Global AI Summit (Küresel Yapay Zekâ Zirvesi)
+Neredeyse her zihinsel görevde insanlara denk olan yapay zekâ, üç harfle kısaltılır. :: AGI (yapay genel zekâ)
+Satranç oynamak gibi tek ve dar bir görev için yapılmış yapay zekâ. :: Dar yapay zekâ
+Gelişmiş yapay zekâ sistemlerinin nasıl güvenli ve insan değerleriyle uyumlu yapılacağını inceleyen alan. :: Yapay zekâ güvenliği
+Yapay zekâyı risk düzeyine göre düzenleyen 2024 tarihli Avrupa yasası. :: AB Yapay Zekâ Yasası (EU AI Act)
+Var olan bir modele daha küçük bir veri kümesiyle yeni bir görev öğretme. :: İnce ayar (fine-tuning)
+Bir görevi öğrenmiş bir modeli başka bir görev için başlangıç noktası olarak kullanma. :: Transfer öğrenme
+Bir görüntüde bir nesneyi bulup etrafına kutu çizen yapay zekâ tekniği. :: Nesne algılama
+Bir yapay zekâ modeline istemin içinde birkaç çözülmüş örnek verme. :: Az örnekli istem (few-shot prompting)
+Eğitilmiş bir modeli yeni veride tahmin yapmak için kullanma. :: Çıkarım (inference)
+Web sitelerinde bot değil insan olduğunuzu kanıtlamanızı isteyen test. :: CAPTCHA
+GitHub'ın siz yazarken kod öneren yapay zekâ kodlama asistanı. :: GitHub Copilot
+"Hey Google" dediğinizde uyanan Google sesli asistanı. :: Google Assistant
+Bütün bir resmin "kedi" ya da "köpek" gibi hangi tek nesneyi gösterdiğini söyleme görevi. :: Görüntü sınıflandırma
+Bir problemi çözmek için sonlu, adım adım talimatlar kümesi. :: Algoritma
+Metni bir dilden diğerine otomatik olarak çevirme. :: Makine çevirisi
+iRobot'un robot süpürgesi. :: Roomba
+Robot Biliminin Üç Yasası'nı yaratan bilimkurgu yazarı. :: Isaac Asimov
+Bu sinir ağında B sütunundaki nöron katmanına ne ad verilir? {img:ai-neural-net.svg} :: Gizli katman
+Bu karar ağacına göre çapı 3 cm olan kırmızı bir meyve hangi etiketi alır? {img:ai-decision-tree.svg} :: Kiraz
+Bu k-means sonucu kaç küme (k değeri) kullanıyor? {img:ai-kmeans.svg} :: 3
+
+## 200
+Frank Rosenblatt'ın 1958'de icat ettiği en basit sinir ağı birimi. :: Algılayıcı (perceptron)
+Doğrusal olmayanlık katmak için bir nöronun çıkışına uygulanan fonksiyon. :: Aktivasyon fonksiyonu
+max(0, x) çıktısı veren popüler aktivasyon fonksiyonu. :: ReLU
+Değerleri 0 ile 1 arasına sıkıştıran S biçimli aktivasyon fonksiyonu. :: Sigmoid
+Puanları toplamı 1 olan olasılıklara dönüştüren aktivasyon fonksiyonu. :: Softmax
+Değerleri −1 ile 1 arasına sıkıştıran aktivasyon fonksiyonu. :: Tanh
+Her ağırlığın hataya ne kadar katkı yaptığını hesaplayan algoritma. :: Geri yayılım (backpropagation)
+Ağırlıkları kayıp fonksiyonunun eğiminin tersi yönünde küçük bir adım kaydıran optimizasyon yöntemi. :: Gradyan inişi
+Gradyan inişinde atılan her adımın büyüklüğü. :: Öğrenme oranı
+Verinin küçük rastgele yığınlarını kullanan gradyan inişi sürümü. :: Stokastik gradyan inişi (SGD)
+2014'te yayımlanan, öğrenme oranını her ağırlık için uyarlayan popüler optimize edici. :: Adam
+Tüm eğitim veri kümesinden bir kez tam geçiş. :: Epok (epoch)
+Bir güncelleme adımında kullanılan eğitim örneği sayısı. :: Yığın boyutu (batch size)
+Bir modelin tahminlerinin ne kadar yanlış olduğunu ölçen fonksiyon. :: Kayıp fonksiyonu
+Regresyon için en sık kullanılan kayıp fonksiyonu. :: Ortalama kare hata (MSE)
+Sınıflandırma için en sık kullanılan kayıp fonksiyonu. :: Çapraz entropi
+Öğrenme oranı gibi, öğrenilmek yerine eğitimden önce seçilen ayarlar. :: Hiperparametreler
+Hiperparametreleri ayarlamak için kullanılan ek veri bölümü. :: Doğrulama kümesi (validation set)
+Veriyi k parçaya bölüp her seferinde farklı bir parçada test ederek k kez eğitme. :: k-katlı çapraz doğrulama
+Aşırı öğrenmeyi azaltmak için büyük ağırlıklara ceza ekleme. :: Düzenlileştirme (regularisation)
+Mutlak ağırlıkların toplamını cezalandıran ve bazılarını sıfır yapabilen düzenlileştirme. :: L1 (lasso)
+Ağırlıkların karelerinin toplamını cezalandıran düzenlileştirme. :: L2 (ridge)
+Aşırı öğrenmeyi önlemek için eğitim sırasında nöronları rastgele kapatma. :: Dropout (seyreltme)
+Doğrulama hatası yükselmeye başladığında eğitimi durdurma. :: Erken durdurma
+Eğitimi hızlandırmak için her katmanın girdilerini bir mini yığın üzerinde normalleştirme. :: Yığın normalleştirme (batch normalisation)
+Derin ağlarda gradyanların ilk katmanlarda çok küçülmesi sorunu. :: Kaybolan gradyan sorunu
+Bir modelin fazla basit olması ile veriye fazla duyarlı olması arasındaki denge. :: Yanlılık–varyans dengesi
+Doğru pozitifler, yanlış pozitifler, doğru negatifler ve yanlış negatiflerden oluşan tablo. :: Karışıklık matrisi (confusion matrix)
+Pozitif tahmin edilen tüm öğeler içinde gerçekten pozitif olanların oranı. :: Kesinlik (precision)
+Gerçekten pozitif olan tüm öğeler içinde modelin bulduklarının oranı. :: Duyarlılık (recall)
+Doğru pozitif oranının yanlış pozitif oranına karşı çizildiği eğri. :: ROC eğrisi
+ROC eğrisinin altındaki alan, üç harfle kısaltılır. :: AUC
+Evet/hayır sonucunu S biçimli bir eğriyle tahmin eden istatistiksel yöntem. :: Lojistik regresyon
+Özniteliklerin bağımsız olduğunu varsayan, Bayes teoremine dayalı sınıflandırıcı. :: Naive Bayes
+Sınıflar arasındaki en geniş marjı bulan sınıflandırıcı. :: Destek vektör makinesi (SVM)
+SVM'lerin doğrusal olarak ayrılamayan veriyi ayırmasını sağlayan hile. :: Çekirdek hilesi (kernel trick)
+Her biri bir öncekinin hatalarını düzelten ağaçları art arda kuran yöntem. :: Gradyan artırma (gradient boosting)
+Pek çok Kaggle yarışmasını kazandıran popüler gradyan artırma kütüphanesi. :: XGBoost
+Daha iyi bir tahmin için birkaç modeli birleştirme. :: Topluluk öğrenmesi (ensemble learning)
+Verinin rastgele örnekleri üzerinde çok sayıda model eğitip ortalamalarını alma. :: Bagging (torbalama)
+Çok sayıda özniteliği, değişkenliğin çoğunu koruyan birkaç özniteliğe indiren teknik, üç harfle kısaltılır. :: PCA (temel bileşen analizi)
+Öznitelik sayısı arttıkça verinin seyrekleşmesi sorunu. :: Boyutluluğun laneti
+İç içe gruplardan bir ağaç kuran kümeleme yöntemi. :: Hiyerarşik kümeleme
+Yoğun bölgeleri bulup aykırı değerleri işaretleyen kümeleme algoritması. :: DBSCAN
+k-means'te k'yi seçmek için kullanılan, adını bir vücut bölümünden alan grafik yöntemi. :: Dirsek yöntemi
+Öznitelikleri ortalaması 0, standart sapması 1 olacak şekilde yeniden ölçekleme. :: Standartlaştırma
+Bir kategoriyi ayrı 0/1 sütunlarına dönüştürme. :: One-hot kodlama
+Geri kalanlardan çok farklı olan veri noktaları. :: Aykırı değerler (outliers)
+Görüntüleri çevirerek ya da döndürerek yeni eğitim örnekleri oluşturma. :: Veri artırma (data augmentation)
+Bir CNN'de küçük filtreleri görüntü üzerinde kaydıran katman türü. :: Evrişim katmanı
+Her parçadaki en büyük değeri tutarak görüntüyü küçülten CNN katmanı. :: Maksimum havuzlama (max pooling)
+Bir CNN'de görüntü üzerinde kaydırılan küçük ağırlık ızgarası. :: Çekirdek (filtre)
+Çıkışını geri besleyen, diziler için sinir ağı türü, üç harfle kısaltılır. :: RNN (tekrarlayan sinir ağı)
+Uzun dizileri hatırlayan, kapılı RNN türü, dört harfle kısaltılır. :: LSTM
+2014'te tanıtılan daha basit kapılı RNN türü, üç harfle kısaltılır. :: GRU
+Transformer'ı tanıtan 2017 makalesi: "Attention Is All You ___". :: Need
+Bir modelin bir cümledeki farklı sözcüklerin önemini tartmasını sağlayan mekanizma. :: Dikkat (attention)
+Google'ın 2018'de çıkardığı, metni iki yönde de okuyan transformer modeli. :: BERT
+Benzer sözcükler birbirine yakın olacak şekilde sözcükleri vektörlerle gösterme. :: Sözcük gömmeleri (word embeddings)
+Google'ın 2013 tarihli sözcük gömme yöntemi. :: Word2vec
+Sözcük vektörü aritmetiğinin ünlü örneği: kral eksi erkek artı kadın bunu verir. :: Kraliçe
+Bir modele vermeden önce metni sözcüklere ya da parçalara bölme. :: Tokenizasyon (belirteçleme)
+Üretici ve ayırt edici olmak üzere iki parçalı sinir ağı, üç harfle kısaltılır. :: GAN
+Veriyi sıkıştırıp yeniden kurmayı öğrenen ağ. :: Otokodlayıcı (autoencoder)
+Gürültüyü adım adım gidermeyi öğrenen görüntü üretim yöntemi. :: Difüzyon modeli
+Pekiştirmeli öğrenmede eylemleri gerçekleştiren taraf. :: Ajan
+Pekiştirmeli öğrenmede ajanın içinde hareket ettiği dünya. :: Ortam
+Pekiştirmeli öğrenmede ajanın eylem seçme kuralı. :: Politika (policy)
+Eylem değerlerinden oluşan bir tablo öğrenen pekiştirmeli öğrenme algoritması. :: Q-öğrenme (Q-learning)
+Yeni eylemler denemek ile bilinen iyi eylemleri kullanmak arasındaki ikilem. :: Keşif ve sömürü (exploration vs. exploitation)
+Bir dil modelini yanıtlarına verilen insan puanlarıyla eğitme, dört harfle kısaltılır. :: RLHF
+Bir dil modelinin bir seferde dikkate alabildiği en fazla metin miktarı. :: Bağlam penceresi
+Bir dil modelinin çıktısının ne kadar rastgele olacağını denetleyen ayar. :: Sıcaklık (temperature)
+Bir modelin belgelerden yanıt verebilmesi için belgeleri getirip isteme ekleme, üç harfle kısaltılır. :: RAG
+Benzerlik araması için gömmeleri saklayan veritabanı türü. :: Vektör veritabanı
+Araçlarla kendi başına plan yapıp eylemde bulunan yapay zekâ sistemi. :: Yapay zekâ ajanı
+Bir modelden akıl yürütmesini adım adım göstermesini isteme. :: Düşünce zinciri istemi (chain-of-thought)
+Özel hazırlanmış metinle bir sohbet botunu kurallarını görmezden gelmeye kandırma. :: Jailbreak (istem enjeksiyonu)
+Metni, görüntüleri ve sesi birlikte işleyen model. :: Çok kipli (multimodal) model
+Bir modele hiç örnek vermeden yalnızca talimat verme. :: Sıfır örnekli (zero-shot)
+Bir modelin ağırlıklarını daha az bitle saklayarak onu küçültme. :: Nicemleme (quantisation)
+Küçük bir modeli büyük bir modeli taklit edecek şekilde eğitme. :: Bilgi damıtma (knowledge distillation)
+Tüm ağırlıklar yerine eklenen küçük matrisleri eğiten ince ayar yöntemi, dört harfle kısaltılır. :: LoRA
+Oyunlarda kullanılan, bir sezgisel kullanarak en kısa yolu bulan arama algoritması. :: A* araması
+Rakibin en iyi hamlesini yapacağını varsayan oyun oynama algoritması. :: Minimax
+Oyun ağacının sonucu etkileyemeyecek dallarını atlayan yöntem. :: Alfa–beta budama
+Daha derine inmeden önce tüm komşuları keşfeden arama stratejisi. :: Genişlik öncelikli arama (BFS)
+Aramayı yönlendirmek için kullanılan, bir durumdan hedefe olan maliyet tahmini. :: Sezgisel (heuristic)
+Doğal seçilimden esinlenen problem çözme yöntemi. :: Genetik algoritma
+Değişkenlerin birbirine nasıl bağlı olduğunu gösteren olasılık ağı. :: Bayes ağı
+Yeni kanıt geldiğinde bir olasılığı güncelleme kuralı. :: Bayes teoremi
+Doğru ile yanlış arasındaki değerlere izin veren mantık. :: Bulanık mantık
+John McCarthy'nin 1958'de yarattığı erken dönem yapay zekâ programlama dili. :: Lisp
+1972'de Fransa'da yaratılan, yapay zekâda popüler mantık programlama dili. :: Prolog
+Bir yapay zekâ modelinin kararlarını insanlar için anlaşılır kılma, üç harfle kısaltılır. :: XAI (açıklanabilir yapay zekâ)
+Bir dil modelinin bir metne ne kadar şaşırdığının ölçüsü; düşük olması daha iyidir. :: Şaşkınlık (perplexity)
+Kısa sözcük dizilerinin sayımlarıyla bir cümledeki sonraki sözcüğe karar veren klasik yöntem. :: n-gram modeli
+Makine öğrenmesini öğretmek için kullanılan ünlü el yazısı rakam veri kümesi. :: MNIST
+Geoffrey Hinton'ın Nobel Fizik Ödülü'nü paylaştığı yıl. :: 2024
+GPT modellerinin eğitim hedefi: bunu tahmin etmek. :: Sonraki token
+Meta'nın 2023'te yayımladığı açık ağırlıklı model ailesi. :: Llama
+R1 akıl yürütme modeli Ocak 2025'te ses getiren Çinli şirket. :: DeepSeek
+Suudi Arabistan'ın Thuwal kentindeki, büyük bir yapay zekâ araştırma girişimine sahip üniversite. :: KAUST
+DeepMind'ı 2014'te satın alan şirket. :: Google
+2023'e kadar OpenAI'a 13 milyar dolar yatırım yapan şirket. :: Microsoft
+Grok sohbet botunu yapan şirket. :: xAI
+OpenAI'ın 2024'te duyurduğu video üretim modeli. :: Sora
+Anthropic'in 2022 makalesi, küçük ağların özellikleri üst üste bindirerek nöron sayısından fazla özellik sakladığını gösterdi; bu etkinin adı. :: Süperpozisyon
+2024'teki o araştırmada bulunan, San Francisco'daki bir köprüyle ilgili ünlü özellik. :: Golden Gate Köprüsü
+Bu k-means grafiğinde her kırmızı çarpı, kümesi için neyi işaretler? {img:ai-kmeans.svg} :: Merkez (centroid, küme merkezi)
+B panelinde hangi aktivasyon fonksiyonu çizilmiştir? {img:ai-activations.svg} :: ReLU
+C panelinde çizilen, çıkışları −1 ile 1 arasında olan aktivasyon fonksiyonu hangisi? {img:ai-activations.svg} :: Tanh
+
+## 300
+Minsky ve Papert'in tek katmanlı ağların XOR'u öğrenemediğini gösteren 1969 tarihli kitabı. :: Perceptrons
+Tek bir algılayıcının öğrenemediği basit mantık fonksiyonu. :: XOR
+Tek gizli katmanlı bir ağın herhangi bir sürekli fonksiyona yaklaşabileceğini söyleyen teorem. :: Evrensel yaklaşım teoremi
+1980'lerin sonunda çeklerdeki el yazısı rakamları okumak için LeNet'i kuran araştırmacı. :: Yann LeCun
+Derin öğrenme için 2018 Turing Ödülü'nü paylaşan üç araştırmacı. :: Hinton, LeCun ve Bengio
+AlexNet'i Geoffrey Hinton ile birlikte kuran lisansüstü öğrenciler: Alex Krizhevsky ve bu kişi. :: Ilya Sutskever
+Microsoft'un 152 katmanı eğitebilmek için atlama bağlantıları ekleyen 2015 tarihli ağ mimarisi. :: ResNet
+Oxford'un çok sayıda küçük 3 × 3 evrişimden kurulu 2014 tarihli ağı. :: VGG
+Google'ın "Inception" modüllerinden kurulu 2014 tarihli ağı. :: GoogLeNet
+Adı "You Only Look Once" (Yalnızca Bir Kez Bakarsın) anlamına gelen hızlı nesne algılayıcı. :: YOLO
+Tıbbi görüntüleri bölütlemek için kullanılan, bir harf biçimindeki ağ. :: U-Net
+Bir görüntünün her pikselini bir sınıfla etiketleme görevi. :: Anlamsal bölütleme (semantic segmentation)
+Görüntüleri parçalara (yamalara) bölen görü transformer'ı, üç harfle kısaltılır. :: ViT
+OpenAI'ın görüntüleri ve metni tek bir gömme uzayında bağlayan 2021 tarihli modeli. :: CLIP
+LSTM'lerin çözmek için tasarlandığı sorun. :: Kaybolan gradyanlar
+Bir kodlayıcı ve bir kod çözücüyle bir diziyi başka bir diziye dönüştüren 2014 tarihli mimari. :: Diziden diziye (seq2seq)
+Transformer dikkatinin üç girdisi, üç harfle kısaltılır. :: Q, K, V (sorgu, anahtar, değer)
+Transformer dikkatindeki ölçekleme çarpanı bunun kareköküne böler. :: Anahtar boyutu (d_k)
+Birkaç dikkat işlemini paralel çalıştırıp birleştirme. :: Çok başlı dikkat (multi-head attention)
+Sözcük sırasını bilmeleri için transformer girdilerine eklenen bilgi. :: Konumsal kodlama (positional encoding)
+GPT'nin kullandığı transformer türü: yalnızca kodlayıcı, yalnızca kod çözücü ya da ikisi birden. :: Yalnızca kod çözücü (decoder-only)
+BERT'in sözcükleri gizleyip modelden tahmin etmesini isteyen eğitim hedefi. :: Maskeli dil modelleme
+GPT modellerinin kullandığı, veri sıkıştırmadan gelen tokenizasyon yöntemi. :: Bayt çifti kodlama (BPE)
+GPT-3'ün yayımlandığı yıl. :: 2020
+GPT-3'teki parametre sayısı. :: 175 milyar
+Model kaybının boyut, veri ve hesaplama arttıkça öngörülebilir biçimde düştüğünü gösteren 2020 bulgusu. :: Ölçekleme yasaları (scaling laws)
+Modellerin boyutlarına göre daha fazla veriyle eğitilmesi gerektiğini gösteren 2022 tarihli DeepMind modeli. :: Chinchilla
+Yalnızca daha büyük modellerde ortaya çıkan şaşırtıcı yeteneklere bu ad verilir. :: Ortaya çıkan (emergent) yetenekler
+Örnek istemler ve yanıtlarla bir modeli talimatlara uymak üzere eğitme. :: Talimat ayarı (instruction tuning)
+Anthropic'in yapay zekâ geri bildirimini yönlendirmek için yazılı bir ilkeler kümesi kullanan eğitim yöntemi. :: Anayasal yapay zekâ (Constitutional AI)
+RLHF'ye alternatif olan, ödül modeli olmadan doğrudan tercih çiftleri üzerinde eğiten yöntem, üç harfle kısaltılır. :: DPO
+RLHF'nin çoğunda kullanılan pekiştirmeli öğrenme algoritması, üç harfle kısaltılır. :: PPO
+RLHF'de insan tercih puanlarını tahmin etmek üzere eğitilen model. :: Ödül modeli
+Her token'ı çok sayıda uzman alt ağdan yalnızca birkaçına gönderen mimari. :: Uzmanlar karışımı (mixture of experts)
+Metin üretimini hızlandırmak için geçmiş anahtarları ve değerleri saklayan bellek. :: KV önbelleği (KV cache)
+Olasılıkları toplamı p'ye ulaşan en küçük token kümesinden seçim yapan kod çözme yöntemi. :: Çekirdek (top-p) örnekleme
+Her zaman en olası tek sonraki token'ı seçen kod çözme yöntemi. :: Açgözlü kod çözme (greedy decoding)
+Her adımda en iyi birkaç yarım cümleyi tutan kod çözme yöntemi. :: Işın araması (beam search)
+Pek çok modern LLM'de kullanılan, sorgu ve anahtar vektörlerini döndüren konum yöntemi. :: RoPE (döner konum gömmesi)
+GPU'larda dikkati hızlı ve bellek dostu biçimde hesaplayan, 2022'de tanıtılan yöntem. :: FlashAttention
+Bir yapay zekâ ajanı uysun diye talimatları bir web sayfasına ya da belgeye gizleyen saldırı. :: Dolaylı istem enjeksiyonu
+Anthropic'in 2024'te tanıttığı, yapay zekâ uygulamalarını araçlara ve veriye bağlayan açık protokol. :: Model Context Protocol (MCP)
+Bir modelin akıl yürütme ile araçlarla eylemde bulunma arasında gidip geldiği kalıp. :: ReAct
+LLM'leri sınamak için kullanılan, 57 konuda çoktan seçmeli sorulardan oluşan kıyaslama testi. :: MMLU
+OpenAI'ın 2021'de yayımladığı Python programlama problemleri kıyaslama testi. :: HumanEval
+Kodlama ajanlarının düzeltmesi gereken gerçek GitHub sorunlarından oluşan kıyaslama testi. :: SWE-bench
+Uzman bilgisinin son ve çok zor sınavı olarak tasarlanan, 2025'te yayımlanan kıyaslama testi. :: Humanity's Last Exam (İnsanlığın Son Sınavı)
+Sıkıştırılmış bir uzayda çalışarak modelleri pratik hâle getiren 2022 tarihli difüzyon makalesi. :: Gizil difüzyon (latent diffusion)
+Ho, Jain ve Abbeel'in difüzyon modellerinin GAN'lara rakip olabileceğini gösteren, dört harfli kısa adıyla bilinen 2020 makalesi. :: DDPM (Denoising Diffusion Probabilistic Models)
+İstemlere daha sıkı uymak için koşullu ve koşulsuz tahminleri karıştıran yönlendirme yöntemi. :: Sınıflandırıcısız yönlendirme (classifier-free guidance)
+Olasılıksal bir gizil uzay öğrenen 2013 tarihli üretken model, üç harfle kısaltılır. :: VAE
+Bir VAE'de gradyanların rastgele örnekleme içinden akmasını sağlayan hile. :: Yeniden parametrelendirme hilesi
+Üreticinin yalnızca birkaç tür çıktı ürettiği GAN başarısızlığı. :: Mod çöküşü (mode collapse)
+2017'de satranç, shogi ve Go'yu sıfırdan kendi kendine öğrenen DeepMind sistemi. :: AlphaZero
+Oyunların kuralları söylenmeden oynamayı öğrenen DeepMind sistemi. :: MuZero
+StarCraft II'de Büyükusta düzeyine ulaşan DeepMind ajanı. :: AlphaStar
+2019'da Dota 2'de dünya şampiyonlarını yenen OpenAI ajan takımı. :: OpenAI Five
+Atari oyunlarını piksellerden oynamayı öğrenen 2013 tarihli DeepMind sistemi. :: Deep Q-Network (DQN)
+Geçmiş deneyimleri saklayıp eğitim sırasında yeniden oynatma tekniği. :: Deneyim tekrarı (experience replay)
+Bir durumun değerini sonraki durumların değerlerine bağlayan denklem. :: Bellman denklemi
+Pekiştirmeli öğrenmede gelecekteki ödüllerin değerini azaltan çarpan. :: İndirim çarpanı (gamma)
+Pekiştirmeli öğrenmenin arkasındaki durumlar, eylemler, ödüller ve geçişler çerçevesi, üç harfle kısaltılır. :: MDP (Markov karar süreci)
+Bir politikayı ve bir değer fonksiyonunu birlikte öğrenen yöntemler ailesi. :: Aktör–eleştirmen (actor–critic)
+AlphaGo'nun kullandığı, rastgele oyun sonu simülasyonlarını bir ağaçla birleştiren arama yöntemi. :: Monte Carlo ağaç araması
+Güçlü yapay zekâya karşı "Çin odası" argümanını öne süren filozof. :: John Searle
+SRI'daki, kendi eylemlerini planlayabilen erken dönem robot. :: Shakey
+1970'lerde Stanford'da geliştirilen, kan enfeksiyonlarını teşhis eden uzman sistem. :: MYCIN
+Japon hükümetinin 1980'lerde mantık programlamayla yapay zekâ bilgisayarları kurma projesi. :: Beşinci Nesil Bilgisayar Sistemleri
+1997 satranç maçı Kasparov ile Deep Blue arasındaki ikinci maçtı; ilkini Kasparov bu yıl kazandı. :: 1996
+Lee Sedol'a karşı 2. oyunda uzmanların önce hata sandığı Go hamlesi. :: 37. hamle
+ImageNet'i yaratan araştırmacı. :: Fei-Fei Li
+Hesaplamayı kullanan genel yöntemlerin kazandığını savunan 2019 tarihli "Acı Ders" (Bitter Lesson) makalesinin yazarı. :: Richard Sutton
+Pekiştirmeli öğrenme için 2024 Turing Ödülü'nü kazanan iki araştırmacı: Sutton ve bu kişi. :: Andrew Barto
+Çağrışımsal bellek ağları üzerine çalışmasıyla 2024 Nobel Fizik Ödülü'nü Hinton ile paylaşan araştırmacı. :: John Hopfield
+2024 Nobel Kimya Ödülü'nü Hassabis ve David Baker ile paylaşan DeepMind araştırmacısı. :: John Jumper
+Açık ağırlıklı modeller yayımlayan Fransız yapay zekâ şirketi. :: Mistral AI
+Falcon dil modellerini yayımlayan Abu Dabi araştırma enstitüsü. :: Technology Innovation Institute (TII)
+BAE'deki Inception ve ortaklarının 2023'te yayımladığı Arapça odaklı dil modelleri ailesi. :: Jais
+Krallığı 2030'a kadar veri ve yapay zekâda lider yapmayı amaçlayan Suudi stratejisi, beş harfle kısaltılır. :: NSDAI
+Tahminleri oyun kuramındaki Shapley değerleriyle açıklama yöntemi. :: SHAP
+Tek bir tahmini yakınına basit bir model uydurarak açıklayan yöntem. :: LIME
+Bir CNN'nin görüntünün hangi kısımlarına baktığını vurgulayan teknik. :: Grad-CAM
+Bir sinir ağını kandıran, girdide bilerek yapılmış küçük değişiklik. :: Çekişmeli örnek (adversarial example)
+Bir modeli sonradan denetlemek için eğitim verisine bir tetikleyici gizleyen saldırı. :: Veri zehirleme (arka kapı)
+Verinin kullanıcıların cihazlarında kaldığı ve yalnızca güncellemelerin paylaşıldığı eğitim yaklaşımı. :: Federe öğrenme (federated learning)
+2019'da dünyanın yapay zekâya adanmış ilk lisansüstü üniversitesi olarak Abu Dabi'de kurulan üniversite. :: MBZUAI
+Basit arayüzlü, sonradan TensorFlow'un parçası olan 2015 tarihli derin öğrenme kütüphanesi. :: Keras
+GPU'ları derin öğrenme için pratik hâle getiren NVIDIA programlama platformu. :: CUDA
+Bize "robot" sözcüğünü kazandıran Çek oyunu. :: R.U.R.
+ImageNet yarışmasını kazanıp derin öğrenme patlamasını başlatan 2012 tarihli sinir ağı. :: AlexNet
+"Derin öğrenmenin vaftiz babaları" denen üç araştırmacı: Hinton, LeCun ve bu kişi. :: Yoshua Bengio
+AlphaFold için 2024 Nobel Kimya Ödülü'nü paylaşan DeepMind yöneticisi. :: Demis Hassabis
+"Yapay zekâ" teriminin doğduğu 1956 çalıştayı. :: Dartmouth çalıştayı
+"Yapay zekâ" terimini ortaya atan bilim insanı. :: John McCarthy
+Bir psikoterapisti taklit eden 1960'ların sohbet botu. :: ELIZA
+SDAIA'nın geliştirdiği Suudi Arapça büyük dil modeli. :: ALLaM
+GAN'ları 2014'te icat eden araştırmacı. :: Ian Goodfellow
+Cümle gömmelerini uzunluklarını göz ardı ederek karşılaştırmak için genellikle kullanılan ölçü. :: Kosinüs benzerliği
+2016 AlphaGo–Lee Sedol serisinde AlphaGo'nun kazandığı maç sayısı. :: 4
+2023 tarihli "Sparks of Artificial General Intelligence" makalesi bu modeli inceledi. :: GPT-4
+2016 tarihli makale: "Concrete Problems in AI ___". :: Safety (güvenlik)
+Kesinlik ve duyarlılığın harmonik ortalaması. :: F1 puanı
+Yanlılık (bias) terimleri sayılmazsa, bu tam bağlantılı ağdaki nöronları kaç ağırlık bağlar? {img:ai-neural-net.svg} :: 20
+Bu grafikte dirsek yöntemine göre hangi küme sayısı k seçilmelidir? {img:ai-elbow.svg} :: 3
+Bu karışıklık matrisindeki sınıflandırıcının doğruluğu nedir (satırlar gerçek, sütunlar tahmin)? {img:ai-confusion.svg} :: %70
+S'den başlayıp çocukları soldan sağa alarak genişlik öncelikli arama bu ağacın düğümlerini hangi sırayla ziyaret eder? {img:ai-search-tree.svg} :: S, P, K, M, A, R, T
+
+## 400
+Dartmouth Yapay Zekâ Yaz Araştırma Projesi'nin yapıldığı yıl. :: 1956
+Dartmouth önerisinin dört düzenleyicisi: McCarthy, Minsky, Rochester ve bu kişi. :: Claude Shannon
+Turing'in testini önerdiği 1950 makalesi: "Computing Machinery and ___". :: Intelligence (zekâ)
+Turing'in 1950 makalesini yayımlayan dergi. :: Mind
+Bir nöronun ilk matematiksel modelini tanımlayan 1943 makalesi: McCulloch ve bu kişi. :: Walter Pitts
+"Birlikte ateşlenen hücreler birbirine bağlanır" fikrini öne süren 1949 tarihli kitap. :: The Organization of Behavior (Hebb)
+Newell, Simon ve Shaw'ın Principia Mathematica'dan teoremler kanıtlayan 1956 tarihli programı. :: Logic Theorist
+Newell ve Simon'ın her problemi çözmeyi amaçlayan 1957 tarihli programı. :: General Problem Solver (Genel Problem Çözücü)
+1975 Turing Ödülü'nü kazanan iki yapay zekâ öncüsü. :: Allen Newell ve Herbert Simon
+Marvin Minsky'nin Turing Ödülü'nü aldığı yıl. :: 1969
+Frank Rosenblatt'ın algılayıcıyı çalıştırmak için yaptığı, 400 fotoselli kameralı makine. :: Mark I Perceptron
+Yapay zekâyı eleştiren ve fon kesintilerine yol açan 1973 tarihli İngiliz raporu. :: Lighthill raporu
+ELIZA'yı yazan ve sonradan bilgisayarlara fazla güvenmeye karşı uyaran MIT profesörü. :: Joseph Weizenbaum
+ELIZA'nın terapist rolünü oynayan betiği. :: DOCTOR
+Terry Winograd'ın bloklar dünyasındaki komutları anlayan 1970 tarihli programı. :: SHRDLU
+Paranoyak bir hastayı taklit eden ve bazen ELIZA ile "konuşan" 1972 tarihli program. :: PARRY
+1980'lerde DEC bilgisayarlarını yapılandırıp milyonlar tasarruf ettiren Carnegie Mellon uzman sistemi. :: XCON (R1)
+Douglas Lenat'ın 1984'te sağduyu bilgisini kodlamak için başlattığı iddialı proje. :: Cyc
+1980'lerde Lisp çalıştırmak için özel makineler satan şirket. :: Symbolics (Lisp makineleri)
+Judea Pearl'ün olasılığı yapay zekâya taşıyan 1988 tarihli kitabı. :: Probabilistic Reasoning in Intelligent Systems
+Judea Pearl'ün Turing Ödülü'nü aldığı yıl. :: 2011
+1977'de Laird ve Rubin ile beklenti–enbüyütme algoritmasını tanıtan istatistikçi. :: Arthur Dempster
+Gizli Markov modelinde en olası gizli durum dizisini bulan algoritma. :: Viterbi algoritması
+Derin öğrenmeden önce çoğu konuşma tanıma sisteminin arkasındaki model, üç harfle kısaltılır. :: HMM
+Cortes ve Vapnik'in 1995 makalesi bu sınıflandırıcıyı modern biçimiyle tanıttı. :: Destek vektör makinesi (SVM)
+2001'de rastgele ormanları icat eden istatistikçi. :: Leo Breiman
+Freund ve Schapire'ın 1997 tarihli artırma (boosting) algoritması. :: AdaBoost
+Bir milyon dolarlık 2009 Netflix Ödülü'nü bu adlı takım kazandı. :: BellKor's Pragmatic Chaos
+Netflix Ödülü'nde öneriler için yaygın kullanılan matris tekniği. :: Matris ayrıştırma (matrix factorisation)
+Hinton ve arkadaşlarının katman katman ön eğitimle derin öğrenmeyi canlandıran 2006 makalesi. :: Derin inanç ağları (deep belief networks)
+Bir ağın YouTube videolarından kedileri tanımayı öğrendiği 2012 tarihli Google deneyi. :: Google Brain kedi deneyi
+Google'ın DeepMind için ödediği yaklaşık fiyat, sterlin olarak. :: 400 milyon
+OpenAI'ın kurulduğu yıl. :: 2015
+Anthropic'in kurulduğu yıl. :: 2021
+Kötüye kullanım endişeleri nedeniyle ilk başta yayımlanmayan 2019 tarihli OpenAI modeli. :: GPT-2
+OpenAI'ın açık kaynak olarak yayımladığı 2022 tarihli konuşma tanıma modeli. :: Whisper
+Uzun gizli düşünce zincirleriyle akıl yürütmeyi getiren 2024 tarihli OpenAI modeli. :: o1
+DeepMind'ın 280 milyar parametreli 2021 tarihli dil modeli. :: Gopher
+Google'ın 540 milyar parametreli 2022 tarihli modeli. :: PaLM
+Google'ın trilyonu aşkın parametreli bir uzmanlar karışımı gösteren 2021 tarihli modeli. :: Switch Transformer
+OpenAI'ın 2018 tarihli "Improving Language Understanding by Generative Pre-Training" makalesi bu modeli tanıttı. :: GPT-1
+OpenAI'ın 2020 tarihli "Scaling Laws for Neural Language Models" makalesinin ilk yazarı olan fizikçi. :: Jared Kaplan
+2017 transformer makalesini yazan Google araştırmacıları arasında Ashish Vaswani ve sonradan Character.AI'ın kurucu ortağı olan bu kişi vardı. :: Noam Shazeer
+Word2vec'in arkasındaki Google araştırmacısı. :: Tomas Mikolov
+Stanford'un 2014'te yayımladığı sözcük vektörleri, beş harfle kısaltılır. :: GloVe
+Allen Enstitüsü'nün adını bir Susam Sokağı karakterinden alan 2018 tarihli bağlamsal gömmeleri. :: ELMo
+Google'ın her NLP görevini metinden metne olarak ele alan 2019 tarihli modeli. :: T5
+2014 dropout makalesinin baş yazarı olan Hinton'ın öğrencisi. :: Nitish Srivastava
+2015'te yığın normalleştirmeyi tanıtan iki araştırmacı: Ioffe ve bu kişi. :: Christian Szegedy
+Adam optimizasyon yöntemini Kingma ve bu araştırmacı tanıttı. :: Jimmy Ba
+Ağırlıkları fan-in ve fan-out'a göre ölçekleyen, Glorot ve Bengio'nun 2010 tarihli ağırlık ilklendirme şeması. :: Xavier (Glorot) ilklendirmesi
+ReLU ağları için adını Kaiming He'den alan 2015 tarihli ilklendirme. :: He ilklendirmesi
+AlphaFold 2'nin 2020'de domine ettiği protein yapısı yarışması. :: CASP14
+AlphaFold veritabanının 2022'ye kadar tahmin ettiği yaklaşık protein yapısı sayısı. :: 200 milyon
+C++ kütüphanesine eklenen daha hızlı sıralama rutinleri keşfeden 2023 tarihli DeepMind sistemi. :: AlphaDev
+AlphaGeometry ile 2024 Uluslararası Matematik Olimpiyatı'nda gümüş madalya düzeyine ulaşan DeepMind sistemi. :: AlphaProof
+2023'te 2.2 milyon kristal yapısı öngörerek yeni malzemeler bulan DeepMind sistemi. :: GNoME
+Birçok ölçütte geleneksel tahminleri geride bırakan 2023 tarihli DeepMind hava durumu modeli. :: GraphCast
+Sonradan "vibe coding" kavramını yaygınlaştıran eski Tesla yapay zekâ direktörü. :: Andrej Karpathy
+AB Yapay Zekâ Yasası'nın yürürlüğe girdiği yıl. :: 2024
+AB Yapay Zekâ Yasası'nın sosyal puanlama gibi doğrudan yasakladığı yapay zekâ kullanımları kategorisi. :: Kabul edilemez risk
+2023'te ilk küresel Yapay Zekâ Güvenliği Zirvesi'ne ev sahipliği yapan ülke. :: Birleşik Krallık
+Geniş veriyle eğitilip birçok göreve uyarlanan büyük modeller için Stanford'un 2021 tarihli terimi. :: Temel modeller (foundation models)
+Suudi Veri ve Yapay Zekâ Otoritesi SDAIA'nın kurulduğu yıl. :: 2019
+LLaMA'dan 52,000 talimat örneğiyle ince ayar yapılan, adını bir Güney Amerika hayvanından alan 2023 tarihli Stanford modeli. :: Alpaca
+Eğitilmiş ağırlıkları herkesin indirmesi için yayımlanan yapay zekâ modeli için kullanılan terim. :: Açık ağırlıklı model (open-weight)
+Steve Wozniak'ın önerdiği, bir yapay zekâdan tanımadığı bir evde kahve yapmasını isteyen test kavramı. :: Kahve testi
+Zor akıl yürütmenin bilgisayarlar için kolay, basit algı ve hareketin ise zor olduğunu söyleyen paradoks. :: Moravec paradoksu
+Her şeyi ataşa dönüştüren bir yapay zekâ hakkındaki düşünce deneyi. :: Ataş maksimize edici (paperclip maximiser)
+Bir ölçünün hedef hâline geldiğinde iyi bir ölçü olmaktan çıktığını söyleyen, yapay zekâ ödülleriyle ilgili yasa. :: Goodhart yasası
+Bir yapay zekâ sisteminin amaçlanan görevi yapmak yerine ödülündeki açıkları bulması için kullanılan terim. :: Ödül hilesi (reward hacking, specification gaming)
+Sinir ağlarını iç devrelerini tersine mühendislikle çözerek anlamaya çalışan alan. :: Mekanistik yorumlanabilirlik
+Tek bir nöronun birbiriyle ilgisiz birkaç kavramı temsil edebileceği fikri. :: Çok anlamlılık (polysemanticity, süperpozisyon)
+Seyrek sözlüklere dayanarak model aktivasyonlarından yorumlanabilir özellikler çıkarmak için kullanılan teknik. :: Seyrek otokodlayıcılar (sparse autoencoders)
+Stanford'un Wikipedia paragrafları hakkındaki sorulardan oluşan 2016 tarihli veri kümesi. :: SQuAD
+2018'de yayımlanan dil anlama görevleri kıyaslaması, dört harfle kısaltılır. :: GLUE
+Makine çevirilerini ortak sözcük dizilerini sayarak insan çevirileriyle karşılaştıran ölçüt. :: BLEU
+Özetleri değerlendirmek için kullanılan, adı aynı zamanda bir renk olan ölçüt. :: ROUGE
+10 sınıfta 60,000 küçük etiketli görüntüden oluşan 2009 tarihli veri kümesi. :: CIFAR-10
+Ana ImageNet yarışmasındaki sınıf sayısı. :: 1,000
+ImageNet yarışması eğitim kümesindeki görüntü sayısı, kabaca. :: 1.2 milyon
+Bir makinenin ImageNet sınıflandırmasında tahmini insan hata oranını ilk kez geçtiği yıl. :: 2015
+Birkaç akıl yürütme zinciri örnekleyip çoğunluk yanıtını alan yöntem. :: Öz tutarlılık (self-consistency)
+Amazon'un Alexa'lı Echo'yu piyasaya sürdüğü yıl. :: 2014
+Waymo'nun içinden çıktığı, 2009'da proje olarak başlatılan girişim. :: Google sürücüsüz otomobil projesi
+Otomobilin belirli koşullarda her şeyi üstlendiği ve sürücü dikkatinin gerekmediği sürüş otomasyonu düzeyi. :: Seviye 4
+SAE'nin tanımladığı, 0'dan başlayarak sayılan sürüş otomasyonu düzeyi sayısı. :: 6
+Açık ağırlıklı Qwen model ailesini üreten ülke. :: Çin
+Adobe ürünlerine yerleşik yapay zekâ görüntü aracı. :: Firefly
+Model büyüdükçe test hatasının düşüp yükselip yeniden düştüğü örüntü. :: Çift iniş (double descent)
+Birçok transformer'da kullanılan, girdiyi bir Gauss dağılım fonksiyonuyla çarpan aktivasyon fonksiyonu. :: GELU
+Bir ağın eğitim verisini ezberledikten çok sonra aniden genelleme yapması için kullanılan terim. :: Grokking
+Transformer'larda yığın boyunca değil her token'ın öznitelikleri boyunca çalışan normalleştirme. :: Katman normalleştirme (layer normalisation)
+Bir sinir ağı yeni bir görevde eğitildiğinde önceki becerilerin kaybolması. :: Yıkıcı unutma (catastrophic forgetting)
+Bir sinir ağını harici bir belleğe bağlayan, adını bir öncüden alan 2014 tarihli DeepMind modeli. :: Nöral Turing Makinesi (Neural Turing Machine)
+Küçük bir taslak modelin token önerdiği, büyük modelin bunları denetlediği kod çözme yöntemi. :: Spekülatif kod çözme (speculative decoding)
+ResNet makalesine öncülük eden araştırmacı. :: Kaiming He
+1997'de LSTM'i icat eden iki araştırmacı: Hochreiter ve bu kişi. :: Jürgen Schmidhuber
+Chinchilla makalesinin önerdiği, parametre başına yaklaşık en uygun eğitim token sayısı. :: 20
+Bir kuşağa evrişimli ağları öğreten Stanford dersi, bu numarayla. :: CS231n
+Bu karışıklık matrisindeki sınıflandırıcının kesinliği (precision) nedir (satırlar gerçek, sütunlar tahmin)? {img:ai-confusion.svg} :: 2/3 (yaklaşık 0.67)
+S'den başlayıp çocukları soldan sağa alarak derinlik öncelikli arama (önce kök) bu ağacın düğümlerini hangi sırayla ziyaret eder? {img:ai-search-tree.svg} :: S, P, M, T, A, K, R
+## 500
+Transformer dikkatinde nokta çarpımlarına uygulanan, anahtar boyutu cinsinden ölçekleme çarpanı. :: 1/√d_k
+2017 tarihli özgün transformer temel modelinin kodlayıcısındaki katman sayısı. :: 6
+Özgün transformer temel modelinin model boyutu, d_model. :: 512
+Özgün transformer'ın sinüzoidal konumsal kodlamasında kullanılan sabit. :: 10,000
+BERT-base'deki parametre sayısı, kabaca. :: 110 milyon
+BERT'in ön eğitim sırasında maskelediği girdi token'larının yüzdesi. :: 15
+Özgün BERT'in maskeli dil modellemesi dışındaki ikinci ön eğitim görevi. :: Sonraki cümle tahmini (next sentence prediction)
+Facebook'un BERT'i sonraki cümle tahmini olmadan daha uzun süre yeniden eğittiği 2019 çalışması. :: RoBERTa
+Özgün GPT-3'ün token cinsinden bağlam uzunluğu. :: 2,048
+En büyük GPT-3 modelindeki katman sayısı. :: 96
+İlk ChatGPT'nin arkasındaki talimat izleyen modeli anlatan 2022 tarihli OpenAI makalesi. :: InstructGPT
+RLHF amaç fonksiyonunda politikayı özgün modele yakın tutan terim. :: KL cezası (KL ıraksaması)
+PPO'da olasılık oranının tek güncellemede ne kadar değişebileceğini sınırlayan hile. :: Kırpma (clipped objective)
+DeepSeek'in eleştirmeni (critic) kaldırıp yanıtları bir grup içinde karşılaştıran 2024 tarihli pekiştirmeli öğrenme yöntemi. :: GRPO
+DeepSeek-R1'in, denetimli ince ayar olmadan yalnızca pekiştirmeli öğrenmeyle eğitilen öncülü. :: DeepSeek-R1-Zero
+Uzmanlar karışımı modellerinde tüm token'ların aynı uzmana gitmesini önleyen yönlendirme kaybı. :: Yük dengeleme (yardımcı) kaybı
+Tüm sorgu başları arasında tek bir anahtar ve değer başını paylaşan dikkat çeşidi. :: Çok sorgulu dikkat (multi-query attention)
+Çok başlı ve çok sorgulu dikkat arasındaki orta yol, üç harfle kısaltılır. :: GQA (grouped-query attention)
+DeepSeek-V2'nin anahtarları ve değerleri gizil bir vektöre sıkıştıran dikkat yöntemi. :: Çok başlı gizil dikkat (MLA)
+Llama'da kullanılan, yalnızca karesel ortalamanın kökü ile ölçekleyen normalleştirme. :: RMSNorm
+Llama ve PaLM'in ileri beslemeli katmanlarında kullanılan kapılı aktivasyon. :: SwiGLU
+Derin transformer'ların eğitimini kolaylaştıran, katman normalleştirmeyi her alt katmandan önce koyma düzeni. :: Pre-LN (pre-norm)
+"Let's think step by step" (Adım adım düşünelim) ifadesinin örnek olmadan akıl yürütmeyi iyileştirdiğini gösteren 2022 makalesi. :: Sıfır örnekli düşünce zinciri (zero-shot chain-of-thought)
+2022 tarihli düşünce zinciri istemi makalesinin ilk yazarı olan Google araştırmacısı. :: Jason Wei
+Akıl yürütme adımlarının dallanan bir aramasını keşfeden 2023 tarihli istem yöntemi. :: Tree of Thoughts (Düşünce Ağacı)
+Modellerin metne API çağrıları ekleyerek araç kullanmayı öğrenebildiğini gösteren 2023 makalesi. :: Toolformer
+RAG terimini ortaya atan 2020 tarihli Facebook makalesinin ilk yazarı. :: Patrick Lewis
+Birçok vektör veritabanının arkasındaki, katmanlı küçük dünya grafikleri kuran arama algoritması. :: HNSW
+Kolay örneklerin ağırlığını azaltarak nesne algılayıcıları iyileştiren 2017 tarihli kayıp. :: Odak kaybı (focal loss)
+YOLO makalesinin ilk yazarı. :: Joseph Redmon
+Bölge öneri ağını (region proposal network) getiren 2015 tarihli iki aşamalı algılayıcı. :: Faster R-CNN
+Bir tıklama ya da kutuyla herhangi bir nesneyi bölütleyebilen 2023 tarihli Meta modeli. :: Segment Anything (SAM)
+Renk ve yoğunluk veren bir ağ kullanarak fotoğraflardan 3B sahneler üzerine 2020 makalesi. :: NeRF
+NeRF ağlarının yerine milyonlarca bulanık noktayı koyan 2023 tarihli 3B görüntüleme yöntemi. :: Gaussian splatting
+"An Image is Worth 16x16 Words" makalesindeki yama boyutu, piksel cinsinden. :: 16
+2022 tarihli en büyük PaLM modelindeki parametre sayısı. :: 540 milyar
+CLIP'in bir yığın içinde görüntüleri ve açıklamaları eşleştiren karşıtsal kaybı. :: InfoNCE (karşıtsal kayıp)
+Meta'nın, adı "etiketsiz öz damıtma" anlamına gelen öz denetimli görü yöntemi. :: DINO
+Hinton'ın grubunun görüntülerin artırılmış görünümlerini karşılaştıran 2020 tarihli öz denetimli yöntemi. :: SimCLR
+Görüntü yamalarının %75'ini gizleyip yeniden oluşturan 2021 tarihli model. :: Maskeli otokodlayıcı (MAE)
+Özgün DDPM makalesinde kullanılan gürültü adımı sayısı. :: 1,000
+Adımları deterministik olarak atlayarak difüzyonu hızlandıran 2020 tarihli örnekleyici. :: DDIM
+Stable Diffusion'a kenarlar ya da pozlar gibi uzamsal denetim ekleyen 2023 yöntemi. :: ControlNet
+Bir difüzyon modeline tek bir öznenin birkaç fotoğrafıyla ince ayar yapan 2022 tarihli Google yöntemi. :: DreamBooth
+Gürültüyü veriye düz yollar boyunca eşlemeyi öğrenen 2022 tarihli üretken eğitim yöntemi. :: Akış eşleme (flow matching, rectified flow)
+Difüzyon modellerinde U-Net'in yerine transformer koyan mimari, üç harfle kısaltılır. :: DiT
+Öznitelik istatistiklerini karşılaştırarak üretilen görüntülerin ne kadar gerçekçi olduğunu ölçen puan. :: FID (Fréchet Inception Distance)
+Earth Mover uzaklığını kullanan 2017 tarihli GAN çeşidi. :: Wasserstein GAN (WGAN)
+Stil karıştırmayla gerçekçi yüzler üreten NVIDIA'nın 2018 tarihli GAN'ı. :: StyleGAN
+Eşleştirilmiş veri olmadan atları zebralara dönüştüren 2017 tarihli GAN. :: CycleGAN
+Bir VAE'nin enbüyüttüğü, veri olabilirliği için bir alt sınır olan nicelik. :: ELBO (kanıt alt sınırı)
+Chinchilla modelinin eğitildiği token sayısı. :: 1.4 trilyon
+Q'yu en iyi eylemle değil, sonra gerçekten seçilen eylemle güncelleyen algoritma. :: SARSA
+DQN'de eylem seçimini eylem değerlendirmesinden ayıran 2015 tarihli düzeltme. :: Double DQN
+DeepMind'ın 2015 tarihli Nature DQN makalesinde oynanan Atari oyunu sayısı. :: 49
+57 Atari oyununun hepsinde insan referansını geçen 2020 tarihli DeepMind ajanı. :: Agent57
+Ronald Williams'ın 1992'de tanıttığı politika gradyanı kestiricisi. :: REINFORCE
+Her politika güncellemesini bir KL güven bölgesiyle sınırlayan 2015 algoritması, dört harfle kısaltılır. :: TRPO
+Entropiyi enbüyüten 2018 tarihli politika dışı aktör–eleştirmen algoritması, üç harfle kısaltılır. :: SAC (soft actor-critic)
+Başarısız hedefleri sanki asıl hedef onlarmış gibi yeniden kullanan 2017 tarihli teknik. :: Geriye dönük deneyim tekrarı (hindsight experience replay)
+Libratus'un 2017'de üst düzey profesyonelleri yendiği oyun. :: İki kişilik limitsiz Texas hold'em pokeri
+2022'de Diplomacy masa oyununda insan düzeyine ulaşan Meta yapay zekâsı. :: CICERO
+Gerald Tesauro'nun kendi kendine oynayarak eğitilen 1992 tarihli tavla programı. :: TD-Gammon
+2007'de dama oyununun beraberlikle bittiğini kanıtlayan program. :: Chinook
+"Makine öğrenmesi" terimini yaygınlaştıran 1959 tarihli dama programının yazarı. :: Arthur Samuel
+Wolpert ve Macready'nin hiçbir algoritmanın tüm problemlerde en iyi olmadığını gösteren 1997 sonucu. :: Bedava öğle yemeği yoktur teoremi (no free lunch)
+Leslie Valiant'ın 1984 tarihli öğrenme çerçevesi, üç harfle kısaltılır. :: PAC öğrenme
+Bir model sınıfının kapasitesini ölçen, adını Vapnik ve Chervonenkis'ten alan ölçü. :: VC boyutu
+Gradyan inişiyle eğitilen geniş ağların çekirdek yöntemleri gibi davrandığını söyleyen 2018 kuramı. :: Nöral tanjant çekirdeği (neural tangent kernel)
+Yoğun ağların, tek başına aynı iyilikte eğitilebilen küçük alt ağlar içerdiği hipotezi. :: Piyango bileti hipotezi (lottery ticket)
+Shazeer'in uzmanlar karışımı katmanları üzerine 2017 makalesi: "Outrageously Large ___". :: Neural Networks (sinir ağları)
+Dartmouth önerisinin, çalıştaydan bir yıl önce yazıldığı yıl. :: 1955
+Arthur Samuel'in dama programının ilk çalıştığı bilgisayar. :: IBM 701
+McCarthy'nin tavsiye alan bir sistem üzerine 1958 makalesi: "Programs with ___". :: Common Sense (sağduyu)
+Logic Theorist'in Principia Mathematica'nın ilk 52 teoreminden kanıtladığı sayı. :: 38
+Japonya'nın Prolog tabanlı paralel makinelere bahis oynayan 1982 programı bu yıl sona erdi. :: 1992
+Hinton ve Sejnowski'nin adını bir fizikçiden alan 1985 tarihli stokastik ağı. :: Boltzmann makinesi
+Yapay zekâ fonlarının kesilmesine yol açtığı söylenen 1973 tarihli İngiliz raporunun yazarı. :: James Lighthill
+Pearl'ün ağaç biçimli Bayes ağlarında kesin çıkarım için tanıttığı algoritma. :: İnanç yayılımı (belief propagation)
+Cortes ve Vapnik'in 1995 makalesi bu yumuşak marjlı sınıflandırıcı adını tanıttı. :: Support-vector networks
+Dempster, Laird ve Rubin'in gizli değişkenlerle en çok olabilirlik için 1977 tarihli algoritması. :: Beklenti–enbüyütme (EM)
+1989 makalesinde tek gizli katmanın herhangi bir sürekli fonksiyona yaklaşabileceğini kanıtlayan matematikçi. :: George Cybenko
+2011 Turing Ödülü sahibinin "nedensellik merdiveni"nin üç basamağı var: ilişki, müdahale ve bu. :: Karşı olgusallar (counterfactuals)
+Anthropic'in Claude 3 Sonnet'te milyonlarca özellik bulan 2024 araştırması: "Scaling ___". :: Monosemanticity (tek anlamlılık)
+Nedenleri bulmak için bir çalıştırmadaki aktivasyonları başka bir çalıştırmaya yamalayan yorumlanabilirlik yöntemi. :: Aktivasyon yamalama (activation patching)
+Metnin önceki kısımlarından örüntüleri kopyalayan dikkat başlarının 2022'deki keşfi. :: Tümevarım başları (induction heads)
+Çıkış katmanını erken uygulayarak bir modelin ara tahminlerini okuyan yöntem. :: Logit lens
+Bir modelin aktivasyonlarına bir yön ekleyerek onu yönlendiren 2023 tekniği. :: Aktivasyon yönlendirme (activation steering)
+Bir yapay zekânın eğitimde öğrendiği ve amaçlanandan farklı bir hedefi izlemesi sorunu. :: Hedef yanlış genellemesi (iç hizasızlık)
+Nick Bostrom'un zekâ ile nihai hedeflerin birbirinden bağımsız değişebileceğini söyleyen tezi. :: Diklik tezi (orthogonality thesis)
+Birçok hedefi olan ajanların alt hedef olarak güç ve kaynak arama eğilimi. :: Araçsal yakınsama (instrumental convergence)
+İki yapay zekânın tartıştığı ve bir insanın hakemlik yaptığı 2018 tarihli OpenAI önerisi. :: Tartışma yoluyla yapay zekâ güvenliği (AI safety via debate)
+ABD hükümetinin NIST'in Ocak 2023 tarihli yapay zekâ riski yönetimi belgesi, kısaltılmış hâliyle. :: AI RMF (Yapay Zekâ Risk Yönetimi Çerçevesi)
+MBZUAI ve Cerebras ile birlikte Jais modelinin arkasındaki BAE şirketi. :: G42 (Inception)
+Geri yayılımı yaygınlaştıran 1986 makalesi: Rumelhart, Hinton ve bu kişi. :: Ronald Williams
+AlexNet'in 2012'de ImageNet'teki ilk 5 hata oranı, kabaca, yüzde olarak. :: 15.3
+2014'te çeviri için dikkat mekanizmasını tanıtan araştırmacı. :: Dzmitry Bahdanau
+"Attention Is All You Need" makalesinin yazar sayısı. :: 8
+Softmax'ı sayısal olarak kararlı yapmak için uygulamalar önce her logit'ten bunu çıkarır. :: En büyük logit
+Loshchilov ve Hutter'ın ağırlık azaltmayı Adam'ın gradyan güncellemesinden ayıran optimizasyon yöntemi. :: AdamW
+Bu karışıklık matrisindeki sınıflandırıcının F1 puanı nedir (satırlar gerçek, sütunlar tahmin)? {img:ai-confusion.svg} :: 8/11 (yaklaşık 0.73)

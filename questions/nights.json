@@ -3,8 +3,12 @@
     "id": "eng-vs-cces",
     "name": "Engineering vs CCES",
     "nameAr": "الهندسة ضد علوم وهندسة الحاسب",
+    "nameUr": "انجینئرنگ بمقابلہ CCES",
+    "nameTr": "Mühendislik - CCES",
     "about": "Three engineering and three computing categories, with the two colleges as the teams.",
     "aboutAr": "ثلاث فئات هندسية وثلاث فئات حاسوبية، والفريقان هما الكليتان.",
+    "aboutUr": "انجینئرنگ کے تین اور کمپیوٹنگ کے تین زمرے، اور دونوں کالج ٹیمیں ہیں۔",
+    "aboutTr": "Üç mühendislik ve üç bilgisayar kategorisi; takımlar iki fakülte.",
     "cats": [
       "statics",
       "circuits",
@@ -21,6 +25,14 @@
       "الهندسة",
       "الحاسب"
     ],
+    "teamsUr": [
+      "انجینئرنگ",
+      "CCES"
+    ],
+    "teamsTr": [
+      "Mühendislik",
+      "CCES"
+    ],
     "extras": {
       "golden": 2,
       "steal": 2,
@@ -35,8 +47,12 @@
     "id": "fun-night",
     "name": "Fun Night",
     "nameAr": "أمسية المرح",
+    "nameUr": "مزے کی شام",
+    "nameTr": "Eğlence Gecesi",
     "about": "Riddles, weird facts, sayings, maths puzzles, gaming and record breakers: light and silly.",
     "aboutAr": "ألغاز وحقائق غريبة وأمثال وألغاز رياضية وألعاب وأرقام قياسية: خفيفة ومضحكة.",
+    "aboutUr": "پہیلیاں، عجیب حقائق، کہاوتیں، ریاضی کی پہیلیاں، گیمنگ اور ریکارڈ: ہلکی پھلکی اور مزے دار۔",
+    "aboutTr": "Bilmeceler, tuhaf bilgiler, atasözleri, matematik bulmacaları, oyunlar ve rekorlar: hafif ve eğlenceli.",
     "cats": [
       "riddles",
       "weird",
@@ -59,8 +75,12 @@
     "id": "builders",
     "name": "Builders’ Night",
     "nameAr": "أمسية البنّائين",
+    "nameUr": "معماروں کی شام",
+    "nameTr": "İnşaatçılar Gecesi",
     "about": "Structures, materials, fluids and power: a night for civil and mechanical minds.",
     "aboutAr": "المنشآت والمواد والموائع والطاقة: أمسية لعقول المدنية والميكانيكا.",
+    "aboutUr": "ڈھانچے، مواد، مائعات اور بجلی: سول اور مکینیکل ذہنوں کی شام۔",
+    "aboutTr": "Yapılar, malzemeler, akışkanlar ve enerji: inşaat ve makine kafaları için bir gece.",
     "cats": [
       "statics",
       "civil",
@@ -83,8 +103,12 @@
     "id": "code-night",
     "name": "Code Night",
     "nameAr": "أمسية البرمجة",
+    "nameUr": "کوڈ کی شام",
+    "nameTr": "Kod Gecesi",
     "about": "Six computing categories, from code and data structures to security and AI.",
     "aboutAr": "ست فئات حاسوبية، من البرمجة وهياكل البيانات إلى الأمن والذكاء الاصطناعي.",
+    "aboutUr": "کمپیوٹنگ کے چھ زمرے، کوڈ اور ڈیٹا اسٹرکچر سے لے کر سیکیورٹی اور مصنوعی ذہانت تک۔",
+    "aboutTr": "Koddan veri yapılarına, güvenlikten yapay zekâya altı bilgisayar kategorisi.",
     "cats": [
       "code",
       "dsa",
@@ -107,8 +131,12 @@
     "id": "picture-night",
     "name": "Diagram Night",
     "nameAr": "أمسية الرسوم",
+    "nameUr": "خاکوں کی شام",
+    "nameTr": "Çizim Gecesi",
     "about": "Every tile with a picture that has one: logic gates, graphs and trees, structures, maths plots, motion diagrams, and world flags and landmarks.",
     "aboutAr": "كل مربع له صورة يظهر بصورته: البوابات المنطقية والمخططات والمنشآت والرسوم الرياضية ومخططات الحركة والأعلام والمعالم.",
+    "aboutUr": "جہاں تصویر ہو وہاں ہر خانے میں تصویر: لاجک گیٹس، گراف اور درخت، ڈھانچے، ریاضی کے خاکے، حرکت کے خاکے، اور دنیا کے جھنڈے اور مشہور عمارتیں۔",
+    "aboutTr": "Resmi olan her karede resim: mantık kapıları, graflar ve ağaçlar, yapılar, matematik grafikleri, hareket çizimleri, dünya bayrakları ve simge yapılar.",
     "cats": [
       "digital",
       "dsa",
@@ -132,8 +160,12 @@
     "id": "arabia",
     "name": "Arabia Night",
     "nameAr": "أمسية الجزيرة العربية",
+    "nameUr": "عرب کی شام",
+    "nameTr": "Arabistan Gecesi",
     "about": "Saudi Arabia, the Arab world, history, geography, food and sport.",
     "aboutAr": "المملكة والعالم العربي والتاريخ والجغرافيا والطعام والرياضة.",
+    "aboutUr": "سعودی عرب، عرب دنیا، تاریخ، جغرافیہ، کھانا اور کھیل۔",
+    "aboutTr": "Suudi Arabistan, Arap dünyası, tarih, coğrafya, yemek ve spor.",
     "cats": [
       "saudi",
       "arabworld",
@@ -156,8 +188,12 @@
     "id": "brain-night",
     "name": "Big Brain Night",
     "nameAr": "أمسية العقول",
+    "nameUr": "ذہانت کی شام",
+    "nameTr": "Büyük Beyin Gecesi",
     "about": "Science, space, the human body, animals, words and inventors for a general crowd.",
     "aboutAr": "العلوم والفضاء وجسم الإنسان والحيوانات والكلمات والمهندسون لجمهور عام.",
+    "aboutUr": "عام حاضرین کے لیے سائنس، خلا، انسانی جسم، جانور، الفاظ اور موجد۔",
+    "aboutTr": "Genel izleyici için bilim, uzay, insan vücudu, hayvanlar, kelimeler ve mucitler.",
     "cats": [
       "science",
       "space",

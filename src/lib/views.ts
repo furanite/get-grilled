@@ -13,6 +13,7 @@ import type { Live } from './edition'
 import type { VoteState } from '../components/Vote'
 import type { LobbyInfo } from './store'
 import type { Division } from './bracket'
+import { photoCredit } from './photos'
 
 /** Everything a screen in the room needs to draw what the projector shows. */
 export interface PublicView {
@@ -46,9 +47,7 @@ const NO_CAT = { id: '', name: '' }
 
 function blankQ<T extends Question | ModeItem>(q: T): T {
   const out = { ...q, q: HIDDEN, a: HIDDEN } as T
-  delete (out as ModeItem).cat
-  delete (out as Question).qAr
-  delete (out as Question).aAr
+  for (const k of ['cat', 'catAr', 'catUr', 'catTr', 'qAr', 'aAr', 'qUr', 'aUr', 'qTr', 'aTr'] as const) delete (out as ModeItem)[k]
   delete out.img
   delete (out as ModeItem).v
   delete (out as ModeItem).k
@@ -57,7 +56,7 @@ function blankQ<T extends Question | ModeItem>(q: T): T {
 
 function noAnswer<T extends Question | ModeItem>(q: T): T {
   const out = { ...q, a: HIDDEN } as T
-  delete (out as Question).aAr
+  for (const k of ['aAr', 'aUr', 'aTr'] as const) delete (out as Question)[k]
   delete (out as ModeItem).v
   return out
 }
@@ -109,10 +108,16 @@ export function publicGame(game: Game, screen: Screen, live: Live | null): Game 
         // Clue by clue: only the clues shown so far; the rest stay as blanks so the count still reads right.
         if (mode === 'clues') {
           const shown = st.shown ?? 1
-          open.q = item.q
-            .split(' | ')
-            .map((s, k) => (k < shown ? s : '…'))
-            .join(' | ')
+          const cut = (text: string) =>
+            text
+              .split(' | ')
+              .map((s, k) => (k < shown ? s : '…'))
+              .join(' | ')
+          open.q = cut(item.q)
+          for (const k of ['qAr', 'qUr', 'qTr'] as const) {
+            const text = item[k]
+            if (text) open[k] = cut(text)
+          }
         }
         return open
       }),
@@ -140,7 +145,22 @@ export function publicGame(game: Game, screen: Screen, live: Live | null): Game 
   return g
 }
 
+/**
+ * Each built-in photo still on show carries its credit line: on the Raspberry Pi the server renames the
+ * pictures for the room's devices (so a file name can't give the answer away), and they can't look it up.
+ */
+function addCredits<T>(v: T, depth = 0): T {
+  if (!v || typeof v !== 'object' || depth > 12) return v
+  if (Array.isArray(v)) return v.map((x) => addCredits(x, depth + 1)) as T
+  const o = v as Record<string, unknown>
+  const out: Record<string, unknown> = {}
+  for (const [k, x] of Object.entries(o)) out[k] = x && typeof x === 'object' ? addCredits(x, depth + 1) : x
+  const credit = typeof o.img === 'string' ? photoCredit(o.img) : undefined
+  if (credit) out.credit = credit
+  return out as T
+}
+
 /** The view sent to every screen in the room. */
 export function publicView(v: PublicView): PublicView {
-  return { ...v, game: v.game ? publicGame(v.game, v.screen, v.live) : null }
+  return { ...v, game: v.game ? addCredits(publicGame(v.game, v.screen, v.live)) : null }
 }

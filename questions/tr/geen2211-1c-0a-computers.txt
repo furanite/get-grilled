@@ -1,0 +1,261 @@
+# Turkish for geen2211-1c-0a-computers.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: C: Bilgisayarlar ve Programlama
+## 100
+Bilgisayarın monitör, klavye ve fare gibi fiziksel donanımı. :: Donanım
+Bilgisayara ne yapacağını söyleyen programlar. :: Yazılım
+Bilgisayarın genellikle "işlemci" diye anılan parçası. :: CPU (merkezî işlem birimi)
+CPU kısaltmasının açılımı. :: Merkezî işlem birimi (central processing unit)
+0 ya da 1 olan tek bir ikili basamak. :: Bit
+8 bitlik bir grup. :: Bayt (byte)
+Bir bayttaki bit sayısı. :: 8
+Ders slaytlarına göre tek bir karakteri saklamak için gereken yer. :: Bir bayt
+RAM kısaltmasının açılımı. :: Rastgele erişimli bellek (random access memory)
+ROM kısaltmasının açılımı. :: Salt okunur bellek (read-only memory)
+Bilgisayar kapatılınca içindeki her şeyi kaybeden ana bellek. :: RAM
+Fabrikada yazılan ve içeriği yalnızca okunabilen bellek. :: ROM
+Bilgisayara metin yazmak için kullanılan aygıt. :: Klavye
+İmleci kontrol etmek için masada hareket ettirilen işaretleme aygıtı. :: Fare
+Kâğıt bir sayfayı bilgisayara görüntü olarak aktaran aygıt. :: Tarayıcı
+Metin ve resimleri kâğıda basan çıkış aygıtı. :: Yazıcı
+Ses duymak için kulaklara takılan çıkış aygıtı. :: Kulaklık
+LAN, bu tür ağın kısaltmasıdır. :: Yerel alan ağı (local area network)
+WAN, bu tür ağın kısaltmasıdır. :: Geniş alan ağı (wide area network)
+WWW kısaltmasının açılımı. :: World Wide Web (Dünya Çapında Ağ)
+Bir bina, ofis ya da evdeki bilgisayarlardan oluşan ağ. :: LAN
+Bilgisayarın donanımını yöneten ve tüm programlarını çalıştıran yazılım. :: İşletim sistemi
+OS bunun kısaltmasıdır. :: İşletim sistemi (operating system)
+Bilgisayar açılırken işletim sisteminin belleğe yüklenmesine verilen ad. :: Önyükleme (booting)
+GUI kısaltmasının açılımı. :: Grafik kullanıcı arayüzü (graphical user interface)
+CLI kısaltmasının açılımı. :: Komut satırı arayüzü (command line interface)
+Simgeler ve menülerden oluşan arayüz. :: GUI (grafik kullanıcı arayüzü)
+Komut satırının komutunuza hazır olduğunu gösteren kısa ileti. :: İstem (prompt)
+MS Office ya da bir oyun gibi belirli bir iş için yazılmış yazılım. :: Uygulama yazılımı
+Bilgisayar için yazılmış komutlar listesi. :: Program
+CPU'nun doğrudan anladığı ikili sayı kodlarından oluşan dil. :: Makine dili
+C, C++, Python ve Java bu seviyedeki dillere örnektir. :: Yüksek seviyeli diller
+Yüksek seviyeli bir programı makine diline çeviren yazılım. :: Derleyici (compiler)
+Yazdığınız kodu tutan ve derleyiciye girdi olarak verilen dosya. :: Kaynak dosya
+Bir programlama dilinin dil bilgisi kuralları. :: Sözdizimi (syntax)
+IDE kısaltmasının açılımı. :: Tümleşik geliştirme ortamı (integrated development environment)
+Modern bilgisayarlar işlemcinin tüm devresini bu küçük parçaya sığdırır. :: Yonga (çip)
+1946'da tamamlanan ilk büyük ölçekli, genel amaçlı elektronik dijital bilgisayar. :: ENIAC
+İlk bilgisayarların temel bileşen olarak kullandığı elektronik parça. :: Vakum tüpü
+Havayolu rezervasyonu gibi gerçek zamanlı işlem sistemlerini çalıştıran büyük bilgisayarlar. :: Ana bilgisayarlar (mainframe)
+Slaytlarda çeşitli araştırma laboratuvarları için verilen bilgisayar kategorisi. :: Süper bilgisayarlar
+Masaüstü PC'ler, dizüstüler ve akıllı telefonlar bu bilgisayar kategorisindedir. :: Kişisel bilgisayarlar
+Banka hesabınızdan nakit veren, üç harfle bilinen makine. :: ATM
+CPU'nun yaptığı dört temel aritmetik işlem: toplama, çıkarma, çarpma ve bu. :: Bölme
+Başka bir programa eklenip yayılan ve bilgileri silebilen kod. :: Virüs
+Başkalarının bilgisayarlarına ya da güvenli veritabanlarına izinsiz girmek. :: Bilgisayar korsanlığı (hacking)
+Başkasının çalışmasını kendi çalışmanız gibi sunmak. :: İntihal
+Yazılımın başka bir bilgisayarda kullanılmak üzere yasa dışı kopyalanması. :: Yazılım korsanlığı
+Bir problemi çözmek için koda dönüşmeden önceki adım adım plan. :: Algoritma
+Slaytlardaki depolama kapasitesi tablosunda KB diye kısaltılan birim. :: Kilobayt
+Bu şemada verinin girdiği, A ile işaretli bilgisayar parçasını adlandırın. {img:computer-parts.svg} :: Giriş aygıtları
+Bu bilgisayar şemasında B ile işaretli, komutları çalıştıran "beyin" parçasını adlandırın. {img:computer-parts.svg} :: CPU (merkezî işlem birimi)
+## 200
+CPU'nun iki temel görevi: tüm bilgisayar işlemlerini koordine etmek ve bunu yapmak. :: Aritmetik ve mantıksal işlemler
+CPU'nun aritmetiğin aksine yaptığı karşılaştırma işleri. :: Mantıksal işlemler
+CPU içinde o anki komutu ve veriyi tutan yüksek hızlı bellek konumları. :: Yazmaçlar (register)
+İşlemcinin bellekteki her komutu çalıştırmak için attığı ilk adım. :: Komutu getirmek (fetch)
+Her bellek hücresinin bilgi saklanıp yeniden bulunabilsin diye sahip olduğu şey. :: Benzersiz bir adres
+Bir bellek hücresinde saklanan veriye verilen ad. :: Hücrenin içeriği
+Belleğe veriyle birlikte programın da saklanabilmesi. :: Depolanmış program kavramı
+Bir programın komutlarının çalıştırılabilmesi için bulunması gereken yer. :: Ana bellek
+Bir bellek hücresindeki her bitin değerini ayarlamak; eski içeriği yok eder. :: Saklama (storing)
+Bir bellek hücresindeki 0 ve 1 desenini yok etmeden kopyalamak. :: Geri alma (retrieving)
+Elektrik kesilince içeriği kaybolan bellek bu kelimeyle tanımlanır. :: Uçucu (volatile)
+Sabit disk gibi, elektrik kesilince de veriyi koruyan depolama. :: İkincil depolama
+Veriyi ince, dönen bir plaka üzerinde mıknatıslanmış noktalar olarak saklayan sürücü. :: Sabit disk
+CD, DVD ve Blu-ray diskleri okumak için lazer kullanan sürücü. :: Optik sürücü
+USB bağlantı noktasına takılan ve bitleri hapsedilmiş elektronlar olarak saklayan sürücü. :: Flash bellek
+Optik sürücünün okuduğu üç tür disk: CD, DVD ve bu. :: Blu-ray
+Farklı LAN'ların ve bilgisayarların geniş bir coğrafi alanda bağlanması. :: WAN (geniş alan ağı)
+İnternetin grafik arayüzle erişilen, en yaygın kullanılan kısmı. :: World Wide Web
+Bilgi ve kaynak paylaşabilmek için birbirine bağlanmış bilgisayarlar topluluğu. :: Bilgisayar ağı
+Modem bu iki kelimenin kısaltmasıdır. :: Modülatör/demodülatör
+İkili veriyi telefon hatları için analog sinyale çeviren aygıt. :: Modem
+Kablolu TV'yi ve kablolu interneti taşıyan kablo. :: Koaksiyel kablo
+İşletim sisteminin küçük bir kısmı burada saklanır ve bilgisayar açıldığı anda kullanılabilir. :: ROM
+Çok kullanıcılı bir bilgisayarda işletim sistemi bu tür izinden sorumludur. :: Kullanıcı yetkilendirmesi
+DOS ve UNIX kabukları bu tür kullanıcı arayüzüne örnektir. :: Komut satırı arayüzü
+Windows, macOS ve Ubuntu bu tür kullanıcı arayüzüne örnektir. :: Grafik kullanıcı arayüzü
+Uygulama yazılımı almadan önce işletim sistemiyle ve bununla uyumlu olduğunu kontrol edin. :: Bilgisayar donanımı
+Makine dilinin bir üst basamağı olan, ikili kodlar yerine adlar kullanan dil. :: Assembly dili
+Makine dili bunun türüne göre değişir. :: CPU
+Belirli bir makineye bağlı olmayan dil böyle tanımlanır. :: Makineden bağımsız
+Derleyicinin ürettiği makine dili komutlarından oluşan dosya. :: Nesne dosyası (object file)
+Nesne dosyalarını birleştirip çalıştırılabilir program oluşturan yazılım. :: Bağlayıcı (linker)
+Bağlayıcının oluşturduğu, çalışmaya hazır program dosyası. :: Çalıştırılabilir dosya (executable)
+Derleyici, bağlayıcı, yükleyici ve hata bulma araçlarını bir araya getiren yazılım paketi. :: IDE
+Slaytlarda Visual Studio, MATLAB ve LabVIEW buna örnek olarak verilir. :: Yazılım
+Ampul için yaklaşık 1,000 başarısız deneme yapan, slaytlarda başarısızlığın sürecin parçası olduğunu göstermek için anılan mucit. :: Thomas Edison
+İlk elektronik bilgisayarın 1930'ların sonunda yapıldığı yer. :: Iowa State Üniversitesi
+John Atanasoff ilk elektronik bilgisayarı bu ortağıyla yaptı. :: Clifford Berry
+ENIAC'ın tamamlandığı yıl. :: 1946
+ENIAC yaklaşık bu kadar ton ağırlığındaydı. :: 30
+Bir ağdaki diğer bilgisayarlara kendini kopyalayarak ağı bozan virüs. :: Solucan (worm)
+Bir bilgisayar veritabanındaki bilgileri tahrif ederek yasa dışı para elde etmek. :: Bilgisayar dolandırıcılığı (bilgisayar hırsızlığı)
+Programcıların hassas kişisel verileri gördüklerinde saygı göstermesi gereken hak. :: Mahremiyet
+Çalıştığından emin olmak için bir programı farklı veri kümeleriyle çalıştırmak. :: Test etme
+Bitmiş bir programı sonradan bulunan hataları gidermek için değiştirmek. :: Bakım
+Yazılım geliştirme yönteminde girdileri, çıktıları ve kısıtları belirleyen adım. :: Problemi analiz etme
+Yazılım geliştirme yönteminde adım adım iyileştirmeyle birlikte "Algoritmayı tasarla" altında yer alan kontrol. :: Masa başı kontrol (desk check)
+Bir algoritmanın her adımını daha küçük, daha ayrıntılı adımlara bölmek. :: Adım adım iyileştirme
+Milden kilometreye vaka çalışmasında girdi budur. :: Mil cinsinden mesafe
+Milden kilometreye vaka çalışmasında çıktı budur. :: Kilometre cinsinden mesafe
+Bu bilgisayar şemasında C ile işaretli, elektrik varken çalışan programları ve verileri tutan parçayı adlandırın. {img:computer-parts.svg} :: Ana bellek (RAM)
+Bu bilgisayar şemasında E ile işaretli, elektrik kesildikten sonra da veriyi tutan parçayı adlandırın. {img:computer-parts.svg} :: Depolama (ikincil depolama)
+## 300
+Ders vaka çalışmasında kullanıldığı şekliyle bir mildeki kilometre sayısı. :: 1.609
+Milden kilometreye programının formülü: kilometre = ___ × mil. :: 1.609
+Yazılım geliştirme yönteminin ilk adımı. :: Problem gereksinimlerini belirlemek
+Yazılım geliştirme yönteminin son adımı. :: Programın bakımını yapmak ve güncellemek
+Yazılım geliştirme yönteminin altı adımı sırasıyla: gereksinimler, analiz, tasarım, ___, test, bakım. :: Gerçekleştirme (implementation)
+Değişkenler belirleyip aralarındaki ilişkileri formüllerle ifade etmeye verilen ad. :: Soyutlama
+Her algoritma adımını programlama dili deyimlerine dönüştüren adım. :: Gerçekleştirme (implementation)
+Bir problemi daha küçük alt problemlere bölmek, bunu tasarlamanın parçasıdır. :: Algoritma
+CPU'nun her komut için attığı beş adım: getir, yorumla, veriyi al, ___, kontrol sinyalleri gönder. :: Veriyi işle
+Komutu getirdikten sonra işlemci ne yapılacağına karar vermek için bunu yapar. :: Yorumlar (kodunu çözer)
+Sonuçları göstermek ya da veriyi belleğe saklamak, CPU bunları gönderdiğinde yapılır. :: Kontrol sinyalleri
+Farklı bilgisayarlarda bellek hücresi başına bunların sayısı farklı olabilir. :: Bayt
+Bir bellek hücresi bir program komutu ya da bunu tutabilir. :: Veri
+Bellekte saklanan programı değiştirmek bunu değiştirir. :: Bilgisayarın ne yaptığı (işleyişi)
+RAM, programlar ve veriler ___ sırada onlara geçici depolama sağlar. :: İşlenirken
+ROM başlangıç komutlarını ve bu tür bilgileri tutar. :: Kritik bilgiler
+Bilgisayarların ikincil depolamaya ihtiyaç duymasının iki ana nedeni: elektrik kesilince veriyi korumak ve bu. :: Daha fazla depolama alanı
+Sabit diskin mıknatıslanmış noktaları bu çemberler üzerinde dizilir. :: İzler (track)
+İlk modemler saniyede yalnızca bu kadar bit iletiyordu. :: 300
+Slaytlara göre bugünün modemleri saniyede bu kadar megabitin üzerinde iletebilir. :: 150
+Kablosuz ve uydu bağlantıları bu tür internet erişimine benzer veri hızları sağlar. :: Kablolu
+İşletim sistemi program çıktısını bu aygıtlara iletir. :: Ekran, yazıcı veya diğer çıkış aygıtları
+İşletim sistemi verileri buradan okur ve buraya yazar. :: İkincil depolama
+İşletim sistemi çalışan her programa bellek, işlemci zamanı ve bunları verir. :: Diğer kaynaklar
+İşletim sistemi giriş aygıtlarından veri toplar ve bunlara verir. :: Çalışan programlar
+İşletim sisteminin altı görevinden biri bu kişiyle iletişim kurmaktır. :: Kullanıcı
+Belleğe yüklenmeden önce işletim sisteminin geri kalanı genellikle burada bulunur. :: Bir diskte
+Uygulama yazılımı genellikle bilgisayarın bu kısmına kurulur. :: Sabit disk
+Yüksek seviyeli diller cebirsel ifadeleri bu dilden alınan sembollerle birleştirir. :: İngilizce
+Assembly dili makine dilinden daha okunaklıdır, çünkü bunlara ad verilebilir. :: Değişkenler (bellek hücreleri)
+Programları uzun ikili sayılar olarak yazmak, ilk programlamayı böyle yapıyordu. :: Çok zor
+Dersin, ikili kodlara göre programlamayı çok kolaylaştırdığını söylediği dil. :: C (yüksek seviyeli diller)
+Bir programı girme, çevirme ve çalıştırmada kaynak dosya önce bu programa gider. :: Derleyici
+Derleyicinin çıktısı sonra bu programa gider. :: Bağlayıcı (linker)
+Çalıştırılabilir dosyayı çalıştırmak için belleğe kopyalayan program. :: Yükleyici (loader)
+Derleyici sözdizimi hataları bulursa nesne dosyası yerine bu üretilir. :: Hata mesajları listesi
+Dil bilgisi kurallarını çiğnediği için başarısız olan programda bu tür hata vardır. :: Sözdizimi hatası
+Slaytlardaki otomatik elektrikli süpürge, bu çizimin program mantığını nasıl gösterdiğini anlatmak için kullanılır. :: Akış şeması
+Adım adım yaklaşım problem çözmeye yardım eder ama bunu garanti etmez. :: Her seferinde doğru bir çözüm
+Slaytlara göre bilgisayarlarla iletişim kurabilmemiz için program yazmamızı sağlayan şey. :: Programlama dilleri
+Edison ilk iki işinden bu yüzden kovuldu. :: Verimsiz olduğu için
+İntihalin cezaları ağırdır, çünkü bu tür bir uygulamadır. :: Hileli (sahtekârca)
+Yazılım korsanlığı bilgisayara bunun bulaşma ihtimalini artırır. :: Virüs
+Bilgisayar dolandırıcılığı para cezasına ya da buna yol açabilir. :: Hapis cezası
+Hesap bilgilerini gizli tutmak slaytlarda "Bilgisayar kaynağının kötüye kullanımı: hesap bilgilerinin ___" başlığı altında geçer. :: Gizliliği
+Saatler, cep telefonları, GPS sistemleri ve kameralar bilgisayar yongası içerir, çünkü yongalar küçük ve böyledir. :: Uygun fiyatlı
+Otel, havayolu ve araç kiralama şirketlerinin rezervasyon sistemleri bu bilgisayarlarda çalışır. :: Ana bilgisayarlar (mainframe)
+Mikrodalga fırınlar ve otomobiller, hayatın neredeyse her alanının bunlara bağlı olduğunun kanıtı olarak verilir. :: Bilgisayarlar
+Kilobayt, megabayt, gigabayt ve terabayt bunu ölçmek için kullanılan birimlerdir. :: Depolama kapasitesi
+Bir kilobayt yaklaşık bu kadar bayttır. :: 1,024 (2 üzeri 10; yaklaşık 1,000)
+## 400
+Slaytlardaki su faturası örneğinde 1. adımda girilen girdi verisi. :: Sayaç okumaları
+Slaytlardaki şemada bellek birimi: her birinin adresi olan bunların dizisi. :: Bellek hücreleri
+Programı verisiyle aynı bellekte saklayan bilgisayar, slaytlarda adı geçen bu kavramı izler. :: Depolanmış program kavramı
+Bir bellek hücresini art arda iki kez okumak aynı değeri verir, çünkü geri alma bunu yapmaz. :: İçeriği yok etmek
+9 tutan bir bellek hücresine 5 yazmak: 9'a ne olur? :: Yok olur (üzerine yazılır)
+CPU'da o anki komutun çok yüksek hızda geçici tutulduğu kısım. :: Yazmaç (register)
+Ana bellek bu iki türde gelir. :: RAM ve ROM
+Akıllı telefon, süper bilgisayar ve ana bilgisayar: hava tahmini için kullanılanı. :: Süper bilgisayar
+Slaytlarda ATM, bu tür bilgisayarın terminaline örnek verilir. :: Ana bilgisayar (mainframe)
+ENIAC 30 fit'e bu kadar fitlik bir alanı kaplıyordu. :: 50
+İlk elektronik bilgisayar bu on yılda yapıldı. :: 1930'lar
+Su faturası şemasında faturayı hesaplamak için bellekte saklanan program bu dilde yazılmıştır. :: Makine dili
+Kelime işlemcinin, işletim sisteminin aksine olduğu yazılım türü. :: Uygulama yazılımı
+Belirli bir CPU'nun anladığı, standart olmayan dil. :: Makine dili
+Yüksek seviyeli dildeki program derlenmeden önce böyle adlandırılır. :: Kaynak kod
+Bağlayıcı, nesne dosyaları arasındaki bunları çözdükten sonra çalıştırılabilir dosyayı oluşturur. :: Çapraz başvurular
+Bağlayıcının derleyiciden ihtiyaç duyduğu dosya. :: Nesne dosyası
+IDE, derleyici ve bağlayıcının yanı sıra hata bulma araçları ve yürütmeyi başlatan bu programı içerir. :: Yükleyici (loader)
+Vaka çalışmasında "mesafeyi dönüştür" adımını iyileştirmek bu ayrıntıyı ekler. :: Km cinsinden mesafe, mil cinsinden mesafenin 1.609 katıdır
+Vaka çalışmasının üç algoritma adımı: mili al, dönüştür ve bu. :: Mesafeyi kilometre olarak göster
+Mil programını doğrulamak için birkaç test değeri kullanmak bu adımdır. :: Test etme
+Tıbbi hizmet örneğinde akış şeması bunu gösterir. :: Bir sürecin mantığı (bir karar dizisi)
+Disiplinli bir yaklaşım programların okunmasını, anlaşılmasını ve bunun yapılmasını kolaylaştırır. :: Bakımı
+Önceden fark edilmemiş hataları gideren yazılım geliştirme adımı. :: Bakım
+Slaytlara göre üstün problem çözücüler bundan cesaretlerini kaybetmez. :: İlk başarısızlıklar
+Gizli sağlık kayıtlarını kişisel çıkarı için kullanan programcı bunu çiğner. :: Mesleki etik
+Bir arkadaşın programını kopyalayıp değişken adlarını değiştirerek teslim etmek. :: İntihal
+Arkadaşınızın satın aldığı ücretli bir programı lisanssız olarak kendi dizüstünüze kurmak. :: Yazılım korsanlığı
+Slaytlar "Bilgisayar Korsanlığı" başlığı altında iki tür zararlı kod sayar: virüs ve bu. :: Solucan (worm)
+İşletim sisteminin geri kalanını diskten yüklemeye başlayan kısmı. :: ROM'daki önyükleme komutları
+Ortak kullanılan bir bilgisayarda kullanıcı adı ve şifre isteyen işletim sistemi özelliği. :: Kullanıcı yetkilendirmesi
+İşletim sistemi olmayan bir bilgisayar açıldığında bunu yapamaz. :: Önyükleme (program yükleyip çalıştırma)
+CPU, monitör ve yazıcının ait olduğu bilgisayar bileşeni. :: Donanım
+Not Defteri, MATLAB ve bir web tarayıcısının ait olduğu bilgisayar bileşeni. :: Yazılım
+LCD ekran bu tür bir aygıttır. :: Çıkış aygıtı
+Tarayıcı (scanner) bu tür bir aygıttır. :: Giriş aygıtı
+Sabit disk bu tür bir aygıttır. :: Depolama aygıtı (ikincil depolama)
+Modem, telefon hattından göndermeden önce dijital veriye bunu yapar. :: Modüle eder (analog sinyale çevirir)
+Modem, aldığı analog sinyale bunu yapar. :: Demodüle eder (yeniden dijital veriye çevirir)
+Birkaç şehirdeki ofislerin LAN'larını birleştiren ağ bu türdendir. :: WAN
+Evinizdeki dizüstü ve yazıcının bağlı olduğu Wi-Fi bu tür ağı oluşturur. :: LAN
+Tek bir bitin alabileceği farklı değer sayısı. :: 2
+Slaytlardaki bellek şemasında 4 numaralı adreste saklanan içerik. :: H
+4 bayttaki bit sayısı. :: 32
+64 bitteki bayt sayısı. :: 8
+Derleyiciler bir programı çalışabilmesinden önce bunlar için denetler. :: Sözdizimi hataları
+Slaytlardaki 0'dan 999'a adresli bellek şemasında bellek hücresi sayısı. :: 1,000
+Her algoritma adımını bir C deyimi olarak yeniden yazmak bu adıma aittir. :: Gerçekleştirme (implementation)
+Slaytlar, programcıların finans, sağlık ve bununla ilgili büyük veritabanlarına erişebileceği konusunda uyarır. :: Kişisel bilgiler
+C, C++ ve Python'un assembly'nin aksine ait olduğu bilgisayar dili türü. :: Yüksek seviyeli
+## 500
+Ders slaytlarındaki yazılım geliştirme yönteminin adım sayısı. :: 6
+Geliştirme yönteminde masa başı kontrolün yapıldığı adım. :: Algoritmanın tasarımı
+CPU'da komutu yorumlama ile veriyi işleme arasındaki adım. :: Komutun ihtiyaç duyduğu veriyi almak
+Bir hücrenin bit desenini işlenmek üzere başka yere kopyalama işlemi. :: Geri alma (retrieving)
+Bir bilgisayarın işleyişi yalnızca bunu yaparak değiştirilebilir. :: Belleğe farklı bir program saklamak
+İşletim sisteminin geri kalanını diskten yükleme komutlarını tutan bellek. :: ROM
+Çevirme ve çalıştırma sırası: derleyici, bağlayıcı, sonra bu. :: Yükleyici (loader)
+Derleyicinin çalışmasının iki olası çıktısı: bir nesne dosyası ya da bu. :: Hata mesajları
+Programları her yeni CPU türü için aynı kodun yeniden yazılmasını gerektiren dil. :: Makine dili
+Slaytlardaki "lw $t1, 4($2)" örneğinin dil seviyesi. :: Assembly dili
+Slaytlardaki "temp = v[k]; v[k] = v[k+1]; v[k+1] = temp;" örneğinin dil seviyesi. :: Yüksek seviyeli dil
+Modern bilgisayarın işlemcisi tek bir yongaya sığabilir; ilk bilgisayarlar ise bunları kullanırdı. :: Vakum tüpleri
+Slaytlardaki 30'a 50 fitlik ölçüden ENIAC'ın fit kare cinsinden kapladığı alan. :: 1,500
+Slaytlarda adı geçen ilk elektronik bilgisayarın yapımcıları: Dr. John ___ ve Clifford Berry. :: Atanasoff
+150 megabitlik bir modemin hızı, saniyede 300 bitlik ilk modemlere göre yaklaşık bu kadar kat fazladır. :: 500,000
+Kablolu internetin koaksiyel kablodaki yüzlerce kanaldan kullandığı kanal sayısı. :: İki
+Slaytlarda kablolu internet erişimi çift yönlü ve böyle tanımlanır. :: Yüksek hızlı
+Mil vaka çalışmasında 10 mil bu kadar kilometreye dönüşür. :: 16.09
+Mil vaka çalışmasında 100 mil bu kadar kilometreye dönüşür. :: 160.9
+İkili anlamda 1 kilobayttaki bayt sayısı. :: 1,024
+İkili anlamda 1 kilobayttaki bit sayısı. :: 8,192
+İkili anlamda 1 megabayttaki bayt sayısı. :: 1,048,576
+Slaytlardaki depolama kapasitesi tablosuna göre 1 gigabayttaki kilobayt sayısı. :: 1,048,576 (2 üzeri 20)
+Karakter başına bir baytla 10 karakterlik bir adı saklamak için gereken bit sayısı. :: 80
+Slaytlardaki altı işletim sistemi görevinden biri, buraya veri erişmek ya da yazmaktır. :: İkincil depolama
+Yalnızca çok kullanıcılı bilgisayarlar için sayılan işletim sistemi görevi. :: Kullanıcı yetkilendirmesi
+Bir istem gösterip yazılan komutları bekleyen arayüz. :: Komut satırı arayüzü
+Slaytlarda "simgeler ve menülerden oluşan bir sistem" ile eşleştirilen arayüz türü. :: Grafik kullanıcı arayüzü
+Analiz problemi bunların bir listesine dönüştürür, ilişkileri de formüllerle ifade edilir. :: Değişkenler
+Kök problemi belirleyip önemsiz yönleri ayıklayan geliştirme adımı. :: Problem gereksinimlerini belirlemek
+Çıktı biçimini belirleyen geliştirme adımı. :: Analiz
+Hangisi önce gelir: masa başı kontrol mü, gerçekleştirme mi? :: Masa başı kontrol
+Hangisi önce gelir: bağlama mı, derleme mi? :: Derleme
+Bir banka programcısının birçok hesaptan kuruşları sessizce kendi hesabına aktarmasındaki etik sorun. :: Bilgisayar dolandırıcılığı (bilgisayar hırsızlığı)
+Virüs ile solucan arasındaki fark tek kelimeyle: solucan bunun üzerinden yayılır. :: Ağ
+Mahremiyet, bilgisayar dolandırıcılığı, korsanlık, intihal ve yazılım korsanlığı slaytlarda bu başlık altındadır. :: Programcılar için mesleki etik
+Dersin haritalardaki mesafelerle ilgili vaka çalışmasının adı. :: Milden kilometreye dönüştürme
+USB belleğin ait olduğu sürücü türü. :: Flash bellek
+Depolanmış program fikrine göre bellek hem veriyi hem de bunları içerebilir. :: Program komutları
+CPU bu adımdan sonra diğer bileşenlere koordine edici kontrol sinyalleri gönderir. :: Veriyi işleme
+Slaytlar belleği her birinin benzersiz bir adresi olan bunların dizisine benzetir. :: Depolama konumları (bellek hücreleri)
+Kişisel bilgisayar, ana bilgisayar ve süper bilgisayar: büyük gerçek zamanlı işlem sistemlerinin kullandığı. :: Ana bilgisayar (mainframe)
+ROM içeriğinin fabrikada bir kez yazılmasını tanımlayan kelime. :: Kalıcı olarak yakılmış (burned in)
+Slaytlardaki "Girme, Çevirme ve Çalıştırma" şemasında kaynak dosya ile nesne dosyasının biçimleri. :: Metin ve ikili
+Dahili ve uçucu olan depolama: ana bellek mi, ikincil depolama mı? :: Ana bellek
+Bilgisayar dilleri slaytlarında C'nin tanımlandığı dil türü. :: Yüksek seviyeli dil
+Slaytlardaki iki yazılım kategorisi: işletim sistemi ve bu. :: Uygulama yazılımı
+Çalıştırılabilir makine dili programı bu yazılım tarafından oluşturulur. :: Bağlayıcı (linker)
+Su faturası şemasında CPU, hesaplanan sonuçları fatura olarak çıkmadan önce buraya gönderir. :: Bellek
+İkili anlamda 1 megabayttaki bit sayısı. :: 8,388,608

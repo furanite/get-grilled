@@ -1,0 +1,257 @@
+# Arabic for geen2211-1c-7-functions.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: C: الدوال
+## 100
+في C، جزء من البرنامج ينفّذ مهمة محددة وواضحة كلما استُدعي. :: الدالة (Function)
+في C، الدالة التي يبدأ منها تنفيذ كل برنامج. :: main
+في C، اسم الدالة A عندما تستدعي الدالة A الدالة B. :: الدالة المستدعِية (Caller)
+في C، اسم الدالة B عندما تستدعي الدالة A الدالة B. :: الدالة المستدعاة (Called)
+في C، الجملة التي ترسل قيمة من الدالة إلى من استدعاها. :: return
+في C، نوع الإرجاع لدالة لا تعيد شيئًا. :: void
+في C، القيم المكتوبة بين قوسي استدعاء الدالة. :: الوسائط (المعاملات الفعلية Actual parameters)
+في C، المتغيرات المذكورة في السطر الأول من تعريف الدالة. :: المعاملات الشكلية (Formal parameters)
+في C، جزءا تعريف الدالة: السطر الأول وهذا. :: جسم الدالة (Body)
+في C، تصريح يخبر المترجم باسم الدالة ونوع إرجاعها وأنواع معاملاتها قبل ظهور تعريفها. :: النموذج الأولي للدالة (Function prototype)
+في C، علامة الترقيم التي تنهي النموذج الأولي للدالة. :: الفاصلة المنقوطة
+في C، عدد القيم التي يمكن أن ترسلها الدالة بجملة return. :: قيمة واحدة
+في C، دالة تستدعي نفسها. :: دالة تعاودية (Recursive)
+في C، متغيرات تُعرَّف داخل دالة ولا تُعرف إلا فيها. :: المتغيرات المحلية (Local)
+في C، متغيرات تُعرَّف خارج كل الدوال، حتى خارج main. :: المتغيرات العامة (Global)
+في C، الجزء من البرنامج الذي يمكن فيه استخدام المتغير. :: النطاق (Scope)
+في C، تمرير نسخة من قيمة الوسيط إلى الدالة. :: الاستدعاء بالقيمة (Call by value)
+في C، تمرير عنوان المتغير الأصلي كي تستطيع الدالة تغييره. :: الاستدعاء بالمرجع (Call by reference)
+في C، الطريقة الوحيدة لتمرير المعاملات التي تدعمها لغة C مباشرة. :: الاستدعاء بالقيمة (Call by value)
+في C، اللغة القريبة التي تذكر الشرائح أنها تدعم الاستدعاء بالمرجع مباشرة. :: C++
+في C، ملفات تنتهي بـ .h وتحوي النماذج الأولية لدوال المكتبات. :: ملفات الترويسة (Header files)
+في C، الموجِّه الذي يحمّل ملف ترويسة. :: #include
+في C، ملفا الترويسة القياسيان اللذان تذكرهما شرائح الدوال مثالًا على ترويسات تحوي نماذج دوال المكتبات. :: <stdlib.h> و<math.h>
+في C، الأداة التي تعالج الأسطر التي تبدأ بـ # قبل ترجمة الشيفرة. :: المعالج المسبق (Preprocessor)
+في C، اسم الأوامر مثل #include و#define. :: موجِّهات المعالج المسبق (Preprocessor directives)
+في C، موجِّه المعالج المسبق الآخر، غير #include، الذي تقول الشرائح إنه سيُدرس. :: #define
+في C، السطر الذي يحمّل ملف الترويسة الخاص بك المسمى my.h. :: #include "my.h"
+في C، السطر الذي يحمّل الترويسة القياسية stdio.h. :: #include <stdio.h>
+في C، دالة مكتبة math.h التي تحسب الجذر التربيعي. :: sqrt
+في C، دالة مكتبة stdio.h التي تطبع مخرجات منسّقة. :: printf
+في C، عدد الدوال المسماة main التي يجب أن يحويها كل برنامج. :: واحدة بالضبط
+في C، هل يجوز تعريف دالة داخل دالة أخرى؟ :: لا (كل التعريفات منفصلة)
+في C، اسم الحالة التي تستدعي فيها A الدالة B بينما تستدعي B الدالة C. :: استدعاءات الدوال المتداخلة (Nested calls)
+في C، ما تفعله أولًا الدالة المستدعاة أخيرًا في سلسلة استدعاءات متداخلة. :: تعود (Returns)
+في C، إخفاء التفاصيل الداخلية للدالة عن الشيفرة التي تستخدمها. :: التجريد (Abstraction)
+في C، وصف البرنامج المبني من دوال منفصلة تؤدي كل منها مهمة واحدة. :: نمطي (Modular)
+في C، المكان الذي تُكتب فيه عادةً النماذج الأولية للدوال في البرنامج. :: في البداية، قبل كل الدوال (ومنها main)
+في C، أول عنصر في تعريف الدالة، قبل اسمها. :: نوع القيمة المعادة
+في C، نوع المتغير الذي يكون عليه معامل الدالة داخل تلك الدالة. :: محلي
+في C، اللحظة التي تتوقف فيها المتغيرات المحلية للدالة عن الوجود. :: عندما تعود الدالة
+في C، الجملة التي تستدعي myfunc على radius وتخزّن الناتج في area. :: area = myfunc(radius);
+في C، نوع الإرجاع لـ float myfunc(float r). :: float
+في C، عدد معاملات int gcd(int A, int B). :: 2
+في C، الجزء الاختياري من النموذج الأولي الذي يتجاهله المترجم. :: أسماء المعاملات
+في C، النموذج الأولي لـ void div7(int number) مكتوبًا بلا اسم المعامل. :: void div7(int);
+في C، مهمتا جملة return: إعادة قيمة وهذه. :: إنهاء الدالة (إعادة التحكم إلى المستدعي)
+في C، نوع الإرجاع الذي يجب أن تكون عليه الدالة لتستخدم return; وحدها بلا قيمة. :: void
+في C، علامة الترقيم التي تفصل بين الوسائط في استدعاء الدالة. :: الفواصل
+في C، دالة مكتبة stdio.h التي تقرأ مدخلات منسّقة. :: scanf
+في C، اسم الدوال الجاهزة مثل sqrt وprintf. :: دوال المكتبات (Library functions)
+## 200
+في C، مخرجات int sq(int x) { return x * x; } مع printf("%d", sq(4));. :: 16
+في C، مخرجات int add(int a, int b) { return a + b; } مع printf("%d", add(3, 9));. :: 12
+في C، القيمة التي تعيدها دالة gcd صحيحة لـ gcd(12, 18). :: 6
+في C، القيمة التي تعيدها myfunc(1.0) عندما تعيد myfunc القيمة 3.14159 * r * r. :: 3.14159
+في C، القيمة التي تعيدها fact(5) لدالة المضروب. :: 120
+في C، قيمة ncr(5, 2) محسوبة بالصيغة fact(n) / fact(r) / fact(n - r). :: 10
+في C، مخرجات void hi(void) { printf("Hi"); } عندما تنفّذ main الاستدعاءين hi(); hi();. :: HiHi
+في C، مخرجات int twice(int x) { return 2 * x; } مع printf("%d", twice(twice(3)));. :: 12
+في C، مخرجات int f(int x) { return x + 1; } مع printf("%d", f(f(f(0))));. :: 3
+في C، هل f(g(x) + y) استدعاء صحيح؟ :: نعم (المعاملات الفعلية قد تكون تعابير)
+في C، قاعدة مطابقة المعاملات الفعلية مع المعاملات الشكلية. :: واحد لكل واحد، بحسب الموضع
+في C، القيمة التي يستقبلها معامل float عندما يمرّر الاستدعاء العدد int 7. :: 7.0 (يُحوَّل تلقائيًا)
+في C، القيمة التي يستقبلها معامل int عندما يمرّر الاستدعاء 7.9. :: 7 (يُحذف الكسر)
+في C، مخرجات void change(int x) { x = 99; } مع int a = 5; change(a); printf("%d", a);. :: 5
+في C، مخرجات int change(int x) { x = x / 2; return x; } مع int a = 10, b = change(a); printf("%d %d", a, b);. :: 10 5
+في C، سبب بقاء x وy عند المستدعي دون تغيير بعد استدعاء دالة interchange(x, y) التي تبادل معاملَيها int. :: الاستدعاء بالقيمة: تبادل نسختين فقط
+في C، ما تطبعه دالة الشرائح void div7(int n) عند div7(50). :: 50 not divisible by 7
+في C، القيمة التي تعيدها دالة الشرائح int div7(int n)، التي تجعل flag = 0 عندما n % 7 == 0 و1 فيما عدا ذلك، عند div7(42). :: 0
+في C، المخرجات عند وجود المتغير العام int A = 1; والدالة void myProc(void) { A = 2; }، ثم تستدعي main الدالة myProc() وتطبع A. :: 2
+في C، المخرجات عند وجود المتغير العام int A = 1; والدالة void myProc(void) { int A = 2; }، ثم تستدعي main الدالة myProc() وتطبع A. :: 1
+في C، أثر المتغير المحلي على متغير عام بالاسم نفسه داخل كتلته. :: يحجبه (يخفيه)
+في C، المعامل الشكلي المكتوب لمصفوفة int اسمها A في ترويسة الدالة. :: int A[]
+في C، طريقة كتابة وسيط المصفوفة في استدعاء الدالة. :: اسمها فقط، بلا أقواس مربعة
+في C، ما يفعله المترجم بالعدد 100 في المعامل float x[100]. :: يتجاهله
+في C، القيمة التي يمثلها اسم المصفوفة عند تمريره إلى دالة. :: عنوان أول عنصر فيها
+في C، صحيح أم خطأ: الدالة التي تغيّر عناصر معامل مصفوفة تغيّر مصفوفة المستدعي. :: صحيح
+في C، ما تطبعه دالة الشرائح compute_and_print_itax لدخل قدره 40000. :: Income tax = Nil
+في C، مخرجات int sign(int x) { if (x > 0) return 1; if (x < 0) return -1; return 0; } مع printf("%d", sign(-8));. :: -1
+في C، مخرجات void div7(int n) { if (n % 7 == 0) printf("yes"); else printf("no"); } مع div7(49);. :: yes
+في C، النموذج الأولي لدالة gcd تأخذ عددين int وتعيد int. :: int gcd(int, int);
+في C، الضريبة التي تحسبها دالة الشرائح compute_and_print_itax بالصيغة 0.1*(income-50000) لدخل قدره 55000. :: 500
+في C، موضع main() عادةً في ملف لا يستخدم نماذج أولية. :: في الأخير، بعد الدوال التي تستدعيها
+في C، قيمة test التي تعيدها دالة الشرائح int prime(int x) عندما x = 9. :: 1 (ليس أوليًا)
+في C، قيمة circle_area(2.0) عندما تجعل circle_area قيمة radius = d/2.0 وتعيد 3.14*radius*radius. :: 3.14
+في C، مخرجات int cube(int n) { return n * n * n; } مع printf("%d", cube(3));. :: 27
+في C، مخرجات double half(double x) { return x / 2; } مع printf("%.1f", half(5));. :: 2.5
+في C، مخرجات int half(int x) { return x / 2; } مع printf("%d", half(5));. :: 2
+في C، مخرجات int f(void) { return 1; printf("X"); return 2; } مع printf("%d", f());. :: 1
+في C، القيمة التي تعيدها double area(double r) { return (3.14*r*r); } عند area(10.0). :: 314.0
+في C، مخرجات int isEven(int n) { return n % 2 == 0; } مع printf("%d", isEven(10));. :: 1
+في C، قيمة sqrt(49.0). :: 7.0
+في C، مخرجات int sum(int a, int b) { return a + b; } مع printf("Sum = %d", sum(sum(1, 2), 3));. :: Sum = 6
+في C، قيمة ncr(7, 0) باستخدام fact في الشرائح، التي تترك حلقتها for (i=1; i<=n; i++) القيمة temp = 1 عندما n تساوي 0. :: 1
+في C، القيمة التي يأخذها b من b = change(a) عندما a = 7 ودالة الشرائح int change(int x) تنفّذ x = x / 2 وتعيد x. :: 3
+في C، كم مرة تستدعي main الدالة ncr في حلقة الشرائح for (i=1; i<=m; i+=2) عندما m = 5. :: 3 (i = 1, 3, 5)
+في C، مخرجات void show(int n) { printf("%d", n); n = n + 1; printf("%d", n); } مع int a = 4; show(a); printf("%d", a);. :: 454
+في C، مخرجات int sum(int n) { int s = 0, i; for (i = 1; i <= n; i++) s += i; return s; } مع printf("%d", sum(4));. :: 10
+في C، مخرجات void line(int n) { int i; for (i = 0; i < n; i++) printf("-"); } مع line(3); line(2);. :: ----- (5 شرطات)
+في C، مخرجات float myfunc(float r) { float a; a = 3.14159 * r * r; return a; } مع printf("%.2f", myfunc(3));. :: 28.27
+في C، مخرجات int f(int x) { return x * 10; } مع printf("%d", f(2) + f(3));. :: 50
+## 300
+في C، مخرجات int fact(int n) { int t = 1, i; for (i = 1; i <= n; i++) t *= i; return t; } مع printf("%d", fact(6));. :: 720
+في C، قيمة ncr(6, 3) محسوبة بالمضروبات. :: 20
+في C، مخرجات int isPrime(int x) { int i; for (i = 2; i * i <= x; i++) if (x % i == 0) return 0; return x > 1; } مع printf("%d%d%d", isPrime(1), isPrime(9), isPrime(13));. :: 001
+في C، شرط حلقة while في دالة الشرائح int prime(int x) الذي يجعلها تواصل تجربة القواسم. :: (i <= sqrt(x)) && (test == 0)
+في C، مخرجات int f(int n) { if (n == 0) return 0; return n + f(n - 1); } مع printf("%d", f(5));. :: 15
+في C، ضريبة الدخل التي تحسبها دالة الشرائح compute_and_print_itax لدخل قدره 100000. :: 9000 (0.2*(100000-60000)+1000)
+في C، عدد جمل return; التي تستخدمها دالة الشرائح compute_and_print_itax لإنهاء الدالة مبكرًا. :: 3
+في C، الأعداد التي يعدّها برنامج الأعداد الأولية في الشرائح (j من 3 ما دام j <= numb) أولية عندما يقرأ numb = 10. :: 3 و5 و7
+في C، قيمة test التي تعيدها دالة الشرائح prime(x) عندما x = 25. :: 1
+في C، كم مرة يُنفَّذ جسم حلقة while في دالة الشرائح prime(x) عندما x = 7. :: 1 (فقط i = 2، لأن 3 > sqrt(7))
+في C، مخرجات void square(int x[], int n) { int i; for (i = 0; i < n; i++) x[i] *= x[i]; } مع int A[] = {1, 2, 3}; square(A, 3); printf("%d", A[2]);. :: 9
+في C، مخرجات void f(int a[], int b) { a[2] = 10; b = 10; } مع int A[] = {1, 2, 3}, B[] = {1, 2, 3}; f(A, B[2]); printf("%d %d", A[2], B[2]);. :: 10 3
+في C، سبب أن تمرير اسم مصفوفة إلى دالة يعمل كالاستدعاء بالمرجع. :: الدالة تستقبل عنوان بداية المصفوفة
+في C، مخرجات int minimum(int x[], int n) { int m = 99999, i; for (i = 0; i < n; i++) if (x[i] < m) m = x[i]; return m; } مع int A[] = {7, 3, 9}; printf("%d", minimum(A, 3));. :: 3
+في C، مخرجات printf("%.1f", average(3, x)); حيث تعيد average متوسط مصفوفة float هي x = {2, 4, 9}. :: 5.0
+في C، مخرجات int f(int x) { return x * 2; } int g(int x) { return f(x) + 1; } مع printf("%d", g(f(3)));. :: 13
+في C، سبب أن الدالة التي تعمل على مصفوفة تأخذ عادةً معاملًا للحجم أيضًا. :: لا تستطيع معرفة طول المصفوفة من المؤشر
+في C، مخرجات دالة الشرائح int fact(int n) مع printf("%d", fact(3) + fact(4));. :: 30
+في C، ناتج الاستدعاء الثالث لـ int counter(void) { int c = 0; c++; return c; }. :: 1
+في C، سطر النتيجة الذي يطبعه برنامج ncr في الشرائح عندما يقرأ m = 3 وn = 4، ويجمع ncr(n, i) لـ i = 1, 3. :: Result: 8
+في C، المخرجات مع المتغير العام int x = 5; والدالة void f(void) { x++; } عندما تنفّذ main الجمل f(); f(); printf("%d", x);. :: 7
+في C، المخرجات مع المتغير العام int x = 5; والدالة void f(int x) { x++; } عندما تنفّذ main الجمل f(x); printf("%d", x);. :: 5
+في C، مخرجات int f(int a, int b) { return a - b; } مع int x = 3, y = 8; printf("%d", f(y, x));. :: 5
+في C، مخرجات void p(int n) { if (n == 0) return; printf("%d", n); p(n - 1); } مع p(3);. :: 321
+في C، مخرجات void p(int n) { if (n == 0) return; p(n - 1); printf("%d", n); } مع p(3);. :: 123
+في C، المخرجات مع المتغير العام int A; والدالة void myProc() { int A = 2; printf("%d", A); } عندما تنفّذ main الجمل A = 1; myProc(); printf("%d", A);. :: 21
+في C، مخرجات double area(double r) { return 3.14159 * r * r; } مع printf("%.2f", area(2));. :: 12.57
+في C، سطر F2 الذي تطبعه دالة الشرائح interchange(x, y) عندما تمرّر main القيمتين x = 10 وy = 5. :: F2: x = 5, y = 10
+في C، أثر return; وحدها في منتصف دالة void. :: تنهي الدالة مبكرًا
+في C، مخرجات int f(int x) { if (x > 10) return 1; else if (x > 5) return 2; return 3; } مع printf("%d%d%d", f(20), f(7), f(1));. :: 123
+في C، مخرجات دالة الشرائح void square(int x[], int size) مع int a[] = {2, 3, 4}; square(a, 2); printf("%d", a[1] + a[2]);. :: 13
+في C، مخرجات دالة الشرائح int minimum(int x[], int size)، التي تبدأ من min = 99999، مع int a[] = {40, 15, 8, 22}; printf("%d", minimum(a, 2));. :: 15
+في C، مخرجات int f(int x) { return x * x; } مع printf("%d", f(2 + 3));. :: 25
+في C، مخرجات double circle_area(double d) { double radius, area; radius = d/2.0; area = 3.14*radius*radius; return (area); } مع printf("%.2f", circle_area(4.0));. :: 12.56
+في C، مخرجات int f(int x) { return x * x; } int g(int x) { return x + 1; } مع int x = 2, y = 3; printf("%d", f(g(x) + y));. :: 36
+في C، مخرجات int f(int a, int b) { return a * 10 + b; } مع printf("%d", f(f(1, 2), 3));. :: 123
+في C، عدد مرات استدعاء fact عندما تعيد ncr(5, 2) القيمة fact(n) / fact(r) / fact(n - r). :: 3
+في C، مخرجات float average(int a, float x[]) { int i; float sum = 0; for (i = 0; i < a; i++) sum = sum + x[i]; return sum / a; } مع float list[] = {2.0, 3.0, 7.0, 4.0}; printf("%.1f", average(3, list));. :: 4.0
+في C، مخرجات دالة الشرائح int div7(int n) (flag = 0 إن قبل القسمة على 7، وإلا 1) مع printf("%d%d%d", div7(14), div7(15), div7(70));. :: 010
+في C، العلاقة بين n في ncr() وn في fact() في مثال الشرائح. :: متغيران محليان مختلفان ومنفصلان
+في C، نطاق المتغير العام. :: البرنامج كله (من موضع تعريفه فصاعدًا)
+في C، مخرجات int A = 1; { int A = 3; } printf("%d", A);. :: 1
+في C، مخرجات int A = 1; { A = 3; } printf("%d", A);. :: 3
+في C، مخرجات دالة الشرائح void f(int A[], int B) { A[2] = 10; B = 10; } مع int A[] = {1, 2, 3, 4, 5}, B[] = {1, 2, 3, 4, 5}; f(B, A[2]); printf("%d %d", A[2], B[2]);. :: 3 10
+في C، مخرجات int max3(int a, int b, int c) { return max(max(a, b), c); } مع max3(4, 11, 7)، باستخدام دالة max لقيمتين. :: 11
+في C، مخرجات void f(char s[]) { s[0] = 'X'; } مع char t[] = "cat"; f(t); printf("%s", t);. :: Xat
+في C، مخرجات int len(char s[]) { int i = 0; while (s[i]) i++; return i; } مع printf("%d", len("Engineering"));. :: 11
+في C، مخرجات void f(int a) { printf("%d", a); } مع f(5 / 2 * 2);. :: 4
+في C، مخرجات double f(int a) { return a / 2; } مع printf("%.1f", f(5));. :: 2.0
+في C، مخرجات int f(double a) { return a * 2; } مع printf("%d", f(2.7));. :: 5
+## 400
+في C، مخرجات int f(int n) { if (n <= 0) return 0; return n % 2 + f(n / 2); } مع printf("%d", f(13));. :: 3
+في C، مخرجات void b(int n) { if (n > 1) b(n / 2); printf("%d", n % 2); } مع b(10);. :: 1010
+في C، مخرجات int f(int n) { if (n < 10) return n; return f(n / 10); } مع printf("%d", f(4821));. :: 4
+في C، مخرجات int r(int n, int acc) { if (n == 0) return acc; return r(n / 10, acc * 10 + n % 10); } مع printf("%d", r(1234, 0));. :: 4321
+في C، العدد الكلي للاستدعاءات التي تجريها fib(5)، مع احتساب الأول، عندما int fib(int n) { if (n < 2) return n; return fib(n - 1) + fib(n - 2); }. :: 15
+في C، المخرجات مع المتغير العام int count = 0; والدالة int f(int n) { count++; if (n < 2) return n; return f(n - 1) + f(n - 2); } بعد f(4); printf("%d", count);. :: 9
+في C، مخرجات void f(int n) { if (n == 0) return; printf("%d", n); f(n - 1); printf("%d", n); } مع f(3);. :: 321123
+في C، مخرجات void f(int x, int y) { x = x + y; y = x - y; x = x - y; printf("%d%d", x, y); } مع int a = 1, b = 2; f(a, b); printf("%d%d", a, b);. :: 2112
+في C، المخرجات مع المتغير العام int x = 10; والدالة int f(void) { return x++; } عندما تنفّذ main الجمل printf("%d ", f()); printf("%d", x);. :: 10 11
+في C، المخرجات مع المتغير العام int x = 1; والدالتين void f(void) { int x = 5; x++; } void g(void) { x += 10; } عندما تنفّذ main الجمل f(); g(); printf("%d", x);. :: 11
+في C، مخرجات int t() { int n = 10; n--; return n; } مع printf("%d", t()); printf("%d", t()); printf("%d", t());. :: 999
+في C، مخرجات void f(int a[], int n) { int i; for (i = 0; i < n; i++) a[i] += i; } مع int A[] = {5, 5, 5}; f(A, 3); f(A, 3); printf("%d%d%d", A[0], A[1], A[2]);. :: 579
+في C، مخرجات int inc(int a) { a++; return a; } مع int a = 0; a = inc(a); a = inc(a); inc(a); printf("%d", a);. :: 2
+في C، مخرجات int f(int a, int b) { a = a + b; b = b + a; return b; } مع int x = 2, y = 3, z; z = f(x, y); printf("%d %d %d", x, y, z);. :: 2 3 8
+في C، مخرجات int grade(int m) { if (m >= 90) return 4; if (m >= 80) return 3; return 2; } مع printf("%d%d%d", grade(95), grade(80), grade(79));. :: 432
+في C، المخرجات مع المتغير العام int A; والدالتين void myProc() { A = A * 3; } void other() { int A = 7; A = A + 1; } عندما تنفّذ main الجمل A = 2; other(); myProc(); printf("%d", A);. :: 6
+في C، مخرجات int sum(int, int); int main() { printf("%d", sum(sum(2, 3), sum(4, 5))); } int sum(int a, int b) { return a + b; }. :: 14
+في C، مخرجات int f(int a, int b) { if (b == 0) return a; return f(b, a % b); } مع printf("%d", f(17, 5));. :: 1
+في C، مخرجات printf("%d", ncr(6, 2) - ncr(6, 4)); باستخدام ncr وfact في الشرائح. :: 0
+في C، مخرجات int h(int n) { if (n == 1) return 0; if (n % 2) return 1 + h(3 * n + 1); return 1 + h(n / 2); } مع printf("%d", h(6));. :: 8
+في C، مخرجات int sum(int a[], int n) { if (n == 0) return 0; return a[n - 1] + sum(a, n - 1); } مع int A[] = {3, 1, 4, 1, 5}; printf("%d", sum(A, 5));. :: 14
+في C، مخرجات int f(int n) { if (n == 0) return 1; return 2 * f(n - 1); } مع printf("%d", f(10));. :: 1024
+في C، عدد الدوال التي استُدعيت ولم تعد بعد في أعمق نقطة عندما تستدعي main الدالة ncr وتستدعي ncr الدالة fact. :: 3 (main وncr وfact)
+في C، مخرجات void f(int n) { if (n <= 0) return; f(n - 2); printf("%d", n); } مع f(7);. :: 1357
+في C، مخرجات int sq(int x) { return x * x; } int f(int x) { return sq(x) - sq(x - 1); } مع printf("%d", f(10));. :: 19
+في C، مخرجات void up(char s[]) { int i; for (i = 0; s[i] != '\0'; i++) if (s[i] == 'a') s[i] = 'A'; } مع char t[] = "banana"; up(t); printf("%s", t);. :: bAnAnA
+في C، مخرجات int f(int x) { x *= 2; return x; } مع int a = 3; a = f(a) + f(a); printf("%d", a);. :: 12
+في C، مخرجات int f(int x) { x = x * 2; return x + 1; } مع int a = 3; int b = f(a); b = b + f(b); printf("%d %d", a, b);. :: 3 22
+في C، العنصر الذي يشير إليه a[1] داخل int f(int a[]) عندما يكون الاستدعاء f(B). :: B[1]، عنصر المستدعي نفسه
+في C، مخرجات void fill(int A[], int n, int v) { int i; for (i = 0; i < n; i++) A[i] = v * i; } مع int B[5]; fill(B, 5, 3); printf("%d", B[4] - B[1]);. :: 9
+في C، مخرجات int f(int n) { int s = 0; while (n) { s = s * 10 + n % 10; n /= 10; } return s; } مع printf("%d", f(120));. :: 21
+في C، مخرجات int f(int a, int b) { if (a > b) return f(a - b, b); if (a == b) return 0; return a; } مع printf("%d%d", f(17, 5), f(15, 5));. :: 20
+في C، المخرجات مع المتغير العام int x = 2; والدالة int f(int x) { return x * 3; } عندما تنفّذ main الجملة printf("%d", f(x + 1) + x);. :: 11
+في C، القيمة التي تعيدها int f(int n) { int i, c = 0; for (i = 1; i <= n; i++) if (n % i == 0) c++; return c; } عند f(28). :: 6
+في C، مخرجات void show(int a[], int n) { if (n == 0) return; show(a, n - 1); printf("%d", a[n - 1]); } مع int A[] = {7, 8, 9}; show(A, 3);. :: 789
+في C، مخرجات void show(int a[], int n) { if (n == 0) return; printf("%d", a[n - 1]); show(a, n - 1); } مع int A[] = {7, 8, 9}; show(A, 3);. :: 987
+في C، مخرجات int f(int n) { if (n == 0) return 1; return n % 10 * f(n / 10); } مع printf("%d", f(234));. :: 24
+في C، مخرجات int acc(int n) { int total = 0; total = total + n; return total; } مع int i, s = 0; for (i = 1; i <= 4; i++) s = acc(i); printf("%d", s);. :: 4
+في C، مخرجات int f(int a, int b) { if (a < b) return a; return b; } مع printf("%d", f(f(5, 3), f(4, 8)));. :: 3
+في C، مخرجات void f(int n) { int i; for (i = 0; i < n; i++) printf("%d", n); if (n > 1) f(n - 1); } مع f(3);. :: 333221
+في C، مخرجات int f(int n) { if (n == 1) return 1; return f(n - 1) + 2 * n - 1; } مع printf("%d", f(6));. :: 36
+في C، مخرجات int count(char s[], char c) { int i, k = 0; for (i = 0; s[i]; i++) if (s[i] == c) k++; return k; } مع printf("%d", count("mississippi", 's'));. :: 4
+في C، المخرجات مع المتغير العام int g = 4; والدالة int f(int g) { g = g * 2; return g; } عندما تنفّذ main الجمل printf("%d ", f(g)); printf("%d", g);. :: 8 4
+في C، مخرجات void f(int a[], int n) { int i; for (i = 0; i < n; i++) a[i] = a[i] * a[i]; } مع int A[] = {1, 2, 3}; f(A, 3); f(A, 2); printf("%d%d%d", A[0], A[1], A[2]);. :: 1169
+في C، ما يحدث عندما تُستدعى void f(int a[10]) بالشكل f(B) مع int B[3]. :: تُترجم الشيفرة: يُتجاهل العدد 10
+في C، مخرجات int f(int x) { if (x > 0) return x; return -x; } مع printf("%d", f(-7) + f(7));. :: 14
+في C، مخرجات double avg(int a[], int n) { int s = 0, i; for (i = 0; i < n; i++) s += a[i]; return s / n; } مع int A[] = {1, 2, 4}; printf("%.2f", avg(A, 3));. :: 2.00 (تحدث قسمة الأعداد الصحيحة أولًا)
+في C، مخرجات double half(int x) { return x / 2.0; } مع printf("%.1f", half(7));. :: 3.5
+في C، مخرجات int f(int a) { return a++ + 1; } مع printf("%d", f(5));. :: 6
+في C، مخرجات void f(int a, int b) { printf("%d", a - b); } مع int i = 5; f(i, 2 * i);. :: -5
+## 500
+في C، مخرجات int f(int n) { if (n > 100) return n - 10; return f(f(n + 11)); } مع printf("%d", f(99));. :: 91
+في C، مخرجات int f(int m, int n) { if (n == 0) return m; return f(n, m % n); } مع printf("%d", f(1071, 462));. :: 21
+في C، مخرجات int f(int n) { if (n <= 1) return 1; return f(n - 1) + f(n - 2); } مع printf("%d", f(6));. :: 13
+في C، مخرجات void h(int n, char a, char b, char c) { if (n == 0) return; h(n - 1, a, c, b); printf("%c%c ", a, c); h(n - 1, b, a, c); } مع h(2, 'A', 'B', 'C');. :: AB AC BC
+في C، مخرجات int f(int n) { int s = 0; s = s + n; return s; } مع int a = f(1); int b = f(2); int c = f(3); printf("%d", a + b + c);. :: 6
+في C، المخرجات مع المتغير العام int x = 1; والدالة int f(void) { x *= 2; return x; } عندما تنفّذ main الجمل int a = f(); a += f(); a += x; printf("%d", a);. :: 10
+في C، مخرجات void f(int x, int y) { x = x + y; y = x - y; x = x - y; } مع int x = 3; f(x, x); printf("%d", x);. :: 3
+في C، مخرجات int f(int a[], int n) { int m; if (n == 1) return a[0]; m = f(a, n - 1); if (a[n - 1] > m) return a[n - 1]; return m; } مع int A[] = {3, 9, 2, 7}; printf("%d", f(A, 4));. :: 9
+في C، مخرجات int f(int n) { if (n <= 2) return 1; return f(n - 1) + f(n - 3); } مع printf("%d", f(7));. :: 9
+في C، مخرجات void f(int n) { if (n < 1) return; f(n - 1); printf("%d", n); f(n - 1); } مع f(3);. :: 1213121
+في C، عدد الأرقام التي تطبعها f(5) للدالة void f(int n) { if (n < 1) return; f(n - 1); printf("%d", n); f(n - 1); }. :: 31
+في C، مخرجات int f(int n) { if (n == 0) return 0; return (n % 10 == 7) + f(n / 10); } مع printf("%d", f(77177));. :: 4
+في C، مخرجات void rev(char s[], int i) { if (s[i] == '\0') return; rev(s, i + 1); printf("%c", s[i]); } مع rev("Omar", 0);. :: ramO
+في C، مخرجات int pal(char s[], int i, int j) { if (i >= j) return 1; if (s[i] != s[j]) return 0; return pal(s, i + 1, j - 1); } مع printf("%d%d", pal("level", 0, 4), pal("lever", 0, 4));. :: 10
+في C، مخرجات int f(int x) { if (x <= 1) return x; return f(x / 2) * 10 + x % 2; } مع printf("%d", f(6));. :: 110
+في C، المخرجات مع المتغير العام int a = 5; والدالتين void f(int a) { a = 10; } void g() { a = 20; } عندما تنفّذ main الجمل f(a); printf("%d", a); g(); printf("%d", a);. :: 520
+في C، المخرجات مع المتغير العام int k = 0; والدالة int f(int n) { k++; if (n < 2) return n; return f(n - 1) + f(n - 2); } عندما تنفّذ main الجمل f(6); printf("%d", k);. :: 25
+في C، مخرجات int prod(int a[], int n) { if (n == 0) return 1; return a[n - 1] * prod(a, n - 1); } مع int A[] = {2, 4, 6, 8}; printf("%d", prod(A, 3));. :: 48
+في C، مخرجات int max(int a, int b) { if (a > b) return a; return b; } مع int i = 5, j = 3; int m = max(i++, j); printf("%d %d", m, i);. :: 5 6
+في C، مخرجات int f(int n) { if (n == 0) return 1; return f(n / 2) + f(n / 2); } مع printf("%d", f(5));. :: 8
+في C، مخرجات void f(int a[], int n) { int i; for (i = 1; i < n; i++) a[i] = a[i - 1] * 2; } مع int A[] = {3, 0, 0, 0}; f(A, 3); printf("%d%d%d%d", A[0], A[1], A[2], A[3]);. :: 36120
+في C، سبب أن void f(int A[], int B) تستطيع تغيير A[2] عند المستدعي ولا تستطيع تغيير B[2] عند استدعائها بالشكل f(A, B[2]). :: يُمرَّر عنوان المصفوفة، أما العنصر المفرد فيُمرَّر بالقيمة (نسخة)
+في C، المخرجات مع المتغير العام int x = 5; والدالة int f(int y) { return x + y; } عندما تعرّف main المتغير int x = 100; ثم تنفّذ printf("%d", f(1));. :: 6
+في C، مخرجات int f(int a, int b) { a = b * 2; return b + a; } مع int a = 1; a = f(a, a); printf("%d", a);. :: 3
+في C، المخرجات مع المتغير العام int g = 0; والدالة int f(int n) { g += n; return g; } عندما تنفّذ main الجمل int a = f(2); int b = f(a); printf("%d %d", a, b);. :: 2 4
+في C، مخرجات void f(int n) { printf("%d", n); if (n < 3) { f(n + 1); f(n + 1); } } مع f(1);. :: 1233233
+في C، مخرجات int f(int n) { if (n < 3) return n; return f(n - 1) * f(n - 2); } مع printf("%d", f(6));. :: 32
+في C، مخرجات int c(int n, int k) { if (k == 0 || k == n) return 1; return c(n - 1, k - 1) + c(n - 1, k); } مع printf("%d", c(6, 2));. :: 15
+في C، مخرجات دالة الشرائح int fact(int n) (حلقة فيها temp *= i) مع printf("%d", fact(7) / fact(5));. :: 42
+في C، المخرجات مع المتغير العام int n = 0; والدالة int f() { n = n + 1; return n; } عندما تنفّذ main الجمل int i, s = 0; for (i = 0; i < 4; i++) s = s + f(); printf("%d", s);. :: 10
+في C، المخرجات مع المتغير العام int d = 0; والدالة void f(int n) { d++; if (n > 0) f(n - 1); else printf("%d", d); } عندما تنفّذ main الاستدعاء f(4);. :: 5
+في C، مخرجات void f(int a[], int n) { int i, t; for (i = 0; i < n / 2; i++) { t = a[i]; a[i] = a[n-1-i]; a[n-1-i] = t; } } مع int A[] = {1, 2, 3, 4, 5}; f(A, 4); ثم طباعة العناصر الخمسة. :: 43215
+في C، مخرجات void f(int x[], int i) { x[i] = x[i - 1] + x[i + 1]; } مع int A[] = {1, 2, 3, 4}; f(A, 1); f(A, 2); printf("%d%d", A[1], A[2]);. :: 48
+في C، مخرجات int f(int n) { if (n == 0) return 0; if (n % 2 == 0) return f(n / 2); return 1 + f(n - 1); } مع printf("%d", f(15));. :: 4
+في C، مخرجات int f(int n) { if (n < 10) return n; return f(n % 10 + f(n / 10)); } مع printf("%d", f(9875));. :: 2
+في C، مخرجات int f(int a, int b) { if (a == 0) return b; return f(a - 1, b + 2); } مع printf("%d", f(4, 1));. :: 9
+في C، مخرجات int f(int n) { if (n <= 0) return 0; return n + f(n - 3); } مع printf("%d", f(10));. :: 22
+في C، مخرجات void f(char s[], int i) { if (s[i] == '\0') return; f(s, i + 1); if (s[i] == 'a') s[i] = 'o'; } مع char t[] = "banana"; f(t, 0); printf("%s", t);. :: bonono
+في C، مخرجات int f(int n) { if (n == 1) return 1; if (n % 2) return f(3 * n + 1) + 1; return f(n / 2) + 1; } مع printf("%d", f(3));. :: 8
+في C، مخرجات void p(int n) { if (n > 0) { p(n / 3); printf("%d", n % 3); } } مع p(17);. :: 122
+في C، مخرجات int m(int a[], int lo, int hi) { int mid, x, y; if (lo == hi) return a[lo]; mid = (lo + hi) / 2; x = m(a, lo, mid); y = m(a, mid + 1, hi); if (x < y) return x; return y; } مع {5, 2, 8, 1, 9}, 0, 4. :: 1
+في C، العدد الكلي للاستدعاءات، مع احتساب الأول، التي تجريها دالة الحد الأدنى بأسلوب فرّق تسد m(a, 0, 4) عندما تقسم عند mid وتتوقف عند lo == hi. :: 9
+في C، مخرجات int f(int n) { int i, s = 0; for (i = 1; i < n; i++) if (n % i == 0) s += i; return s; } مع printf("%d %d", f(28), f(12));. :: 28 16
+في C، مخرجات void dbl(int x[], int n) { int i; for (i = 0; i < n; i++) x[i] = x[i] * 2; } مع int A[] = {1, 2, 3}; dbl(A, 2); dbl(A, 1); printf("%d%d%d", A[0], A[1], A[2]);. :: 443
+في C، مخرجات int f(int a, int b) { if (a == 0) return b; return f(b % a, a); } مع printf("%d", f(12, 18));. :: 6
+في C، مخرجات int f(int n) { if (n < 2) return n; return f(n - 1) + f(n - 2) * 2; } مع printf("%d", f(5));. :: 11
+في C، المخرجات مع المتغير العام int x = 2; والدالة int f(int y) { x = x * 3; return y + x; } عندما تنفّذ main الجمل int r = f(x); printf("%d %d", r, x);. :: 8 6
+في C، مخرجات int A(int m, int n) { if (m == 0) return n + 1; if (n == 0) return A(m - 1, 1); return A(m - 1, A(m, n - 1)); } مع printf("%d", A(2, 2));. :: 7
+في C، مخرجات void f(int n) { if (n == 0) return; f(n / 10); printf("%d", n % 10 * 2); } مع f(345);. :: 6810
+في C، مخرجات int f(int a[], int n, int x) { if (n == 0) return -1; if (a[n - 1] == x) return n - 1; return f(a, n - 1, x); } مع int A[] = {4, 7, 1, 7, 2}; printf("%d", f(A, 5, 7));. :: 3

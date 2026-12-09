@@ -1,21 +1,26 @@
-import type { ThemeId } from './types'
+import type { Lang, ThemeId } from './types'
 
 export interface ThemeInfo {
   id: ThemeId
   name: string
   nameAr: string
+  nameUr: string
+  nameTr: string
+  blurbAr: string
+  blurbUr: string
+  blurbTr: string
   swatch: string
   blurb: string
 }
 
 export const THEMES: ThemeInfo[] = [
-  { id: 'amethyst', name: 'Royal Amethyst', nameAr: 'الجمشت الملكي', swatch: 'linear-gradient(135deg,#3c1b72,#f5cd72)', blurb: 'Plum, violet and gold foil' },
-  { id: 'emerald', name: 'Emerald Oasis', nameAr: 'واحة الزمرد', swatch: 'linear-gradient(135deg,#105a4a,#e9c47f)', blurb: 'Emerald, teal and brass' },
-  { id: 'neon', name: 'Neon Circuit', nameAr: 'دائرة النيون', swatch: 'linear-gradient(135deg,#14164a,#2ef2ff 60%,#ff3fd8)', blurb: 'Indigo, cyan and magenta' },
-  { id: 'onyx', name: 'Black & Gold', nameAr: 'الأسود والذهبي', swatch: 'linear-gradient(135deg,#050403 40%,#f2cd6b)', blurb: 'Gloss black and polished gold' },
-  { id: 'rivals', name: 'Red vs Blue', nameAr: 'الأحمر ضد الأزرق', swatch: 'linear-gradient(135deg,#ff3d5a,#14287a)', blurb: 'Head-to-head red and cobalt' },
-  { id: 'ember', name: 'Molten Ember', nameAr: 'الجمر المنصهر', swatch: 'linear-gradient(135deg,#6e1322,#ffb64a)', blurb: 'Crimson and molten orange' },
-  { id: 'heritage', name: 'Heritage', nameAr: 'التراث', swatch: 'linear-gradient(135deg,#0f5257,#e5b95e)', blurb: 'Najdi, Sadu and Asiri art' },
+  { id: 'amethyst', name: 'Royal Amethyst', nameAr: 'الجمشت الملكي', nameUr: 'شاہی جامنی', nameTr: 'Kraliyet Ametisti', swatch: 'linear-gradient(135deg,#3c1b72,#f5cd72)', blurb: 'Plum, violet and gold foil', blurbAr: 'البرقوقي والبنفسجي ورقائق الذهب', blurbUr: 'آلو بخارا، بنفشی اور سنہری ورق', blurbTr: 'Erik moru, menekşe ve altın varak' },
+  { id: 'emerald', name: 'Emerald Oasis', nameAr: 'واحة الزمرد', nameUr: 'زمرد نخلستان', nameTr: 'Zümrüt Vaha', swatch: 'linear-gradient(135deg,#105a4a,#e9c47f)', blurb: 'Emerald, teal and brass', blurbAr: 'الزمرد والفيروزي والنحاس', blurbUr: 'زمرد، فیروزی اور پیتل', blurbTr: 'Zümrüt, camgöbeği ve pirinç' },
+  { id: 'neon', name: 'Neon Circuit', nameAr: 'دائرة النيون', nameUr: 'نیون سرکٹ', nameTr: 'Neon Devre', swatch: 'linear-gradient(135deg,#14164a,#2ef2ff 60%,#ff3fd8)', blurb: 'Indigo, cyan and magenta', blurbAr: 'النيلي والسماوي والأرجواني', blurbUr: 'نیلگوں، آسمانی اور گلابی', blurbTr: 'Çivit, camgöbeği ve macenta' },
+  { id: 'onyx', name: 'Black & Gold', nameAr: 'الأسود والذهبي', nameUr: 'سیاہ و سنہری', nameTr: 'Siyah ve Altın', swatch: 'linear-gradient(135deg,#050403 40%,#f2cd6b)', blurb: 'Gloss black and polished gold', blurbAr: 'أسود لامع وذهب مصقول', blurbUr: 'چمکدار سیاہ اور صیقل سونا', blurbTr: 'Parlak siyah ve cilalı altın' },
+  { id: 'rivals', name: 'Red vs Blue', nameAr: 'الأحمر ضد الأزرق', nameUr: 'سرخ بمقابلہ نیلا', nameTr: 'Kırmızı - Mavi', swatch: 'linear-gradient(135deg,#ff3d5a,#14287a)', blurb: 'Head-to-head red and cobalt', blurbAr: 'الأحمر والكوبالتي وجهًا لوجه', blurbUr: 'آمنے سامنے سرخ اور کوبالٹ', blurbTr: 'Karşı karşıya kırmızı ve kobalt' },
+  { id: 'ember', name: 'Molten Ember', nameAr: 'الجمر المنصهر', nameUr: 'پگھلتا انگارہ', nameTr: 'Erimiş Kor', swatch: 'linear-gradient(135deg,#6e1322,#ffb64a)', blurb: 'Crimson and molten orange', blurbAr: 'القرمزي والبرتقالي المنصهر', blurbUr: 'قرمزی اور پگھلا نارنجی', blurbTr: 'Kızıl ve erimiş turuncu' },
+  { id: 'heritage', name: 'Heritage', nameAr: 'التراث', nameUr: 'ورثہ', nameTr: 'Miras', swatch: 'linear-gradient(135deg,#0f5257,#e5b95e)', blurb: 'Najdi, Sadu and Asiri art', blurbAr: 'فنون نجد والسدو وعسير', blurbUr: 'نجدی، سدو اور عسیری فن', blurbTr: 'Necd, Sadu ve Asir sanatı' },
 ]
 
 /** Day of week and hour in Riyadh, whatever the device's own time zone is. */
@@ -42,10 +47,12 @@ export function msUntilHeritage(now = new Date()) {
   return target.getTime() - riyadh.getTime()
 }
 
-export function formatCountdown(ms: number, lang: 'en' | 'ar') {
+export function formatCountdown(ms: number, lang: Lang) {
   const d = Math.floor(ms / 86400_000)
   const h = Math.floor((ms % 86400_000) / 3600_000)
   const m = Math.floor((ms % 3600_000) / 60_000)
   if (lang === 'ar') return `${d} يوم ${h} ساعة ${m} دقيقة`
+  if (lang === 'ur') return `${d} دن ${h} گھنٹے ${m} منٹ`
+  if (lang === 'tr') return `${d} g ${h} sa ${m} dk`
   return `${d}d ${h}h ${m}m`
 }
