@@ -60,8 +60,8 @@ The Python function that gives the character for a code. :: chr()
 ## 200
 In Python, the output of print(ord("A")). :: 65
 In Python, the output of print(chr(66)). :: B
-In Python, the output of print(ord("a")). :: 97
-In Python, the output of print(chr(48)). :: 0
+In Python, the output of print(chr(67)), the code one after chr(66) = "B". :: C
+In Python, the output of print(type(-7)). :: <class 'int'>
 In Python, the output of print(len("Hello")). :: 5
 In Python, the output of print(len("")). :: 0
 In Python, the output of print(len("C")). :: 1
@@ -104,7 +104,7 @@ The Python course says a single-letter name is fine only for this. :: Counters
 In Python, the value of age after age = int("20"). :: 20 (an int)
 In Python, input("Your name: ") shows this text before waiting. :: Your name: (the prompt)
 In Python, the output of print("Next year you are", 19 + 1). :: Next year you are 20
-In Python, the output of print(3 * "ab"). :: ababab
+In Python, the output of print("Sara", "Omar", "Lina"). :: Sara Omar Lina
 In Python, the output of print("5" + "5"). :: 55
 In Python, the output of print(int("5") + 5). :: 10
 In Python, the output of print(float(7)). :: 7.0
@@ -113,154 +113,154 @@ In Python, the output of print(float(7)). :: 7.0
 In Python, the output of print(2 ** 10). :: 1024
 In Python, the output of print(2 ** 100). :: 1267650600228229401496703205376
 In Python, the output of print(type(2 ** 100)). :: <class 'int'>
-In Python, the output of print(type(5 / 1)). :: <class 'float'>
+In Python, the output of print(type(2.5 + 4)). :: <class 'float'>
 In Python, the output of print(type(10 > 3)). :: <class 'bool'>
 In Python, the output of speed = 30 then speed = 30.0 then print(type(speed)). :: <class 'float'>
-In Python, the output of print(ord("Z") - ord("A")). :: 25
-In Python, the output of print(chr(ord("a") + 2)). :: c
+In Python, the output of print(ord("A") + 1). :: 66
+In Python, the output of print(chr(65) + chr(66)). :: AB
 In Python, the output of print(chr(65) + chr(68) + chr(65)). :: ADA
-In Python, the output of print(ord(" ")). :: 32
-In Python, the output of print(ord("0")). :: 48
+In Python, the output of print(len("Lina" + "Sara")). :: 8
+In Python, the output of name = "Omar" then print(name + "!", len(name)). :: Omar! 4
 In Python, the output of print(len("Hello, engineers!")). :: 17
 In Python, the output of print(len("hi there")). :: 8
 In Python, the output of print(len("2026")). :: 4
 In Python, the output of print(f"Average is {(15 + 23) / 2:.2f}"). :: Average is 19.00
-In Python, the output of print(f"{3.14159:.3f}"). :: 3.142
-In Python, the output of print(f"{2.5:.0f}"). :: 2
-In Python, the output of print(f"{22.25:.1f}"). :: 22.2
+In Python, the output of print(f"{2.345:.1f}"). :: 2.3
+In Python, the output of print(f"{9.5:.2f}"). :: 9.50
+In Python, the output of x = 7.25 then print(f"{x * 2:.1f}"). :: 14.5
 In Python, the output of print(f"{7:.1f}"). :: 7.0
 In Python, the output of r = 2 then print(f"{3.14159 * r ** 2:.2f}"). :: 12.57
 In Python, the output of c = 36.6 then print(f"{c:.1f} C"). :: 36.6 C
 In Python, the output of name = "Omar" then print(f"Hi {name}!"). :: Hi Omar!
 In Python, the output of print(f"{10 > 5}"). :: True
 In Python, the output of print(f"{len('Lina')} letters"). :: 4 letters
-In Python, the output of print("a", "b", sep="-"). :: a-b
-In Python, the output of print("a", end="") then print("b"). :: ab
+In Python, the output of a, b = 6, 8 then print(f"{a} * {b} = {a * b}"). :: 6 * 8 = 48
+In Python, the output of print("Total:", 15 + 23). :: Total: 38
 In Python, the output of x = 4 # explain then print(x). :: 4
 In Python, the output of # print("hi") on its own line. :: Nothing (it is a comment)
-In Python, the output of print(type(type(5))). :: <class 'type'>
-In Python, the output of print(True + True). :: 2
-In Python, the output of print(int(True)). :: 1
-In Python, the output of print(int("007")). :: 7
-In Python, the output of print("Sara" == "sara"). :: False
-In Python, the output of print(type(None)). :: <class 'NoneType'>
+In Python, the output of x = "5" then x = 5 then print(type(x)). :: <class 'int'>
+In Python, the output of print(type(7 / 2)). :: <class 'float'>
+In Python, the output of print(float(input())) if the user types 4. :: 4.0
+In Python, the output of print(int(input()) + 10) if the user types 32. :: 42
+In Python, the output of print(len("Hi") == 2). :: True
+In Python, the output of passed = True then print(type(passed)). :: <class 'bool'>
 In Python, the output of print(type(1_000)). :: <class 'int'>
-In Python, the output of a, b = 1, 2 then a, b = b, a then print(a, b). :: 2 1
-In Python, the output of x = y = 7 then print(x + y). :: 14
-In Python, the number of lines that print("Line1\nLine2") displays. :: 2
-In Python, the escape sequence for a new line inside a string. :: \n
-In Python, the escape sequence for a tab inside a string. :: \t
-In Python, the error raised by int("abc"). :: ValueError
-In Python, the error raised by using a variable that was never assigned. :: NameError
-In Python, the error raised by "Age: " + 20. :: TypeError
-In Python, the error raised by a block line that is not indented after a colon. :: IndentationError
-In Python, the error raised by print("hi" with the closing bracket missing. :: SyntaxError
+In Python, the output of a, b = "Ada", 36 then print(a, b). :: Ada 36
+In Python, the output of x = 10 then x = x + 5 then print(x). :: 15
+In Python, the output of first = "Sara" then last = "Ali" then print(first + " " + last). :: Sara Ali
+In Python, the outputs of print("2" + "3") and of print(2 + 3). :: 23 and 5
+In Python, the output of print(type(len("Ada"))). :: <class 'int'>
+In Python, the output of print(2 ** 5). :: 32
+In Python, the output of x = 3 then x = x ** 2 then print(x). :: 9
+In Python, the output of print(f"{5 / 2:.2f}"). :: 2.50
+In Python, the output when temperature = 25 for: if temperature > 30: with print("It is hot") indented under it, then an unindented print("Always runs"). :: Always runs
+In Python, the output of print(int(input("n: ")) * 3) if the user types 7, not counting the prompt. :: 21
 In Python, the output of age = input() if the user types 20, then print(age + "1"). :: 201
 In Python, the output of age = int(input()) if the user types 20, then print(age + 1). :: 21
 In Python, the output of print(type(input())) if the user types 42. :: <class 'str'>
 In Python, the output of PI = 3.14159 then PI = 3 then print(PI). :: 3 (ALL_CAPS does not stop changes)
-In Python, the built-in function that shows the documentation for a name at the REPL. :: help()
+In Python, the output of PI = 3.14159 then r = 10 then print(f"{PI * r ** 2:.1f}"). :: 314.2
 
 ## 400
-In Python, the output of print(f"{1234567:,}"). :: 1,234,567
-In Python, the output of print(f"{0.25:.0%}"). :: 25%
-In Python, the output of print(f"{5:03d}"). :: 005
-In Python, the output of print(f"{'hi':>5}") shown with dots for spaces. :: ...hi
-In Python, the output of print(f"{'hi':<5}|") shown with dots for spaces. :: hi...|
-In Python, the output of print(f"{'C':^5}|") shown with dots for spaces. :: ..C..|
-In Python, the output of x = 3 then print(f"{x=}"). :: x=3
-In Python, the output of print(f"{{x}}"). :: {x}
-In Python, the output of print(f"{2 ** 0.5:.4f}"). :: 1.4142
-In Python, the output of print(f"{1/3:.3f}"). :: 0.333
-In Python, the output of print(f"{100:.2e}"). :: 1.00e+02
-In Python, the output of print(f"{255:x}"). :: ff
-In Python, the output of print(f"{5:b}"). :: 101
-In Python, the output of print(0.1 + 0.2). :: 0.30000000000000004
-In Python, the output of print(0.1 + 0.2 == 0.3). :: False
-In Python, the output of print(10 / 5). :: 2.0
-In Python, the output of print(1e3). :: 1000.0
-In Python, the output of print(type(1e3)). :: <class 'float'>
-In Python, the output of print(2 ** -1). :: 0.5
-In Python, the output of print(len(str(2 ** 100))). :: 31
-In Python, the output of print(len(str(299_792_458))). :: 9
-In Python, the output of print(str(99) + str(1)). :: 991
+In Python, the output of print(len("Hello" + ", " + "Sara")). :: 11
+In Python, the output of print(chr(ord("A") + len("Omar"))). :: E
+In Python, the output of x = 4 then x = x * 2.5 then print(x). :: 10.0
+In Python, the output of a, b = "3", "4" then print(a + b, int(a) + int(b)). :: 34 7
+In Python, the output of a, b = 2.5, 4 then print(f"{a} x {b} = {a * b}"). :: 2.5 x 4 = 10.0
+In Python, the output of print(f"{len('Ada') * 2.5:.2f}"). :: 7.50
+In Python, the output of print(type(9 ** 0.5)). :: <class 'float'>
+In Python, the output of n = input() if the user types 12, then print(n + n). :: 1212
+In Python, the output of n = int(input()) if the user types 12, then print(n + n). :: 24
+In Python, the output of n = float(input()) if the user types 12, then print(n + n). :: 24.0
+In Python, the output of print(type(len("hi") > 1)). :: <class 'bool'>
+In Python, the output of print(1_000 == 1000). :: True
+In Python, the output of print((2 ** 10) > 1_000). :: True
+In Python, the output of x = 5 then y = x then x = "hi" then print(y). :: 5
+In Python, the output of print(f"{(7 + 8) / 2:.1f}"). :: 7.5
+In Python, the output of print(f"{(10 + 15 + 20) / 3:.2f}"). :: 15.00
+In Python, the output of print(f"Area is {3.14159 * 5 ** 2:.2f}"). :: Area is 78.54
+Is _2names a valid Python identifier? :: Yes (it starts with an underscore)
+Is total$ a valid Python identifier? :: No ($ is not a letter, digit or underscore)
+In Python, how many of these are valid identifiers: grade2, 2grade, _grade, grade 2? :: 2 (grade2 and _grade)
+In Python, the output of print("Ada", 36, 2.5, True). :: Ada 36 2.5 True
+In Python, the output of print(ord("A") * 2). :: 130
 In Python, the output of print(len("Ada" + " Lovelace")). :: 12
-In Python, the output of print(len("a\nb")). :: 3
-In Python, the output of print(len("""ab""")). :: 2
+In Python, the output of print(chr(ord("M") + 1)). :: N
+In Python, the output of print(type(ord("A")), type(chr(65))). :: <class 'int'> <class 'str'>
 In Python, the output of print(chr(ord("A") + 25)). :: Z
-In Python, the output of print(chr(ord("g") - 32)). :: G
-In Python, the output of print(ord("b") - ord("a") + 1). :: 2
-In Python, the output of print(ord("9") - ord("0")). :: 9
-In Python, the output of print(ord("a") - ord("A")). :: 32
-In Python, the output of print(type(int)). :: <class 'type'>
-In Python, the output of print(isinstance(5, int)). :: True
-In Python, the output of print(isinstance(True, int)). :: True
-In Python, the output of print(type(5) == type(5.0)). :: False
-In Python, the output of print(bool(0)). :: False
-In Python, the output of print(bool("False")). :: True
-In Python, the output of print(bool("")). :: False
-In Python, the output of print(True * 10). :: 10
-In Python, the output of print("Hi", end="!") then print("Bye"). :: Hi!Bye
-In Python, the output of print("a", "b", "c", sep=""). :: abc
-In Python, the output of print(1, 2, sep=", ", end=".\n"). :: 1, 2.
-In Python, the output of print(). :: An empty line
-In Python, the output of x = print("hi") then print(x). :: hi then None
-In Python, the output of print("He said \"hi\""). :: He said "hi"
-In Python, the output of print('It\'s fine'). :: It's fine
-In Python, the output of print(r"a\nb"). :: a\nb
-In Python, the error raised by float("3,5"). :: ValueError
-In Python, the error raised by int("4.5"). :: ValueError
-In Python, the output of print(int(float("4.5"))). :: 4
-In Python, the result of using a keyword such as for as a variable name, as in for = 3. :: SyntaxError
+In Python, the output of print(len(chr(65))). :: 1
+In Python, the output of a, b = 15, 23 then print(f"{a}{b}"). :: 1523
+In Python, the output of first, last = "Ada", "Lovelace" then print(f"{last}, {first}"). :: Lovelace, Ada
+In Python, the output of x = 10 then x = x / 4 then print(x). :: 2.5
+In Python, the output of x = "5" then x = int(x) then x = x * 3 then print(x). :: 15
+In Python, the output of x = 3 then x = x + 0.5 then print(x, type(x)). :: 3.5 <class 'float'>
+In Python, the output of print(type("3.14")). :: <class 'str'>
+In Python, the output of print(float(input()) + 1) if the user types 3.5. :: 4.5
+In Python, the output of print("Hello", "Sara" + "!"). :: Hello Sara!
+In Python, the output of print("Sum:", 2 + 3, "Product:", 2 * 3). :: Sum: 5 Product: 6
+In Python, the output of print(len("Hello, world!")). :: 13
+In Python, the output of print(f"{len('Lovelace') / 2:.1f}"). :: 4.0
+In Python, the output of x = 7 then print(f"{x} / 2 = {x / 2}"). :: 7 / 2 = 3.5
+In Python, the output of print(f"{1_000_000 / 8:.2f}"). :: 125000.00
+In Python, the number of lines shown by print("a", "b"), then print("c"), then print("d", "e", "f"). :: 3 (one line per print)
+In Python, the output of x = 4 then x = "four" then print(x, len(x)). :: four 4
+In Python, the output when temperature = 35 for: if temperature > 30: with print("It is hot") and print("Drink water") indented, then an unindented print("Always runs"). :: It is hot, Drink water, Always runs (3 lines)
+In Python, the output of x = 4  # double it, then print(x * 2)  # show it. :: 8
+In Python, the output of a program whose only lines are a triple-quoted note followed by print("done"). :: done
+In Python, the output of MAX_STUDENTS = 50 then MAX_STUDENTS = MAX_STUDENTS + 10 then print(MAX_STUDENTS). :: 60
+In Python, the output of SPEED_OF_LIGHT = 299_792_458 then print(SPEED_OF_LIGHT). :: 299792458
+In Python, the output of a, b = 15, 23 then avg = (a + b) / 2 then print(f"Average is {avg:.1f}"). :: Average is 19.0
+In Python, the output of a, b, c = 4, 5, 6 then print(f"{(a + b + c) / 3:.2f}"). :: 5.00
+In Python, the output of print(ord("A") == 65, chr(66) == "B"). :: True True
 
 ## 500
-In Python, the output of print(f"{2.675:.2f}"). :: 2.67 (2.675 is stored slightly below)
-In Python, the output of print(f"{0.5:.0f}"). :: 0 (rounds half to even)
-In Python, the output of print(f"{1.5:.0f}"). :: 2 (rounds half to even)
-In Python, the output of print(f"{-7:05d}"). :: -0007
-In Python, the output of print(f"{3.14159:8.2f}|") shown with dots for spaces. :: ....3.14|
-In Python, the output of print(f"{'ab' * 2:*^8}"). :: **abab**
-In Python, the output of print(f"{12345.678:,.1f}"). :: 12,345.7
-In Python, the output of print(f"{1e-3:.1e}"). :: 1.0e-03
-In Python, the output of print(f"{7 // 2=}"). :: 7 // 2=3
-In Python, the output of a, b = 15, 23 then print(f"{(a + b) / 2}"). :: 19.0
-In Python, the output of print(10 ** 20 + 1 - 10 ** 20). :: 1
-In Python, the output of print(1e20 + 1 - 1e20). :: 0.0
+In Python, the output of print(chr(ord("A") + len("Lovelace"))). :: I
+In Python, the output of print(chr(ord("A") + (len("Ada") * 2))). :: G
+In Python, the output of print(ord("D") + ord("A")), counting on from ord("A") = 65. :: 133
+In Python, the output of a = input() then b = int(input()), with the user typing 7 both times, then print(a + a, b + b). :: 77 14
+In Python, the output of x = input() if the user types 2.5, then print(float(x) * 4). :: 10.0
+In Python, the output of x = int(input()) if the user types 9, then print(f"{x / 2:.2f}"). :: 4.50
+In Python, the output of a, b = 15, 23 then a = b then b = a then print(a, b). :: 23 23
+In Python, the output of x = 5 then y = x then y = y + 1 then print(x, y). :: 5 6
+In Python, the output of x = "4" then y = int(x) + 0.5 then print(y, type(y)). :: 4.5 <class 'float'>
+In Python, the output of a, b = 15, 23 then print(len(f"{a} + {b} = {a + b}")). :: 12
+In Python, the output of print(len(f"Average is {19:.2f}")). :: 16
+In Python, the output of print(f"{2 ** 10:.2f}"). :: 1024.00
 In Python, the output of print(2 ** 64). :: 18446744073709551616
-In Python, the output of print(len(str(2 ** 64))). :: 20
-In Python, the output of print(type(2 ** 64 / 2)). :: <class 'float'>
-In Python, the output of print(1e308 * 10). :: inf
-In Python, the output of print(float("inf") > 10 ** 100). :: True
-In Python, the output of print(type(10 ** -1)). :: <class 'float'>
-In Python, the output of print(ord("A") + ord("a")). :: 162
-In Python, the output of print(chr(ord("A") + ord("1") - ord("0"))). :: B
-In Python, the output of print(chr(ord("z") - 25) + chr(ord("Z") - 25)). :: aA
-In Python, the output of print(ord(chr(1000))). :: 1000
-In Python, the output of print(len("😀")) for a single emoji character. :: 1
-In Python, the output of print(len("\\n")). :: 2
-In Python, the output of print(len("a\tb\nc")). :: 5
-In Python, the output of print(len(" " * 3 + "x")). :: 4
-In Python, the output of print("ab" "cd"). :: abcd
-In Python, the output of print("1" * 3 + "2" * 2). :: 11122
-In Python, the output of print(int("1" * 3) + int("2" * 2)). :: 133
-In Python, the output of print(str(10) * 2 + str(5)). :: 10105
-In Python, the output of print(int("  42  ")). :: 42 (surrounding spaces are allowed)
-In Python, the output of print(int("1_000")). :: 1000
-In Python, the output of print(float("1e2")). :: 100.0
-In Python, the output of print(int(-3.9)). :: -3 (truncates toward zero)
-In Python, the output of print(bool("0")). :: True (non-empty string)
-In Python, the output of print(True + True * 2). :: 3
-In Python, the output of print(type(True + 1.0)). :: <class 'float'>
-In Python, the output of print(True == 1, True == 1.0, True == "1"). :: True True False
-In Python, the output of x = 5 then x = x * 2 then x = str(x) then print(x + x). :: 1010
+In Python, the output of print(len("Ada" + " " + "Lovelace") + len("Sara")). :: 16
+In Python, the output of print(type(2 ** 100 + 0.5)). :: <class 'float'>
+Is For a valid Python identifier, given that for is a keyword and names are case-sensitive? :: Yes
+In Python, the only valid identifier among 2nd_place, second-place, second place and _2nd_place. :: _2nd_place
+In Python, how many of class, Class, my_class and my class are valid identifiers? :: 2 (Class and my_class)
+In Python, the output of x = 5 then x = "hi" then print(x + "!", len(x)). :: hi! 2
+In Python, the output of PI = 3.14159 then PI = PI * 2 then print(f"{PI:.2f}"). :: 6.28
+In Python, the output when temperature = 30 for: if temperature > 30: with print("It is hot") indented under it, then an unindented print("Always runs"). :: Always runs (30 > 30 is False)
+In Python, the output of print("Ada", "Lovelace", len("Ada" + "Lovelace")). :: Ada Lovelace 11
+In Python, the output of print(ord(chr(66)) + 1). :: 67
+In Python, the output of print(chr(ord(chr(65)) + 1)). :: B
+In Python, the output of x = int(input()) then y = float(input()), with the user typing 5 both times, then print(x, y, type(x + y)). :: 5 5.0 <class 'float'>
+In Python, the output of r = 2.5 then print(f"{3.14159 * r ** 2:.2f}"). :: 19.63
+In Python, the output of c = 21.36 then print(f"{c:.1f} C"). :: 21.4 C
+In Python, the output of name = input("Your name: ") if the user types Omar, then print("Hello", name, "has", len(name), "letters"). :: Hello Omar has 4 letters
+In Python, the output of age = int(input("Your age: ")) if the user types 19, then print("In 10 years you are", age + 10). :: In 10 years you are 29
+In Python, the output of print(chr(72) + chr(73)), counting on from chr(65) = "A". :: HI
+In Python, the output of print(ord("E")), counting on from ord("A") = 65. :: 69
+In Python, the output of print(chr(90)), counting on from chr(65) = "A". :: Z
+In Python, the output of x = 1_000 then x = x * 1_000 then print(x). :: 1000000
+In Python, the output of x = 2 then x = x ** 10 then print(x > 1_000). :: True
+In Python, the output of print(10 > 20, 3 == 3, type(3 == 3)). :: False True <class 'bool'>
+In Python, the output of print(len("True"), type("True")). :: 4 <class 'str'>
+In Python, the output of greeting = 'Hello' then name = "Ada" then print(greeting + ", " + name + "!"). :: Hello, Ada!
+In Python, the output of price = 19.99 then print(f"{price * 3:.2f}"). :: 59.97
+In Python, the output of count = 42 then price = 19.99 then print(type(count * price)). :: <class 'float'>
 In Python, the output of a = 1 then b = a then a = 2 then print(b). :: 1
-In Python, the output of a, b, c = "Ada" then print(c, b, a). :: a d A
-In Python, the output of x, y = 3, 4 then x, y = y, x + y then print(x, y). :: 4 7
-In Python, the output of print(print("A") is None). :: A then True
-In Python, the output of print("x", "y", sep="\n", end="!") on its last line. :: y!
-In Python, the output of print(f"{'Sara'!r}"). :: 'Sara'
-In Python, the output of print(type(f"{5}")). :: <class 'str'>
+In Python, the output of count, price = 42, 19.99 then print(f"{count} items cost {count * price:.2f}"). :: 42 items cost 839.58
+In Python, the output of big = 2 ** 100 then print(big == 2 ** 100, type(big)). :: True <class 'int'>
+In Python, the output of print(f"{(2 ** 10) / 1_000:.2f}"). :: 1.02
+In Python, the output of x = 4 then x = x / 2 then x = x ** 2 then print(x). :: 4.0
+In Python, the output of n = int(input()) if the user types 7, then print(f"{n} squared is {n ** 2} and half is {n / 2}"). :: 7 squared is 49 and half is 3.5
+In Python, the output of x = "Ada" then y = x + x then print(len(y), y). :: 6 AdaAda
 In Python, the output of print(len(f"{3.14159:.2f}")). :: 4
-In Python, the output of print(len(f"{1000000:,}")). :: 9
-In Python, the output of n = 5 then print(f"{n:{n}d}") shown with dots for spaces. :: ....5
-Python keywords are lowercase except three capitalised ones: True, False and this one. :: None
+In Python, the output of print(len(f"{1000000 * 2}")). :: 7
+In Python, the output of x = float(input()) if the user types 7, then print(x, type(x)). :: 7.0 <class 'float'>
+In Python, the output of a, b = 15, 23 then a = a + b then print(a, b, a + b). :: 38 23 61

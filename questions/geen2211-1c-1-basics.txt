@@ -19,21 +19,21 @@ The symbols that end a block comment in C. :: */
 The escape sequence that moves printing to a new line in C. :: \n
 The C keyword for the integer data type. :: int
 The C keyword for the single-character data type. :: char
-The C keyword for a single-precision decimal number. :: float
-The C keyword for a double-precision decimal number. :: double
+In C, the real type keyword the slides use to declare payRate = 14.25. :: float
+In C, the real type keyword the slides use to declare pi = 3.1415926536. :: double
 The format specifier that prints an int in printf. :: %d
 The format specifier that prints a float in printf. :: %f
 The format specifier that prints a single character. :: %c
-The format specifier that prints a string. :: %s
+In C, the type keyword the slides' Type Summary gives for the Void category. :: void
 A name you give to a variable or function in C. :: Identifier
 A named memory location that holds a value of a certain type. :: Variable
 A data value that cannot change while the program runs. :: Constant
 C treats "Total" and "total" as different names, so it is described as this. :: Case-sensitive
 The famous first program that prints a greeting to the world. :: Hello world
-The value main returns to say the program ended normally. :: 0
+In C, the number written after return at the end of main in the slides' Hello world program. :: 0
 The C function that reads one character from the keyboard. :: getchar
-The language C was named after, as its successor. :: B
-The two Bell Labs authors of the 1978 standard book on C. :: Kernighan and Ritchie
+In C, the wide character type the slides list beside char. :: wchar_t
+The pair of names on the 1978 standard for C, in the slides' history of C. :: Kernighan and Ritchie
 The language Bjarne Stroustrup created in 1979, building on C. :: C++
 The company that created the Java language. :: Sun Microsystems
 Java's famous slogan: "Write once, run ___." :: Anywhere
@@ -50,7 +50,7 @@ The free online C compiler the slides list: www.___.com. :: onlinegdb
 The free C compiler for Windows named in the slides. :: MinGW
 The free text editor for Windows named in the slides. :: Notepad++
 Leaving space at the start of lines inside braces to show structure. :: Indentation
-Notes in code that the compiler ignores. :: Comments
+The good habit the slides show with /* this program adds two numbers */ and //first number. :: Comments
 Variable names should start with this kind of letter, per the slides. :: Small (lowercase)
 Writing myVariable with a capital at each word break is one style; my_variable is the other, joining words with this. :: An underscore
 C is described in the slides as this level of language, where one line maps to many lines of assembly. :: High-level
@@ -78,7 +78,7 @@ The preprocessor adds the text of stdio.h, which contains the prototype for this
 After linking, hello.obj becomes this file. :: hello.exe
 The loader copies the executable into this memory. :: RAM
 In scanf("%d", &number), this symbol before number is needed. :: & (address-of)
-The & in scanf("%d", &x) gives scanf this. :: The address of x
+In C, the Boolean type keyword in the slides' Type Summary. :: bool
 scanf waits until you type as many inputs as there are of these in its format string. :: % specifiers
 If you write scanf("%d%d", &a, &b), you must type this many integers. :: 2
 The format specifier for reading a double with scanf. :: %lf
@@ -97,7 +97,7 @@ Text in C written between double quotes, such as "hello". :: String constant
 The escape sequence for a tab. :: \t
 The escape sequence that prints a backslash. :: \\
 The escape sequence that prints a double quote inside a string. :: \"
-The printf code that prints a percent sign. :: %%
+In C, the escape sequence for a backspace. :: \b
 The C statement that ends main and gives a value back. :: return
 In the slides, a C program is defined by global declarations and these. :: Function definitions
 Lines that start with # in C are this kind of directive. :: Preprocessor directives
@@ -106,7 +106,7 @@ The sizes of C's integer types follow this rule: short ≤ int ≤ long ≤ this
 The sizes of C's real types follow this rule: float ≤ double ≤ this. :: long double
 The good-practice reason for comments: your code may be used by this person. :: Somebody else
 Good practices such as comments save errors and make this easier. :: Debugging
-A variable name that is too short, like x1, breaks this good practice. :: Meaningful variable names
+The slides' advice on variable name length: not too short and not too ___. :: Long
 The output of printf("Hello \nGood \nMorning \n") is printed on this many lines. :: 3
 
 ## 300
@@ -114,20 +114,20 @@ The output of printf("%d %d", 5, 9). :: 5 9
 The output of printf("%3d", 7): spaces before the 7. :: 2
 The output of printf("%5d", 42): spaces before 42. :: 3
 The output of printf("%7.2f", 3.14159). :: "   3.14" (3.14 with 3 spaces in front)
-The output of printf("%.1f", 2.75). :: 2.8
+In C, the output of printf("%.1f", 6.38). :: 6.4
 The output of printf("%.3f", 1.5). :: 1.500
 The output of printf("%f", 2.5), with the default number of decimals. :: 2.500000
 The default number of digits after the decimal point for %f. :: 6
 In printf("%7.2f", x), the 2 means this. :: 2 digits after the decimal point
 In printf("%7.2f", x), the 7 means this. :: The total field width is 7 characters
-The output of printf("%c", 65). :: A
-The output of printf("%d", 'A'). :: 65
-The output of printf("%d", 'a'), the code of lowercase a. :: 97
+In C, the output of printf("%5.2f", 14.326), as in the slides' f2 example. :: 14.33
+In C, what scanf("%d%d", &x, &y); printf("%d plus %d is %d", x, y, x + y); prints after you type 12 30. :: 12 plus 30 is 42
+In C, the output of printf("%d minus %d is %d", 25, 10, 25 - 10). :: 25 minus 10 is 15
 The output of printf("%c%c", 'H', 'i'). :: Hi
 The output of printf("Average of %d and %d is %f", 2, 4, 3.0). :: Average of 2 and 4 is 3.000000
 The output of printf("%3d %3d %5d", 2, 3, 2*3+2), ignoring spaces. :: 2 3 8
 In printf (format string, arg1, arg2), the args are these. :: Variables or expressions whose values are printed
-The output of printf("sum = %d", 4 + 5) in the comments example. :: sum = 9
+In C, the number of lines printed by printf("Hell\no World!\n"). :: 2
 Valid or invalid C identifier: 2names. :: Invalid (starts with a digit)
 Valid or invalid C identifier: _total. :: Valid
 Valid or invalid C identifier: sum-total. :: Invalid (hyphen not allowed)
@@ -136,8 +136,8 @@ Valid or invalid C identifier: int. :: Invalid (keyword)
 Valid or invalid C identifier: grade2. :: Valid
 Valid or invalid C identifier: $cost. :: Invalid (dollar sign not allowed in standard C)
 Valid or invalid C identifier: MAX_SIZE. :: Valid
-The C keyword that makes a variable read-only. :: const
-The preprocessor directive that defines a symbolic constant, as in PI 3.14. :: #define
+In C, the type of the integer constant 76542LU, per the slides. :: unsigned long int
+In C, the type of the integer constant 12789845LL, per the slides. :: long long int
 The kind of constant 3.14 is in C. :: Real (floating-point) constant
 The kind of constant 25 is in C. :: Integer constant
 The kind of constant '\n' is in C. :: Character constant
@@ -145,123 +145,123 @@ The symbolic name for the control character written \0. :: Null character
 The type of the constant 3.0 in C, by default. :: double
 The suffix that makes 3.0 a float constant. :: f (3.0f)
 The suffix that makes 100 a long constant. :: L (100L)
-An integer constant starting with 0x is written in this base. :: Hexadecimal (16)
-An integer constant starting with 0 (like 017) is written in this base. :: Octal (8)
-The decimal value of the octal constant 017. :: 15
-The decimal value of the hex constant 0x1F. :: 31
-The decimal value of the hex constant 0xFF. :: 255
+In C, the type of the real constant 3.1415926536L, per the slides. :: long double
+In the slides' Type Summary, the category that bool, char and the integer types belong to. :: Integral
+In C, the scanf format string that reads two ints and then a float into a, b and c. :: "%d%d%f"
+In the slides' declaration int d1, d2 = 10;, the variable or variables that start with the value 10. :: Only d2
+Per the slides' table of typical sizes, the C integer type that uses 8 bytes. :: long long int
 The line of the greeting program that a comment like /* thou shalt begin from somewhere */ sits before. :: #include <stdio.h>
 The kind of comment // program prints hello world is. :: Line comment
 The kind of comment that can stretch over several lines. :: Block comment
 The C program in the slides that reads a number and prints it uses this format for both. :: %d
 The program int a = 4; int b = 5; res = a + b; stores this in res. :: 9
-The error you get if you forget a semicolon. :: Syntax (compilation) error
-The usual size in bytes of a char in C. :: 1
-The usual size in bytes of a double in C. :: 8
-The usual size in bytes of a float in C. :: 4
+The three steps the slides group under "Build" in the six-step diagram. :: Preprocess, compile and link edit
+The kind of library, such as .dll or .so, that the loader brings in, per the slides. :: Shared libraries
+The kind of library, such as .lib or .a, that the linker brings in, per the slides. :: Static libraries
+In C, how many leading characters of an identifier are significant, per the slides' rules. :: 63
 The operator that gives the size in bytes of a type, such as int. :: sizeof
 
 ## 400
 The output of printf("%5.1f", 3.14159), counting characters. :: "  3.1" (5 characters)
-The output of printf("%-5d|", 42). :: "42   |" (42 then 3 spaces)
-The output of printf("%05d", 42). :: 00042
-The output of printf("%x", 255). :: ff
-The output of printf("%o", 8). :: 10
-The output of printf("%e", 1234.5). :: 1.234500e+03
-The output of printf("%d%%", 50). :: 50%
-The output of printf("%s", "C\tlang") shows a tab between C and this. :: lang
+In C, the number of spaces between the = and the 7 in the output of printf("x2 = %10d", 7). :: 10
+In C, the output of printf("%7.2f", 46.5). :: "  46.50" (2 spaces in front)
+In C, the number of spaces printf("%3d %3d %5d", 4, 6, 4*6+2) puts before the 4, the 6 and the 26. :: 2, 3 and 4
+In C, the output of printf("%5.1f|", 9.84). :: "  9.8|"
+In C, the number of lines printed by printf("Hello, World! \n"); printf("Hello \n World! \n"); printf("Hell\no \t World! \n");. :: 5
+In C, the first output line of printf("Hi, Lina! "); printf("Hi \n Omar! \n");. :: "Hi, Lina! Hi "
+The reason the slides' printf with %5.2f shows 14.326 as 14.33. :: Only 2 digits after the point are printed, so it rounds
 The output of printf("a\nb") puts b here. :: On a new line
 scanf("%d%d", &a, &b) reads 3 and 4 typed on two separate lines: what a and b hold. :: a = 3, b = 4
 If you type two values but scanf has "%d%d%d", scanf does this. :: Waits for the third value
-The reason scanf needs &x but printf only needs x. :: scanf must store into x, so it needs x's address
-The usual range of a signed char in C. :: −128 to 127
-The usual range of an unsigned char in C. :: 0 to 255
+In C, how many values you must type for scanf("%f%f%d", &x, &y, &d1) before the next statement runs. :: 3
+In C, the minimum value of a 4-byte signed int, per the slides' table. :: −2,147,483,648
+Per the slides' table, the two C integer types that share the range −2,147,483,648 to 2,147,483,647. :: int and long int
 The usual range of a 16-bit signed short. :: −32,768 to 32,767
 The largest 32-bit signed int value, roughly. :: About 2.1 billion (2,147,483,647)
-The type that can hold only non-negative integers, as a qualifier. :: unsigned
-The number of significant decimal digits a float usually keeps. :: About 6 to 7
-The number of significant decimal digits a double usually keeps. :: About 15 to 16
-The value of the character constant '0' in ASCII. :: 48
-The value of 'A' + 1 printed with %c. :: B
-The value of 'a' − 'A'. :: 32
-The output of printf("%d", sizeof(char)). :: 1
+In C, the type of the integer constant −32271L, per the slides. :: long int
+The three kinds of floating-point type in the slides' C Types tree. :: Real, imaginary and complex
+The four top-level categories in the slides' C Types tree. :: Void, integral, floating-point and derived
+In C, the type and the identifier in the declaration long long national_debt;. :: Type long long, identifier national_debt
+The word-separator style the slides mark beside short maxItems; and float payRate;. :: Capital letters (capitalize each new word)
+What the slides say about declaring two variables in one line, as in int a, b;. :: Poor style
+Besides linking object code with libraries, what the linker creates and stores on disk in Phase 4. :: An executable file
 Indentation in C is for this, since the compiler ignores it. :: Readability (people)
-C ignores extra spaces and new lines between tokens; this is called being this. :: Free-form
+In the slides' six-step build diagram, the step that takes Input and produces Output. :: Execute (the CPU)
 The difference between the slides' two hello world programs with and without indentation. :: Only readability (both run the same)
-A program in which main has no return 0 still works in C99 because main then returns this. :: 0
-The kind of error when a program compiles but divides by zero while running. :: Run-time error
-The kind of error when a program runs but prints the wrong sum. :: Logic error
-The compiler usually reports a syntax error with this, to help you find it. :: The line number
-The 1978 book on C is often called "K&R"; the letters stand for this. :: Kernighan and Ritchie
-The language Java's virtual machine runs instead of real machine code. :: Bytecode
+In the slides' five-step problem-solving flow, the step right after converting the algorithm into program code. :: Compile the program to get executable code
+In the slides' problem-solving flow, the step right before converting into program code. :: Draw a flowchart or write an algorithm
+In C, the escape sequence for a single quote character. :: \'
+In C, the escape sequences for a vertical tab and a form feed. :: \v and \f
+In C, the variable list for scanf("%d%d%f", ...) when reading int a, b and float c. :: &a, &b, &c
+In the slides' greeting program, what the comment // main after the closing brace marks. :: The end of main
 "Don't get thrown" by websites that disagree, warn the slides, because they may follow different ___. :: Standards
 The three standards of C named in the slides. :: ANSI/ISO 1989 (C89), C99 and C11
 The slides' first practice problem uses this many scanf statements to read two ints and two floats. :: 4
 To print a real number with exactly 3 digits after the point, use this specifier. :: %.3f
 To make an integer's last digit land 10 spaces from the left, use this width. :: %10d
 The format specifier that reads a single character with scanf. :: %c
-getchar() returns the character typed, or this value at end of input. :: EOF
-The header that must be included to use the sqrt function. :: math.h
+In the slides' C program structure, the section placed above Global Declarations. :: Preprocessor directives
+In the slides' C program structure, the two parts inside main's braces. :: Local declarations and statements
 The output of the program int number = 4; printf("Number is %d", number);. :: Number is 4
-Placing a variable's declaration before its first use is required because C needs to know this. :: Its type
-The value of an uninitialized local int in C. :: Undefined (garbage)
+In the slides' four-phase diagram, what the compiler creates and stores on disk in Phase 3. :: Object code
+In the slides' four-phase diagram, the phase number of the preprocessor. :: 2
 A variable declared outside all functions is this kind of variable. :: Global
 A variable declared inside main is this kind of variable. :: Local
 The preprocessor runs before this program. :: Compiler
 The term for the text that #include <stdio.h> is replaced with. :: The contents of stdio.h
-In int main(), the empty brackets mean main takes this many arguments here. :: None
-The exit status that tells the operating system the program failed, by convention. :: Non-zero (e.g. 1)
+The common block-comment style the slides describe puts the opening /* here. :: On a line by itself
+The identifier from the slides' examples that is valid but poor style. :: a
 
-The number printed by printf("%d", 'B' - 'A'). :: 1
+The C identifier rule broken by the name 9lives. :: First character must be a letter or underscore
 
 ## 500
 The output of printf("%6.2f|", -1.5). :: " -1.50|"
-The output of printf("%.0f", 2.5) on most systems, which round half to even. :: 2
-The output of printf("%.0f", 3.5). :: 4
-The output of printf("%d", 7/2). :: 3
-The output of printf("%f", 7/2.0). :: 3.500000
-The output of printf("%c", 'A' + 2). :: C
-The output of printf("%d", 'z' - 'a'). :: 25
-The output of printf("%s", "Hi\0there"). :: Hi
-The output of printf("%5s|", "abc"). :: "  abc|"
-The output of printf("%.2s", "hello"). :: he
-The output of printf("%+d", 5). :: +5
-The output of printf("%X", 2748). :: ABC
-The output of printf("%#x", 255), using the # flag. :: 0xff
-The output of printf("%u", 3000000000u). :: 3000000000
-The value scanf("%d", &x) returns when it reads one number successfully. :: 1
-The value scanf returns when the user types letters for "%d". :: 0
-Why scanf("%c", &c) after reading a number may pick up the wrong character. :: It reads the leftover newline
-The fix: a space before %c in scanf does this. :: Skips whitespace (such as the newline)
+In C, the output of printf("f1 = %f, f2 = %5.2f", 7.25, 3.14159). :: f1 = 7.250000, f2 =  3.14 (two spaces before 3.14)
+In C, the output of printf("%.2f", 9.999). :: 10.00
+In C, with float x, y; and input 1.5 2.25 7 for scanf("%f%f%d", &x, &y, &d1), what printf("%f plus %f is %f", x, y, x + y) prints. :: 1.500000 plus 2.250000 is 3.750000
+In C, with int d1, d2 = 10; and 7 typed for d1, what printf("%d minus %d is %d", d1, d2, d1 - d2) prints. :: 7 minus 10 is -3
+In C, the number of lines printed by printf("Sara\n\nOmar\n"), counting any empty line. :: 3 (the middle line is empty)
+In C, the number of characters printed by printf("%7.2f %5.1f", 3.14159, 2.5). :: 13
+In C, the number of blanks printf("%10d", 42) prints before the 42, as in the slides' practice problem 5. :: 8
+By the slides' sizeof chain for short, int, long and long long, if a long is 8 bytes, the fewest bytes a long long can have. :: 8
+By the slides' rule sizeof(float) ≤ sizeof(double) ≤ sizeof(long double), the size of double if float and long double are both 8 bytes. :: 8 bytes
+Per the slides' table, how many times the byte size of short int fits into that of long long int. :: 4 (8 bytes vs 2)
+The only valid C identifier among $sum, _aSystemName, sum-salary and 2names. :: _aSystemName
+The two invalid C identifiers among student_name, stdnt Nmbr, INT_MIN and int. :: stdnt Nmbr and int
+How many of these are valid C identifiers: a, $sum, _total, 2names, INT_MIN. :: 3 (a, _total and INT_MIN)
+Because C is case-sensitive, Total, total and TOTAL name this many different variables. :: 3
+The reason Int is a valid C identifier even though int is not. :: C is case-sensitive, so Int is not the keyword int
+In the slides' hello example, the file the loader copies to RAM and the file the linker built it from. :: hello.exe, built from hello.obj
+In C, the output of printf("%5.2f|%5.2f|", 1.234, 12.346). :: " 1.23|12.35|"
 The value of sizeof(int) on most modern 32- and 64-bit systems. :: 4
-The slides say C allocates this many bytes for an int, though it can vary by compiler. :: 2
-The largest unsigned 16-bit integer. :: 65,535
-The decimal value of the binary number 1111 1111. :: 255
-The value of '9' − '0'. :: 9
-The ASCII code of the space character. :: 32
-The ASCII code of a newline. :: 10
-The escape sequence for the character with ASCII code 0. :: \0
+In C, what printf("%c%d", code, i) prints after the slides' char code = 'B'; int i = 14;. :: B14
+Why the slides store 1000000000000 in a long long rather than an int. :: It is bigger than the int maximum 2,147,483,647
+Per the slides' table, the smallest signed integer type that can hold 40,000. :: int (short int stops at 32,767)
+Per the slides' table, the smallest signed integer type that can hold 5,000,000,000. :: long long int (int and long int stop near 2.1 billion)
+In C, after scanf("%d%d%f", &a, &b, &c) reads 3 4 2.5, what printf("%.2f", c) prints. :: 2.50
+In C, what printf("C:\\new") prints. :: C:\new
+In C, what printf("say \"hi\"") prints. :: say "hi"
 The escape sequence that rings the terminal bell. :: \a
 The escape sequence that returns the cursor to the start of the line. :: \r
-The C99 comment style the slides use that ANSI 1989 C did not officially allow. :: // line comments
-A block comment cannot contain this, so block comments do not nest. :: Another */ (a nested block comment)
-The output of printf("%d", 9 / 2 * 2). :: 8
-C lies between assembly and this kind of language, so it is sometimes called "mid-level." :: High-level languages
+In C, what printf("C:\new") prints, since \n is an escape sequence. :: C: then a new line, then ew
+In C, the output of printf("%5.1f|%7.2f|", 0.36, 10.0). :: "  0.4|  10.00|"
+In C, the printf specifier that prints a double in a 9-character field with exactly 3 digits after the point. :: %9.3f
+In C, what printf("%d%d", 4, 2); printf("%d\n", 0); prints. :: 420
 The four stages the slides show for turning hello.c into a running program: preprocess, compile, ___, load. :: Link
 The library function whose object code the linker adds for the greeting program. :: printf
 Double-clicking hello.exe's icon causes this program to copy it into RAM. :: Loader
 The order of these years: B, BCPL, C, ALGOL. :: ALGOL (1960), BCPL (1967), B (1970), C (1972)
 The language between C (1972) and Java (1991) in the slides' timeline. :: C++ (1979)
 Java's virtual machine code is described in the slides as this kind of compile. :: Partial
-The output of printf("%d", -7 / 2) in C99, which rounds toward zero. :: −3
+The slides' scanf rule that scanf("%d%d", &a); breaks. :: One variable per % group, so b is missing
 Reading 4 integers in one scanf needs a format string with this many %d. :: 4
-A program that reads with scanf("%d,%d") needs the user to type this between numbers. :: A comma
-The output of printf("%d %d", 10) is undefined because this is missing. :: The second argument
+In C, the printf format string that prints int n, a space, then float w with 2 digits after the point. :: "%d %.2f"
+In the slides' problem-solving flow, the step after specifying the problem and the step after compiling. :: Draw a flowchart/write an algorithm; execute the program
 The return type main should have in standard C. :: int
 In printf, the number of conversion characters should match the number of these. :: Arguments after the format string
-The output of printf("%d", 1 + 2 * 3). :: 7
-The output of printf("%d", (1 + 2) * 3), with the brackets. :: 9
-The output of printf("%d", 10 % 3). :: 1
-The output of printf("%c", 'a' - 32). :: A
-The output of printf("%.2f", 1.0/3). :: 0.33
-The output of printf("%d", 5 > 3). :: 1
+In the slides' greeting program, the preprocessor directive line and the line that sends output to the screen. :: #include <stdio.h> and printf("Hello World!\n");
+In C, what printf("%f", 0.5) and printf("%.1f", 0.5) print. :: 0.500000 and 0.5
+In C, the output of printf("%6.3f|", 2.5). :: " 2.500|"
+In C, the reason sum_salary is a valid identifier but sum-salary is not. :: A hyphen is not allowed; only letters, digits and underscores
+In C, what printf("%c%c", 'O', 'K'); printf("\n%c", '!'); prints. :: OK, then ! on the next line
+In C, what printf("It\'s 5") prints. :: It's 5

@@ -14,255 +14,255 @@ In MATLAB, in function result = squareNum(x), the output variable. :: result
 In MATLAB, in function result = squareNum(x), the input argument. :: x
 In MATLAB, in function result = squareNum(x), the name of the function. :: squareNum
 In MATLAB, the value stored by result = squareNum(4), where squareNum returns x^2. :: 16
-In MATLAB, a file of commands with no function line, no inputs and no outputs. :: Script
-In MATLAB, the symbol that creates a function handle or an anonymous function. :: @ (at sign)
-In MATLAB, a one-line function that needs no file, such as sq = @(x) x.^2. :: Anonymous function
-In MATLAB, the variable inside a function that holds how many inputs the caller passed. :: nargin
-In MATLAB, the variable inside a function that holds how many outputs the caller asked for. :: nargout
-In MATLAB, a function written after the main function in the same file, usable only inside that file. :: Local function
-In MATLAB, the private memory area where a function keeps its own variables. :: The function's own workspace
-In MATLAB, the workspace shared by scripts and the Command Window. :: The base workspace
-In MATLAB, a function that ships with MATLAB itself, such as sqrt or sum. :: Built-in function
+In MATLAB, the line of squareNum.m that holds the calculation. :: result = x^2;
+In MATLAB, the keyword that starts the first line of squareNum.m. :: function
+In MATLAB, the slide variable that receives the value of squareNum(4). :: result
+In MATLAB, why the slide writes the squareNum code after % signs in the script. :: They are comments: the code is meant to be saved in its own file, squareNum.m
+In MATLAB, the output variable in the line function result = cubeNum(x). :: result
+In MATLAB, the value of squareNum(27), where squareNum returns x^2. :: 729
+In MATLAB, the file name that function result = cubeVolume(r) must be saved in. :: cubeVolume.m
+In MATLAB, the input argument in the line function p = cubeVolume(len). :: len
+In MATLAB, the value of squareNum(5), where squareNum returns x^2. :: 25
 In MATLAB, the built-in function that returns a square root. :: sqrt
 In MATLAB, the built-in function that returns an absolute value. :: abs
-In MATLAB, the built-in function that adds up the elements of a vector. :: sum
-In MATLAB, the built-in function that returns the average of a vector. :: mean
-In MATLAB, the built-in function that returns the largest element of a vector. :: max
-In MATLAB, the built-in function that returns the total number of elements in an array. :: numel
-In MATLAB, the command that prints a function's comment help text, as in ___ squareNum. :: help
+In MATLAB, the file name that function value = toKelvin(w) must be saved in. :: toKelvin.m
+In MATLAB, the input argument in the line function y = sumTo(r). :: r
+In MATLAB, the value of squareNum(20), where squareNum returns x^2. :: 400
+In MATLAB, the file name that function value = scoreBonus(a) must be saved in. :: scoreBonus.m
+In MATLAB, the input argument in the line function v = plusOne(r). :: r
 In MATLAB, the character that starts a comment line in a function file. :: % (percent sign)
-In MATLAB, the variable that receives the result when you type squareNum(4) without assigning it. :: ans
-In MATLAB, the punctuation at the end of a line that stops its result from being printed. :: Semicolon
-In MATLAB, the brackets that list several outputs, as in ___a, b___ = f(x). :: Square brackets [ ]
+In MATLAB, the value of squareNum(14), where squareNum returns x^2. :: 196
+In MATLAB, the file name that function answer = doubleIt(w) must be saved in. :: doubleIt.m
+In MATLAB, the input argument in the line function y = kineticE(a). :: a
 In MATLAB, the brackets that hold the inputs when you call a function, as in squareNum(4). :: Parentheses ( )
 In MATLAB, the values you pass into a function when you call it. :: Input arguments
 In MATLAB, the values a function sends back to its caller. :: Output arguments
-In MATLAB, the keyword that leaves a function early, before its last line. :: return
-In MATLAB, the built-in function that stops the program and shows your own error message. :: error
-In MATLAB, the class of sq after sq = @(x) x.^2. :: function_handle
-In MATLAB, the value of sq(3) after sq = @(x) x.^2. :: 9
-In MATLAB, the operator in x.^2 that squares each element separately. :: .^ (element-wise power)
-In MATLAB, a function that calls itself. :: Recursive function
-In MATLAB, the file type whose variables stay in the workspace after it runs: script or function? :: Script
-In MATLAB, the command that opens a file in the Editor, as in ___ squareNum. :: edit
-In MATLAB, the first comment line after the function line, the one lookfor searches. :: H1 line
-In MATLAB, the built-in function that rounds to the nearest integer. :: round
-In MATLAB, the built-in function that returns the remainder with the sign of the divisor. :: mod
-In MATLAB, the built-in function that returns the number of rows and columns of a matrix. :: size
-In MATLAB, the built-in function that returns the length of an array's largest dimension. :: length
-In MATLAB, the keyword that shares one variable between functions and the base workspace. :: global
-In MATLAB, the keyword for a function variable that keeps its value between calls. :: persistent
-In MATLAB, the value of f(2, 3) after f = @(a, b) a + b. :: 5
-In MATLAB, the command that prints the source code of a function file, as in ___ squareNum. :: type
-In MATLAB, the command that tells you which file a function comes from, as in ___ squareNum. :: which
-In MATLAB, true or false: a function can return more than one output. :: True
-In MATLAB, the built-in function that multiplies together the elements of a vector. :: prod
+In MATLAB, the value of squareNum(23), where squareNum returns x^2. :: 529
+In MATLAB, the file name that function answer = areaRect(a) must be saved in. :: areaRect.m
+In MATLAB, the output variable in the line function result = plusOne(n). :: result
+In MATLAB, the value of squareNum(3), where squareNum returns x^2. :: 9
+In MATLAB, the file name that function p = magnitudeOf(r) must be saved in. :: magnitudeOf.m
+In MATLAB, the output variable in the line function result = countUp(k). :: result
+In MATLAB, the value of squareNum(29), where squareNum returns x^2. :: 841
+In MATLAB, the file name that function result = plusOne(n) must be saved in. :: plusOne.m
+In MATLAB, the input argument in the line function p = getMax(n). :: n
+In MATLAB, the value of squareNum(9), where squareNum returns x^2. :: 81
+In MATLAB, the file name that function v = countUp(a) must be saved in. :: countUp.m
+In MATLAB, the function name in the line function r = toKelvin(k). :: toKelvin
+In MATLAB, the file name that function answer = circleArea(d) must be saved in. :: circleArea.m
+In MATLAB, the function name in the line function answer = magnitudeOf(k). :: magnitudeOf
+In MATLAB, the file name that function answer = countUp(t) must be saved in. :: countUp.m
+In MATLAB, the input argument in the line function v = stepCount(w). :: w
+In MATLAB, the value of squareNum(6), where squareNum returns x^2. :: 36
+In MATLAB, the file name that function answer = lineValue(x) must be saved in. :: lineValue.m
+In MATLAB, the output variable in the line function result = doubleIt(x). :: result
+In MATLAB, the file name that function area = speedCalc(w) must be saved in. :: speedCalc.m
 
 ## 200
 In MATLAB, the first line of a function named area that takes r and returns A. :: function A = area(r)
-In MATLAB, the first line of a function named stats that takes v and returns m and s. :: function [m, s] = stats(v)
-In MATLAB, the first line of a function named greet that takes name and returns nothing. :: function greet(name)
+In MATLAB, the value of plus4(8) for function y = plus4(x), y = x + 4; end :: 12
+In MATLAB, the first line of a function named netForce that takes t and returns p. :: function p = netForce(t)
 In MATLAB, the value of cube(2) for function y = cube(x) y = x^3; end. :: 8
-In MATLAB, the value of squareNum(-5), where squareNum returns x^2. :: 25
-In MATLAB, the value of sq(-4) after sq = @(x) x.^2. :: 16
-In MATLAB, the value of f(10) after f = @(x) 2*x + 1. :: 21
-In MATLAB, the value of g(3, 4) after g = @(a, b) sqrt(a^2 + b^2). :: 5
-In MATLAB, the result of sq([1 2 3]) after sq = @(x) x.^2. :: [1 4 9]
-In MATLAB, the value of nargin inside f when it is called as f(1, 2, 3). :: 3
-In MATLAB, the value of nargin inside function f(a, b) when it is called as f(). :: 0
-In MATLAB, the value of nargout inside f when it is called as [p, q] = f(5). :: 2
-In MATLAB, the value of nargout inside f when it is called as x = f(2). :: 1
-In MATLAB, the call that gets both outputs of function [s, p] = sp(a, b) with a = 2 and b = 3. :: [s, p] = sp(2, 3)
-In MATLAB, the symbol used in [~, i] = max(v) to skip an output you do not need. :: ~ (tilde)
-In MATLAB, the value of i after [m, i] = max([3 8 5]). :: 2
-In MATLAB, the value of m after [m, i] = min([3 8 5]). :: 3
-In MATLAB, the values of r and c after [r, c] = size(zeros(2, 5)). :: r = 2, c = 5
-In MATLAB, the value of numel(ones(3, 4)). :: 12
-In MATLAB, the value of length(ones(3, 4)). :: 4
-In MATLAB, the value of mod(17, 5). :: 2
-In MATLAB, the value of round(2.5). :: 3
-In MATLAB, the value of floor(-2.5). :: −3
-In MATLAB, the value of ceil(4.1). :: 5
-In MATLAB, the value of fix(-2.7), which rounds toward zero. :: −2
-In MATLAB, the value of sum([1 2 3 4]). :: 10
-In MATLAB, the value of prod([1 2 3 4]). :: 24
-In MATLAB, the value of mean([2 4 9]). :: 5
-In MATLAB, the value of max([4 -9 7]). :: 7
+In MATLAB, the value of y after y = squareNum(14) + 6;, where squareNum returns x^2. :: 202
+In MATLAB, the value of cubeNum(4) for function v = cubeNum(s), v = s^3; end :: 64
+In MATLAB, the value of plus7(7) for function y = plus7(x), y = x + 7; end :: 14
+In MATLAB, the first line of a function named magnitudeOf that takes x and returns r. :: function r = magnitudeOf(x)
+In MATLAB, the value of y after y = squareNum(8) + 6;, where squareNum returns x^2. :: 70
+In MATLAB, the value of cubeNum(9) for function v = cubeNum(s), v = s^3; end :: 729
+In MATLAB, the value of times2(18) for function y = times2(x), y = x * 2; end :: 36
+In MATLAB, the first line of a function named halfPlus that takes w and returns result. :: function result = halfPlus(w)
+In MATLAB, the value of y after y = squareNum(6) + 7;, where squareNum returns x^2. :: 43
+In MATLAB, the value of cubeNum(5) for function v = cubeNum(s), v = s^3; end :: 125
+In MATLAB, the value of plus4(4) for function y = plus4(x), y = x + 4; end :: 8
+In MATLAB, the first line of a function named tripleSum that takes n and returns r. :: function r = tripleSum(n)
+In MATLAB, the value of y after y = squareNum(15) + 6;, where squareNum returns x^2. :: 231
+In MATLAB, the value of cubeVolume(9) for function v = cubeVolume(s), v = s^3; end :: 729
+In MATLAB, the value of plus6(7) for function y = plus6(x), y = x + 6; end :: 13
+In MATLAB, the first line of a function named cubeNum that takes k and returns value. :: function value = cubeNum(k)
+In MATLAB, the value of y after y = squareNum(6) + 4;, where squareNum returns x^2. :: 40
+In MATLAB, the value of times8(3) for function y = times8(x), y = x * 8; end :: 24
+In MATLAB, the first line of a function named scoreBonus that takes x and returns answer. :: function answer = scoreBonus(x)
+In MATLAB, the value of y after y = squareNum(2) + 1;, where squareNum returns x^2. :: 5
+In MATLAB, the value of cubeNum(3) for function v = cubeNum(s), v = s^3; end :: 27
+In MATLAB, the value of plus6(17) for function y = plus6(x), y = x + 6; end :: 23
+In MATLAB, the first line of a function named doubleIt that takes w and returns result. :: function result = doubleIt(w)
+In MATLAB, the value of y after y = squareNum(4) + 5;, where squareNum returns x^2. :: 21
+In MATLAB, the value of cubeNum(2) for function v = cubeNum(s), v = s^3; end :: 8
 In MATLAB, the rule linking a function file's name and the name of its main function. :: They should match (squareNum.m holds squareNum)
-In MATLAB, true or false: a variable created inside a function is visible in the Command Window after the call. :: False
-In MATLAB, true or false: a variable created by a script stays in the base workspace after the script runs. :: True
-In MATLAB, the place in a script file where any local functions must be written. :: At the end of the file
-In MATLAB, the main difference between a script and a function in terms of inputs and outputs. :: A function takes inputs and returns outputs; a script takes none
-In MATLAB, a function handle to the built-in sine function. :: @sin
-In MATLAB, the value of h(0) after h = @cos. :: 1
-In MATLAB, the built-in function that calls a function from its handle or name, as in ___(@sin, 0). :: feval
-In MATLAB, the anonymous function that returns the cube of each element of a vector x. :: @(x) x.^3
-In MATLAB, the anonymous function of x and y that returns their element-by-element product. :: @(x, y) x.*y
-In MATLAB, the built-in written as ___(1, 2) at the top of a function to check it got one or two inputs. :: narginchk
-In MATLAB, the special input name that collects any number of extra inputs. :: varargin
-In MATLAB, the special output name that lets a function return a variable number of outputs. :: varargout
-In MATLAB, the kind of array that varargin is. :: Cell array
-In MATLAB, the usual purpose of the test if nargin < 2 at the start of a function. :: To give a missing input a default value
-In MATLAB, the built-in that plots a function handle over a range, as in ___(@(x) x.^2, [0 2]). :: fplot
-In MATLAB, the number of expressions an anonymous function body may contain. :: One (a single expression)
-In MATLAB, true or false: an anonymous function needs its own .m file. :: False
-In MATLAB, the only function in a function file that code outside the file can call directly. :: The main (first) function
-In MATLAB, a function defined inside another function, closed by its own end, that can see the outer function's variables. :: Nested function
-In MATLAB, the value of d after [s, d] = sumdiff(9, 4) for function [s, d] = sumdiff(a, b) s = a + b; d = a - b; end. :: 5
+In MATLAB, the value of plus7(3) for function y = plus7(x), y = x + 7; end :: 10
+In MATLAB, the first line of a function named speedCalc that takes a and returns v. :: function v = speedCalc(a)
+In MATLAB, the value of y after y = squareNum(10) + 4;, where squareNum returns x^2. :: 104
+In MATLAB, the value of times6(13) for function y = times6(x), y = x * 6; end :: 78
+In MATLAB, the first line of a function named countUp that takes k and returns p. :: function p = countUp(k)
+In MATLAB, the value of y after y = squareNum(14) + 4;, where squareNum returns x^2. :: 200
+In MATLAB, the value of cubeNum(6) for function v = cubeNum(s), v = s^3; end :: 216
+In MATLAB, the value of times5(7) for function y = times5(x), y = x * 5; end :: 35
+In MATLAB, the first line of a function named boxVolume that takes t and returns r. :: function r = boxVolume(t)
+In MATLAB, the value of y after y = squareNum(7) + 6;, where squareNum returns x^2. :: 55
+In MATLAB, the value of cubeVolume(3) for function v = cubeVolume(s), v = s^3; end :: 27
+In MATLAB, the value of times12(13) for function y = times12(x), y = x * 12; end :: 156
+In MATLAB, the first line of a function named magnitudeOf that takes len and returns result. :: function result = magnitudeOf(len)
+In MATLAB, the value of y after y = squareNum(3) + 7;, where squareNum returns x^2. :: 16
+In MATLAB, the value of times4(4) for function y = times4(x), y = x * 4; end :: 16
+In MATLAB, the first line of a function named plusOne that takes k and returns y. :: function y = plusOne(k)
+In MATLAB, the value of y after y = squareNum(8) + 3;, where squareNum returns x^2. :: 67
+In MATLAB, the value of plus4(6) for function y = plus4(x), y = x + 4; end :: 10
+In MATLAB, the first line of a function named getMax that takes w and returns p. :: function p = getMax(w)
+In MATLAB, the value of y after y = squareNum(12) + 3;, where squareNum returns x^2. :: 147
 
 ## 300
-In MATLAB, the value of x after x = sumdiff(9, 4) for function [s, d] = sumdiff(a, b) s = a + b; d = a - b; end. :: 13 (only the first output is kept)
-In MATLAB, the value of d after [~, d] = sumdiff(2, 7), where sumdiff returns a + b and then a - b. :: −5
-In MATLAB, the value of a after a = 5; b = addOne(a); for function y = addOne(x) x = x + 1; y = x; end. :: 5 (the function changed its own copy)
-In MATLAB, the value of b after a = 5; b = addOne(a); for function y = addOne(x) x = x + 1; y = x; end. :: 6
-In MATLAB, what happens on squareNum([1 2 3]) when squareNum computes result = x^2. :: An error: ^ is matrix power (use .^)
-In MATLAB, the result of squareNum([1 2; 3 4]) when squareNum computes result = x^2. :: [7 10; 15 22] (the matrix product A*A)
-In MATLAB, the change to squareNum's body that makes it square every element of a vector. :: result = x.^2;
-In MATLAB, the value of i after [m, i] = max([4 9 2 9]). :: 2 (the first place the maximum occurs)
-In MATLAB, the index vector i after [s, i] = sort([30 10 20]). :: [2 3 1]
-In MATLAB, the value of mod(-7, 3). :: 2
-In MATLAB, the value of rem(-7, 3). :: −1
-In MATLAB, the value of fix(-3.7). :: −3
-In MATLAB, the value of round(-2.5). :: −3
-In MATLAB, the value of f(g(3)) after f = @(x) x + 1; g = @(x) 2*x. :: 7
-In MATLAB, the value of g(f(3)) after f = @(x) x + 1; g = @(x) 2*x. :: 8
-In MATLAB, the value of h([1 2 3]) after h = @(v) sum(v.^2). :: 14
-In MATLAB, the value of k(5) after k = @(n) prod(1:n). :: 120
-In MATLAB, the result of g([1 2 3]) after g = @(x) x.^2 - 1. :: [0 3 8]
-In MATLAB, the value of f(1, 3) after f = @(x, y) x + 2*y. :: 7
+In MATLAB, the value of squareNum(7) + squareNum(10), where squareNum returns x^2. :: 149
+In MATLAB, the value of squareNum(squareNum(5)), where squareNum returns x^2. :: 625
+In MATLAB, the value of magnitudeOf(9 + 12i) for function m = magnitudeOf(z), m = abs(z); end :: 15
+In MATLAB, the value of rootOf(256) for function r = rootOf(x), r = sqrt(x) * 2; end :: 32
+In MATLAB, the value of isAbove(7) for function t = isAbove(x), t = (x > 24); end :: 0 (false)
+In MATLAB, the value of gradeOf(94) for function p = gradeOf(g), if (g >= 94), p = 3; elseif (g >= 61), p = 2; else, p = 1; end end :: 3
+In MATLAB, the value of clampVal(21) for function r = clampVal(x), if (x > 16), r = 16; else, r = x; end end :: 16
+In MATLAB, the value of squareNum(10) + squareNum(7), where squareNum returns x^2. :: 149
+In MATLAB, the value of squareNum(squareNum(3)), where squareNum returns x^2. :: 81
+In MATLAB, the value of rootOf(4) for function r = rootOf(x), r = sqrt(x) * 3; end :: 6
+In MATLAB, the value of isAbove(30) for function t = isAbove(x), t = (x > 10); end :: 1 (true)
+In MATLAB, the value of gradeOf(78) for function p = gradeOf(g), if (g >= 93), p = 3; elseif (g >= 55), p = 2; else, p = 1; end end :: 2
+In MATLAB, the value of clampVal(20) for function r = clampVal(x), if (x > 6), r = 6; else, r = x; end end :: 6
+In MATLAB, the value of squareNum(10) + squareNum(3), where squareNum returns x^2. :: 109
+In MATLAB, the value of squareNum(squareNum(4)), where squareNum returns x^2. :: 256
+In MATLAB, the value of magnitudeOf(8 + 15i) for function m = magnitudeOf(z), m = abs(z); end :: 17
+In MATLAB, the value of isAbove(17) for function t = isAbove(x), t = (x > 16); end :: 1 (true)
+In MATLAB, the value of gradeOf(50) for function p = gradeOf(g), if (g >= 91), p = 3; elseif (g >= 73), p = 2; else, p = 1; end end :: 1
+In MATLAB, the value of clampVal(21) for function r = clampVal(x), if (x > 15), r = 15; else, r = x; end end :: 15
 In MATLAB, the value of f(4) for function r = f(n) r = 0; for k = 1:n r = r + k; end end. :: 10
-In MATLAB, the value of fact(4) for function r = fact(n) if n <= 1 r = 1; else r = n*fact(n-1); end end. :: 24
-In MATLAB, the value of f() for function r = f(n) if nargin < 1 n = 10; end r = 2*n; end. :: 20
-In MATLAB, the value of f(3) for function r = f(n) if nargin < 1 n = 10; end r = 2*n; end. :: 6
-In MATLAB, what happens when you call f(1, 2, 3) for function y = f(a, b). :: Error: too many input arguments
-In MATLAB, what happens on y = f(1) for function y = f(a, b) y = a + b; end. :: Error: not enough input arguments (b is undefined)
-In MATLAB, what happens on [p, q] = f(2) when f is declared as function p = f(x). :: Error: too many output arguments
-In MATLAB, what happens when you ask for a function's output but its body never assigns the output variable. :: An error: the output argument was not assigned
-In MATLAB, the built-in written as ___(@(x) x.^2, 0, 1) to integrate x squared from 0 to 1. :: integral (the answer is 1/3)
-In MATLAB, the root returned by fzero(@(x) x.^2 - 4, 1). :: 2
-In MATLAB, the built-in that applies a function to each element of an array, as in ___(@(x) x*2, [1 2 3]). :: arrayfun
-In MATLAB, the value of numel(varargin) for function f(varargin) called as f(5, 'a', [1 2]). :: 3
-In MATLAB, the value of nargin inside function f(a, varargin) called as f(1, 2, 3, 4). :: 4
-In MATLAB, the reason a script can overwrite your variable x but a function cannot. :: The script runs in the base workspace; the function has its own
-In MATLAB, what sum([1 2]) does right after you type sum = 10 in the Command Window. :: Index error: the variable sum now hides the built-in function
-In MATLAB, the command that removes a variable named sum so the built-in sum works again. :: clear sum
-In MATLAB, the value of f(3) after a = 2; f = @(x) a*x; a = 5. :: 6 (a was captured when f was created)
-In MATLAB, what typing f alone does after f = @() disp('hi'). :: Shows the handle; it does not call it (use f())
-In MATLAB, the kind of character a function name must start with. :: A letter
-In MATLAB, the anonymous function that converts a Celsius temperature c to Fahrenheit. :: @(c) c*9/5 + 32
-In MATLAB, the value of F(100) after F = @(c) c*9/5 + 32. :: 212
-In MATLAB, the first line of a function circle that takes r and returns area A and circumference C. :: function [A, C] = circle(r)
-In MATLAB, the value of A after A = circle(1), where circle returns pi*r^2 first and 2*pi*r second. :: pi (about 3.1416)
-In MATLAB, the line that calls stats on v but keeps only its second output, s. :: [~, s] = stats(v)
-In MATLAB, the places searched for squareNum.m when you call squareNum. :: The current folder and the folders on the search path
-In MATLAB, the special folder name whose functions only functions in the parent folder can call. :: private
-In MATLAB, the release in which scripts were first allowed to contain local functions. :: R2016b
-In MATLAB, the block, added in R2019b, that declares input sizes, types and defaults inside a function. :: arguments block
-In MATLAB, the values of a and b after [a, b] = deal(7, 8). :: a = 7, b = 8
-In MATLAB, the feature that makes a file a function file rather than a script. :: Its first code line starts with the keyword function
-In MATLAB, the value of y after y = feval(@max, [3 7 1]). :: 7
-In MATLAB, the sorted vector s after [s, i] = sort([3 1 2], 'descend'). :: [3 2 1]
+In MATLAB, the value of squareNum(12) + squareNum(6), where squareNum returns x^2. :: 180
+In MATLAB, the value of squareNum(squareNum(2)), where squareNum returns x^2. :: 16
+In MATLAB, the value of magnitudeOf(6 + 8i) for function m = magnitudeOf(z), m = abs(z); end :: 10
+In MATLAB, the value of rootOf(64) for function r = rootOf(x), r = sqrt(x) * 4; end :: 32
+In MATLAB, the value of isAbove(14) for function t = isAbove(x), t = (x > 14); end :: 0 (false)
+In MATLAB, the value of gradeOf(44) for function p = gradeOf(g), if (g >= 93), p = 3; elseif (g >= 58), p = 2; else, p = 1; end end :: 1
+In MATLAB, the value of clampVal(15) for function r = clampVal(x), if (x > 7), r = 7; else, r = x; end end :: 7
+In MATLAB, the value of squareNum(5) + squareNum(2), where squareNum returns x^2. :: 29
+In MATLAB, the value of rootOf(121) for function r = rootOf(x), r = sqrt(x) * 3; end :: 33
+In MATLAB, the value of isAbove(25) for function t = isAbove(x), t = (x > 18); end :: 1 (true)
+In MATLAB, the value of gradeOf(40) for function p = gradeOf(g), if (g >= 93), p = 3; elseif (g >= 73), p = 2; else, p = 1; end end :: 1
+In MATLAB, the value of clampVal(3) for function r = clampVal(x), if (x > 17), r = 17; else, r = x; end end :: 3
+In MATLAB, the value of squareNum(2) + squareNum(7), where squareNum returns x^2. :: 53
+In MATLAB, the value of magnitudeOf(20 + 21i) for function m = magnitudeOf(z), m = abs(z); end :: 29
+In MATLAB, the value of rootOf(64) for function r = rootOf(x), r = sqrt(x) * 2; end :: 16
+In MATLAB, the value of isAbove(15) for function t = isAbove(x), t = (x > 9); end :: 1 (true)
+In MATLAB, the value of gradeOf(73) for function p = gradeOf(g), if (g >= 84), p = 3; elseif (g >= 64), p = 2; else, p = 1; end end :: 2
+In MATLAB, the value of clampVal(26) for function r = clampVal(x), if (x > 14), r = 14; else, r = x; end end :: 14
+In MATLAB, the value of squareNum(6) + squareNum(10), where squareNum returns x^2. :: 136
+In MATLAB, the value of rootOf(81) for function r = rootOf(x), r = sqrt(x) * 5; end :: 45
+In MATLAB, the value of isAbove(6) for function t = isAbove(x), t = (x > 15); end :: 0 (false)
+In MATLAB, the value of gradeOf(70) for function p = gradeOf(g), if (g >= 92), p = 3; elseif (g >= 62), p = 2; else, p = 1; end end :: 2
+In MATLAB, the value of clampVal(2) for function r = clampVal(x), if (x > 5), r = 5; else, r = x; end end :: 2
+In MATLAB, the value of squareNum(4) + squareNum(2), where squareNum returns x^2. :: 20
+In MATLAB, the value of rootOf(289) for function r = rootOf(x), r = sqrt(x) * 4; end :: 68
+In MATLAB, the value of isAbove(26) for function t = isAbove(x), t = (x > 24); end :: 1 (true)
+In MATLAB, the value of gradeOf(89) for function p = gradeOf(g), if (g >= 92), p = 3; elseif (g >= 69), p = 2; else, p = 1; end end :: 2
+In MATLAB, the value of clampVal(29) for function r = clampVal(x), if (x > 20), r = 20; else, r = x; end end :: 20
+In MATLAB, the value of squareNum(4) + squareNum(7), where squareNum returns x^2. :: 65
+In MATLAB, the value of rootOf(100) for function r = rootOf(x), r = sqrt(x) * 2; end :: 20
+In MATLAB, the value of isAbove(23) for function t = isAbove(x), t = (x > 9); end :: 1 (true)
 
 ## 400
-In MATLAB, the result of v = arrayfun(@(k) k^2, 1:4). :: [1 4 9 16]
-In MATLAB, the result of t(3) after t = @(x) [x, x^2, x^3]. :: [3 9 27]
-In MATLAB, what happens on sq([1 2]) after sq = @(x) x^2. :: Error: matrix power needs a square matrix
-In MATLAB, the result of sq([1 2; 3 4]) after sq = @(x) x.^2. :: [1 4; 9 16]
-In MATLAB, the value of f(4) for function r = f(n) if n == 0 r = 0; else r = n + f(n - 1); end end. :: 10
-In MATLAB, the value of fib(6) for function r = fib(n) if n <= 2 r = 1; else r = fib(n-1) + fib(n-2); end end. :: 8
-In MATLAB, the value of the second call p(3) for function c = p(n) persistent k; if isempty(k) k = 0; end k = k + n; c = k; end. :: 6
-In MATLAB, the value a persistent variable holds when it is first declared, before any assignment. :: [] (empty)
-In MATLAB, what clear p does to the persistent variables inside function p. :: Resets them (they become empty again)
-In MATLAB, the value of y after s = 0; f = @(x) x + s; s = 10; y = f(1);. :: 1
-In MATLAB, the value of g(2) after f = @(x) x.^2; g = @(x) f(x) + f(x + 1). :: 13
-In MATLAB, the value of comp(2) after f = @(x) x + 3; comp = @(x) f(f(x)). :: 8
-In MATLAB, the value of r = mysum(1, 2, 3, 4) for function s = mysum(varargin) s = 0; for k = 1:nargin s = s + varargin{k}; end end. :: 10
-In MATLAB, the brace notation that takes the k-th input out of varargin. :: varargin{k}
-In MATLAB, the value of count([1 2 3]) for function n = count(varargin) n = nargin; end. :: 1 (one input, a vector)
-In MATLAB, the value of count() for function n = count(varargin) n = nargin; end. :: 0
-In MATLAB, the number of times disp runs in function f() for k = 1:10 if k == 3 return; end disp(k); end end. :: 2
-In MATLAB, the value of f(5) for function r = f(x) r = 1; if x > 0 r = 2; return; end r = 3; end. :: 2
-In MATLAB, the value of f(-5) for function r = f(x) r = 1; if x > 0 r = 2; return; end r = 3; end. :: 3
-In MATLAB, the outputs of [q, r] = divmod(17, 5) for function [q, r] = divmod(a, b) q = floor(a/b); r = mod(a, b); end. :: q = 3, r = 2
-In MATLAB, the outputs of [q, r] = divmod(-17, 5) for function [q, r] = divmod(a, b) q = floor(a/b); r = mod(a, b); end. :: q = −4, r = 3
-In MATLAB, the result of integral(@(x) 2*x, 0, 3). :: 9
-In MATLAB, why integral(@(x) x^2, 0, 1) can fail while integral(@(x) x.^2, 0, 1) works. :: integral passes a vector of x values, so the function must be element-wise
-In MATLAB, what happens on integral(@(x) 5, 0, 1). :: Error: the output must be the same size as the input x
-In MATLAB, the value of numel(zeros(2, 3, 4)). :: 24
-In MATLAB, the result of max([1 5; 7 2]). :: [7 5] (the maximum of each column)
-In MATLAB, the result of sum([1 2; 3 4]). :: [4 6] (column sums)
-In MATLAB, the value of sum(sum([1 2; 3 4])). :: 10
-In MATLAB, the result of mean([1 2; 3 4]). :: [2 3]
-In MATLAB, the value of mod(5, 0). :: 5
-In MATLAB, the value of rem(5, 0). :: NaN
-In MATLAB, the built-in function that turns the text 'sin' into a function handle. :: str2func
-In MATLAB, the built-in function that turns a function handle back into text. :: func2str
-In MATLAB, the rule in a file with several functions: if one function ends with end, then ___. :: All of them must end with end
-In MATLAB, true or false: a local function inside squareNum.m can be called directly from the Command Window. :: False
-In MATLAB, one way for code outside a file to call that file's local function. :: Have the main function return a handle to it
+In MATLAB, the value of stepCount(4) for function n = stepCount(x), n = 0; while (x < 283), x = x * 2; n = n + 1; end end :: 7
+In MATLAB, the value of addC(addC(9)) for function y = addC(x), y = x + 5; end :: 19
+In MATLAB, the value of powerOf(4) for function p = powerOf(n), p = 1; for k = 1:n, p = p * 4; end end :: 256
+In MATLAB, the value of countBig([4 3 24 5 12]) for function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 8), c = c + 1; end, end end :: 2
+In MATLAB, what if (squareNum(12) > 50), disp('over'), else, disp('under'), end shows, where squareNum returns x^2. :: over
+In MATLAB, the value of sumTo(8) for function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 36
+In MATLAB, the value of prodTo(6) for function p = prodTo(n), p = 1; for k = 1:n, p = p * k; end end :: 720
+In MATLAB, the value of stepCount(1) for function n = stepCount(x), n = 0; while (x < 230), x = x * 2; n = n + 1; end end :: 8
+In MATLAB, the value of addC(addC(7)) for function y = addC(x), y = x + 5; end :: 17
+In MATLAB, the value of powerOf(6) for function p = powerOf(n), p = 1; for k = 1:n, p = p * 2; end end :: 64
+In MATLAB, the value of countBig([27 8 20 9 23]) for function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 12), c = c + 1; end, end end :: 3
+In MATLAB, what if (squareNum(2) > 44), disp('big'), else, disp('small'), end shows, where squareNum returns x^2. :: small
+In MATLAB, the value of sumTo(12) for function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 78
+In MATLAB, the value of prodTo(5) for function p = prodTo(n), p = 1; for k = 1:n, p = p * k; end end :: 120
+In MATLAB, the value of stepCount(2) for function n = stepCount(x), n = 0; while (x < 101), x = x * 2; n = n + 1; end end :: 6
+In MATLAB, the value of addC(addC(6)) for function y = addC(x), y = x + 5; end :: 16
+In MATLAB, the value of powerOf(2) for function p = powerOf(n), p = 1; for k = 1:n, p = p * 2; end end :: 4
+In MATLAB, the value of countBig([8 28 29 5 18]) for function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 21), c = c + 1; end, end end :: 2
+In MATLAB, what if (squareNum(10) > 26), disp('high'), else, disp('low'), end shows, where squareNum returns x^2. :: high
+In MATLAB, the value of sumTo(5) for function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 15
+In MATLAB, the value of stepCount(2) for function n = stepCount(x), n = 0; while (x < 141), x = x * 2; n = n + 1; end end :: 7
+In MATLAB, the value of addC(addC(8)) for function y = addC(x), y = x + 5; end :: 18
+In MATLAB, the value of powerOf(3) for function p = powerOf(n), p = 1; for k = 1:n, p = p * 3; end end :: 27
+In MATLAB, the value of countBig([9 9 19 23 26]) for function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 9), c = c + 1; end, end end :: 3
+In MATLAB, what if (squareNum(9) > 116), disp('big'), else, disp('small'), end shows, where squareNum returns x^2. :: small
+In MATLAB, the value of sumTo(9) for function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 45
+In MATLAB, the value of prodTo(4) for function p = prodTo(n), p = 1; for k = 1:n, p = p * k; end end :: 24
+In MATLAB, the value of stepCount(2) for function n = stepCount(x), n = 0; while (x < 320), x = x * 2; n = n + 1; end end :: 8
+In MATLAB, the value of addC(addC(2)) for function y = addC(x), y = x + 7; end :: 16
+In MATLAB, the value of countBig([7 12 14 30 16]) for function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 12), c = c + 1; end, end end :: 3
+In MATLAB, what if (squareNum(4) > 52), disp('over'), else, disp('under'), end shows, where squareNum returns x^2. :: under
+In MATLAB, the value of prodTo(3) for function p = prodTo(n), p = 1; for k = 1:n, p = p * k; end end :: 6
+In MATLAB, the value of stepCount(3) for function n = stepCount(x), n = 0; while (x < 224), x = x * 2; n = n + 1; end end :: 7
+In MATLAB, the value of addC(addC(5)) for function y = addC(x), y = x + 5; end :: 15
+In MATLAB, the value of powerOf(4) for function p = powerOf(n), p = 1; for k = 1:n, p = p * 3; end end :: 81
+In MATLAB, the value of countBig([6 30 23 22 1]) for function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 11), c = c + 1; end, end end :: 3
 In MATLAB, the value of y after a script runs x = 4; y = squareNum(x) + x;, where squareNum returns x^2. :: 20
-In MATLAB, the value of x in the Command Window after x = 7; squareNum(3); where squareNum's input is also named x. :: 7 (the function's x is a separate variable)
-In MATLAB, the value of nargin('squareNum'), the number of inputs squareNum declares. :: 1
-In MATLAB, the value of nargout('squareNum'), the number of outputs squareNum declares. :: 1
-In MATLAB, the minimum point found by fminsearch(@(x) (x - 3).^2, 0), to two decimals. :: 3.00
-In MATLAB, why f = @(x) a*x still works after you type clear a. :: The handle stored its own copy of a when it was made
-In MATLAB, when f = @(x) x + undefinedVar; gives an error if undefinedVar does not exist. :: Only when f is called, not when it is created
-In MATLAB, the value of g(4) after g = @(n) sum(1:n) / n. :: 2.5
-In MATLAB, the value of h(2, 3) after h = @(x, y) x.^y + y.^x. :: 17
-In MATLAB, the value of polyval([1 0 -4], 3). :: 5
-In MATLAB, the anonymous function with no inputs that returns rand, and how you must call it. :: r = @() rand; call it as r()
-In MATLAB, the outputs of [tf, loc] = ismember(5, [3 5 7]). :: tf = 1 (true), loc = 2
-In MATLAB, the value of k after [~, k] = min([6 2 9 2]). :: 2
-In MATLAB, the root returned by fzero(@(x) cos(x), 1), to four decimals. :: 1.5708 (pi/2)
+In MATLAB, what if (squareNum(4) > 40), disp('high'), else, disp('low'), end shows, where squareNum returns x^2. :: low
+In MATLAB, the value of sumTo(4) for function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 10
+In MATLAB, the value of prodTo(7) for function p = prodTo(n), p = 1; for k = 1:n, p = p * k; end end :: 5040
+In MATLAB, the value of stepCount(5) for function n = stepCount(x), n = 0; while (x < 356), x = x * 2; n = n + 1; end end :: 7
+In MATLAB, the value of addC(addC(8)) for function y = addC(x), y = x + 4; end :: 16
+In MATLAB, the value of countBig([19 6 22 3 28]) for function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 15), c = c + 1; end, end end :: 3
+In MATLAB, what if (squareNum(7) > 42), disp('big'), else, disp('small'), end shows, where squareNum returns x^2. :: big
+In MATLAB, the value of sumTo(10) for function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 55
+In MATLAB, the value of stepCount(2) for function n = stepCount(x), n = 0; while (x < 362), x = x * 2; n = n + 1; end end :: 8
+In MATLAB, the value of powerOf(2) for function p = powerOf(n), p = 1; for k = 1:n, p = p * 3; end end :: 9
+In MATLAB, the value of countBig([15 27 10 12 15]) for function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 15), c = c + 1; end, end end :: 1
+In MATLAB, what if (squareNum(6) > 110), disp('over'), else, disp('under'), end shows, where squareNum returns x^2. :: under
+In MATLAB, the value of sumTo(11) for function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 66
 
 ## 500
-In MATLAB, the values of x and y after [x, y] = swap(3, 8) for function [a, b] = swap(b, a) end. :: x = 8, y = 3
-In MATLAB, the value of f(3) after a = 2; b = 3; f = @(x) a*x + b; a = 10; b = 0. :: 9
-In MATLAB, the value returned by the fourth call of function c = q() persistent k; if isempty(k) k = 1; end k = 2*k; c = k; end. :: 16
-In MATLAB, the value of f(5) for function r = f(n) if n <= 1 r = n; else r = f(n - 2) + 1; end end. :: 3
-In MATLAB, the value of g(10) for function r = g(n) if n == 0 r = 0; else r = mod(n, 2) + g(floor(n/2)); end end. :: 2 (10 is 1010 in binary)
-In MATLAB, the value of h(1234) for function r = h(n) if n < 10 r = n; else r = mod(n, 10) + h(floor(n/10)); end end. :: 10 (the digit sum)
-In MATLAB, the value of twice(@(x) x*3, 2) after twice = @(g, x) g(g(x)). :: 18
-In MATLAB, the value of twice(@sqrt, 16) after twice = @(g, x) g(g(x)). :: 2
-In MATLAB, the value of f(f(f(2))) after f = @(x) x.^2. :: 256
-In MATLAB, the value of sum(arrayfun(@(k) k^2, 1:5)). :: 55
-In MATLAB, the value of sum(arrayfun(@(k) mod(k, 3) == 0, 1:10)). :: 3
-In MATLAB, what happens on arrayfun(@(k) 1:k, 1:3) without extra options. :: Error: outputs are not scalars (add 'UniformOutput', false)
-In MATLAB, the result of cellfun(@length, {'ab', 'cde', ''}). :: [2 3 0]
-In MATLAB, the result of cellfun(@isempty, {[], 'a', {}}). :: [1 0 1]
-In MATLAB, the result of x = f() for function [a, b] = f() a = 1; end. :: x = 1 (b is never asked for, so no error)
-In MATLAB, the result of [x, y] = f() for function [a, b] = f() a = 1; end. :: Error: output b was not assigned
-In MATLAB, the result of y = f(-1) for function r = f(x) if x > 0 r = 1; end end. :: Error: output r was not assigned
-In MATLAB, a script sets k = 5 and then calls function r = useK() r = k * 2; end. The result. :: Error: k is undefined inside useK (separate workspace)
-In MATLAB, a script runs global G; G = 4; then calls function r = getG() global G; r = G + 1; end. The value returned. :: 5
-In MATLAB, the value of mod(7, -3). :: −2
-In MATLAB, the value of rem(7, -3). :: 1
-In MATLAB, the value of round(-0.5). :: −1
-In MATLAB, the outputs of [m, i] = max([2 NaN 5]). :: m = 5, i = 3 (NaN is ignored)
-In MATLAB, the value of sum([]). :: 0
-In MATLAB, the value of prod([]). :: 1
-In MATLAB, the value of length(zeros(3, 0)). :: 0
-In MATLAB, the value of numel('hello'). :: 5
-In MATLAB, the value of squareNum('2'), where squareNum returns x^2. :: 2500 (the character '2' has code 50)
-In MATLAB, the value of squareNum(2i), where squareNum returns x^2. :: −4
-In MATLAB, what happens on squareNum([1; 2; 3]), where squareNum returns x^2. :: Error: a 3-by-1 column is not square
-In MATLAB, the value of f(10:-2:1) after f = @(x) x(end). :: 2
-In MATLAB, the result of f([1 5 2 7]) after f = @(v) v(v > 2). :: [5 7]
-In MATLAB, the values of q and r after [q, r] = deal(5). :: q = 5, r = 5
-In MATLAB, the value of feval('squareNum', 6), where squareNum returns x^2. :: 36
-In MATLAB, the value of f(2, 3) after f = @plus. :: 5
-In MATLAB, the result of f([1 2], [3 4]) after f = @times. :: [3 8]
-In MATLAB, the result of f([1 2], [3; 4]) after f = @mtimes. :: 11
-In MATLAB, the default limit on how deep recursive calls may go before an error. :: 500 (the RecursionLimit)
-In MATLAB, which max runs inside a file that defines its own local function named max. :: The local function (it takes precedence over the built-in)
-In MATLAB, the value of nargin and numel(varargin) for function f(a, b, varargin) called as f(1). :: nargin = 1, numel(varargin) = 0
-In MATLAB, the result of integral(@(x) sin(x), 0, pi). :: 2
-In MATLAB, the result of integral(@(x) 1./x, 1, exp(1)). :: 1
-In MATLAB, the minimum point returned by fminbnd(@(x) (x - 2).^2, 0, 5). :: 2
-In MATLAB, the root returned by fzero(@(x) x.^3 - 8, 1). :: 2
+In MATLAB, the value of t after t = 0; for k = 1:4, t = t + times4(k); end, for function y = times4(x), y = x * 4; end :: 40
+In MATLAB, the value of cmp(8 + 18i) for function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 3
+In MATLAB, the value of k after k = 0; while (squareNum(k + 1) <= 792), k = k + 1; end, where squareNum returns x^2. :: 28
+In MATLAB, the value of fibStep(4) for function b = fibStep(n), a = 1; b = 1; for k = 1:n, t = a + b; a = b; b = t; end end :: 8
+In MATLAB, the value of squareNum(scale(3)) for function y = scale(x), y = x * 4; end and squareNum returning x^2. :: 144
+In MATLAB, the value of scale(squareNum(4)) for function y = scale(x), y = x + 5; end and squareNum returning x^2. :: 21
+In MATLAB, the value of sumSq(6) for function s = sumSq(n), s = 0; for k = 1:n, s = s + squareNum(k); end end and squareNum returning x^2. :: 91
+In MATLAB, the value of getMax([39 16 35 80 50]) for function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 80
+In MATLAB, the value of firstOver(40) for function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 9
+In MATLAB, the value of t after t = 0; for k = 3:6, t = t + times2(k); end, for function y = times2(x), y = x * 2; end :: 36
+In MATLAB, the value of cmp(13 + 5i) for function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 1
+In MATLAB, the value of k after k = 0; while (squareNum(k + 1) <= 650), k = k + 1; end, where squareNum returns x^2. :: 25
+In MATLAB, the value of fibStep(6) for function b = fibStep(n), a = 1; b = 1; for k = 1:n, t = a + b; a = b; b = t; end end :: 21
+In MATLAB, the value of squareNum(scale(1)) for function y = scale(x), y = x * 5; end and squareNum returning x^2. :: 25
+In MATLAB, the value of scale(squareNum(2)) for function y = scale(x), y = x + 5; end and squareNum returning x^2. :: 9
+In MATLAB, the value of sumSq(4) for function s = sumSq(n), s = 0; for k = 1:n, s = s + squareNum(k); end end and squareNum returning x^2. :: 30
+In MATLAB, the value of getMax([66 63 37 41 29]) for function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 66
+In MATLAB, the value of firstOver(65) for function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 11
+In MATLAB, the value of t after t = 0; for k = 1:5, t = t + times4(k); end, for function y = times4(x), y = x * 4; end :: 60
+In MATLAB, the value of cmp(9 + 14i) for function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 3
+In MATLAB, the value of k after k = 0; while (squareNum(k + 1) <= 171), k = k + 1; end, where squareNum returns x^2. :: 13
+In MATLAB, the value of fibStep(8) for function b = fibStep(n), a = 1; b = 1; for k = 1:n, t = a + b; a = b; b = t; end end :: 55
+In MATLAB, the value of squareNum(scale(5)) for function y = scale(x), y = x * 2; end and squareNum returning x^2. :: 100
+In MATLAB, the value of scale(squareNum(4)) for function y = scale(x), y = x + 2; end and squareNum returning x^2. :: 18
+In MATLAB, the value of getMax([51 64 64 19 65]) for function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 65
+In MATLAB, the value of firstOver(51) for function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 10
+In MATLAB, the value of t after t = 0; for k = 1:3, t = t + times3(k); end, for function y = times3(x), y = x * 3; end :: 18
+In MATLAB, the value of cmp(12 + 10i) for function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 1
+In MATLAB, the value of k after k = 0; while (squareNum(k + 1) <= 235), k = k + 1; end, where squareNum returns x^2. :: 15
+In MATLAB, the value of squareNum(scale(2)) for function y = scale(x), y = x * 5; end and squareNum returning x^2. :: 100
+In MATLAB, the value of scale(squareNum(3)) for function y = scale(x), y = x + 6; end and squareNum returning x^2. :: 15
+In MATLAB, the value of getMax([25 69 30 63 48]) for function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 69
+In MATLAB, the value of firstOver(55) for function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 10
+In MATLAB, the value of t after t = 0; for k = 2:5, t = t + times3(k); end, for function y = times3(x), y = x * 3; end :: 42
+In MATLAB, the value of cmp(13 + 1i) for function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 1
+In MATLAB, the value of k after k = 0; while (squareNum(k + 1) <= 513), k = k + 1; end, where squareNum returns x^2. :: 22
+In MATLAB, the value of squareNum(scale(2)) for function y = scale(x), y = x * 2; end and squareNum returning x^2. :: 16
+In MATLAB, the value of scale(squareNum(3)) for function y = scale(x), y = x + 4; end and squareNum returning x^2. :: 13
+In MATLAB, the value of sumSq(3) for function s = sumSq(n), s = 0; for k = 1:n, s = s + squareNum(k); end end and squareNum returning x^2. :: 14
+In MATLAB, the value of getMax([34 77 33 19 64]) for function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 77
+In MATLAB, the value of firstOver(52) for function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 10
+In MATLAB, the value of t after t = 0; for k = 2:5, t = t + times2(k); end, for function y = times2(x), y = x * 2; end :: 28
+In MATLAB, the value of cmp(3 + 15i) for function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 3
+In MATLAB, the value of k after k = 0; while (squareNum(k + 1) <= 519), k = k + 1; end, where squareNum returns x^2. :: 22
 In MATLAB, the value of c after c = 0; for k = 1:3 c = c + squareNum(k); end, where squareNum returns x^2. :: 14
-In MATLAB, the value of f(3) after n = 2; f = @(x) x^n; n = 3; clear n. :: 9 (n = 2 was captured)
-In MATLAB, the value of p(2) after p = @(x) polyval([2 -3 1], x). :: 3
-In MATLAB, the value of y after y = myAbs(-4) for function r = myAbs(x) r = x; if x < 0 r = -x; end end. :: 4
-In MATLAB, the value of size(5), the size of a scalar. :: [1 1]
-In MATLAB, the number of times fib runs for fib(5) with function r = fib(n) if n <= 2 r = 1; else r = fib(n-1) + fib(n-2); end end, counting the first call. :: 9
+In MATLAB, the value of fibStep(7) for function b = fibStep(n), a = 1; b = 1; for k = 1:n, t = a + b; a = b; b = t; end end :: 34
+In MATLAB, the value of scale(squareNum(3)) for function y = scale(x), y = x + 7; end and squareNum returning x^2. :: 16
+In MATLAB, the value of getMax([49 25 28 47 35]) for function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 49
+In MATLAB, the value of firstOver(49) for function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 10
+In MATLAB, the value of cmp(14 + 5i) for function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 1

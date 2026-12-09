@@ -11,258 +11,258 @@ The one-word MATLAB keyword for another condition tested after the if condition 
 The MATLAB keyword for the branch that runs when no condition is true. :: else
 The MATLAB keyword that closes an if block. :: end
 The MATLAB relational operator for "equal to". :: ==
-The MATLAB relational operator for "not equal to". :: ~=
-The MATLAB logical NOT operator. :: ~ (tilde)
+In MATLAB, the function that shows the message 'Value within specified range.' in the slide. :: disp
+In MATLAB, the keyword in the slide that tests a second condition after the first if condition is false. :: elseif
 The MATLAB short-circuit logical AND operator. :: &&
-The MATLAB short-circuit logical OR operator. :: ||
-The MATLAB element-wise logical AND operator. :: &
-The MATLAB element-wise logical OR operator. :: |
+In MATLAB, the relational operator in (x <= maxVal) that means "less than or equal to". :: <=
+In MATLAB, the value of maxVal in the slide range check. :: 6
+In MATLAB, the function the slide's echo program uses to compare reply with 'y'. :: strcmp
 The MATLAB function that checks whether two strings are exactly the same. :: strcmp
-The MATLAB function that compares two strings while ignoring upper and lower case. :: strcmpi
-The MATLAB keyword that starts a multi-way branch on the value of one expression. :: switch
-The MATLAB keyword that labels each branch inside a switch. :: case
-The MATLAB keyword for the default branch of a switch. :: otherwise
-The MATLAB function that returns true if an array has no elements. :: isempty
-The MATLAB function that returns true if at least one element is nonzero. :: any
-The MATLAB function that returns true only if every element is nonzero. :: all
+In MATLAB, the number of end keywords needed to close one if ... elseif ... else block. :: 1
+In MATLAB, the slide's message when x is below minVal. :: Value is below minimum value.
+In MATLAB, the slide's message when x is above maxVal. :: Value exceeds maximum value.
+In MATLAB, the value of strcmp('y', 'y'). :: 1 (true)
+In MATLAB, the value of minVal in the slide range check. :: 2
+In MATLAB, the value of strcmp('Omar', 'Omar'). :: 1 (true)
+In MATLAB, the result of 86 == 11. :: 0 (false)
 The value MATLAB gives for a true comparison such as 5 > 3. :: 1 (logical true)
 The value MATLAB gives for a false comparison such as 5 < 3. :: 0 (logical false)
-The MATLAB data type of the result of a comparison like x > 2. :: logical
+In MATLAB, the output of temp = 44; if (temp >= 29), disp('safe'), else, disp('unsafe'), end :: safe
 The MATLAB relational operator for "greater than or equal to". :: >=
 The MATLAB relational operator for "less than or equal to". :: <=
 The result of 2 == 3 in MATLAB. :: 0
-The result of 4 ~= 4 in MATLAB. :: 0
-The result of ~1 in MATLAB. :: 0
-The result of ~0 in MATLAB. :: 1
-The MATLAB function for exclusive OR, true when exactly one input is true. :: xor
-The MATLAB function that returns the logical value 1. :: true
-The MATLAB function that returns the logical value 0. :: false
-The MATLAB function form of the & operator. :: and
-The MATLAB function form of the | operator. :: or
-The MATLAB function form of the ~ operator. :: not
+In MATLAB, the value of strcmp('left', 'left'). :: 1 (true)
+In MATLAB, the result of 0 <= 0. :: 1 (true)
+In MATLAB, the output of x = 49; if (x < 49), disp('long'), else, disp('short'), end :: short
+In MATLAB, the value of strcmp('dog', 'dog'). :: 1 (true)
+In MATLAB, the result of 20 <= 20. :: 1 (true)
+In MATLAB, the output of x = 32; if (x < 32), disp('fast'), else, disp('slow'), end :: slow
+In MATLAB, the value of strcmp('cat', 'left'). :: 0 (false)
+In MATLAB, the result of 79 <= 62. :: 0 (false)
+In MATLAB, the output of t = 36; if (t >= 39), disp('full'), else, disp('empty'), end :: empty
 In the MATLAB slide echo program, the function used to test whether reply is 'y'. :: strcmp
 In the MATLAB slide range check, the operator joining (x >= minVal) and (x <= maxVal). :: &&
 In the MATLAB slide with x = 10, minVal = 2, maxVal = 6, the message displayed. :: Value exceeds maximum value.
 What a single = does in MATLAB, unlike ==. :: Assignment
-The result of true && false in MATLAB. :: 0
-The result of true || false in MATLAB. :: 1
-The name for how MATLAB's && and || stop evaluating as soon as the answer is known. :: Short-circuit evaluation
+In MATLAB, the value of strcmp('dog', 'MATLAB'). :: 0 (false)
+In MATLAB, the result of 5 < 37. :: 1 (true)
+In MATLAB, the output of temp = 45; if (temp < 45), disp('big'), else, disp('small'), end :: small
 The result of strcmp('cat', 'cat') in MATLAB. :: 1
-The result of strcmp('cat', 'Cat') in MATLAB. :: 0
-The result of strcmpi('cat', 'Cat') in MATLAB. :: 1
-The result of isempty([]) in MATLAB. :: 1
-The result of any([0 0 1]) in MATLAB. :: 1
-The result of all([1 1 0]) in MATLAB. :: 0
-The result of xor(true, true) in MATLAB. :: 0
+In MATLAB, the value of strcmp('gear', 'go'). :: 0 (false)
+In MATLAB, the result of 77 < 56. :: 0 (false)
+In MATLAB, the output of n = 39; if (n >= 50), disp('safe'), else, disp('unsafe'), end :: unsafe
+In MATLAB, the value of strcmp('stop', 'stop'). :: 1 (true)
+In MATLAB, the result of 50 < 90. :: 1 (true)
+In MATLAB, the output of score = 16; if (score < 7), disp('fast'), else, disp('slow'), end :: slow
 The name for an expression in a MATLAB if statement that is either true or false. :: Condition (logical expression)
 In MATLAB, the block of statements between if and end runs only when the condition is this. :: True (nonzero)
 
 ## 200
 What MATLAB prints for x = 7; if x > 5, disp('big'), else, disp('small'), end. :: big
 What MATLAB prints for x = 3; if x > 5, disp('big'), else, disp('small'), end. :: small
-In MATLAB, what writing "else if" as two words requires, compared with elseif. :: An extra end
+In MATLAB, the output of reply = input('Show it? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end when the user types y. :: y
 The result of 10 >= 10 in MATLAB. :: 1
-The result of (5 > 3) + (2 > 1) in MATLAB. :: 2
-The result of true + true in MATLAB. :: 2
-The result of class(5 > 3) in MATLAB. :: 'logical'
-The result of [1 5 3] > 2 in MATLAB. :: [0 1 1]
-The result of [1 0 1] & [1 1 0] in MATLAB. :: [1 0 0]
-The result of [1 0 1] | [0 0 1] in MATLAB. :: [1 0 1]
-The result of ~[1 0 2] in MATLAB. :: [0 1 0]
-In MATLAB, the property of x that mod(x, 2) == 1 tests. :: x is odd
-The result of isempty('') in MATLAB. :: 1
-The result of isempty(0) in MATLAB. :: 0 (it has one element)
-The result of any([0 0 0]) in MATLAB. :: 0
-The result of all([2 3 4]) in MATLAB. :: 1
-What MATLAB prints for switch 3, case 1, disp('one'), case 3, disp('three'), otherwise, disp('other'), end. :: three
-What MATLAB prints for switch 9, case 1, disp('one'), case 3, disp('three'), otherwise, disp('other'), end. :: other
-The C keyword that MATLAB switch cases do not need, because MATLAB cases never fall through. :: break
-The kind of brackets used so one MATLAB case matches several values, as in case {'y', 'Y'}. :: Curly braces (a cell array)
+In MATLAB, the output of temp = 15; if (temp == 14), disp('late'), else, disp('early'), end :: early
+In MATLAB, the output of speed = 45; if (speed > 20), disp('high'), elseif (speed > 6), disp('medium'), else, disp('low'), end :: high
+In MATLAB, the output of x = 13; y = 8; if (x < 15) && (y <= 12), disp('long'), else, disp('short'), end :: long
+In MATLAB, the message from the slide range check when x = 10, minVal = 10 and maxVal = 26. :: Value within specified range.
+In MATLAB, the output of reply = input('Repeat? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end when the user types maybe. :: Nothing
+In MATLAB, the output of t = 1; if (t == 1), disp('tall'), else, disp('short'), end :: tall
+In MATLAB, the output of level = 76; if (level > 76), disp('high'), elseif (level > 40), disp('medium'), else, disp('low'), end :: medium
+In MATLAB, the output of x = 14; y = 10; if (x >= 15) && (y < 12), disp('high'), else, disp('low'), end :: low
+In MATLAB, the message from the slide range check when x = 6, minVal = 15 and maxVal = 18. :: Value is below minimum value.
+In MATLAB, the output of reply = input('Echo? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end when the user types yes. :: Nothing
+In MATLAB, the output of score = 11; if (score == 20), disp('late'), else, disp('early'), end :: early
+In MATLAB, the output of t = 72; if (t > 21), disp('high'), elseif (t > 10), disp('medium'), else, disp('low'), end :: high
+In MATLAB, the output of x = 8; y = 14; if (x < 5) && (y > 10), disp('high'), else, disp('low'), end :: low
+In MATLAB, the message from the slide range check when x = 13, minVal = 2 and maxVal = 13. :: Value within specified range.
+In MATLAB, the output of reply = input('Show it? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end when the user types yes. :: Nothing
+In MATLAB, the output of age = 18; if (age == 18), disp('hot'), else, disp('cold'), end :: hot
 The result of strcmp('abc', 'abcd') in MATLAB. :: 0
-The result of strcmpi('YES', 'yes') in MATLAB. :: 1
-The result of strncmp('hello', 'help', 3) in MATLAB. :: 1 (first 3 characters match)
-The result of strncmp('hello', 'help', 4) in MATLAB. :: 0
-The MATLAB function that checks whether a value appears in an array, as in checking 3 in [1 2 3]. :: ismember
-The result of ismember(4, [1 2 3]) in MATLAB. :: 0
-In MATLAB, the size each operand of && and || must have. :: Scalar (one value each)
-The MATLAB function that tests whether a value is a char array. :: ischar
-The MATLAB function that tests whether a value is numeric. :: isnumeric
-The MATLAB function that tests whether a value is NaN, needed because NaN == NaN is false. :: isnan
-The result of NaN == NaN in MATLAB. :: 0
-The result of 0.1 + 0.2 == 0.3 in MATLAB. :: 0 (rounding error)
-What MATLAB prints for x = 4; if mod(x, 2) == 0, disp('even'), else, disp('odd'), end. :: even
+In MATLAB, the output of g = 48; if (g > 77), disp('high'), elseif (g > 48), disp('medium'), else, disp('low'), end :: low
+In MATLAB, the output of x = 19; y = 10; if (x > 4) && (y > 13), disp('fast'), else, disp('slow'), end :: slow
+In MATLAB, the message from the slide range check when x = 8, minVal = 8 and maxVal = 37. :: Value within specified range.
+In MATLAB, the output of x = 11; if (x == 11), disp('late'), else, disp('early'), end :: late
+In MATLAB, the output of load = 69; if (load > 24), disp('high'), elseif (load > 18), disp('medium'), else, disp('low'), end :: high
+In MATLAB, the output of x = 1; y = 5; if (x > 12) && (y > 4), disp('big'), else, disp('small'), end :: small
+In MATLAB, the message from the slide range check when x = 10, minVal = 12 and maxVal = 24. :: Value is below minimum value.
+In MATLAB, the output of reply = input('Repeat? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end when the user types no. :: Nothing
+In MATLAB, the output of temp = 1; if (temp == 1), disp('pass'), else, disp('fail'), end :: pass
+In MATLAB, the output of speed = 6; if (speed > 32), disp('high'), elseif (speed > 6), disp('medium'), else, disp('low'), end :: low
+In MATLAB, the output of x = 10; y = 7; if (x >= 11) && (y < 7), disp('pass'), else, disp('fail'), end :: fail
+In MATLAB, the message from the slide range check when x = 26, minVal = 13 and maxVal = 17. :: Value exceeds maximum value.
 What MATLAB prints for g = 85; if g >= 90, disp('A'), elseif g >= 80, disp('B'), else, disp('C'), end. :: B
-What MATLAB prints for t = 30; if t > 25 && t < 35, disp('warm'), end. :: warm
-The result of logical(5) in MATLAB. :: 1
-The result of logical([2 0 -1]) in MATLAB. :: [1 0 1]
-The result of double(true) in MATLAB. :: 1
-The result of ~isempty([1 2]) in MATLAB. :: 1
-The result of not(3 > 2) in MATLAB. :: 0
-The result of xor(1, 0) in MATLAB. :: 1
-How MATLAB treats any nonzero number used as an if condition. :: As true
+In MATLAB, the output of reply = input('Repeat? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end when the user types n. :: Nothing
+In MATLAB, the output of level = 5; if (level == 4), disp('full'), else, disp('empty'), end :: empty
+In MATLAB, the output of level = 30; if (level > 89), disp('high'), elseif (level > 75), disp('medium'), else, disp('low'), end :: low
+In MATLAB, the output of x = 19; y = 18; if (x >= 18) && (y < 8), disp('open'), else, disp('closed'), end :: closed
+In MATLAB, the message from the slide range check when x = 7, minVal = 9 and maxVal = 14. :: Value is below minimum value.
+In MATLAB, the output of reply = input('Show it? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end when the user types n. :: Nothing
+In MATLAB, the output of n = 4; if (n == 4), disp('long'), else, disp('short'), end :: long
+In MATLAB, the output of g = 59; if (g > 70), disp('high'), elseif (g > 59), disp('medium'), else, disp('low'), end :: low
 What the MATLAB slide echo program displays when the user types n. :: Nothing
 What the MATLAB slide echo program displays when the user types y. :: y
-In MATLAB's x > 2 && x < 9, the operators that are evaluated before the &&. :: The relational operators > and <
-The MATLAB function a switch effectively uses to compare a text value with a text case. :: strcmp
-What MATLAB prints for x = -3; if x > 0, disp('pos'), elseif x == 0, disp('zero'), else, disp('neg'), end. :: neg
-The MATLAB function that tests whether a value is of type logical. :: islogical
+In MATLAB, the output of x = 16; y = 5; if (x > 13) && (y <= 20), disp('tall'), else, disp('short'), end :: tall
+In MATLAB, the message from the slide range check when x = 34, minVal = 4 and maxVal = 23. :: Value exceeds maximum value.
+In MATLAB, the output of reply = input('Echo? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end when the user types maybe. :: Nothing
+In MATLAB, the output of g = 16; if (g == 5), disp('full'), else, disp('empty'), end :: empty
 The result of 3 < 2 in MATLAB. :: 0
-The result of logical(0) in MATLAB. :: 0
-Which MATLAB function gives the remainder tested in this flowchart's diamond? {img:fc-evenodd.svg} :: mod
+In MATLAB, the output of x = 75; if (x > 25), disp('high'), elseif (x > 4), disp('medium'), else, disp('low'), end :: high
+In MATLAB, the output of x = 4; y = 18; if (x < 13) && (y > 10), disp('open'), else, disp('closed'), end :: open
 
 ## 300
-The result of 5 > 3 > 1 in MATLAB. :: 0 ((5 > 3) is 1, and 1 > 1 is false)
-The result of 1 < 2 < 3 in MATLAB. :: 1
-The result of 3 == 3 == 1 in MATLAB. :: 1 ((3 == 3) is 1, and 1 == 1)
-The result of ~1 == 0 in MATLAB. :: 1 (~1 is done first)
-The result of 1 | 0 & 0 in MATLAB. :: 1 (& is done before |)
-What MATLAB prints for x = [3 8 1]; if x > 2, disp('yes'), else, disp('no'), end. :: no (not every element is true)
-What MATLAB prints for x = [3 8 5]; if x > 2, disp('yes'), else, disp('no'), end. :: yes
-What MATLAB prints for if [], disp('a'), else, disp('b'), end. :: b (an empty condition is false)
-What MATLAB prints for if 'abc', disp('t'), else, disp('f'), end. :: t (all character codes are nonzero)
-What MATLAB prints for if 0, disp('a'), elseif -1, disp('b'), else, disp('c'), end. :: b
-What MATLAB prints for if 0.1, disp('yes'), else, disp('no'), end. :: yes
-The result of 'abc' == 'abc' in MATLAB. :: [1 1 1]
-The result of 'abc' == 'abd' in MATLAB. :: [1 1 0]
-What happens in MATLAB with 'cat' == 'cats'. :: Error: the sizes do not match
-The result of "cat" == "cats" in MATLAB, with string scalars. :: 0
-What MATLAB prints for x = 0; if x ~= 0 && 10/x > 1, disp('big'), else, disp('safe'), end. :: safe
-What happens in MATLAB with [1 0] && 1. :: Error: && needs scalar operands
-The result of any([1 2 3] > 2) in MATLAB. :: 1
-The result of all([1 2 3] > 0) in MATLAB. :: 1
-The result of all([1 2 3] > 1) in MATLAB. :: 0
-The result of sum([4 7 2 9] > 5) in MATLAB. :: 2
-The result of nnz([0 3 0 5]) in MATLAB. :: 2
-The result of any([]) in MATLAB. :: 0
-The result of all([]) in MATLAB. :: 1
-The result of isempty(zeros(0, 3)) in MATLAB. :: 1
-The result of isempty(' ') in MATLAB, where the text is one space. :: 0
-What MATLAB prints for s = 'b'; switch s, case {'a', 'b'}, disp('first'), case 'c', disp('second'), end. :: first
-What MATLAB prints for switch 'Yes', case 'yes', disp(1), otherwise, disp(0), end. :: 0 (case-sensitive)
-What MATLAB prints for n = 5; switch mod(n, 2), case 0, disp('even'), case 1, disp('odd'), end. :: odd
-What MATLAB prints for switch 2, case {1, 2}, disp('low'), case {2, 3}, disp('mid'), end. :: low (only the first match runs)
+In MATLAB, the output of z = 7 + 24i; if (abs(z) > 9), disp('outside'), else, disp('inside'), end :: outside
+In MATLAB, the output of g = 45; if (g >= 95), disp('A'), elseif (g >= 90), disp('B'), elseif (g >= 75), disp('C'), else, disp('F'), end :: F
+In MATLAB, the output of t = 24; if (t < 17), disp('cold'), elseif (t <= 27), disp('mild'), else, disp('hot'), end :: mild
+In MATLAB, the output of c = input('Command: ', 's'); if strcmp(c, 'add'), disp('Add chosen'), elseif strcmp(c, 'quit'), disp('Quit chosen'), else, disp('Unknown'), end when the user types undo. :: Unknown
+In MATLAB, the value of x after x = 8; if (x > 10), x = x * 2; else, x = x + 6; end :: 14
+In MATLAB, the output of s = sqrt(9); if (s > 2), disp('heavy'), else, disp('light'), end :: heavy
+In MATLAB, the output of z = 6 + 8i; if (abs(z) > 10), disp('outside'), else, disp('inside'), end :: inside
+In MATLAB, the output of g = 42; if (g >= 85), disp('A'), elseif (g >= 75), disp('B'), elseif (g >= 65), disp('C'), else, disp('F'), end :: F
+In MATLAB, the output of t = 9; if (t < 11), disp('cold'), elseif (t <= 31), disp('mild'), else, disp('hot'), end :: cold
+In MATLAB, the output of c = input('Command: ', 's'); if strcmp(c, 'save'), disp('Save chosen'), elseif strcmp(c, 'run'), disp('Run chosen'), else, disp('Unknown'), end when the user types undo. :: Unknown
+In MATLAB, the value of x after x = 10; if (x > 15), x = x * 2; else, x = x + 1; end :: 11
+In MATLAB, the output of s = sqrt(36); if (s > 2), disp('high'), else, disp('low'), end :: high
+In MATLAB, the output of z = 7 + 24i; if (abs(z) > 7), disp('outside'), else, disp('inside'), end :: outside
+In MATLAB, the output of g = 72; if (g >= 80), disp('A'), elseif (g >= 75), disp('B'), elseif (g >= 70), disp('C'), else, disp('F'), end :: C
+In MATLAB, the output of t = 42; if (t < 17), disp('cold'), elseif (t <= 25), disp('mild'), else, disp('hot'), end :: hot
+In MATLAB, the output of c = input('Command: ', 's'); if strcmp(c, 'stop'), disp('Stop chosen'), elseif strcmp(c, 'save'), disp('Save chosen'), else, disp('Unknown'), end when the user types stop. :: Stop chosen
+In MATLAB, the value of x after x = 2; if (x > 11), x = x * 3; else, x = x + 5; end :: 7
+In MATLAB, the output of s = sqrt(100); if (s > 4), disp('big'), else, disp('small'), end :: big
+In MATLAB, the output of z = 6 + 8i; if (abs(z) > 24), disp('outside'), else, disp('inside'), end :: inside
+In MATLAB, the output of g = 92; if (g >= 90), disp('A'), elseif (g >= 60), disp('B'), elseif (g >= 55), disp('C'), else, disp('F'), end :: A
+In MATLAB, the output of t = 33; if (t < 15), disp('cold'), elseif (t <= 36), disp('mild'), else, disp('hot'), end :: mild
+In MATLAB, the output of c = input('Command: ', 's'); if strcmp(c, 'add'), disp('Add chosen'), elseif strcmp(c, 'help'), disp('Help chosen'), else, disp('Unknown'), end when the user types list. :: Unknown
+In MATLAB, the value of x after x = 7; if (x > 7), x = x * 4; else, x = x + 8; end :: 15
+In MATLAB, the output of s = sqrt(4); if (s > 4), disp('pass'), else, disp('fail'), end :: fail
+In MATLAB, the output of z = 6 + 8i; if (abs(z) > 14), disp('outside'), else, disp('inside'), end :: inside
+In MATLAB, the output of g = 60; if (g >= 80), disp('A'), elseif (g >= 65), disp('B'), elseif (g >= 55), disp('C'), else, disp('F'), end :: C
+In MATLAB, the output of t = 4; if (t < 11), disp('cold'), elseif (t <= 28), disp('mild'), else, disp('hot'), end :: cold
+In MATLAB, the output of c = input('Command: ', 's'); if strcmp(c, 'add'), disp('Add chosen'), elseif strcmp(c, 'run'), disp('Run chosen'), else, disp('Unknown'), end when the user types undo. :: Unknown
+In MATLAB, the value of x after x = 3; if (x > 12), x = x * 4; else, x = x + 7; end :: 10
+In MATLAB, the output of s = sqrt(81); if (s > 10), disp('full'), else, disp('empty'), end :: empty
 What MATLAB prints for x = 15; if x > 10, disp('A'), elseif x > 5, disp('B'), end. :: A (only)
 In the MATLAB slide range check with minVal = 2 and maxVal = 6, the message when x is 4. :: Value within specified range.
 In the MATLAB slide range check with minVal = 2 and maxVal = 6, the message when x is 1. :: Value is below minimum value.
 In the MATLAB slide range check with minVal = 2 and maxVal = 6, the message when x is 6. :: Value within specified range.
-The result of xor([1 1 0], [1 0 0]) in MATLAB. :: [0 1 0]
-The result of true & 5 in MATLAB. :: 1
-The result of 3 | 0 in MATLAB. :: 1
-The result of ~~7 in MATLAB. :: 1
-The result of -1 && 1 in MATLAB. :: 1 (-1 is nonzero, so true)
-The result of strcmp('a', {'a', 'b', 'a'}) in MATLAB. :: [1 0 1]
-The result of strcmpi('Hi', 'HI ') in MATLAB, where the second has a trailing space. :: 0
-The result of isequal([1 2 3], [1 2 3]) in MATLAB. :: 1
-The result of isequal([1 2], [1 2 3]) in MATLAB. :: 0 (no error)
-The result of mod(15, 3) == 0 && mod(15, 5) == 0 in MATLAB. :: 1
-In MATLAB, x = 7; the result of (x > 5) * 10 + (x > 8) * 5. :: 10
-In MATLAB, x = -4; the result of (x > 0) - (x < 0). :: -1
-The result of abs(0.1 + 0.2 - 0.3) < 1e-10 in MATLAB. :: 1
-The result of islogical(1) in MATLAB. :: 0 (1 is a double)
-The result of ischar("hi") in MATLAB. :: 0 (it is a string, not a char array)
-In MATLAB, y = 2024; the result of mod(y,4) == 0 && (mod(y,100) ~= 0 || mod(y,400) == 0). :: 1 (a leap year)
+In MATLAB, the output of z = 9 + 12i; if (abs(z) > 19), disp('outside'), else, disp('inside'), end :: inside
+In MATLAB, the output of g = 81; if (g >= 95), disp('A'), elseif (g >= 90), disp('B'), elseif (g >= 60), disp('C'), else, disp('F'), end :: C
+In MATLAB, the output of t = 10; if (t < 18), disp('cold'), elseif (t <= 37), disp('mild'), else, disp('hot'), end :: cold
+In MATLAB, the output of c = input('Command: ', 's'); if strcmp(c, 'load'), disp('Load chosen'), elseif strcmp(c, 'run'), disp('Run chosen'), else, disp('Unknown'), end when the user types run. :: Run chosen
+In MATLAB, the value of x after x = 1; if (x > 12), x = x * 4; else, x = x + 2; end :: 3
+In MATLAB, the output of s = sqrt(9); if (s > 8), disp('late'), else, disp('early'), end :: early
+In MATLAB, the output of z = 6 + 8i; if (abs(z) > 20), disp('outside'), else, disp('inside'), end :: inside
+In MATLAB, the output of g = 78; if (g >= 85), disp('A'), elseif (g >= 65), disp('B'), elseif (g >= 60), disp('C'), else, disp('F'), end :: B
+In MATLAB, the output of t = 21; if (t < 11), disp('cold'), elseif (t <= 39), disp('mild'), else, disp('hot'), end :: mild
+In MATLAB, the output of c = input('Command: ', 's'); if strcmp(c, 'load'), disp('Load chosen'), elseif strcmp(c, 'run'), disp('Run chosen'), else, disp('Unknown'), end when the user types undo. :: Unknown
+In MATLAB, the value of x after x = 13; if (x > 14), x = x * 4; else, x = x + 7; end :: 20
+In MATLAB, the output of s = sqrt(36); if (s > 5), disp('long'), else, disp('short'), end :: long
+In MATLAB, the output of z = 9 + 12i; if (abs(z) > 10), disp('outside'), else, disp('inside'), end :: outside
+In MATLAB, the output of g = 100; if (g >= 85), disp('A'), elseif (g >= 70), disp('B'), elseif (g >= 60), disp('C'), else, disp('F'), end :: A
+In MATLAB, the output of t = 31; if (t < 18), disp('cold'), elseif (t <= 26), disp('mild'), else, disp('hot'), end :: hot
+In MATLAB, the output of c = input('Command: ', 's'); if strcmp(c, 'load'), disp('Load chosen'), elseif strcmp(c, 'stop'), disp('Stop chosen'), else, disp('Unknown'), end when the user types load. :: Load chosen
 Which MATLAB keyword handles this flowchart's second diamond? {img:fc-sign.svg} :: elseif
 
 ## 400
-In MATLAB, y = 1900; the result of mod(y,4) == 0 && (mod(y,100) ~= 0 || mod(y,400) == 0). :: 0
-In MATLAB, y = 2000; the result of mod(y,4) == 0 && (mod(y,100) ~= 0 || mod(y,400) == 0). :: 1
-What happens in MATLAB with the line if x = 5. :: Error: = is assignment; use ==
-What MATLAB prints for if [1 2 3] == [1 2 4], disp('same'), else, disp('diff'), end. :: diff
-What MATLAB prints for if [1 2] == [1 2], disp('same'), else, disp('diff'), end. :: same
-In MATLAB, a = [1 0 3]; b = [1 1 0]; the result of a | ~b. :: [1 0 1]
-The result of ~[1 0 3] & [1 1 1] in MATLAB. :: [0 1 0]
-The result of -2 < -1 < 0 in MATLAB. :: 0 (1 < 0 is false)
-The result of ~2 + 3 in MATLAB. :: 3 (~2 is 0, done before +)
-The result of ~0 == 0 in MATLAB. :: 0 ((~0) is 1)
-The result of 2 + 3 > 4 in MATLAB. :: 1 (arithmetic first)
-The result of 5 - (3 > 1) in MATLAB. :: 4
-The result of 1:5 > 2 in MATLAB. :: [0 0 1 1 1]
-The result of strcmp('5', 5) in MATLAB. :: 0 (5 is not text)
-The result of strcmp("abc", 'abc') in MATLAB. :: 1
-The result of 'a' < 'b' in MATLAB. :: 1
-The result of 'Z' < 'a' in MATLAB. :: 1 (90 < 97)
-The result of 'abc' < 'b' in MATLAB. :: [1 0 0]
-The result of isempty(find([0 0 0])) in MATLAB. :: 1
-The result of any(isnan([1 NaN 3])) in MATLAB. :: 1
-The result of all([1 1; 1 0]) in MATLAB. :: [1 0] (one result per column)
-The result of any([0 0; 0 1]) in MATLAB. :: [0 1]
-The result of all(all([1 1; 1 0])) in MATLAB. :: 0
-What MATLAB prints for if [1 1; 1 0], disp('t'), else, disp('f'), end. :: f
-What MATLAB prints for s = 'hello'; if s == 'hello', disp('match'), end. :: match
-What happens in MATLAB with s = 'help'; if s == 'hello', disp('match'), end. :: Error: the sizes do not match
-What MATLAB prints for n = 0; if n, disp('A'), elseif ~n, disp('B'), end. :: B
+In MATLAB, the output of x = 30; if (x > 6), if (x > 21), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+In MATLAB, the output of x = 2; y = 7; z = 5; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+In MATLAB, the output of u = 'guest'; p = 4207; if strcmp(u, 'admin') && (p == 4207), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+In MATLAB, the value of y after x = 14; if (x > 30), y = x * 3; elseif (x > 10), y = x + 2; else, y = 8; end :: 16
+In MATLAB, the slide range check message when minVal = 4, maxVal = 6 and x = 0; x = x + 1; runs first. :: Value is below minimum value.
+In MATLAB, the value of x after x = 6; if (x > 10), x = x * 4; end; if (x > 10), x = x + 8; end :: 6
+In MATLAB, the output of x = 16; if (x > 6), if (x > 15), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+In MATLAB, the output of x = 10; y = 6; z = 14; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+In MATLAB, the output of u = 'guest'; p = 4497; if strcmp(u, 'guest') && (p == 4497), disp('Access granted'), else, disp('Access denied'), end :: Access granted
+In MATLAB, the value of y after x = 6; if (x > 23), y = x * 5; elseif (x > 12), y = x + 9; else, y = 6; end :: 6
+In MATLAB, the slide range check message when minVal = 4, maxVal = 7 and x = 1; x = x + 4; runs first. :: Value within specified range.
+In MATLAB, the value of x after x = 6; if (x > 6), x = x * 2; end; if (x > 13), x = x + 5; end :: 6
+In MATLAB, the output of x = 22; if (x > 12), if (x > 20), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+In MATLAB, the output of x = 5; y = 15; z = 9; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+In MATLAB, the output of u = 'guest'; p = 6360; if strcmp(u, 'Sara') && (p == 6360), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+In MATLAB, the value of y after x = 17; if (x > 26), y = x * 5; elseif (x > 15), y = x + 3; else, y = 6; end :: 20
+In MATLAB, the slide range check message when minVal = 1, maxVal = 3 and x = 2; x = x + 6; runs first. :: Value exceeds maximum value.
+In MATLAB, the value of x after x = 9; if (x > 9), x = x * 2; end; if (x > 18), x = x + 7; end :: 9
+In MATLAB, the output of x = 29; if (x > 11), if (x > 18), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+In MATLAB, the output of x = 2; y = 1; z = 14; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+In MATLAB, the output of u = 'Omar'; p = 5968; if strcmp(u, 'admin') && (p == 5968), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+In MATLAB, the value of y after x = 24; if (x > 22), y = x * 2; elseif (x > 9), y = x + 9; else, y = 6; end :: 48
+In MATLAB, the slide range check message when minVal = 9, maxVal = 18 and x = 9; x = x + 4; runs first. :: Value within specified range.
+In MATLAB, the value of x after x = 2; if (x > 4), x = x * 4; end; if (x > 14), x = x + 4; end :: 2
+In MATLAB, the output of x = 19; if (x > 11), if (x > 17), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+In MATLAB, the output of x = 3; y = 12; z = 10; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+In MATLAB, the output of u = 'admin'; p = 5406; if strcmp(u, 'admin') && (p == 5405), disp('Access granted'), else, disp('Access denied'), end :: Access denied
 What MATLAB prints for x = 4; if x > 2, if x > 5, disp('big'), else, disp('mid'), end, end. :: mid
-What MATLAB prints for c = 'M'; if c >= 'A' && c <= 'Z', disp('upper'), end. :: upper
-The result of isletter('a1b') in MATLAB. :: [1 0 1]
-What MATLAB prints for switch lower('YES'), case 'yes', disp('ok'), otherwise, disp('no'), end. :: ok
-What MATLAB prints for x = []; if isempty(x) || x > 0, disp('ok'), end. :: ok (|| skips x > 0)
-The result of xor(true, [1 0 1]) in MATLAB. :: [0 1 0]
-The result of ~isempty('') in MATLAB. :: 0
-The result of contains('hello', 'ell') in MATLAB. :: 1
-The result of startsWith('matlab', 'mat') in MATLAB. :: 1
-The result of ismember('b', 'abc') in MATLAB. :: 1
-The result of ismember([1 5], [1 2 3]) in MATLAB. :: [1 0]
-The result of isequal(3, 3.0) in MATLAB. :: 1
-The result of 3 == '3' in MATLAB. :: 0 ('3' has code 51)
-The result of 51 == '3' in MATLAB. :: 1
-The result of isequal('abc', 'abc ') in MATLAB, where the second has a trailing space. :: 0
-The result of 1:3 == 1:3 in MATLAB. :: [1 1 1]
+In MATLAB, the value of y after x = 33; if (x > 28), y = x * 5; elseif (x > 13), y = x + 6; else, y = 1; end :: 165
+In MATLAB, the slide range check message when minVal = 4, maxVal = 8 and x = 8; x = x + 5; runs first. :: Value exceeds maximum value.
+In MATLAB, the value of x after x = 5; if (x > 9), x = x * 3; end; if (x > 26), x = x + 4; end :: 5
+In MATLAB, the output of x = 3; if (x > 6), if (x > 18), disp('big'), else, disp('mid'), end, else, disp('small'), end :: small
+In MATLAB, the output of x = 14; y = 12; z = 10; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: falling
+In MATLAB, the output of u = 'guest'; p = 8107; if strcmp(u, 'guest') && (p == 8107), disp('Access granted'), else, disp('Access denied'), end :: Access granted
+In MATLAB, the value of y after x = 1; if (x > 24), y = x * 4; elseif (x > 10), y = x + 5; else, y = 7; end :: 7
+In MATLAB, the slide range check message when minVal = 1, maxVal = 9 and x = 0; x = x + 2; runs first. :: Value within specified range.
+In MATLAB, the value of x after x = 2; if (x > 9), x = x * 3; end; if (x > 17), x = x + 1; end :: 2
+In MATLAB, the output of x = 29; if (x > 7), if (x > 15), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+In MATLAB, the output of x = 10; y = 15; z = 14; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+In MATLAB, the output of u = 'guest'; p = 5575; if strcmp(u, 'admin') && (p == 5575), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+In MATLAB, the value of y after x = 11; if (x > 24), y = x * 4; elseif (x > 13), y = x + 6; else, y = 1; end :: 1
+In MATLAB, the slide range check message when minVal = 5, maxVal = 9 and x = 4; x = x + 2; runs first. :: Value within specified range.
+In MATLAB, the value of x after x = 11; if (x > 3), x = x * 2; end; if (x > 11), x = x + 2; end :: 24
 What MATLAB prints for x = 5; if x > 3, x = x * 2; elseif x > 8, x = 0; end; disp(x). :: 10
 What MATLAB prints for x = 5; if x > 3, x = x * 2; end; if x > 8, x = 0; end; disp(x). :: 0
-In MATLAB, n = 0; the value of t after t = (n == 0) || (5/n > 1). :: 1
-The result of isstring("hi") in MATLAB. :: 1
-The result of strcmp({'a', 'b'}, {'a', 'c'}) in MATLAB. :: [1 0]
-The result of ismember('Sara', {'Omar', 'Sara', 'Lina'}) in MATLAB. :: 1
-The result of (5 > 3) & (2 > 4) | (1 == 1) in MATLAB. :: 1
+In MATLAB, the output of x = 10; if (x > 12), if (x > 19), disp('big'), else, disp('mid'), end, else, disp('small'), end :: small
+In MATLAB, the output of x = 6; y = 14; z = 3; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+In MATLAB, the output of u = 'Sara'; p = 9050; if strcmp(u, 'Sara') && (p == 9049), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+In MATLAB, the value of y after x = 26; if (x > 28), y = x * 4; elseif (x > 13), y = x + 4; else, y = 8; end :: 30
+In MATLAB, the slide range check message when minVal = 8, maxVal = 12 and x = 4; x = x + 5; runs first. :: Value within specified range.
 
 ## 500
-The result of 0 < 0.5 < 1 in MATLAB. :: 0 ((0 < 0.5) is 1, and 1 < 1 is false)
-The result of 10 > 5 > 2 > 0 in MATLAB. :: 0
-The result of -5 < -3 < -1 in MATLAB. :: 0
-The result of ~3 + ~0 in MATLAB. :: 1
-What happens in MATLAB with if NaN, disp('yes'), end. :: Error: NaN cannot be converted to logical
-The result of any([0 NaN 0]) in MATLAB. :: 0 (any ignores NaN)
-The result of isempty("") in MATLAB, with a double-quoted empty string. :: 0 (it is a 1-by-1 string)
-The result of strcmp(5, 5) in MATLAB. :: 0 (strcmp is false for non-text inputs)
-What MATLAB prints for x = [1 2 3]; if x ~= 2, disp('A'), else, disp('B'), end. :: B (not all elements differ from 2)
-What MATLAB prints for x = [1 2 3]; if any(x ~= 2), disp('A'), else, disp('B'), end. :: A
-What happens in MATLAB with [1 2 3] == [1 2]. :: Error: the sizes are not compatible
-The result of [1 2 3] == [1; 2] in MATLAB, using implicit expansion. :: [1 0 0; 0 1 0]
-What MATLAB prints for if ~[], disp('yes'), else, disp('no'), end. :: no (~[] is still empty)
-What MATLAB prints for if all([]), disp('yes'), else, disp('no'), end. :: yes
-What MATLAB prints for if [] == [], disp('eq'), else, disp('ne'), end. :: ne ([] == [] is empty)
-The result of xor(xor(1, 1), 1) in MATLAB. :: 1
-The result of ~xor(1, 0) in MATLAB. :: 0
-The result of ~0 & 0 in MATLAB. :: 0
-The result of ~(0 & 0) in MATLAB. :: 1
-The result of 2 > 1 + 1 in MATLAB. :: 0 (1 + 1 is done first)
-The result of 3 == 3 > 2 in MATLAB. :: 0 ((3 == 3) is 1, and 1 > 2 is false)
-The result of -1:1 == 0 in MATLAB. :: [0 1 0]
-The result of 'a':'e' > 'b' in MATLAB. :: [0 0 1 1 1]
-The result of sum(mod(1:10, 3) == 0) in MATLAB. :: 3
-The result of nnz(mod(1:20, 2) == 0 & mod(1:20, 3) == 0) in MATLAB. :: 3 (6, 12 and 18)
-The result of sum((1:10) > 3 & (1:10) < 8) in MATLAB. :: 4
-The result of any(mod([3 9 15], 2) == 0) in MATLAB. :: 0
-The result of all(mod([4 8 10], 2) == 0) in MATLAB. :: 1
-In MATLAB, x = 3; the result of (x < 0)*0 + (x >= 0 & x < 2)*x + (x >= 2)*4. :: 4
-In MATLAB, x = 1.5; the result of (x < 0)*0 + (x >= 0 & x < 2)*x + (x >= 2)*4. :: 1.5
-The result of true + true + true == 3 in MATLAB. :: 1
-The result of class(true + true) in MATLAB. :: 'double'
-The result of class(true & 1) in MATLAB. :: 'logical'
-The result of 1 & 0 | 1 & 1 in MATLAB. :: 1
-What MATLAB prints for v = [4 -1 6]; if all(v > 0), disp('pos'), elseif any(v < 0), disp('mixed'), else, disp('zero'), end. :: mixed
-What MATLAB prints for v = [0 0]; if all(v > 0), disp('pos'), elseif any(v < 0), disp('mixed'), else, disp('zero'), end. :: zero
-What MATLAB prints for x = 7; switch true, case x > 10, disp('big'), case x > 5, disp('mid'), otherwise, disp('small'), end. :: mid
-What MATLAB prints for c = 'e'; switch c, case {'a','e','i','o','u'}, disp('vowel'), otherwise, disp('consonant'), end. :: vowel
-What MATLAB prints for x = 0; if x, disp('A'), elseif x == 0 || 1/x > 2, disp('B'), else, disp('C'), end. :: B
-What MATLAB prints for x = 2; y = 3; if x > 1 && y < 3, disp('P'), elseif x > 1 || y < 3, disp('Q'), else, disp('R'), end. :: Q
-In MATLAB, a = 0; the value of b after b = a ~= 0 && 1/a > 0. :: 0 (1/a is never computed)
-The result of strcmpi("ABC", 'abc') in MATLAB, mixing a string and a char array. :: 1
-The result of strcmp('abc', ["abc" "x"]) in MATLAB. :: [1 0]
-The result of ~isempty(strfind('banana', 'na')) in MATLAB. :: 1
-The result of numel(strfind('banana', 'a')) in MATLAB. :: 3
-The result of sum('hello' == 'l') in MATLAB. :: 2
-The result of any('MATLAB' == 'a') in MATLAB. :: 0 (all its A's are capitals)
-The result of all('abc' >= 'a' & 'abc' <= 'z') in MATLAB. :: 1
-In MATLAB, x = [5 -2 0 7]; the result of x(x > 0 & x < 6). :: 5
-In MATLAB, s = 'Lina'; the result of strcmp(s(1), 'L') && length(s) == 4. :: 1
+In MATLAB, the output of x = 3; y = x^2; if (y > 62), disp('over'), elseif (y == 62), disp('equal'), else, disp('under'), end :: under
+In MATLAB, the value of x after x = 1; if (x < 7), x = x + 7; end; if (x >= (7 * 2)), x = x * 2; else, x = x + 1; end :: 9
+In MATLAB, the output of x = 38; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 2), elseif strcmp(m, 'f'), disp(x * 2), else, disp('Unknown'), end when the user types f. :: 76
+In MATLAB, the output of z = 1 + 2i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: imaginary part is bigger
+In MATLAB, the value of y after x = 15; if (x >= 12) && (x <= 19), y = x * 4; else, y = x + 5; end; if (y > 40), y = 40; end :: 40
+In MATLAB, the output of a = 7; b = 4; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: product wins
+In MATLAB, the value of x after x = 9; y = 13; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 90
+In MATLAB, the value of m after a = 8; b = 7; c = 50; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 50
+In MATLAB, the output of x = 3; y = x^2; if (y > 48), disp('over'), elseif (y == 48), disp('equal'), else, disp('under'), end :: under
+In MATLAB, the value of x after x = 2; if (x < 3), x = x + 3; end; if (x >= (3 * 2)), x = x * 2; else, x = x + 1; end :: 6
+In MATLAB, the output of x = 35; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 8), elseif strcmp(m, 'f'), disp(x * 8), else, disp('Unknown'), end when the user types k. :: Unknown
+In MATLAB, the output of z = 12 + 17i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: imaginary part is bigger
+In MATLAB, the value of y after x = 2; if (x >= 12) && (x <= 20), y = x * 4; else, y = x + 2; end; if (y > 40), y = 40; end :: 4
+In MATLAB, the output of a = 3; b = 7; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: product wins
+In MATLAB, the value of x after x = 14; y = 20; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 140
+In MATLAB, the value of m after a = 35; b = 11; c = 6; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 35
+In MATLAB, the output of x = 3; y = x^3; if (y > 73), disp('over'), elseif (y == 73), disp('equal'), else, disp('under'), end :: under
+In MATLAB, the value of x after x = 2; if (x < 2), x = x + 2; end; if (x >= (2 * 2)), x = x * 2; else, x = x + 1; end :: 3
+In MATLAB, the output of x = 25; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 8), elseif strcmp(m, 'f'), disp(x * 8), else, disp('Unknown'), end when the user types f. :: 200
+In MATLAB, the output of z = 12 + 14i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: imaginary part is bigger
+In MATLAB, the value of y after x = 14; if (x >= 11) && (x <= 22), y = x * 3; else, y = x + 1; end; if (y > 40), y = 40; end :: 40
+In MATLAB, the output of a = 4; b = 2; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: sum wins
+In MATLAB, the value of x after x = 6; y = 27; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 60
+In MATLAB, the value of m after a = 17; b = 31; c = 27; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 31
+In MATLAB, the output of x = 3; y = x^3; if (y > 53), disp('over'), elseif (y == 53), disp('equal'), else, disp('under'), end :: under
+In MATLAB, the value of x after x = 6; if (x < 6), x = x + 6; end; if (x >= (6 * 2)), x = x * 2; else, x = x + 1; end :: 7
+In MATLAB, the output of x = 11; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 10), elseif strcmp(m, 'f'), disp(x * 10), else, disp('Unknown'), end when the user types c. :: 21
+In MATLAB, the output of z = 13 + 2i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: real part is bigger
+In MATLAB, the value of y after x = 25; if (x >= 11) && (x <= 16), y = x * 4; else, y = x + 2; end; if (y > 40), y = 40; end :: 27
+In MATLAB, the output of a = 7; b = 5; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: product wins
+In MATLAB, the value of x after x = 30; y = 25; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 250
+In MATLAB, the value of m after a = 8; b = 36; c = 5; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 36
+In MATLAB, the output of x = 2; y = x^3; if (y > 53), disp('over'), elseif (y == 53), disp('equal'), else, disp('under'), end :: under
+In MATLAB, the value of x after x = 2; if (x < 7), x = x + 7; end; if (x >= (7 * 2)), x = x * 2; else, x = x + 1; end :: 10
+In MATLAB, the output of x = 28; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 9), elseif strcmp(m, 'f'), disp(x * 9), else, disp('Unknown'), end when the user types c. :: 37
+In MATLAB, the output of z = 19 + 11i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: real part is bigger
+In MATLAB, the value of y after x = 3; if (x >= 7) && (x <= 19), y = x * 3; else, y = x + 5; end; if (y > 40), y = 40; end :: 8
+In MATLAB, the output of a = 5; b = 6; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: product wins
+In MATLAB, the value of x after x = 26; y = 23; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 230
+In MATLAB, the value of m after a = 49; b = 3; c = 17; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 49
+In MATLAB, the output of x = 2; y = x^2; if (y > 69), disp('over'), elseif (y == 69), disp('equal'), else, disp('under'), end :: under
+In MATLAB, the value of x after x = 4; if (x < 8), x = x + 8; end; if (x >= (8 * 2)), x = x * 2; else, x = x + 1; end :: 13
+In MATLAB, the output of x = 10; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 8), elseif strcmp(m, 'f'), disp(x * 8), else, disp('Unknown'), end when the user types f. :: 80
+In MATLAB, the output of z = 8 + 1i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: real part is bigger
+In MATLAB, the value of y after x = 24; if (x >= 9) && (x <= 25), y = x * 2; else, y = x + 5; end; if (y > 40), y = 40; end :: 40
+In MATLAB, the output of a = 5; b = 5; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: product wins
+In MATLAB, the value of x after x = 28; y = 24; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 240
+In MATLAB, the value of m after a = 12; b = 17; c = 1; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 17
+In MATLAB, the output of x = 3; y = x^3; if (y > 34), disp('over'), elseif (y == 34), disp('equal'), else, disp('under'), end :: under
+In MATLAB, the value of x after x = 8; if (x < 3), x = x + 3; end; if (x >= (3 * 2)), x = x * 2; else, x = x + 1; end :: 16
