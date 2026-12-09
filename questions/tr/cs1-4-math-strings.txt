@@ -1,0 +1,260 @@
+# Turkish for cs1-4-math-strings.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: CS1: Matematik, Karakterler ve String'ler
+## 100
+sqrt, pow, max ve random gibi metotları barındıran Java sınıfı. :: Math
+Bir çemberin çevresinin çapına oranını veren Java Math sabiti. :: Math.PI
+Doğal logaritmanın tabanını veren Java Math sabiti. :: Math.E
+Bir sayının karekökünü döndüren Java Math metodu. :: Math.sqrt
+Bir sayının mutlak değerini döndüren Java Math metodu. :: Math.abs
+İki sayıdan büyük olanı döndüren Java Math metodu. :: Math.max
+İki sayıdan küçük olanı döndüren Java Math metodu. :: Math.min
+0.0 dahil, 1.0 hariç rastgele bir double döndüren Java Math metodu. :: Math.random
+Bir sayıyı en yakın tam sayıya yukarı yuvarlayıp double olarak döndüren Java Math metodu. :: Math.ceil
+Bir sayıyı en yakın tam sayıya aşağı yuvarlayıp double olarak döndüren Java Math metodu. :: Math.floor
+e sayısının bir kuvvetini döndüren Java Math metodu. :: Math.exp
+Bir sayının doğal logaritmasını döndüren Java Math metodu. :: Math.log
+Bir sayının 10 tabanında logaritmasını döndüren Java Math metodu. :: Math.log10
+Java'daki Math.sin, Math.cos ve Math.tan metotlarının açıyı beklediği birim. :: Radyan
+Java'da şunun çıktısı: System.out.println(Math.sqrt(4)). :: 2.0
+Java'da şunun çıktısı: System.out.println(Math.max(2, 3)). :: 3
+Java'da şunun çıktısı: System.out.println(Math.abs(-2)). :: 2
+Java'da şunun çıktısı: System.out.println(Math.sin(0)). :: 0.0
+Java'da şunun çıktısı: System.out.println(Math.cos(0)). :: 1.0
+Tek bir karakter saklayan Java ilkel (primitive) tipi. :: char
+Java'da 'A' gibi bir char sabitinin etrafında kullanılan tırnak türü. :: Tek tırnak
+Java'da "Java" gibi bir String sabitinin etrafında kullanılan tırnak türü. :: Çift tırnak
+Java'nın char tipi için kullandığı 16 bitlik karakter kodlaması. :: Unicode
+'A' için 65 gibi değerleri Unicode'un başlangıcıyla örtüşen eski 7 bitlik kod. :: ASCII
+Java'da 'A' gibi bir Unicode kaçış dizisinde dört onaltılık basamaktan önce yazılan önek. :: \u
+Java'da ters eğik çizgiden sonra gelen n'nin temsil ettiği karakter. :: Yeni satır
+Java'da ters eğik çizgiden sonra gelen t'nin temsil ettiği karakter. :: Sekme (tab)
+Java string'lerindeki \n, \t ve \" gibi kodların adı. :: Kaçış dizileri (escape sequences)
+Java'da "Welcome to Java" gibi bir karakter dizisi için kullanılan veri tipi. :: String
+Java'da String ilkel bir tip değildir; bu tür bir tiptir. :: Referans tipi
+Java'da karakter sayısını döndüren String metodu. :: length()
+Java'da verilen indeksteki karakteri döndüren String metodu. :: charAt(index)
+Java'da bir String'in ilk karakterinin indeksi. :: 0
+Java'da tamamı büyük harfli bir kopya döndüren String metodu. :: toUpperCase()
+Java'da tamamı küçük harfli bir kopya döndüren String metodu. :: toLowerCase()
+Java'da iki uçtaki boşlukları silen String metodu. :: trim()
+Java'da iki string'i + veya concat ile uç uca eklemek. :: Birleştirme (concatenation)
+Java'da bir string'i diğerinin sonuna ekleyen String metodu: s1.___(s2). :: concat
+Java'da iki string'in içeriğinin aynı olup olmadığını sınayan String metodu. :: equals
+Java'da iki indeks arasındaki parçayı döndüren String metodu. :: substring
+Java'da bir karakterin veya alt string'in ilk eşleşme konumunu döndüren String metodu. :: indexOf
+Karakter bulunamadığında Java'nın indexOf metodunun döndürdüğü değer. :: −1
+Java'da "123" string'ini 123 int değerine çeviren metot. :: Integer.parseInt
+Java'da "3.5" string'ini 3.5 double değerine çeviren metot. :: Double.parseDouble
+Java'da %d gibi belirteçlerle biçimlendirilmiş çıktı için kullanılan metot. :: System.out.printf
+Java printf'te ondalık tam sayı için biçim belirteci. :: %d
+Java printf'te kayan noktalı sayı için biçim belirteci. :: %f
+Java printf'te string için biçim belirteci. :: %s
+Java printf'te tek bir karakter için biçim belirteci. :: %c
+Java printf'te boolean değer için biçim belirteci. :: %b
+length() gibi belirli bir String nesnesi üzerinde çağrılan metotlar. :: Örnek metotları (instance methods)
+## 200
+Java'da 'A' karakterinin Unicode değeri (int). :: 65
+Java'da 'a' karakterinin Unicode değeri (int). :: 97
+Java'da '0' karakterinin Unicode değeri (int). :: 48
+Java'da boşluk karakteri ' ' için Unicode değeri (int). :: 32
+Java'da char c = 97; ile saklanan karakter. :: a
+Java'da 'A' karakteri. :: A
+Java'da '4' karakteri. :: 4
+Unicode'un ilk 16 bitlik aralığının, '\u0000' ile '￿' arasının, gösterebildiği karakter sayısı. :: 65,536
+Java'da şunun çıktısı: char ch = 'a'; System.out.println(++ch);. :: b
+Java'da şunun çıktısı: System.out.println("Chapter" + 2);. :: Chapter2
+Java'da şu ifadenin değeri: "Supplement" + 'B'. :: SupplementB
+Java'da şunun çıktısı: String message = "Welcome to Java"; System.out.println(message.length());. :: 15
+Java'da şu ifadenin değeri: "Welcome to Java".charAt(0). :: W
+Java'da şu ifadenin değeri: "Welcome".toUpperCase(). :: WELCOME
+Java'da şu ifadenin değeri: "Welcome".toLowerCase(). :: welcome
+Java'da şu ifadenin değeri: "Welcome to Java".substring(11). :: Java
+Java'da şu ifadenin değeri: "Welcome to Java".substring(0, 7). :: Welcome
+Java'da şu ifadenin değeri: "Welcome to Java".indexOf('W'). :: 0
+Java'da şu ifadenin değeri: "Welcome to Java".indexOf('z'). :: −1
+Java'da şu ifadenin değeri: "Welcome to Java".indexOf("Java"). :: 11
+Java'da şu ifadenin değeri: "abc".equals("ABC"). :: false
+Java'da şu ifadenin değeri: "abc".equalsIgnoreCase("ABC"). :: true
+Java'da şu ifadenin değeri: Integer.parseInt("123") + 1. :: 124
+Java'da şu ifadenin değeri: "123" + 1. :: 1231
+Java'da 42 sayısını String'e çevirmenin, Liang'ın slaytlarındaki basit yolu. :: 42 + "" (boş string ile birleştirmek)
+Java'da şu ifadenin değeri: Character.isDigit('5'). :: true
+Java'da şu ifadenin değeri: Character.toUpperCase('q'). :: Q
+Java'da şu ifadenin değeri: Character.isLowerCase('a'). :: true
+Java'da bir char'ın harf olup olmadığını sınayan Character metodu. :: Character.isLetter
+Java'da bir char'ın harf veya rakam olup olmadığını sınayan Character metodu. :: Character.isLetterOrDigit
+Java'da şunun çıktısı: System.out.println(Math.ceil(2.1)). :: 3.0
+Java'da şunun çıktısı: System.out.println(Math.floor(2.1)). :: 2.0
+Java'da şunun çıktısı: System.out.println(Math.ceil(2.0)). :: 2.0
+Java'da şunun çıktısı: System.out.println(Math.max(2.5, 3)). :: 3.0
+Java'da şunun çıktısı: System.out.println(Math.min(2.5, 3.6)). :: 2.5
+Java'da şunun çıktısı: System.out.println(Math.abs(-2.1)). :: 2.1
+Java'da şunun çıktısı: System.out.println(Math.sin(Math.PI / 2)). :: 1.0
+Java'da şunun çıktısı: System.out.println(Math.log10(1000)). :: 3.0
+Java'da şunun çıktısı: System.out.println(Math.round(2.6f)). :: 3
+Java'da şunun çıktısı: System.out.println(Math.round(-2.6)). :: −3
+Java'da boşlukta durarak tek bir kelimeyi String olarak okuyan Scanner metodu. :: next()
+Java'da bütün bir metin satırını String olarak okuyan Scanner metodu. :: nextLine()
+Java'da Liang'ın konsoldan Scanner ile tek bir karakter okuma yolu. :: nextLine() ile String okuyup charAt(0) almak
+Java'da iki string'i karşılaştırıp negatif, sıfır veya pozitif bir int döndüren String metodu. :: compareTo
+Java'da Math'tekiler gibi nesne olmadan çağrılabilen metotların adı. :: Statik metotlar (static methods)
+Java'da string içinde çift tırnak için kaçış dizisi. :: \"
+Java'da string içinde ters eğik çizgi için kaçış dizisi. :: \\
+Java'da dereceyi radyana çeviren Math metodu. :: Math.toRadians
+Java'da radyanı dereceye çeviren Math metodu. :: Math.toDegrees
+Java'da (int)(Math.random() * 10) ifadesinin değer aralığı. :: 0 ile 9 arası
+## 300
+Java'da şunun çıktısı: System.out.println(Math.ceil(-2.1)). :: −2.0
+Java'da şunun çıktısı: System.out.println(Math.floor(-2.1)). :: −3.0
+Java'da şunun çıktısı: System.out.println(Math.rint(2.1)). :: 2.0
+Java'da şunun çıktısı: System.out.println(Math.rint(2.5)). :: 2.0
+Java'da şunun çıktısı: System.out.println(Math.rint(3.5)). :: 4.0
+Bir değer iki tam sayıya eşit uzaklıkta olduğunda Java'nın Math.rint metodunun uyguladığı kural. :: Çift olanı döndürür
+Java'da şunun çıktısı: System.out.println(Math.round(2.5)). :: 3
+Java'da double bir x için Math.round(x)'in, Liang'ın slaytlarına göre döndürdüğü ifade. :: (long)Math.floor(x + 0.5)
+Java'da double argümanlı Math.round(2.5) çağrısının dönüş tipi. :: long
+Java'da float argümanlı Math.round(2.5f) çağrısının dönüş tipi. :: int
+Java'da şunun çıktısı: System.out.println(Math.exp(1)). :: 2.718281828459045
+Java'da şunun çıktısı: System.out.println(Math.log(Math.E)). :: 1.0
+Java'da şunun çıktısı: System.out.println(Math.sqrt(-1)). :: NaN
+Java'da şunun çıktısı: System.out.println(Math.toDegrees(Math.PI / 2)). :: 90.0
+Java'da şunun çıktısı: System.out.println(Math.pow(2, -1)). :: 0.5
+Java'da şunun çıktısı: System.out.println('a' + 1). :: 98
+Java'da şunun çıktısı: System.out.println((char)('a' + 1)). :: b
+Java'da bir rakam karakterini sayıya çevirmek için kullanılan '7' - '0' ifadesinin değeri. :: 7
+Java'da şu ifadenin değeri: (char)('A' + 25). :: Z
+Java'da şunun çıktısı: char ch = 'A'; System.out.println((char)(ch + 32));. :: a
+Java'da harf büyüklüğünü değiştirmek için kullanılan 'a' - 'A' farkı. :: 32
+Java'da şu ifadenin değeri: "Welcome to Java".charAt(14). :: a
+Java'da şu ifadenin değeri: "Welcome to Java".indexOf('o'). :: 4
+Java'da şu ifadenin değeri: "Welcome to Java".lastIndexOf('o'). :: 9
+Java'da şu ifadenin değeri: "Welcome to Java".indexOf("come"). :: 3
+Java'da şu ifadenin değeri: "Welcome to Java".indexOf('o', 5). :: 9
+Java'da şu ifadenin değeri: "Welcome to Java".indexOf(' '). :: 7
+Java'da şu ifadenin değeri: "Welcome to Java".substring(8, 10). :: to
+Java'da şu ifadenin değeri: " Welcome ".trim(). :: Welcome
+Java'da şu ifadenin değeri: "  a b ".trim().length(). :: 3
+Java'da şu ifadenin değeri: "Welcome".replace('e', 'A'). :: WAlcomA
+Java'da şu ifadenin değeri: "Java".concat("Script"). :: JavaScript
+Java'da şu ifadenin değeri: "Hello".charAt("Hello".length() - 1). :: o
+Java'da şu ifadenin değeri: "b".compareTo("a"). :: 1
+Java'da şu ifadenin değeri: "java".compareTo("java"). :: 0
+Java'da şu ifadenin değeri: "Welcome to Java".startsWith("Wel"). :: true
+Java'da şu ifadenin değeri: "Welcome to Java".endsWith("java"). :: false (büyük/küçük harfe duyarlı)
+Java'da şu ifadenin değeri: "Welcome to Java".contains("to"). :: true
+Java'da s = "Sara Ali" için k = s.indexOf(' '), s.substring(0, k) ve s.substring(k + 1) ile elde edilen ad ve soyad. :: Sara ve Ali
+Java'da şunun çıktısı: System.out.printf("%.3f", 3.14159). :: 3.142
+Java'da şunun çıktısı: System.out.printf("%f", 45.46). :: 45.460000
+Java'da şunun çıktısı: System.out.printf("%e", 45.56). :: 4.556000e+01
+Java'da boşlukları sayarak şunun çıktısı: System.out.printf("%6d", 123). :: Üç boşluk, ardından 123
+Java'da %10.2f biçim belirtecindeki genişlik ve duyarlık. :: Genişlik 10, noktadan sonra 2 basamak
+Java'da printf ile düz bir yüzde işareti yazdıran kod. :: %%
+Java printf'te %-10s'deki gibi bir öğeyi sola yaslayan bayrak. :: Eksi işareti (-)
+Java'da şunun çıktısı: System.out.printf("%b", 3 > 2). :: true
+Java'da "a\tb" string'indeki karakter sayısı. :: 3
+Java'da şu ifadenin değeri: Character.toUpperCase('5'). :: 5 (değişmez)
+Java'da şu ifadenin değeri: Character.isLetter('$'). :: false
+Java'da şunun çıktısı: System.out.println(Math.max(Math.min(5, 9), 7)). :: 7
+## 400
+Java'da şunun çıktısı: System.out.println(1 + 2 + "3"). :: 33
+Java'da şunun çıktısı: System.out.println("1" + 2 + 3). :: 123
+Java'da şunun çıktısı: System.out.println("1" + (2 + 3)). :: 15
+Java'da şunun çıktısı: System.out.println('a' + 'b' + "c"). :: 195c
+Java'da şunun çıktısı: System.out.println("c" + 'a' + 'b'). :: cab
+Java'da şunun çıktısı: System.out.println('A' + 'B'). :: 131
+Java'da şunun çıktısı: System.out.println("" + 'A' + 'B'). :: AB
+Java'da şunun çıktısı: System.out.println(2 + 3 + "" + 2 + 3). :: 523
+Java'da şu ifadenin değeri: "abc".compareTo("abg"). :: −4
+Java'da şu ifadenin değeri: "abc".compareTo("abcde"). :: −2
+Java'da şu ifadenin değeri: "Z".compareTo("a"). :: −7
+Java'da şu ifadenin değeri: "Chicago".compareTo("Atlanta"). :: 2
+Java'da "Welcome to Java".charAt(15) çalışınca ne olur? :: StringIndexOutOfBoundsException
+Java'da şu ifadenin değeri: "Welcome to Java".substring(3, 3). :: "" (boş string)
+Java'da şu ifadenin değeri: "Java".substring(4). :: "" (boş string)
+Java'da "Java".substring(3, 1) çalışınca ne olur? :: StringIndexOutOfBoundsException
+Java'da Integer.parseInt("12.5") çalışınca ne olur? :: NumberFormatException
+Java'da şunun çıktısı: String s = "Hi"; s.toUpperCase(); System.out.println(s);. :: Hi (string'ler değiştirilemez)
+Java'da şu ifadenin değeri: "Welcome to Java".lastIndexOf('e'). :: 6
+Java'da şu ifadenin değeri: "Welcome to Java".lastIndexOf('o', 8). :: 4
+Java'da şu ifadenin değeri: "banana".replace("an", "AN"). :: bANANa
+Java'da şu ifadenin değeri: "JAVA".toLowerCase().substring(1, 3). :: av
+Java'da şu ifadenin değeri: " hi ".trim().toUpperCase().length(). :: 2
+Java'da şunun çıktısı: System.out.println(Math.round(-2.5)). :: −2
+Java'da şunun çıktısı: System.out.println(Math.rint(-2.5)). :: −2.0
+Java'da şunun çıktısı: System.out.println(Math.floor(-2.5)). :: −3.0
+Java'da şunun çıktısı: System.out.println(Math.ceil(2.0001)). :: 3.0
+Java'da şunun çıktısı: System.out.println(Math.sin(Math.PI / 6)). :: 0.49999999999999994
+Java'da şunun çıktısı: System.out.println(Math.pow(3.5, 2.5)). :: 22.91765149399039
+Java'da şu ifadenin değeri: (int)Math.ceil(7 / 2). :: 3
+Java'da şu ifadenin değeri: (int)Math.ceil(7 / 2.0). :: 4
+Java'da şu ifadenin değeri: (int)Math.sqrt(17). :: 4
+Java'da şunun çıktısı: System.out.println(Math.max('a', 98)). :: 98
+Java'da şunun çıktısı: System.out.println(Math.max(3, 4L)). :: 4
+Java'da şunun çıktısı: char ch = 'a'; ch += 2; System.out.println(ch);. :: c
+Java'da şunun çıktısı: System.out.println("ab".charAt(0) + "ab".charAt(1)). :: 195
+Java'da şunun çıktısı: System.out.println(1 + '1'). :: 50
+Java'da şunun çıktısı: System.out.println(Character.toUpperCase('a') + 1). :: 66
+Java'da 0 ile 99 arasında rastgele bir int veren ifade. :: (int)(Math.random() * 100)
+Java'da 50 + (int)(Math.random() * 50) ifadesinin değer aralığı. :: 50 ile 99 arası
+Java'da a + Math.random() * b genel biçiminin verdiği double değerin aralığı. :: a dahil, a + b hariç
+Java'da 1 ile 6 arasında rastgele bir zar atışı veren ifade. :: 1 + (int)(Math.random() * 6)
+Java'da rastgele bir küçük harf veren ifade. :: (char)('a' + Math.random() * 26)
+Java'da boşluklar gösterilerek şunun çıktısı: System.out.printf("%5.2f", 45.556). :: 45.56 (5 genişlik, dolgu gerekmez)
+Java'da boşlukları sayarak şunun çıktısı: System.out.printf("%10.2f", 1234.567). :: Üç boşluk, ardından 1234.57
+Java'da şunun çıktısı: System.out.printf("%5s", "abcdefg"). :: abcdefg (genişlik alt sınırdır, kesmez)
+Java'da System.out.printf("%d", 3.5) çalışınca ne olur? :: IllegalFormatConversionException
+Java'da şunun çıktısı: System.out.printf("%d%%", 50). :: 50%
+Java'da şunun çıktısı: System.out.printf("%,d", 1234567). :: 1,234,567
+Java'da "\\n" string sabitindeki karakter sayısı. :: 2
+Java'da Yunan harfi 'α' karakterinin int değeri. :: 945
+## 500
+Java'da şunun çıktısı: System.out.println(Math.ceil(-0.5)). :: -0.0
+Java'da şunun çıktısı: System.out.println(Math.floor(-0.5)). :: −1.0
+Java'da şunun çıktısı: System.out.println(Math.round(-0.5)). :: 0
+Java'da şunun çıktısı: System.out.println(Math.rint(0.5)). :: 0.0
+Java'da şunun çıktısı: System.out.println(Math.rint(1.5)). :: 2.0
+Java'da şunun çıktısı: System.out.println(Math.round(-2.5f)). :: −2
+Java'da şunun çıktısı: System.out.println(Math.abs(Integer.MIN_VALUE)). :: −2147483648
+Java'da Math.abs(Integer.MIN_VALUE) neden hâlâ negatiftir? :: +2147483648 bir int'e sığmaz, taşma olur
+Java'da şunun çıktısı: System.out.println(Math.cos(Math.PI / 2)). :: 6.123233995736766E-17 (tam 0 değil)
+Java'da şunun çıktısı: System.out.println(Math.toDegrees(Math.acos(0.5))). :: 60.00000000000001
+Java'da şunun çıktısı: System.out.println(Math.atan(1) * 4). :: 3.141592653589793
+Java'da şunun çıktısı: System.out.println(Math.sqrt(10.5)). :: 3.24037034920393
+Java'da şunun çıktısı: System.out.println('1' + 1 + ""). :: 50
+Java'da şunun çıktısı: char ch = 'z'; ch++; System.out.println(ch);. :: { (bir sonraki Unicode karakteri)
+Java'da şunun çıktısı: System.out.println("Java".charAt(1) + 1). :: 98
+Java'da şu ifadenin değeri: "ab".compareTo("B"). :: 31
+Java'da şu ifadenin değeri: "abc".compareToIgnoreCase("ABD"). :: −1
+Java'da şu ifadenin değeri: "Welcome to Java".indexOf(""). :: 0
+Java'da şu ifadenin değeri: "Welcome to Java".indexOf("a", 12). :: 12
+Java'da şu ifadenin değeri: "Welcome to Java".lastIndexOf(' '). :: 10
+Java'da şunun çıktısı: String s1 = new String("Java"); System.out.println(s1 == "Java");. :: false
+Java'da şunun çıktısı: String s1 = new String("Java"); System.out.println(s1.equals("Java"));. :: true
+Java'da iki String'in içeriğini == ile karşılaştırmak neden yanlıştır? :: == aynı karakterlere değil, aynı nesne olmaya bakar
+Java'da şunun çıktısı: System.out.println(String.valueOf(3.5) + 1). :: 3.51
+Java'da şunun çıktısı: System.out.println(Math.sqrt(16) + ""). :: 4.0
+Java'da şunun çıktısı: System.out.println(Math.pow(2, 3) + Math.pow(3, 2)). :: 17.0
+Java'da şunun çıktısı: System.out.println(Math.log(1) + Math.exp(0)). :: 1.0
+Java'da şunun çıktısı: System.out.println(Math.abs(-5) / 2). :: 2
+Java'da şunun çıktısı: System.out.println("" + 2 * 3). :: 6
+Java'da şunun çıktısı: System.out.println("" + 2 + 3). :: 23
+Java'da şunun çıktısı: System.out.printf("%08.3f", 3.14159). :: 0003.142
+Java'da şunun çıktısı: System.out.printf("[%-10s]", "Java"). :: [Java      ] (Java, ardından altı boşluk)
+Java'da şunun çıktısı: System.out.printf("%.1f", 0.25). :: 0.3
+Java'da şunun çıktısı: System.out.printf("%c%c", 'J', 'a'). :: Ja
+Java'da şunun çıktısı: System.out.printf("%s is %d", "Ada", 20). :: Ada is 20
+Java'da şunun çıktısı: String s = "Programming"; System.out.println(s.substring(s.indexOf('g'), s.lastIndexOf('g')));. :: grammin
+Java'da şunun çıktısı: String s = "level"; System.out.println(s.charAt(0) == s.charAt(s.length() - 1));. :: true
+Java'da şunun çıktısı: String s = "Java"; System.out.println(s.toUpperCase().charAt(1) - 'A');. :: 0
+Java'da şunun çıktısı: String s = "a1b2"; System.out.println(s.charAt(1) + s.charAt(3));. :: 99
+Java'da şunun çıktısı: String s = "a1b2"; System.out.println("" + s.charAt(1) + s.charAt(3));. :: 12
+Java'da şunun çıktısı: String s = "a1b2"; System.out.println((s.charAt(1) - '0') + (s.charAt(3) - '0'));. :: 3
+Java'da şunun çıktısı: System.out.println("Hello".indexOf('l') + "Hello".lastIndexOf('l')). :: 5
+Java'da şunun çıktısı: System.out.println("Hi".length() + "Hi"). :: 2Hi
+Java'da şunun çıktısı: System.out.println("Hi" + "Hi".length() * 2). :: Hi4
+Java'da şunun çıktısı: char c = 'A'; c += 1.5; System.out.println(c);. :: B
+Java'da şunun çıktısı: char c = 'A'; int i = c + 1.5 > 66 ? 1 : 0; System.out.println(i);. :: 1
+Java'da şunun çıktısı: System.out.println((int)'9' - (int)'0' + "0"). :: 90
+Java'da şunun çıktısı: System.out.println(Character.isLetterOrDigit('_')). :: false
+Java'da şunun çıktısı: System.out.println(Math.min(-0.0, 0.0)). :: -0.0
+Java'da şunun çıktısı: System.out.println(Math.round(0.49999999999999994)). :: 0

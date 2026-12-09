@@ -1,0 +1,262 @@
+# Urdu for cs1-3-selections.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: CS1: انتخاب (Selections)
+## 100
+Java کی وہ primitive type جس کی صرف دو قدریں true اور false ہیں۔ :: boolean
+Java کا boolean کون سی دو قدریں رکھ سکتا ہے؟ :: true اور false
+Java کے < اور >= جیسے موازنے کے operators کا دوسرا نام۔ :: Relational operators (نسبتی operators)
+Java کتنے relational (موازنے کے) operators فراہم کرتی ہے؟ :: 6
+Java کا وہ operator جو جانچتا ہے کہ دو قدریں برابر ہیں۔ :: ==
+Java کا وہ operator جو جانچتا ہے کہ دو قدریں برابر نہیں۔ :: !=
+"بڑا یا برابر" کے لیے Java کا operator۔ :: >=
+"چھوٹا یا برابر" کے لیے Java کا operator۔ :: <=
+Java میں 1 > 2 کی قدر۔ :: false
+Java میں 3 != 4 کی قدر۔ :: true
+Java کا وہ بیان جو صرف شرط درست ہونے پر بلاک چلاتا ہے، بغیر else حصے کے۔ :: One-way if statement (یک طرفہ if)
+Java کا وہ بیان جس میں ایک بلاک درست صورت اور دوسرا غلط صورت کے لیے ہو۔ :: Two-way if-else statement (دو طرفہ if-else)
+Java کا وہ کلیدی لفظ جو if بیان کے غلط صورت والے بلاک کو شروع کرتا ہے۔ :: else
+Java میں if، else if، else if، ... else کی زنجیر۔ :: Multiple alternative (multi-way) if statement
+Java میں ایک if بیان کے اندر رکھا گیا دوسرا if بیان۔ :: Nested if statement
+Java کا منطقی operator جو ! لکھا جاتا ہے۔ :: not (منطقی نفی)
+Java کا منطقی operator جو && لکھا جاتا ہے۔ :: and (منطقی ملاپ)
+Java کا منطقی operator جو || لکھا جاتا ہے۔ :: or (منطقی اختیار)
+Java کا منطقی operator جو ^ لکھا جاتا ہے۔ :: exclusive or (XOR)
+Java میں !true کی قدر۔ :: false
+Java میں true && false کی قدر۔ :: false
+Java میں true || false کی قدر۔ :: true
+Java میں true ^ true کی قدر۔ :: false
+Java میں true ^ false کی قدر۔ :: true
+وہ جدول جو true اور false ان پٹ کے ہر امتزاج کے لیے operator کا نتیجہ دکھاتا ہے۔ :: Truth table (جدولِ صداقت)
+Java کا وہ بیان جو ایک ہی اظہار کی قدر کی بنیاد پر کئی شاخوں میں سے ایک چنتا ہے۔ :: switch
+Java کا وہ کلیدی لفظ جو switch بیان کے اندر ہر شاخ شروع کرتا ہے۔ :: case
+Java کے switch میں لفظ case کے بعد لکھا جانے والا constant۔ :: Case label
+Java کے switch کا اختیاری حصہ جو کوئی case label نہ ملنے پر چلتا ہے۔ :: default
+Java میں ہر case کے آخر میں switch سے نکلنے کے لیے استعمال ہونے والا بیان۔ :: break
+Java کے switch میں break چھوٹ جانے کی وجہ سے اگلے case میں چلتے چلے جانا۔ :: Fall-through
+Java کا operator ?: جو شرط کی بنیاد پر دو قدروں میں سے ایک چنتا ہے۔ :: Ternary (conditional) operator
+Java کا ternary operator کتنے operands لیتا ہے؟ :: 3
+وہ قواعد جو طے کرتے ہیں کہ اظہار میں Java کا کون سا operator پہلے لگے گا۔ :: Operator precedence (ترجیح)
+وہ قاعدہ جو برابر ترجیح والے Java operators کی ترتیب طے کرتا ہے۔ :: Associativity
+پروگرام میں منطقی غلطیوں کو عام طور پر یہ کہا جاتا ہے۔ :: Bugs
+پروگرام میں غلطیاں ڈھونڈنے اور درست کرنے کا عمل۔ :: Debugging
+وہ پروگرام جو کسی پروگرام کو ایک وقت میں ایک بیان چلا کر debugging میں مدد دیتا ہے۔ :: Debugger
+debugger میں لگایا گیا نشان جہاں پہنچ کر پروگرام رک جاتا ہے۔ :: Breakpoint
+Java میں i > j جیسے موازنے کے نتیجے کی type۔ :: boolean
+Java میں 5 >= 5 کی قدر۔ :: true
+Java میں 4 == 4.0 کی قدر۔ :: true
+year % 4 == 0 میں Java کا وہ operator جو جانچتا ہے کہ سال 4 پر تقسیم ہوتا ہے۔ :: % (باقی / remainder)
+Java میں if بیان کی شرط کے گرد قوسین یہ ہیں۔ :: لازمی (Required)
+if (radius >= 0); کے فوراً بعد سیمی کولن سے پیدا ہونے والی Java غلطی کی قسم۔ :: Logic error
+Java کے && اور || نتیجہ پہلے سے معلوم ہو تو دائیں حصے کو چھوڑ دیتے ہیں؛ اسے یہ کہتے ہیں۔ :: Short-circuit evaluation
+debugger میں ایک وقت میں ایک لائن چلانا یہ کہلاتا ہے۔ :: Stepping (single-stepping)
+Java میں !(1 > 2) کی قدر۔ :: true
+y = (x > 0) ? 1 : -1; کو if اور else کے ساتھ لکھا گیا Java بیان۔ :: if (x > 0) y = 1; else y = -1;
+Java میں boolean b = (1 > 2); جیسا Boolean متغیر یہ قدر پاتا ہے۔ :: false
+## 200
+Java میں if (score >= 90.0) print "A"، else if >= 80.0 "B"، else if >= 70.0 "C"، else if >= 60.0 "D"، else "F" کا آؤٹ پٹ، score 70.0 کے لیے۔ :: C
+Java میں Liang کی A/B/C/D/F والی if-else زنجیر سے score 89.9 کا گریڈ۔ :: B
+Java میں Liang کی A/B/C/D/F والی if-else زنجیر سے score 60 کا گریڈ۔ :: D
+Java میں Liang کی A/B/C/D/F والی if-else زنجیر سے score 59.5 کا گریڈ۔ :: F
+Java میں Liang کی A/B/C/D/F والی if-else زنجیر سے score 90 کا گریڈ۔ :: A
+Liang کی گریڈ زنجیر میں score 70.0 ہونے پر کتنی شرطیں جانچی جاتی ہیں؟ :: 3
+"number، 5 کا مضرب ہے" کے لیے Java کی شرط۔ :: number % 5 == 0
+"number جفت ہے" کے لیے Java کی شرط۔ :: number % 2 == 0
+Liang کے HiFive/HiEven ڈیمو میں 30 کا آؤٹ پٹ۔ :: HiFiveHiEven
+Liang کے HiFive/HiEven ڈیمو میں 25 کا آؤٹ پٹ۔ :: HiFive
+Liang کے HiFive/HiEven ڈیمو میں 7 کا آؤٹ پٹ۔ :: کچھ نہیں
+Java میں false || true کی قدر۔ :: true
+Java میں false && true کی قدر۔ :: false
+Java میں false ^ false کی قدر۔ :: false
+Java میں وہ واحد صورت جب p1 && p2 درست (true) ہو۔ :: جب p1 اور p2 دونوں true ہوں
+Java میں وہ واحد صورت جب p1 || p2 غلط (false) ہو۔ :: جب p1 اور p2 دونوں false ہوں
+Java میں وہ صورتیں جب p1 ^ p2 درست (true) ہو۔ :: جب ان میں سے بالکل ایک true ہو (دونوں مختلف ہوں)
+لیپ سال کا وہ قاعدہ جو Liang کا Java پروگرام جانچتا ہے۔ :: 4 پر تقسیم ہو مگر 100 پر نہیں، یا 400 پر تقسیم ہو
+کیا Liang کے قاعدے کے مطابق 2024 لیپ سال ہے؟ :: ہاں
+کیا Liang کے قاعدے کے مطابق 2023 لیپ سال ہے؟ :: نہیں
+کیا Liang کے قاعدے کے مطابق 2000 لیپ سال ہے؟ :: ہاں
+Java میں int x = -2; int y = (x > 0) ? 1 : -1; کے بعد y کی قدر۔ :: −1
+Java میں int x = 7; int y = (x > 0) ? 1 : -1; کے بعد y کی قدر۔ :: 1
+Java میں System.out.println(3 > 2 ? "yes" : "no") کا آؤٹ پٹ۔ :: yes
+?: استعمال کرنے والا Java اظہار جو a اور b میں سے بڑا دیتا ہے۔ :: (a > b) ? a : b
+Java میں switch (day) کا آؤٹ پٹ day 2 کے لیے، جہاں cases 1 سے 5 "Weekday" پرنٹ کر کے break کرتے ہیں اور cases 0 اور 6 "Weekend" پرنٹ کرتے ہیں۔ :: Weekday
+اسی Java weekday switch میں day 6 کا آؤٹ پٹ۔ :: Weekend
+اسی Java weekday switch میں day 7 کا آؤٹ پٹ، جو کسی case سے نہیں ملتا۔ :: کچھ نہیں
+Liang کے Java مہینے والے switch میں month = -3 کا آؤٹ پٹ۔ :: Invalid Month
+Liang کے Java مہینے والے switch میں month = 9 کا آؤٹ پٹ۔ :: September
+Liang کے Java بحری جہاز کی قسم والے switch میں sClass = 'B' کا آؤٹ پٹ۔ :: Battleship
+Liang کے Java بحری جہاز کی قسم والے switch میں sClass = 'f' کا آؤٹ پٹ۔ :: Frigate
+Liang کے Java بحری جہاز کی قسم والے switch میں sClass = 'Z' کا آؤٹ پٹ۔ :: Unknown ship class Z
+روایت کے مطابق Java کے switch میں default حصے کی جگہ۔ :: عموماً آخر میں
+کیا ہر Java switch میں default حصہ ہونا ضروری ہے؟ :: نہیں، یہ اختیاری ہے
+کیا switch کے case میں break چھوٹ جانے پر Java کمپائلر ایرر دیتا ہے؟ :: نہیں
+Java میں case labels اس قسم کی قدر ہونے چاہییں، جو کمپائل کے وقت معلوم ہو۔ :: Constants (constant expressions)
+کیا Java میں ایک switch میں ایک ہی case label دو بار آ سکتا ہے؟ :: نہیں، duplicate case label ایرر
+Java کا وہ پروگرام جو جمع کی مشق کے لیے بے ترتیب طور پر "What is 7 + 9?" پوچھتا ہے۔ :: AdditionQuiz (ریاضی سیکھنے کا سادہ آلہ)
+Liang کے AdditionQuiz میں (int)(System.currentTimeMillis() % 10) اس حد میں عدد دیتا ہے۔ :: 0 سے 9 (ایک ہندسہ)
+Java میں 10 > 5 && 3 > 4 کی قدر۔ :: false
+Java میں 10 > 5 || 3 > 4 کی قدر۔ :: true
+"x کی قدر 1 اور 100 کے درمیان ہے" کے لیے صحیح لکھی گئی Java شرط۔ :: x > 1 && x < 100 (یا <= کے ساتھ)
+Java میں 'a' < 'b' کی قدر۔ :: true
+Java کا debugger اس وقت جاری میتھڈ کالز کی یہ فہرست دکھا سکتا ہے۔ :: Call stack
+debugger میں "trace into" اور "step over" میں سے وہ جو بلائے گئے میتھڈ کے اندر جاتا ہے۔ :: Trace into (step into)
+Java میں موازنہ 5 = 5 کمپائل نہیں ہوتا کیونکہ = یہ operator ہے۔ :: Assignment (تفویض)
+Java میں 7 % 2 == 1 کی قدر۔ :: true
+Liang کی تقسیم پذیری والی مثال میں if (% 2 == 0 && % 3 == 0) شاخ سے عدد 6 کا آؤٹ پٹ۔ :: 6 is divisible by 2 and 3
+Java میں !(3 > 2) کی قدر۔ :: false
+Java میں ایک if بیان کے اندر دوسرے if کو کیا کہتے ہیں، جیسا اس فلو چارٹ میں ہے؟ {img:fc-max3.svg} :: Nested if
+## 300
+Java میں 3 + 4 * 4 > 5 * (4 + 3) - 1 کی قدر۔ :: false
+Liang کی ترجیح والی مثال 3 + 4 * 4 > 5 * (4 + 3) - 1 میں ہر طرف کی قدر۔ :: 19 اور 34
+Java میں true || false && false کی قدر۔ :: true
+Java میں (true || false) && false کی قدر۔ :: false
+Java میں && اور || میں سے زیادہ ترجیح والا۔ :: &&
+Java میں ! اور && میں سے زیادہ ترجیح والا۔ :: !
+Java میں < جیسے relational operators اور == جیسے equality operators میں سے زیادہ ترجیح والا گروہ۔ :: Relational (<, <=, >, >=)
+Liang کے جدول میں Java کے سب سے کم ترجیح والے operators۔ :: Assignment operators (=, +=, ...)
+Java میں assignment operators کی associativity۔ :: دائیں سے بائیں (right-associative)
+Java میں int a, b, c; a = b = c = 5; کے بعد a، b اور c کی قدریں۔ :: 5, 5, 5
+Java میں بائیں سے دائیں حل کرتے ہوئے 2 * 3 % 4 کی قدر۔ :: 2
+Java میں 10 - 4 - 3 کی قدر۔ :: 3
+Java میں n = 10 کے لیے (n % 2 == 0) ^ (n % 3 == 0) کی قدر۔ :: true
+Java میں n = 6 کے لیے (n % 2 == 0) ^ (n % 3 == 0) کی قدر۔ :: false
+Java میں n = 9 کے لیے (n % 2 == 0) ^ (n % 3 == 0) کی قدر۔ :: true
+Liang کی Java مثال میں XOR جانچ سے 9 کے لیے پرنٹ ہونے والا پیغام۔ :: 9 is divisible by 2 or 3, but not both
+کیا Liang کے قاعدے کے مطابق 1900 لیپ سال ہے؟ :: نہیں
+کیا Liang کے قاعدے کے مطابق 2100 لیپ سال ہے؟ :: نہیں
+کیا Liang کے قاعدے کے مطابق 1600 لیپ سال ہے؟ :: ہاں
+لیپ سال کے لیے Liang کا استعمال کردہ Java boolean اظہار۔ :: (year % 4 == 0 && year % 100 != 0) || (year % 400 == 0)
+Java میں int x = 10; if (x > 5) print "A"; if (x > 8) print "B"; else print "C"; کا آؤٹ پٹ۔ :: AB
+Java میں int x = 7; if (x > 5) print "A"; else if (x > 3) print "B"; else print "C"; کا آؤٹ پٹ۔ :: A
+Java میں int y = 0, x = 5; if (x > 3); y++; کے بعد y کی قدر۔ :: 1
+Java میں if (radius >= 0); { System.out.println("Area"); } کا آؤٹ پٹ جب radius کی قدر -1 ہو۔ :: Area
+Java کا وہ کوڈ انداز جس میں if کے بعد غلط سیمی کولن کی غلطی کا امکان سب سے زیادہ ہے۔ :: Next-line بلاک انداز
+Java Tip: if (even == true) کو یوں دوبارہ لکھیں۔ :: if (even)
+Java Caution: if (even = true) کمپائل تو ہو جاتا ہے مگر یہ کرتا ہے۔ :: even کو true تفویض کرتا ہے، اس لیے شرط ہمیشہ درست رہتی ہے
+if (number % 2 == 0) even = true; else even = false; کا سادہ Java بیان۔ :: boolean even = number % 2 == 0;
+Java میں switch (x) { case 1: print "a"; case 2: print "b"; break; case 3: print "c"; default: print "d"; } کا آؤٹ پٹ x = 1 کے لیے۔ :: ab
+اسی Java switch میں x = 3 کا آؤٹ پٹ۔ :: cd
+اسی Java switch میں x = 9 کا آؤٹ پٹ۔ :: d
+اسی Java switch میں x = 2 کا آؤٹ پٹ۔ :: b
+Java میں int x = 5; x = x > 3 ? x * 2 : x / 2; کے بعد x کی قدر۔ :: 10
+Java میں int n = 0; System.out.println(n > 0 ? "pos" : n < 0 ? "neg" : "zero"); کا آؤٹ پٹ۔ :: zero
+Java میں int score = 85; System.out.println(score >= 90 ? "A" : score >= 80 ? "B" : "C"); کا آؤٹ پٹ۔ :: B
+Java میں int x = 10; x = x > 5 ? x - 5 : x + 5; کے بعد x کی قدر۔ :: 5
+Java میں 1 + 2 > 2 && 3 < 4 کی قدر۔ :: true
+Java میں 5 > 3 == true کی قدر۔ :: true
+Java میں !(5 > 3) || 2 > 1 کی قدر۔ :: true
+Java میں int x = 1; if (x = 5) { } کمپائل کیوں نہیں ہوتا؟ :: int cannot be converted to boolean
+Java میں 1 < x < 100 کمپائل کیوں نہیں ہوتا؟ :: 1 < x ایک boolean ہے، جس کا 100 سے موازنہ نہیں ہو سکتا
+Java میں Liang کے چارٹ کے مطابق BMI 17 کی درجہ بندی۔ :: Underweight (کم وزن)
+Java میں Liang کے چارٹ (18.5 سے کم، 25 سے کم، 30 سے کم، ورنہ) کے مطابق BMI 25 کی درجہ بندی۔ :: Overweight (زیادہ وزن)
+Java میں Liang کے چارٹ کے مطابق BMI 30 کی درجہ بندی۔ :: Obese (موٹاپا)
+Java میں int x = 15; System.out.println(x % 3 == 0 && x % 5 == 0 ? "FizzBuzz" : "No"); کا آؤٹ پٹ۔ :: FizzBuzz
+Java میں بریسز کے بغیر if (x > 0) print("a"); print("b"); else print("c"); کا ایرر۔ :: 'else' without 'if'
+Liang کی سلائیڈز میں درج Java switch selector کی types۔ :: char, byte, short, int
+Java 7 کے بعد سے switch اظہار یہ reference type بھی ہو سکتا ہے۔ :: String
+Java میں String s = "b"; switch (s) { case "a": print "A"; break; case "b": print "B"; break; } کا آؤٹ پٹ۔ :: B
+Java میں اگر ternary شرط boolean نہ ہو تو کیا ہوتا ہے، جیسے int x کے ساتھ int y = x ? 1 : 0;؟ :: کمپائل ایرر: int cannot be converted to boolean
+Java میں 10 > 5 == 3 < 4 کی قدر۔ :: true
+کون سا Java ڈھانچہ اس فلو چارٹ سے مطابقت رکھتا ہے: if / else if / else، یا ایک اکیلا if؟ {img:fc-sign.svg} :: if / else if / else
+Java Math کا کون سا میتھڈ اس فلو چارٹ جیسا نتیجہ دیتا ہے؟ {img:fc-abs.svg} :: Math.abs
+## 400
+Java میں بریسز کے بغیر int i = 1, j = 2, k = 3; if (i > j) if (i > k) print "A"; else print "B"; کا آؤٹ پٹ۔ :: کچھ نہیں
+Java کا وہ قاعدہ جو بتاتا ہے کہ بغیر بریسز والا وہ if کچھ کیوں پرنٹ نہیں کرتا۔ :: else اسی بلاک کے سب سے قریبی if سے جڑتا ہے
+Java میں int i = 1, j = 2, k = 3; if (i > j) { if (i > k) print "A"; } else print "B"; کا آؤٹ پٹ۔ :: B
+Java میں int x = 0; if (x == 0) if (x > 5) print "A"; else print "B"; کا آؤٹ پٹ۔ :: B
+Java میں int c = 0; boolean r = false & (++c > 0); کے بعد c کی قدر۔ :: 1
+Java میں int c = 0; boolean r = false && (++c > 0); کے بعد c کی قدر۔ :: 0
+Java میں int c = 0; boolean r = true | (++c > 0); کے بعد c کی قدر۔ :: 1
+Java میں int c = 0; boolean r = true || (++c > 0); کے بعد c کی قدر۔ :: 0
+Java میں booleans پر & اور && کا فرق۔ :: & ہمیشہ دونوں طرف حل کرتا ہے؛ && دائیں طرف چھوڑ سکتا ہے
+Java میں int x = 0; (x != 0 && 10 / x > 1) کی قدر۔ :: false (کوئی تقسیم نہیں ہوتی)
+Java میں int x = 0; (x == 0 || 10 / x > 1) کی قدر۔ :: true (کوئی تقسیم نہیں ہوتی)
+Java میں int x = 0; (x != 0 & 10 / x > 1) سے کیا ہوتا ہے؟ :: ArithmeticException: / by zero
+Java میں switch (5) { default: print "d"; case 1: print "1"; } کا آؤٹ پٹ۔ :: d1
+Java میں switch (2) { case 1: print "1"; default: print "d"; case 3: print "3"; } کا آؤٹ پٹ۔ :: d3
+Java میں int x = 3; switch (x * 2) { case 6: print "six"; case 7: print "seven"; break; case 8: print "eight"; } کا آؤٹ پٹ۔ :: sixseven
+Java میں int x = 2; switch (x) { case 1: print "one "; case 2: print "two "; case 3: print "three "; default: print "many"; } کا آؤٹ پٹ۔ :: two three many
+Java میں double متغیر پر switch کے لیے کمپائلر ایرر۔ :: Selector type double is not allowed
+Java میں long متغیر پر switch کے لیے کمپائلر ایرر۔ :: Selector type long is not allowed
+Java میں boolean متغیر پر switch کے لیے کمپائلر ایرر۔ :: Selector type boolean is not allowed
+Java میں case k: کے لیے کمپائلر ایرر، جہاں k ایک عام int متغیر ہو۔ :: Constant expression required
+Java میں کیا case K: استعمال ہو سکتا ہے جب K کا اعلان final int K = 2; ہو؟ :: ہاں، مستقل قدر والا final متغیر چل جاتا ہے
+Java میں boolean b = true; if (b = false) print "yes"; System.out.println(b); کا آؤٹ پٹ۔ :: false
+Java میں int b = 2; int a = b += 3; کے بعد a اور b کی قدریں۔ :: 5 اور 5
+Java میں (4 > 3) ^ (2 > 1) ^ (1 > 0) کی قدر۔ :: true
+Java میں int x = 4, y = x > 3 ? x++ : x--; کے بعد y کی قدر۔ :: 4
+Java میں int x = 4, y = x > 3 ? x++ : x--; کے بعد x کی قدر۔ :: 5
+Java میں int x = 5; int y; if (x > 3) y = 1; System.out.println(y); کے لیے کمپائلر ایرر۔ :: Variable y might not have been initialized
+Java میں 2 + 3 > 4 && 6 / 2 == 3 کی قدر۔ :: true
+Java میں (3 > 4) ^ (4 > 0) کی قدر۔ :: true
+Java میں ^، && اور || کی ترجیح کی ترتیب، سب سے زیادہ سے سب سے کم۔ :: ^، پھر &&، پھر ||
+Java میں زیادہ ترجیح والا operator: * یا &&؟ :: *
+Java میں !false && false کی قدر۔ :: false
+Java میں !(false && false) کی قدر۔ :: true
+Java میں De Morgan کا قانون: !(a && b) اس کے برابر ہے۔ :: !a || !b
+Java میں De Morgan کا قانون: !(a || b) اس کے برابر ہے۔ :: !a && !b
+!(x >= 1 && x <= 10) کے مساوی Java اظہار۔ :: x < 1 || x > 10
+!(age > 18) کے مساوی Java اظہار۔ :: age <= 18
+break بیان کے علاوہ یہ بھی Java کے switch بیان کو ختم کرتا ہے۔ :: switch کے آخر تک پہنچ جانا
+Java میں int x = 5; if (x > 2) x *= 2; if (x > 8) x -= 3; کے بعد x کی قدر۔ :: 7
+Java میں int x = 5; if (x > 2) x *= 2; else if (x > 8) x -= 3; کے بعد x کی قدر۔ :: 10
+Java میں int a = 7; if (a % 2 == 0) print "even"; else if (a % 3 == 0) print "three"; else print "other"; کا آؤٹ پٹ۔ :: other
+Java میں char ch = 'b'; switch (ch) { case 'a': print 1; case 'b': print 2; case 'c': print 3; break; default: print 4; } کا آؤٹ پٹ۔ :: 23
+Java میں تین شاخوں والے if-else if-else کی ہر شاخ کو جانچنے کے لیے کم از کم کتنے ٹیسٹ چاہییں؟ :: 3
+Java میں if (x > 0 && x < 10 || x == 20) کو (x > 0 && x < 10) || x == 20 کا مطلب دینے کے لیے اضافی قوسین کیوں نہیں چاہییں؟ :: && کی ترجیح || سے زیادہ ہے
+Java میں int t = 25; System.out.println(t > 30 ? "hot" : t > 20 ? "warm" : "cold"); کا آؤٹ پٹ۔ :: warm
+Java میں int x = 1; x += x > 0 ? 10 : 20; کے بعد x کی قدر۔ :: 11
+Java میں ternary ?: کی ترجیح || کے مقابلے میں۔ :: || سے کم، assignment سے زیادہ
+Java میں 5 > 3 > 1 کا نتیجہ۔ :: کمپائل ایرر: boolean کا 1 سے موازنہ نہیں ہو سکتا
+Java میں System.out.println(1 > 0 ? 1 : 2.0); کا آؤٹ پٹ۔ :: 1.0
+Java میں 'Z' < 'a' کی قدر۔ :: true
+conditional operator کے ساتھ ایک Java بیان لکھیں جو وہی پرنٹ کرے جو یہ فلو چارٹ پرنٹ کرتا ہے۔ {img:fc-pass.svg} :: System.out.println(mark >= 50 ? "Pass" : "Fail");
+## 500
+Java میں int x = 5, y = 10; boolean z = x > 3 && y++ > 10 || ++x > 5; کے بعد z، x اور y پرنٹ کرنے کا آؤٹ پٹ۔ :: true 6 11
+Java میں int x = 1, y = 1; boolean z = x++ > 1 && y++ > 1; کے بعد x اور y کی قدریں۔ :: x = 2, y = 1
+Java میں int x = 1, y = 1; boolean z = x++ >= 1 || y++ > 1; کے بعد x اور y کی قدریں۔ :: x = 2, y = 1
+Java میں int x = 1, y = 1; boolean z = ++x > 1 & ++y > 2; کے بعد z کی قدر۔ :: false (اور y کی قدر 2 ہے)
+Java میں int x = 1; if (x == 0) if (x > 5) print "A"; else print "B"; کا آؤٹ پٹ۔ :: کچھ نہیں
+Java میں int x = 1; if (x == 0) { if (x > 5) print "A"; } else print "B"; کا آؤٹ پٹ۔ :: B
+Java میں int a = 2; switch (a) { case 1: a++; case 2: a++; case 3: a++; } کے بعد a کی قدر۔ :: 4
+Java میں int a = 1; switch (a) { case 1: a++; case 2: a++; break; case 3: a++; } کے بعد a کی قدر۔ :: 3
+Java میں int a = 3; switch (a) { default: a = 0; case 1: a += 10; } کے بعد a کی قدر۔ :: 10
+Java میں int a = 1; switch (a) { default: a = 0; case 1: a += 10; } کے بعد a کی قدر۔ :: 11
+Java میں switch ('A' + 1) { case 'B': print "B"; break; default: print "?"; } کا آؤٹ پٹ۔ :: B
+Java میں int x = 3; if (x > 2) if (x > 4) print "A"; else print "B"; else print "C"; کا آؤٹ پٹ۔ :: B
+Java میں int x = 1; if (x > 2) if (x > 4) print "A"; else print "B"; else print "C"; کا آؤٹ پٹ۔ :: C
+Java میں int a = 5, b = 0; if (a > 3 || (b = 7) > 0) { } کے بعد b کی قدر۔ :: 0
+Java میں int a = 1, b = 0; if (a > 3 || (b = 7) > 0) { } کے بعد b کی قدر۔ :: 7
+Java میں int a = 1, b = 0; if (a > 3 && (b = 7) > 0) { } کے بعد b کی قدر۔ :: 0
+Java میں int a = 1, b = 0; if (a > 3 & (b = 7) > 0) { } کے بعد b کی قدر۔ :: 7
+Java میں int x = 5, y = 0; y = x > 3 ? x < 10 ? 1 : 2 : 3; کے بعد y کی قدر۔ :: 1
+Java میں int x = 12, y = 0; y = x > 3 ? x < 10 ? 1 : 2 : 3; کے بعد y کی قدر۔ :: 2
+Java میں int day = 0; switch (day) { case 0: case 6: print "Weekend"; default: print "!"; } کا آؤٹ پٹ۔ :: Weekend!
+Java میں int count = 0, x = 6; if (x % 2 == 0) count++; if (x % 3 == 0) count++; if (x % 6 == 0) count++; کے بعد count کی قدر۔ :: 3
+Java میں int count = 0, x = 6; if (x % 2 == 0) count++; else if (x % 3 == 0) count++; else if (x % 6 == 0) count++; کے بعد count کی قدر۔ :: 1
+Java میں int x = 4; x = x++ + (x > 4 ? 10 : 20); System.out.println(x); کا آؤٹ پٹ۔ :: 14
+Java میں System.out.println(false ? 1 : 'a'); کا آؤٹ پٹ۔ :: a
+Java میں int i = 0; System.out.println(i++ == 0 ? i : -i); کا آؤٹ پٹ۔ :: 1
+Java میں int i = 0; boolean b = (i++ > 0) == (i++ > 0); کے بعد i کی قدر۔ :: 2
+Java میں int i = 0; boolean b = (i++ > 0) == (i++ > 0); کے بعد b کی قدر۔ :: false
+Java میں !(true ^ false) || false && true کی قدر۔ :: false
+Java میں true ^ true && false کی قدر۔ :: false
+Java میں (true ^ true) && false کی قدر۔ :: false
+Java میں true ^ false && false کی قدر، جو دکھاتی ہے کہ ^ کی ترجیح && سے زیادہ ہے۔ :: false
+Java میں int x = 10; x = x++ > 10 ? x : -x; System.out.println(x); کا آؤٹ پٹ۔ :: −11
+Java میں اگر صرف year % 4 == 0 جانچا جائے تو 1900 کے لیے لیپ سال کا قاعدہ ناکام ہوتا ہے؛ یہ غلط جواب دیتا ہے۔ :: لیپ سال (true)
+Java میں String s = "Hi"; switch (s) { case "hi": print 1; break; default: print 2; } کا آؤٹ پٹ۔ :: 2 (String case labels چھوٹے بڑے حروف میں فرق کرتے ہیں)
+Java میں int x = 4; switch (x % 3) { case 0: print "zero"; case 1: print "one"; case 2: print "two"; } کا آؤٹ پٹ۔ :: onetwo
+Java میں int x = 9; switch (x % 3) { case 0: print "zero"; case 1: print "one"; break; case 2: print "two"; } کا آؤٹ پٹ۔ :: zeroone
+Java میں int x = 5; x = x > 5 ? 1 : x == 5 ? 2 : 3; کے بعد x کی قدر۔ :: 2
+Java میں 3 > 2 == 2 > 1 == true کی قدر۔ :: true
+Java میں 5 + 3 > 7 ^ 2 * 2 > 4 کی قدر۔ :: true
+Java میں int a = 3, b = 3; if (a == b) if (a > 3) print "X"; else print "Y"; else print "Z"; کا آؤٹ پٹ۔ :: Y
+2096، 2100 اور 2104 میں سے وہ سال جو Liang کے قاعدے کے مطابق لیپ سال نہیں۔ :: 2100
+1900 سے 2000 تک (دونوں شامل) تمام سالوں میں سے Liang کا قاعدہ کتنے سالوں کو لیپ سال کہتا ہے؟ :: 25
+Java میں int x = -3, y; y = x < 0 ? -x : x; y = y > 2 ? y * y : y; کے بعد y کی قدر۔ :: 9
+Java میں int a = 5; boolean ok = a > 0 & a++ < 6 & a++ < 6; کے بعد ok کی قدر۔ :: false
+Java میں int a = 5; boolean ok = a > 0 & a++ < 6 & a++ < 6; کے بعد a کی قدر۔ :: 7
+Java میں int a = 5; boolean ok = a > 0 && a++ < 6 && a++ < 6; کے بعد a کی قدر۔ :: 7
+Java میں int a = 5; boolean ok = a < 0 && a++ < 6 && a++ < 6; کے بعد a کی قدر۔ :: 5
+Java میں int m = 2; switch (m) { case 1: case 3: print 31; break; case 2: print 28; case 4: print 30; break; } کا آؤٹ پٹ۔ :: 2830
+Java میں char g = 'C'; switch (g) { case 'A': case 'B': print "pass"; break; case 'C': print "ok"; default: print "?"; } کا آؤٹ پٹ۔ :: ok?
+Java میں 10 % 3 == 1 ? 10 / 3 : 10 % 3 کی قدر۔ :: 3

@@ -1,0 +1,261 @@
+# Turkish for cs1-1-intro.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: CS1: Bilgisayarlar ve Java
+## 100
+Bilgisayarın beyni denen, komutları bellekten getirip çalıştıran parçası. :: CPU (merkezî işlem birimi)
+Bilgisayarda CPU'nun çalıştıracağı verileri ve program komutlarını saklayan parça. :: Bellek
+Sekiz bit tutan depolama birimi. :: Bayt (byte)
+En küçük veri birimi: tek bir sıfır veya bir. :: Bit
+Bir bayttaki bit sayısı. :: 8
+Bilgisayara verilen, yazılım da denen talimatlar. :: Programlar
+Bilgisayarın faaliyetlerini yöneten ve denetleyen program. :: İşletim sistemi (OS)
+"Picture elements" ifadesinin kısaltması olan, ekranda görüntüyü oluşturan minik noktalar. :: Pikseller
+Bilgisayarın yerel ağa bağlanmasını sağlayan, kısaltması NIC olan aygıt. :: Ağ arayüz kartı
+Her bilgisayara yerleşik olan ilkel ikili komutlar kümesi. :: Makine dili
+İkili kodlar yerine ADDF3 gibi kısa kelimeler kullanan düşük seviyeli dil. :: Assembly dili (çevirme dili)
+Assembly dilini makine koduna çeviren program. :: Assembler (çevirici)
+Java, C++ ve Python gibi öğrenmesi kolay, İngilizceye benzeyen diller. :: Yüksek seviyeli diller
+Yüksek seviyeli bir dilde yazılmış program. :: Kaynak program (kaynak kod)
+Kaynak kodun tamamını çalışmadan önce bir makine kodu dosyasına çeviren araç. :: Derleyici (compiler)
+Kaynak kodu her seferinde bir deyim olmak üzere çevirip çalıştıran araç. :: Yorumlayıcı (interpreter)
+Java'nın geliştirildiği şirket. :: Sun Microsystems
+Java dilinin ilk adı. :: Oak
+Java'nın Sun World'de duyurulduğu yıl. :: 1995
+Java desteği olan ilk web tarayıcısı. :: HotJava
+Java derleyicisinin ürettiği, Java Sanal Makinesi'nde çalışan kod. :: Bytecode (bayt kodu)
+Java bytecode'unu yorumlayan, kısaltması JVM olan yazılım. :: Java Sanal Makinesi (Java Virtual Machine)
+JVM sayesinde mümkün olan Java sloganı: "Write once, run ___" (Bir kez yaz, her yerde çalıştır). :: anywhere
+Java programları geliştirmek için araç takımı, kısaltması JDK. :: Java Development Kit (Java Geliştirme Kiti)
+Java programları için hazır sınıf ve metot kümesi, kısaltması API. :: Application Programming Interface (Uygulama Programlama Arayüzü)
+NetBeans veya Eclipse gibi kod düzenleme, derleme ve çalıştırmayı birleştiren program, kısaltması IDE. :: Integrated Development Environment (Tümleşik Geliştirme Ortamı)
+CS1 slaytlarında adı geçen iki popüler Java IDE'si. :: NetBeans ve Eclipse
+Java'da her deyimi bitiren karakter. :: Noktalı virgül (;)
+Çalıştırılabilir her Java sınıfında bulunması gereken, yürütmenin başladığı metot. :: main
+Java'da satır sonuna kadar süren bir yorumu başlatan iki karakter. :: //
+Java'da programın parçalarını gruplayan bir blok oluşturan semboller. :: Süslü parantezler { }
+Java'da class, public ve static gibi derleyici için özel anlamı olan kelimeler. :: Ayrılmış kelimeler (anahtar kelimeler)
+Eksik noktalı virgül gibi derleyicinin yakaladığı hata türü. :: Sözdizimi hatası (syntax error)
+Sıfıra bölme gibi, çalışan programın durmasına yol açan hata türü. :: Çalışma zamanı hatası (runtime error)
+Programın çalıştığı ama yanlış sonuç ürettiği hata türü. :: Mantık hatası
+Java'da konsola bir satır metin yazdıran deyim. :: System.out.println
+CS1 slaytlarındaki Listing 1.1 Java programının çıktısı. :: Welcome to Java!
+CS1 slaytlarındaki ilk Java programının sınıf adı. :: Welcome
+CS1 slaytlarında adı geçen üç popüler işletim sistemi. :: Windows, Mac OS ve Linux
+Java kaynak dosyasının uzantısı. :: .java
+Derlenmiş Java bytecode dosyasının uzantısı. :: .class
+Bir Java kaynak dosyasını derleyen JDK komutu. :: javac
+Derlenmiş bir Java programını çalıştıran JDK komutu. :: java
+Saniyede bir milyon darbeye eşit CPU hızı birimi. :: Megahertz (MHz)
+Bir gigahertz'deki megahertz sayısı. :: 1000
+Bellek, güç kesilince verisini kaybettiği için bu kelimeyle tanımlanır. :: Uçucu (volatile)
+Metin ve grafik gösteren çıktı aygıtı. :: Monitör
+Java'da "Welcome to Java!" gibi bir dizgeyi (string) çevreleyen semboller. :: Çift tırnak işaretleri
+Java genel amaçlı bir dildir; CS1 slaytları ona ___ programlama dili de der. :: İnternet
+Java'nın baştan beri tasarlandığı, kısaltması OOP olan programlama yaklaşımı. :: Nesne yönelimli programlama
+Bu bilgisayar diyagramında B ile işaretli parçanın adı nedir? {img:computer-parts.svg} :: CPU (merkezî işlem birimi)
+Bu bilgisayar diyagramında sonuçların dışarı çıktığı, D ile işaretli parçanın adı nedir? {img:computer-parts.svg} :: Çıktı aygıtları
+## 200
+CS1 slaytlarına göre Sun Microsystems'te Java'yı icat eden kişi. :: James Gosling
+Java'nın Sun World'de duyurulduğu 1995 yılındaki tam tarih. :: 20 Mayıs 1995
+Java'nın kısmen örnek aldığı, ama sadeleştirip geliştirdiği dil. :: C++
+C++'ın olumsuz yanları azaltılmış hâline benzediği için bazılarının Java'ya taktığı şaka adı. :: C++--
+CS1 slaytlarında adı geçen üç ana depolama aygıtı türü. :: Disk sürücüler, CD sürücüler ve teyp sürücüler
+Programların ve verilerin yalnızca bellekte değil, depolama aygıtlarında tutulmasının nedeni. :: Bellek uçucudur; depolama güç kesilince de veriyi korur
+CPU'nun bir programı ve verisini çalıştırabilmesi için bunların bulunması gereken yer. :: Bellekte
+Bilgisayarların sıfır ve bir kullanmasının nedeni. :: Dijital aygıtların iki kararlı durumu vardır
+İki veri öğesinin paylaşamayacağı veya bölemeyeceği en küçük depolama birimi. :: Bayt
+Bir bayta sığmayacak kadar büyük bir sayıyı saklamak için bilgisayarın yaptığı şey. :: Bitişik birkaç bayt kullanır
+CS1 slaytlarına göre 'J' karakterini tek baytta gösteren bit dizisi. :: 01001010
+Bir bellek baytına yeni bilgi yerleştirildiğinde eski içeriğine olan şey. :: Kaybolur (üzerine yazılır)
+Bir ekranın yatay ve dikey piksel sayısını belirten ayar. :: Ekran çözünürlüğü
+Pikseller arasındaki, milimetreyle ölçülen mesafe. :: Nokta aralığı (dot pitch)
+Daha keskin bir görüntü için nokta aralığı böyle olmalı: büyük mü küçük mü? :: Küçük
+Daha keskin bir görüntü için çözünürlük böyle olmalı: yüksek mi düşük mü? :: Yüksek
+CS1 slaytlarında verilen yaygın 17 inçlik ekran çözünürlüğü. :: 1,024 x 768 piksel
+CS1 slaytlarında normal telefon hattı modeminin en yüksek hızı. :: 56,000 bps
+CS1 slaytlarına göre DSL hattı normal modemden kaç kat hızlıdır? :: 20 kat
+TV kablo hattını kullanan ve DSL kadar hızlı olan iletişim aygıtı. :: Kablo modem
+İşletmelerde ve üniversitelerde yaygın, kısaltması LAN olan ağ türü. :: Yerel alan ağı
+Bir 10BaseT ağ kartının veri hızı. :: 10 Mbps (saniyede milyon bit)
+İstemci tarafı bağımsız uygulamalar veya appletler için kullanılan, kısaltması J2SE olan Java sürümü. :: Java Standard Edition
+Servlet gibi sunucu tarafı uygulamalar için kullanılan, kısaltması J2EE olan Java sürümü. :: Java Enterprise Edition
+Cep telefonu gibi mobil aygıtlar için kullanılan, kısaltması J2ME olan Java sürümü. :: Java Micro Edition
+CS1 ders kitabının programlamayı tanıtmak için kullandığı Java sürümü. :: J2SE (Standard Edition)
+2004'te çıkan JDK 1.5'in bilinen kısa adı. :: Java 5 (JDK 5)
+Java 8 olarak da bilinen JDK 1.8'in çıkış yılı. :: 2014
+JDK 1.2'nin çıkış yılı. :: 1998
+Java'da public static void main(___) parantezleri içine yazılan parametre. :: String[] args
+Java'da main metodunun tam başlığı. :: public static void main(String[] args)
+Geleneğe göre bir Java sınıf adı bu tür harfle başlar. :: Büyük harf
+ComputeExpression adında görülen, her kelimenin baş harfini büyük yazan Java sınıf adlandırma stili. :: Her kelimenin ilk harfi büyük (Pascal case)
+Java'da birkaç satıra yayılabilen yorum stilini açan iki karakter. :: /*
+Java'da /** ile başlayan ve belge üretmek için kullanılan özel yorum. :: Javadoc yorumu
+CS1 slaytlarında önerilen, açılış süslü parantezinin satır sonunda olduğu stil. :: Satır sonu stili (end-of-line)
+CS1 slaytlarının her girinti seviyesi için önerdiği boşluk sayısı. :: İki
+CS1 slaytları kod bölümlerini bununla ayırmayı önerir. :: Boş bir satır
+Java'da public class Welcome ifadesinde class'tan sonra gelen kelime. :: Sınıf adı
+Java'da public class Welcome içeren kaynak dosyanın taşıması gereken ad. :: Welcome.java
+Java'da javac'ın Welcome.java'dan ürettiği dosya. :: Welcome.class
+Derlenmiş Welcome programını terminalde çalıştıran komut. :: java Welcome
+Welcome.java'yı terminalde derleyen komut. :: javac Welcome.java
+Aynı bytecode'un yeniden derlemeden her platformda çalışmasını sağlayan Java özelliği. :: Taşınabilir (mimariden bağımsız)
+Birkaç bilgisayarın ağ üzerinde birlikte çalışması anlamına gelen Java özelliği. :: Dağıtık (distributed)
+Tek bir programda birkaç görevin aynı anda çalışabilmesi anlamına gelen Java özelliği. :: Çok iş parçacıklı (multithreaded)
+CS1 slaytlarına göre JVM, bytecode'u çalıştıran bu aracı içerir. :: Yorumlayıcı (interpreter)
+CS1 slaytlarında adı geçen Intel Pentium 4 işlemcisinin CPU hızı. :: 3 gigahertz
+Monitör veya yazıcı gibi bilgisayarın sonuçlarını gösteren aygıt kategorisi. :: Çıktı aygıtı
+Sayılar, karakterler ve dizgeler bilgisayar içinde bunlardan oluşan bir dizi olarak kodlanır. :: Bitler (sıfırlar ve birler)
+Bu bilgisayar diyagramında, program çalışırken CPU'nun okuyup yazdığı, C ile işaretli parçanın adı nedir? {img:computer-parts.svg} :: Bellek (RAM)
+Bu bilgisayar diyagramında, disk sürücü gibi, E ile işaretli parçanın adı nedir? {img:computer-parts.svg} :: Depolama aygıtları
+## 300
+CS1 slaytlarında dönüş türü olmadan public static main(String[] args) içeren programdaki hata türü. :: Sözdizimi hatası
+CS1 slaytlarındaki ShowSyntaxErrors programındaki iki sözdizimi hatası. :: main'de eksik void ve dizgede eksik kapanış tırnağı
+Java'da System.out.println(1 / 0); deyiminin yol açtığı hata türü. :: Çalışma zamanı hatası
+Java'nın System.out.println(1 / 0); için fırlattığı istisna (exception). :: ArithmeticException
+Java'da System.out.println((9 / 5) * 35 + 32); deyiminin çıktısı. :: 67
+CS1 slaytlarında 35 Celsius için (9 / 5) * 35 + 32 yazdıran programdaki hata türü. :: Mantık hatası
+Java'da (9 / 5) * 35 + 32 ifadesinin yanlış Fahrenheit değeri vermesinin nedeni. :: 9 / 5 tam sayı bölmesidir ve 1.8 değil 1 verir
+CS1 mantık hatası programının 35 Celsius için yazdırması gereken doğru Fahrenheit değeri. :: 95
+Java'da System.out.println((9.0 / 5) * 35 + 32); deyiminin çıktısı. :: 95.0
+Java'da System.out.println(3 + 4); deyiminin çıktısı. :: 7
+Java'da System.out.println("3 + 4"); deyiminin çıktısı. :: 3 + 4
+Java'da System.out.print("A"); System.out.println("B"); System.out.print("C"); kodunun çıktısı. :: Bir satırda AB, sonraki satırda C
+Java'da System.out.print("X"); System.out.print("Y"); System.out.println("Z"); kodunun çıktısı. :: XYZ
+Java'da System.out.print ile System.out.println arasındaki fark. :: println yazdıktan sonra yeni satıra geçer; print geçmez
+Java'da System.out.println("Welcome" + " to " + "Java"); deyiminin çıktısı. :: Welcome to Java
+Tek yazdırma deyimi /* System.out.println("hidden"); */ biçiminde yoruma alınmış bir Java programının çıktısı. :: Hiçbir şey
+public class Welcome, W.java adlı bir dosyaya kaydedildiğinde javac'ın verdiği hata mesajı. :: class Welcome is public, should be declared in a file named Welcome.java
+Noktalı virgül olmadan System.out.println("hi") yazınca aldığınız hata. :: ';' expected (bir sözdizimi hatası)
+system.out.println ifadesini küçük s ile yazınca oluşan hata türü. :: Sözdizimi (derleme) hatası: Java büyük/küçük harf duyarlıdır
+Bir sınıfta büyük M ile public static void Main(String[] args) varsa ve onu çalıştırırsanız olan şey. :: Derlenir, ama JVM main metodunun bulunamadığını bildirir
+Java'da int class = 5; deyiminin hata türü. :: Sözdizimi hatası: class ayrılmış bir kelimedir
+Bellek boyutlarında kullanıldığı şekliyle 1 kilobayttaki (KB) bayt sayısı. :: 1,024
+4 bayttaki bit sayısı. :: 32
+Bir baytın tutabileceği farklı değer sayısı. :: 256
+Bir baytın tutabileceği en büyük işaretsiz tam sayı. :: 255
+'J' karakterinin kodu olan 01001010 baytının onluk değeri. :: 74
+1,024 x 768 bir ekrandaki toplam piksel sayısı. :: 786,432
+CS1 slaytlarındaki rakamlarla bir DSL hattının saniyedeki bit cinsinden hızı. :: 1,120,000 bps (20 x 56,000)
+3 gigahertz'lik bir işlemcinin megahertz cinsinden hızı. :: 3,000 MHz
+3 gigahertz'lik bir CPU'nun saniyedeki darbe sayısı. :: 3 milyar
+CS1 slaytlarındaki örnek yüksek seviyeli deyim area = 5 * 5 * 3.1415; bunu hesaplar. :: Yarıçapı 5 olan bir dairenin alanı
+5 * 5 * 3.1415 ifadesinin hesapladığı değer. :: 78.5375
+Java kaynak kodunu yazmakla onu JVM'de çalıştırmak arasındaki adım. :: javac ile bytecode'a derlemek
+Bir Java programını oluşturup çalıştırmanın tam adım sırası. :: Kaynağı düzenle (.java), derle (javac), bytecode'u çalıştır (java)
+Windows'ta derlenmiş bir C programının Mac'te çalışmaması, ama Java bytecode'unun çalışmasının nedeni. :: Nesne kodu makineye özgüdür; bytecode her JVM'de çalışır
+Derleyici ile yorumlayıcı arasındaki temel fark. :: Derleyici: önce tüm program; yorumlayıcı: her seferinde bir deyim
+JVM bytecode'u çalıştırdığı için Java hem derlenen hem de böyle bir dil olarak tanımlanır. :: Yorumlanan
+CS1 slaytlarına göre esneklik ve yeniden kullanılabilirlik sağlayan OOP özellikleri: kapsülleme, kalıtım ve bu. :: Çok biçimlilik (polymorphism)
+Özellikleri arasında derleme zamanı hata denetimi ve çalışma zamanı istisna yönetimi olan Java niteliği. :: Sağlam (robust)
+Sisteminizi başıboş programların zararına karşı koruduğu anlamına gelen Java niteliği. :: Güvenli (secure)
+Yeni kodun yeniden derlemeden anında yüklenebildiği anlamına gelen Java niteliği. :: Dinamik
+Web tarayıcısı gibi uygulama programlarının onsuz çalışamadığı program türü. :: İşletim sistemi
+Bilgisayarlar insan dillerini anlamadığı için programcının kullanması gereken dil türü. :: Bilgisayar (programlama) dili
+JDK ile JRE arasındaki fark. :: JDK'da geliştirme araçları (javac) vardır; JRE yalnızca program çalıştırır
+Programın insanlar için yazılan ve derleyicinin yok saydığı kısmı. :: Yorumlar (comments)
+Java'da sınıf veya değişken adı olarak kullanılamayan kelimelerin kategorisi. :: Ayrılmış kelimeler (anahtar kelimeler)
+Tek bir Java kaynak dosyasının içerebileceği üst düzey public sınıf sayısı. :: En fazla bir
+Java'da System.out.println(""); deyiminin çıktısı. :: Boş bir satır
+CS1 slaytları bir programın açılış yorumunda programın ne yaptığının özetiyle birlikte yazarla ilgili bu bilgilerin bulunmasını önerir. :: Ad, sınıf şubesi, öğretim üyesi, tarih ve bir açıklama
+CS1 slaytlarında JDK 1.02 ile JDK 1.8 arasındaki yıl sayısı. :: 19 (1995'ten 2014'e)
+## 400
+Java'da System.out.println("Line1\nLine2"); deyiminin çıktısı. :: İki ayrı satırda Line1 ve Line2
+Java'da System.out.println("He said \"Hi\""); deyiminin çıktısı. :: He said "Hi"
+Java'da System.out.println("C:\\java"); deyiminin çıktısı. :: C:\java
+Java dizgesine sekme (tab) ekleyen kaçış dizisi. :: \t
+Java dizgesinde tek bir ters eğik çizgi yazdıran kaçış dizisi. :: \\
+Java'da System.out.println(10 / 3); deyiminin çıktısı. :: 3
+Java'da System.out.println(10.0 / 4); deyiminin çıktısı. :: 2.5
+Java'da çökmeyen System.out.println(1.0 / 0); deyiminin çıktısı. :: Infinity
+"before", sonra 1 / 0, sonra "after" yazdıran bir Java programının çıktısı. :: before, sonra bir ArithmeticException; after hiç yazdırılmaz
+Kapanış tırnağı olmayan "Welcome to Java gibi bir dizge için javac hatası. :: unclosed string literal
+void yazılmamış public static main(String[] args) için javac hatası. :: invalid method declaration; return type required
+Uzunluğu 2 olan bir dizinin 2. indisini okumanın yol açtığı Java hatası türü. :: Çalışma zamanı hatası (ArrayIndexOutOfBoundsException)
+Program çalışırken Integer.parseInt("abc") çağrısının yol açtığı Java hatası türü. :: Çalışma zamanı hatası (NumberFormatException)
+4 sayı varken 3'e bölerek ortalama hesaplayan bir programdaki hata türü. :: Mantık hatası
+Hiç hata mesajı olmadığı için bulunması genelde en zor olan hata türü. :: Mantık hatası
+Java derleyicisinin asla yakalayamayacağı hata türü. :: Mantık hatası
+Kodu 65 olan 'A' karakterinin bit dizisi. :: 01000001
+Tek baytta saklanan 3 sayısının bit dizisi. :: 00000011
+Her karakter bir bayt tutuyorsa "Java" metnini saklamak için gereken bayt sayısı. :: 4
+Her karakter bir bayt tutuyorsa "Java" metnini saklamak için gereken bit sayısı. :: 32
+İkinin kuvvetleri kullanılarak 1 megabayttaki bayt sayısı. :: 1,048,576
+112,000 biti 56,000 bps'lik bir modemle göndermek için gereken süre. :: 2 saniye
+1,120,000 biti, 56,000 bps'lik modemden 20 kat hızlı bir DSL hattıyla göndermek için gereken süre. :: 1 saniye
+Bir 10BaseT kartın yarım saniyede aktarabileceği bit sayısı. :: 5 milyon
+Hangisi daha çok piksele sahiptir: 1,024 x 768 mi, 1,280 x 1,024 mü? :: 1,280 x 1,024
+1,280 x 1,024 bir ekranın 1,024 x 768 bir ekrandan kaç piksel fazlası vardır? :: 524,288
+Sun Microsystems'i satın alan ve artık Java'nın sahibi olan şirket. :: Oracle
+CS1 slaytlarına göre JDK 1.7'nin (Java 7) çıktığı yıl. :: 2011
+2006'da çıkan ve Java 6 olarak da bilinen JDK sürümü. :: JDK 1.6
+Java'da System.out.println("Sum: " + 3 + 4); deyiminin çıktısı. :: Sum: 34
+Java'da System.out.println("Sum: " + (3 + 4)); deyiminin çıktısı. :: Sum: 7
+Java'da System.out.println(3 + 4 + " is sum"); deyiminin çıktısı. :: 7 is sum
+Java'da System.out.println(9 / 5); deyiminin çıktısı. :: 1
+Java'da System.out.println(2 + 3 * 4); deyiminin çıktısı. :: 14
+Slaytlardaki gibi 9 ve 5 kullanarak 35 Celsius için doğru şekilde 95.0 yazdıracak Java deyimi. :: System.out.println((9.0 / 5) * 35 + 32);
+Slaytlardaki özel semboller listesinde Java'da metot parametreleri için kullanılan ( ) sembolünün adı. :: Parantezler
+Java'nın özel semboller listesindeki " " sembolünün adı. :: Tırnak işaretleri (dizgeyi çevreler)
+CS1 slaytlarına göre bir kaynak programın başka bir makineye taşınmak için yeniden derlenmesi gerekmesinin nedeni. :: Nesne programı yalnızca belirli bir makinede çalışabilir
+Bytecode, belirli bir makineye bağlı olmadığı anlamında böyle tanımlanır. :: Makineden bağımsız
+Welcome programında selamı yazdırmak için System.out üzerinde çağrılan metot. :: println
+Welcome programında main'in nesne oluşturmadan çağrılabileceğini belirten anahtar kelime. :: static
+Welcome programında main'in değer döndürmediğini belirten anahtar kelime. :: void
+Welcome programında main'in JVM dahil herkese görünür olduğunu belirten anahtar kelime. :: public
+Java'nın main metodundaki args parametresinin türü. :: String[] (dizgelerden oluşan dizi)
+javac bir sözdizimi hatası bulduğunda yaptığı şey. :: Hatayı bildirir ve .class dosyası üretmez
+Java'da bir programı başlattığınızda main'in otomatik olarak kaç kez çalıştığı. :: Bir kez
+Assembler, assembly dilinden buna çeviri yapan bir çeviricidir. :: Makine kodu
+CS1 slaytlarına göre makine dili programlarıyla çalışmanın zor olmasının nedeni. :: Yazması zahmetli, okuması ve değiştirmesi zordur
+Tek bir yüksek seviyeli deyim kaç makine komutuna çevrilebilir? :: Birkaç (bir veya daha fazla)
+CS1 slaytlarında 1101101010011010 ikili kodu bu dildeki örnek bir komuttur. :: Makine dili
+## 500
+Java'da System.out.println(1 + 2 + "3" + 4 + 5); deyiminin çıktısı. :: 3345
+Java'da System.out.println('a' + 'b'); deyiminin çıktısı. :: 195
+Java'da System.out.println("" + 'a' + 'b'); deyiminin çıktısı. :: ab
+CS1 slaytlarındaki mantık hatalı program 35 Celsius için doğru değer 95'in kaç derece altını yazdırır? :: 28 (67 yazdırır)
+Java'da System.out.println(9 / 5 * 35.0 + 32); deyiminin çıktısı. :: 67.0
+Java'da System.out.println(9 * 35 / 5 + 32); deyiminin çıktısı. :: 95
+JVM'nin yazdırdığı şekliyle Java'da System.out.println(5 * 5 * 3.1415); deyiminin çıktısı. :: 78.53750000000001
+CS1 slaytlarındaki ShowSyntaxErrors programı için javac'ın bildirdiği hata sayısı. :: 2
+public class satırı 1. satır sayılırsa, slaytlardaki ShowSyntaxErrors programında ilk javac hatasının satır numarası. :: 2 (void olmayan main başlığı)
+Çalışma zamanı hatası olan bir Java programı başarıyla derlenir mi? :: Evet; hata yalnızca çalışırken ortaya çıkar
+main metodu Main olarak yazılmış bir sınıfı javac derler mi? :: Evet; yalnızca çalıştırmaya çalışınca başarısız olur
+main metodu gövdesi boş public static void main(String[] args) { } olan bir Java programının çıktısı. :: Hiçbir şey; çalışır ve biter
+public class Welcome { public static void main(String[] args) { System.out.println("Hi") } } derlenir mi? :: Hayır: println çağrısından sonra noktalı virgül eksik
+İki noktalı virgüllü System.out.println("Hi"); ; Java deyimi derlenir mi? :: Evet (fazladan ; boş bir deyimdir)
+Büyük C ile int Class = 5; Java'da derlenir mi? :: Evet: Class ayrılmış kelime değildir (Java büyük/küçük harf duyarlıdır)
+Tek bir Java satırındaki // System.out.println("A"); System.out.println("B"); bir şey yazdırır mı? :: Hayır: satırın tamamı yorumdur
+Java'da System.out.println(/* hidden */ "shown"); deyiminin çıktısı. :: shown
+20 bit gerektiren bir sayıyı saklamak için gereken bayt sayısı. :: 3
+1 kilobayttaki (1,024 bayt) bit sayısı. :: 8,192
+'J' artı bir, yani 'K' karakterinin ikili dizisi. :: 01001011
+11111111 baytının onluk değeri. :: 255
+ASCII gibi 7 bitlik bir kodun gösterebileceği farklı karakter sayısı. :: 128
+Piksel başına bir baytla, 1,024 x 768 piksellik bir ekran görüntüsü için gereken bellek, bayt cinsinden. :: 786,432 bayt (768 KB)
+Piksel başına 3 baytla, 1,024 x 768 bir ekran görüntüsü için gereken bellek, KB cinsinden. :: 2,304 KB
+56,000 bps'lik bir modemin 7,000 baytlık bir dosyayı göndermesi için gereken saniye. :: 1 saniye
+1 MB bir milyon bayt sayılırsa, 10 Mbps'lik bir ağ kartının 5 MB'lık bir dosyayı göndermesi için gereken saniye. :: 4 saniye
+3 GHz'lik bir CPU'nun bir milisaniyede ürettiği saat darbesi sayısı. :: 3 milyon
+2 GHz'lik bir CPU'nun bir saat darbesinin süresi. :: 0.5 nanosaniye
+Yorumlayıcı dışında, sık çalışan bytecode'u çalışma zamanında makine koduna derleyerek Java'yı hızlandıran JVM aracı. :: JIT (just-in-time / anında) derleyici
+.class dosyalarını okunabilir bytecode komutlarına geri çeviren JDK aracı. :: javap
+/** */ yorumlarından HTML belgesi üreten JDK aracı. :: javadoc
+Bir program çalışırken .class dosyalarını JVM'ye yükleyen Java bileşeninin adı. :: Sınıf yükleyici (class loader)
+Java'nın güvenliğini destekleyerek, bytecode'u çalışmadan önce güvenlik açısından denetleyen JVM parçası. :: Bytecode doğrulayıcı (verifier)
+"Çok iş parçacıklı programlama, işletim sistemine özgü prosedürler olmadan sorunsuzca bütünleşmiştir" ifadesinin anlattığı Java niteliği. :: Çok iş parçacıklı (multithreaded)
+"Ağ işlemleri bir dosyaya veri gönderip almak gibidir" ifadesinin anlattığı Java niteliği. :: Dağıtık (distributed)
+"Programlar yeniden derlenmeden her platformda çalıştırılabilir" ifadesinin anlattığı Java niteliği. :: Mimariden bağımsız (taşınabilir)
+"Java hataya açık bazı programlama yapılarını ortadan kaldırmıştır" ifadesinin anlattığı Java niteliği. :: Sağlam (robust)
+Derlenmiş Welcome.class dosyasını çalıştırmak için java komutuna verdiğiniz tam argüman. :: Welcome (.class uzantısı olmadan)
+java Welcome.class yazınca java komutunun verdiği hata. :: Could not find or load main class Welcome.class
+Her Java programında bulunması gereken en az sınıf sayısı. :: Bir
+Bir dairenin alanını 2 * 3.14 * r olarak yazdıran programdaki hata türü. :: Mantık hatası (bu çevredir)
+Eşi olmayan bir kapanış süslü parantezi içeren programdaki hata türü. :: Sözdizimi hatası
+Çalışırken belleği tükenen bir programdaki hata türü. :: Çalışma zamanı hatası
+Java'da System.out.print("A\n"); System.out.print("B"); System.out.println("C"); kodunun çıktısı. :: Bir satırda A, sonra BC
+Java'da System.out.println("Tab\tEnd".length()); deyiminin çıktısı. :: 7
+Java'da System.out.println("C:\\java".length()); deyiminin çıktısı. :: 7
+Boş satırlar da sayılırsa, Java'da System.out.println("a\nb\n"); deyiminin yazdırdığı satır sayısı. :: 3 (a, b ve boş bir satır)
+System.out.println("Java" + 1 + 1); ile System.out.println(1 + 1 + "Java"); çıktılarının karşılaştırması. :: Java11 ve 2Java
+javac derlediği hâlde CS1 slaytlarının Java'ya "yorumlanan" demesinin nedeni. :: Bytecode'u doğrudan CPU değil, JVM'nin yorumlayıcısı çalıştırır
+300 sayısını saklamak için gereken en az tam bayt sayısı. :: 2 (bir bayt en fazla 255 tutar)

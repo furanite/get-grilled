@@ -1,0 +1,266 @@
+# Arabic for cs1-5-loops.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: CS1: الحلقات التكرارية
+## 100
+في Java، بنية تكرر كتلة من الجمل ما دام الشرط صحيحًا. :: الحلقة (Loop)
+في Java، تنفيذ واحد لجسم الحلقة. :: التكرار (Iteration)
+في Java، الجمل التي تكررها الحلقة. :: جسم الحلقة (Loop body)
+في Java، التعبير المنطقي الذي يقرر هل تُنفذ الحلقة مرة أخرى. :: شرط استمرار الحلقة
+حلقة Java التي تُكتب بالشكل while (condition) { body }. :: حلقة while
+حلقة Java التي يُنفذ جسمها مرة واحدة على الأقل دائمًا. :: حلقة do-while
+حلقة Java التي تجمع في ترويسة واحدة الإجراء الابتدائي وشرط الاستمرار والإجراء بعد كل تكرار. :: حلقة for
+في Java، الكلمة المفتاحية التي تخرج من الحلقة فورًا. :: break
+في Java، الكلمة المفتاحية التي تنهي التكرار الحالي وتنتقل إلى التكرار التالي. :: continue
+في Java، حلقة لا يصبح شرطها خاطئًا أبدًا. :: حلقة لا نهائية (Infinite loop)
+في Java، حلقة موضوعة داخل جسم حلقة أخرى. :: حلقة متداخلة (Nested loop)
+في Java، الجزء الأول من ترويسة حلقة for، ويُنفذ مرة واحدة فقط قبل بدء الحلقة. :: الإجراء الابتدائي (Initial action)
+في Java، الجزء الثالث من ترويسة حلقة for، ويُنفذ بعد كل دورة. :: الإجراء بعد كل تكرار
+في Java، العامل في count++ الذي يضيف 1 إلى count. :: عامل الزيادة (++)
+في Java، العامل في count-- الذي يطرح 1 من count. :: عامل الإنقاص (--)
+في Java، قيمة إدخال خاصة تشير إلى نهاية البيانات وتوقف الحلقة. :: القيمة الحارسة (Sentinel value)
+حلقة Java تتوقف عندما تقرأ قيمة خاصة تدل على نهاية البيانات. :: حلقة يتحكم بها حارس (Sentinel-controlled loop)
+في Java، الحلقة التي تقترحها الشرائح عندما يكون عدد التكرارات معروفًا مسبقًا. :: حلقة for
+في Java، الحلقة التي تقترحها الشرائح عندما يكون عدد التكرارات غير معروف. :: حلقة while
+في Java، علامة الترقيم التي يجب أن تنهي جملة do-while بعد شرطها مباشرة. :: الفاصلة المنقوطة
+في Java، عدد مرات طباعة "Welcome to Java!" في int count = 0; while (count < 100) { System.out.println("Welcome to Java!"); count++; }. :: 100
+في Java، عدد مرات طباعة "Welcome to Java!" في تتبع الشرائح الذي يستخدم while (count < 2) وcount يبدأ من 0. :: 2
+في Java، المتغير الذي يعد مرات تنفيذ الحلقة، مثل count في الشرائح. :: العداد (متغير التحكم في الحلقة)
+في Java، قيمة count عند خروج while (count < 2)، إذا بدأ count من 0 وزاد 1 في كل دورة. :: 2
+في Java، ماذا تفعل حلقة for شرط استمرارها فارغ، كما في for ( ; ; ). :: تتكرر إلى الأبد (الشرط صحيح ضمنيًا)
+في Java، حلقة while التي توصي بها الشرائح بدلًا من for ( ; ; ) لتجنب الالتباس. :: while (true)
+في Java، نوع البيانات الذي يجب أن يكون عليه شرط استمرار الحلقة. :: boolean
+في Java، يُقال إن أشكال الحلقات الثلاثة while وdo-while وfor ___ في قدرتها التعبيرية. :: متكافئة (Equivalent)
+في Java، متغير يجمع القيم داخل الحلقة ويبدأ عادة من 0. :: المُراكِم (Accumulator / sum)
+في Java، نوع الخطأ الناتج عن فاصلة منقوطة بعد for (int i=0; i<10; i++) مباشرة. :: خطأ منطقي (Logic error)
+في Java، نوع الحلقة do-while لأنها تختبر شرطها بعد الجسم. :: حلقة اختبار لاحق (Post-test loop)
+في Java، نوع الحلقتين while وfor لأنهما تختبران الشرط قبل الجسم. :: حلقة اختبار مسبق (Pre-test loop)
+في Java، الكلمة المفتاحية المكتوبة في بداية حلقة do-while تمامًا. :: do
+في Java، الصنف الذي تستخدمه برامج الشرائح لقراءة عدد الأسطر من لوحة المفاتيح. :: Scanner
+في Java، تابع Scanner الذي يستخدمه برنامج الهرم لقراءة int. :: nextInt()
+في Java، التابع الذي يطبع نجمة ويبقى على السطر نفسه، ويُستخدم داخل الحلقة الداخلية لرسم نمط. :: System.out.print
+في Java، الاستدعاء الذي ينتقل فقط إلى سطر جديد بعد طباعة صف من النجوم. :: System.out.println()
+في Java، الحلقة الخارجية في حلقة متداخلة لطباعة نمط تتحكم عادة في هذه. :: الصفوف (الأسطر)
+في Java، الحلقة الداخلية في حلقة متداخلة لطباعة نمط تتحكم عادة في هذه. :: المحارف في كل صف (الأعمدة)
+معنى GCD في دراسة الحالة عن الحلقات في Java. :: القاسم المشترك الأكبر (Greatest Common Divisor)
+في Java، عدد صحيح أكبر من 1 لا قواسم موجبة له إلا 1 ونفسه، كما يختبره برنامج PrimeNumber. :: العدد الأولي (Prime number)
+في Java، نوع القيم التي تحذر الشرائح من مقارنتها بالمساواة في شرط الحلقة أبدًا. :: قيم الفاصلة العائمة (double وfloat)
+في Java، عامل "لا يساوي" المستخدم في while (item != 0). :: !=
+في Java، المكان الذي يمكن فيه استخدام متغير مُعرّف بالشكل for (int i = 0; ...). :: داخل الحلقة فقط
+تابع JOptionPane الذي يسأل "Continue?" في حلقة الحارس الرسومية في الشرائح. :: showConfirmDialog
+ثابت JOptionPane الذي يبقي حلقة مربع التأكيد في الشرائح مستمرة. :: JOptionPane.YES_OPTION
+في Java، العامل المختصر الذي يضيف item إلى sum داخل الحلقة: sum ___ item. :: +=
+في Java، متابعة الحلقة يدويًا خطوة بخطوة مع تدوين قيمة كل متغير. :: التتبع (Tracing)
+في Java، عدد الأجزاء المفصولة بفواصل منقوطة في ترويسة حلقة for. :: 3
+في Java، عدد مرات تنفيذ جسم for (int i = 0; i < 10; i++). :: 10
+دراسة الحالة في Java التي تسأل: كم سنة حتى تتضاعف رسوم دراسية قدرها $10,000 بزيادة 7% سنويًا؟ :: FutureTuition (التنبؤ بالرسوم الدراسية المستقبلية)
+## 200
+في Java، ناتج int i = 0; while (i < 3) { System.out.print(i); i++; }. :: 012
+في Java، ناتج for (int i = 1; i <= 5; i++) System.out.print(i);. :: 12345
+في Java، ناتج for (int i = 5; i > 0; i--) System.out.print(i);. :: 54321
+في Java، ناتج for (int i = 0; i < 10; i += 2) System.out.print(i);. :: 02468
+في Java، عدد مرات تنفيذ جسم for (int i = 1; i < 100; i++). :: 99
+في Java، قيمة sum بعد int sum = 0; for (int i = 1; i <= 10; i++) sum += i;. :: 55
+في Java، عدد مرات تنفيذ الجسم في int n = 10; do { n++; } while (n < 5);. :: 1
+في Java، عدد مرات تنفيذ الجسم في int n = 10; while (n < 5) { n++; }. :: 0
+في Java، ناتج int i = 0; do { System.out.print(i); i++; } while (i < 3);. :: 012
+في Java، ناتج for (int i = 0; i < 5; i++) { if (i == 3) break; System.out.print(i); }. :: 012
+في Java، ناتج for (int i = 0; i < 5; i++) { if (i == 3) continue; System.out.print(i); }. :: 0124
+في Java، قيمة i بعد انتهاء int i; for (i = 0; i < 100; i++) { }. :: 100
+في Java، القاسم المشترك الأكبر للعددين 16 و24، وهو المثال الثاني للـ GCD في الشرائح. :: 8
+في Java، القاسم المشترك الأكبر للعددين 4 و2، وهو المثال الأول للـ GCD في الشرائح. :: 2
+في Java، العدد الذي يكون دائمًا قاسمًا مشتركًا لأي عددين صحيحين موجبين، وهو قيمة البدء الآمنة في حلقة GCD. :: 1
+في Java، أول أربعة أعداد أولية مذكورة في مسألة PrimeNumber. :: 2، 3، 5، 7
+في Java، العدد الكلي للأعداد الأولية التي يعرضها برنامج PrimeNumber في الشرائح. :: 50
+في Java، عدد الأعداد الأولية التي يطبعها برنامج PrimeNumber في كل سطر. :: 10
+في Java، العدد الذي تُضرب فيه الرسوم كل سنة في حلقة FutureTuition في الشرائح. :: 1.07
+في Java، العدد الكلي لمرات فحص الشرط count < 2 في تتبع حلقة while في الشرائح. :: 3
+في Java، عدد النجوم في السطر الأخير من برنامج الهرم في الشرائح، for (int i = 0; i <= n; i++) for (int j = 0; j <= i; j++)، عندما n = 3. :: 4
+في Java، عدد الأسطر التي يطبعها برنامج الهرم في الشرائح عندما n = 3. :: 4
+في Java، العدد الكلي لمرات تنفيذ الجسم الداخلي في for (int i = 0; i < 3; i++) for (int j = 0; j < 4; j++). :: 12
+في Java، أنسب حلقة لقائمة خيارات يجب أن تُعرض مرة واحدة على الأقل قبل فحص اختيار المستخدم. :: do-while
+في Java، ناتج int x = 1; while (x < 20) x *= 2; System.out.print(x);. :: 32
+في Java، قيمة f بعد int f = 1; for (int i = 1; i <= 5; i++) f *= i;. :: 120
+في Java، عدد مرات طباعة "Hi" في for (int i = 0; i < 10; i++); { System.out.println("Hi"); }. :: 1
+في Java، ماذا يفعل int i = 0; while (i < 10); { i++; }. :: يتكرر إلى الأبد (الفاصلة المنقوطة جسم فارغ)
+في Java، ناتج int count = 3; while (count > 0) { System.out.print(count + " "); count--; }. :: 3 2 1
+في Java، عدد مرات تنفيذ جسم for (int i = 10; i >= 0; i -= 2). :: 6
+في Java، ناتج for (char c = 'a'; c <= 'e'; c++) System.out.print(c);. :: abcde
+في Java، قيمة sum بعد int sum = 0; int i = 1; while (i <= 5) { sum += i * i; i++; }. :: 55
+في Java، الكلمة المفتاحية التي يستخدمها جسم الحلقة للخروج لا من الحلقة فقط بل من التابع كله. :: return
+في Java، آخر عدد يطبعه for (int i = 1; i < 100; System.out.println(i++)); في الشرائح. :: 99
+في Java، عدد تكرارات for (int i = 0, j = 0; (i + j < 10); i++, j++) في الشرائح. :: 5
+في Java، ناتج int n = 1234, s = 0; while (n > 0) { s += n % 10; n /= 10; } System.out.print(s);. :: 10
+في Java، القيمة النهائية لـ c في int n = 98765, c = 0; while (n > 0) { n /= 10; c++; }. :: 5
+في Java، ناتج for (int i = 1; i <= 10; i++) if (i % 3 == 0) System.out.print(i);. :: 369
+في Java، ناتج int i = 10; do { System.out.print(i); i++; } while (i < 5);. :: 10
+في Java، العامل الذي يربط شرطين للحلقة بحيث يجب أن يكون كلاهما صحيحًا. :: &&
+في Java، إلى جانب داخل الحلقة، المكان الآخر الذي يجب أن تقرأ فيه حلقة الحارس قيمة. :: قبل الحلقة (القراءة التمهيدية)
+في Java، الخطأ الذي تُنفذ فيه الحلقة مرة زائدة أو مرة ناقصة. :: خطأ الفرق بواحد (Off-by-one error)
+في Java، قيمة sum بعد int sum = 0; for (int i = 2; i <= 10; i += 2) sum += i;. :: 30
+في Java، ناتج int k = 0; while (k < 5) k += 2; System.out.print(k);. :: 6
+في Java، ناتج for (int i = 0; i < 3; i++) System.out.print("ab");. :: ababab
+في Java، عدد مرات ظهور "Omar" في أول سطر يطبعه برنامج المثلث الصاعد لـ "Omar" في الشرائح. :: 1
+في Java، قيمة p بعد int p = 1; for (int i = 1; i <= 4; i++) p *= 2;. :: 16
+في Java، ما الذي يجب أن يتغير داخل جسم حلقة while لكي تنتهي الحلقة. :: متغير الحلقة، حتى يصبح الشرط خاطئًا
+في Java، الرسوم بعد سنة واحدة في FutureTuition، بدءًا من $10,000 بزيادة 7%. :: $10,700
+في Java، ناتج int i = 0; while (i < 4) { i++; System.out.print(i); }. :: 1234
+أي حلقة Java تطابق مخطط الانسياب هذا، الذي ينفذ الجسم قبل أن يختبر؟ {img:fc-dowhile.svg} :: do-while
+ما الخطأ في مخطط الانسياب هذا الذي لا يطبع "Done" أبدًا؟ {img:fc-forever.svg} :: حلقة لا نهائية
+## 300
+في Java، عدد مرات تنفيذ جسم for (int i = 1; i <= 1000; i *= 10). :: 4
+في Java، عدد مرات تنفيذ الجسم في int n = 100; while (n > 1) n /= 2;. :: 6
+في Java، ناتج for (int i = 1; i <= 4; i++) { for (int j = 1; j <= i; j++) System.out.print(j); System.out.print(" "); }. :: 1 12 123 1234
+في Java، العدد الكلي لكلمات "Omar" التي يطبعها برنامج الشرائح (مثلث صاعد ثم مثلث نازل) عندما n = 2. :: 12
+في Java، عدد الأسطر التي يطبعها برنامج "Omar" في الشرائح (مثلث صاعد ثم نازل) عندما n = 2. :: 6
+في Java، العدد الكلي للنجوم التي يطبعها برنامج الهرم في الشرائح for (int i = 0; i <= n; i++) for (int j = 0; j <= i; j++) عندما n = 4. :: 15
+في Java، عدد السنوات التي يجدها FutureTuition حتى تبلغ $10,000 بنمو 7% سنويًا $20,000 على الأقل. :: 11
+في Java، قيمة حلقة تجمع 1 + 2 + ... + 100. :: 5050
+في Java، القاسم المشترك الأكبر للعددين 125 و2525، بطريقة حلقة k. :: 25
+في Java، القاسم المشترك الأكبر للعددين 36 و48. :: 12
+في Java، العدد الأولي العاشر، وهو الأخير في السطر الأول من مخرجات PrimeNumber. :: 29
+في Java، العدد الأولي الخمسون، وهو آخر عدد يطبعه PrimeNumber. :: 229
+في Java، ناتج int i = 0; while (i++ < 3) System.out.print(i);. :: 123
+في Java، ناتج int i = 0; while (++i < 3) System.out.print(i);. :: 12
+في Java، ناتج for (int i = 0; i < 6; i++) { if (i % 2 == 0) continue; System.out.print(i); }. :: 135
+في Java، ناتج int i = 0; for (; i < 10; i += 3); System.out.print(i);. :: 12
+في Java، ناتج int sum = 0; for (int i = 1; i <= 10; i++) { if (sum > 10) break; sum += i; } System.out.print(sum);. :: 15
+في Java، ناتج int n = 5; while (n-- > 0) System.out.print(n);. :: 43210
+في Java، قيمة count بعد int count = 0; for (int i = 0; i < 5; i++) for (int j = i; j < 5; j++) count++;. :: 15
+في Java، ناتج int x = 0; do { x += 3; } while (x < 10); System.out.print(x);. :: 12
+في Java، ناتج for (int i = 1; i < 50; i *= 3) System.out.print(i + " ");. :: 1 3 9 27
+في Java، قيمة r بعد int n = 1230, r = 0; while (n > 0) { r = r * 10 + n % 10; n /= 10; }. :: 321
+في Java، عدد حواصل الضرب التي يطبعها جدول ضرب 9 في 9 بحلقات متداخلة. :: 81
+في Java، ناتج int a = 0, b = 1; for (int i = 0; i < 6; i++) { int t = a + b; a = b; b = t; } System.out.print(a);. :: 8
+في Java، المكان الذي يزداد فيه i في حلقة الشرائح for (int i = 1; i < 100; System.out.println(i++));. :: في جزء الإجراء بعد كل تكرار (println(i++))
+في Java، سبب احتمال ألا تتوقف حلقة الشرائح double item = 1; while (item != 0) { sum += item; item -= 0.1; } أبدًا. :: 0.1 لا تُخزن بدقة، فقد لا يساوي item الصفر 0 تمامًا
+في Java، نوع متغير التحكم في الحلقة الذي يُستخدم بدلًا من double لتجنب أخطاء الفاصلة العائمة. :: عداد من نوع عدد صحيح
+في Java، عدد مرات تنفيذ جسم for (int i = 0; i <= 20; i += 4). :: 6
+في Java، ناتج int i = 1; while (i <= 10) { System.out.print(i); i += 4; }. :: 159
+في Java، ناتج for (int i = 3; i >= 1; i--) for (int j = 1; j <= 2; j++) System.out.print(i);. :: 332211
+في Java، العدد الكلي لمرات تنفيذ الجسم الداخلي في for (int i = 1; i <= 5; i++) for (int j = 1; j <= i; j++). :: 15
+في Java، عدد مرات تنفيذ الجسم في int i = 1; do { i *= 2; } while (i < 100);. :: 7
+في Java، آخر عدد يطبعه for (int i = 1; i * i <= 50; i++) System.out.print(i * i + " ");. :: 49
+في Java، قيمة s بعد int s = 0; for (int i = 1; i <= 9; i += 2) s += i;. :: 25
+في Java، ناتج for (int i = 0; i < 3; i++) { for (int j = 0; j < 3; j++) { if (j == 1) break; System.out.print(i); } }. :: 012
+في Java، ناتج for (int i = 0; i < 3; i++) { for (int j = 0; j < 3; j++) { if (j == 1) continue; System.out.print(j); } }. :: 020202
+في Java، عدد مرات تنفيذ الجسم في int x = 64; while (x != 1) x /= 2;. :: 6
+في Java، قيمة count بعد int count = 0; for (int i = 1; i <= 100; i++) if (i % 7 == 0) count++;. :: 14
+في Java، ناتج int n = 6; int f = 1; while (n > 1) { f *= n; n -= 2; } System.out.print(f);. :: 48
+في Java، قيمة c بعد int c = 0; for (int i = 1; i <= 24; i++) if (24 % i == 0) c++;. :: 8
+في Java، ناتج int n = 13; while (n > 0) { System.out.print(n % 2); n /= 2; }. :: 1011
+في Java، ناتج for (int i = 1; i <= 5; i++) System.out.print(i % 2 == 0 ? "E" : "O");. :: OEOEO
+في Java، قيمة x بعد int x = 10; for (int i = 0; i < 3; i++) x -= i;. :: 7
+في Java، عدد مرات تنفيذ جسم for (int i = 100; i > 0; i -= 7). :: 15
+في Java، الجملة التي يستخدمها برنامج GuessNumberUsingBreak للخروج من حلقة while (true) عندما يكون التخمين صحيحًا. :: break
+في Java، الرسوم بعد سنتين في FutureTuition، بدءًا من $10,000 بزيادة 7%. :: $11,449
+في Java، ناتج int i = 5; do { System.out.print(i); i -= 2; } while (i > 0);. :: 531
+في Java، ناتج String s = ""; for (int i = 0; i < 3; i++) s = i + s; System.out.print(s);. :: 210
+في Java، القيمة الدقيقة التي يجب أن يبلغها مجموع متسلسلة TestSum 0.01 + 0.02 + ... + 1.0. :: 50.5
+في Java، ما الذي يعطيه n % 10 داخل حلقة تفكك العدد رقمًا رقمًا. :: آخر رقم في n
+في Java، ناتج int i = 0; do { i++; } while (i < 0); System.out.print(i);. :: 1
+اكتب ترويسة حلقة for في Java التي تطابق مخطط الانسياب هذا. {img:fc-count5.svg} :: for (int i = 1; i <= 5; i++)
+## 400
+في Java، ناتج int i = 0; do { i += 2; } while (i < 7); System.out.print(i);. :: 8
+في Java، عدد تكرارات for (int i = 0, j = 10; i < j; i++, j--). :: 5
+في Java، ناتج for (int i = 1; i <= 3; i++) for (int j = 1; j <= 3; j++) if (i == j) System.out.print(i * j);. :: 149
+في Java، العدد الكلي لكلمات "Omar" التي يطبعها برنامج المثلث الصاعد ثم النازل في الشرائح عندما n = 3. :: 20
+في Java، القيمة التي تفشل حلقة TestSum for (float i = 0.01f; i <= 1.0f; i = i + 0.01f) sum += i; في إضافتها بسبب التقريب. :: 1.0 (الحد الأخير)
+في Java، الحل الذي يقدمه الكتاب لمشكلة الفاصلة العائمة في حلقة TestSum. :: التحكم في الحلقة بعداد من نوع عدد صحيح
+في Java، مبلغ FutureTuition بعد 10 سنوات، بدءًا من $10,000 بزيادة 7% سنويًا، مقربًا لأقرب دولار. :: $19,672
+في Java، ناتج int x = 0; for (int i = 0; i < 5; i++) for (int j = 0; j < i; j++) x++; System.out.print(x);. :: 10
+في Java، ناتج int n = 10; while (n > 0) { n -= 3; } System.out.print(n);. :: -2
+في Java، ناتج int i = 0; for (System.out.print("A"); i < 2; System.out.print("C")) { System.out.print("B"); i++; }. :: ABCBC
+في Java، ناتج int i = 10; while (i > 0) { if (i % 4 == 0) break; i--; } System.out.print(i);. :: 8
+في Java، عدد مرات طباعة "Hi" في for (int i = 0; i < 4; i++) for (int j = 0; j < 4; j++) { if (j > i) break; System.out.print("Hi"); }. :: 10
+في Java، ناتج int s = 0; for (int i = 1; i <= 10; i++) { if (i % 2 == 0) continue; if (i > 7) break; s += i; } System.out.print(s);. :: 16
+في Java، القاسم المشترك الأكبر للعددين 1071 و462. :: 21
+في Java، أول عدد أولي في السطر الثاني من مخرجات PrimeNumber (10 أعداد أولية في كل سطر). :: 31
+في Java، عدد الأعداد الأولية الأصغر من 100. :: 25
+في Java، ناتج int x = 5; do { x--; } while (x > 10); System.out.print(x);. :: 4
+في Java، عدد تكرارات for (double d = 0; d < 1.0; d += 0.25). :: 4
+في Java، قيمة a بعد حلقة إقليدس while (b != 0) { int t = b; b = a % b; a = t; } مع a = 48 وb = 18. :: 6
+في Java، عدد التكرارات التي تنفذها حلقة إقليدس while (b != 0) { int t = b; b = a % b; a = t; } عندما a = 48, b = 18. :: 3
+في Java، ناتج for (int i = 1; i <= 16; i *= 2) System.out.print(i + ",");. :: 1,2,4,8,16,
+في Java، ناتج int i = 1, s = 0; while (s < 20) { s += i; i += 2; } System.out.print(i);. :: 11
+في Java، ناتج int count = 0; for (int i = 2; i <= 30; i++) { boolean p = true; for (int d = 2; d * d <= i; d++) if (i % d == 0) p = false; if (p) count++; } System.out.print(count);. :: 10
+في Java، ناتج for (int i = 0; i < 4; i++) { for (int j = 0; j < 4 - i; j++) System.out.print("*"); System.out.print("|"); }. :: ****|***|**|*|
+في Java، قيمة k بعد int k = 0; for (int i = 1; i <= 100; i *= 2) k++;. :: 7
+في Java، ناتج int i = 0; while (true) { if (i * i > 30) break; i++; } System.out.print(i);. :: 6
+في Java، ناتج String s = "Java"; for (int i = s.length() - 1; i >= 0; i--) System.out.print(s.charAt(i));. :: avaJ
+في Java، ناتج int r = 0; for (int i = 1; i <= 5; i++) r += (i % 2 == 0) ? -i : i; System.out.print(r);. :: 3
+في Java، عدد تكرارات for (int i = 0, j = 0; i + j < 10; i++, j += 2). :: 4
+في Java، ناتج int a = 1; for (int i = 0; i < 5; i++) a = a * 2 + 1; System.out.print(a);. :: 63
+في Java، عدد المسافات قبل النجمة في السطر الأول من for (int i = 1; i <= 3; i++) { for (int j = 3; j > i; j--) System.out.print(" "); for (int k = 1; k <= i; k++) System.out.print("*"); System.out.println(); }. :: 2
+في Java، ناتج int i = 3; while (i --> 0) System.out.print(i);. :: 210
+في Java، عدد دورات while (n != 1) { n = (n % 2 == 0) ? n / 2 : 3 * n + 1; } عندما يبدأ n من 6. :: 8
+في Java، ناتج int x = 1; for (int i = 1; i <= 3; i++) x += x; System.out.print(x);. :: 8
+في Java، ناتج int i; for (i = 0; i < 5; i++) { if (i == 2) { i += 2; } } System.out.print(i);. :: 5
+في Java، ناتج int c = 0; for (int i = 1; i <= 3; i++) for (int j = 1; j <= 3; j++) for (int k = 1; k <= 3; k++) c++; System.out.print(c);. :: 27
+في Java، ناتج int s = 0, i = 0; do { s += i; i += 3; } while (i <= 9); System.out.print(s);. :: 18
+في Java، ناتج int x = 100; int c = 0; while (x >= 1) { x /= 3; c++; } System.out.print(c);. :: 5
+في Java، ناتج for (int i = 0; i < 5; i++) { System.out.print(i); i++; }. :: 024
+في Java، عدد الأعداد التامة (التي تساوي مجموع قواسمها الفعلية) الأصغر من 1000. :: 3 (6، 28، 496)
+في Java، ناتج long f = 1; for (int i = 1; i <= 10; i++) f *= i; System.out.print(f);. :: 3628800
+في Java، ناتج int sum = 0; for (int i = 1; i <= 100; i++) if (i % 3 == 0 || i % 5 == 0) sum += i; System.out.print(sum);. :: 2418
+في Java، ناتج int a = 10, b = 0; while (a > b) { a--; b++; } System.out.print(a + " " + b);. :: 5 5
+في Java، ناتج for (int i = 1, j = 10; i < j; i *= 2, j -= 2) System.out.print(i + j + " ");. :: 11 10 10
+في Java، عدد مرات طباعة "x" في for (int i = 0; i < 5; i++) for (int j = 0; j < 5; j++) if ((i + j) % 2 == 0) System.out.print("x");. :: 13
+في Java، ناتج int n = 0; for (int i = 10; i > 0; i /= 2) n++; System.out.print(n);. :: 4
+في Java، ناتج int i = 0; while (i < 10) { i++; if (i % 3 != 0) continue; System.out.print(i); }. :: 369
+في Java، أصغر عدد صحيح من السنوات n يجعل 10000 * Math.pow(1.07, n) لا يقل عن 15000. :: 6
+في Java، ناتج int t = 0; for (int i = 1; i <= 4; i++) t = t * 10 + i; System.out.print(t);. :: 1234
+في Java، ناتج int x = 2; while (x < 1000) x = x * x; System.out.print(x);. :: 65536
+في Java، مجموع حواصل الضرب الـ 81 كلها في جدول ضرب 9 في 9 مصنوع بحلقات متداخلة. :: 2025
+ما قيمة I التي تنهي الحلقة في مخطط الانسياب هذا؟ {img:fc-sum10.svg} :: 11
+## 500
+في Java، كم مرة يُنفذ جسم for (int i = 0; i < 10; i--). :: 2,147,483,649 (لا تتوقف إلا عند فيض i)
+في Java، ناتج double item = 1, sum = 0; int n = 0; while (item > 0) { sum += item; item -= 0.1; n++; } System.out.print(n);. :: 11
+في Java، ناتج int x = 0; for (int i = 0; i < 3; i++) { x = x++; } System.out.print(x);. :: 0
+في Java، عدد الأسطر التي يطبعها برنامج "Omar" في الشرائح (مثلث صاعد ثم نازل) للإدخال n، في صورة صيغة. :: 2n + 2
+في Java، العدد الكلي لكلمات "Omar" التي يطبعها برنامج المثلث الصاعد ثم النازل في الشرائح للإدخال n، في صورة صيغة. :: (n + 1)(n + 2)
+في Java، العدد الكلي للنجوم التي يطبعها برنامج الهرم في الشرائح للإدخال n، في صورة صيغة. :: (n + 1)(n + 2) / 2
+في Java، ناتج float f = 0; for (int i = 0; i < 10; i++) f += 0.1f; System.out.print(f == 1.0f);. :: false
+في Java، ناتج double d = 0; for (int i = 0; i < 10; i++) d += 0.1; System.out.print(d);. :: 0.9999999999999999
+في Java، ماذا يفعل for (byte b = 0; b < 200; b++). :: يتكرر إلى الأبد (يلتف byte من 127 إلى -128 ولا يبلغ 200)
+في Java، ناتج outer: for (int i = 1; i <= 3; i++) for (int j = 1; j <= 3; j++) { if (j == 2) continue outer; System.out.print(i + "" + j + " "); }. :: 11 21 31
+في Java، ناتج outer: for (int i = 1; i <= 3; i++) for (int j = 1; j <= 3; j++) { if (i * j == 4) break outer; System.out.print(i * j); }. :: 1232
+في Java، اسم جملة مثل break outer; تخرج من حلقة محيطة ذات اسم. :: break الموسومة (Labeled break)
+في Java، ناتج int sum = 0; for (int i = 1; i <= 5; i++) for (int j = i; j <= 5; j++) sum += j; System.out.print(sum);. :: 55
+في Java، ناتج int i = 0, j = 10; while (i++ < j--) ; System.out.print(i + " " + j);. :: 6 4
+في Java، مبلغ FutureTuition في السنة التي تتضاعف فيها رسوم $10,000 لأول مرة بزيادة 7% سنويًا، لأقرب سنت. :: $21,048.52
+في Java، ناتج int n = 0; for (int i = 1; i <= 1000; i++) if (i % 3 == 0 && i % 5 == 0) n++; System.out.print(n);. :: 66
+في Java، ناتج int a = 0; for (int i = 0; i < 4; i++) { switch (i) { case 1: continue; case 2: break; } a += i; } System.out.print(a);. :: 5
+في Java، ناتج int x = 10; do { x -= 3; if (x < 0) break; System.out.print(x); } while (x != 1);. :: 741
+في Java، عدد النجوم التي يطبعها for (int i = 1; i <= 10; i++) for (int j = 1; j <= 10; j++) if (j % i == 0) System.out.print("*");. :: 27
+في Java، ناتج char c = 'A'; while (c < 'Z') c += 5; System.out.print(c);. :: Z
+في Java، ناتج int i = 1; while (i < 100) i = i * 3 + 1; System.out.print(i);. :: 121
+في Java، نتيجة for (int i = 0; i < 5; i++) { int sq = i * i; } System.out.print(sq);. :: خطأ ترجمة (sq خارج نطاقه)
+في Java، ناتج int s = 0; for (int i = 1; i <= 3; i++) { int j = i; while (j > 0) { s += j; j--; } } System.out.print(s);. :: 10
+في Java، قيمة c بعد int c = 0; for (int i = 1; i < 1000; i++) if (Integer.toString(i).contains("7")) c++;. :: 271
+في Java، عدد قيم k التي تختبرها حلقة GCD في الشرائح for (k = 2; k <= n1 && k <= n2; k++) عندما n1 = 16, n2 = 24. :: 15
+في Java، ناتج int i = 0; while (i < 5) { i++; if (i == 2) continue; if (i == 4) break; System.out.print(i); }. :: 13
+في Java، ناتج int x = 1; for (int i = 0; i < 31; i++) x *= 2; System.out.print(x);. :: -2147483648
+في Java، ناتج int x = 1; for (int i = 0; i < 32; i++) x *= 2; System.out.print(x);. :: 0
+في Java، ناتج int i; for (i = 0; i < 3; i++); System.out.print(i);. :: 3
+في Java، قيمة r بعد int n = -123, r = 0; while (n != 0) { r = r * 10 + n % 10; n /= 10; }. :: -321
+في Java، قيمة r بعد int n = -123, r = 0; while (n > 0) { r = r * 10 + n % 10; n /= 10; }. :: 0
+في Java، ناتج int sum = 0; for (int i = 1; i <= 10; i++) { sum += i; i++; } System.out.print(sum);. :: 25
+في Java، ناتج for (int i = 1; i <= 4; i++) { for (int j = 1; j <= 4; j++) { if (j == i) break; System.out.print(j); } }. :: 112123
+في Java، عدد مرات تنفيذ الجسم في int i = 5; do { i += 2; } while (i % 3 != 0);. :: 2
+في Java، ناتج int x = 0; while (x < 10) x += x + 1; System.out.print(x);. :: 15
+في Java، ناتج int count = 0; for (int i = 0; i <= 100; i += 5) count++; System.out.print(count);. :: 21
+في Java، كم مرة يُنفذ جسم for (int i = 1; i != 10; i += 2). :: إلى الأبد (i فردي دائمًا فلا يساوي 10 أبدًا)
+في Java، ناتج String r = ""; for (int n = 10; n > 0; n /= 2) r = (n % 2) + r; System.out.print(r);. :: 1010
+في Java، ناتج int f0 = 0, f1 = 1; for (int i = 2; i <= 10; i++) { int f2 = f0 + f1; f0 = f1; f1 = f2; } System.out.print(f1);. :: 55
+في Java، ناتج int i = 0, s = 0; do { s += i++; } while (i < 5); System.out.print(s + " " + i);. :: 10 5
+في Java، ناتج for (int i = 0; i < 3; i++) for (int j = 0; j < 3; j++) { if (j == i) continue; System.out.print(i + j); }. :: 121323
+في Java، عدد دورات while (n != 1) { n = (n % 2 == 0) ? n / 2 : 3 * n + 1; } عندما يبدأ n من 7. :: 16
+في Java، عدد مرات طباعة "Hi" في for (int i = 1; i <= 64; i *= 2) for (int j = 0; j < i; j++) System.out.print("Hi");. :: 127
+في Java، ناتج int i = 10; for (; i > 0; i /= 3); System.out.print(i);. :: 0
+في Java، ناتج int s = 0; for (int i = 1; i <= 20; i++) { if (i % 2 == 0) continue; if (i % 3 == 0) continue; s += i; } System.out.print(s);. :: 73
+في Java، سبب تنفيذ حلقة الشرائح int option = 0; while (option == JOptionPane.YES_OPTION) مرة واحدة على الأقل. :: قيمة YES_OPTION هي 0، فيبدأ الشرط صحيحًا
+في Java، ناتج int x = 3; while (x > 0) { x--; if (x == 1) continue; System.out.print(x); }. :: 20
+في Java، عدد تكرارات for (int i = 1; i <= 100; i += i + 1). :: 6
+في Java، ناتج int n = 0; for (int i = 0; i < 10; i++) n += i % 3; System.out.print(n);. :: 9
+في Java، ناتج String s = ""; for (int i = 1; i <= 3; i++) s += i + i; System.out.print(s);. :: 246
+في Java، ناتج String s = ""; for (int i = 1; i <= 3; i++) s = s + i + i; System.out.print(s);. :: 112233
+مخطط الانسياب هذا يقرأ N = 1000. كم مرة يُنفذ جسم حلقته؟ {img:fc-digits.svg} :: 4

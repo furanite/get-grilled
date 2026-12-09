@@ -1,0 +1,265 @@
+# Urdu for cs1-7-arrays.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: CS1: یک جہتی ارے (1D Arrays)
+## 100
+جاوا میں وہ ڈیٹا اسٹرکچر جو ایک ہی ٹائپ کے ڈیٹا کا مجموعہ رکھتا ہے۔ :: ارے (Array)
+جاوا میں myList نامی doubles کے ارے ویری ایبل کو ڈکلیئر کرنے کا پسندیدہ طریقہ۔ :: double[] myList;
+جاوا میں ارے بنانے والا کی ورڈ، جیسے myList = ___ double[10]; میں۔ :: new
+جاوا میں ارے کے پہلے عنصر (element) کا انڈیکس۔ :: 0
+جاوا میں وہ پراپرٹی جو ارے میں عناصر کی تعداد بتاتی ہے۔ :: length
+جاوا میں a نامی ارے کے آخری عنصر کا انڈیکس۔ :: a.length - 1
+جاوا میں نئے int ارے کے عناصر کی ڈیفالٹ قدر۔ :: 0
+جاوا میں نئے boolean ارے کے عناصر کی ڈیفالٹ قدر۔ :: false
+جاوا میں نئے char ارے کے عناصر کی ڈیفالٹ قدر۔ :: '\u0000'
+جاوا میں نئے double ارے کے عناصر کی ڈیفالٹ قدر۔ :: 0.0
+جاوا میں ارے کے کسی ایک عنصر تک پہنچنے کے لیے مربع قوسین میں لکھا جانے والا عدد۔ :: انڈیکس (subscript)
+جاوا میں arrayRefVar[index] کی صورت میں لکھے گئے ارے عنصر کا نام۔ :: انڈیکسڈ ویری ایبل (Indexed variable)
+جاوا میں ارے بننے کے بعد اس کے سائز کے لیے لفظ، کیونکہ اسے بدلا نہیں جا سکتا۔ :: مقررہ (Fixed)
+جاوا میں مختصر شکل {1.9, 2.9, 3.4, 3.5} جو ایک ہی اسٹیٹمنٹ میں ارے ڈکلیئر کرتی، بناتی اور بھرتی ہے۔ :: ارے انیشیلائزر (Array initializer)
+جاوا میں لوپ for (double value : myList) کا نام۔ :: انہینسڈ for لوپ (for-each لوپ)
+جاوا کا وہ JDK ورژن جس نے for-each لوپ متعارف کرایا۔ :: JDK 1.5
+جاوا میں System کا وہ میتھڈ جو ایک ارے کا حصہ دوسرے میں کاپی کرتا ہے۔ :: System.arraycopy
+جاوا میں new int[]{3, 1, 2} کی طرح بنایا گیا ارے جس کی طرف کوئی ویری ایبل اشارہ نہیں کرتا۔ :: گمنام ارے (Anonymous array)
+جاوا میں میموری کا وہ حصہ جہاں JVM ارے محفوظ کرتی ہے۔ :: ہیپ (Heap)
+جاوا میں وہ سرچ جو کی (key) کا ہر عنصر سے باری باری موازنہ کرتی ہے۔ :: لینیئر سرچ (Linear search)
+جاوا میں کی (key) نہ ملنے پر سلائیڈز کی لینیئر سرچ جو قدر لوٹاتی ہے۔ :: -1
+جاوا میں وہ سرچ جو ترتیب شدہ ارے کے باقی حصے کو ہر قدم پر آدھا کر دیتی ہے۔ :: بائنری سرچ (Binary search)
+جاوا میں بائنری سرچ کے کام کرنے سے پہلے ارے کو کس شرط پر پورا اترنا چاہیے؟ :: ارے ترتیب شدہ (sorted) ہونا چاہیے
+جاوا میں java.util کی وہ کلاس جس میں ارے کے لیے sort اور toString میتھڈز ہیں۔ :: Arrays
+جاوا کا وہ میتھڈ جو اعداد کے ارے کو بڑھتی ترتیب میں sort کرتا ہے۔ :: Arrays.sort
+جاوا 8 کا وہ میتھڈ جو کئی پروسیسر کورز استعمال کر کے ارے کو sort کرتا ہے۔ :: Arrays.parallelSort
+جاوا کا وہ میتھڈ جو ارے کے لیے [1, 2, 3] جیسی اسٹرنگ لوٹاتا ہے۔ :: Arrays.toString
+جاوا میں main کا وہ پیرامیٹر جو کمانڈ لائن آرگیومنٹس رکھتا ہے۔ :: args (String[] args)
+جاوا میں main کے args ارے کے ہر عنصر کی ٹائپ۔ :: String
+جاوا میں args کا وہ عنصر جو پہلا کمانڈ لائن آرگیومنٹ رکھتا ہے۔ :: args[0]
+جاوا میں وہ قدر جسے سرچ الگورتھم تلاش کرتا ہے۔ :: کی (The key)
+جاوا میں درسی کتاب کا وہ sort جو بار بار باقی ماندہ سب سے چھوٹا عنصر ڈھونڈ کر اسے اپنی جگہ پر swap کرتا ہے۔ :: سلیکشن سورٹ (Selection sort)
+جاوا میں 0 سے length - 1 کی حد سے باہر انڈیکس پر پھینکی جانے والی ایکسیپشن۔ :: ArrayIndexOutOfBoundsException
+جاوا میں new double[10] میں عناصر کی تعداد۔ :: 10
+جاوا میں myList = new double[10] کے آخری عنصر کا انڈیکس۔ :: 9
+جاوا میں myList نامی doubles کا ارے ڈکلیئر کرنے کا وہ انداز جو جائز ہے مگر پسندیدہ نہیں۔ :: double myList[];
+جاوا میں نئے String ارے کے عناصر کی ڈیفالٹ قدر۔ :: null
+جاوا میں ارے ویری ایبل اصل میں کیا رکھتا ہے، خود ارے کے بجائے؟ :: ارے کا ریفرنس
+جاوا ہر آرگیومنٹ کو، بشمول ارے، میتھڈ میں کس طریقے سے بھیجتی ہے؟ :: پاس بائی ویلیو (Pass by value)
+جاوا میں Scanner کا وہ میتھڈ جو سلائیڈز double ارے میں ہر قدر پڑھنے کے لیے استعمال کرتی ہیں۔ :: nextDouble()
+جاوا میں وہ ایکسپریشن جو سلائیڈز ارے کو 0 سے 100 تک کی بے ترتیب قدروں سے بھرنے کے لیے استعمال کرتی ہیں۔ :: Math.random() * 100
+جاوا میں {1.9, 2.9, 3.4, 3.5} میں عناصر کی تعداد۔ :: 4
+جاوا میں ارے کا وہ عمل جو عناصر کو بے ترتیب ترتیب میں ملا دیتا ہے۔ :: رینڈم شفلنگ (Random shuffling)
+جاوا میں ارے کا وہ عمل جو ہر عنصر کو ایک جگہ بائیں یا دائیں سرکاتا ہے۔ :: عناصر کی شفٹنگ (Shifting elements)
+جاوا میں list2 = list1 کا وہ آپریٹر جو صرف ریفرنس کاپی کرتا ہے، عناصر نہیں۔ :: اسائنمنٹ (=)
+جاوا میں Arrays کا وہ میتھڈ جو ہر عنصر کو ایک ہی قدر دے دیتا ہے۔ :: Arrays.fill
+جاوا میں Arrays کا وہ میتھڈ جو بتاتا ہے کہ دو ارے کا مواد برابر ہے یا نہیں۔ :: Arrays.equals
+جاوا میں درسی کتاب کا وہ پروگرام جو 100 اعداد پڑھ کر گنتا ہے کہ کتنے ان کی اوسط سے زیادہ ہیں۔ :: AnalyzeNumbers
+جاوا میں درسی کتاب کی وہ کیس اسٹڈی جو تاش کی گڈی سے چار بے ترتیب پتے چنتی ہے۔ :: DeckOfCards
+جاوا میں DeckOfCards ارے میں پتوں کی تعداد۔ :: 52
+جاوا میں ints کے ارے کے لیے public static void printArray(___ array) میں پیرامیٹر کی ٹائپ۔ :: int[]
+یہاں بنائے گئے جاوا ارے کے لیے scores.length کیا ہے؟ {img:arr-java.svg} :: 6
+یہاں بنائے گئے جاوا ارے کے لیے scores[1] + scores[2] کیا ہے؟ {img:arr-java.svg} :: 12
+## 200
+جاوا میں int[] a = {5, 6, 7}; کے لیے a.length کی قدر۔ :: 3
+جاوا میں int[] a = {5, 6, 7, 8}; کے لیے a[2] کی قدر۔ :: 7
+جاوا میں int[] a = {5, 6, 7, 8}; کے لیے a[a.length - 1] کی قدر۔ :: 8
+جاوا میں double[] myList; myList = {1.9, 2.9, 3.4}; میں غلطی۔ :: سنٹیکس ایرر (انیشیلائزر ڈکلیئریشن ہی میں ہونا چاہیے)
+جاوا میں پہلے سے ڈکلیئر شدہ myList کو ایک لائن میں 1.9 اور 2.9 قدریں دینے کا درست طریقہ۔ :: myList = new double[]{1.9, 2.9};
+جاوا میں سلائیڈز کے ٹریس int[] values = new int[5]; for (int i = 1; i < 5; i++) values[i] = i + values[i-1]; کے بعد values[1] کی قدر۔ :: 1
+جاوا میں سلائیڈز کے ٹریس int[] values = new int[5]; for (int i = 1; i < 5; i++) values[i] = i + values[i-1]; کے بعد values[2] کی قدر۔ :: 3
+جاوا میں سلائیڈز کے ٹریس int[] values = new int[5]; for (int i = 1; i < 5; i++) values[i] = i + values[i-1]; کے بعد values[3] کی قدر۔ :: 6
+جاوا میں سلائیڈز کے ٹریس int[] values = new int[5]; for (int i = 1; i < 5; i++) values[i] = i + values[i-1]; کے بعد values[4] کی قدر۔ :: 10
+جاوا میں int[] a = new int[5]; کے بعد، اور کچھ نہ کیا جائے تو، a[3] کی قدر۔ :: 0
+جاوا میں int[] a = {1, 2, 3}; int s = 0; for (int x : a) s += x; System.out.print(s); کا آؤٹ پٹ۔ :: 6
+جاوا میں int[] a = {3, 1, 4}; System.out.print(a[0] + a[2]); کا آؤٹ پٹ۔ :: 7
+جاوا میں int[] a = {1, 2, 3} کے لیے a[3] پڑھنے کا نتیجہ۔ :: ArrayIndexOutOfBoundsException
+جاوا میں سلائیڈز کی لسٹ {6, 4, 1, 9, 7, 3, 2, 8} میں کی 4 کے لیے لینیئر سرچ کون سا انڈیکس لوٹاتی ہے؟ :: 1
+جاوا میں سلائیڈز کی لسٹ {6, 4, 1, 9, 7, 3, 2, 8} میں کی 3 کے لیے لینیئر سرچ کون سا انڈیکس لوٹاتی ہے؟ :: 5
+جاوا میں سلائیڈز کی لسٹ {6, 4, 1, 9, 7, 3, 2, 8} میں کی 5 کے لیے لینیئر سرچ کیا قدر لوٹاتی ہے؟ :: -1
+جاوا میں {6, 4, 1, 9, 7, 3, 2, 8} میں 3 ڈھونڈنے کے لیے لینیئر سرچ کتنے موازنے کرتی ہے؟ :: 6
+جاوا میں System.out.print(java.util.Arrays.toString(new int[]{1, 2, 3})); کا آؤٹ پٹ۔ :: [1, 2, 3]
+جاوا میں Arrays.sort کے بعد سلائیڈز کے {6.0, 4.4, 1.9, 2.9, 3.4, 3.5} کا پہلا عنصر۔ :: 1.9
+جاوا میں Arrays.sort کے بعد سلائیڈز کے {6.0, 4.4, 1.9, 2.9, 3.4, 3.5} کا آخری عنصر۔ :: 6.0
+جاوا میں Arrays.sort کے بعد سلائیڈز کے {'a', 'A', '4', 'F', 'D', 'P'} کا پہلا عنصر۔ :: '4'
+جاوا میں Arrays.sort کے بعد سلائیڈز کے {'a', 'A', '4', 'F', 'D', 'P'} کا آخری عنصر۔ :: 'a'
+جاوا میں سلائیڈز کے printArray(new int[]{3, 1, 2, 6, 4, 2}) کا آؤٹ پٹ۔ :: 3 1 2 6 4 2
+جاوا میں سلائیڈز کی اُس مثال میں x کی پرنٹ شدہ قدر جہاں m(x, y) پیرامیٹر number = 1001 کر دیتا ہے اور x کی ابتدائی قدر 1 ہے۔ :: 1
+جاوا میں سلائیڈز کی اُس مثال میں y[0] کی پرنٹ شدہ قدر جہاں m(x, y) سے numbers[0] = 5555 ہو جاتا ہے۔ :: 5555
+جاوا میں {1, 2, 3, 4, 5, 6} کے لیے سلائیڈز کا reverse میتھڈ کون سا ارے لوٹاتا ہے؟ :: {6, 5, 4, 3, 2, 1}
+جاوا میں 6 عناصر والی لسٹ کے لیے سلائیڈز کے reverse لوپ میں i اور j کی ابتدائی قدریں۔ :: i = 0 اور j = 5
+جاوا میں public static int[] reverse(int[] list) کی ریٹرن ٹائپ۔ :: int[]
+جاوا میں وہ کال جو پورے sourceArray کو انڈیکس 0 سے شروع کر کے targetArray میں کاپی کرتی ہے۔ :: System.arraycopy(sourceArray, 0, targetArray, 0, sourceArray.length)
+جاوا میں System.arraycopy کے پانچ آرگیومنٹس کی ترتیب۔ :: سورس، سورس پوزیشن، ٹارگٹ، ٹارگٹ پوزیشن، لمبائی
+جاوا میں بغیر آرگیومنٹس کے java TestMain چلانے پر args.length کی قدر۔ :: 0
+جاوا میں java Calculator 2 + 3 کے لیے args.length کی قدر۔ :: 3
+جاوا میں java Calculator 2 + 3 کے لیے args[1] کی قدر۔ :: "+"
+جاوا میں int[] a = {1, 2, 3}; a[1] = a[0] + a[2]; System.out.print(a[1]); کا آؤٹ پٹ۔ :: 4
+جاوا میں {4, 9, 2, 7} کے لیے سلائیڈز کا سب سے بڑا عنصر ڈھونڈنے والا لوپ کیا قدر دیتا ہے؟ :: 9
+جاوا میں سلائیڈز کے سب سے بڑا عنصر ڈھونڈنے والے لوپ میں max کی ابتدائی قدر۔ :: myList[0]
+جاوا میں سلائیڈز کے تمام عناصر جمع کرنے والے لوپ میں total کی ابتدائی قدر۔ :: 0
+جاوا میں سلائیڈز کا سب سے بڑا عنصر ڈھونڈنے والا لوپ کس انڈیکس سے شروع ہوتا ہے، کیونکہ max میں پہلے ہی myList[0] ہے؟ :: 1
+جاوا میں boolean[] b = new boolean[2]; System.out.print(b[1]); کا آؤٹ پٹ۔ :: false
+جاوا میں double[] d = new double[2]; System.out.print(d[0]); کا آؤٹ پٹ۔ :: 0.0
+جاوا میں عناصر جمع کر کے length سے تقسیم کرنے پر {2, 4, 6, 8} کی اوسط۔ :: 5
+جاوا میں {1, 2, 3, 4, 10} میں اوسط سے زیادہ عناصر کی تعداد۔ :: 1
+جاوا میں int[] a = {5, 3, 8}; for (int i = a.length - 1; i >= 0; i--) System.out.print(a[i]); کا آؤٹ پٹ۔ :: 835
+جاوا میں سلائیڈز کے مطابق for-each کی بجائے انڈیکس والا لوپ استعمال کرنے کی وجہ۔ :: عناصر بدلنے یا انہیں کسی دوسری ترتیب میں دیکھنے کے لیے
+جاوا میں وہ اسٹیٹمنٹ جو scores نامی 100 ints کا ارے بناتی ہے۔ :: int[] scores = new int[100];
+جاوا میں {3, 1, 2} پر Arrays.sort کا نتیجہ۔ :: [1, 2, 3]
+جاوا میں int[] list1 = {1, 2}; int[] list2 = list1; list2[0] = 9; کے بعد list1[0] کی قدر۔ :: 9
+جاوا میں 7 عناصر والے ارے میں، جہاں low صفر اور high چھ ہو، بائنری سرچ سب سے پہلے کون سا درمیانی انڈیکس جانچتی ہے؟ :: 3
+جاوا میں String[] s = {"Sara", "Omar"}; System.out.print(s[1]); کا آؤٹ پٹ۔ :: Omar
+جاوا میں System.out.print(new int[5].length); کا آؤٹ پٹ۔ :: 5
+جاوا میں char[] c = {'J', 'a', 'v', 'a'}; System.out.print(c.length); کا آؤٹ پٹ۔ :: 4
+یہاں بنائے گئے جاوا ارے کے لیے scores[scores.length - 1] کیا ہے؟ {img:arr-java.svg} :: 5
+یہاں بنائے گئے جاوا ارے میں سب سے بڑی قدر کس انڈیکس پر ہے؟ {img:arr-java.svg} :: 4
+## 300
+جاوا میں سلائیڈز کے ٹریس کے آخر میں values[0] = values[1] + values[4] کے بعد values[0] کی قدر۔ :: 11
+جاوا میں int[] a = {1, 2, 3, 4, 5}; int s = 0; for (int i = 0; i < a.length; i += 2) s += a[i]; System.out.print(s); کا آؤٹ پٹ۔ :: 9
+جاوا میں int[] a = {4, 7, 1, 9, 3}; int m = a[0]; for (int x : a) if (x < m) m = x; System.out.print(m); کا آؤٹ پٹ۔ :: 1
+جاوا میں {1, 5, 3, 4, 5, 5} میں سب سے بڑے عنصر کا سب سے چھوٹا انڈیکس۔ :: 1
+جاوا میں {1, 2, 3, 4} کو ایک جگہ بائیں شفٹ کرنے کے بعد، جب پہلا عنصر آخر میں چلا جائے۔ :: {2, 3, 4, 1}
+جاوا میں {1, 2, 3, 4} کو ایک جگہ دائیں شفٹ کرنے کے بعد، جب آخری عنصر شروع میں آ جائے۔ :: {4, 1, 2, 3}
+جاوا میں int[] a = {1, 2, 3}; int[] b = new int[3]; System.arraycopy(a, 0, b, 0, 3); b[0] = 100; کے بعد a[0] کی قدر۔ :: 1
+جاوا میں list2 = list1 کے بعد list2 کے پرانے ارے کا کیا ہوتا ہے، اگر کوئی اور اس کی طرف اشارہ نہ کرتا ہو؟ :: وہ کچرا (garbage) بن جاتا ہے اور JVM اس کی میموری واپس لے لیتی ہے
+جاوا میں JVM کا اُس میموری کو خود بخود واپس لینا جس کا اب کوئی ریفرنس نہیں۔ :: گاربیج کلیکشن (Garbage collection)
+جاوا میں int[] a = {1, 2, 3}; int[] b = {1, 2, 3}; System.out.print(a == b); کا آؤٹ پٹ۔ :: false
+جاوا میں a = {1, 2, 3} اور b = {1, 2, 3} کے لیے Arrays.equals(a, b) کی قدر۔ :: true
+جاوا میں int[] t = new int[5]; System.arraycopy(new int[]{1, 2, 3}, 0, t, 2, 3); System.out.print(Arrays.toString(t)); کا آؤٹ پٹ۔ :: [0, 0, 1, 2, 3]
+جاوا میں int[] a = {10, 20, 30, 40}; System.out.print(a[a.length / 2]); کا آؤٹ پٹ۔ :: 30
+جاوا میں int[] a = {1, 2, 3, 4}; for (int i = 1; i < a.length; i++) a[i] += a[i - 1]; System.out.print(a[3]); کا آؤٹ پٹ۔ :: 10
+جاوا میں int[] a = {5, 2, 8, 1}; java.util.Arrays.sort(a); System.out.print(a[1]); کا آؤٹ پٹ۔ :: 2
+جاوا میں int[] count = new int[3]; for (int x : new int[]{0, 2, 2, 1, 2}) count[x]++; System.out.print(count[2]); کا آؤٹ پٹ۔ :: 3
+جاوا میں int[] a = {1, 2, 3}; for (int x : a) x = 0; کے بعد a[0] کی قدر۔ :: 1 (لوپ صرف ایک کاپی بدلتا ہے)
+جاوا میں سلیکشن سورٹ کے پہلے چکر کے بعد {2, 9, 5, 4, 8, 1, 6}۔ :: {1, 9, 5, 4, 8, 2, 6}
+جاوا میں n عناصر والے ارے کے لیے سلیکشن سورٹ کو کتنے چکر (passes) درکار ہیں؟ :: n - 1
+جاوا میں بائنری سرچ درمیانی انڈیکس کے لیے جو فارمولا استعمال کرتی ہے۔ :: mid = (low + high) / 2
+جاوا میں {2, 4, 7, 10, 11, 45, 50, 59, 60, 66, 69, 70, 79} میں 11 تلاش کرتے وقت بائنری سرچ جو انڈیکس جانچتی ہے۔ :: 6, 2, 4
+جاوا میں Arrays.binarySearch(new int[]{2, 4, 7, 10}, 7) کی قدر۔ :: 2
+جاوا میں Arrays.binarySearch(new int[]{2, 4, 7, 10}, 5) کی قدر۔ :: -3
+جاوا میں int[] a = {1, 2, 3}; m(a); System.out.print(a[0]); کا آؤٹ پٹ، جہاں m(int[] x) { x[0] = 9; } ہے۔ :: 9
+جاوا میں int[] a = {1, 2, 3}; m(a); System.out.print(a[0]); کا آؤٹ پٹ، جہاں m(int[] x) { x = new int[]{9, 9}; } ہے۔ :: 1
+جاوا میں String[] s = new String[2]; System.out.print(s[0]); کا آؤٹ پٹ۔ :: null
+جاوا میں int[] a = {3, 6, 9}; int s = 0; for (int x : a) s += x; System.out.print(s / a.length); کا آؤٹ پٹ۔ :: 6
+جاوا میں double[] d = {1, 2}; System.out.print(d[0] + d[1]); کا آؤٹ پٹ۔ :: 3.0
+جاوا میں int[] a = new int[4]; for (int i = 0; i < a.length; i++) a[i] = i * i; System.out.print(Arrays.toString(a)); کا آؤٹ پٹ۔ :: [0, 1, 4, 9]
+جاوا میں int[] a = new int[-1]; کا نتیجہ۔ :: NegativeArraySizeException
+جاوا میں int[] a = {}; System.out.print(a.length); کا آؤٹ پٹ۔ :: 0
+جاوا میں char[] c = {'a', 'b', 'c'}; System.out.print(c); کا آؤٹ پٹ۔ :: abc
+جاوا میں System.out.print(new int[]{2, 4}[1]); کا آؤٹ پٹ۔ :: 4
+جاوا میں کمانڈ لائن پر java Calculator 2 * 3 ٹائپ کرنے میں کیا مسئلہ ہے؟ :: شیل * کو فائلوں کے ناموں میں پھیلا دیتا ہے
+جاوا میں Calculator پروگرام args[0] کو int میں بدلنے کے لیے کون سا میتھڈ استعمال کرتا ہے؟ :: Integer.parseInt
+جاوا میں java Calculator 2 / 3 کا آؤٹ پٹ، جو انٹیجر ڈویژن استعمال کرتا ہے۔ :: 2 / 3 = 0
+جاوا میں myList کو شفل کرتے وقت بے ترتیب انڈیکس کا ایکسپریشن۔ :: (int)(Math.random() * myList.length)
+جاوا میں 1000 عناصر والے ارے میں نہ موجود کی (key) کے لیے لینیئر سرچ کتنے موازنے کرتی ہے؟ :: 1000
+جاوا میں n عناصر والے ارے میں موجود کی (key) ڈھونڈنے کے لیے لینیئر سرچ کو اوسطاً کتنے موازنے درکار ہیں؟ :: تقریباً n / 2
+جاوا میں log2(n) + 1 کے مطابق 1024 عناصر والے ترتیب شدہ ارے کے لیے بائنری سرچ کو زیادہ سے زیادہ کتنے موازنے درکار ہیں؟ :: 11
+جاوا میں int[] a = {1, 2, 3}; a = new int[2]; System.out.print(a.length); کا آؤٹ پٹ۔ :: 2
+جاوا میں int[] a = {9, 8, 7}; System.out.print(a[a[2] - 6]); کا آؤٹ پٹ۔ :: 8
+جاوا میں int[] a = {1, 1, 1}; for (int i = 0; i < a.length; i++) a[i] = i + a[i]; System.out.print(a[0] + a[1] + a[2]); کا آؤٹ پٹ۔ :: 6
+جاوا میں DeckOfCards میں پتا نمبر 13 کا سوٹ، جہاں سوٹ Spades، Hearts، Diamonds، Clubs ہیں اور suit = cardNumber / 13 ہے۔ :: Hearts (پان)
+جاوا میں DeckOfCards میں پتا نمبر 13 کا رینک، جہاں رینک Ace سے شروع ہوتے ہیں اور rank = cardNumber % 13 ہے۔ :: Ace (اِکّا)
+جاوا میں DeckOfCards میں نمبر 51 کا پتا، جہاں سوٹ Spades، Hearts، Diamonds، Clubs اور رینک Ace سے King تک ہیں۔ :: King of Clubs (چڑیا کا بادشاہ)
+جاوا میں numbers نامی کتنے بھی doubles لینے والے میتھڈ کا پیرامیٹر ڈکلیئریشن۔ :: double... numbers
+جاوا میں int... nums کے طور پر ڈکلیئر کیے گئے پیرامیٹر کو اس کے میتھڈ کے اندر کیسا سمجھا جاتا ہے؟ :: int ارے کی طرح
+جاوا میں پیرامیٹر لسٹ میں ویری ایبل لینتھ پیرامیٹر کہاں آ سکتا ہے، اس کا اصول۔ :: اسے آخری پیرامیٹر ہونا چاہیے
+جاوا میں String[] w = {"b", "a", "c"}; Arrays.sort(w); System.out.print(w[0]); کا آؤٹ پٹ۔ :: a
+یہاں بنائے گئے جاوا ارے میں کوڈ جب scores[6] پڑھے تو کیا ہوتا ہے؟ {img:arr-java.svg} :: ArrayIndexOutOfBoundsException
+## 400
+جاوا میں int[] a = {1, 2, 3, 4, 5}; for (int i = 0; i < a.length / 2; i++) { int t = a[i]; a[i] = a[a.length - 1 - i]; a[a.length - 1 - i] = t; } کے بعد Arrays.toString(a) کا آؤٹ پٹ۔ :: [5, 4, 3, 2, 1]
+جاوا میں int[] a = {1, 2, 3, 4, 5}; for (int i = 0; i < a.length; i++) { int t = a[i]; a[i] = a[a.length - 1 - i]; a[a.length - 1 - i] = t; } کے بعد Arrays.toString(a) کا آؤٹ پٹ۔ :: [1, 2, 3, 4, 5] (یہ دو بار الٹتا ہے)
+جاوا میں int[] a = {1, 2, 3, 4}; for (int i = 1; i < a.length; i++) a[i] = a[i - 1]; System.out.print(Arrays.toString(a)); کا آؤٹ پٹ۔ :: [1, 1, 1, 1]
+جاوا میں int[] a = {1, 2, 3, 4}; for (int i = a.length - 1; i > 0; i--) a[i] = a[i - 1]; System.out.print(Arrays.toString(a)); کا آؤٹ پٹ۔ :: [1, 1, 2, 3]
+جاوا میں int[] a = {1, 2, 3}; int[] b = a; a = new int[]{7, 8, 9}; System.out.print(b[0]); کا آؤٹ پٹ۔ :: 1
+جاوا میں سلائیڈز کے reverse اور list1 = {1, 2, 3, 4, 5, 6} کے ساتھ int[] list2 = reverse(list1); کے بعد list1[0] + list2[0] کی قدر۔ :: 7
+جاوا میں 6 عناصر والی لسٹ کے لیے سلائیڈز کا reverse لوپ ختم ہونے کے فوراً بعد i اور j کی قدریں۔ :: i = 6 اور j = -1
+جاوا میں سلیکشن سورٹ کے دو چکروں کے بعد {2, 9, 5, 4, 8, 1, 6}۔ :: {1, 2, 5, 4, 8, 9, 6}
+جاوا میں {2, 4, 7, 10, 11, 45, 50, 59, 60, 66, 69, 70, 79} میں 70 تلاش کرتے وقت بائنری سرچ جو انڈیکس جانچتی ہے۔ :: 6, 9, 11
+جاوا میں {2, 4, 7, 10, 11, 45, 50, 59, 60, 66, 69, 70, 79} میں 12 کے لیے Arrays.binarySearch کی لوٹائی گئی قدر۔ :: -6
+جاوا میں int[] a = new int[5]; a[a.length - 1] = a.length; System.out.print(Arrays.toString(a)); کا آؤٹ پٹ۔ :: [0, 0, 0, 0, 5]
+جاوا میں int[] f = new int[10]; f[1] = 1; for (int i = 2; i < 10; i++) f[i] = f[i-1] + f[i-2]; System.out.print(f[9]); کا آؤٹ پٹ۔ :: 34
+جاوا میں int[] a = {2, 7, 1, 8, 2, 8}; int c = 0; for (int i = 1; i < a.length; i++) if (a[i] > a[i-1]) c++; کے بعد c کی قدر۔ :: 3
+جاوا میں String[] s = {"x", "y"}; for (String t : s) t = t + "!"; System.out.print(s[0]); کا آؤٹ پٹ۔ :: x
+جاوا میں int[] a = {1, 2, 3}; System.out.print(a); کس قسم کا آؤٹ پٹ دیتا ہے؟ :: [I@1b6d3586 جیسا کچھ (ٹائپ کوڈ اور ہیش کوڈ)
+جاوا میں System.out.print(Arrays.toString(new double[2])); کا آؤٹ پٹ۔ :: [0.0, 0.0]
+جاوا میں System.out.print(Arrays.toString(new String[2])); کا آؤٹ پٹ۔ :: [null, null]
+جاوا میں System.out.print(Arrays.toString(new char[]{'b', 'a'})); کا آؤٹ پٹ۔ :: [b, a]
+جاوا میں System.out.print(Arrays.toString(Arrays.copyOfRange(new int[]{1, 2, 3, 4, 5, 6}, 1, 4))); کا آؤٹ پٹ۔ :: [2, 3, 4]
+جاوا میں System.out.print(Arrays.toString(Arrays.copyOf(new int[]{1, 2}, 4))); کا آؤٹ پٹ۔ :: [1, 2, 0, 0]
+جاوا میں int[] a = new int[3]; Arrays.fill(a, 7); System.out.print(a[0] + a[1] + a[2]); کا آؤٹ پٹ۔ :: 21
+جاوا میں System.out.print(sum() + sum(1, 2, 3)) کا آؤٹ پٹ، جہاں static int sum(int... n) اپنے آرگیومنٹس جمع کرتا ہے۔ :: 6
+جاوا میں System.arraycopy(a, 0, b, 0, 5) کا نتیجہ، جب a میں 5 عناصر ہوں مگر b میں صرف 3۔ :: ArrayIndexOutOfBoundsException
+جاوا میں کیا System.arraycopy آپ کے لیے ٹارگٹ ارے خود بناتا ہے؟ :: نہیں، ٹارگٹ ارے پہلے سے موجود ہونا چاہیے
+جاوا میں int[] a = {1, 2, 3, 4, 5}; System.arraycopy(a, 0, a, 1, 4); System.out.print(Arrays.toString(a)); کا آؤٹ پٹ۔ :: [1, 1, 2, 3, 4]
+جاوا میں int[] a = {5, 1, 4}; Arrays.sort(a, 0, 2); System.out.print(Arrays.toString(a)); کا آؤٹ پٹ۔ :: [1, 5, 4]
+جاوا میں int[] a = {3, 3, 3}; System.out.print(Arrays.binarySearch(a, 3) >= 0); کا آؤٹ پٹ۔ :: true
+جاوا میں 1,000,000 عناصر والے ترتیب شدہ ارے کے لیے بائنری سرچ کو تقریباً زیادہ سے زیادہ کتنے موازنے درکار ہیں؟ :: تقریباً 20
+جاوا میں n عناصر پر سلیکشن سورٹ کے کل موازنوں کی تعداد۔ :: n(n - 1) / 2
+جاوا میں 10 عناصر پر سلیکشن سورٹ کے کل موازنوں کی تعداد۔ :: 45
+جاوا میں int[] x = {1, 2}; inc(x); inc(x); System.out.print(x[0] + x[1]); کا آؤٹ پٹ، جہاں inc اپنے ارے کے ہر عنصر میں 1 جمع کرتا ہے۔ :: 7
+جاوا میں System.out.print(make()[1] * make().length) کا آؤٹ پٹ، جہاں static int[] make() { return new int[]{4, 5}; } ہے۔ :: 10
+جاوا میں int[] a = {1, 2, 3}; int[] b = a.clone(); b[0] = 9; System.out.print(a[0]); کا آؤٹ پٹ۔ :: 1
+جاوا میں int[] a = {1, 2, 3, 4}; int s = 0; for (int x : a) s += x; System.out.print(s / a.length); کا آؤٹ پٹ۔ :: 2
+جاوا میں int[] a = {1, 2, 3, 4}; int s = 0; for (int x : a) s += x; System.out.print((double) s / a.length); کا آؤٹ پٹ۔ :: 2.5
+جاوا میں DeckOfCards کا وہ ایکسپریشن جو cardNumber کا سوٹ دیتا ہے۔ :: suits[cardNumber / 13]
+جاوا میں DeckOfCards کا وہ ایکسپریشن جو cardNumber کا رینک دیتا ہے۔ :: ranks[cardNumber % 13]
+جاوا میں DeckOfCards میں نمبر 38 کا پتا، جہاں سوٹ Spades، Hearts، Diamonds، Clubs اور رینک Ace سے King تک ہیں۔ :: King of Diamonds (اینٹ کا بادشاہ)
+جاوا میں DeckOfCards میں نمبر 26 کا پتا، جہاں سوٹ Spades، Hearts، Diamonds، Clubs اور رینک Ace سے King تک ہیں۔ :: Ace of Diamonds (اینٹ کا اِکّا)
+جاوا میں int[] a = {30, 10, 30}; int idx = 0; for (int i = 1; i < a.length; i++) if (a[i] > a[idx]) idx = i; کے بعد idx کی قدر۔ :: 0
+جاوا میں int[] a = {30, 10, 30}; int idx = 0; for (int i = 1; i < a.length; i++) if (a[i] >= a[idx]) idx = i; کے بعد idx کی قدر۔ :: 2
+جاوا میں java TestMain "Hello World" Java کے لیے args.length کی قدر۔ :: 2 (کوٹس میں بند الفاظ ایک آرگیومنٹ شمار ہوتے ہیں)
+جاوا میں java Test 2 3 کے لیے args[0] + args[1] کی قدر۔ :: "23"
+جاوا میں java Test 2 3 کے لیے Integer.parseInt(args[0]) + Integer.parseInt(args[1]) کی قدر۔ :: 5
+جاوا میں int[] a = {1, 2, 3, 4, 5, 6}; int s = 0; for (int i = a.length - 1; i >= 0; i -= 2) s += a[i]; System.out.print(s); کا آؤٹ پٹ۔ :: 12
+جاوا میں char[] c = "hello".toCharArray(); System.out.print(c.length + "" + c[1]); کا آؤٹ پٹ۔ :: 5e
+جاوا میں int[] a = {1, 2, 3}; System.out.print(a[1]++ + a[1]); کا آؤٹ پٹ۔ :: 5
+جاوا میں int[] a = {5, 4, 3, 2, 1}; int c = 0; for (int i = 0; i < a.length; i++) if (a[i] == i + 1) c++; System.out.print(c); کا آؤٹ پٹ۔ :: 1
+جاوا میں int[] a = {9, 3, 7, 1}; int min = 0; for (int i = 1; i < a.length; i++) if (a[i] < a[min]) min = i; کے بعد a[0] اور a[min] کو swap کر کے Arrays.toString(a) پرنٹ کرنے کا آؤٹ پٹ۔ :: [1, 3, 7, 9]
+جاوا میں int[] a = {1, 2, 3}; int[] r = new int[3]; for (int i = 0, j = 2; i < 3; i++, j--) r[j] = a[i] * 10; System.out.print(Arrays.toString(r)); کا آؤٹ پٹ۔ :: [30, 20, 10]
+## 500
+جاوا میں int[] a = {3, 5, 7}; int i = 0; a[i] = i = 2; System.out.print(Arrays.toString(a)); کا آؤٹ پٹ۔ :: [2, 5, 7]
+جاوا میں int[] a = {4, 3, 2, 1}; for (int i = 0; i < a.length; i++) a[i] = a[a[i] - 1]; System.out.print(Arrays.toString(a)); کا آؤٹ پٹ۔ :: [1, 2, 2, 1]
+جاوا میں int[] a = new int[3]; int i = 0; for (int x : a) a[i++] = i; System.out.print(Arrays.toString(a)); کا آؤٹ پٹ۔ :: [1, 2, 3]
+جاوا میں int[] a = {0, 1, 2}; a[a[1]] = a[a[2]] = 5; System.out.print(Arrays.toString(a)); کا آؤٹ پٹ۔ :: [0, 5, 5]
+جاوا میں int[] a = {1, 2, 3}; int i = 0; a[i++] = a[i] + 10; System.out.print(Arrays.toString(a)); کا آؤٹ پٹ۔ :: [12, 2, 3]
+جاوا میں int[] a = {1, 2, 3, 4}; for (int i = 0; i < a.length; i++) a[i] = a[(i + 1) % a.length]; System.out.print(Arrays.toString(a)); کا آؤٹ پٹ۔ :: [2, 3, 4, 2]
+جاوا میں int[] x = {1, 2}; swap(x, 0, 1); System.out.print(Arrays.toString(x)); کا آؤٹ پٹ، جہاں swap(int[] a, int i, int j) عناصر a[i] اور a[j] کو آپس میں بدلتا ہے۔ :: [2, 1]
+جاوا میں int[] x = {1, 2}; swap(x[0], x[1]); System.out.print(x[0]); کا آؤٹ پٹ، جہاں swap(int a, int b) اپنے دونوں پیرامیٹرز کو آپس میں بدلتا ہے۔ :: 1
+جاوا میں int[] x = {1}; m(x); System.out.print(x[0]); کا آؤٹ پٹ، جہاں static void m(int[] a) { a[0] = 5; a = new int[]{9}; a[0] = 7; } ہے۔ :: 5
+جاوا میں سلیکشن سورٹ کے دو چکروں کے بعد {64, 25, 12, 22, 11}۔ :: {11, 12, 25, 22, 64}
+جاوا میں {2, 4, 7, 10, 11, 45, 50, 59, 60, 66, 69, 70, 79} میں 2 تلاش کرتے وقت بائنری سرچ جو انڈیکس جانچتی ہے۔ :: 6, 2, 0
+جاوا میں Arrays.binarySearch(new int[]{2, 4, 7, 10}, 100) کی قدر۔ :: -5
+جاوا میں Arrays.binarySearch(new int[]{2, 4, 7, 10}, 1) کی قدر۔ :: -1
+جاوا میں بائنری سرچ نہ ملنے والی کی کے لیے -insertionPoint کی بجائے -(insertionPoint + 1) کیوں لوٹاتی ہے؟ :: تاکہ insertion point 0 پر -1 ملے، 0 نہیں، جو کامیاب تلاش جیسا لگتا
+جاوا میں int[] a = new int[3]; for (int i = 0; i <= a.length; i++) a[i] = i; کا نتیجہ۔ :: ArrayIndexOutOfBoundsException (i کی قدر 3 تک پہنچ جاتی ہے)
+جاوا میں System.out.print("" + new char[]{'h', 'i'}); کس قسم کا آؤٹ پٹ دیتا ہے؟ :: [C@ اور ہیش کوڈ جیسا کچھ، hi نہیں
+جاوا میں System.out.print(avg()) کا آؤٹ پٹ، جہاں static double avg(double... d) قدریں جمع کر کے s / d.length لوٹاتا ہے۔ :: NaN
+جاوا میں System.out.print(f(new int[]{1, 2, 3}) + f(1, 2) + f()) کا آؤٹ پٹ، جہاں static int f(int... n) { return n.length; } ہے۔ :: 5
+جاوا میں کیا کسی میتھڈ میں دو ویری ایبل لینتھ پیرامیٹرز ہو سکتے ہیں، جیسے f(int... a, int... b)؟ :: نہیں (صرف ایک، اور وہ بھی آخری)
+جاوا میں int[] a = {3, 1, 2}; int[] b = a; Arrays.sort(b); System.out.print(a[0]); کا آؤٹ پٹ۔ :: 1
+جاوا میں int[] a = {3, 1, 2}; int[] b = a.clone(); Arrays.sort(b); System.out.print(a[0] + "" + b[0]); کا آؤٹ پٹ۔ :: 31
+جاوا میں int[] a = {1, 2, 3, 4, 5}; System.arraycopy(a, 1, a, 0, 4); System.out.print(Arrays.toString(a)); کا آؤٹ پٹ۔ :: [2, 3, 4, 5, 5]
+جاوا میں ان پٹ 5, 5, 5, 5 کے لیے AnalyzeNumbers اوسط سے زیادہ کتنی قدریں گنے گا؟ :: 0
+جاوا میں int[] a = null; System.out.print(a.length); کا نتیجہ۔ :: NullPointerException
+جاوا میں int[] a = new int[0]; System.out.print(a.length + " " + Arrays.toString(a)); کا آؤٹ پٹ۔ :: 0 []
+جاوا میں int[] a = {1, 2, 3, 4, 5, 6}; for (int i = 0, j = a.length - 1; i < j; i++, j--) a[i] += a[j]; System.out.print(Arrays.toString(a)); کا آؤٹ پٹ۔ :: [7, 7, 7, 4, 5, 6]
+جاوا میں int[] h = new int[5]; for (int x : new int[]{4, 1, 4, 3, 4, 1}) h[x]++; System.out.print(Arrays.toString(h)); کا آؤٹ پٹ۔ :: [0, 2, 0, 1, 3]
+جاوا میں String[] w = {"banana", "Apple", "cherry"}; Arrays.sort(w); System.out.print(w[0]); کا آؤٹ پٹ۔ :: Apple
+جاوا میں char[] c = {'b', 'B', '1'}; Arrays.sort(c); System.out.print(c); کا آؤٹ پٹ۔ :: 1Bb
+جاوا میں int[] a = {1, 2, 3}; int[] b = {1, 2, 3}; System.out.print(a.equals(b)); کا آؤٹ پٹ۔ :: false (ارے پر equals ریفرنسز کا موازنہ کرتا ہے)
+جاوا میں System.out.print(Arrays.equals(new int[]{1, 2}, new int[]{2, 1})); کا آؤٹ پٹ۔ :: false
+جاوا میں سلائیڈز کی رینڈم فلنگ myList[i] = Math.random() * 100 کون سی قدر کبھی نہیں بنا سکتی؟ :: 100.0
+جاوا میں n لمبائی والی لسٹ کے لیے سلائیڈز کا reverse لوپ کتنی اِٹریشنز کرتا ہے؟ :: n
+جاوا میں int[] a = {1, 2, 3}; for (int i = 0; i < a.length; i++) a[i] = a[a.length - 1 - i]; System.out.print(Arrays.toString(a)); کا آؤٹ پٹ۔ :: [3, 2, 3]
+جاوا میں int[] a = {2, 3, 5}; int p = 1; for (int x : a) p *= x; System.out.print(p % 7); کا آؤٹ پٹ۔ :: 2
+جاوا میں {1, 2, 3, 4, 5} پر 7 بار گھومتا ہوا بائیں شفٹ (پہلا عنصر آخر میں چلا جائے) کرنے کے بعد ارے۔ :: {3, 4, 5, 1, 2}
+جاوا میں int[] a = new int[5]; for (int i = 0; i < 5; i++) a[i] = 2 * i; System.out.print(Arrays.binarySearch(a, 5)); کا آؤٹ پٹ۔ :: -4
+جاوا میں System.out.print(Arrays.toString(grow(new int[]{1, 2}))) کا آؤٹ پٹ، جہاں grow اپنے ارے کو دگنی لمبائی کے نئے ارے میں کاپی کرتا ہے۔ :: [1, 2, 0, 0]
+جاوا میں int[] a = {1, 2, 3}; int[] b = a; b[0] = a[1] + b[2]; System.out.print(a[0]); کا آؤٹ پٹ۔ :: 5
+جاوا میں double[] d = {0.1, 0.2}; System.out.print(d[0] + d[1] == 0.3); کا آؤٹ پٹ۔ :: false
+جاوا میں معیاری JVM پر int[] a = new int[Integer.MAX_VALUE]; سے آنے والا ایرر۔ :: OutOfMemoryError (مطلوبہ ارے سائز VM کی حد سے زیادہ)
+جاوا میں int[] a = {4, 8, 15, 16, 23, 42}; int c = 0; for (int x : a) if (x % 2 == 0) c += x; System.out.print(c); کا آؤٹ پٹ۔ :: 70
+جاوا میں int i = 0; int[] a = new int[3]; a[i] = ++i + i++; System.out.print(Arrays.toString(a)); کا آؤٹ پٹ۔ :: [2, 0, 0]
+جاوا میں درسی کتاب کے java Calculator 2 . 3 کا آؤٹ پٹ، جو ضرب کے لیے نقطہ (period) استعمال کرتا ہے۔ :: 2 . 3 = 6
+جاوا میں درسی کتاب کا Calculator ضرب کے لیے * کی بجائے نقطہ کیوں استعمال کرتا ہے؟ :: شیل * کو فائلوں کے ناموں میں پھیلا دیتا
+جاوا میں DeckOfCards میں Queen of Hearts (پان کی بیگم) کا پتا نمبر، جہاں سوٹ Spades، Hearts، Diamonds، Clubs اور رینک Ace سے King تک ہیں۔ :: 24
+جاوا میں DeckOfCards میں 10 of Clubs (چڑیا کا دہلا) کا پتا نمبر، جہاں سوٹ Spades، Hearts، Diamonds، Clubs اور رینک Ace سے King تک ہیں۔ :: 48
+جاوا میں floor(log2 n) + 1 کے مطابق 13 عناصر والی لسٹ {2, 4, 7, ..., 79} کے لیے بائنری سرچ کو زیادہ سے زیادہ کتنے موازنے درکار ہیں؟ :: 4
+جاوا میں بائنری سرچ کا درمیانی نقطہ نکالنے کا وہ فارمولا جو بڑے low اور high کے لیے اوور فلو نہیں ہوتا۔ :: low + (high - low) / 2
+جاوا میں low = 2000000000 اور high = 2100000000 کے لیے (low + high) / 2 کی قدر۔ :: -97483648 (int اوور فلو)
+جاوا میں ایک کوٹ شدہ آرگیومنٹ کے ساتھ java Calculator "2 + 3" چلانے کا نتیجہ، ایسے پروگرام میں جو args.length != 3 جانچتا ہے۔ :: یہ استعمال کا پیغام (usage message) پرنٹ کر کے بند ہو جاتا ہے (args.length کی قدر 1 ہے)

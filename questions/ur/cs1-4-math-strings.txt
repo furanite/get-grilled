@@ -1,0 +1,260 @@
+# Urdu for cs1-4-math-strings.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: CS1: ریاضی، کیریکٹرز اور اسٹرنگز
+## 100
+جاوا کی وہ کلاس جس میں sqrt، pow، max اور random جیسے میتھڈز ہوتے ہیں۔ :: Math
+دائرے کے محیط اور قطر کی نسبت کے لیے جاوا Math کا کانسٹنٹ۔ :: Math.PI
+قدرتی لوگارتھم کی بنیاد (base) کے لیے جاوا Math کا کانسٹنٹ۔ :: Math.E
+جاوا Math کا وہ میتھڈ جو کسی عدد کا جذر (square root) لوٹاتا ہے۔ :: Math.sqrt
+جاوا Math کا وہ میتھڈ جو کسی عدد کی مطلق قدر (absolute value) لوٹاتا ہے۔ :: Math.abs
+جاوا Math کا وہ میتھڈ جو دو اعداد میں سے بڑا عدد لوٹاتا ہے۔ :: Math.max
+جاوا Math کا وہ میتھڈ جو دو اعداد میں سے چھوٹا عدد لوٹاتا ہے۔ :: Math.min
+جاوا Math کا وہ میتھڈ جو 0.0 سے لے کر 1.0 تک (1.0 شامل نہیں) ایک بے ترتیب double لوٹاتا ہے۔ :: Math.random
+جاوا Math کا وہ میتھڈ جو عدد کو اوپر کی طرف قریب ترین عدد صحیح تک گول کرتا ہے، double کی صورت میں۔ :: Math.ceil
+جاوا Math کا وہ میتھڈ جو عدد کو نیچے کی طرف قریب ترین عدد صحیح تک گول کرتا ہے، double کی صورت میں۔ :: Math.floor
+جاوا Math کا وہ میتھڈ جو e کو کسی طاقت (power) تک بڑھا کر لوٹاتا ہے۔ :: Math.exp
+جاوا Math کا وہ میتھڈ جو کسی عدد کا قدرتی لوگارتھم لوٹاتا ہے۔ :: Math.log
+جاوا Math کا وہ میتھڈ جو کسی عدد کا بیس 10 والا لوگارتھم لوٹاتا ہے۔ :: Math.log10
+وہ اکائی جس میں جاوا کے Math.sin، Math.cos اور Math.tan زاویہ لیتے ہیں۔ :: ریڈینز (Radians)
+جاوا میں System.out.println(Math.sqrt(4)) کا آؤٹ پٹ۔ :: 2.0
+جاوا میں System.out.println(Math.max(2, 3)) کا آؤٹ پٹ۔ :: 3
+جاوا میں System.out.println(Math.abs(-2)) کا آؤٹ پٹ۔ :: 2
+جاوا میں System.out.println(Math.sin(0)) کا آؤٹ پٹ۔ :: 0.0
+جاوا میں System.out.println(Math.cos(0)) کا آؤٹ پٹ۔ :: 1.0
+جاوا کی وہ پرائمٹو ٹائپ جو ایک واحد کیریکٹر محفوظ کرتی ہے۔ :: char
+جاوا میں 'A' جیسے char لٹرل کے گرد لگائے جانے والے کوٹیشن مارکس کی قسم۔ :: سنگل کوٹس (Single quotes)
+جاوا میں "Java" جیسے String لٹرل کے گرد لگائے جانے والے کوٹیشن مارکس کی قسم۔ :: ڈبل کوٹس (Double quotes)
+وہ 16 بٹ کیریکٹر انکوڈنگ جو جاوا اپنی char ٹائپ کے لیے استعمال کرتی ہے۔ :: Unicode (یونیکوڈ)
+وہ پرانا 7 بٹ کوڈ جس کی قدریں، جیسے 'A' کے لیے 65، یونیکوڈ کے شروع سے ملتی ہیں۔ :: ASCII
+جاوا میں 'A' جیسے یونیکوڈ ایسکیپ میں چار ہیکس ہندسوں سے پہلے لکھا جانے والا سابقہ۔ :: \u
+جاوا میں بیک سلیش کے بعد n کس کیریکٹر کو ظاہر کرتا ہے؟ :: نئی لائن (Newline)
+جاوا میں بیک سلیش کے بعد t کس کیریکٹر کو ظاہر کرتا ہے؟ :: ٹیب (Tab)
+جاوا اسٹرنگز میں \n، \t اور \" جیسے کوڈز کا نام۔ :: ایسکیپ سیکوینسز (Escape sequences)
+جاوا کی وہ ڈیٹا ٹائپ جو "Welcome to Java" جیسے کیریکٹرز کے سلسلے کے لیے استعمال ہوتی ہے۔ :: String
+جاوا میں String پرائمٹو ٹائپ نہیں؛ یہ اس قسم کی ٹائپ ہے۔ :: ریفرنس ٹائپ (Reference type)
+جاوا String کا وہ میتھڈ جو کیریکٹرز کی تعداد لوٹاتا ہے۔ :: length()
+جاوا String کا وہ میتھڈ جو دیے گئے انڈیکس پر موجود کیریکٹر لوٹاتا ہے۔ :: charAt(index)
+جاوا String کے پہلے کیریکٹر کا انڈیکس۔ :: 0
+جاوا String کا وہ میتھڈ جو تمام بڑے حروف (capital) میں کاپی لوٹاتا ہے۔ :: toUpperCase()
+جاوا String کا وہ میتھڈ جو تمام چھوٹے حروف میں کاپی لوٹاتا ہے۔ :: toLowerCase()
+جاوا String کا وہ میتھڈ جو دونوں سروں سے اسپیس ہٹا دیتا ہے۔ :: trim()
+دو جاوا اسٹرنگز کو + یا concat سے سرے سے سرا جوڑنا۔ :: کنکیٹینیشن (Concatenation)
+جاوا String کا وہ میتھڈ جو ایک اسٹرنگ کو دوسری سے جوڑتا ہے، جیسے s1.___(s2)۔ :: concat
+جاوا String کا وہ میتھڈ جو جانچتا ہے کہ دو اسٹرنگز کا مواد یکساں ہے یا نہیں۔ :: equals
+جاوا String کا وہ میتھڈ جو دو انڈیکسز کے درمیان اسٹرنگ کا حصہ لوٹاتا ہے۔ :: substring
+جاوا String کا وہ میتھڈ جو کسی کیریکٹر یا سب اسٹرنگ کے پہلے ملنے کا مقام لوٹاتا ہے۔ :: indexOf
+جب کیریکٹر نہ ملے تو جاوا کا indexOf یہ قدر لوٹاتا ہے۔ :: −1
+جاوا کا وہ میتھڈ جو اسٹرنگ "123" کو int 123 میں بدلتا ہے۔ :: Integer.parseInt
+جاوا کا وہ میتھڈ جو اسٹرنگ "3.5" کو double 3.5 میں بدلتا ہے۔ :: Double.parseDouble
+جاوا کا وہ میتھڈ جو %d جیسے اسپیسیفائرز کے ساتھ فارمیٹڈ آؤٹ پٹ کے لیے استعمال ہوتا ہے۔ :: System.out.printf
+اعشاری عدد صحیح (decimal integer) کے لیے جاوا printf کا فارمیٹ اسپیسیفائر۔ :: %d
+فلوٹنگ پوائنٹ عدد کے لیے جاوا printf کا فارمیٹ اسپیسیفائر۔ :: %f
+اسٹرنگ کے لیے جاوا printf کا فارمیٹ اسپیسیفائر۔ :: %s
+ایک واحد کیریکٹر کے لیے جاوا printf کا فارمیٹ اسپیسیفائر۔ :: %c
+boolean قدر کے لیے جاوا printf کا فارمیٹ اسپیسیفائر۔ :: %b
+length() جیسے میتھڈز جو کسی خاص String آبجیکٹ پر کال کیے جاتے ہیں۔ :: انسٹینس میتھڈز (Instance methods)
+## 200
+جاوا میں 'A' کی یونیکوڈ قدر (int)۔ :: 65
+جاوا میں 'a' کی یونیکوڈ قدر (int)۔ :: 97
+جاوا میں کیریکٹر '0' کی یونیکوڈ قدر (int)۔ :: 48
+جاوا میں اسپیس ' ' کی یونیکوڈ قدر (int)۔ :: 32
+جاوا میں char c = 97; سے محفوظ ہونے والا کیریکٹر۔ :: a
+جاوا میں کیریکٹر 'A'۔ :: A
+جاوا میں کیریکٹر '4'۔ :: 4
+یونیکوڈ کی اصل 16 بٹ رینج، '\u0000' سے '￿' تک، کتنے کیریکٹرز ظاہر کر سکتی ہے؟ :: 65,536
+جاوا میں char ch = 'a'; System.out.println(++ch); کا آؤٹ پٹ۔ :: b
+جاوا میں System.out.println("Chapter" + 2); کا آؤٹ پٹ۔ :: Chapter2
+جاوا میں "Supplement" + 'B' کی قدر۔ :: SupplementB
+جاوا میں String message = "Welcome to Java"; System.out.println(message.length()); کا آؤٹ پٹ۔ :: 15
+جاوا میں "Welcome to Java".charAt(0) کی قدر۔ :: W
+جاوا میں "Welcome".toUpperCase() کی قدر۔ :: WELCOME
+جاوا میں "Welcome".toLowerCase() کی قدر۔ :: welcome
+جاوا میں "Welcome to Java".substring(11) کی قدر۔ :: Java
+جاوا میں "Welcome to Java".substring(0, 7) کی قدر۔ :: Welcome
+جاوا میں "Welcome to Java".indexOf('W') کی قدر۔ :: 0
+جاوا میں "Welcome to Java".indexOf('z') کی قدر۔ :: −1
+جاوا میں "Welcome to Java".indexOf("Java") کی قدر۔ :: 11
+جاوا میں "abc".equals("ABC") کی قدر۔ :: false
+جاوا میں "abc".equalsIgnoreCase("ABC") کی قدر۔ :: true
+جاوا میں Integer.parseInt("123") + 1 کی قدر۔ :: 124
+جاوا میں "123" + 1 کی قدر۔ :: 1231
+جاوا میں عدد 42 کو String بنانے کا آسان طریقہ، جیسا کہ Liang کی سلائیڈز میں ہے۔ :: 42 + "" (خالی اسٹرنگ سے جوڑ دیں)
+جاوا میں Character.isDigit('5') کی قدر۔ :: true
+جاوا میں Character.toUpperCase('q') کی قدر۔ :: Q
+جاوا میں Character.isLowerCase('a') کی قدر۔ :: true
+جاوا Character کا وہ میتھڈ جو جانچتا ہے کہ char حرف (letter) ہے یا نہیں۔ :: Character.isLetter
+جاوا Character کا وہ میتھڈ جو جانچتا ہے کہ char حرف یا ہندسہ ہے یا نہیں۔ :: Character.isLetterOrDigit
+جاوا میں System.out.println(Math.ceil(2.1)) کا آؤٹ پٹ۔ :: 3.0
+جاوا میں System.out.println(Math.floor(2.1)) کا آؤٹ پٹ۔ :: 2.0
+جاوا میں System.out.println(Math.ceil(2.0)) کا آؤٹ پٹ۔ :: 2.0
+جاوا میں System.out.println(Math.max(2.5, 3)) کا آؤٹ پٹ۔ :: 3.0
+جاوا میں System.out.println(Math.min(2.5, 3.6)) کا آؤٹ پٹ۔ :: 2.5
+جاوا میں System.out.println(Math.abs(-2.1)) کا آؤٹ پٹ۔ :: 2.1
+جاوا میں System.out.println(Math.sin(Math.PI / 2)) کا آؤٹ پٹ۔ :: 1.0
+جاوا میں System.out.println(Math.log10(1000)) کا آؤٹ پٹ۔ :: 3.0
+جاوا میں System.out.println(Math.round(2.6f)) کا آؤٹ پٹ۔ :: 3
+جاوا میں System.out.println(Math.round(-2.6)) کا آؤٹ پٹ۔ :: −3
+جاوا میں Scanner کا وہ میتھڈ جو whitespace پر رک کر ایک لفظ String کے طور پر پڑھتا ہے۔ :: next()
+جاوا میں Scanner کا وہ میتھڈ جو متن کی پوری لائن String کے طور پر پڑھتا ہے۔ :: nextLine()
+جاوا میں Liang کنسول سے Scanner کے ذریعے ایک کیریکٹر کیسے پڑھتا ہے؟ :: nextLine() سے String پڑھیں، پھر charAt(0) لیں
+جاوا String کا وہ میتھڈ جو دو اسٹرنگز کا موازنہ کر کے منفی، صفر یا مثبت int لوٹاتا ہے۔ :: compareTo
+جاوا کے وہ میتھڈز جو آبجیکٹ کے بغیر کال ہو سکتے ہیں، جیسے Math کے میتھڈز، کہلاتے ہیں۔ :: اسٹیٹک میتھڈز (Static methods)
+اسٹرنگ کے اندر ڈبل کوٹ کے لیے جاوا ایسکیپ سیکوینس۔ :: \"
+اسٹرنگ کے اندر بیک سلیش کے لیے جاوا ایسکیپ سیکوینس۔ :: \\
+جاوا Math کا وہ میتھڈ جو ڈگری کو ریڈین میں بدلتا ہے۔ :: Math.toRadians
+جاوا Math کا وہ میتھڈ جو ریڈین کو ڈگری میں بدلتا ہے۔ :: Math.toDegrees
+جاوا میں (int)(Math.random() * 10) کی رینج۔ :: 0 سے 9 تک
+## 300
+جاوا میں System.out.println(Math.ceil(-2.1)) کا آؤٹ پٹ۔ :: −2.0
+جاوا میں System.out.println(Math.floor(-2.1)) کا آؤٹ پٹ۔ :: −3.0
+جاوا میں System.out.println(Math.rint(2.1)) کا آؤٹ پٹ۔ :: 2.0
+جاوا میں System.out.println(Math.rint(2.5)) کا آؤٹ پٹ۔ :: 2.0
+جاوا میں System.out.println(Math.rint(3.5)) کا آؤٹ پٹ۔ :: 4.0
+جب قدر دو اعداد صحیح سے برابر فاصلے پر ہو تو جاوا کا Math.rint کون سا اصول اپناتا ہے؟ :: جفت (even) عدد لوٹاتا ہے
+جاوا میں System.out.println(Math.round(2.5)) کا آؤٹ پٹ۔ :: 3
+جاوا میں double x کے لیے Math.round(x) یہ ایکسپریشن لوٹاتا ہے، جیسا کہ Liang کی سلائیڈز میں ہے۔ :: (long)Math.floor(x + 0.5)
+جاوا میں Math.round(2.5) کی ریٹرن ٹائپ، جب آرگیومنٹ double ہو۔ :: long
+جاوا میں Math.round(2.5f) کی ریٹرن ٹائپ، جب آرگیومنٹ float ہو۔ :: int
+جاوا میں System.out.println(Math.exp(1)) کا آؤٹ پٹ۔ :: 2.718281828459045
+جاوا میں System.out.println(Math.log(Math.E)) کا آؤٹ پٹ۔ :: 1.0
+جاوا میں System.out.println(Math.sqrt(-1)) کا آؤٹ پٹ۔ :: NaN
+جاوا میں System.out.println(Math.toDegrees(Math.PI / 2)) کا آؤٹ پٹ۔ :: 90.0
+جاوا میں System.out.println(Math.pow(2, -1)) کا آؤٹ پٹ۔ :: 0.5
+جاوا میں System.out.println('a' + 1) کا آؤٹ پٹ۔ :: 98
+جاوا میں System.out.println((char)('a' + 1)) کا آؤٹ پٹ۔ :: b
+جاوا میں '7' - '0' کی قدر، جو ہندسے کے کیریکٹر کو عدد میں بدلنے کے لیے استعمال ہوتی ہے۔ :: 7
+جاوا میں (char)('A' + 25) کی قدر۔ :: Z
+جاوا میں char ch = 'A'; System.out.println((char)(ch + 32)); کا آؤٹ پٹ۔ :: a
+جاوا میں فرق 'a' - 'A'، جو حروف کا کیس بدلنے کے لیے استعمال ہوتا ہے۔ :: 32
+جاوا میں "Welcome to Java".charAt(14) کی قدر۔ :: a
+جاوا میں "Welcome to Java".indexOf('o') کی قدر۔ :: 4
+جاوا میں "Welcome to Java".lastIndexOf('o') کی قدر۔ :: 9
+جاوا میں "Welcome to Java".indexOf("come") کی قدر۔ :: 3
+جاوا میں "Welcome to Java".indexOf('o', 5) کی قدر۔ :: 9
+جاوا میں "Welcome to Java".indexOf(' ') کی قدر۔ :: 7
+جاوا میں "Welcome to Java".substring(8, 10) کی قدر۔ :: to
+جاوا میں " Welcome ".trim() کی قدر۔ :: Welcome
+جاوا میں "  a b ".trim().length() کی قدر۔ :: 3
+جاوا میں "Welcome".replace('e', 'A') کی قدر۔ :: WAlcomA
+جاوا میں "Java".concat("Script") کی قدر۔ :: JavaScript
+جاوا میں "Hello".charAt("Hello".length() - 1) کی قدر۔ :: o
+جاوا میں "b".compareTo("a") کی قدر۔ :: 1
+جاوا میں "java".compareTo("java") کی قدر۔ :: 0
+جاوا میں "Welcome to Java".startsWith("Wel") کی قدر۔ :: true
+جاوا میں "Welcome to Java".endsWith("java") کی قدر۔ :: false (کیس حساس)
+جاوا میں "Welcome to Java".contains("to") کی قدر۔ :: true
+جاوا میں s = "Sara Ali" سے k = s.indexOf(' ')، s.substring(0, k) اور s.substring(k + 1) کے ذریعے پہلا اور آخری نام۔ :: Sara اور Ali
+جاوا میں System.out.printf("%.3f", 3.14159) کا آؤٹ پٹ۔ :: 3.142
+جاوا میں System.out.printf("%f", 45.46) کا آؤٹ پٹ۔ :: 45.460000
+جاوا میں System.out.printf("%e", 45.56) کا آؤٹ پٹ۔ :: 4.556000e+01
+جاوا میں System.out.printf("%6d", 123) کا آؤٹ پٹ، اسپیس گن کر۔ :: تین اسپیس، پھر 123
+جاوا میں فارمیٹ اسپیسیفائر %10.2f میں چوڑائی (width) اور درستگی (precision)۔ :: چوڑائی 10، اعشاریہ کے بعد 2 ہندسے
+جاوا میں printf کا وہ کوڈ جو فیصد کا نشان بعینہٖ پرنٹ کرتا ہے۔ :: %%
+جاوا printf کا وہ فلیگ جو آئٹم کو بائیں طرف جسٹیفائی کرتا ہے، جیسے %-10s میں۔ :: مائنس کا نشان (-)
+جاوا میں System.out.printf("%b", 3 > 2) کا آؤٹ پٹ۔ :: true
+جاوا میں اسٹرنگ "a\tb" میں کیریکٹرز کی تعداد۔ :: 3
+جاوا میں Character.toUpperCase('5') کی قدر۔ :: 5 (بغیر تبدیلی)
+جاوا میں Character.isLetter('$') کی قدر۔ :: false
+جاوا میں System.out.println(Math.max(Math.min(5, 9), 7)) کا آؤٹ پٹ۔ :: 7
+## 400
+جاوا میں System.out.println(1 + 2 + "3") کا آؤٹ پٹ۔ :: 33
+جاوا میں System.out.println("1" + 2 + 3) کا آؤٹ پٹ۔ :: 123
+جاوا میں System.out.println("1" + (2 + 3)) کا آؤٹ پٹ۔ :: 15
+جاوا میں System.out.println('a' + 'b' + "c") کا آؤٹ پٹ۔ :: 195c
+جاوا میں System.out.println("c" + 'a' + 'b') کا آؤٹ پٹ۔ :: cab
+جاوا میں System.out.println('A' + 'B') کا آؤٹ پٹ۔ :: 131
+جاوا میں System.out.println("" + 'A' + 'B') کا آؤٹ پٹ۔ :: AB
+جاوا میں System.out.println(2 + 3 + "" + 2 + 3) کا آؤٹ پٹ۔ :: 523
+جاوا میں "abc".compareTo("abg") کی قدر۔ :: −4
+جاوا میں "abc".compareTo("abcde") کی قدر۔ :: −2
+جاوا میں "Z".compareTo("a") کی قدر۔ :: −7
+جاوا میں "Chicago".compareTo("Atlanta") کی قدر۔ :: 2
+جاوا میں "Welcome to Java".charAt(15) سے کیا ہوتا ہے؟ :: StringIndexOutOfBoundsException
+جاوا میں "Welcome to Java".substring(3, 3) کی قدر۔ :: "" (خالی اسٹرنگ)
+جاوا میں "Java".substring(4) کی قدر۔ :: "" (خالی اسٹرنگ)
+جاوا میں "Java".substring(3, 1) سے کیا ہوتا ہے؟ :: StringIndexOutOfBoundsException
+جاوا میں Integer.parseInt("12.5") سے کیا ہوتا ہے؟ :: NumberFormatException
+جاوا میں String s = "Hi"; s.toUpperCase(); System.out.println(s); کا آؤٹ پٹ۔ :: Hi (اسٹرنگز ناقابلِ تبدیل یعنی immutable ہیں)
+جاوا میں "Welcome to Java".lastIndexOf('e') کی قدر۔ :: 6
+جاوا میں "Welcome to Java".lastIndexOf('o', 8) کی قدر۔ :: 4
+جاوا میں "banana".replace("an", "AN") کی قدر۔ :: bANANa
+جاوا میں "JAVA".toLowerCase().substring(1, 3) کی قدر۔ :: av
+جاوا میں " hi ".trim().toUpperCase().length() کی قدر۔ :: 2
+جاوا میں System.out.println(Math.round(-2.5)) کا آؤٹ پٹ۔ :: −2
+جاوا میں System.out.println(Math.rint(-2.5)) کا آؤٹ پٹ۔ :: −2.0
+جاوا میں System.out.println(Math.floor(-2.5)) کا آؤٹ پٹ۔ :: −3.0
+جاوا میں System.out.println(Math.ceil(2.0001)) کا آؤٹ پٹ۔ :: 3.0
+جاوا میں System.out.println(Math.sin(Math.PI / 6)) کا آؤٹ پٹ۔ :: 0.49999999999999994
+جاوا میں System.out.println(Math.pow(3.5, 2.5)) کا آؤٹ پٹ۔ :: 22.91765149399039
+جاوا میں (int)Math.ceil(7 / 2) کی قدر۔ :: 3
+جاوا میں (int)Math.ceil(7 / 2.0) کی قدر۔ :: 4
+جاوا میں (int)Math.sqrt(17) کی قدر۔ :: 4
+جاوا میں System.out.println(Math.max('a', 98)) کا آؤٹ پٹ۔ :: 98
+جاوا میں System.out.println(Math.max(3, 4L)) کا آؤٹ پٹ۔ :: 4
+جاوا میں char ch = 'a'; ch += 2; System.out.println(ch); کا آؤٹ پٹ۔ :: c
+جاوا میں System.out.println("ab".charAt(0) + "ab".charAt(1)) کا آؤٹ پٹ۔ :: 195
+جاوا میں System.out.println(1 + '1') کا آؤٹ پٹ۔ :: 50
+جاوا میں System.out.println(Character.toUpperCase('a') + 1) کا آؤٹ پٹ۔ :: 66
+جاوا میں وہ ایکسپریشن جو 0 سے 99 تک بے ترتیب int دیتا ہے۔ :: (int)(Math.random() * 100)
+جاوا میں 50 + (int)(Math.random() * 50) کی رینج۔ :: 50 سے 99 تک
+جاوا میں عمومی شکل a + Math.random() * b اس رینج میں double دیتی ہے۔ :: a سے لے کر a + b تک (a + b شامل نہیں)
+1 سے 6 تک بے ترتیب پانسے (dice) کی چال کے لیے جاوا ایکسپریشن۔ :: 1 + (int)(Math.random() * 6)
+بے ترتیب چھوٹے انگریزی حرف (lowercase letter) کے لیے جاوا ایکسپریشن۔ :: (char)('a' + Math.random() * 26)
+جاوا میں System.out.printf("%5.2f", 45.556) کا آؤٹ پٹ، اسپیس سمیت۔ :: 45.56 (چوڑائی 5، کسی پیڈنگ کی ضرورت نہیں)
+جاوا میں System.out.printf("%10.2f", 1234.567) کا آؤٹ پٹ، اسپیس گن کر۔ :: تین اسپیس، پھر 1234.57
+جاوا میں System.out.printf("%5s", "abcdefg") کا آؤٹ پٹ۔ :: abcdefg (چوڑائی کم از کم حد ہے، کاٹتی نہیں)
+جاوا میں System.out.printf("%d", 3.5) سے کیا ہوتا ہے؟ :: IllegalFormatConversionException
+جاوا میں System.out.printf("%d%%", 50) کا آؤٹ پٹ۔ :: 50%
+جاوا میں System.out.printf("%,d", 1234567) کا آؤٹ پٹ۔ :: 1,234,567
+جاوا میں اسٹرنگ لٹرل "\\n" میں کیریکٹرز کی تعداد۔ :: 2
+جاوا میں یونانی حرف 'α' کی int قدر۔ :: 945
+## 500
+جاوا میں System.out.println(Math.ceil(-0.5)) کا آؤٹ پٹ۔ :: -0.0
+جاوا میں System.out.println(Math.floor(-0.5)) کا آؤٹ پٹ۔ :: −1.0
+جاوا میں System.out.println(Math.round(-0.5)) کا آؤٹ پٹ۔ :: 0
+جاوا میں System.out.println(Math.rint(0.5)) کا آؤٹ پٹ۔ :: 0.0
+جاوا میں System.out.println(Math.rint(1.5)) کا آؤٹ پٹ۔ :: 2.0
+جاوا میں System.out.println(Math.round(-2.5f)) کا آؤٹ پٹ۔ :: −2
+جاوا میں System.out.println(Math.abs(Integer.MIN_VALUE)) کا آؤٹ پٹ۔ :: −2147483648
+جاوا میں Math.abs(Integer.MIN_VALUE) پھر بھی منفی کیوں رہتا ہے؟ :: +2147483648 ایک int میں نہیں سماتا، اس لیے اوور فلو ہو جاتا ہے
+جاوا میں System.out.println(Math.cos(Math.PI / 2)) کا آؤٹ پٹ۔ :: 6.123233995736766E-17 (بالکل 0 نہیں)
+جاوا میں System.out.println(Math.toDegrees(Math.acos(0.5))) کا آؤٹ پٹ۔ :: 60.00000000000001
+جاوا میں System.out.println(Math.atan(1) * 4) کا آؤٹ پٹ۔ :: 3.141592653589793
+جاوا میں System.out.println(Math.sqrt(10.5)) کا آؤٹ پٹ۔ :: 3.24037034920393
+جاوا میں System.out.println('1' + 1 + "") کا آؤٹ پٹ۔ :: 50
+جاوا میں char ch = 'z'; ch++; System.out.println(ch); کا آؤٹ پٹ۔ :: { (یونیکوڈ کا اگلا کیریکٹر)
+جاوا میں System.out.println("Java".charAt(1) + 1) کا آؤٹ پٹ۔ :: 98
+جاوا میں "ab".compareTo("B") کی قدر۔ :: 31
+جاوا میں "abc".compareToIgnoreCase("ABD") کی قدر۔ :: −1
+جاوا میں "Welcome to Java".indexOf("") کی قدر۔ :: 0
+جاوا میں "Welcome to Java".indexOf("a", 12) کی قدر۔ :: 12
+جاوا میں "Welcome to Java".lastIndexOf(' ') کی قدر۔ :: 10
+جاوا میں String s1 = new String("Java"); System.out.println(s1 == "Java"); کا آؤٹ پٹ۔ :: false
+جاوا میں String s1 = new String("Java"); System.out.println(s1.equals("Java")); کا آؤٹ پٹ۔ :: true
+جاوا میں دو String کے مواد کا موازنہ کرنے کے لیے == غلط طریقہ کیوں ہے؟ :: == دیکھتا ہے کہ دونوں ایک ہی آبجیکٹ ہیں، یہ نہیں کہ کیریکٹرز ایک جیسے ہیں
+جاوا میں System.out.println(String.valueOf(3.5) + 1) کا آؤٹ پٹ۔ :: 3.51
+جاوا میں System.out.println(Math.sqrt(16) + "") کا آؤٹ پٹ۔ :: 4.0
+جاوا میں System.out.println(Math.pow(2, 3) + Math.pow(3, 2)) کا آؤٹ پٹ۔ :: 17.0
+جاوا میں System.out.println(Math.log(1) + Math.exp(0)) کا آؤٹ پٹ۔ :: 1.0
+جاوا میں System.out.println(Math.abs(-5) / 2) کا آؤٹ پٹ۔ :: 2
+جاوا میں System.out.println("" + 2 * 3) کا آؤٹ پٹ۔ :: 6
+جاوا میں System.out.println("" + 2 + 3) کا آؤٹ پٹ۔ :: 23
+جاوا میں System.out.printf("%08.3f", 3.14159) کا آؤٹ پٹ۔ :: 0003.142
+جاوا میں System.out.printf("[%-10s]", "Java") کا آؤٹ پٹ۔ :: [Java      ] (Java کے بعد چھ اسپیس)
+جاوا میں System.out.printf("%.1f", 0.25) کا آؤٹ پٹ۔ :: 0.3
+جاوا میں System.out.printf("%c%c", 'J', 'a') کا آؤٹ پٹ۔ :: Ja
+جاوا میں System.out.printf("%s is %d", "Ada", 20) کا آؤٹ پٹ۔ :: Ada is 20
+جاوا میں String s = "Programming"; System.out.println(s.substring(s.indexOf('g'), s.lastIndexOf('g'))); کا آؤٹ پٹ۔ :: grammin
+جاوا میں String s = "level"; System.out.println(s.charAt(0) == s.charAt(s.length() - 1)); کا آؤٹ پٹ۔ :: true
+جاوا میں String s = "Java"; System.out.println(s.toUpperCase().charAt(1) - 'A'); کا آؤٹ پٹ۔ :: 0
+جاوا میں String s = "a1b2"; System.out.println(s.charAt(1) + s.charAt(3)); کا آؤٹ پٹ۔ :: 99
+جاوا میں String s = "a1b2"; System.out.println("" + s.charAt(1) + s.charAt(3)); کا آؤٹ پٹ۔ :: 12
+جاوا میں String s = "a1b2"; System.out.println((s.charAt(1) - '0') + (s.charAt(3) - '0')); کا آؤٹ پٹ۔ :: 3
+جاوا میں System.out.println("Hello".indexOf('l') + "Hello".lastIndexOf('l')) کا آؤٹ پٹ۔ :: 5
+جاوا میں System.out.println("Hi".length() + "Hi") کا آؤٹ پٹ۔ :: 2Hi
+جاوا میں System.out.println("Hi" + "Hi".length() * 2) کا آؤٹ پٹ۔ :: Hi4
+جاوا میں char c = 'A'; c += 1.5; System.out.println(c); کا آؤٹ پٹ۔ :: B
+جاوا میں char c = 'A'; int i = c + 1.5 > 66 ? 1 : 0; System.out.println(i); کا آؤٹ پٹ۔ :: 1
+جاوا میں System.out.println((int)'9' - (int)'0' + "0") کا آؤٹ پٹ۔ :: 90
+جاوا میں System.out.println(Character.isLetterOrDigit('_')) کا آؤٹ پٹ۔ :: false
+جاوا میں System.out.println(Math.min(-0.0, 0.0)) کا آؤٹ پٹ۔ :: -0.0
+جاوا میں System.out.println(Math.round(0.49999999999999994)) کا آؤٹ پٹ۔ :: 0

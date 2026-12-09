@@ -1,0 +1,262 @@
+# Arabic for cs1-3-selections.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: CS1: عبارات الاختيار
+## 100
+النوع الأولي في Java الذي قيمتاه الوحيدتان true وfalse. :: boolean
+القيمتان اللتان يمكن أن يحملهما boolean في Java. :: true وfalse
+اسم آخر لعوامل المقارنة في Java مثل < و>=. :: العوامل العلائقية (Relational operators)
+عدد العوامل العلائقية (عوامل المقارنة) في Java. :: 6
+عامل Java الذي يختبر تساوي قيمتين. :: ==
+عامل Java الذي يختبر عدم تساوي قيمتين. :: !=
+عامل Java لـ "أكبر من أو يساوي". :: >=
+عامل Java لـ "أصغر من أو يساوي". :: <=
+في Java: قيمة 1 > 2. :: false
+في Java: قيمة 3 != 4. :: true
+عبارة Java التي تنفذ كتلة فقط عندما يكون شرطها صحيحًا، دون جزء else. :: عبارة if أحادية الاتجاه
+عبارة Java ذات كتلة للحالة الصحيحة وأخرى للحالة الخاطئة. :: عبارة if-else ثنائية الاتجاه
+الكلمة المفتاحية في Java التي تبدأ كتلة الحالة الخاطئة في عبارة if. :: else
+سلسلة if وelse if وelse if ... else في Java. :: عبارة if متعددة البدائل (متعددة الاتجاهات)
+عبارة if موضوعة داخل عبارة if أخرى في Java. :: عبارة if متداخلة (Nested if)
+العامل المنطقي في Java المكتوب بالشكل !. :: not (النفي المنطقي)
+العامل المنطقي في Java المكتوب بالشكل &&. :: and (الوصل المنطقي)
+العامل المنطقي في Java المكتوب بالشكل ||. :: or (الفصل المنطقي)
+العامل المنطقي في Java المكتوب بالشكل ^. :: exclusive or (أو الحصرية XOR)
+في Java: قيمة !true. :: false
+في Java: قيمة true && false. :: false
+في Java: قيمة true || false. :: true
+في Java: قيمة true ^ true. :: false
+في Java: قيمة true ^ false. :: true
+جدول يسرد ناتج العامل لكل تركيبة من مدخلات true وfalse. :: جدول الحقيقة (Truth table)
+عبارة Java التي تختار فرعًا من فروع كثيرة بناءً على قيمة تعبير واحد. :: switch
+الكلمة المفتاحية في Java التي تبدأ كل فرع داخل عبارة switch. :: case
+الثابت المكتوب بعد كلمة case في عبارة switch في Java. :: وسم الحالة (Case label)
+القسم الاختياري في switch في Java الذي يُنفَّذ عندما لا يطابق أي وسم حالة. :: default
+عبارة Java المستخدمة في نهاية كل حالة للخروج من switch. :: break
+في switch في Java: الاستمرار في تنفيذ الحالة التالية بسبب نسيان break. :: السقوط (Fall-through)
+عامل Java ?: الذي يختار إحدى قيمتين بناءً على شرط. :: العامل الثلاثي (الشرطي)
+عدد المعاملات التي يأخذها العامل الثلاثي في Java. :: 3
+القواعد التي تحدد أي عامل في Java يُطبَّق أولًا في التعبير. :: أسبقية العوامل (Operator precedence)
+القاعدة التي تحدد ترتيب عوامل Java المتساوية في الأسبقية. :: التجميعية (Associativity)
+الأخطاء المنطقية في البرنامج تُسمّى عادة هكذا. :: العلل (Bugs)
+عملية إيجاد الأخطاء في البرنامج وتصحيحها. :: التنقيح (Debugging)
+برنامج يساعد على التنقيح بتشغيل البرنامج عبارةً عبارة. :: المنقِّح (Debugger)
+علامة تُوضع في المنقِّح يتوقف عندها البرنامج عند الوصول إليها. :: نقطة التوقف (Breakpoint)
+في Java: نوع ناتج مقارنة مثل i > j. :: boolean
+في Java: قيمة 5 >= 5. :: true
+في Java: قيمة 4 == 4.0. :: true
+عامل Java الذي يختبر قابلية قسمة السنة على 4 في year % 4 == 0. :: % (باقي القسمة)
+في Java: الأقواس حول شرط عبارة if تكون هكذا. :: إلزامية
+نوع خطأ Java الناتج عن فاصلة منقوطة بعد if (radius >= 0); مباشرة. :: خطأ منطقي
+يتخطى && و|| في Java الطرف الأيمن عندما تكون النتيجة معروفة مسبقًا؛ ما اسم ذلك؟ :: التقييم المختصر (Short-circuit evaluation)
+في المنقِّح: تشغيل البرنامج سطرًا سطرًا يُسمّى هكذا. :: الخطو (Stepping)
+في Java: قيمة !(1 > 2). :: true
+صيغة العبارة y = (x > 0) ? 1 : -1; في Java مكتوبة باستخدام if وelse. :: if (x > 0) y = 1; else y = -1;
+في Java: المتغير المنطقي مثل boolean b = (1 > 2); يأخذ هذه القيمة. :: false
+## 200
+في Java: مخرج if (score >= 90.0) print "A", else if >= 80.0 "B", else if >= 70.0 "C", else if >= 60.0 "D", else "F" عندما score يساوي 70.0. :: C
+في Java: التقدير من سلسلة if-else في كتاب Liang (A/B/C/D/F) للدرجة 89.9. :: B
+في Java: التقدير من سلسلة if-else في كتاب Liang (A/B/C/D/F) للدرجة 60. :: D
+في Java: التقدير من سلسلة if-else في كتاب Liang (A/B/C/D/F) للدرجة 59.5. :: F
+في Java: التقدير من سلسلة if-else في كتاب Liang (A/B/C/D/F) للدرجة 90. :: A
+في سلسلة التقديرات في كتاب Liang: عدد الشروط المختبرة عندما تكون الدرجة 70.0. :: 3
+شرط Java لـ "number من مضاعفات 5". :: number % 5 == 0
+شرط Java لـ "number زوجي". :: number % 2 == 0
+في مثال HiFive/HiEven في كتاب Liang: المخرج للعدد 30. :: HiFiveHiEven
+في مثال HiFive/HiEven في كتاب Liang: المخرج للعدد 25. :: HiFive
+في مثال HiFive/HiEven في كتاب Liang: المخرج للعدد 7. :: لا شيء
+في Java: قيمة false || true. :: true
+في Java: قيمة false && true. :: false
+في Java: قيمة false ^ false. :: false
+في Java: الحالة الوحيدة التي يكون فيها p1 && p2 صحيحًا. :: عندما يكون p1 وp2 كلاهما true
+في Java: الحالة الوحيدة التي يكون فيها p1 || p2 خطأ. :: عندما يكون p1 وp2 كلاهما false
+في Java: الحالات التي يكون فيها p1 ^ p2 صحيحًا. :: عندما يكون أحدهما فقط true (مختلفين)
+قاعدة السنة الكبيسة التي يختبرها برنامج Java في كتاب Liang. :: تقبل القسمة على 4 ولا تقبلها على 100، أو تقبل القسمة على 400
+هل 2024 سنة كبيسة حسب قاعدة Liang؟ :: نعم
+هل 2023 سنة كبيسة حسب قاعدة Liang؟ :: لا
+هل 2000 سنة كبيسة حسب قاعدة Liang؟ :: نعم
+في Java: قيمة y بعد int x = -2; int y = (x > 0) ? 1 : -1;. :: −1
+في Java: قيمة y بعد int x = 7; int y = (x > 0) ? 1 : -1;. :: 1
+في Java: مخرج System.out.println(3 > 2 ? "yes" : "no"). :: yes
+تعبير Java باستخدام ?: الذي يعطي الأكبر من a وb. :: (a > b) ? a : b
+في Java: مخرج switch (day) عندما day يساوي 2، حيث الحالات من 1 إلى 5 تطبع "Weekday" ثم break، والحالتان 0 و6 تطبعان "Weekend". :: Weekday
+في عبارة switch أيام الأسبوع نفسها في Java: المخرج لليوم 6. :: Weekend
+في عبارة switch أيام الأسبوع نفسها في Java: المخرج لليوم 7 الذي لا يطابق أي حالة. :: لا شيء
+في عبارة switch الأشهر في كتاب Liang للغة Java عندما month = -3: المخرج. :: Invalid Month
+في عبارة switch الأشهر في كتاب Liang للغة Java: المخرج عندما month = 9. :: September
+في عبارة switch فئات السفن في كتاب Liang للغة Java: المخرج عندما sClass = 'B'. :: Battleship
+في عبارة switch فئات السفن في كتاب Liang للغة Java: المخرج عندما sClass = 'f'. :: Frigate
+في عبارة switch فئات السفن في كتاب Liang للغة Java: المخرج عندما sClass = 'Z'. :: Unknown ship class Z
+في Java: موضع قسم default في switch حسب العُرف. :: الأخير عادةً
+هل يجب أن تحتوي كل عبارة switch في Java على قسم default؟ :: لا، هو اختياري
+هل يعطي مترجم Java خطأً عند نسيان break في حالة من حالات switch؟ :: لا
+في Java: يجب أن تكون وسوم الحالات من هذا النوع من القيم المعروفة وقت الترجمة. :: ثوابت (تعابير ثابتة)
+في Java: هل يجوز أن يظهر وسم الحالة نفسه مرتين في switch واحدة؟ :: لا، خطأ تكرار وسم الحالة (duplicate case label)
+في Java: البرنامج الذي يسأل عشوائيًا "What is 7 + 9?" للتدرّب على الجمع. :: AdditionQuiz (أداة بسيطة لتعلم الرياضيات)
+في برنامج AdditionQuiz في كتاب Liang: تعطي (int)(System.currentTimeMillis() % 10) عددًا في هذا المدى. :: من 0 إلى 9 (رقم واحد)
+في Java: قيمة 10 > 5 && 3 > 4. :: false
+في Java: قيمة 10 > 5 || 3 > 4. :: true
+شرط Java الصحيح لـ "x بين 1 و100". :: x > 1 && x < 100 (أو باستخدام <=)
+في Java: قيمة 'a' < 'b'. :: true
+يستطيع منقِّح Java عرض هذه القائمة من استدعاءات الدوال الجارية حاليًا. :: مكدس الاستدعاءات (Call stack)
+من بين "trace into" و"step over" في المنقِّح: أيهما يدخل إلى الدالة المستدعاة؟ :: Trace into (step into)
+تفشل ترجمة المقارنة 5 = 5 في Java لأن = هو هذا العامل. :: الإسناد
+في Java: قيمة 7 % 2 == 1. :: true
+في مثال قابلية القسمة في كتاب Liang: المخرج للعدد 6 من الفرع if (% 2 == 0 && % 3 == 0). :: 6 is divisible by 2 and 3
+في Java: قيمة !(3 > 2). :: false
+في Java: ما اسم عبارة if داخل أخرى، كما في مخطط التدفق هذا؟ {img:fc-max3.svg} :: عبارة if متداخلة
+## 300
+في Java: قيمة 3 + 4 * 4 > 5 * (4 + 3) - 1. :: false
+في مثال الأسبقية في كتاب Liang 3 + 4 * 4 > 5 * (4 + 3) - 1: قيمة كل طرف. :: 19 و34
+في Java: قيمة true || false && false. :: true
+في Java: قيمة (true || false) && false. :: false
+في Java: من بين && و||، أيهما أعلى أسبقية؟ :: &&
+في Java: من بين ! و&&، أيهما أعلى أسبقية؟ :: !
+في Java: من بين العوامل العلائقية مثل < وعوامل التساوي مثل ==، أي المجموعتين أعلى أسبقية؟ :: العلائقية (<, <=, >, >=)
+في Java: العوامل ذات الأسبقية الأدنى في جدول Liang. :: عوامل الإسناد (=, +=, ...)
+في Java: تجميعية عوامل الإسناد. :: من اليمين إلى اليسار
+في Java: قيم a وb وc بعد int a, b, c; a = b = c = 5;. :: 5, 5, 5
+في Java: قيمة 2 * 3 % 4 بالتقييم من اليسار إلى اليمين. :: 2
+في Java: قيمة 10 - 4 - 3. :: 3
+في Java: قيمة (n % 2 == 0) ^ (n % 3 == 0) عندما n = 10. :: true
+في Java: قيمة (n % 2 == 0) ^ (n % 3 == 0) عندما n = 6. :: false
+في Java: قيمة (n % 2 == 0) ^ (n % 3 == 0) عندما n = 9. :: true
+في مثال Liang بلغة Java: الرسالة التي يطبعها اختبار XOR للعدد 9. :: 9 is divisible by 2 or 3, but not both
+هل 1900 سنة كبيسة حسب قاعدة Liang؟ :: لا
+هل 2100 سنة كبيسة حسب قاعدة Liang؟ :: لا
+هل 1600 سنة كبيسة حسب قاعدة Liang؟ :: نعم
+التعبير المنطقي في Java الذي يستخدمه Liang للسنة الكبيسة. :: (year % 4 == 0 && year % 100 != 0) || (year % 400 == 0)
+في Java: مخرج int x = 10; if (x > 5) print "A"; if (x > 8) print "B"; else print "C";. :: AB
+في Java: مخرج int x = 7; if (x > 5) print "A"; else if (x > 3) print "B"; else print "C";. :: A
+في Java: قيمة y بعد int y = 0, x = 5; if (x > 3); y++;. :: 1
+في Java: مخرج if (radius >= 0); { System.out.println("Area"); } عندما radius يساوي -1. :: Area
+أسلوب كتابة شيفرة Java الذي يجعل خطأ الفاصلة المنقوطة الشاردة بعد if أكثر احتمالًا. :: أسلوب الكتلة في السطر التالي (next-line)
+نصيحة Java: أعد كتابة if (even == true) بهذا الشكل. :: if (even)
+تحذير Java: العبارة if (even = true) تُترجم لكنها تفعل هذا. :: تسند true إلى even، فيكون الشرط صحيحًا دائمًا
+عبارة Java الأبسط لـ if (number % 2 == 0) even = true; else even = false;. :: boolean even = number % 2 == 0;
+في Java: مخرج switch (x) { case 1: print "a"; case 2: print "b"; break; case 3: print "c"; default: print "d"; } عندما x = 1. :: ab
+في عبارة switch نفسها في Java: المخرج عندما x = 3. :: cd
+في عبارة switch نفسها في Java: المخرج عندما x = 9. :: d
+في عبارة switch نفسها في Java: المخرج عندما x = 2. :: b
+في Java: قيمة x بعد int x = 5; x = x > 3 ? x * 2 : x / 2;. :: 10
+في Java: مخرج int n = 0; System.out.println(n > 0 ? "pos" : n < 0 ? "neg" : "zero");. :: zero
+في Java: مخرج int score = 85; System.out.println(score >= 90 ? "A" : score >= 80 ? "B" : "C");. :: B
+في Java: قيمة x بعد int x = 10; x = x > 5 ? x - 5 : x + 5;. :: 5
+في Java: قيمة 1 + 2 > 2 && 3 < 4. :: true
+في Java: قيمة 5 > 3 == true. :: true
+في Java: قيمة !(5 > 3) || 2 > 1. :: true
+لماذا لا تُترجم int x = 1; if (x = 5) { } في Java؟ :: int cannot be converted to boolean
+لماذا لا تُترجم 1 < x < 100 في Java؟ :: 1 < x قيمة boolean لا يمكن مقارنتها بـ 100
+في Java: فئة مؤشر كتلة الجسم (BMI) من جدول Liang لمؤشر 17. :: Underweight (نقص الوزن)
+في Java: فئة BMI من جدول Liang (أقل من 18.5، أقل من 25، أقل من 30، وإلا) لمؤشر 25. :: Overweight (زيادة الوزن)
+في Java: فئة BMI من جدول Liang لمؤشر 30. :: Obese (سمنة)
+في Java: مخرج int x = 15; System.out.println(x % 3 == 0 && x % 5 == 0 ? "FizzBuzz" : "No");. :: FizzBuzz
+في Java: الخطأ في if (x > 0) print("a"); print("b"); else print("c"); دون أقواس معقوصة. :: 'else' without 'if'
+في Java: أنواع محدِّد switch المذكورة في شرائح Liang. :: char, byte, short, int
+منذ Java 7: النوع المرجعي الذي يجوز أن يكون عليه تعبير switch أيضًا. :: String
+في Java: مخرج String s = "b"; switch (s) { case "a": print "A"; break; case "b": print "B"; break; }. :: B
+في Java: ماذا يحدث إذا لم يكن شرط العامل الثلاثي boolean، كما في int y = x ? 1 : 0; مع int x؟ :: خطأ ترجمة: int cannot be converted to boolean
+في Java: قيمة 10 > 5 == 3 < 4. :: true
+أي بنية Java تطابق مخطط التدفق هذا: if / else if / else، أم if واحدة؟ {img:fc-sign.svg} :: if / else if / else
+أي دالة من Math في Java تعطي نتيجة مخطط التدفق هذا نفسها؟ {img:fc-abs.svg} :: Math.abs
+## 400
+في Java: مخرج int i = 1, j = 2, k = 3; if (i > j) if (i > k) print "A"; else print "B"; دون أقواس معقوصة. :: لا شيء
+في Java: القاعدة التي تفسّر لماذا لا تطبع عبارة if تلك بلا أقواس شيئًا. :: ترتبط else بأقرب if في الكتلة نفسها
+في Java: مخرج int i = 1, j = 2, k = 3; if (i > j) { if (i > k) print "A"; } else print "B";. :: B
+في Java: مخرج int x = 0; if (x == 0) if (x > 5) print "A"; else print "B";. :: B
+في Java: قيمة c بعد int c = 0; boolean r = false & (++c > 0);. :: 1
+في Java: قيمة c بعد int c = 0; boolean r = false && (++c > 0);. :: 0
+في Java: قيمة c بعد int c = 0; boolean r = true | (++c > 0);. :: 1
+في Java: قيمة c بعد int c = 0; boolean r = true || (++c > 0);. :: 0
+في Java: الفرق بين & و&& على القيم المنطقية. :: & يقيّم الطرفين دائمًا؛ && قد يتخطى الأيمن
+في Java: قيمة int x = 0; (x != 0 && 10 / x > 1). :: false (لا تحدث أي قسمة)
+في Java: قيمة int x = 0; (x == 0 || 10 / x > 1). :: true (لا تحدث أي قسمة)
+في Java: ماذا يحدث مع int x = 0; (x != 0 & 10 / x > 1)؟ :: ArithmeticException: / by zero
+في Java: مخرج switch (5) { default: print "d"; case 1: print "1"; }. :: d1
+في Java: مخرج switch (2) { case 1: print "1"; default: print "d"; case 3: print "3"; }. :: d3
+في Java: مخرج int x = 3; switch (x * 2) { case 6: print "six"; case 7: print "seven"; break; case 8: print "eight"; }. :: sixseven
+في Java: مخرج int x = 2; switch (x) { case 1: print "one "; case 2: print "two "; case 3: print "three "; default: print "many"; }. :: two three many
+في Java: خطأ المترجم عند استخدام switch على متغير double. :: Selector type double is not allowed
+في Java: خطأ المترجم عند استخدام switch على متغير long. :: Selector type long is not allowed
+في Java: خطأ المترجم عند استخدام switch على متغير boolean. :: Selector type boolean is not allowed
+في Java: خطأ المترجم لـ case k: حيث k متغير int عادي. :: Constant expression required
+في Java: هل يمكن استخدام case K: عندما يكون K مصرّحًا عنه final int K = 2;؟ :: نعم، المتغير final ذو القيمة الثابتة يصلح
+في Java: مخرج boolean b = true; if (b = false) print "yes"; System.out.println(b);. :: false
+في Java: قيمتا a وb بعد int b = 2; int a = b += 3;. :: 5 و5
+في Java: قيمة (4 > 3) ^ (2 > 1) ^ (1 > 0). :: true
+في Java: قيمة y بعد int x = 4, y = x > 3 ? x++ : x--;. :: 4
+في Java: قيمة x بعد int x = 4, y = x > 3 ? x++ : x--;. :: 5
+في Java: خطأ المترجم لـ int x = 5; int y; if (x > 3) y = 1; System.out.println(y);. :: Variable y might not have been initialized
+في Java: قيمة 2 + 3 > 4 && 6 / 2 == 3. :: true
+في Java: قيمة (3 > 4) ^ (4 > 0). :: true
+في Java: ترتيب أسبقية ^ و&& و|| من الأعلى إلى الأدنى. :: ^ ثم && ثم ||
+في Java: العامل الأعلى أسبقية: * أم &&؟ :: *
+في Java: قيمة !false && false. :: false
+في Java: قيمة !(false && false). :: true
+قانون دي مورغان في Java: !(a && b) يساوي هذا. :: !a || !b
+قانون دي مورغان في Java: !(a || b) يساوي هذا. :: !a && !b
+تعبير Java المكافئ لـ !(x >= 1 && x <= 10). :: x < 1 || x > 10
+تعبير Java المكافئ لـ !(age > 18). :: age <= 18
+إلى جانب عبارة break، ما الذي يُنهي أيضًا عبارة switch في Java؟ :: الوصول إلى نهاية switch
+في Java: قيمة x بعد int x = 5; if (x > 2) x *= 2; if (x > 8) x -= 3;. :: 7
+في Java: قيمة x بعد int x = 5; if (x > 2) x *= 2; else if (x > 8) x -= 3;. :: 10
+في Java: مخرج int a = 7; if (a % 2 == 0) print "even"; else if (a % 3 == 0) print "three"; else print "other";. :: other
+في Java: مخرج char ch = 'b'; switch (ch) { case 'a': print 1; case 'b': print 2; case 'c': print 3; break; default: print 4; }. :: 23
+في Java: أقل عدد من الاختبارات يلزم لتغطية كل فرع من if-else if-else ذات ثلاثة فروع. :: 3
+في Java: لماذا لا تحتاج if (x > 0 && x < 10 || x == 20) أقواسًا إضافية لتعني (x > 0 && x < 10) || x == 20؟ :: && أعلى أسبقية من ||
+في Java: مخرج int t = 25; System.out.println(t > 30 ? "hot" : t > 20 ? "warm" : "cold");. :: warm
+في Java: قيمة x بعد int x = 1; x += x > 0 ? 10 : 20;. :: 11
+في Java: أسبقية العامل الثلاثي ?: مقارنةً بـ ||. :: أدنى من || وأعلى من الإسناد
+في Java: نتيجة 5 > 3 > 1. :: خطأ ترجمة: لا يمكن مقارنة boolean بالعدد 1
+في Java: مخرج System.out.println(1 > 0 ? 1 : 2.0);. :: 1.0
+في Java: قيمة 'Z' < 'a'. :: true
+اكتب عبارة Java واحدة بالعامل الشرطي تطبع ما يطبعه مخطط التدفق هذا. {img:fc-pass.svg} :: System.out.println(mark >= 50 ? "Pass" : "Fail");
+## 500
+في Java: مخرج int x = 5, y = 10; boolean z = x > 3 && y++ > 10 || ++x > 5; ثم طباعة z وx وy. :: true 6 11
+في Java: قيمتا x وy بعد int x = 1, y = 1; boolean z = x++ > 1 && y++ > 1;. :: x = 2, y = 1
+في Java: قيمتا x وy بعد int x = 1, y = 1; boolean z = x++ >= 1 || y++ > 1;. :: x = 2, y = 1
+في Java: قيمة z بعد int x = 1, y = 1; boolean z = ++x > 1 & ++y > 2;. :: false (وتصبح y مساوية 2)
+في Java: مخرج int x = 1; if (x == 0) if (x > 5) print "A"; else print "B";. :: لا شيء
+في Java: مخرج int x = 1; if (x == 0) { if (x > 5) print "A"; } else print "B";. :: B
+في Java: قيمة a بعد int a = 2; switch (a) { case 1: a++; case 2: a++; case 3: a++; }. :: 4
+في Java: قيمة a بعد int a = 1; switch (a) { case 1: a++; case 2: a++; break; case 3: a++; }. :: 3
+في Java: قيمة a بعد int a = 3; switch (a) { default: a = 0; case 1: a += 10; }. :: 10
+في Java: قيمة a بعد int a = 1; switch (a) { default: a = 0; case 1: a += 10; }. :: 11
+في Java: مخرج switch ('A' + 1) { case 'B': print "B"; break; default: print "?"; }. :: B
+في Java: مخرج int x = 3; if (x > 2) if (x > 4) print "A"; else print "B"; else print "C";. :: B
+في Java: مخرج int x = 1; if (x > 2) if (x > 4) print "A"; else print "B"; else print "C";. :: C
+في Java: قيمة b بعد int a = 5, b = 0; if (a > 3 || (b = 7) > 0) { }. :: 0
+في Java: قيمة b بعد int a = 1, b = 0; if (a > 3 || (b = 7) > 0) { }. :: 7
+في Java: قيمة b بعد int a = 1, b = 0; if (a > 3 && (b = 7) > 0) { }. :: 0
+في Java: قيمة b بعد int a = 1, b = 0; if (a > 3 & (b = 7) > 0) { }. :: 7
+في Java: قيمة y بعد int x = 5, y = 0; y = x > 3 ? x < 10 ? 1 : 2 : 3;. :: 1
+في Java: قيمة y بعد int x = 12, y = 0; y = x > 3 ? x < 10 ? 1 : 2 : 3;. :: 2
+في Java: مخرج int day = 0; switch (day) { case 0: case 6: print "Weekend"; default: print "!"; }. :: Weekend!
+في Java: قيمة count بعد int count = 0, x = 6; if (x % 2 == 0) count++; if (x % 3 == 0) count++; if (x % 6 == 0) count++;. :: 3
+في Java: قيمة count بعد int count = 0, x = 6; if (x % 2 == 0) count++; else if (x % 3 == 0) count++; else if (x % 6 == 0) count++;. :: 1
+في Java: مخرج int x = 4; x = x++ + (x > 4 ? 10 : 20); System.out.println(x);. :: 14
+في Java: مخرج System.out.println(false ? 1 : 'a');. :: a
+في Java: مخرج int i = 0; System.out.println(i++ == 0 ? i : -i);. :: 1
+في Java: قيمة i بعد int i = 0; boolean b = (i++ > 0) == (i++ > 0);. :: 2
+في Java: قيمة b بعد int i = 0; boolean b = (i++ > 0) == (i++ > 0);. :: false
+في Java: قيمة !(true ^ false) || false && true. :: false
+في Java: قيمة true ^ true && false. :: false
+في Java: قيمة (true ^ true) && false. :: false
+في Java: قيمة true ^ false && false، التي تبيّن أن ^ أعلى أسبقية من &&. :: false
+في Java: مخرج int x = 10; x = x++ > 10 ? x : -x; System.out.println(x);. :: −11
+في Java: تفشل قاعدة السنة الكبيسة مع 1900 إذا اختبرت year % 4 == 0 فقط؛ ما الإجابة الخاطئة التي تعطيها؟ :: سنة كبيسة (true)
+في Java: مخرج String s = "Hi"; switch (s) { case "hi": print 1; break; default: print 2; }. :: 2 (وسوم الحالة النصية حساسة لحالة الأحرف)
+في Java: مخرج int x = 4; switch (x % 3) { case 0: print "zero"; case 1: print "one"; case 2: print "two"; }. :: onetwo
+في Java: مخرج int x = 9; switch (x % 3) { case 0: print "zero"; case 1: print "one"; break; case 2: print "two"; }. :: zeroone
+في Java: قيمة x بعد int x = 5; x = x > 5 ? 1 : x == 5 ? 2 : 3;. :: 2
+في Java: قيمة 3 > 2 == 2 > 1 == true. :: true
+في Java: قيمة 5 + 3 > 7 ^ 2 * 2 > 4. :: true
+في Java: مخرج int a = 3, b = 3; if (a == b) if (a > 3) print "X"; else print "Y"; else print "Z";. :: Y
+من بين 2096 و2100 و2104: السنة التي تقول قاعدة Liang إنها ليست كبيسة. :: 2100
+من بين كل السنوات من 1900 إلى 2000 شاملةً: كم سنة تعدّها قاعدة Liang كبيسة؟ :: 25
+في Java: قيمة y بعد int x = -3, y; y = x < 0 ? -x : x; y = y > 2 ? y * y : y;. :: 9
+في Java: قيمة ok بعد int a = 5; boolean ok = a > 0 & a++ < 6 & a++ < 6;. :: false
+في Java: قيمة a بعد int a = 5; boolean ok = a > 0 & a++ < 6 & a++ < 6;. :: 7
+في Java: قيمة a بعد int a = 5; boolean ok = a > 0 && a++ < 6 && a++ < 6;. :: 7
+في Java: قيمة a بعد int a = 5; boolean ok = a < 0 && a++ < 6 && a++ < 6;. :: 5
+في Java: مخرج int m = 2; switch (m) { case 1: case 3: print 31; break; case 2: print 28; case 4: print 30; break; }. :: 2830
+في Java: مخرج char g = 'C'; switch (g) { case 'A': case 'B': print "pass"; break; case 'C': print "ok"; default: print "?"; }. :: ok?
+في Java: قيمة 10 % 3 == 1 ? 10 / 3 : 10 % 3. :: 3

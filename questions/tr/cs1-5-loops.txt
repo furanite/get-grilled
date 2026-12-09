@@ -1,0 +1,266 @@
+# Turkish for cs1-5-loops.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: CS1: Döngüler
+## 100
+Java'da bir koşul doğru kaldığı sürece bir deyim bloğunu tekrarlayan yapı. :: Döngü
+Java'da bir döngü gövdesinin tek bir kez çalıştırılması. :: Yineleme (iterasyon)
+Java'da bir döngünün tekrarladığı deyimler. :: Döngü gövdesi
+Java'da döngünün yeniden çalışıp çalışmayacağına karar veren Boolean ifade. :: Döngü devam koşulu
+while (condition) { body } biçiminde yazılan Java döngüsü. :: while döngüsü
+Java'da gövdesi her zaman en az bir kez çalışan döngü. :: do-while döngüsü
+Java'da başlangıç eylemi, devam koşulu ve her yinelemeden sonraki eylemin hepsi tek başlıkta olan döngü. :: for döngüsü
+Java'da bir döngüden hemen çıkan anahtar kelime. :: break
+Java'da o anki yinelemeyi bitirip bir sonrakine geçen anahtar kelime. :: continue
+Java'da koşulu hiçbir zaman false olmayan döngü. :: Sonsuz döngü
+Java'da başka bir döngünün gövdesine yerleştirilmiş döngü. :: İç içe döngü
+Java'da for döngüsü başlığının, döngü başlamadan yalnızca bir kez çalışan ilk kısmı. :: Başlangıç eylemi
+Java'da for döngüsü başlığının, her geçişten sonra çalışan üçüncü kısmı. :: Her yinelemeden sonraki eylem
+Java'da count++ ifadesinde count'a 1 ekleyen operatör. :: Artırma operatörü (++)
+Java'da count-- ifadesinde count'tan 1 çıkaran operatör. :: Azaltma operatörü (--)
+Java'da verinin sonunu işaret edip döngüyü durduran özel girdi değeri. :: Gözcü değer (sentinel value)
+Veri sonunu gösteren özel bir değeri okuyunca duran Java döngüsü. :: Gözcü denetimli döngü (sentinel-controlled loop)
+Java'da tekrar sayısı önceden bilindiğinde slaytların önerdiği döngü. :: for döngüsü
+Java'da tekrar sayısı bilinmediğinde slaytların önerdiği döngü. :: while döngüsü
+Java'da bir do-while deyimini, koşulundan hemen sonra bitirmesi gereken noktalama işareti. :: Noktalı virgül
+Java'da int count = 0; while (count < 100) { System.out.println("Welcome to Java!"); count++; } kodunda "Welcome to Java!" kaç kez yazdırılır? :: 100
+Java'da count 0'dan başlayıp while (count < 2) kullanan slayt izlemesinde "Welcome to Java!" kaç kez yazdırılır? :: 2
+Java'da slaytlardaki count gibi, bir döngünün kaç kez çalıştığını sayan değişken. :: Sayaç (döngü kontrol değişkeni)
+Java'da count 0'dan başlayıp her geçişte 1 artarsa while (count < 2) döngüsü bittiğinde count'un değeri. :: 2
+Java'da for ( ; ; ) gibi devam koşulu boş bırakılmış bir for döngüsü ne yapar? :: Sonsuza dek döner (koşul örtük olarak true)
+Java'da karışıklığı önlemek için slaytların for ( ; ; ) yerine önerdiği while döngüsü. :: while (true)
+Java'da bir döngü devam koşulunun sahip olması gereken veri tipi. :: boolean
+Java'da while, do-while ve for döngü biçimlerinin ifade gücü bakımından ___ olduğu söylenir. :: Eşdeğer
+Java'da döngü içinde değerleri toplayan ve genelde 0'dan başlayan değişken. :: Biriktirici (toplam, accumulator)
+Java'da for (int i=0; i<10; i++) satırının hemen ardından konan noktalı virgülün yol açtığı hata türü. :: Mantık hatası
+Koşulunu gövdeden sonra sınadığı için do-while'ın döngü türü. :: Sonradan sınamalı döngü (post-test)
+Koşulu gövdeden önce sınadıkları için while ve for'un döngü türü. :: Önceden sınamalı döngü (pre-test)
+Java'da bir do-while döngüsünün en başına yazılan anahtar kelime. :: do
+Java'da slayt programlarının satır sayısını klavyeden okumak için kullandığı sınıf. :: Scanner
+Java'da piramit programının bir int okumak için kullandığı Scanner metodu. :: nextInt()
+Java'da desen çizen iç döngüde kullanılan, yıldız yazdırıp aynı satırda kalan metot. :: System.out.print
+Java'da bir sıra yıldız yazıldıktan sonra yalnızca yeni satıra geçen çağrı. :: System.out.println()
+Java'da desen çizen iç içe döngülerde dış döngünün genellikle denetlediği şey. :: Satırlar
+Java'da desen çizen iç içe döngülerde iç döngünün genellikle denetlediği şey. :: Her satırdaki karakterler (sütunlar)
+Java döngü vaka çalışmasındaki GCD kısaltmasının anlamı. :: En Büyük Ortak Bölen (EBOB)
+Java'daki PrimeNumber programının sınadığı, 1'den büyük ve pozitif bölenleri yalnızca 1 ve kendisi olan tam sayı. :: Asal sayı
+Java'da slaytların döngü koşulunda asla eşitlik için karşılaştırılmaması gerektiğini söylediği değerler. :: Kayan noktalı değerler (double, float)
+Java'da while (item != 0) içinde kullanılan "eşit değil" operatörü. :: !=
+Java'da for (int i = 0; ...) biçiminde tanımlanan bir değişkenin kullanılabildiği yer. :: Yalnızca döngünün içinde
+Slaytlardaki GUI gözcü döngüsünde "Continue?" diye soran JOptionPane metodu. :: showConfirmDialog
+Slaytlardaki onay penceresi döngüsünü çalışır durumda tutan JOptionPane sabiti. :: JOptionPane.YES_OPTION
+Java'da döngü içinde item'ı sum'a ekleyen kısa operatör: sum ___ item. :: +=
+Java'da bir döngüyü elle, adım adım, her değişkenin değerini yazarak izlemek. :: İzleme (tracing)
+Java'da bir for döngüsü başlığında noktalı virgülle ayrılmış kısım sayısı. :: 3
+Java'da for (int i = 0; i < 10; i++) döngüsünün gövdesi kaç kez çalışır? :: 10
+10.000 dolarlık öğrenim ücretinin yılda %7 artışla kaç yılda iki katına çıkacağını soran Java vaka çalışması. :: FutureTuition (gelecekteki öğrenim ücretini tahmin)
+## 200
+Java'da şunun çıktısı: int i = 0; while (i < 3) { System.out.print(i); i++; }. :: 012
+Java'da şunun çıktısı: for (int i = 1; i <= 5; i++) System.out.print(i);. :: 12345
+Java'da şunun çıktısı: for (int i = 5; i > 0; i--) System.out.print(i);. :: 54321
+Java'da şunun çıktısı: for (int i = 0; i < 10; i += 2) System.out.print(i);. :: 02468
+Java'da for (int i = 1; i < 100; i++) döngüsünün gövdesi kaç kez çalışır? :: 99
+Java'da int sum = 0; for (int i = 1; i <= 10; i++) sum += i; sonrasında sum'ın değeri. :: 55
+Java'da int n = 10; do { n++; } while (n < 5); gövdesini kaç kez çalıştırır? :: 1
+Java'da int n = 10; while (n < 5) { n++; } gövdesini kaç kez çalıştırır? :: 0
+Java'da şunun çıktısı: int i = 0; do { System.out.print(i); i++; } while (i < 3);. :: 012
+Java'da şunun çıktısı: for (int i = 0; i < 5; i++) { if (i == 3) break; System.out.print(i); }. :: 012
+Java'da şunun çıktısı: for (int i = 0; i < 5; i++) { if (i == 3) continue; System.out.print(i); }. :: 0124
+Java'da int i; for (i = 0; i < 100; i++) { } bittikten sonra i'nin değeri. :: 100
+Java'da slaytların ikinci EBOB örneği olan 16 ile 24'ün en büyük ortak böleni. :: 8
+Java'da slaytların ilk EBOB örneği olan 4 ile 2'nin en büyük ortak böleni. :: 2
+Java'da iki pozitif tam sayının her zaman ortak böleni olan, EBOB döngüsündeki güvenli başlangıç değeri. :: 1
+Java'daki PrimeNumber probleminde adı geçen ilk dört asal sayı. :: 2, 3, 5, 7
+Java'da slaytlardaki PrimeNumber programının gösterdiği toplam asal sayı adedi. :: 50
+Java'da PrimeNumber programının her satıra yazdığı asal sayı adedi. :: 10
+Java'da slaytlardaki FutureTuition döngüsünde öğrenim ücretinin her yıl çarpıldığı sayı. :: 1.07
+Java'da slaytlardaki while döngüsü izlemesinde count < 2 koşulunun toplam kaç kez sınandığı. :: 3
+Java'da slaytlardaki piramit programında, for (int i = 0; i <= n; i++) for (int j = 0; j <= i; j++), n = 3 iken son satırdaki yıldız sayısı. :: 4
+Java'da slaytlardaki piramit programının n = 3 iken yazdırdığı satır sayısı. :: 4
+Java'da for (int i = 0; i < 3; i++) for (int j = 0; j < 4; j++) içinde iç gövdenin toplam çalışma sayısı. :: 12
+Java'da kullanıcının seçimi sınanmadan önce en az bir kez gösterilmesi gereken bir menü için en uygun döngü. :: do-while
+Java'da şunun çıktısı: int x = 1; while (x < 20) x *= 2; System.out.print(x);. :: 32
+Java'da int f = 1; for (int i = 1; i <= 5; i++) f *= i; sonrasında f'nin değeri. :: 120
+Java'da for (int i = 0; i < 10; i++); { System.out.println("Hi"); } kodunda "Hi" kaç kez yazdırılır? :: 1
+Java'da int i = 0; while (i < 10); { i++; } ne yapar? :: Sonsuza dek döner (noktalı virgül boş gövdedir)
+Java'da şunun çıktısı: int count = 3; while (count > 0) { System.out.print(count + " "); count--; }. :: 3 2 1
+Java'da for (int i = 10; i >= 0; i -= 2) gövdesini kaç kez çalıştırır? :: 6
+Java'da şunun çıktısı: for (char c = 'a'; c <= 'e'; c++) System.out.print(c);. :: abcde
+Java'da int sum = 0; int i = 1; while (i <= 5) { sum += i * i; i++; } sonrasında sum'ın değeri. :: 55
+Java'da döngü gövdesinin yalnızca döngüden değil, bütün metottan çıkmak için kullanabileceği anahtar kelime. :: return
+Java'da slaytlardaki for (int i = 1; i < 100; System.out.println(i++)); döngüsünün yazdırdığı son sayı. :: 99
+Java'da slaytlardaki for (int i = 0, j = 0; (i + j < 10); i++, j++) döngüsünün yineleme sayısı. :: 5
+Java'da şunun çıktısı: int n = 1234, s = 0; while (n > 0) { s += n % 10; n /= 10; } System.out.print(s);. :: 10
+Java'da int n = 98765, c = 0; while (n > 0) { n /= 10; c++; } sonrasında c'nin son değeri. :: 5
+Java'da şunun çıktısı: for (int i = 1; i <= 10; i++) if (i % 3 == 0) System.out.print(i);. :: 369
+Java'da şunun çıktısı: int i = 10; do { System.out.print(i); i++; } while (i < 5);. :: 10
+Java'da iki döngü koşulunu, ikisinin de doğru olması gerekecek şekilde birleştiren operatör. :: &&
+Java'da bir gözcü döngüsünün, döngü içi dışında değer okuması gereken diğer yer. :: Döngüden önce (ilk okuma, priming read)
+Java'da bir döngünün bir kez fazla veya bir kez eksik çalışması hatası. :: Bir eksik/bir fazla hatası (off-by-one error)
+Java'da int sum = 0; for (int i = 2; i <= 10; i += 2) sum += i; sonrasında sum'ın değeri. :: 30
+Java'da şunun çıktısı: int k = 0; while (k < 5) k += 2; System.out.print(k);. :: 6
+Java'da şunun çıktısı: for (int i = 0; i < 3; i++) System.out.print("ab");. :: ababab
+Java'da slaytlardaki yükselen Omar üçgeni programının yazdırdığı ilk satırda "Omar" kelimesinin geçme sayısı. :: 1
+Java'da int p = 1; for (int i = 1; i <= 4; i++) p *= 2; sonrasında p'nin değeri. :: 16
+Java'da bir while döngüsünün bitebilmesi için gövdesinde değişmesi gereken şey. :: Döngü değişkeni, koşul false olacak şekilde
+Java'daki FutureTuition'da 10.000 dolardan başlayıp %7 artışla bir yıl sonraki öğrenim ücreti. :: $10,700
+Java'da şunun çıktısı: int i = 0; while (i < 4) { i++; System.out.print(i); }. :: 1234
+Gövdeyi sınamadan önce çalıştıran bu akış şemasına hangi Java döngüsü karşılık gelir? {img:fc-dowhile.svg} :: do-while
+Hiçbir zaman "Done" yazdırmayan bu akış şemasındaki hatanın adı. {img:fc-forever.svg} :: Sonsuz döngü
+## 300
+Java'da for (int i = 1; i <= 1000; i *= 10) gövdesini kaç kez çalıştırır? :: 4
+Java'da int n = 100; while (n > 1) n /= 2; gövdesini kaç kez çalıştırır? :: 6
+Java'da şunun çıktısı: for (int i = 1; i <= 4; i++) { for (int j = 1; j <= i; j++) System.out.print(j); System.out.print(" "); }. :: 1 12 123 1234
+Java'da slaytlardaki programın (önce yükselen, sonra alçalan üçgen) n = 2 iken yazdırdığı toplam "Omar" kelimesi sayısı. :: 12
+Java'da slaytlardaki Omar programının (önce yükselen, sonra alçalan üçgen) n = 2 iken yazdırdığı satır sayısı. :: 6
+Java'da slaytlardaki piramit programının, for (int i = 0; i <= n; i++) for (int j = 0; j <= i; j++), n = 4 iken yazdırdığı toplam yıldız. :: 15
+Java'da FutureTuition'ın, yılda %7 artan 10.000 doların en az 20.000 dolara ulaşması için bulduğu yıl sayısı. :: 11
+Java'da 1 + 2 + ... + 100 toplamını yapan bir döngünün sonucu. :: 5050
+Java'da k döngüsü yöntemiyle bulunan 125 ile 2525'in en büyük ortak böleni. :: 25
+Java'da 36 ile 48'in en büyük ortak böleni. :: 12
+Java'da PrimeNumber çıktısının ilk satırındaki son sayı olan 10. asal sayı. :: 29
+Java'da PrimeNumber'ın yazdırdığı son sayı olan 50. asal sayı. :: 229
+Java'da şunun çıktısı: int i = 0; while (i++ < 3) System.out.print(i);. :: 123
+Java'da şunun çıktısı: int i = 0; while (++i < 3) System.out.print(i);. :: 12
+Java'da şunun çıktısı: for (int i = 0; i < 6; i++) { if (i % 2 == 0) continue; System.out.print(i); }. :: 135
+Java'da şunun çıktısı: int i = 0; for (; i < 10; i += 3); System.out.print(i);. :: 12
+Java'da şunun çıktısı: int sum = 0; for (int i = 1; i <= 10; i++) { if (sum > 10) break; sum += i; } System.out.print(sum);. :: 15
+Java'da şunun çıktısı: int n = 5; while (n-- > 0) System.out.print(n);. :: 43210
+Java'da int count = 0; for (int i = 0; i < 5; i++) for (int j = i; j < 5; j++) count++; sonrasında count'un değeri. :: 15
+Java'da şunun çıktısı: int x = 0; do { x += 3; } while (x < 10); System.out.print(x);. :: 12
+Java'da şunun çıktısı: for (int i = 1; i < 50; i *= 3) System.out.print(i + " ");. :: 1 3 9 27
+Java'da int n = 1230, r = 0; while (n > 0) { r = r * 10 + n % 10; n /= 10; } sonrasında r'nin değeri. :: 321
+Java'da iç içe döngülerle yapılan 9'a 9'luk çarpım tablosunun yazdırdığı çarpım sayısı. :: 81
+Java'da şunun çıktısı: int a = 0, b = 1; for (int i = 0; i < 6; i++) { int t = a + b; a = b; b = t; } System.out.print(a);. :: 8
+Java'da slaytlardaki for (int i = 1; i < 100; System.out.println(i++)); döngüsünde i'nin artırıldığı yer. :: Her yinelemeden sonraki eylem kısmında (println(i++))
+Java'da slaytlardaki double item = 1; while (item != 0) { sum += item; item -= 0.1; } döngüsünün hiç durmayabilmesinin nedeni. :: 0.1 tam saklanamaz, item hiçbir zaman tam 0 olmayabilir
+Java'da kayan noktalı döngü hatalarından kaçınmak için double yerine kullanılması gereken döngü kontrol değişkeni. :: Tam sayı sayaç
+Java'da for (int i = 0; i <= 20; i += 4) gövdesini kaç kez çalıştırır? :: 6
+Java'da şunun çıktısı: int i = 1; while (i <= 10) { System.out.print(i); i += 4; }. :: 159
+Java'da şunun çıktısı: for (int i = 3; i >= 1; i--) for (int j = 1; j <= 2; j++) System.out.print(i);. :: 332211
+Java'da for (int i = 1; i <= 5; i++) for (int j = 1; j <= i; j++) içinde iç gövdenin toplam çalışma sayısı. :: 15
+Java'da int i = 1; do { i *= 2; } while (i < 100); gövdesini kaç kez çalıştırır? :: 7
+Java'da for (int i = 1; i * i <= 50; i++) System.out.print(i * i + " "); kodunun yazdırdığı son sayı. :: 49
+Java'da int s = 0; for (int i = 1; i <= 9; i += 2) s += i; sonrasında s'nin değeri. :: 25
+Java'da şunun çıktısı: for (int i = 0; i < 3; i++) { for (int j = 0; j < 3; j++) { if (j == 1) break; System.out.print(i); } }. :: 012
+Java'da şunun çıktısı: for (int i = 0; i < 3; i++) { for (int j = 0; j < 3; j++) { if (j == 1) continue; System.out.print(j); } }. :: 020202
+Java'da int x = 64; while (x != 1) x /= 2; gövdesini kaç kez çalıştırır? :: 6
+Java'da int count = 0; for (int i = 1; i <= 100; i++) if (i % 7 == 0) count++; sonrasında count'un değeri. :: 14
+Java'da şunun çıktısı: int n = 6; int f = 1; while (n > 1) { f *= n; n -= 2; } System.out.print(f);. :: 48
+Java'da int c = 0; for (int i = 1; i <= 24; i++) if (24 % i == 0) c++; sonrasında c'nin değeri. :: 8
+Java'da şunun çıktısı: int n = 13; while (n > 0) { System.out.print(n % 2); n /= 2; }. :: 1011
+Java'da şunun çıktısı: for (int i = 1; i <= 5; i++) System.out.print(i % 2 == 0 ? "E" : "O");. :: OEOEO
+Java'da int x = 10; for (int i = 0; i < 3; i++) x -= i; sonrasında x'in değeri. :: 7
+Java'da for (int i = 100; i > 0; i -= 7) gövdesini kaç kez çalıştırır? :: 15
+Java'daki GuessNumberUsingBreak programının tahmin doğru olunca while (true) döngüsünden çıkmak için kullandığı deyim. :: break
+Java'daki FutureTuition'da 10.000 dolardan başlayıp %7 artışla iki yıl sonraki öğrenim ücreti. :: $11,449
+Java'da şunun çıktısı: int i = 5; do { System.out.print(i); i -= 2; } while (i > 0);. :: 531
+Java'da şunun çıktısı: String s = ""; for (int i = 0; i < 3; i++) s = i + s; System.out.print(s);. :: 210
+Java'daki TestSum serisi 0.01 + 0.02 + ... + 1.0'ın tam olarak vermesi gereken toplam. :: 50.5
+Java'da bir sayıyı basamak basamak ayıran döngüde n % 10 ifadesinin verdiği şey. :: n'nin son basamağı
+Java'da şunun çıktısı: int i = 0; do { i++; } while (i < 0); System.out.print(i);. :: 1
+Bu akış şemasına karşılık gelen Java for döngüsü başlığını yazın. {img:fc-count5.svg} :: for (int i = 1; i <= 5; i++)
+## 400
+Java'da şunun çıktısı: int i = 0; do { i += 2; } while (i < 7); System.out.print(i);. :: 8
+Java'da for (int i = 0, j = 10; i < j; i++, j--) döngüsünün yineleme sayısı. :: 5
+Java'da şunun çıktısı: for (int i = 1; i <= 3; i++) for (int j = 1; j <= 3; j++) if (i == j) System.out.print(i * j);. :: 149
+Java'da slaytlardaki yükselen-sonra-alçalan üçgen programının n = 3 iken yazdırdığı toplam "Omar" kelimesi sayısı. :: 20
+Java'da TestSum döngüsünün, for (float i = 0.01f; i <= 1.0f; i = i + 0.01f) sum += i;, yuvarlama yüzünden ekleyemediği değer. :: 1.0 (son terim)
+Java'da ders kitabının TestSum döngüsündeki kayan nokta sorunu için verdiği çözüm. :: Döngüyü bir tam sayı sayaçla denetlemek
+Java'daki FutureTuition'da 10.000 dolardan başlayıp yılda %7 artışla 10 yıl sonraki tutar, en yakın dolara yuvarlanmış. :: $19,672
+Java'da şunun çıktısı: int x = 0; for (int i = 0; i < 5; i++) for (int j = 0; j < i; j++) x++; System.out.print(x);. :: 10
+Java'da şunun çıktısı: int n = 10; while (n > 0) { n -= 3; } System.out.print(n);. :: -2
+Java'da şunun çıktısı: int i = 0; for (System.out.print("A"); i < 2; System.out.print("C")) { System.out.print("B"); i++; }. :: ABCBC
+Java'da şunun çıktısı: int i = 10; while (i > 0) { if (i % 4 == 0) break; i--; } System.out.print(i);. :: 8
+Java'da for (int i = 0; i < 4; i++) for (int j = 0; j < 4; j++) { if (j > i) break; System.out.print("Hi"); } kodunda "Hi" kaç kez yazdırılır? :: 10
+Java'da şunun çıktısı: int s = 0; for (int i = 1; i <= 10; i++) { if (i % 2 == 0) continue; if (i > 7) break; s += i; } System.out.print(s);. :: 16
+Java'da 1071 ile 462'nin en büyük ortak böleni. :: 21
+Java'da PrimeNumber çıktısının (satır başına 10 asal) ikinci satırındaki ilk asal sayı. :: 31
+Java'da 100'den küçük asal sayıların adedi. :: 25
+Java'da şunun çıktısı: int x = 5; do { x--; } while (x > 10); System.out.print(x);. :: 4
+Java'da for (double d = 0; d < 1.0; d += 0.25) döngüsünün yineleme sayısı. :: 4
+Java'da a = 48 ve b = 18 ile Öklid döngüsü while (b != 0) { int t = b; b = a % b; a = t; } bittikten sonra a'nın değeri. :: 6
+Java'da Öklid döngüsü while (b != 0) { int t = b; b = a % b; a = t; } a = 48, b = 18 için kaç yineleme yapar? :: 3
+Java'da şunun çıktısı: for (int i = 1; i <= 16; i *= 2) System.out.print(i + ",");. :: 1,2,4,8,16,
+Java'da şunun çıktısı: int i = 1, s = 0; while (s < 20) { s += i; i += 2; } System.out.print(i);. :: 11
+Java'da şunun çıktısı: int count = 0; for (int i = 2; i <= 30; i++) { boolean p = true; for (int d = 2; d * d <= i; d++) if (i % d == 0) p = false; if (p) count++; } System.out.print(count);. :: 10
+Java'da şunun çıktısı: for (int i = 0; i < 4; i++) { for (int j = 0; j < 4 - i; j++) System.out.print("*"); System.out.print("|"); }. :: ****|***|**|*|
+Java'da int k = 0; for (int i = 1; i <= 100; i *= 2) k++; sonrasında k'nin değeri. :: 7
+Java'da şunun çıktısı: int i = 0; while (true) { if (i * i > 30) break; i++; } System.out.print(i);. :: 6
+Java'da şunun çıktısı: String s = "Java"; for (int i = s.length() - 1; i >= 0; i--) System.out.print(s.charAt(i));. :: avaJ
+Java'da şunun çıktısı: int r = 0; for (int i = 1; i <= 5; i++) r += (i % 2 == 0) ? -i : i; System.out.print(r);. :: 3
+Java'da for (int i = 0, j = 0; i + j < 10; i++, j += 2) döngüsünün yineleme sayısı. :: 4
+Java'da şunun çıktısı: int a = 1; for (int i = 0; i < 5; i++) a = a * 2 + 1; System.out.print(a);. :: 63
+Java'da for (int i = 1; i <= 3; i++) { for (int j = 3; j > i; j--) System.out.print(" "); for (int k = 1; k <= i; k++) System.out.print("*"); System.out.println(); } kodunun ilk satırında yıldızdan önceki boşluk sayısı. :: 2
+Java'da şunun çıktısı: int i = 3; while (i --> 0) System.out.print(i);. :: 210
+Java'da n 6'dan başlarken while (n != 1) { n = (n % 2 == 0) ? n / 2 : 3 * n + 1; } döngüsünün geçiş sayısı. :: 8
+Java'da şunun çıktısı: int x = 1; for (int i = 1; i <= 3; i++) x += x; System.out.print(x);. :: 8
+Java'da şunun çıktısı: int i; for (i = 0; i < 5; i++) { if (i == 2) { i += 2; } } System.out.print(i);. :: 5
+Java'da şunun çıktısı: int c = 0; for (int i = 1; i <= 3; i++) for (int j = 1; j <= 3; j++) for (int k = 1; k <= 3; k++) c++; System.out.print(c);. :: 27
+Java'da şunun çıktısı: int s = 0, i = 0; do { s += i; i += 3; } while (i <= 9); System.out.print(s);. :: 18
+Java'da şunun çıktısı: int x = 100; int c = 0; while (x >= 1) { x /= 3; c++; } System.out.print(c);. :: 5
+Java'da şunun çıktısı: for (int i = 0; i < 5; i++) { System.out.print(i); i++; }. :: 024
+Java'da 1000'den küçük mükemmel sayıların (kendi öz bölenlerinin toplamına eşit) adedi. :: 3 (6, 28, 496)
+Java'da şunun çıktısı: long f = 1; for (int i = 1; i <= 10; i++) f *= i; System.out.print(f);. :: 3628800
+Java'da şunun çıktısı: int sum = 0; for (int i = 1; i <= 100; i++) if (i % 3 == 0 || i % 5 == 0) sum += i; System.out.print(sum);. :: 2418
+Java'da şunun çıktısı: int a = 10, b = 0; while (a > b) { a--; b++; } System.out.print(a + " " + b);. :: 5 5
+Java'da şunun çıktısı: for (int i = 1, j = 10; i < j; i *= 2, j -= 2) System.out.print(i + j + " ");. :: 11 10 10
+Java'da for (int i = 0; i < 5; i++) for (int j = 0; j < 5; j++) if ((i + j) % 2 == 0) System.out.print("x"); kodunda "x" kaç kez yazdırılır? :: 13
+Java'da şunun çıktısı: int n = 0; for (int i = 10; i > 0; i /= 2) n++; System.out.print(n);. :: 4
+Java'da şunun çıktısı: int i = 0; while (i < 10) { i++; if (i % 3 != 0) continue; System.out.print(i); }. :: 369
+Java'da 10000 * Math.pow(1.07, n) değerinin en az 15000 olduğu en küçük tam yıl sayısı n. :: 6
+Java'da şunun çıktısı: int t = 0; for (int i = 1; i <= 4; i++) t = t * 10 + i; System.out.print(t);. :: 1234
+Java'da şunun çıktısı: int x = 2; while (x < 1000) x = x * x; System.out.print(x);. :: 65536
+Java'da iç içe döngülerle yapılan 9'a 9'luk çarpım tablosundaki 81 çarpımın toplamı. :: 2025
+Bu akış şemasındaki döngüyü I'nın hangi değeri bitirir? {img:fc-sum10.svg} :: 11
+## 500
+Java'da for (int i = 0; i < 10; i--) gövdesini kaç kez çalıştırır? :: 2,147,483,649 (ancak i taşınca durur)
+Java'da şunun çıktısı: double item = 1, sum = 0; int n = 0; while (item > 0) { sum += item; item -= 0.1; n++; } System.out.print(n);. :: 11
+Java'da şunun çıktısı: int x = 0; for (int i = 0; i < 3; i++) { x = x++; } System.out.print(x);. :: 0
+Java'da slaytlardaki Omar programının (önce yükselen, sonra alçalan üçgen) n girdisi için yazdırdığı satır sayısı, formül olarak. :: 2n + 2
+Java'da slaytlardaki yükselen-sonra-alçalan üçgen programının n girdisi için yazdırdığı toplam "Omar" kelimesi, formül olarak. :: (n + 1)(n + 2)
+Java'da slaytlardaki piramit programının n girdisi için yazdırdığı toplam yıldız, formül olarak. :: (n + 1)(n + 2) / 2
+Java'da şunun çıktısı: float f = 0; for (int i = 0; i < 10; i++) f += 0.1f; System.out.print(f == 1.0f);. :: false
+Java'da şunun çıktısı: double d = 0; for (int i = 0; i < 10; i++) d += 0.1; System.out.print(d);. :: 0.9999999999999999
+Java'da for (byte b = 0; b < 200; b++) ne yapar? :: Sonsuza dek döner (byte 127'den -128'e döner, 200'e hiç ulaşmaz)
+Java'da şunun çıktısı: outer: for (int i = 1; i <= 3; i++) for (int j = 1; j <= 3; j++) { if (j == 2) continue outer; System.out.print(i + "" + j + " "); }. :: 11 21 31
+Java'da şunun çıktısı: outer: for (int i = 1; i <= 3; i++) for (int j = 1; j <= 3; j++) { if (i * j == 4) break outer; System.out.print(i * j); }. :: 1232
+Java'da break outer; gibi, adı verilmiş bir dış döngüden çıkan deyimin adı. :: Etiketli break (labeled break)
+Java'da şunun çıktısı: int sum = 0; for (int i = 1; i <= 5; i++) for (int j = i; j <= 5; j++) sum += j; System.out.print(sum);. :: 55
+Java'da şunun çıktısı: int i = 0, j = 10; while (i++ < j--) ; System.out.print(i + " " + j);. :: 6 4
+Java'daki FutureTuition'da 10.000 dolarlık ücretin yılda %7 ile ilk kez iki katına çıktığı yıldaki tutar, kuruşuna kadar. :: $21,048.52
+Java'da şunun çıktısı: int n = 0; for (int i = 1; i <= 1000; i++) if (i % 3 == 0 && i % 5 == 0) n++; System.out.print(n);. :: 66
+Java'da şunun çıktısı: int a = 0; for (int i = 0; i < 4; i++) { switch (i) { case 1: continue; case 2: break; } a += i; } System.out.print(a);. :: 5
+Java'da şunun çıktısı: int x = 10; do { x -= 3; if (x < 0) break; System.out.print(x); } while (x != 1);. :: 741
+Java'da for (int i = 1; i <= 10; i++) for (int j = 1; j <= 10; j++) if (j % i == 0) System.out.print("*"); kodunun yazdırdığı yıldız sayısı. :: 27
+Java'da şunun çıktısı: char c = 'A'; while (c < 'Z') c += 5; System.out.print(c);. :: Z
+Java'da şunun çıktısı: int i = 1; while (i < 100) i = i * 3 + 1; System.out.print(i);. :: 121
+Java'da for (int i = 0; i < 5; i++) { int sq = i * i; } System.out.print(sq); kodunun sonucu. :: Derleme hatası (sq kapsam dışında)
+Java'da şunun çıktısı: int s = 0; for (int i = 1; i <= 3; i++) { int j = i; while (j > 0) { s += j; j--; } } System.out.print(s);. :: 10
+Java'da int c = 0; for (int i = 1; i < 1000; i++) if (Integer.toString(i).contains("7")) c++; sonrasında c'nin değeri. :: 271
+Java'da slaytlardaki EBOB döngüsü for (k = 2; k <= n1 && k <= n2; k++) n1 = 16, n2 = 24 için kaç k değeri sınar? :: 15
+Java'da şunun çıktısı: int i = 0; while (i < 5) { i++; if (i == 2) continue; if (i == 4) break; System.out.print(i); }. :: 13
+Java'da şunun çıktısı: int x = 1; for (int i = 0; i < 31; i++) x *= 2; System.out.print(x);. :: -2147483648
+Java'da şunun çıktısı: int x = 1; for (int i = 0; i < 32; i++) x *= 2; System.out.print(x);. :: 0
+Java'da şunun çıktısı: int i; for (i = 0; i < 3; i++); System.out.print(i);. :: 3
+Java'da int n = -123, r = 0; while (n != 0) { r = r * 10 + n % 10; n /= 10; } sonrasında r'nin değeri. :: -321
+Java'da int n = -123, r = 0; while (n > 0) { r = r * 10 + n % 10; n /= 10; } sonrasında r'nin değeri. :: 0
+Java'da şunun çıktısı: int sum = 0; for (int i = 1; i <= 10; i++) { sum += i; i++; } System.out.print(sum);. :: 25
+Java'da şunun çıktısı: for (int i = 1; i <= 4; i++) { for (int j = 1; j <= 4; j++) { if (j == i) break; System.out.print(j); } }. :: 112123
+Java'da int i = 5; do { i += 2; } while (i % 3 != 0); gövdesini kaç kez çalıştırır? :: 2
+Java'da şunun çıktısı: int x = 0; while (x < 10) x += x + 1; System.out.print(x);. :: 15
+Java'da şunun çıktısı: int count = 0; for (int i = 0; i <= 100; i += 5) count++; System.out.print(count);. :: 21
+Java'da for (int i = 1; i != 10; i += 2) gövdesini kaç kez çalıştırır? :: Sonsuza dek (i hep tektir, 10'a hiç eşit olmaz)
+Java'da şunun çıktısı: String r = ""; for (int n = 10; n > 0; n /= 2) r = (n % 2) + r; System.out.print(r);. :: 1010
+Java'da şunun çıktısı: int f0 = 0, f1 = 1; for (int i = 2; i <= 10; i++) { int f2 = f0 + f1; f0 = f1; f1 = f2; } System.out.print(f1);. :: 55
+Java'da şunun çıktısı: int i = 0, s = 0; do { s += i++; } while (i < 5); System.out.print(s + " " + i);. :: 10 5
+Java'da şunun çıktısı: for (int i = 0; i < 3; i++) for (int j = 0; j < 3; j++) { if (j == i) continue; System.out.print(i + j); }. :: 121323
+Java'da n 7'den başlarken while (n != 1) { n = (n % 2 == 0) ? n / 2 : 3 * n + 1; } döngüsünün geçiş sayısı. :: 16
+Java'da for (int i = 1; i <= 64; i *= 2) for (int j = 0; j < i; j++) System.out.print("Hi"); kodunda "Hi" kaç kez yazdırılır? :: 127
+Java'da şunun çıktısı: int i = 10; for (; i > 0; i /= 3); System.out.print(i);. :: 0
+Java'da şunun çıktısı: int s = 0; for (int i = 1; i <= 20; i++) { if (i % 2 == 0) continue; if (i % 3 == 0) continue; s += i; } System.out.print(s);. :: 73
+Java'da slaytlardaki int option = 0; while (option == JOptionPane.YES_OPTION) döngüsünün en az bir kez çalışmasının nedeni. :: YES_OPTION 0'dır, yani koşul baştan true
+Java'da şunun çıktısı: int x = 3; while (x > 0) { x--; if (x == 1) continue; System.out.print(x); }. :: 20
+Java'da for (int i = 1; i <= 100; i += i + 1) döngüsünün yineleme sayısı. :: 6
+Java'da şunun çıktısı: int n = 0; for (int i = 0; i < 10; i++) n += i % 3; System.out.print(n);. :: 9
+Java'da şunun çıktısı: String s = ""; for (int i = 1; i <= 3; i++) s += i + i; System.out.print(s);. :: 246
+Java'da şunun çıktısı: String s = ""; for (int i = 1; i <= 3; i++) s = s + i + i; System.out.print(s);. :: 112233
+Bu akış şeması N = 1000 okuyor. Döngü gövdesi kaç kez çalışır? {img:fc-digits.svg} :: 4
