@@ -1,0 +1,259 @@
+# Urdu for geen2211-2matlab-5-conditions.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: MATLAB: شرطیہ بیانات (Conditionals)
+## 100
+MATLAB کا وہ keyword جو شرطیہ بلاک شروع کرتا ہے۔ :: if
+MATLAB کا ایک لفظی keyword جو if کی شرط ناکام ہونے کے بعد اگلی شرط جانچتا ہے۔ :: elseif
+MATLAB کا وہ keyword جس کی شاخ تب چلتی ہے جب کوئی بھی شرط درست نہ ہو۔ :: else
+MATLAB کا وہ keyword جو if بلاک کو بند کرتا ہے۔ :: end
+"برابر ہے" کے لیے MATLAB کا relational operator۔ :: ==
+MATLAB میں وہ function جو slide میں پیغام 'Value within specified range.' دکھاتا ہے۔ :: disp
+MATLAB کی slide میں وہ keyword جو پہلی if شرط غلط ہونے پر دوسری شرط جانچتا ہے۔ :: elseif
+MATLAB کا short-circuit منطقی AND operator۔ :: &&
+MATLAB میں (x <= maxVal) کا وہ relational operator جس کا مطلب "چھوٹا یا برابر" ہے۔ :: <=
+MATLAB کی slide والے range check میں maxVal کی قدر۔ :: 6
+MATLAB میں وہ function جس سے slide کا echo پروگرام reply کا 'y' سے موازنہ کرتا ہے۔ :: strcmp
+MATLAB کا وہ function جو جانچتا ہے کہ دو strings بالکل ایک جیسی ہیں یا نہیں۔ :: strcmp
+MATLAB میں ایک if ... elseif ... else بلاک بند کرنے کے لیے کتنے end keywords چاہییں؟ :: 1
+MATLAB کی slide میں جب x کی قدر minVal سے کم ہو تو پیغام۔ :: Value is below minimum value.
+MATLAB کی slide میں جب x کی قدر maxVal سے زیادہ ہو تو پیغام۔ :: Value exceeds maximum value.
+MATLAB میں strcmp('y', 'y') کی قدر کیا ہے؟ :: 1 (درست / true)
+MATLAB کی slide والے range check میں minVal کی قدر۔ :: 2
+MATLAB میں strcmp('Omar', 'Omar') کی قدر کیا ہے؟ :: 1 (درست / true)
+MATLAB میں 86 == 11 کا نتیجہ کیا ہے؟ :: 0 (غلط / false)
+5 > 3 جیسے درست موازنے کے لیے MATLAB کون سی قدر دیتا ہے؟ :: 1 (منطقی درست / true)
+5 < 3 جیسے غلط موازنے کے لیے MATLAB کون سی قدر دیتا ہے؟ :: 0 (منطقی غلط / false)
+MATLAB میں اس code کا output: temp = 44; if (temp >= 29), disp('safe'), else, disp('unsafe'), end :: safe
+"بڑا یا برابر" کے لیے MATLAB کا relational operator۔ :: >=
+"چھوٹا یا برابر" کے لیے MATLAB کا relational operator۔ :: <=
+MATLAB میں 2 == 3 کا نتیجہ کیا ہے؟ :: 0
+MATLAB میں strcmp('left', 'left') کی قدر کیا ہے؟ :: 1 (درست / true)
+MATLAB میں 0 <= 0 کا نتیجہ کیا ہے؟ :: 1 (درست / true)
+MATLAB میں اس code کا output: x = 49; if (x < 49), disp('long'), else, disp('short'), end :: short
+MATLAB میں strcmp('dog', 'dog') کی قدر کیا ہے؟ :: 1 (درست / true)
+MATLAB میں 20 <= 20 کا نتیجہ کیا ہے؟ :: 1 (درست / true)
+MATLAB میں اس code کا output: x = 32; if (x < 32), disp('fast'), else, disp('slow'), end :: slow
+MATLAB میں strcmp('cat', 'left') کی قدر کیا ہے؟ :: 0 (غلط / false)
+MATLAB میں 79 <= 62 کا نتیجہ کیا ہے؟ :: 0 (غلط / false)
+MATLAB میں اس code کا output: t = 36; if (t >= 39), disp('full'), else, disp('empty'), end :: empty
+MATLAB کی slide کے echo پروگرام میں وہ function جو جانچتا ہے کہ reply کی قدر 'y' ہے یا نہیں۔ :: strcmp
+MATLAB کی slide والے range check میں (x >= minVal) اور (x <= maxVal) کو جوڑنے والا operator۔ :: &&
+MATLAB کی slide میں x = 10، minVal = 2، maxVal = 6 ہوں تو کون سا پیغام دکھایا جاتا ہے؟ :: Value exceeds maximum value.
+MATLAB میں == کے برعکس اکیلا = کیا کام کرتا ہے؟ :: قدر تفویض کرنا (Assignment)
+MATLAB میں strcmp('dog', 'MATLAB') کی قدر کیا ہے؟ :: 0 (غلط / false)
+MATLAB میں 5 < 37 کا نتیجہ کیا ہے؟ :: 1 (درست / true)
+MATLAB میں اس code کا output: temp = 45; if (temp < 45), disp('big'), else, disp('small'), end :: small
+MATLAB میں strcmp('cat', 'cat') کا نتیجہ کیا ہے؟ :: 1
+MATLAB میں strcmp('gear', 'go') کی قدر کیا ہے؟ :: 0 (غلط / false)
+MATLAB میں 77 < 56 کا نتیجہ کیا ہے؟ :: 0 (غلط / false)
+MATLAB میں اس code کا output: n = 39; if (n >= 50), disp('safe'), else, disp('unsafe'), end :: unsafe
+MATLAB میں strcmp('stop', 'stop') کی قدر کیا ہے؟ :: 1 (درست / true)
+MATLAB میں 50 < 90 کا نتیجہ کیا ہے؟ :: 1 (درست / true)
+MATLAB میں اس code کا output: score = 16; if (score < 7), disp('fast'), else, disp('slow'), end :: slow
+MATLAB کے if بیان میں اس اظہار (expression) کا نام جو یا تو درست ہو یا غلط۔ :: شرط (منطقی اظہار / condition)
+MATLAB میں if اور end کے درمیان والے بیانات صرف تب چلتے ہیں جب شرط یہ ہو۔ :: درست (غیر صفر)
+## 200
+MATLAB اس code پر کیا print کرتا ہے: x = 7; if x > 5, disp('big'), else, disp('small'), end :: big
+MATLAB اس code پر کیا print کرتا ہے: x = 3; if x > 5, disp('big'), else, disp('small'), end :: small
+MATLAB میں جب صارف y ٹائپ کرے تو اس code کا output: reply = input('Show it? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end :: y
+MATLAB میں 10 >= 10 کا نتیجہ کیا ہے؟ :: 1
+MATLAB میں اس code کا output: temp = 15; if (temp == 14), disp('late'), else, disp('early'), end :: early
+MATLAB میں اس code کا output: speed = 45; if (speed > 20), disp('high'), elseif (speed > 6), disp('medium'), else, disp('low'), end :: high
+MATLAB میں اس code کا output: x = 13; y = 8; if (x < 15) && (y <= 12), disp('long'), else, disp('short'), end :: long
+MATLAB میں slide کے range check کا پیغام، جب x = 10, minVal = 10 اور maxVal = 26 ہوں۔ :: Value within specified range.
+MATLAB میں جب صارف maybe ٹائپ کرے تو اس code کا output: reply = input('Repeat? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end :: کچھ بھی نہیں
+MATLAB میں اس code کا output: t = 1; if (t == 1), disp('tall'), else, disp('short'), end :: tall
+MATLAB میں اس code کا output: level = 76; if (level > 76), disp('high'), elseif (level > 40), disp('medium'), else, disp('low'), end :: medium
+MATLAB میں اس code کا output: x = 14; y = 10; if (x >= 15) && (y < 12), disp('high'), else, disp('low'), end :: low
+MATLAB میں slide کے range check کا پیغام، جب x = 6, minVal = 15 اور maxVal = 18 ہوں۔ :: Value is below minimum value.
+MATLAB میں جب صارف yes ٹائپ کرے تو اس code کا output: reply = input('Echo? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end :: کچھ بھی نہیں
+MATLAB میں اس code کا output: score = 11; if (score == 20), disp('late'), else, disp('early'), end :: early
+MATLAB میں اس code کا output: t = 72; if (t > 21), disp('high'), elseif (t > 10), disp('medium'), else, disp('low'), end :: high
+MATLAB میں اس code کا output: x = 8; y = 14; if (x < 5) && (y > 10), disp('high'), else, disp('low'), end :: low
+MATLAB میں slide کے range check کا پیغام، جب x = 13, minVal = 2 اور maxVal = 13 ہوں۔ :: Value within specified range.
+MATLAB میں جب صارف yes ٹائپ کرے تو اس code کا output: reply = input('Show it? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end :: کچھ بھی نہیں
+MATLAB میں اس code کا output: age = 18; if (age == 18), disp('hot'), else, disp('cold'), end :: hot
+MATLAB میں strcmp('abc', 'abcd') کا نتیجہ کیا ہے؟ :: 0
+MATLAB میں اس code کا output: g = 48; if (g > 77), disp('high'), elseif (g > 48), disp('medium'), else, disp('low'), end :: low
+MATLAB میں اس code کا output: x = 19; y = 10; if (x > 4) && (y > 13), disp('fast'), else, disp('slow'), end :: slow
+MATLAB میں slide کے range check کا پیغام، جب x = 8, minVal = 8 اور maxVal = 37 ہوں۔ :: Value within specified range.
+MATLAB میں اس code کا output: x = 11; if (x == 11), disp('late'), else, disp('early'), end :: late
+MATLAB میں اس code کا output: load = 69; if (load > 24), disp('high'), elseif (load > 18), disp('medium'), else, disp('low'), end :: high
+MATLAB میں اس code کا output: x = 1; y = 5; if (x > 12) && (y > 4), disp('big'), else, disp('small'), end :: small
+MATLAB میں slide کے range check کا پیغام، جب x = 10, minVal = 12 اور maxVal = 24 ہوں۔ :: Value is below minimum value.
+MATLAB میں جب صارف no ٹائپ کرے تو اس code کا output: reply = input('Repeat? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end :: کچھ بھی نہیں
+MATLAB میں اس code کا output: temp = 1; if (temp == 1), disp('pass'), else, disp('fail'), end :: pass
+MATLAB میں اس code کا output: speed = 6; if (speed > 32), disp('high'), elseif (speed > 6), disp('medium'), else, disp('low'), end :: low
+MATLAB میں اس code کا output: x = 10; y = 7; if (x >= 11) && (y < 7), disp('pass'), else, disp('fail'), end :: fail
+MATLAB میں slide کے range check کا پیغام، جب x = 26, minVal = 13 اور maxVal = 17 ہوں۔ :: Value exceeds maximum value.
+MATLAB اس code پر کیا print کرتا ہے: g = 85; if g >= 90, disp('A'), elseif g >= 80, disp('B'), else, disp('C'), end :: B
+MATLAB میں جب صارف n ٹائپ کرے تو اس code کا output: reply = input('Repeat? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end :: کچھ بھی نہیں
+MATLAB میں اس code کا output: level = 5; if (level == 4), disp('full'), else, disp('empty'), end :: empty
+MATLAB میں اس code کا output: level = 30; if (level > 89), disp('high'), elseif (level > 75), disp('medium'), else, disp('low'), end :: low
+MATLAB میں اس code کا output: x = 19; y = 18; if (x >= 18) && (y < 8), disp('open'), else, disp('closed'), end :: closed
+MATLAB میں slide کے range check کا پیغام، جب x = 7, minVal = 9 اور maxVal = 14 ہوں۔ :: Value is below minimum value.
+MATLAB میں جب صارف n ٹائپ کرے تو اس code کا output: reply = input('Show it? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end :: کچھ بھی نہیں
+MATLAB میں اس code کا output: n = 4; if (n == 4), disp('long'), else, disp('short'), end :: long
+MATLAB میں اس code کا output: g = 59; if (g > 70), disp('high'), elseif (g > 59), disp('medium'), else, disp('low'), end :: low
+جب صارف n ٹائپ کرے تو MATLAB کی slide کا echo پروگرام کیا دکھاتا ہے؟ :: کچھ بھی نہیں
+جب صارف y ٹائپ کرے تو MATLAB کی slide کا echo پروگرام کیا دکھاتا ہے؟ :: y
+MATLAB میں اس code کا output: x = 16; y = 5; if (x > 13) && (y <= 20), disp('tall'), else, disp('short'), end :: tall
+MATLAB میں slide کے range check کا پیغام، جب x = 34, minVal = 4 اور maxVal = 23 ہوں۔ :: Value exceeds maximum value.
+MATLAB میں جب صارف maybe ٹائپ کرے تو اس code کا output: reply = input('Echo? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end :: کچھ بھی نہیں
+MATLAB میں اس code کا output: g = 16; if (g == 5), disp('full'), else, disp('empty'), end :: empty
+MATLAB میں 3 < 2 کا نتیجہ کیا ہے؟ :: 0
+MATLAB میں اس code کا output: x = 75; if (x > 25), disp('high'), elseif (x > 4), disp('medium'), else, disp('low'), end :: high
+MATLAB میں اس code کا output: x = 4; y = 18; if (x < 13) && (y > 10), disp('open'), else, disp('closed'), end :: open
+## 300
+MATLAB میں اس code کا output: z = 7 + 24i; if (abs(z) > 9), disp('outside'), else, disp('inside'), end :: outside
+MATLAB میں اس code کا output: g = 45; if (g >= 95), disp('A'), elseif (g >= 90), disp('B'), elseif (g >= 75), disp('C'), else, disp('F'), end :: F
+MATLAB میں اس code کا output: t = 24; if (t < 17), disp('cold'), elseif (t <= 27), disp('mild'), else, disp('hot'), end :: mild
+MATLAB میں جب صارف undo ٹائپ کرے تو اس code کا output: c = input('Command: ', 's'); if strcmp(c, 'add'), disp('Add chosen'), elseif strcmp(c, 'quit'), disp('Quit chosen'), else, disp('Unknown'), end :: Unknown
+MATLAB میں اس code کے بعد x کی قدر: x = 8; if (x > 10), x = x * 2; else, x = x + 6; end :: 14
+MATLAB میں اس code کا output: s = sqrt(9); if (s > 2), disp('heavy'), else, disp('light'), end :: heavy
+MATLAB میں اس code کا output: z = 6 + 8i; if (abs(z) > 10), disp('outside'), else, disp('inside'), end :: inside
+MATLAB میں اس code کا output: g = 42; if (g >= 85), disp('A'), elseif (g >= 75), disp('B'), elseif (g >= 65), disp('C'), else, disp('F'), end :: F
+MATLAB میں اس code کا output: t = 9; if (t < 11), disp('cold'), elseif (t <= 31), disp('mild'), else, disp('hot'), end :: cold
+MATLAB میں جب صارف undo ٹائپ کرے تو اس code کا output: c = input('Command: ', 's'); if strcmp(c, 'save'), disp('Save chosen'), elseif strcmp(c, 'run'), disp('Run chosen'), else, disp('Unknown'), end :: Unknown
+MATLAB میں اس code کے بعد x کی قدر: x = 10; if (x > 15), x = x * 2; else, x = x + 1; end :: 11
+MATLAB میں اس code کا output: s = sqrt(36); if (s > 2), disp('high'), else, disp('low'), end :: high
+MATLAB میں اس code کا output: z = 7 + 24i; if (abs(z) > 7), disp('outside'), else, disp('inside'), end :: outside
+MATLAB میں اس code کا output: g = 72; if (g >= 80), disp('A'), elseif (g >= 75), disp('B'), elseif (g >= 70), disp('C'), else, disp('F'), end :: C
+MATLAB میں اس code کا output: t = 42; if (t < 17), disp('cold'), elseif (t <= 25), disp('mild'), else, disp('hot'), end :: hot
+MATLAB میں جب صارف stop ٹائپ کرے تو اس code کا output: c = input('Command: ', 's'); if strcmp(c, 'stop'), disp('Stop chosen'), elseif strcmp(c, 'save'), disp('Save chosen'), else, disp('Unknown'), end :: Stop chosen
+MATLAB میں اس code کے بعد x کی قدر: x = 2; if (x > 11), x = x * 3; else, x = x + 5; end :: 7
+MATLAB میں اس code کا output: s = sqrt(100); if (s > 4), disp('big'), else, disp('small'), end :: big
+MATLAB میں اس code کا output: z = 6 + 8i; if (abs(z) > 24), disp('outside'), else, disp('inside'), end :: inside
+MATLAB میں اس code کا output: g = 92; if (g >= 90), disp('A'), elseif (g >= 60), disp('B'), elseif (g >= 55), disp('C'), else, disp('F'), end :: A
+MATLAB میں اس code کا output: t = 33; if (t < 15), disp('cold'), elseif (t <= 36), disp('mild'), else, disp('hot'), end :: mild
+MATLAB میں جب صارف list ٹائپ کرے تو اس code کا output: c = input('Command: ', 's'); if strcmp(c, 'add'), disp('Add chosen'), elseif strcmp(c, 'help'), disp('Help chosen'), else, disp('Unknown'), end :: Unknown
+MATLAB میں اس code کے بعد x کی قدر: x = 7; if (x > 7), x = x * 4; else, x = x + 8; end :: 15
+MATLAB میں اس code کا output: s = sqrt(4); if (s > 4), disp('pass'), else, disp('fail'), end :: fail
+MATLAB میں اس code کا output: z = 6 + 8i; if (abs(z) > 14), disp('outside'), else, disp('inside'), end :: inside
+MATLAB میں اس code کا output: g = 60; if (g >= 80), disp('A'), elseif (g >= 65), disp('B'), elseif (g >= 55), disp('C'), else, disp('F'), end :: C
+MATLAB میں اس code کا output: t = 4; if (t < 11), disp('cold'), elseif (t <= 28), disp('mild'), else, disp('hot'), end :: cold
+MATLAB میں جب صارف undo ٹائپ کرے تو اس code کا output: c = input('Command: ', 's'); if strcmp(c, 'add'), disp('Add chosen'), elseif strcmp(c, 'run'), disp('Run chosen'), else, disp('Unknown'), end :: Unknown
+MATLAB میں اس code کے بعد x کی قدر: x = 3; if (x > 12), x = x * 4; else, x = x + 7; end :: 10
+MATLAB میں اس code کا output: s = sqrt(81); if (s > 10), disp('full'), else, disp('empty'), end :: empty
+MATLAB اس code پر کیا print کرتا ہے: x = 15; if x > 10, disp('A'), elseif x > 5, disp('B'), end :: صرف A
+MATLAB slide کے range check میں (minVal = 2، maxVal = 6) جب x کی قدر 4 ہو تو کون سا پیغام آتا ہے؟ :: Value within specified range.
+MATLAB slide کے range check میں (minVal = 2، maxVal = 6) جب x کی قدر 1 ہو تو کون سا پیغام آتا ہے؟ :: Value is below minimum value.
+MATLAB slide کے range check میں (minVal = 2، maxVal = 6) جب x کی قدر 6 ہو تو کون سا پیغام آتا ہے؟ :: Value within specified range.
+MATLAB میں اس code کا output: z = 9 + 12i; if (abs(z) > 19), disp('outside'), else, disp('inside'), end :: inside
+MATLAB میں اس code کا output: g = 81; if (g >= 95), disp('A'), elseif (g >= 90), disp('B'), elseif (g >= 60), disp('C'), else, disp('F'), end :: C
+MATLAB میں اس code کا output: t = 10; if (t < 18), disp('cold'), elseif (t <= 37), disp('mild'), else, disp('hot'), end :: cold
+MATLAB میں جب صارف run ٹائپ کرے تو اس code کا output: c = input('Command: ', 's'); if strcmp(c, 'load'), disp('Load chosen'), elseif strcmp(c, 'run'), disp('Run chosen'), else, disp('Unknown'), end :: Run chosen
+MATLAB میں اس code کے بعد x کی قدر: x = 1; if (x > 12), x = x * 4; else, x = x + 2; end :: 3
+MATLAB میں اس code کا output: s = sqrt(9); if (s > 8), disp('late'), else, disp('early'), end :: early
+MATLAB میں اس code کا output: z = 6 + 8i; if (abs(z) > 20), disp('outside'), else, disp('inside'), end :: inside
+MATLAB میں اس code کا output: g = 78; if (g >= 85), disp('A'), elseif (g >= 65), disp('B'), elseif (g >= 60), disp('C'), else, disp('F'), end :: B
+MATLAB میں اس code کا output: t = 21; if (t < 11), disp('cold'), elseif (t <= 39), disp('mild'), else, disp('hot'), end :: mild
+MATLAB میں جب صارف undo ٹائپ کرے تو اس code کا output: c = input('Command: ', 's'); if strcmp(c, 'load'), disp('Load chosen'), elseif strcmp(c, 'run'), disp('Run chosen'), else, disp('Unknown'), end :: Unknown
+MATLAB میں اس code کے بعد x کی قدر: x = 13; if (x > 14), x = x * 4; else, x = x + 7; end :: 20
+MATLAB میں اس code کا output: s = sqrt(36); if (s > 5), disp('long'), else, disp('short'), end :: long
+MATLAB میں اس code کا output: z = 9 + 12i; if (abs(z) > 10), disp('outside'), else, disp('inside'), end :: outside
+MATLAB میں اس code کا output: g = 100; if (g >= 85), disp('A'), elseif (g >= 70), disp('B'), elseif (g >= 60), disp('C'), else, disp('F'), end :: A
+MATLAB میں اس code کا output: t = 31; if (t < 18), disp('cold'), elseif (t <= 26), disp('mild'), else, disp('hot'), end :: hot
+MATLAB میں جب صارف load ٹائپ کرے تو اس code کا output: c = input('Command: ', 's'); if strcmp(c, 'load'), disp('Load chosen'), elseif strcmp(c, 'stop'), disp('Stop chosen'), else, disp('Unknown'), end :: Load chosen
+اس flowchart کے دوسرے diamond (فیصلے کے خانے) کو MATLAB کا کون سا keyword سنبھالتا ہے؟ {img:fc-sign.svg} :: elseif
+## 400
+MATLAB میں اس code کا output: x = 30; if (x > 6), if (x > 21), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+MATLAB میں اس code کا output: x = 2; y = 7; z = 5; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+MATLAB میں اس code کا output: u = 'guest'; p = 4207; if strcmp(u, 'admin') && (p == 4207), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+MATLAB میں اس code کے بعد y کی قدر: x = 14; if (x > 30), y = x * 3; elseif (x > 10), y = x + 2; else, y = 8; end :: 16
+MATLAB میں slide کے range check کا پیغام، جب minVal = 4, maxVal = 6 ہوں اور پہلے x = 0; x = x + 1; چلے۔ :: Value is below minimum value.
+MATLAB میں اس code کے بعد x کی قدر: x = 6; if (x > 10), x = x * 4; end; if (x > 10), x = x + 8; end :: 6
+MATLAB میں اس code کا output: x = 16; if (x > 6), if (x > 15), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+MATLAB میں اس code کا output: x = 10; y = 6; z = 14; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+MATLAB میں اس code کا output: u = 'guest'; p = 4497; if strcmp(u, 'guest') && (p == 4497), disp('Access granted'), else, disp('Access denied'), end :: Access granted
+MATLAB میں اس code کے بعد y کی قدر: x = 6; if (x > 23), y = x * 5; elseif (x > 12), y = x + 9; else, y = 6; end :: 6
+MATLAB میں slide کے range check کا پیغام، جب minVal = 4, maxVal = 7 ہوں اور پہلے x = 1; x = x + 4; چلے۔ :: Value within specified range.
+MATLAB میں اس code کے بعد x کی قدر: x = 6; if (x > 6), x = x * 2; end; if (x > 13), x = x + 5; end :: 6
+MATLAB میں اس code کا output: x = 22; if (x > 12), if (x > 20), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+MATLAB میں اس code کا output: x = 5; y = 15; z = 9; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+MATLAB میں اس code کا output: u = 'guest'; p = 6360; if strcmp(u, 'Sara') && (p == 6360), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+MATLAB میں اس code کے بعد y کی قدر: x = 17; if (x > 26), y = x * 5; elseif (x > 15), y = x + 3; else, y = 6; end :: 20
+MATLAB میں slide کے range check کا پیغام، جب minVal = 1, maxVal = 3 ہوں اور پہلے x = 2; x = x + 6; چلے۔ :: Value exceeds maximum value.
+MATLAB میں اس code کے بعد x کی قدر: x = 9; if (x > 9), x = x * 2; end; if (x > 18), x = x + 7; end :: 9
+MATLAB میں اس code کا output: x = 29; if (x > 11), if (x > 18), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+MATLAB میں اس code کا output: x = 2; y = 1; z = 14; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+MATLAB میں اس code کا output: u = 'Omar'; p = 5968; if strcmp(u, 'admin') && (p == 5968), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+MATLAB میں اس code کے بعد y کی قدر: x = 24; if (x > 22), y = x * 2; elseif (x > 9), y = x + 9; else, y = 6; end :: 48
+MATLAB میں slide کے range check کا پیغام، جب minVal = 9, maxVal = 18 ہوں اور پہلے x = 9; x = x + 4; چلے۔ :: Value within specified range.
+MATLAB میں اس code کے بعد x کی قدر: x = 2; if (x > 4), x = x * 4; end; if (x > 14), x = x + 4; end :: 2
+MATLAB میں اس code کا output: x = 19; if (x > 11), if (x > 17), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+MATLAB میں اس code کا output: x = 3; y = 12; z = 10; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+MATLAB میں اس code کا output: u = 'admin'; p = 5406; if strcmp(u, 'admin') && (p == 5405), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+MATLAB اس code پر کیا print کرتا ہے: x = 4; if x > 2, if x > 5, disp('big'), else, disp('mid'), end, end :: mid
+MATLAB میں اس code کے بعد y کی قدر: x = 33; if (x > 28), y = x * 5; elseif (x > 13), y = x + 6; else, y = 1; end :: 165
+MATLAB میں slide کے range check کا پیغام، جب minVal = 4, maxVal = 8 ہوں اور پہلے x = 8; x = x + 5; چلے۔ :: Value exceeds maximum value.
+MATLAB میں اس code کے بعد x کی قدر: x = 5; if (x > 9), x = x * 3; end; if (x > 26), x = x + 4; end :: 5
+MATLAB میں اس code کا output: x = 3; if (x > 6), if (x > 18), disp('big'), else, disp('mid'), end, else, disp('small'), end :: small
+MATLAB میں اس code کا output: x = 14; y = 12; z = 10; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: falling
+MATLAB میں اس code کا output: u = 'guest'; p = 8107; if strcmp(u, 'guest') && (p == 8107), disp('Access granted'), else, disp('Access denied'), end :: Access granted
+MATLAB میں اس code کے بعد y کی قدر: x = 1; if (x > 24), y = x * 4; elseif (x > 10), y = x + 5; else, y = 7; end :: 7
+MATLAB میں slide کے range check کا پیغام، جب minVal = 1, maxVal = 9 ہوں اور پہلے x = 0; x = x + 2; چلے۔ :: Value within specified range.
+MATLAB میں اس code کے بعد x کی قدر: x = 2; if (x > 9), x = x * 3; end; if (x > 17), x = x + 1; end :: 2
+MATLAB میں اس code کا output: x = 29; if (x > 7), if (x > 15), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+MATLAB میں اس code کا output: x = 10; y = 15; z = 14; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+MATLAB میں اس code کا output: u = 'guest'; p = 5575; if strcmp(u, 'admin') && (p == 5575), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+MATLAB میں اس code کے بعد y کی قدر: x = 11; if (x > 24), y = x * 4; elseif (x > 13), y = x + 6; else, y = 1; end :: 1
+MATLAB میں slide کے range check کا پیغام، جب minVal = 5, maxVal = 9 ہوں اور پہلے x = 4; x = x + 2; چلے۔ :: Value within specified range.
+MATLAB میں اس code کے بعد x کی قدر: x = 11; if (x > 3), x = x * 2; end; if (x > 11), x = x + 2; end :: 24
+MATLAB اس code پر کیا print کرتا ہے: x = 5; if x > 3, x = x * 2; elseif x > 8, x = 0; end; disp(x) :: 10
+MATLAB اس code پر کیا print کرتا ہے: x = 5; if x > 3, x = x * 2; end; if x > 8, x = 0; end; disp(x) :: 0
+MATLAB میں اس code کا output: x = 10; if (x > 12), if (x > 19), disp('big'), else, disp('mid'), end, else, disp('small'), end :: small
+MATLAB میں اس code کا output: x = 6; y = 14; z = 3; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+MATLAB میں اس code کا output: u = 'Sara'; p = 9050; if strcmp(u, 'Sara') && (p == 9049), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+MATLAB میں اس code کے بعد y کی قدر: x = 26; if (x > 28), y = x * 4; elseif (x > 13), y = x + 4; else, y = 8; end :: 30
+MATLAB میں slide کے range check کا پیغام، جب minVal = 8, maxVal = 12 ہوں اور پہلے x = 4; x = x + 5; چلے۔ :: Value within specified range.
+## 500
+MATLAB میں اس code کا output: x = 3; y = x^2; if (y > 62), disp('over'), elseif (y == 62), disp('equal'), else, disp('under'), end :: under
+MATLAB میں اس code کے بعد x کی قدر: x = 1; if (x < 7), x = x + 7; end; if (x >= (7 * 2)), x = x * 2; else, x = x + 1; end :: 9
+MATLAB میں جب صارف f ٹائپ کرے تو اس code کا output: x = 38; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 2), elseif strcmp(m, 'f'), disp(x * 2), else, disp('Unknown'), end :: 76
+MATLAB میں اس code کا output: z = 1 + 2i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: imaginary part is bigger
+MATLAB میں اس code کے بعد y کی قدر: x = 15; if (x >= 12) && (x <= 19), y = x * 4; else, y = x + 5; end; if (y > 40), y = 40; end :: 40
+MATLAB میں اس code کا output: a = 7; b = 4; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: product wins
+MATLAB میں اس code کے بعد x کی قدر: x = 9; y = 13; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 90
+MATLAB میں اس code کے بعد m کی قدر: a = 8; b = 7; c = 50; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 50
+MATLAB میں اس code کا output: x = 3; y = x^2; if (y > 48), disp('over'), elseif (y == 48), disp('equal'), else, disp('under'), end :: under
+MATLAB میں اس code کے بعد x کی قدر: x = 2; if (x < 3), x = x + 3; end; if (x >= (3 * 2)), x = x * 2; else, x = x + 1; end :: 6
+MATLAB میں جب صارف k ٹائپ کرے تو اس code کا output: x = 35; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 8), elseif strcmp(m, 'f'), disp(x * 8), else, disp('Unknown'), end :: Unknown
+MATLAB میں اس code کا output: z = 12 + 17i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: imaginary part is bigger
+MATLAB میں اس code کے بعد y کی قدر: x = 2; if (x >= 12) && (x <= 20), y = x * 4; else, y = x + 2; end; if (y > 40), y = 40; end :: 4
+MATLAB میں اس code کا output: a = 3; b = 7; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: product wins
+MATLAB میں اس code کے بعد x کی قدر: x = 14; y = 20; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 140
+MATLAB میں اس code کے بعد m کی قدر: a = 35; b = 11; c = 6; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 35
+MATLAB میں اس code کا output: x = 3; y = x^3; if (y > 73), disp('over'), elseif (y == 73), disp('equal'), else, disp('under'), end :: under
+MATLAB میں اس code کے بعد x کی قدر: x = 2; if (x < 2), x = x + 2; end; if (x >= (2 * 2)), x = x * 2; else, x = x + 1; end :: 3
+MATLAB میں جب صارف f ٹائپ کرے تو اس code کا output: x = 25; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 8), elseif strcmp(m, 'f'), disp(x * 8), else, disp('Unknown'), end :: 200
+MATLAB میں اس code کا output: z = 12 + 14i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: imaginary part is bigger
+MATLAB میں اس code کے بعد y کی قدر: x = 14; if (x >= 11) && (x <= 22), y = x * 3; else, y = x + 1; end; if (y > 40), y = 40; end :: 40
+MATLAB میں اس code کا output: a = 4; b = 2; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: sum wins
+MATLAB میں اس code کے بعد x کی قدر: x = 6; y = 27; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 60
+MATLAB میں اس code کے بعد m کی قدر: a = 17; b = 31; c = 27; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 31
+MATLAB میں اس code کا output: x = 3; y = x^3; if (y > 53), disp('over'), elseif (y == 53), disp('equal'), else, disp('under'), end :: under
+MATLAB میں اس code کے بعد x کی قدر: x = 6; if (x < 6), x = x + 6; end; if (x >= (6 * 2)), x = x * 2; else, x = x + 1; end :: 7
+MATLAB میں جب صارف c ٹائپ کرے تو اس code کا output: x = 11; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 10), elseif strcmp(m, 'f'), disp(x * 10), else, disp('Unknown'), end :: 21
+MATLAB میں اس code کا output: z = 13 + 2i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: real part is bigger
+MATLAB میں اس code کے بعد y کی قدر: x = 25; if (x >= 11) && (x <= 16), y = x * 4; else, y = x + 2; end; if (y > 40), y = 40; end :: 27
+MATLAB میں اس code کا output: a = 7; b = 5; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: product wins
+MATLAB میں اس code کے بعد x کی قدر: x = 30; y = 25; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 250
+MATLAB میں اس code کے بعد m کی قدر: a = 8; b = 36; c = 5; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 36
+MATLAB میں اس code کا output: x = 2; y = x^3; if (y > 53), disp('over'), elseif (y == 53), disp('equal'), else, disp('under'), end :: under
+MATLAB میں اس code کے بعد x کی قدر: x = 2; if (x < 7), x = x + 7; end; if (x >= (7 * 2)), x = x * 2; else, x = x + 1; end :: 10
+MATLAB میں جب صارف c ٹائپ کرے تو اس code کا output: x = 28; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 9), elseif strcmp(m, 'f'), disp(x * 9), else, disp('Unknown'), end :: 37
+MATLAB میں اس code کا output: z = 19 + 11i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: real part is bigger
+MATLAB میں اس code کے بعد y کی قدر: x = 3; if (x >= 7) && (x <= 19), y = x * 3; else, y = x + 5; end; if (y > 40), y = 40; end :: 8
+MATLAB میں اس code کا output: a = 5; b = 6; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: product wins
+MATLAB میں اس code کے بعد x کی قدر: x = 26; y = 23; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 230
+MATLAB میں اس code کے بعد m کی قدر: a = 49; b = 3; c = 17; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 49
+MATLAB میں اس code کا output: x = 2; y = x^2; if (y > 69), disp('over'), elseif (y == 69), disp('equal'), else, disp('under'), end :: under
+MATLAB میں اس code کے بعد x کی قدر: x = 4; if (x < 8), x = x + 8; end; if (x >= (8 * 2)), x = x * 2; else, x = x + 1; end :: 13
+MATLAB میں جب صارف f ٹائپ کرے تو اس code کا output: x = 10; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 8), elseif strcmp(m, 'f'), disp(x * 8), else, disp('Unknown'), end :: 80
+MATLAB میں اس code کا output: z = 8 + 1i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: real part is bigger
+MATLAB میں اس code کے بعد y کی قدر: x = 24; if (x >= 9) && (x <= 25), y = x * 2; else, y = x + 5; end; if (y > 40), y = 40; end :: 40
+MATLAB میں اس code کا output: a = 5; b = 5; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: product wins
+MATLAB میں اس code کے بعد x کی قدر: x = 28; y = 24; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 240
+MATLAB میں اس code کے بعد m کی قدر: a = 12; b = 17; c = 1; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 17
+MATLAB میں اس code کا output: x = 3; y = x^3; if (y > 34), disp('over'), elseif (y == 34), disp('equal'), else, disp('under'), end :: under
+MATLAB میں اس code کے بعد x کی قدر: x = 8; if (x < 3), x = x + 3; end; if (x >= (3 * 2)), x = x * 2; else, x = x + 1; end :: 16

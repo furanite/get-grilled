@@ -1,0 +1,286 @@
+# Turkish for geen2211-1c-0b-flowcharts.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: C: Akış Şemaları
+## 100
+Bir sürecin adımlarını sırasıyla grafik sembollerle gösteren diyagram. :: Akış şeması
+Gerçek kod yazmadan program mantığını İngilizceye benzer biçimde yazma yolu. :: Sözde kod (pseudocode)
+Başlamak ya da bitirmek için kullanılan oval biçimli akış şeması sembolü. :: Terminal (Başla/Dur)
+Dikdörtgen biçimli akış şeması sembolü. :: İşlem
+Eşkenar dörtgen (baklava) biçimli akış şeması sembolü. :: Karar
+Paralelkenar biçimli akış şeması sembolü. :: Giriş/Çıkış
+Akış şeması sembollerini birleştiren oklu çizgiler. :: Akış çizgileri
+"İki sayıyı topla" için kullanılan akış şeması sembolü. :: İşlem (dikdörtgen)
+"Sayı 10'dan büyük mü?" için kullanılan akış şeması sembolü. :: Karar (eşkenar dörtgen)
+"İlk sayıyı al" için kullanılan akış şeması sembolü. :: Giriş/Çıkış (paralelkenar)
+"Dur" için kullanılan akış şeması sembolü. :: Terminal (oval)
+Slaytların akış şeması çizmek için önerdiği Microsoft aracı. :: Visio
+Her bilgisayar sisteminin iki ana bileşeni. :: Donanım ve yazılım
+Bilgisayarın dört ana işlemi: giriş, işleme, çıkış ve bu. :: Depolama
+Verinin bilgisayara girmesini sağlayan aygıtlar. :: Giriş aygıtları
+Veriyi kullanıcıya geri veren aygıtlar. :: Çıkış aygıtları
+Yazıcı, monitör ve hoparlör bunlara örnektir. :: Çıkış aygıtları
+Fare, klavye ve tarayıcı bunlara örnektir. :: Giriş aygıtları
+Bir programlama dilinde kelime kullanımı ve noktalama kuralları. :: Sözdizimi (syntax)
+Bilgisayarın açık/kapalı devrelerini denetleyen dil. :: Makine dili
+Bir program ancak bu hatalardan arınmışsa çalışabilir. :: Sözdizimi hataları
+Bilgisayar sisteminin içinde bulunan ana bellek bu tür depolamadır: dahili mi, harici mi? :: Dahili depolama
+Sabit diskler, flash ortamlar ve manyetik bant bu tür depolamadır. :: Harici depolama
+Elektrik kesilince içeriği kaybolan depolama böyle tanımlanır. :: Uçucu (volatile)
+Elektrik kesilince içeriği kalan depolama böyle tanımlanır. :: Kalıcı (persistent)
+Altı programlama aşamasının ilki. :: Problemi anlamak
+Akış şeması ya da sözde kodla adımları planladığınız aşama. :: Mantığı planlamak
+Programı bir dilde yazdığınız aşama. :: Programı kodlamak
+Programın örnek verilerle çalıştığını kontrol ettiğiniz aşama. :: Programı test etmek
+Altı programlama aşamasının sonuncusu. :: Programı üretime almak (deploy)
+Kodlamadan önce mantığı elle adım adım izlemek. :: Masa başı kontrol (desk-checking)
+Akış şemasında olağan akış yönleri: soldan sağa ya da bu. :: Yukarıdan aşağıya
+Her akış şemasının mantıklı bir başlangıcı ve bu olmalıdır. :: Bitiş
+Aynı sayfadaki şema parçalarını birleştirmek için kullanılan sembol. :: Bağlayıcı (sayfa içi bağlayıcı)
+Şemayı başka bir sayfada sürdürmek için kullanılan sembol. :: Sayfa dışı bağlayıcı
+Start ve Stop gibi fiiller bu akış şeması sembolüne yazılır. :: Terminal (Başla/Dur)
+Add, Multiply, Subtract ve Divide gibi fiiller bu sembole yazılır. :: İşlem
+Get, Read ve Input gibi fiiller bu sembole yazılır. :: Giriş
+Write, Display ve Output gibi fiiller bu sembole yazılır. :: Çıkış
+"If" fiili bu sembole yazılır. :: Karar
+Akış şeması, mantık adımlarının ___ bir gösterimidir. :: Resimli (görsel)
+Sözde kod, mantığın ___ benzeri bir gösterimidir. :: İngilizce
+Slaytlardaki "iki sayıyı topla" algoritmasının ilk adımı. :: Başla (Start)
+Slaytlardaki "iki sayıyı topla" algoritmasının son adımı. :: Dur (Stop)
+Bir karar sembolünden genellikle çıkan cevaplar. :: Evet ve Hayır (Doğru ve Yanlış)
+Bilgisayarın işleme görevlerini yapan parçası. :: CPU (merkezî işlem birimi)
+Visual Basic, Java, C#, C++ ve COBOL bunlara örnektir. :: Programlama dilleri
+Programlama dilini makine diline çeviren yazılım: derleyici ya da bu. :: Yorumlayıcı (interpreter)
+Akış şeması kutusunda bir değişkenin sayı tutacağını gösteren kelime. :: Numeric (sayısal)
+Akış şeması, hataları bulup düzeltme sürecinde yardımcı olur. :: Hata ayıklama (debugging)
+Başla ve Dur için kullanılan bu akış şeması sembolünü adlandırın. {img:fc-sym-terminal.svg} :: Terminal (başla/dur)
+Sum = A + B gibi bir hesaplama için kullanılan bu akış şeması sembolünü adlandırın. {img:fc-sym-process.svg} :: İşlem
+Read ve Print adımları için kullanılan bu akış şeması sembolünü adlandırın. {img:fc-sym-io.svg} :: Giriş/çıkış
+Evet-hayır sorusu soran bu akış şeması sembolünü adlandırın. {img:fc-sym-decision.svg} :: Karar
+Girdi 7 ise bu akış şeması ne çıktı verir? {img:fc-double.svg} :: 14
+Bu akış şeması 49 okuyor. Ne yazdırır? {img:fc-pass.svg} :: Fail (Kaldı)
+Tek bir ifadeyle, bu akış şeması neyi hesaplar? {img:fc-sum2.svg} :: İki sayının toplamını
+## 200
+Programlamanın belki de en zor olan aşaması. :: Problemi anlamak
+Slaytlara göre çoğu proje başarısızlığının ana nedeni. :: Problemi anlayamamak
+Akış şeması dersinin odaklandığı iki aşama. :: Problemi anlamak ve mantığı planlamak
+Dördüncü programlama aşaması: yazılım kullanarak programa bunu yapmak. :: Makine diline çevirmek
+Veriyi düzenlemek ve doğruluğunu kontrol etmek bu bilgisayar işlemine örnektir. :: İşleme
+RAM gibi dahili depolamanın bulunduğu yer. :: Bilgisayar sisteminin içi
+Bir işlem sembolünden çıkması gereken akış çizgisi sayısı. :: Bir
+Bir karar sembolüne girmesi gereken akış çizgisi sayısı. :: Bir
+Bir karar sembolünden çıkabilecek akış çizgisi sayısı. :: İki ya da üç (her cevap için bir)
+Terminal (Başla/Dur) sembolüyle kullanılan akış çizgisi sayısı. :: Bir
+Karmaşık bir akış şemasında akış çizgisi sayısını azaltmak için bu semboller kullanılır. :: Bağlayıcılar
+İyi bir akış şemasında akış çizgileri birbirine bunu yapmaktan kaçınmalıdır. :: Kesişmek
+Veriyi ya da adımları daha açık anlatmak için eklenebilen sembol. :: Açıklama (annotation) sembolü
+Bir akış şemasını test etmenin iyi yolu: onu bununla adım adım izlemek. :: Basit test verileri
+Akış şemaları programcılarla bu kişiler arasındaki iletişime yardım eder. :: İş insanları
+Bilgisayar çözümü geliştirilirken akış şemaları bu aşamada çizilir. :: Erken aşamalar
+Akış şeması çizildikten sonra program bunların herhangi birinde kolayca yazılabilir. :: Yüksek seviyeli diller
+Akış şeması, karmaşık bir programın iyi ___ için şart olarak tanımlanır. :: Dokümantasyonu (belgelenmesi)
+Akış şemasının avantajı: bir sistemin mantığını herkese anlatmanın daha iyi bir yoludur. :: İletişim
+Akış şemasının avantajı: program geliştirme sırasında rehber ya da plan işlevi görür. :: Verimli kodlama
+Akış şemasının avantajı: problemler daha iyi analiz edilebilir. :: Etkili analiz
+Akış şemasının avantajı: iyi bir program belgesi işlevi görür. :: Uygun dokümantasyon
+Akış şemasının avantajı: çalışan bir programın bakımını kolaylaştırır. :: Verimli program bakımı
+Akış şemasının sınırlılığı: program mantığı karmaşıklaşınca hantallaşır. :: Karmaşık mantık
+Akış şemasının sınırlılığı: bir değişiklik tüm şemayı yeniden çizmeyi gerektirebilir. :: Değişiklikler ve düzenlemeler
+Akış şemasının sınırlılığı: semboller klavyeyle yazılamadığı için kopyalamak sorun olur. :: Çoğaltma
+Akış şemasının sınırlılığı: neyin yapıldığı, nasıl yapıldığının ayrıntıları arasında kaybolur. :: Esas noktalar teknik ayrıntılarda kaybolur
+"Bir sayının 5'e bölünüp bölünmediğini bul" örneğinde karar bunu kontrol eder. :: 5'e bölümünden kalanın 0 olup olmadığını
+"Üç sayının en büyüğünü göster" örneğinde akış şeması bu kadar sayısal değişken kullanır. :: 4 (nNum1, nNum2, nNum3, nLargest)
+Slaytlardaki akış şemalarında nNumber'daki gibi kullanılan değişken adı ön eki. :: n (numeric, sayısal)
+"Yaşın negatif olup olmadığını kontrol et" örneğindeki değişken. :: nAge
+Slaytlardaki "Check if the Age is Negative" akış şemasında ilk karar bunu sorar. :: Is nAge = 0?
+Bu kişinin hayatındaki tipik bir sabahı gösteren örnek akış şeması. :: Bir öğrenci
+Akış şeması ve sözde koduyla bir sayıyı ikiye katlayan örnek program bu hesabı yapar. :: Sayıyı 2 ile çarpar
+"2 ile belirtilen bir sayının çarpımını göster" örneğinde işlem kutusu bunu yapar. :: Sayıyı 2 ile çarpar
+Akış şeması örneğinde Fahrenheit'ı Celsius'a çevirme formülü. :: C = (F − 32) × 5/9
+Akış şeması örneğinde dairenin alan formülü. :: Area = π × r²
+"Beş sayının toplamını göster" örneğinde akış şeması bu kadar girdiyi toplar. :: 5
+Slaytlardaki "Count the Number of Odd and Even Numbers" akış şeması nNumber'ın yanı sıra bu üç sayısal sayacı tanımlar. :: nOdd, nEven ve nCounter
+"Haftanın gününü göster" örneğinde girdi bir sayı, çıktı ise budur. :: Günün adı
+Slaytlardaki "Check if First Number is Divisible by the Second" kararında nFirst ile nSecond arasında kullanılan operatör. :: % (kalan)
+"Herhangi on sayının en büyüğünü göster" örneğinde her yeni sayı bununla karşılaştırılır. :: O ana kadarki en büyük
+"İlk 100 doğal sayının karesini göster" örneği bir adımı bu kadar kez tekrarlar. :: 100
+Slaytların disket sürücülerini altında saydığı depolama türü. :: Harici depolama
+Programı kodlamadan sonraki aşama. :: Makine diline çevirmek
+Kullanıcılar bunu iyi yapamayabilir; bu da problemi anlamayı zorlaştırır. :: İhtiyaçlarını açıklamak
+Programcılar bunu yapabilmek için kullanıcının iş görevlerini öğrenmek zorunda kalabilir. :: Problemi anlamak
+Sık değişen kullanıcı ihtiyaçları bu aşamayı zorlaştırır. :: Problemi anlamak
+Bir akış şeması okunurken buna yer bırakmamalıdır. :: Belirsizlik
+Akış şeması sembollerinin içine yazma kuralı. :: Kısa yazmak
+Uzun çizgiler olmadan şema parçalarını birleştiren bu küçük yuvarlak sembolü adlandırın. {img:fc-sym-connector.svg} :: Bağlayıcı
+Adımların çalışma sırasını gösteren bu akış şeması sembolünü adlandırın. {img:fc-sym-flowline.svg} :: Akış çizgisi (ok)
+Yorum eklemek için kullanılan, açık köşeli ayraç biçimindeki bu sembolü adlandırın. {img:fc-sym-annotation.svg} :: Açıklama (annotation)
+Bu akış şeması R = 10 okuyor. Hangi alanı yazdırır? {img:fc-circle.svg} :: 314
+Bu akış şeması 4, 8 ve 9 okuyor. Ne yazdırır? {img:fc-avg3.svg} :: 7
+Bu akış şeması 5 ve 9 okuyor. Ne yazdırır? {img:fc-max2.svg} :: 9
+Bu akış şeması 15 okuyor. Ne yazdırır? {img:fc-evenodd.svg} :: Odd (Tek)
+## 300
+Altı programlama aşamasının sırası: anla, planla, kodla, çevir, ___, üretime al. :: Test et
+Mantığı planlama ile programı çevirme arasındaki aşama. :: Programı kodlamak
+Bir programın doğru çalışması için sözdizimi doğru olmalı, bu da doğru olmalıdır. :: Mantık
+İki sayıyı toplamanın doğru sırası: başla, ilkini al, ikinciyi al, ___, göster, dur. :: İki sayıyı topla
+Slaytlarda 7'yi ikiye katlayan akış şemasının cevabı. :: 14
+"2 ile bir sayının çarpımını göster" örneğinde girdi 12 ise çıktı budur. :: 24
+"Sayı 5'e bölünür mü?" örneğinde 35 için cevap. :: Evet
+"Sayı 5'e bölünür mü?" örneğinde 52 için cevap. :: Hayır
+"Üç sayının en büyüğünü göster" örneğinde 4, 9 ve 2 için çıktı. :: 9
+"Üç sayının en küçüğünü göster" örneğinde 4, 9 ve 2 için çıktı. :: 2
+"Yaşın negatif olup olmadığını kontrol et" örneğinde −3 yaşı için sonuç. :: "Age cannot be Negative" gösterir
+"İlk sayı ikinciye bölünür mü?" örneğinde 20 ve 4 için sonuç. :: Bölünür (evet)
+"İlk sayı ikinciye bölünür mü?" örneğinde 20 ve 6 için sonuç. :: Bölünmez (hayır)
+212 Fahrenheit Celsius cinsinden buna eşittir. :: 100
+32 Fahrenheit Celsius cinsinden buna eşittir. :: 0
+98.6 Fahrenheit Celsius cinsinden buna eşittir. :: 37
+π = 3.14 alınarak yarıçapı 10 olan dairenin alanı. :: 314
+π = 3.14 alınarak yarıçapı 2 olan dairenin alanı. :: 12.56
+2, 4, 6, 8 ve 10 sayılarının toplamı. :: 30
+İlk on tek sayının ortalaması. :: 10
+İlk on tek sayının toplamı. :: 100
+İlk on tek sayı bu sayıyla biter. :: 19
+O akış şemasındaki son değer olan 100. doğal sayının karesi. :: 10,000
+3, 8, 5, 6 ve 7 girdileri için tek-çift sayacı akış şeması bunu bildirir. :: 3 tek ve 2 çift
+Haftanın günü akış şemasının bir sayıdan tüm günleri kapsaması için gereken karar sayısı. :: 7 (nNum = 1 ile 7 arası)
+15 bölü 5 için akış şemasındaki karar "Evet" verir, çünkü kalan budur. :: 0
+On çift sayının çarpımı akış şeması nProduct'ı 0 değil, bu değerle başlatır. :: 1
+Slaytlardaki "Display the Highest of any Ten Numbers" akış şemasında nLargest bu değerle başlar. :: 0
+Slaytlardaki "Count the Number of Odd and Even Numbers" akış şemasında nCounter bu değerle başlar. :: 1
+Akış şemasında döngü, buna geri dönen bir akış çizgisiyle çizilir. :: Daha önceki bir adım (kararın üstü)
+Akış şemasında döngü, bu sembolün cevabı değişince durur. :: Karar
+Slaytlardaki "Calculate the Average Marks of Students" akış şemasında CalculateAvg alt şeması, nCtr bu sayıdan küçük olmayana kadar notları okur. :: 5
+"nAge > 0?" gibi evet-hayır türü bir karardan bu kadar akış çizgisi çıkar. :: 2
+Slaytlardaki sembol tablosunda yazdırma adımının kullandığı sembol: Display, Print ya da bu. :: Output (Çıkış)
+Akış şemasında başlangıçta içine çizgi giremeyen sembol. :: Başla (Start)
+Akış şemasında dışına çizgi çıkamayan sembol. :: Dur (Stop)
+"sum = sum + n" yazacağınız akış şeması sembolü. :: İşlem
+"Print sum" yazacağınız akış şeması sembolü. :: Çıkış
+"Is n < 0?" yazacağınız akış şeması sembolü. :: Karar
+"Read n" yazacağınız akış şeması sembolü. :: Giriş
+Dışına iki çizgi çıkan bir işlem kutusunun çiğnediği akış şeması kuralı. :: Bir işlemden yalnızca bir akış çizgisi çıkmalı
+Her yerde çizgilerin kesiştiği bir şemanın çiğnediği akış şeması kuralı. :: Kesişen akış çizgilerinden kaçın
+Dur sembolü olmayan bir şemanın çiğnediği akış şeması kuralı. :: Mantıklı bir başlangıç ve bitiş sağla
+Kutuların içine uzun cümleler yazıldığında çiğnenen kural. :: Sembollerin içine kısa yaz
+Programcının hataları bulmasına yardım eden akış şeması avantajı. :: Uygun hata ayıklama
+Akış şeması, programcının bu sırada çabayı doğru yere vermesine yardım eder. :: Program bakımı
+Harici depolamanın bulunduğu yer. :: Bilgisayar sisteminin dışı
+Disket sürücüler, sabit diskler, flash ortamlar ve bu, harici depolama olarak sayılır. :: Manyetik bant
+Slaytlarda mantık aşaması için adı geçen planlama araçları. :: Akış şemaları ve sözde kod
+Mantığı planlamak, programın izleyeceği ___ planlamak demektir. :: Adımları
+Bu akış şeması 3 ve 8 okuyor. Ne yazdırır? {img:fc-swap.svg} :: 8, 3
+Bu akış şeması C = 100 okuyor. Ne yazdırır? {img:fc-temp.svg} :: 212
+Bu akış şeması 0 okuyor. Ne yazdırır? {img:fc-sign.svg} :: Zero (Sıfır)
+Bu akış şeması "Done" demeden önce kaç sayı yazdırır? {img:fc-count5.svg} :: 5
+Bu şema ikiye bölünmüş ve A ile işaretli dairelerle birleştirilmiş. 3 okursa ne yazdırır? {img:fc-connector.svg} :: 16
+## 400
+Kural: bu sembole yalnızca bir akış çizgisi girmeli, ama iki ya da üç çizgi çıkabilir. :: Karar
+Akış şeması kuralı: tüm gereksinimleri bu sırayla listeleyin. :: Mantıksal sıra
+Ders formülüyle 50 °F'yi Celsius'a çevirince cevap budur. :: 10
+−40 °F'yi Celsius'a çevirince cevap budur. :: −40
+İlk on çift sayının çarpımı 2 × 4 × 6 ile başlar ve bu sayıyla biter. :: 20
+İlk üç çift sayının çarpımı. :: 48
+İlk beş çift sayının çarpımı. :: 3,840
+Slaytlardaki not ortalaması akış şemasında ana şema, her öğrenci için bir kez olmak üzere, nCounter bu sayıya ulaşana kadar CalculateAvg'yi çalıştırır. :: 20
+Slaytlardaki kareler akış şemasında nNum = nNum + 1, "Is nNum <= 100?" testinden önce çalışır; döngü durduğunda nNum'ın değeri. :: 101
+Slaytlardaki "Check if the Age is Negative" akış şemasında 0 yaşı için gösterilen mesaj. :: Age cannot be zero
+"Tek ve çift sayıları say" örneğinde teki belirleyen test. :: "Is nNumber %2 = 0?" kararının Hayır dalı (kalan 0 değil)
+Slaytlardaki ondan en büyüğü akış şemasında "Is nNumber > nLargest?" kararı bu kadar kez kontrol edilir. :: 10
+Birbirinden farklı 3 sayının en büyüğünü bulan akış şeması en az bu kadar karşılaştırma gerektirir. :: 2
+Slaytlardaki üç sayının en büyüğü akış şeması 5, 5 ve 2 girdileri için bunu gösterir. :: 5
+Slaytlardaki "Product of Ten Even Numbers" akış şemasında döngü bittikten sonra nNumber'ın değeri. :: 22
+"İlk 100 doğal sayının karesini göster" akış şeması tekrar için bir sayaç ve bu sembole ihtiyaç duyar. :: Karar (döngü testi)
+"On çift sayının çarpımını göster" örneğinde çift sayıları saymak için kullanılan değişken. :: nEven
+Aynı örnekte süregelen çarpımı tutan değişken. :: nProduct
+"5'e bölünür mü bul" akış şemasının 0 için yazdırdığı değer. :: Divisible (0'ın kalanı 0'dır)
+Bir şemada iki yerde A harfli bağlayıcı daire bunu anlatır. :: Akış bir A'dan diğerine atlar
+Akış şemaları ve sözde kod bu programlama aşamasının araçlarıdır. :: Mantığı planlamak
+Programın gerçek kullanıma alındığı aşama. :: Üretime alma (deploy)
+Zorluğu kullanıcıların değişen ihtiyaçlarından kaynaklanan aşama. :: Problemi anlamak
+Kodu çevirmek için yazılım kullanmanın sözdizimi hatalarını gösterebileceği aşama. :: Çevirme (derleme)
+Akış şemasını çoğaltmak sorundur, çünkü semboller bu şekilde girilemez. :: Klavyeyle yazılamaz
+Slaytların karmaşık bir akış şemasını okunur tutmak için önerdiği kural. :: Bağlayıcı semboller kullanmak
+İyi bir akış şemasının ___ bir başlangıcı ve bitişi vardır. :: Mantıklı
+"Sayı 5'e bölünüyorsa 'Yes' yazdır" sözde kodu bu tür bir dilde yazılır. :: İngilizceye benzer
+"Öğrencilerin not ortalamasını hesapla" örneğinde döngü boyunca bu iki değer tutulur. :: Toplam ve sayaç
+Slaytlardaki "Haftanın gününü göster" örneğinde 1 girdisi bu güne karşılık gelir. :: Pazar
+Akış şemasının kullandığı sıcaklık formülü yeniden düzenlenince Fahrenheit böyle bulunur. :: F = C × 9/5 + 32
+37 °C Fahrenheit cinsinden buna eşittir. :: 98.6
+π = 22/7 alınarak yarıçapı 7 olan dairenin alanı. :: 154
+Daire akış şemasında çevre sorulmaz; alan yarıçapı bu kadar kez kullanır. :: İki kez (r × r)
+Bir toplama programı için bilgisayarın dört ana işlemi sırasıyla: sayıları oku, topla, ___, kaydet. :: Sonucu yazdır (çıkış)
+Diske yeni kaydettiğiniz bir programın bulunduğu depolama türü. :: Harici (kalıcı) depolama
+Slaytların hedeflerine göre akış şemalarını çizmenin yanı sıra onlara bunu yapmayı da bilmelisiniz. :: Yorumlamak
+Çeviri yazılımı kodu bu dile dönüştürür. :: Makine dili
+Çalışan ama yanlış sonuç yazdıran bir programda sözdizimi değil, ___ hatası vardır. :: Mantık
+Slaytlarda her akış şeması adımını kalem ve test değerleriyle kontrol etmenin adı. :: Masa başı kontrol (adım adım izleme)
+Start, Stop, Process, Verify arasında farklı olan: slaytlarda akış şeması sembolü olmayan. :: Verify
+Get, Read, Input, Display arasında farklı olan: çıkış fiili. :: Display
+Add, Multiply, If, Divide arasında farklı olan: karar fiili. :: If
+Write, Output, Display, Subtract arasında farklı olan: işlem fiili. :: Subtract
+Slaytlarda Microsoft Visio akış şemaları için bu tür bir araç olarak tanımlanır. :: Mükemmel
+Akış şemalarının karar seçenekleriyle grafiksel olarak gösterdiği problem türü. :: Sıralı problemler
+Girişe göre akış şeması özellikle bu tür problemleri anlamaya yardım eder. :: Karmaşık ve uzun problemler
+Erken çizilen bir akış şeması programcı olmayanların bunu görmesini sağlar. :: Çözümün mantığı
+"Tipik sabah" örneğinde "Hafta içi mi?" gibi bir soru bu sembole yazılır. :: Karar
+Bölme kullanıp kalanı sıfırla karşılaştıran akış şeması örneği. :: 5'e (ya da ikinci sayıya) bölünebilirlik
+Bu akış şeması 7, 3 ve 8 okuyor. Ne yazdırır? {img:fc-max3.svg} :: 8
+Bu akış şeması hangi sayıyı yazdırır? {img:fc-sum10.svg} :: 55
+Bu akış şeması N = 5 okuyor. Ne yazdırır? {img:fc-factorial.svg} :: 120
+Bu akış şeması "Go" demeden önce kaç sayı yazdırır? {img:fc-countdown.svg} :: 4 (10, 7, 4, 1)
+Bu akış şemasındaki kararda eksik olan ne? {img:fc-bug-branch.svg} :: "No" (Hayır) dalı
+## 500
+Alıştırmada hepsi Çıkış sembolüne giden üç akış şeması fiili. :: Write, Display, Output
+Alıştırmada hepsi Giriş sembolüne giden üç akış şeması fiili. :: Get, Read, Input
+Alıştırmada hepsi İşlem sembolüne giden dört akış şeması fiili. :: Add, Multiply, Subtract, Divide
+Alıştırmada terminal sembolüne giden iki akış şeması fiili. :: Start ve Stop
+Slaytlardaki eşleştirme alıştırmasındaki fiil sayısı. :: 13
+Slaytlarda sayılan akış şeması avantajlarının sayısı. :: 6
+Slaytlarda sayılan akış şeması sınırlılıklarının sayısı. :: 4
+Slaytlarda a'dan j'ye sayılan akış şeması kurallarının sayısı. :: 10
+Slaytlardaki programlama aşamalarının sayısı. :: 6
+Slaytlardaki ana bilgisayar işlemlerinin sayısı. :: 4
+Slaytlarda akış şemasını basit test verileriyle test etmeyi söyleyen kuralın harfi. :: j
+Akış şeması slaytlarının "belki de en zor" dediği aşama. :: Problemi anlamak
+"On çift sayının çarpımı" akış şeması nProduct bu değere eşitken biter. :: 3,715,891,200
+Slaytlardaki "Average of First Ten Odd Numbers" akış şemasında döngü bittiğinde nNumber'ın değeri. :: 21
+Slaytlardaki "Average of First Ten Odd Numbers" akış şeması bunun yerine "Is nOdd < 5?" test etseydi bu ortalamayı gösterirdi. :: 5
+Slaytlardaki "Product of Ten Even Numbers" akış şeması bunun yerine "Is nEven < 4?" test etseydi bunu gösterirdi. :: 384
+Slaytlardaki "Product of Ten Even Numbers" akış şemasında "Is nEven < 10?" kararı bu kadar kez kontrol edilir. :: 10
+Slaytlardaki ondan en büyüğü akış şeması nLargest'ı 0'la başlatır. Girilen on sayının hepsi negatifse çıktısı. :: 0
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10 girdileri için tek-çift sayacı bunu bildirir. :: 5 tek ve 5 çift
+Slaytlardaki üç sayının en küçüğü akış şemasında 6, 6 ve 8 için: "Is nNum1 < nNum2?" sorusunun cevabı ve gösterilen sayı. :: Hayır; 6 gösterir
+Fahrenheit'tan Celsius'a akış şemasında 0 °F, bir ondalık basamağa göre bunu verir. :: −17.8
+Celsius ile Fahrenheit'ın aynı sayıyı gösterdiği Celsius değeri. :: −40
+π = 3.14 alınarak yarıçapı 0.5 olan dairenin alanı. :: 0.785
+Yarıçap iki katına çıkarsa dairenin alanı bu kadar kat büyür. :: 4
+"Sayfa dışı" bağlantı için kullanılan akış şeması sembolü. :: Sayfa dışı bağlayıcı
+Read fiili şu fiilden hangisiyle aynı sembole aittir: Get mi, Display mi? :: Get
+Slaytlardaki sıcaklık akış şeması cScale "F" değilse ((nTemp*9)/5)+32 hesaplar. nTemp = −10 için sonuç. :: 14
+Slaytlardaki "Calculate the Average Marks of Students" akış şemalarında tüm öğrenciler için kabul edilen toplam not sayısı. :: 100 (20 öğrenci × 5 not)
+Slaytlarda dahili depolama bu kelime çiftiyle tanımlanır. :: Uçucu, bilgisayarın içinde
+Slaytlarda harici depolama bu kelimelerle tanımlanır. :: Kalıcı, bilgisayarın dışında
+Kullanıcının programı nihayet kullanmaya başladığı aşama. :: Programı üretime almak (deploy)
+Akış şeması dersinin sonraya bıraktığı programlama aşamaları. :: Kodlama, çevirme, test ve üretime alma
+Slaytlardaki not ortalaması örneğinde ana döngü içinde çağrılan ayrı şemanın adı. :: CalculateAvg
+Slaytlardaki CalculateAvg şemasını Stop yerine bitiren terminal sembolündeki kelime. :: Return
+Bazı girdiler için hiç Dur'a ulaşmayan bir akış şeması bu kuralı çiğner. :: Mantıklı başlangıç ve bitiş
+Slaytlara göre akış şemalarının problemleri grafiksel olarak gösterdiği iki yol. :: Sıralı adımlar ve karar seçenekleri
+"Plan (blueprint)" ifadesine en yakın akış şeması avantajı. :: Verimli kodlama
+"Tamamen yeniden çizmek" ifadesine en yakın akış şeması sınırlılığı. :: Değişiklikler ve düzenlemeler
+Akış şemasının ilk kutusuna yazılan "üçün en büyüğü" değişken listesi: numeric nNum1, nNum2, nNum3 ve bu. :: nLargest
+Slaytlardaki "Display the Lowest of the Three Numbers" şemasının altındaki not nNum1, nNum2, nNum3 ve bu değişkeni sayısal olarak sayar. :: nLowest
+Haftanın günü akış şemasında bir hata dalı varsa 8 girdisi için bunu verir. :: "Enter a number between 1 and 7. Try again."
+Üç sayının en büyüğü akış şemasının −1, −5 ve −3 için çıktısı. :: −1
+Üç sayının en küçüğü akış şemasının −1, −5 ve −3 için çıktısı. :: −5
+3, 9, 2, 14, 7, 1, 11, 6, 13, 8 sayılarının en büyüğü. :: 14
+Slaytlardaki "Count the Number of Odd and Even Numbers" akış şeması nOdd ve nEven'ı göstermeden önce bu kadar sayı kabul eder. :: 50
+Slaytlardaki haftanın günü akış şemasında (1 = Pazar) 5 girdisi bu kadar Hayır cevabı alır, sonra bu günü gösterir. :: 4; Perşembe
+Slaytlardaki tek/çift sayma akış şemasında 0 girdisi "Is nNumber %2 = 0?" kararının bu dalına gider ve bu sayaca 1 ekler. :: Evet; nEven
+25, 30 ve 33 içinden, slaytlardaki 5'e bölünebilirlik akış şemasının "Not Divisible by 5" gösterdiği girdi. :: 33
+Akışı değiştirmeden bir hesaplamayı daha açık anlatmak için en uygun sembol. :: Açıklama (annotation)
+Slaytlarda terminaller için akış çizgisi kuralı: yalnızca bu kadar çizgi. :: Bir
+Slaytlardaki "Check if First Number is Divisible by the Second" akış şemasında nFirst = 4 ve nSecond = 12 için çıktı. :: Not Divisible
+Bu akış şeması B = 2 ve E = 5 okuyor. Ne yazdırır? {img:fc-power.svg} :: 32
+Bu akış şeması 4071 okuyor. Ne yazdırır? {img:fc-digits.svg} :: 4 (basamakları sayar)
+Bu akış şeması çalışınca ne ters gider? {img:fc-forever.svg} :: Hiç durmaz (I hiç artırılmaz)
+Bu akış şeması kaç kez yazdırır? {img:fc-dowhile.svg} :: Bir kez (10 yazdırır)

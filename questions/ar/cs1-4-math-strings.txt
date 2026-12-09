@@ -1,0 +1,260 @@
+# Arabic for cs1-4-math-strings.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: CS1: الرياضيات والمحارف والسلاسل النصية
+## 100
+صنف (class) في Java يضم توابع مثل sqrt وpow وmax وrandom. :: Math
+ثابت في الصنف Math في Java يمثل نسبة محيط الدائرة إلى قطرها. :: Math.PI
+ثابت في الصنف Math في Java يمثل أساس اللوغاريتمات الطبيعية. :: Math.E
+تابع Math في Java يعيد الجذر التربيعي لعدد. :: Math.sqrt
+تابع Math في Java يعيد القيمة المطلقة لعدد. :: Math.abs
+تابع Math في Java يعيد الأكبر من عددين. :: Math.max
+تابع Math في Java يعيد الأصغر من عددين. :: Math.min
+تابع Math في Java يعيد قيمة double عشوائية من 0.0 حتى 1.0 دون أن تشملها. :: Math.random
+تابع Math في Java يقرّب العدد إلى الأعلى نحو أقرب عدد صحيح، ويعيده double. :: Math.ceil
+تابع Math في Java يقرّب العدد إلى الأسفل نحو أقرب عدد صحيح، ويعيده double. :: Math.floor
+تابع Math في Java يعيد e مرفوعًا إلى قوة. :: Math.exp
+تابع Math في Java يعيد اللوغاريتم الطبيعي لعدد. :: Math.log
+تابع Math في Java يعيد اللوغاريتم العشري (للأساس 10) لعدد. :: Math.log10
+الوحدة التي تتوقع بها التوابع Math.sin وMath.cos وMath.tan في Java الزاوية. :: الراديان
+في Java، ناتج System.out.println(Math.sqrt(4)). :: 2.0
+في Java، ناتج System.out.println(Math.max(2, 3)). :: 3
+في Java، ناتج System.out.println(Math.abs(-2)). :: 2
+في Java، ناتج System.out.println(Math.sin(0)). :: 0.0
+في Java، ناتج System.out.println(Math.cos(0)). :: 1.0
+النوع الأولي (primitive) في Java الذي يخزن محرفًا واحدًا. :: char
+نوع علامات الاقتباس التي تحيط بقيمة char حرفية في Java مثل 'A'. :: علامات اقتباس مفردة
+نوع علامات الاقتباس التي تحيط بسلسلة String حرفية في Java مثل "Java". :: علامات اقتباس مزدوجة
+ترميز المحارف ذو 16 بت الذي تستخدمه Java للنوع char. :: Unicode (يونيكود)
+الترميز الأقدم ذو 7 بتات الذي تطابق قيمه، مثل 65 للحرف 'A'، بداية Unicode. :: ASCII
+في Java، البادئة التي تُكتب قبل أربعة أرقام ست عشرية في تسلسل Unicode مثل '\u0041'. :: \u
+في Java، المحرف الذي تمثله الشرطة المائلة العكسية متبوعة بالحرف n. :: سطر جديد
+في Java، المحرف الذي تمثله الشرطة المائلة العكسية متبوعة بالحرف t. :: مسافة جدولة (Tab)
+اسم الرموز مثل \n و\t و\" داخل سلاسل Java النصية. :: تسلسلات الهروب (Escape sequences)
+نوع البيانات في Java لسلسلة من المحارف مثل "Welcome to Java". :: String
+في Java، الصنف String ليس نوعًا أوليًا؛ بل هو من هذا النوع. :: نوع مرجعي (Reference type)
+تابع String في Java يعيد عدد المحارف. :: length()
+تابع String في Java يعيد المحرف الموجود عند فهرس معين. :: charAt(index)
+فهرس المحرف الأول في سلسلة String في Java. :: 0
+تابع String في Java يعيد نسخة بالأحرف الكبيرة كلها. :: toUpperCase()
+تابع String في Java يعيد نسخة بالأحرف الصغيرة كلها. :: toLowerCase()
+تابع String في Java يحذف المسافات من الطرفين. :: trim()
+ربط سلسلتين نصيتين في Java طرفًا بطرف باستخدام + أو concat. :: الربط (Concatenation)
+تابع String في Java يضم سلسلة إلى أخرى، كما في s1.___(s2). :: concat
+تابع String في Java يختبر هل لسلسلتين المحتوى نفسه. :: equals
+تابع String في Java يعيد جزءًا من السلسلة بين فهرسين. :: substring
+تابع String في Java يعيد موضع أول تطابق لمحرف أو سلسلة جزئية. :: indexOf
+القيمة التي يعيدها indexOf في Java عندما لا يُعثر على المحرف. :: −1
+تابع في Java يحول السلسلة "123" إلى العدد الصحيح int 123. :: Integer.parseInt
+تابع في Java يحول السلسلة "3.5" إلى العدد double 3.5. :: Double.parseDouble
+تابع في Java للإخراج المنسق، مع محددات مثل %d. :: System.out.printf
+محدد التنسيق في printf في Java لعدد صحيح عشري. :: %d
+محدد التنسيق في printf في Java لعدد ذي فاصلة عائمة. :: %f
+محدد التنسيق في printf في Java لسلسلة نصية. :: %s
+محدد التنسيق في printf في Java لمحرف واحد. :: %c
+محدد التنسيق في printf في Java لقيمة منطقية boolean. :: %b
+توابع مثل length() تُستدعى على كائن String بعينه. :: توابع المثيل (Instance methods)
+## 200
+في Java، قيمة Unicode (من النوع int) للمحرف 'A'. :: 65
+في Java، قيمة Unicode (من النوع int) للمحرف 'a'. :: 97
+في Java، قيمة Unicode (من النوع int) للمحرف '0'. :: 48
+في Java، قيمة Unicode (من النوع int) لمحرف المسافة ' '. :: 32
+في Java، المحرف المخزن في char c = 97;. :: a
+في Java، المحرف '\u0041'. :: A
+في Java، المحرف '\u0034'. :: 4
+كم محرفًا يمكن أن يمثله نطاق Unicode الأصلي ذو 16 بت، من '\u0000' إلى '\uFFFF'. :: 65,536
+في Java، ناتج char ch = 'a'; System.out.println(++ch);. :: b
+في Java، ناتج System.out.println("Chapter" + 2);. :: Chapter2
+في Java، قيمة "Supplement" + 'B'. :: SupplementB
+في Java، ناتج String message = "Welcome to Java"; System.out.println(message.length());. :: 15
+في Java، قيمة "Welcome to Java".charAt(0). :: W
+في Java، قيمة "Welcome".toUpperCase(). :: WELCOME
+في Java، قيمة "Welcome".toLowerCase(). :: welcome
+في Java، قيمة "Welcome to Java".substring(11). :: Java
+في Java، قيمة "Welcome to Java".substring(0, 7). :: Welcome
+في Java، قيمة "Welcome to Java".indexOf('W'). :: 0
+في Java، قيمة "Welcome to Java".indexOf('z'). :: −1
+في Java، قيمة "Welcome to Java".indexOf("Java"). :: 11
+في Java، قيمة "abc".equals("ABC"). :: false
+في Java، قيمة "abc".equalsIgnoreCase("ABC"). :: true
+في Java، قيمة Integer.parseInt("123") + 1. :: 124
+في Java، قيمة "123" + 1. :: 1231
+في Java، الطريقة البسيطة لتحويل العدد 42 إلى String، كما في شرائح Liang. :: 42 + "" (الربط مع سلسلة فارغة)
+في Java، قيمة Character.isDigit('5'). :: true
+في Java، قيمة Character.toUpperCase('q'). :: Q
+في Java، قيمة Character.isLowerCase('a'). :: true
+تابع Character في Java يختبر هل المحرف حرف أبجدي. :: Character.isLetter
+تابع Character في Java يختبر هل المحرف حرف أبجدي أو رقم. :: Character.isLetterOrDigit
+في Java، ناتج System.out.println(Math.ceil(2.1)). :: 3.0
+في Java، ناتج System.out.println(Math.floor(2.1)). :: 2.0
+في Java، ناتج System.out.println(Math.ceil(2.0)). :: 2.0
+في Java، ناتج System.out.println(Math.max(2.5, 3)). :: 3.0
+في Java، ناتج System.out.println(Math.min(2.5, 3.6)). :: 2.5
+في Java، ناتج System.out.println(Math.abs(-2.1)). :: 2.1
+في Java، ناتج System.out.println(Math.sin(Math.PI / 2)). :: 1.0
+في Java، ناتج System.out.println(Math.log10(1000)). :: 3.0
+في Java، ناتج System.out.println(Math.round(2.6f)). :: 3
+في Java، ناتج System.out.println(Math.round(-2.6)). :: −3
+تابع Scanner الذي يقرأ كلمة واحدة، ويتوقف عند المسافة البيضاء، ويعيدها String في Java. :: next()
+تابع Scanner الذي يقرأ سطرًا كاملًا من النص ويعيده String في Java. :: nextLine()
+في Java، كيف يقرأ Liang محرفًا واحدًا من وحدة التحكم باستخدام Scanner. :: يقرأ String بـ nextLine() ثم يأخذ charAt(0)
+تابع String في Java يقارن سلسلتين ويعيد int سالبًا أو صفرًا أو موجبًا. :: compareTo
+توابع Java التي يمكن استدعاؤها دون كائن، مثل توابع Math، تُسمى هكذا. :: التوابع الساكنة (Static methods)
+تسلسل الهروب في Java لعلامة اقتباس مزدوجة داخل سلسلة نصية. :: \"
+تسلسل الهروب في Java لشرطة مائلة عكسية داخل سلسلة نصية. :: \\
+تابع Math في Java يحول الدرجات إلى راديان. :: Math.toRadians
+تابع Math في Java يحول الراديان إلى درجات. :: Math.toDegrees
+مدى قيم (int)(Math.random() * 10) في Java. :: من 0 إلى 9
+## 300
+في Java، ناتج System.out.println(Math.ceil(-2.1)). :: −2.0
+في Java، ناتج System.out.println(Math.floor(-2.1)). :: −3.0
+في Java، ناتج System.out.println(Math.rint(2.1)). :: 2.0
+في Java، ناتج System.out.println(Math.rint(2.5)). :: 2.0
+في Java، ناتج System.out.println(Math.rint(3.5)). :: 4.0
+القاعدة التي يتبعها Math.rint في Java عندما تكون القيمة على بعد متساوٍ من عددين صحيحين. :: يعيد العدد الزوجي منهما
+في Java، ناتج System.out.println(Math.round(2.5)). :: 3
+في Java، يعيد Math.round(x) لقيمة x من النوع double هذا التعبير، كما في شرائح Liang. :: (long)Math.floor(x + 0.5)
+في Java، نوع القيمة المعادة من Math.round(2.5) مع وسيط double. :: long
+في Java، نوع القيمة المعادة من Math.round(2.5f) مع وسيط float. :: int
+في Java، ناتج System.out.println(Math.exp(1)). :: 2.718281828459045
+في Java، ناتج System.out.println(Math.log(Math.E)). :: 1.0
+في Java، ناتج System.out.println(Math.sqrt(-1)). :: NaN
+في Java، ناتج System.out.println(Math.toDegrees(Math.PI / 2)). :: 90.0
+في Java، ناتج System.out.println(Math.pow(2, -1)). :: 0.5
+في Java، ناتج System.out.println('a' + 1). :: 98
+في Java، ناتج System.out.println((char)('a' + 1)). :: b
+في Java، قيمة '7' - '0'، وتُستخدم لتحويل محرف الرقم إلى عدده. :: 7
+في Java، قيمة (char)('A' + 25). :: Z
+في Java، ناتج char ch = 'A'; System.out.println((char)(ch + 32));. :: a
+في Java، الفرق 'a' - 'A'، ويُستخدم لتبديل حالة الحرف. :: 32
+في Java، قيمة "Welcome to Java".charAt(14). :: a
+في Java، قيمة "Welcome to Java".indexOf('o'). :: 4
+في Java، قيمة "Welcome to Java".lastIndexOf('o'). :: 9
+في Java، قيمة "Welcome to Java".indexOf("come"). :: 3
+في Java، قيمة "Welcome to Java".indexOf('o', 5). :: 9
+في Java، قيمة "Welcome to Java".indexOf(' '). :: 7
+في Java، قيمة "Welcome to Java".substring(8, 10). :: to
+في Java، قيمة " Welcome ".trim(). :: Welcome
+في Java، قيمة "  a b ".trim().length(). :: 3
+في Java، قيمة "Welcome".replace('e', 'A'). :: WAlcomA
+في Java، قيمة "Java".concat("Script"). :: JavaScript
+في Java، قيمة "Hello".charAt("Hello".length() - 1). :: o
+في Java، قيمة "b".compareTo("a"). :: 1
+في Java، قيمة "java".compareTo("java"). :: 0
+في Java، قيمة "Welcome to Java".startsWith("Wel"). :: true
+في Java، قيمة "Welcome to Java".endsWith("java"). :: false (حساس لحالة الأحرف)
+في Java، قيمة "Welcome to Java".contains("to"). :: true
+في Java، الاسم الأول والأخير من s = "Sara Ali" باستخدام k = s.indexOf(' ') وs.substring(0, k) وs.substring(k + 1). :: Sara وAli
+في Java، ناتج System.out.printf("%.3f", 3.14159). :: 3.142
+في Java، ناتج System.out.printf("%f", 45.46). :: 45.460000
+في Java، ناتج System.out.printf("%e", 45.56). :: 4.556000e+01
+في Java، ناتج System.out.printf("%6d", 123) مع عدّ المسافات. :: ثلاث مسافات ثم 123
+في Java، العرض والدقة في محدد التنسيق %10.2f. :: العرض 10، و2 من الأرقام بعد الفاصلة
+في Java، رمز printf الذي يطبع علامة النسبة المئوية نفسها. :: %%
+علامة printf في Java التي تحاذي العنصر إلى اليسار، كما في %-10s. :: علامة الطرح (-)
+في Java، ناتج System.out.printf("%b", 3 > 2). :: true
+في Java، عدد المحارف في السلسلة "a\tb". :: 3
+في Java، قيمة Character.toUpperCase('5'). :: 5 (دون تغيير)
+في Java، قيمة Character.isLetter('$'). :: false
+في Java، ناتج System.out.println(Math.max(Math.min(5, 9), 7)). :: 7
+## 400
+في Java، ناتج System.out.println(1 + 2 + "3"). :: 33
+في Java، ناتج System.out.println("1" + 2 + 3). :: 123
+في Java، ناتج System.out.println("1" + (2 + 3)). :: 15
+في Java، ناتج System.out.println('a' + 'b' + "c"). :: 195c
+في Java، ناتج System.out.println("c" + 'a' + 'b'). :: cab
+في Java، ناتج System.out.println('A' + 'B'). :: 131
+في Java، ناتج System.out.println("" + 'A' + 'B'). :: AB
+في Java، ناتج System.out.println(2 + 3 + "" + 2 + 3). :: 523
+في Java، قيمة "abc".compareTo("abg"). :: −4
+في Java، قيمة "abc".compareTo("abcde"). :: −2
+في Java، قيمة "Z".compareTo("a"). :: −7
+في Java، قيمة "Chicago".compareTo("Atlanta"). :: 2
+في Java، ماذا يحدث عند تنفيذ "Welcome to Java".charAt(15). :: StringIndexOutOfBoundsException
+في Java، قيمة "Welcome to Java".substring(3, 3). :: "" (السلسلة الفارغة)
+في Java، قيمة "Java".substring(4). :: "" (السلسلة الفارغة)
+في Java، ماذا يحدث عند تنفيذ "Java".substring(3, 1). :: StringIndexOutOfBoundsException
+في Java، ماذا يحدث عند تنفيذ Integer.parseInt("12.5"). :: NumberFormatException
+في Java، ناتج String s = "Hi"; s.toUpperCase(); System.out.println(s);. :: Hi (السلاسل النصية غير قابلة للتغيير)
+في Java، قيمة "Welcome to Java".lastIndexOf('e'). :: 6
+في Java، قيمة "Welcome to Java".lastIndexOf('o', 8). :: 4
+في Java، قيمة "banana".replace("an", "AN"). :: bANANa
+في Java، قيمة "JAVA".toLowerCase().substring(1, 3). :: av
+في Java، قيمة " hi ".trim().toUpperCase().length(). :: 2
+في Java، ناتج System.out.println(Math.round(-2.5)). :: −2
+في Java، ناتج System.out.println(Math.rint(-2.5)). :: −2.0
+في Java، ناتج System.out.println(Math.floor(-2.5)). :: −3.0
+في Java، ناتج System.out.println(Math.ceil(2.0001)). :: 3.0
+في Java، ناتج System.out.println(Math.sin(Math.PI / 6)). :: 0.49999999999999994
+في Java، ناتج System.out.println(Math.pow(3.5, 2.5)). :: 22.91765149399039
+في Java، قيمة (int)Math.ceil(7 / 2). :: 3
+في Java، قيمة (int)Math.ceil(7 / 2.0). :: 4
+في Java، قيمة (int)Math.sqrt(17). :: 4
+في Java، ناتج System.out.println(Math.max('a', 98)). :: 98
+في Java، ناتج System.out.println(Math.max(3, 4L)). :: 4
+في Java، ناتج char ch = 'a'; ch += 2; System.out.println(ch);. :: c
+في Java، ناتج System.out.println("ab".charAt(0) + "ab".charAt(1)). :: 195
+في Java، ناتج System.out.println(1 + '1'). :: 50
+في Java، ناتج System.out.println(Character.toUpperCase('a') + 1). :: 66
+في Java، التعبير الذي يعطي عددًا صحيحًا عشوائيًا من 0 إلى 99. :: (int)(Math.random() * 100)
+في Java، مدى قيم 50 + (int)(Math.random() * 50). :: من 50 إلى 99
+في Java، الصيغة العامة a + Math.random() * b تعطي قيمة double في هذا المدى. :: من a حتى a + b دون أن تشملها
+تعبير Java لرمية نرد عشوائية من 1 إلى 6. :: 1 + (int)(Math.random() * 6)
+تعبير Java لحرف إنجليزي صغير عشوائي. :: (char)('a' + Math.random() * 26)
+في Java، ناتج System.out.printf("%5.2f", 45.556) مع إظهار المسافات. :: 45.56 (عرضه 5، فلا حاجة إلى حشو)
+في Java، ناتج System.out.printf("%10.2f", 1234.567) مع عدّ المسافات. :: ثلاث مسافات ثم 1234.57
+في Java، ناتج System.out.printf("%5s", "abcdefg"). :: abcdefg (العرض حد أدنى، فلا يُقص)
+في Java، ماذا يحدث عند تنفيذ System.out.printf("%d", 3.5). :: IllegalFormatConversionException
+في Java، ناتج System.out.printf("%d%%", 50). :: 50%
+في Java، ناتج System.out.printf("%,d", 1234567). :: 1,234,567
+في Java، عدد المحارف في السلسلة الحرفية "\\n". :: 2
+في Java، القيمة int للحرف اليوناني 'α'. :: 945
+## 500
+في Java، ناتج System.out.println(Math.ceil(-0.5)). :: -0.0
+في Java، ناتج System.out.println(Math.floor(-0.5)). :: −1.0
+في Java، ناتج System.out.println(Math.round(-0.5)). :: 0
+في Java، ناتج System.out.println(Math.rint(0.5)). :: 0.0
+في Java، ناتج System.out.println(Math.rint(1.5)). :: 2.0
+في Java، ناتج System.out.println(Math.round(-2.5f)). :: −2
+في Java، ناتج System.out.println(Math.abs(Integer.MIN_VALUE)). :: −2147483648
+لماذا تبقى قيمة Math.abs(Integer.MIN_VALUE) سالبة في Java. :: لأن +2147483648 لا تتسع في int، فيحدث فيض
+في Java، ناتج System.out.println(Math.cos(Math.PI / 2)). :: 6.123233995736766E-17 (ليس 0 تمامًا)
+في Java، ناتج System.out.println(Math.toDegrees(Math.acos(0.5))). :: 60.00000000000001
+في Java، ناتج System.out.println(Math.atan(1) * 4). :: 3.141592653589793
+في Java، ناتج System.out.println(Math.sqrt(10.5)). :: 3.24037034920393
+في Java، ناتج System.out.println('1' + 1 + ""). :: 50
+في Java، ناتج char ch = 'z'; ch++; System.out.println(ch);. :: { (محرف Unicode التالي)
+في Java، ناتج System.out.println("Java".charAt(1) + 1). :: 98
+في Java، قيمة "ab".compareTo("B"). :: 31
+في Java، قيمة "abc".compareToIgnoreCase("ABD"). :: −1
+في Java، قيمة "Welcome to Java".indexOf(""). :: 0
+في Java، قيمة "Welcome to Java".indexOf("a", 12). :: 12
+في Java، قيمة "Welcome to Java".lastIndexOf(' '). :: 10
+في Java، ناتج String s1 = new String("Java"); System.out.println(s1 == "Java");. :: false
+في Java، ناتج String s1 = new String("Java"); System.out.println(s1.equals("Java"));. :: true
+لماذا يُعد == طريقة خاطئة لمقارنة محتوى سلسلتين String في Java. :: == يفحص هل هما الكائن نفسه، لا المحارف نفسها
+في Java، ناتج System.out.println(String.valueOf(3.5) + 1). :: 3.51
+في Java، ناتج System.out.println(Math.sqrt(16) + ""). :: 4.0
+في Java، ناتج System.out.println(Math.pow(2, 3) + Math.pow(3, 2)). :: 17.0
+في Java، ناتج System.out.println(Math.log(1) + Math.exp(0)). :: 1.0
+في Java، ناتج System.out.println(Math.abs(-5) / 2). :: 2
+في Java، ناتج System.out.println("" + 2 * 3). :: 6
+في Java، ناتج System.out.println("" + 2 + 3). :: 23
+في Java، ناتج System.out.printf("%08.3f", 3.14159). :: 0003.142
+في Java، ناتج System.out.printf("[%-10s]", "Java"). :: [Java      ] (Java ثم ست مسافات)
+في Java، ناتج System.out.printf("%.1f", 0.25). :: 0.3
+في Java، ناتج System.out.printf("%c%c", 'J', 'a'). :: Ja
+في Java، ناتج System.out.printf("%s is %d", "Ada", 20). :: Ada is 20
+في Java، ناتج String s = "Programming"; System.out.println(s.substring(s.indexOf('g'), s.lastIndexOf('g')));. :: grammin
+في Java، ناتج String s = "level"; System.out.println(s.charAt(0) == s.charAt(s.length() - 1));. :: true
+في Java، ناتج String s = "Java"; System.out.println(s.toUpperCase().charAt(1) - 'A');. :: 0
+في Java، ناتج String s = "a1b2"; System.out.println(s.charAt(1) + s.charAt(3));. :: 99
+في Java، ناتج String s = "a1b2"; System.out.println("" + s.charAt(1) + s.charAt(3));. :: 12
+في Java، ناتج String s = "a1b2"; System.out.println((s.charAt(1) - '0') + (s.charAt(3) - '0'));. :: 3
+في Java، ناتج System.out.println("Hello".indexOf('l') + "Hello".lastIndexOf('l')). :: 5
+في Java، ناتج System.out.println("Hi".length() + "Hi"). :: 2Hi
+في Java، ناتج System.out.println("Hi" + "Hi".length() * 2). :: Hi4
+في Java، ناتج char c = 'A'; c += 1.5; System.out.println(c);. :: B
+في Java، ناتج char c = 'A'; int i = c + 1.5 > 66 ? 1 : 0; System.out.println(i);. :: 1
+في Java، ناتج System.out.println((int)'9' - (int)'0' + "0"). :: 90
+في Java، ناتج System.out.println(Character.isLetterOrDigit('_')). :: false
+في Java، ناتج System.out.println(Math.min(-0.0, 0.0)). :: -0.0
+في Java، ناتج System.out.println(Math.round(0.49999999999999994)). :: 0

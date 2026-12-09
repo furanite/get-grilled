@@ -1,0 +1,534 @@
+# Turkish for digital.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Sayısal Mantık ve Bilgisayar Mimarisi
+## 100
+Yalnızca 0 ve 1 kullanan sayı sistemi. :: İkilik (binary)
+Tabanı 10 olan sayı sistemi. :: Onluk (decimal)
+Tabanı 16 olan sayı sistemi. :: On altılık (hexadecimal)
+Tabanı 8 olan sayı sistemi. :: Sekizlik (octal)
+Tek bir ikilik basamak. :: Bit
+8 bitlik bir grup. :: Bayt
+4 bitlik bir grup. :: Nibble (yarım bayt)
+İkilik 101 sayısının onluk değeri. :: 5
+İkilik 1111 sayısının onluk değeri. :: 15
+İkilik 1000 sayısının onluk değeri. :: 8
+Onluk 6 sayısının ikilik karşılığı. :: 110
+Onluk 10 sayısının ikilik karşılığı. :: 1010
+On altılık A'nın onluk değeri. :: 10
+On altılık F'nin onluk değeri. :: 15
+On altılık 10'un onluk değeri. :: 16
+Bir baytın alabileceği farklı değer sayısı. :: 256
+İşaretsiz bir baytın tutabileceği en büyük onluk sayı. :: 255
+Sayısal mantıktaki iki gerilim durumu genellikle "yüksek" ve bu olarak adlandırılır. :: Düşük
+Bir mantık işlevi gerçekleştiren, sayısal devrelerin temel yapı taşı. :: Mantık kapısı
+Çıkışı yalnızca tüm girişler 1 olduğunda 1 olan kapı. :: VE (AND) kapısı
+En az bir giriş 1 olduğunda çıkışı 1 olan kapı. :: VEYA (OR) kapısı
+Tek girişini tersine çeviren kapı. :: DEĞİL (NOT) kapısı (tersleyici)
+VE kapısının ardından DEĞİL gelen kapı. :: VE-DEĞİL (NAND) kapısı
+VEYA kapısının ardından DEĞİL gelen kapı. :: VEYA-DEĞİL (NOR) kapısı
+İki girişi farklı olduğunda çıkışı 1 olan kapı. :: Özel VEYA (XOR) kapısı
+İki girişi aynı olduğunda çıkışı 1 olan kapı. :: Özel VEYA-DEĞİL (XNOR) kapısı
+1 AND 0 işleminin sonucu. :: 0
+1 OR 0 işleminin sonucu. :: 1
+NOT 1 işleminin sonucu. :: 0
+1 XOR 1 işleminin sonucu. :: 0
+Bir devrenin her giriş birleşimi için çıkışını listeleyen tablo. :: Doğruluk tablosu
+2 girişli bir doğruluk tablosundaki satır sayısı. :: 4
+3 girişli bir doğruluk tablosundaki satır sayısı. :: 8
+Mantık tasarımında kullanılan, adını George'dan alan doğru-yanlış cebiri. :: Boole cebiri
+Boole cebirini bulan İngiliz matematikçi. :: George Boole
+Diğer her kapıyı kurabildikleri için "evrensel" denen iki kapı: NAND ve bu. :: NOR
+Mantık kapılarının yapıldığı küçük elektronik anahtar. :: Transistör
+Çoğu yonganın yapıldığı malzeme. :: Silisyum (silikon)
+Çok sayıda devre içeren küçük yonga, iki harfle kısaltılır. :: IC (tümleşik devre)
+Bilgisayarın ana beyni, üç harfle kısaltılır. :: CPU (merkezî işlem birimi)
+CPU'nun aritmetik ve mantık işlemlerini yapan bölümü, üç harfle kısaltılır. :: ALU (aritmetik mantık birimi)
+CPU'nun diğer bölümleri yöneten kısmı. :: Denetim birimi (control unit)
+CPU içindeki çok küçük ve çok hızlı depolama yerleri. :: Yazmaçlar (register)
+Bir sonraki komutun adresini tutan yazmaç, iki harfle kısaltılır. :: PC (program sayacı)
+Bilgisayarın ana belleği, üç harfle kısaltılır. :: RAM
+Elektrik kesilince içeriğini koruyan bellek. :: Kalıcı (non-volatile) bellek
+Elektrik kesilince içeriğini kaybeden bellek. :: Geçici (volatile) bellek
+CPU ile RAM arasındaki küçük ve hızlı bellek. :: Önbellek (cache)
+Bilgisayar parçaları arasında veri taşıyan tel kümesi. :: Veri yolu (bus)
+CPU saatinin tik hızı bu birimle ölçülür. :: Hertz
+1 gigahertzdeki saniye başına döngü sayısı. :: Bir milyar
+CPU'nun tekrar eden üç adımlı döngüsü. :: Getir, çöz, yürüt
+Tek yonga üzerinde birden çok işlemci barındıran CPU. :: Çok çekirdekli işlemci
+Bir CPU'nun anladığı temel komutların bütünü. :: Komut kümesi (instruction set)
+Makine koduna karşılık gelen ADD ve MOV gibi kısa adlardan oluşan dil. :: Assembly dili (çevirme dili)
+Assembly dilini makine koduna çeviren program. :: Assembler (çevirici)
+Programların ve verilerin aynı belleği paylaştığı 1945 tarihli tasarım. :: Von Neumann mimarisi
+Komutlar ve veriler için ayrı bellek kullanan tasarım. :: Harvard mimarisi
+Core ve Xeon işlemcilerini üreten şirket. :: Intel
+Ryzen işlemcilerini üreten şirket. :: AMD
+İşlemci tasarımları telefonların çoğunda bulunan İngiliz şirket. :: Arm
+CPU, GPU ve daha fazlasını tek bir silisyum parçasında birleştiren yonga, üç harfle kısaltılır. :: SoC (yonga üstü sistem)
+Grafik için yapılmış işlemci, üç harfle kısaltılır. :: GPU
+CPU'yu ve belleği taşıyan devre kartı. :: Anakart
+Üzerinde çok sayıda yonga üretilen düz silisyum disk. :: Pul (wafer)
+Transistör sayısının yaklaşık her iki yılda bir ikiye katlandığı gözlemi. :: Moore yasası
+Transistör sayısının yaklaşık her iki yılda bir ikiye katlandığını gözlemleyen Intel kurucu ortağı. :: Gordon Moore
+Çıkışı yalnızca o anki girişlere bağlı olan devre. :: Kombinasyonel (birleşimsel) devre
+Belleği olduğu için çıkışı geçmiş girişlere de bağlı olan devre. :: Ardışıl (sequential) devre
+İki durum arasında geçiş yapan temel bir bitlik bellek devresi. :: Flip-flop
+Set ve Reset girişleri olan en basit tutucu (latch). :: SR tutucu (SR latch)
+Ardışıl bir devrenin tüm parçalarını uyum içinde tutan sinyal. :: Saat (clock)
+İki biti toplayıp bir toplam ve bir elde veren devre. :: Yarım toplayıcı
+İki biti ve gelen eldeyi toplayan devre. :: Tam toplayıcı
+Yarım toplayıcının bir sonraki basamağa giden çıkışı. :: Elde (carry)
+Birkaç girişten birini seçip çıkışa veren devre, üç harfle kısaltılır. :: MUX (çoklayıcı)
+Tek bir girişi birkaç çıkıştan birine gönderen devre. :: Demultiplexer (çoğullama çözücü)
+İkilik bir kodu tek bir etkin çıkış hattına dönüştüren devre. :: Kod çözücü (decoder)
+Tek bir etkin giriş hattını ikilik koda dönüştüren devre. :: Kodlayıcı (encoder)
+Saat darbelerini sayan devre. :: Sayıcı (counter)
+İkilik bir sözcüğü saklayan flip-flop grubu. :: Yazmaç (register)
+Bitlerini sola veya sağa kaydıran yazmaç. :: Kaydırmalı yazmaç (shift register)
+İkilik bir sayıyı bir basamak sola kaydırmak değerini böyle değiştirir. :: İki katına çıkarır
+Hesap makinelerinde kullanılan, yedi çubuklu sayı göstergesi. :: Yedi parçalı gösterge
+Sayısal bir çıkışın durumunu gösteren ışık, üç harfle kısaltılır. :: LED
+Her harfe bir sayı veren kod; örneğin "A" için 65. :: ASCII
+Arap harflerini de içeren uluslararası karakter kodu. :: Unicode
+Bilgisayarların negatif tam sayıları bitleri çevirip bir ekleyerek saklama yöntemi. :: İkiye tümleyen (two's complement)
+İşaretli bir sayının negatif olup olmadığını gösteren en soldaki bit. :: İşaret biti
+Sonucun eldeki bitlere sığmayacak kadar büyük olması hatası. :: Taşma (overflow)
+Bir kibibayttaki bayt sayısı; çoğu zaman gevşekçe kilobayt denir. :: 1,024
+Yaklaşık 1,024 megabayta eşit birim. :: Gigabayt
+Sinyalleri ekranda zamana bağlı dalgalar olarak gösteren araç. :: Osiloskop
+Sayısal dünya ayrık değerler kullanır; gerçek dünya çoğunlukla bu tür sinyal kullanır. :: Analog
+Analog sinyalleri sayısala dönüştüren aygıt, üç harfle kısaltılır. :: ADC
+Sayısal sinyalleri analoğa dönüştüren aygıt, üç harfle kısaltılır. :: DAC
+On altılık F basamağının ikilik karşılığı. :: 1111
+Burada çizilen mantık kapısının adını söyleyin. {img:gate-and.svg} :: VE (AND) kapısı
+Burada çizilen mantık kapısının adını söyleyin. {img:gate-or.svg} :: VEYA (OR) kapısı
+Burada çizilen mantık kapısının adını söyleyin. {img:gate-not.svg} :: DEĞİL (NOT) kapısı (tersleyici)
+
+## 200
+Onluk 255 sayısının on altılık karşılığı. :: FF
+On altılık 2F'nin onluk değeri. :: 47
+On altılık 3C'nin ikilik karşılığı. :: 00111100
+Sekizlik 17'nin onluk değeri. :: 15
+Onluk 25 sayısının ikilik karşılığı. :: 11001
+İkilik 110110 sayısının onluk değeri. :: 54
+8 bitlik ikiye tümleyen bir sayının aralığı. :: −128 ile 127 arası
+−1'in 8 bitlik ikiye tümleyen biçimi. :: 11111111
+−5'in 8 bitlik ikiye tümleyen biçimi. :: 11111011
+4 bitlik ikiye tümleyende 1000'in değeri. :: −8
+16 bitlik işaretsiz bir tam sayının aralığı. :: 0 ile 65,535 arası
+Her onluk basamağın 4 bit olarak saklandığı kod, üç harfle kısaltılır. :: BCD
+Onluk 59'un BCD karşılığı. :: 0101 1001
+Ardışık değerlerin yalnızca bir bitte farklı olduğu kod. :: Gray kodu
+3 bitlik Gray kodunda 011'den sonra gelen değer. :: 010
+1'lerin sayısını çift ya da tek yapmak için eklenen fazladan bit. :: Eşlik (parity) biti
+1011 verisi için çift eşlik biti. :: 1
+NOT (A AND B) ifadesinin NOT A OR NOT B'ye eşit olduğunu söyleyen yasa. :: De Morgan yasası
+Yutma yasasına göre A + A·B'nin Boole sonucu. :: A
+A AND (NOT A) ifadesinin Boole sonucu. :: 0
+A OR (NOT A) ifadesinin Boole sonucu. :: 1
+A ⊕ A ifadesinin Boole sonucu. :: 0
+A ⊕ 0 ifadesinin Boole sonucu. :: A
+Boole ifadelerini sadeleştirmek için kullanılan tablo (ızgara) yöntemi. :: Karnaugh haritası
+Karnaugh haritasını 1953'te ortaya koyan Amerikalı. :: Maurice Karnaugh
+Her değişkeni bir kez içeren çarpım terimi. :: Minterim (minterm)
+VE'lerin VEYA'sı olarak yazılan standart biçim, üç harfle kısaltılır. :: SOP (çarpımların toplamı)
+VEYA'ların VE'si olarak yazılan standart biçim, üç harfle kısaltılır. :: POS (toplamların çarpımı)
+Hiç gerçekleşmeyen, bu yüzden çıkışı 0 ya da 1 olabilen giriş birleşimi. :: Önemsiz durum (don't care)
+Bir NOT kapısı kurmak için gereken en az 2 girişli NAND kapısı sayısı. :: 1
+Bir XOR kapısı kurmak için gereken en az 2 girişli NAND kapısı sayısı. :: 4
+8'e 1 çoklayıcının ihtiyaç duyduğu seçme hattı sayısı. :: 3
+3'e 8 kod çözücünün çıkış sayısı. :: 8
+İki 8 bitlik sayıyı dalgalı eldeyle toplamak için gereken tam toplayıcı sayısı. :: 8
+Yarım toplayıcının toplam çıkışının Boole ifadesi. :: A ⊕ B
+Yarım toplayıcının elde çıkışının Boole ifadesi. :: A · B
+Tam toplayıcıların zincirlenmesiyle kurulan, her birinin önceki eldeyi beklediği toplayıcı. :: Dalgalı elde toplayıcı (ripple-carry)
+Elde bitlerini üretme ve yayma sinyalleriyle önceden hesaplayan hızlı toplayıcı. :: Elde öngörülü toplayıcı (carry-lookahead)
+İki ikilik sayıyı karşılaştıran devre. :: Büyüklük karşılaştırıcı
+Çıkışı her saat kenarında girişini kopyalayan flip-flop. :: D flip-flop
+J ve K girişli, ikisi de 1 olduğunda durum değiştiren flip-flop. :: JK flip-flop
+Girişi 1 iken her saat darbesinde durum değiştiren flip-flop. :: T flip-flop
+Tutucu (latch) seviye tetiklemelidir; flip-flop ise budur. :: Kenar tetiklemeli
+JK tutucuda iki giriş de 1 iken çıkışın sürekli değişmesi sorunu. :: Yarış (race-around) durumu
+D 1 iken bir saat kenarından sonra D flip-flopun çıkışı. :: 1
+0'dan 15'e sayan bir sayıcı için gereken flip-flop sayısı. :: 4
+Tüm flip-floplarının aynı saatle sürüldüğü sayıcı. :: Eşzamanlı (senkron) sayıcı
+Her flip-flopun bir öncekiyle saatlendiği sayıcı. :: Dalgalı (asenkron) sayıcı
+0'dan 9'a sayıp başa dönen sayıcı. :: Onluk (mod-10) sayıcı
+4 flip-floplu bir halka sayıcının bu kadar durumu vardır. :: 4
+Çıkışları yalnızca o anki duruma bağlı olan durum makinesi türü. :: Moore makinesi
+Çıkışları hem duruma hem girişlere bağlı olan durum makinesi türü. :: Mealy makinesi
+6 durumu saklamak için gereken en az flip-flop sayısı. :: 3
+4 girişli bir AND kurmak için gereken 2 girişli AND kapısı sayısı. :: 3
+Üç durumlu bir tamponun devre dışıyken çıkış durumu. :: Yüksek empedans (Z)
+Hem n tipi hem p tipi transistör kullanan mantık ailesi. :: CMOS
+Bipolar transistörlerden yapılan eski mantık ailesi, üç harfle kısaltılır. :: TTL
+TTL mantık kapıları için yaygın yonga serisi numarası. :: 7400
+Bir kapının girişindeki değişimle çıkışındaki değişim arasındaki gecikme. :: Yayılım gecikmesi
+Farklı yol gecikmelerinin çıkışta yol açtığı kısa, istenmeyen darbe. :: Glitch (hazard, tehlike)
+Bir çıkışın sürebileceği kapı girişi sayısı. :: Çıkış yelpazesi (fan-out)
+Üretimden sonra programlanarak herhangi bir sayısal devreye dönüşebilen yonga, dört harfle kısaltılır. :: FPGA
+Belirli tek bir iş için tasarlanmış yonga, dört harfle kısaltılır. :: ASIC
+ABD Savunma Bakanlığı için geliştirilen donanım tanımlama dili. :: VHDL
+Adı "verify" (doğrulamak) ve "logic" (mantık) sözcüklerini birleştiren donanım tanımlama dili. :: Verilog
+Fabrikada bir kez programlanan bellek, üç harfle kısaltılır. :: ROM
+Elektrikle silinebilen salt okunur bellek, altı harfle kısaltılır. :: EEPROM
+USB belleklerde ve SSD'lerde kullanılan bellek türü. :: Flash bellek
+Saniyede pek çok kez tazelenmesi gereken RAM, dört harfle kısaltılır. :: DRAM
+Flip-floplardan yapılan, tazeleme gerektirmeyen hızlı RAM, dört harfle kısaltılır. :: SRAM
+Bir DRAM hücresi her biti bu bileşen üzerindeki yük olarak saklar. :: Kondansatör (sığaç)
+1,024 bellek konumu için gereken adres hattı sayısı. :: 10
+32 bitlik bir adresle adreslenebilen bayt sayısı. :: 4 GB (2^32)
+Verileri bellek ile yazmaçlar arasında taşıyan komutlar. :: Yükle ve sakla (load ve store)
+Bir komutun ne yapılacağını söyleyen kısmı. :: İşlem kodu (opcode)
+Bir komutun üzerinde çalıştığı değerler. :: İşlenenler (operand)
+Değerin komutun kendi içinde bulunduğu adresleme kipi. :: Anlık (immediate) adresleme
+Komutun değerin bellek adresini tuttuğu adresleme kipi. :: Doğrudan adresleme
+Yürütülmekte olan komutu tutan yazmaç, iki harfle kısaltılır. :: IR (komut yazmacı)
+Erişilen bellek adresini tutan yazmaç, üç harfle kısaltılır. :: MAR
+Bellekten okunan ya da belleğe yazılan veriyi tutan yazmaç, üç harfle kısaltılır. :: MDR (MBR)
+Sıfır, elde ve taşma gibi bayrakların yazmacı. :: Durum yazmacı (bayraklar)
+Sonuç sıfır olduğunda kurulan bayrak. :: Sıfır bayrağı
+İşlev çağrıları ve dönüş adresleri için kullanılan özel bellek alanı. :: Yığın (stack)
+Yığının tepesini gösteren yazmaç, iki harfle kısaltılır. :: SP (yığın işaretçisi)
+Acil bir olayı ele almak için CPU'yu duraklatan sinyal. :: Kesme (interrupt)
+Bir kesme olduğunda çalışan yordam, üç harfle kısaltılır. :: ISR
+Veriyi CPU olmadan bellek ile aygıtlar arasında taşıma, üç harfle kısaltılır. :: DMA
+Her biri yaklaşık bir döngü süren basit komutlara sahip işlemci tasarımları. :: RISC
+Çok sayıda karmaşık komuta sahip işlemci tasarımları. :: CISC
+2010'da UC Berkeley'de başlatılan açık komut kümesi. :: RISC-V
+Intel'in kişisel bilgisayarlar için ana komut kümesi ailesi. :: x86
+En anlamlı baytı önce saklayan bayt sırası. :: Big-endian
+x86 işlemcilerinin kullandığı bayt sırası. :: Little-endian
+Komut başına ortalama saat döngüsü ölçüsü, üç harfle kısaltılır. :: CPI
+Birkaç komutun aşamalarını bir montaj hattı gibi üst üste bindirme. :: Boru hattı (pipelining)
+Klasik MIPS boru hattındaki aşama sayısı. :: 5
+İşaretsiz bir toplama en üst bitten elde taşırdığında kurulan bayrak. :: Elde bayrağı (carry flag)
+Burada çizilen mantık kapısının adını söyleyin. {img:gate-xor.svg} :: Özel VEYA (XOR) kapısı
+Burada çizilen mantık kapısının adını söyleyin. {img:gate-nand.svg} :: VE-DEĞİL (NAND) kapısı
+Intel'in 1971'de ürettiği ilk ticari tek yongalı mikroişlemci. :: Intel 4004
+Intel 4004'ün bir seferde işlediği bit sayısı. :: 4
+Standart ASCII'deki bit sayısı. :: 7
+Dünyanın en büyük sözleşmeli yonga üreticisi, Tayvan'dan. :: TSMC
+Apple'ın Mac'ler için 2020'de çıkardığı ilk özel işlemci. :: M1
+Seri bağlı iki tutucudan yapılan flip-flopa bu ad verilir. :: Efendi–köle (master–slave) flip-flop
+6 transistörlü bellek hücresi bu bellek türünde kullanılır. :: SRAM
+Bir CMOS tersleyicideki transistör sayısı. :: 2
+
+## 300
+İki değişkenli birbirinden farklı Boole fonksiyonlarının sayısı. :: 16
+Üç değişkenli birbirinden farklı Boole fonksiyonlarının sayısı. :: 256
+F(A,B,C) = Σm(0, 1, 2, 3) için en sade SOP. :: A′ (NOT A)
+F(A,B) = Σm(1, 2, 3) için en sade SOP. :: A + B
+F(A,B,C) = Σm(1, 3, 5, 7) için en sade SOP. :: C
+AB + AB′ ifadesinin sadeleştirilmiş hâli. :: A
+(A + B)(A + C) ifadesinin sadeleştirilmiş hâli. :: A + BC
+Uzlaşma (consensus) teoremine göre AB + A′C + BC buna eşittir. :: AB + A′C
+A + 0 = A Boole ifadesinin düali. :: A · 1 = A
+K-haritaları çok büyüdüğünde Boole fonksiyonlarını en aza indirmek için kullanılan tablo yöntemi. :: Quine–McCluskey yöntemi
+Başka hiçbir asal içerenin kapsamadığı bir minterimi kapsayan asal içeren. :: Temel asal içeren (essential prime implicant)
+Elle kullanım için pratik en büyük K-haritası boyutu, değişken sayısı olarak. :: 6
+Satır ve sütunlar bunu kullandığı için K-haritasındaki komşu hücreler tek bitte farklıdır. :: Gray kodu
+Çıkışın 1'de kalması gerekirken kısa süre 0'a düştüğü tehlike. :: Statik-1 tehlikesi (hazard)
+K-haritası tasarımında statik tehlikeyi gidermenin yolu. :: Fazladan (uzlaşma) terim eklemek
+Tam toplayıcının toplam çıkışının XOR ifadesi. :: A ⊕ B ⊕ Cin
+Tam toplayıcının elde çıkışı ifadesi. :: AB + Cin(A ⊕ B)
+32 bitlik dalgalı elde toplayıcıdaki tam toplayıcı sayısı. :: 32
+Elde öngörülü toplayıcıda A ve B bitleri için "üretme" (generate) sinyali. :: A · B
+Elde öngörülü toplayıcıda "yayma" (propagate) sinyali. :: A ⊕ B (veya A + B)
+Toplayıcıyla çıkarma yapmak için B tersine çevrilir ve gelen elde buna ayarlanır. :: 1
+İki işaretli sayı toplanırken taşma olmasının koşulu. :: İşaret bitine giren elde, çıkan eldeden farklıdır
+4 bitlik ikilikte 0110 + 0011 işleminin sonucu. :: 1001
+4 bitlik ikiye tümleyende 0111 + 0001 toplamı buna yol açar. :: Taşma (overflow)
+9'u aşan bir BCD basamak toplamını düzeltmek için eklenen değer. :: 6
+1'lerden oluşan dizileri yeniden kodlayarak ikiye tümleyen sayıları çarpan algoritma. :: Booth algoritması
+Negatif bir sonuçtan sonra kalanı hiç geri yüklemeyen bölme yöntemi. :: Geri yüklemesiz (non-restoring) bölme
+IEEE 754 tek duyarlıklı biçim bu kadar bitten oluşur. :: 32
+IEEE 754 tek duyarlıklı biçimdeki üs biti sayısı. :: 8
+IEEE 754 tek duyarlıklı biçimdeki kesir biti sayısı. :: 23
+IEEE 754 tek duyarlıklı biçimdeki üs sapması (bias). :: 127
+IEEE 754 çift duyarlıklı biçimdeki üs sapması (bias). :: 1,023
+1.0 sayısının IEEE 754 tek duyarlıklı on altılık değeri. :: 3F800000
+Normalleştirilmiş IEEE 754 sayılarında gizli bit her zaman budur. :: 1
+Üssü tamamen 1'lerden oluşan ve kesri sıfır olmayan IEEE 754 değerleri. :: NaN
+Üssü tamamen 0'lardan oluşan ve gizli 1'i kaybeden çok küçük IEEE 754 sayıları. :: Denormal (subnormal) sayılar
+D flip-flopta girişin saat kenarından önce bir süre kararlı olması gerektiğini söyleyen zamanlama kuralı. :: Kurulum süresi (setup time)
+Girişin saat kenarından sonra kararlı kalması gereken süre. :: Tutma süresi (hold time)
+Kurulum ya da tutma süresi ihlal edildiğinde oluşan kararsız durum. :: Yarı kararlılık (metastability)
+Saat alanları arasında sinyal geçirmek için ardışık iki flip-floptan oluşan devre. :: Senkronlayıcı
+En yüksek saat frekansını yazmaçlar arasındaki en yavaş yol belirler; bu yolun adı. :: Kritik yol
+Saatin farklı flip-floplara varış zamanları arasındaki fark. :: Saat kayması (clock skew)
+JK flip-flopun karakteristik denklemi: Q next = JQ′ + ___. :: K′Q
+T flip-flopun karakteristik denklemi. :: Q next = T ⊕ Q
+3 flip-floplu mod-6 sayıcıdaki kullanılmayan durum sayısı. :: 2
+4 flip-floptan yapılan ve 1010'a ulaşınca sıfırlanan sayıcının modülü. :: 10
+Frekansı 8'e bölen bir halka sayıcıdaki flip-flop sayısı. :: 8
+Her duruma kendi flip-flopunu veren durum makinesi tasarım tekniği. :: One-hot kodlama
+İkilik kodlamayla 10 durumlu bir makine için gereken en az flip-flop sayısı. :: 4
+CPU başarım denklemi: süre = komut sayısı × CPI × ___. :: Saat döngüsü süresi
+Kazancın, iyileştiremediğiniz kısımla sınırlı olduğunu söyleyen hızlanma yasası. :: Amdahl yasası
+Amdahl yasasına göre bir programın %50'si sonsuz hızlandırılırsa toplam hızlanma budur. :: 2 kat
+Saniyedeki kayan nokta işlemi ölçüsü, beş harfle kısaltılır. :: FLOPS
+CPU'ları karşılaştırmak için kâr amacı gütmeyen bir kuruluşun hazırladığı başarım testi takımı, dört harfle kısaltılır. :: SPEC
+John Hennessy'nin yönettiği 1980'lerin Stanford işlemci projesi. :: MIPS
+David Patterson'ın yönettiği 1980'lerin Berkeley işlemci projesi. :: RISC (Berkeley RISC)
+Beş MIPS boru hattı aşaması: IF, ID, EX, MEM ve bu. :: WB (geri yazma)
+Bir sonraki komutun planlanan döngüsünde çalışmasını engelleyen durum. :: Tehlike (hazard)
+Üç tür boru hattı tehlikesi: yapısal, veri ve bu. :: Denetim (control)
+Bir komutun, önceki bir komut yazmadan önce yazmacı okuduğu veri tehlikesi, üç harfle kısaltılır. :: RAW (yazmadan sonra okuma)
+Bir sonucu geri yazmayı beklemeden bir boru hattı aşamasından diğerine doğrudan aktarma. :: İletme (forwarding, bypassing)
+Veriyi beklemek için boru hattına eklenen kabarcık. :: Duraklama (stall)
+Dallanmaların yol açtığı tehlike türü. :: Denetim tehlikesi
+MIPS'te bir dallanmadan sonra her zaman yürütülen yuva. :: Dallanma gecikme yuvası (branch delay slot)
+Boru hattını dolu tutmak için bir dallanmanın sonucunu tahmin etme. :: Dallanma öngörüsü
+2 bitlik bir öngörücü tahminini ancak art arda bu kadar yanlış tahminden sonra değiştirir. :: 2
+Dallanma hedef adreslerini saklayan önbellek, üç harfle kısaltılır. :: BTB
+Komutları hazır olduklarında programdakinden farklı bir sırayla yürütme. :: Sıra dışı yürütme (out-of-order)
+Robert Tomasulo'nun dinamik zamanlama algoritması; ilk kez IBM 360/91'de kullanıldı. :: Tomasulo algoritması
+Sıra dışı komutların program sırasıyla tamamlanmasını sağlayan yapı, üç harfle kısaltılır. :: ROB (yeniden sıralama tamponu)
+Yazmaç yeniden adlandırma WAR tehlikesini ve bu tür tehlikeyi ortadan kaldırır. :: WAW (yazmadan sonra yazma)
+Döngü başına birden fazla komut başlatan işlemci. :: Süperskalar
+Birkaç işlemi tek bir uzun komuta yerleştiren mimari, dört harfle kısaltılır. :: VLIW
+Tek çekirdekte aynı anda iki iş parçacığı çalıştırma; Intel'deki adı Hyper-Threading. Üç harfle kısaltılır. :: SMT
+Flynn sınıflandırmasında tek komutun aynı anda birçok veri üzerinde çalıştığı sınıf. :: SIMD
+Flynn sınıflandırmasında farklı programlar çalıştıran çok çekirdekli işlemcilerin sınıfı. :: MIMD
+Yaygın pratik makinesi olmayan Flynn sınıfı. :: MISD
+Önbellek ıskalarının üç C'si: zorunlu (compulsory), kapasite (capacity) ve bu. :: Çakışma (conflict)
+Her bloğun tam olarak tek bir yere gidebildiği önbellek. :: Doğrudan eşlemeli önbellek
+Bir bloğun herhangi bir yere gidebildiği önbellek. :: Tam ilişkili (fully associative) önbellek
+Bir bloğun bir kümenin herhangi bir satırına gidebildiği önbellek. :: Küme ilişkili (set-associative) önbellek
+Önbellek adresinin üç kısmı: etiket (tag), indis ve bu. :: Ofset (öteleme)
+Belleği önbellekle aynı anda güncelleyen önbellek yazma politikası. :: Write-through (doğrudan yazma)
+Belleği yalnızca kirli bir blok çıkarıldığında güncelleyen yazma politikası. :: Write-back (geri yazma)
+Bir önbellek bloğunu değişmiş olarak işaretleyen bit. :: Kirli bit (dirty bit)
+Ortalama bellek erişim süresi = isabet süresi + ıska oranı × ___. :: Iska cezası (miss penalty)
+İsabet süresi 1 döngü, ıska oranı %5 ve ıska cezası 100 döngü olduğunda AMAT. :: 6 döngü
+Adres dönüşümlerini tutan önbellek, üç harfle kısaltılır. :: TLB
+4 KB'lık bir sayfa için adresteki ofset biti sayısı. :: 12
+Veriyi saatin iki kenarında da gönderen bellek yongası düzeni, üç harfle kısaltılır. :: DDR
+Modified, Exclusive, Shared ve Invalid durumlarıyla birçok önbelleği tutarlı tutan protokol. :: MESI
+İki çekirdek aynı belleği önbelleğe aldığında ve biri onu değiştirdiğinde ortaya çıkan sorun. :: Önbellek tutarlılığı (cache coherence)
+İki çekirdeğin aynı önbellek satırındaki farklı değişkenlere yazmasından doğan başarım sorunu. :: Sahte paylaşım (false sharing)
+Ekran kartları ve SSD'ler için ara bağlantı standardı, dört harfle kısaltılır. :: PCIe
+CPU'nun bir aygıtın durumunu tekrar tekrar denetlediği G/Ç türü. :: Yoklama (polling)
+Aygıt yazmaçlarını olağan adres uzayına eşleme yöntemi. :: Bellek eşlemeli G/Ç (memory-mapped I/O)
+Bayt adreslemeli 64 KB bellek için gereken adres biti sayısı. :: 16
+Kısmi çarpımları elde saklamalı toplayıcılarla bir ağaçta toplayan, adını mucidinden alan hızlı çarpıcı tasarımı. :: Wallace ağacı
+En uzun süredir kullanılmayan bloğu çıkaran önbellek değiştirme politikası, üç harfle kısaltılır. :: LRU
+Yakın zamanda kullanılan verinin yakınındaki verinin de yakında kullanılacağı ilkesi. :: Uzamsal yerellik
+4 flip-floplu bir Johnson sayıcının bu kadar durumu vardır. :: 8
+Altı NOT kapısı barındıran 7400 serisi yonga. :: 7404
+CPU ile bellek arasındaki, adını ünlü bir tasarımdan alan darboğaz. :: Von Neumann darboğazı
+Bir saat kenarı ile flip-flop çıkışının değişmesi arasındaki süre. :: Saatten Q'ya gecikme (clock-to-Q)
+1985 tarihli MIPS R2000, Stanford kökenli bu tasarım yaklaşımının ilk ticari yongasıydı. :: RISC
+Altında bir transistörün kapalı sayıldığı gerilim. :: Eşik gerilimi
+Bilgisayar mimarilerini tekli ya da çoklu komut ve veri akışlarına göre ayıran 1966 sınıflandırması. :: Flynn sınıflandırması
+6T SRAM hücresindeki çapraz bağlı tersleyici çiftinde bulunan transistör sayısı. :: 4
+Bu devre A ve B bitlerini toplayıp bir S toplamı ve bir C eldesi verir. Adı nedir? {img:half-adder.svg} :: Yarım toplayıcı
+
+## 400
+Bir XNOR kapısı kurmak için gereken en az 2 girişli NOR kapısı sayısı. :: 4
+Bir tam toplayıcı kurmak için gereken en az 2 girişli NAND kapısı sayısı. :: 9
+8'e 1 çoklayıcı kurmak için gereken 2'ye 1 çoklayıcı sayısı. :: 7
+Seçim için kullanılan da dahil, 4'e 16 kod çözücü kurmak için gereken 2'ye 4 kod çözücü sayısı. :: 5
+n değişkenli her Boole fonksiyonu 0, 1, x ve x′ girişleriyle, bu kadar seçme hattı olan tek bir çoklayıcıyla kurulabilir. :: n − 1
+Shannon açılımı F = x·F(x=1) + x′·bu biçiminde yazılır. :: F(x=0)
+Röle devrelerinin Boole cebirini gerçekleştirebildiğini gösteren 1937 tarihli MIT yüksek lisans tezinin yazarı. :: Claude Shannon
+Boole fonksiyonlarını indirgenmiş, sıralı bir karar grafiği olarak gösteren diyagram, dört harfle kısaltılır. :: ROBDD
+İkili karar diyagramlarını 1986'da pratik hâle getiren araştırmacı. :: Randal Bryant
+Bir Boole formülünün doğru yapılıp yapılamayacağına karar veren NP-tam problem. :: SAT
+A ⊕ B ⊕ C ⊕ D fonksiyonundaki minterim sayısı. :: 8
+Tüm girişler ve çıkış tersine çevrildiğinde çıkışı aynı kalan fonksiyon. :: Öz-dual (self-dual) fonksiyon
+Girişlerin çoğu 1 olduğunda 1 veren fonksiyon. :: Çoğunluk fonksiyonu
+Tam toplayıcının elde çıkışı A, B ve Cin'in bu fonksiyonudur. :: Üç girişli çoğunluk fonksiyonu
+n bitlik dalgalı elde toplayıcının en kötü durum gecikmesi bu mertebede büyür. :: O(n)
+Ağaç biçiminde kurulan elde öngörülü toplayıcının gecikmesi bu mertebede büyür. :: O(log n)
+En küçük derinliğe ve 2 çıkış yelpazesine sahip, adını 1973'te iki araştırmacıdan alan paralel önek toplayıcı. :: Kogge–Stone toplayıcı
+Bitleri bloklara ayırıp her bloğun toplamını iki olası elde için de hesaplayan toplayıcı. :: Elde seçmeli toplayıcı (carry-select)
+Eldeleri sonraya saklayan, çarpıcılarda kullanılan toplayıcı. :: Elde saklamalı toplayıcı (carry-save)
+Tüm yayma sinyalleri 1 olduğunda blokları atlayan toplayıcı. :: Elde atlamalı toplayıcı (carry-skip, carry-bypass)
+Booth algoritmasının 4 tabanlı sürümü bunu yarıya indirir. :: Kısmi çarpım sayısı
+−3 ile 5'in çarpımının 8 bitlik ikiye tümleyen sonucu. :: 11110001
+−2.0'ın IEEE 754 tek duyarlıklı bit deseni, on altılık olarak. :: C0000000
+IEEE 754 tek duyarlıklı 0x40400000 sayısının onluk değeri. :: 3.0
+En küçük pozitif normal tek duyarlıklı kayan nokta sayısı 2'nin bu kuvvetidir. :: −126
+IEEE 754'te varsayılan yuvarlama kipi. :: En yakına yuvarla, eşitlikte çifte
+Kayan nokta yuvarlamasında kullanılan üç ek bit: guard, round ve bu. :: Sticky biti
+a × b + c'yi tek bir yuvarlamayla hesaplayan IEEE 754 işlemi, üç harfle kısaltılır. :: FMA (kaynaşık çarp-topla)
+Makine öğrenmesinde kullanılan, 8 üs bitli 16 bitlik kayan nokta biçimi. :: bfloat16
+1994'te Pentium'un kayan nokta bölme donanımında görülen kusur. :: FDIV hatası
+Pentium FDIV hatasının nedeni: bunda eksik girdiler. :: Arama tablosu (SRT bölme tablosu)
+En yüksek saat frekansı formülü: 1 bölü (saatten Q'ya + mantık gecikmesi + bu). :: Kurulum süresi (setup time)
+Saat kayması en kısa yol gecikmesinden büyük olduğunda başarısız olan zamanlama denetimi. :: Tutma süresi ihlali
+Bir senkronlayıcının arızalar arası ortalama süresi bununla üstel olarak artar. :: Çözülme süresi (oturmaya bırakılan süre)
+Genel bir saat kullanmayan, el sıkışmaya dayanan tasarım tarzı. :: Asenkron (öz zamanlamalı) tasarım
+Asenkron tasarımın temel öğesi olan, çıkışı yalnızca tüm girişler aynı olduğunda değişen devre. :: Muller C-öğesi
+Saat alanlarını geçen FIFO işaretçilerinde Gray kodu kullanılır, çünkü bir seferde yalnızca bu kadar bit değişir. :: 1
+Anahtarlanan CMOS mantığının harcadığı güç formülü. :: α C V² f
+Besleme gerilimini yarıya indirmek dinamik gücü bu çarpan kadar azaltır. :: 4
+Transistörler küçüldükçe güç yoğunluğunun sabit kaldığını söyleyen, artık geçerliliğini yitirmiş 1974 kuralı. :: Dennard ölçeklemesi
+Isı sınırları yüzünden kapalı kalması gereken yonga bölümleri için kullanılan terim. :: Karanlık silisyum (dark silicon)
+Güç tasarrufu için yonganın boşta kalan bölümlerinde saati kapatma. :: Saat geçitleme (clock gating)
+Güç tasarrufu için gerilimi ve frekansı anında değiştirme, dört harfle kısaltılır. :: DVFS
+Kapalı olması gereken transistörlerden kaybolan güç. :: Sızıntı (statik) gücü
+Intel'in 22 nm düğümünde düzlemsel transistörlerin yerini alan 3B transistör. :: FinFET
+FinFET'ten sonraki, geçidin kanalı her yönden sardığı transistör tasarımı, kısaltmasıyla. :: GAAFET (gate-all-around)
+En yeni yonga üretim makinelerinin kullandığı 13.5 nm dalga boylu ışık, üç harfle kısaltılır. :: EUV
+EUV litografi makinelerinin tek üreticisi olan Hollanda şirketi. :: ASML
+Bir pul üzerinde çalışan yongaların üretilen tüm yongalara oranı. :: Verim (yield)
+MIPS komut biçimleri R, I ve budur. :: J
+MIPS32'deki genel amaçlı yazmaç sayısı. :: 32
+Okunduğunda her zaman sıfır veren MIPS yazmacı. :: $zero ($0)
+jal'den sonra dönüş adresini tutan MIPS yazmacı. :: $ra ($31)
+Bir MIPS komutundaki bit sayısı. :: 32
+MIPS I tipi komutta anlık (immediate) alanın bit sayısı. :: 16
+16 bitlik bir sabiti yazmacın üst yarısına yükleyen MIPS komutu. :: lui
+Bir işleve atlayıp dönüş adresini $ra'ya kaydeden MIPS komutu. :: jal
+32 bitlik çekirdekler için RISC-V temel tam sayı komut kümesi. :: RV32I
+Tam sayı çarpma ve bölme için RISC-V eklenti harfi. :: M
+Sıkıştırılmış 16 bitlik komutlar için RISC-V eklenti harfi. :: C
+Daha küçük kod için 16 bitlik komutlardan oluşan ARM komut kümesi. :: Thumb
+64 bitlik ARM mimarisinin adı. :: AArch64 (ARMv8-A)
+x86'nın ilk kez AMD tarafından tasarlanan 64 bitlik uzantısı, AMD'nin verdiği adla. :: AMD64 (x86-64)
+x86 ailesini başlatan 1978 tarihli Intel işlemcisi. :: Intel 8086
+Tehlikesiz, boru hatlı bir işlemcinin ideal CPI değeri. :: 1
+İdeal koşullarda ve çok sayıda komutla 5 aşamalı boru hattının boru hatsız tasarıma göre hızlanması. :: 5
+Komutların %20'si her biri 2 duraklama döngüsüne mal olan dallanmalarsa etkin CPI. :: 1.4
+McFarling'in, genel geçmişi adresle XOR üzerinden birleştiren dallanma öngörücüsü. :: Gshare
+Alpha 21264'te kullanılan, yerel ve genel öngörücüler arasında seçim yapan öngörücü. :: Turnuva öngörücüsü (tournament)
+Geometrik geçmiş uzunluklarına sahip etiketli tablolar kullanan modern dallanma öngörücü ailesi. :: TAGE
+Intel yongalarında çekirdek belleğini okumak için spekülatif yürütmeyi kötüye kullanan 2018 açığı. :: Meltdown
+Dallanma öngörüsünü kandırarak programlar arasında veri sızdıran 2018 açığı. :: Spectre
+Flush+Reload gibi, önbellek erişim sürelerini ölçen yan kanal. :: Önbellek zamanlama saldırısı
+Rowhammer saldırısı, komşu satırlara tekrar tekrar erişerek bu tür bellekte bitleri değiştirir. :: DRAM
+L2'nin L1'deki her şeyin bir kopyasını tuttuğu önbellek düzeni. :: Kapsayıcı (inclusive) önbellek
+Norman Jouppi'nin 1990'da önerdiği, L1'den çıkarılan blokları tutan önbellek. :: Kurban önbelleği (victim cache)
+64 baytlık bloklara sahip 32 KB'lık 4 yollu küme ilişkili önbellekteki küme sayısı. :: 128
+64 baytlık bloklara sahip o 32 KB'lık 4 yollu önbellekte 32 bitlik bir adres için etiket biti sayısı. :: 19
+CPU'nun istenen sözcüğü bloğun tamamı gelmeden kullanmaya başladığı önbellek iyileştirmesi. :: Önce kritik sözcük (erken yeniden başlatma)
+Bir ıska sırasında CPU'nun çalışmayı sürdürmesine izin veren önbellek. :: Engellemeyen (lockup-free) önbellek
+Veriyi gerekmeden önce önbelleğe getirme. :: Önceden getirme (prefetching)
+Intel'in MESI'ye Forward durumu ekleyen önbellek tutarlılık protokolü. :: MESIF
+AMD'nin MESI'ye Owned durumu ekleyen uzantısı. :: MOESI
+Her bloğu hangi önbelleklerin tuttuğunu merkezi bir kayıtta izleyen tutarlılık protokolü türü. :: Dizin tabanlı (directory-based) tutarlılık
+Tüm işlemcilerin işlemleri, her programın sırasına uyan tek bir sırada gördüğü bellek tutarlılık modeli. :: Ardışık tutarlılık (sequential consistency)
+x86 işlemcilerinin bellek modeli, üç harfle kısaltılır. :: TSO (total store order)
+Bellek işlemlerinin sırasını zorlamak için kullanılan komut. :: Bellek çiti (fence, barrier)
+MIPS ve ARM'de compare-and-swap yerine kullanılan atomik komut çifti. :: Load-linked / store-conditional
+NetBurst'ün yerini alan 2006 tarihli Intel mikromimarisi. :: Core
+NVIDIA'nın verdiği adla, iş parçacığı gruplarının aynı komutu çalıştırdığı GPU yürütme modeli. :: SIMT
+NVIDIA'nın birlikte çalışan 32 iş parçacığından oluşan gruba verdiği ad. :: Warp
+Bir warp içindeki iş parçacıkları farklı dallara gittiğinde oluşan yavaşlama. :: Dallanma ayrışması (branch divergence)
+Volta'dan beri NVIDIA GPU'larında matris çarpımı için bulunan özel birimler. :: Tensör çekirdekleri
+Google'ın sistolik dizi etrafında kurulu sinir ağı yongası, üç harfle kısaltılır. :: TPU
+Kung ve Leiserson'ın 1978'de önerdiği, verinin hücre ızgarasında nabız gibi aktığı dizi tasarımı. :: Sistolik dizi
+"Bellek duvarı", işlemci hızının bundan çok daha hızlı artmasını anlatır. :: Bellek hızı (gecikmesi)
+Başarımı aritmetik yoğunluğa göre çizen, eğimli ve düz bir kısmı olan grafik. :: Roofline modeli
+beq, lw ve addi'nin kullandığı MIPS komut biçimi. :: I tipi (I-type)
+Tipik 5 aşamalı MIPS yazmaç dosyasının ihtiyaç duyduğu okuma kapısı (port) sayısı. :: 2
+Her sanal sayfa yerine her fiziksel çerçeve için bir girdi tutan sayfa tablosu. :: Ters sayfa tablosu (inverted page table)
+A, B ve gelen bir eldeyi toplayan bu devrenin adını söyleyin. {img:full-adder.svg} :: Tam toplayıcı
+Çapraz bağlı iki NOR kapısından yapılan bu bellek devresinin adını söyleyin. {img:sr-latch.svg} :: SR tutucu (set-reset latch)
+Bu zamanlama diyagramında Q her yükselen saat kenarında değişiyor. Girişi 1'de tutulduğunda bunu hangi flip-flop yapar? {img:timing-toggle.svg} :: T flip-flop (toggle); saat frekansını yarıya indirir
+
+## 500
+n değişkenli Boole fonksiyonlarının sayısı, formül olarak. :: 2^(2^n)
+2 değişkenli olup girişlerine göre simetrik olan farklı Boole fonksiyonlarının sayısı. :: 8
+3 değişkenli öz-dual Boole fonksiyonlarının sayısı. :: 16
+{AND, OR} kapı kümesi bunu yapamadığı için işlevsel olarak tam değildir. :: NOT (monotondur)
+Post teoreminde f(0,…,0) = 0 olan fonksiyonlar sınıfı. :: Sıfırı koruyan (0-preserving)
+3 girişli XOR için gereken, herhangi türden en az 2 girişli kapı sayısı. :: 2
+A ⊕ B ⊕ C fonksiyonunun asal içeren sayısı. :: 4
+A ⊕ B ⊕ C'nin en sade SOP'sinin paylaşımsız maliyeti, AND kapısı olarak. :: 4
+1980'lerde IBM ve Berkeley'de geliştirilen sezgisel iki düzeyli mantık küçültücü. :: Espresso
+Temel asal içeren kalmadığında dallanma kullanarak asal içerenleri kapsama yöntemi. :: Petrick yöntemi
+A, B, C, D değişkenli bir K-haritasında 13 numaralı minterimin hücresinin ikilik kodu. :: 1101
+5 değişkenli K-haritasında 2 değişkenli bir içerenin grupladığı hücre sayısı. :: 8
+Çıkışın bir kez değişmesi gerekirken birden çok kez değiştiği tehlike türü. :: Dinamik tehlike (dynamic hazard)
+İki düzeyli SOP biçiminde statik tehlikesiz bir devrede, komşu her 1-hücre çifti bununla kapsanır. :: Ortak bir çarpım terimi
+64 bitlik Kogge–Stone toplayıcı bu kadar önek düzeyi gerektirir. :: 6
+Yaklaşık 2 log n düzey kullanarak kabloları en aza indiren 1982 tarihli paralel önek toplayıcı. :: Brent–Kung toplayıcı
+Han ve Carlson'ın, Kogge–Stone ile Brent–Kung arasında denge kuran toplayıcı ailesi. :: Han–Carlson toplayıcı
+Ladner ve Fischer'ın, en küçük derinliğe ama yüksek çıkış yelpazesine sahip toplayıcısı. :: Sklansky (Ladner–Fischer) toplayıcı
+Önek toplayıcılarda (G, P) çiftlerini birleştiren işleç: (G, P) • (G′, P′) = (G + P·G′, P·P′). :: Temel elde (nokta) işleci
+Wallace ağacı n kısmi çarpımı, sayısı bu biçimde büyüyen düzeylerde ikiye indirir. :: O(log n)
+Luigi Dadda'nın Wallace ağaçlarını daha az yarım toplayıcıyla iyileştiren tasarımı. :: Dadda çarpıcı
+3:2 sayıcı bu devrenin başka bir adıdır. :: Tam toplayıcı
+Pentium'da kullanılan, bölüm basamaklarını bir tablodan üreten bölme algoritması. :: SRT bölmesi
+SRT bölmesi adını Sweeney, Robertson ve bu kişiden alır. :: Tocher
+Her adımda doğru bit sayısını ikiye katlamak için tekrarlı çarpma kullanan, AMD K7'de kullanılan bölme yöntemi. :: Goldschmidt bölmesi
+IEEE 754 standardı ilk kez bu yıl yayımlandı. :: 1985
+1989 Turing Ödülü'nü kazanan, "kayan noktanın babası" diye bilinen Berkeley profesörü. :: William Kahan
+Kahan'ın yuvarlama hatasını azaltan toplama algoritması. :: Kahan (dengelemeli) toplaması
+IEEE 754 tek duyarlıklı biçimin makine epsilonu. :: 2^−23
+Yaklaşık olarak en büyük sonlu tek duyarlıklı kayan nokta sayısı. :: 3.4 × 10^38
+IEEE 754 çift duyarlıklı biçimin yaklaşık onluk basamak duyarlığı. :: 15 ile 17 arası
+Yapay zekâ eğitiminde kullanılan 8 bitlik kayan nokta biçimleri E4M3 ve bu adla anılır. :: E5M2
+IEEE 754 yarım duyarlıklı biçimdeki üs biti sayısı. :: 5
+64 bitlik bir kayan nokta sayısının 16 bitlik tam sayıya dönüştürülmesinden kaynaklanan 1996 başarısızlığı. :: Ariane 5 Uçuş 501
+Senkronlayıcı MTBF = e^(t/τ) ÷ (T0 × saat frekansı × bu). :: Veri (giriş değişimi) frekansı
+Yarı kararlılık zaman sabiti, bu Yunan harfiyle yazılır. :: Tau (τ)
+Gray kodlu işaretçiler kullanarak saat alanları arasında veri geçiren FIFO. :: Asenkron FIFO
+Veriyi saatin iki kenarında da yakalayan flip-flop tasarımı. :: Çift kenar tetiklemeli flip-flop
+Standart CMOS NAND2 kapısındaki transistör sayısı. :: 4
+CMOS kapı NAND ile NOR'dan daha hızlıdır, çünkü bu taşıyıcıların hareketliliği daha yüksektir. :: Elektronlar
+Silisyumda elektron hareketliliğinin delik hareketliliğine yaklaşık oranı. :: 2 ile 3 arası
+2 girişli NAND kapısının mantıksal eforu (logical effort). :: 4/3
+2 girişli NOR kapısının mantıksal eforu (logical effort). :: 5/3
+Mantıksal efor kuramına göre tersleyici zincirinde en uygun aşama eforu, buna yakındır. :: 4
+Mantıksal efor üzerine Sutherland, Sproull ve bu yazarın 1999 tarihli kitabı. :: David Harris
+Bir düğümü önceden yükleyip sonra değerlendiren mantık tarzı. :: Dinamik (domino) mantık
+Dinamik mantıkta yükün iç düğümlere yayılması sorunu. :: Yük paylaşımı (charge sharing)
+Parazitik bir tristörün beslemeyi toprağa kısa devre ettiği CMOS arızası. :: Latch-up (kilitlenme)
+Çok düşük güç için transistörleri eşik geriliminin altında çalıştırma. :: Eşik altı (eşiğe yakın) hesaplama
+VLSI tasarım derslerini başlatan 1980 tarihli Mead–Conway kitabı. :: Introduction to VLSI Systems
+Mead ve Conway'in adını bir Yunan harfinden alan ölçeklenebilir serim kuralları. :: Lambda kuralları
+Kanalların bakırla doldurularak kabloların yapıldığı, adını bir metal işleme sanatından alan üretim adımı. :: Şam (damascene) süreci
+Intel'in 1971 tarihli 4004'ünde yaklaşık bu kadar transistör vardı. :: 2,300
+Apple'ın 2020 tarihli M1 yongasında bu kadar milyar transistör vardı. :: 16
+Birçok modelde tek bir mimariyi ilk kez sunan 1964 tarihli IBM ürün serisi. :: System/360
+Fred Brooks ve Gerrit Blaauw ile birlikte IBM System/360'ın mimarı. :: Gene Amdahl
+Seymour Cray'in, çoğu zaman ilk süper bilgisayar sayılan 1964 tarihli bilgisayarı. :: CDC 6600
+CDC 6600'ün sıra dışı başlatma için bağımlılıkları izleyen donanım tekniği. :: Skor tablosu (scoreboarding)
+Tomasulo algoritmasını kayan nokta için ilk kullanan makine. :: IBM System/360 Model 91
+2017 Turing Ödülü Hennessy ve Patterson'a bunun için verildi. :: RISC mimarisi
+Hennessy ve Patterson'ın 2018 Turing konuşması: "A New Golden Age for ___". :: Computer Architecture (Bilgisayar Mimarisi)
+2000 yılında çıkan, 20 aşamalı boru hattına sahip Intel işlemcisi. :: Pentium 4 (NetBurst)
+Pentium 4'teki iz önbelleği (trace cache) çözülmüş bunları saklıyordu. :: Mikro işlemler (µops)
+Karşılaştırma ve atlama gibi iki x86 komutunun tek bir mikro işlemde birleştirilmesi. :: Makro kaynaştırma (macro-fusion)
+Itanium mimarisinin kullandığı yaklaşım, dört harfle kısaltılır. :: EPIC
+Sıra dışı çekirdeklerde işlenenlerini bekleyen komutları tutan yapı. :: Rezervasyon istasyonu (issue queue)
+Mimari yazmaçları fiziksel yazmaçlara eşleyen tablo. :: Yazmaç takma ad tablosu (rename table)
+Yeniden adlandırma haritasının kontrol noktalarıyla yanlış öngörülen dallanmalardan kurtulma yöntemi. :: Kontrol noktası kurtarma (checkpoint recovery)
+Bir yüklemenin (load) önceki bir saklamaya (store) bağlı olup olmadığını tahmin eden öngörücü. :: Bellek bağımlılığı öngörücüsü (store sets)
+Algılayıcı (perceptron) dallanma öngörücüsü 2001'de Jiménez ve bu araştırmacı tarafından önerildi. :: Calvin Lin
+Dallanma hedef tamponunu zehirleyen Spectre türü. :: Tür 2 (branch target injection)
+Kullanıcı ve çekirdek sayfa tablolarını ayıran, Meltdown'a karşı çekirdek savunması. :: KPTI (kernel page-table isolation)
+Rowhammer'ın DRAM'de bit değiştirdiğini ilk gösteren 2014 makalesi Carnegie Mellon ve bu şirketten çıktı. :: Intel
+"Sözde LRU" denen önbellek değiştirme politikası donanımda bu tür bir yapı kullanır. :: Bitlerden oluşan ikili ağaç
+Taramaya direnmek için yeni blokları LRU konumuna yerleştiren politika, üç harfle kısaltılır. :: LIP (LRU insertion policy)
+Intel'in yeniden başvuru aralıklarını tahmin eden 2010 tarihli politikası, dört harfle kısaltılır. :: RRIP
+Sanal indisli bir önbellekte birkaç sanal adresin tek bir fiziksel adrese eşlenmesi sorunu. :: Takma ad (aliasing, eş anlamlılar)
+Sanal indis ve fiziksel etiketle adreslenen önbellek, dört harfle kısaltılır. :: VIPT
+Takma ad sorunu olmadan bir VIPT L1 önbelleğin en büyük boyutu, sayfa boyutu çarpı budur. :: İlişkililik (associativity)
+ARM ve POWER'ın TSO'dan daha zayıf bellek tutarlılık modeli. :: Gevşek (zayıf) bellek modeli
+İki iş parçacığının her birinin önce sakladığı sonra diğerinin değişkenini yüklediği ve TSO altında ikisinin de 0 okuduğu turnusol testi. :: Store buffering (Dekker testi)
+Her bellek bloğu için her işlemciye bir bit saklayan ölçeklenebilir dizin şeması. :: Tam bit vektörlü dizin
+IEEE 1596'dan gelen, paylaşanların bağlı listesini kullanan çok çekirdekli tutarlılık yaklaşımı. :: SCI (Scalable Coherent Interface)
+Her düğümün sarmalı bir ızgaradaki komşularına bağlandığı ara bağlantı topolojisi. :: Torus (simit)
+Gustafson yasası, bunun işlemci sayısıyla büyüdüğünü varsayarak Amdahl yasasına yanıt verir. :: Problem boyutu
+Ölçeklenmiş hızlanmanın s + p × N olduğunu söyleyen 1988 yasasının sahibi. :: John Gustafson
+Silisyum içinden geçen yollarla (TSV) bir mantık kalıbının üstüne istiflenmiş bellek yongaları için terim, üç harfle kısaltılır. :: HBM
+Hesaplamaları bellek dizilerinin içinde yapan yaklaşım. :: Bellek içi işleme (processing-in-memory)
+NVIDIA'nın warp'ları çalıştıran her GPU işlemci bloğuna verdiği ad, iki harfle kısaltılır. :: SM (streaming multiprocessor)
+İlk Google TPU'sunun sistolik dizisindeki çarp-biriktir birimi sayısı. :: 65,536
+Bütün bir pul olmasıyla dikkat çeken Cerebras yongası. :: Wafer-Scale Engine
+Intel 8086'ya 1 MB bellek sağlayan adres hattı sayısı. :: 20
+3 değişkenli monoton Boole fonksiyonlarının sayısı; bir Dedekind sayısı. :: 20
+Tek başına işlevsel olarak tam olan 2 girişli Boole fonksiyonlarının sayısı. :: 2 (NAND ve NOR)
+SRT bölmesinin bölüm basamaklarını birkaç bitten seçmesini sağlayan, −1, 0 ve 1 basamaklı artık sayı sistemi. :: İşaretli basamak (artık) gösterimi
+Bus trafiğini azaltmak için atomik takastan önce önbellekteki bir okuma üzerinde dönen spin-kilit yöntemi. :: Test-and-test-and-set
+Mellor-Crummey ve Scott'un, her bekleyenin kendi bayrağı üzerinde döndüğü kuyruk tabanlı spin-kilidi. :: MCS kilidi
+DDR bellekte her DRAM satırının tazelenmesi gereken standart zaman aralığı. :: 64 ms
+Tek bitlik hataları düzelten ve çift bitlik hataları algılayan bellek ECC şeması, kısaltmasıyla. :: SECDED (genişletilmiş Hamming kodu)
+Tomasulo algoritmasında sonuçları bekleyen tüm rezervasyon istasyonlarına yayan veri yolu. :: Ortak veri yolu (CDB)
+Bu Karnaugh haritasındaki fonksiyonu sadeleştirin. {img:kmap-3var.svg} :: C + AB
+Böyle bağlanan dört NAND kapısı hangi mantık kapısını oluşturur? {img:nand-xor.svg} :: XOR (özel VEYA)
+Bu 5 aşamalı boru hattı çizelgesinde dört komut toplam kaç saat döngüsü sürer? {img:pipeline.svg} :: 8

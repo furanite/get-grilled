@@ -1,0 +1,259 @@
+# Arabic for geen2211-3python-5-functions.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Python: الدوال
+## 100
+في Python، الكلمة المحجوزة التي يبدأ بها تعريف الدالة. :: def
+في Python، الكلمة المحجوزة التي تُعيد قيمة من الدالة إلى من استدعاها. :: return
+في Python، القيمة التي تُعيدها الدالة إذا لم يكن فيها أمر return. :: None
+في Python، علامة الترقيم التي ينتهي بها سطر def في الدالة. :: النقطتان (:)
+في Python، ما يجب إضافته بعد اسم الدالة لاستدعائها. :: القوسان ()
+في Python، متغير مُسمّى في سطر def يستقبل مُدخلًا. :: معامل (Parameter)
+في Python، القيمة الفعلية التي تمررها إلى الدالة عند استدعائها. :: وسيط (Argument)
+في Python، متغير يُنشأ داخل الدالة ولا يُرى خارجها. :: متغير محلي (Local variable)
+في Python، ناتج: def greet(name): print("Hello,", name); greet("Omar"). :: Hello, Omar
+في Python، الجزء من البرنامج الذي يمكن فيه رؤية المتغير واستخدامه. :: النطاق (Scope)
+في Python، سلسلة نصية في أول سطر من جسم الدالة تشرح عملها. :: سلسلة التوثيق (Docstring)
+في Python، الدالة المدمجة التي تعرض سلسلة التوثيق (docstring) للدالة. :: help()
+في Python، علامات التنصيص المستخدمة عادةً لكتابة docstring. :: علامات التنصيص الثلاثية """ """
+في Python، قيمة المعامل التي تُستخدم حين يُغفل المستدعي ذلك الوسيط. :: القيمة الافتراضية (default argument)
+في Python، وسيط يُمرَّر باسمه، مثل power(base=3, exp=4). :: وسيط مُسمّى (Keyword argument)
+في Python، ما الذي يُطبع إذا كتبت def greet(): print("Hi") ولم تستدعِ greet() أبدًا؟ :: لا شيء
+في Python، هل تُنفَّذ الشيفرة داخل def عندما تقرأ Python التعريف؟ نعم أم لا. :: لا (فقط عند استدعاء الدالة)
+في Python، ناتج: def greet(): print("Hello, engineers!"); greet(); greet(). :: Hello, engineers! (مرتين)
+في Python، ناتج: def greet(name): print("Hello,", name); greet("Sara"). :: Hello, Sara
+في Python، ناتج: def square(x): return x * x; print(square(6)). :: 36
+في Python، ناتج: def square(x): return x * x; print(square(9)). :: 81
+في Python، كيف يُفصل جسم الدالة عن بقية الشيفرة؟ :: بالإزاحة (Indentation)
+في Python، سطر الشيفرة الذي يُشغّل الدالة، مثل greet(). :: استدعاء الدالة (Function call)
+في Python، اسم الشيفرة التي استدعت الدالة وتستقبل القيمة المُعادة منها. :: المُستدعي (The caller)
+في Python، السبب الرئيس لوضع الشيفرة في دالة. :: إعادة استخدامها دون تكرار الشيفرة
+في Python، ناتج: def square(x): return x * x; print(square(4)). :: 16
+في Python، ناتج: def power(base, exp=2): return base ** exp; print(power(3)). :: 9
+في Python، القاعدة التي تحدد موضع المعاملات ذات القيم الافتراضية في سطر def. :: بعد المعاملات التي ليس لها قيم افتراضية
+في Python، أين يمكن استخدام متغير أُنشئ داخل دالة؟ :: داخل تلك الدالة فقط، أثناء تنفيذها
+في Python، الأمور الثلاثة التي ينبغي أن تصفها سلسلة التوثيق (docstring). :: عمل الدالة ومدخلاتها ونتيجتها
+في Python، ناتج: def stats(a, b): return a + b, a * b; s, p = stats(2, 3); print(s, p). :: 5 6
+في Python، ناتج: def is_even(n): return n % 2 == 0; print(is_even(10)). :: True
+في Python، الكلمة المحجوزة التي تجلب دوالّ من وحدة أخرى، كما في ___ math. :: import
+في Python، ناتج: def celsius_to_f(c): return c * 9 / 5 + 32; print(celsius_to_f(0)). :: 32.0
+في Python، هل يمكن لدالة واحدة أن تأخذ عدة معاملات؟ نعم أم لا. :: نعم
+في Python، هل يمكن للدالة أن تُعيد أكثر من قيمة؟ نعم أم لا. :: نعم (تعود مجموعةً يمكن تفكيكها)
+في Python، ما الذي يلي اسم الدالة في سطر def مثل def greet(name):؟ :: قوسان فيهما المعاملات إن وُجدت، ثم نقطتان
+في Python، الأمر الذي يُخرج من الدالة فورًا ويُعيد قيمة. :: return
+في Python، السبب الذي يذكره المقرر لتسمية الوسائط، كما في power(base=3, exp=4). :: يجعل الاستدعاءات أوضح
+في Python، عدد القيم التي تُعيدها def stats(a, b): return a + b, a * b. :: 2
+في Python، القيمة التي يصير إليها الاستدعاء square(6) بعد def square(x): return x * x. :: 36
+في Python، الأسطر المُزاحة تحت def. :: جسم الدالة (Function body)
+في Python، ماذا يحدث عند print(x) خارج الدالة بعد def f(): x = 10، كما في شريحة النطاق؟ :: خطأ: x غير مُعرَّف (x is not defined)
+في Python، كم مرة يمكنك استدعاء الدالة بعد تعريفها؟ :: بقدر ما تشاء
+في Python، ما الذي تقدمه المتغيرات المحلية للدوال، بحسب شريحة النطاق؟ :: تجعلها مستقلة وسهلة الفهم
+في Python، عدد المعاملات التي تقبلها def stats(a, b):. :: 2
+في Python، ناتج: def is_even(n): return n % 2 == 0; print(is_even(7)). :: False
+في Python، ناتج: def celsius_to_f(c): return c * 9 / 5 + 32; print(celsius_to_f(100)). :: 212.0
+في Python، البادئة f في f"{x}"، الشائعة داخل الدوال لبناء المخرجات، تُنشئ هذا النوع من السلاسل. :: f-string (سلسلة مُنسَّقة)
+في Python، فائدتان لصندوق أدوات من الدوال الصغيرة، بحسب المقرر. :: يُعاد استخدامها في أي مكان وتُختبر كلٌّ منها على حدة
+## 200
+في Python، ناتج: def power(base, exp=2): return base ** exp; print(power(5)). :: 25
+في Python، ناتج: def power(base, exp=2): return base ** exp; print(power(2, 10)). :: 1024
+في Python، ناتج: def power(base, exp=2): return base ** exp; print(power(base=3, exp=4)). :: 81
+في Python، ناتج: def power(base, exp=2): return base ** exp; print(power(exp=3, base=2)). :: 8
+في Python، ناتج: def stats(a, b): return a + b, a * b; total, product = stats(3, 4); print(total, product). :: 7 12
+في Python، ناتج: def stats(a, b): return a + b, a * b; t, p = stats(5, 6); print(t + p). :: 41
+في Python، ناتج: def f(): x = 10; print(x); f(). :: 10
+في Python، ناتج: def hello(): print("hi"); print(hello()). :: hi ثم None (في سطرين)
+في Python، ناتج: def add(a, b): return a + b; print(add("3", "4")). :: 34
+في Python، ناتج: def add(a, b): return a + b; print(add(3, 4) * 2). :: 14
+في Python، ناتج: def maximum(a, b): return a if a > b else b; print(maximum(7, 12)). :: 12
+في Python، ناتج: def rectangle(width, height=1): return width * height; print(rectangle(5)). :: 5
+في Python، ناتج: def rectangle(width, height=1): return width * height; print(rectangle(5, 3)). :: 15
+في Python، ناتج: def power(base, exp=2): return base ** exp; print(power(10, 3)). :: 1000
+في Python، ناتج: def greet(name): print("Hello,", name); greet("Lina"); greet("Ada"). :: Hello, Lina ثم Hello, Ada
+في Python، ناتج: def square(x): return x * x; print(square(3) + square(4)). :: 25
+في Python، ناتج: def is_even(n): return n % 2 == 0; print(is_even(0)). :: True
+في Python، ناتج: def celsius_to_f(c): return c * 9 / 5 + 32; print(celsius_to_f(25)). :: 77.0
+في Python، ناتج: def maximum(a, b): return a if a > b else b; print(maximum(4, 4)). :: 4
+في Python، ناتج: def f(x): return x * 2; print(f(f(3))). :: 12
+في Python، ناتج: def f(): return 1; print("after")، حيث print("after") مُزاحة تحت return، ثم print(f()) بلا إزاحة. :: 1 (الشيفرة بعد return لا تُنفَّذ)
+في Python، ناتج: def sign(n): if n < 0: return -1; return 1; print(sign(-5), sign(5)). :: -1 1
+في Python، ناتج: def greet(name="friend"): print("Hi", name); greet(). :: Hi friend
+في Python، ناتج: def show(a, b): print(a, b); show(b=1, a=2). :: 2 1
+في Python، ناتج: def area(r): return 3 * r ** 2; print(area(2)). :: 12
+في Python، ناتج: def show(): print("in"); x = show(); print(x). :: in ثم None
+في Python، ناتج: def rectangle(width, height=1): return width * height; print(rectangle(height=4, width=2)). :: 8
+في Python، ناتج: def area(r): """Return the area of a circle of radius r."""; return 3.14159 * r ** 2; print(area(1)). :: 3.14159
+في Python، ماذا يحدث للمتغيرات المحلية للدالة عند انتهائها؟ :: تُحذف (تُهمَل)
+في Python، ناتج: def factorial(n): result = 1; for k in range(1, n + 1): result *= k; ثم return result بعد الحلقة; print(factorial(6)). :: 720
+في Python، ناتج: def f(a, b, c): return a - b - c; print(f(10, 3, 2)). :: 5
+في Python، ناتج: def f(a, b, c): return a - b - c; print(f(c=10, a=3, b=2)). :: -9
+في Python، ناتج: def add(a, b): return a + b; print(add(2.5, 2.5)). :: 5.0
+في Python، ناتج: def twice(s): return s + s; print(twice("ab")). :: abab
+في Python، ناتج: def f(n): return n * 10; print(f(2) + f(3)). :: 50
+في Python، ناتج: def describe(name, age): print(name, "is", age); describe("Sara", 20). :: Sara is 20
+في Python، ناتج: def describe(name, age): print(name, "is", age); describe(age=19, name="Omar"). :: Omar is 19
+في Python، ناتج: def f(): y = 3; return y * 2; print(f()). :: 6
+في Python، ناتج: def half(x): return x / 2; print(half(9)). :: 4.5
+في Python، ناتج: def f(x): return x > 0; print(f(3) and f(-1)). :: False
+في Python، ناتج: def f(a, b=5): return a - b; print(f(8)). :: 3
+في Python، ناتج: def label(text, mark="!"): return text + mark; print(label("Go")). :: Go!
+في Python، ناتج: def first_two(a, b, c): return a, b; x, y = first_two(1, 2, 3); print(x + y). :: 3
+في Python، ناتج: def avg(a, b): return (a + b) / 2; print(avg(3, 4)). :: 3.5
+في Python، ناتج: def cube(n): return n ** 3; print(cube(cube(2))). :: 512
+في Python، ناتج: def f(x): return x > 10; print(f(5), f(50)). :: False True
+في Python، ناتج: def avg(a, b, c): return (a + b + c) / 3; print(avg(3, 4, 8)). :: 5.0
+في Python، ناتج: def factorial(n): result = 1; for k in range(1, n + 1): result *= k; ثم return result بعد الحلقة; print(factorial(4)). :: 24
+في Python، ناتج: def f(): print("A"); print("B")، عند استدعاء f() مرتين بعد ذلك. :: A, B, A, B في أربعة أسطر
+في Python، ناتج: def sign_word(n): return "pos" if n > 0 else "not pos"; print(sign_word(-3)). :: not pos
+## 300
+في Python، ناتج: x = 5; def f(): x = 10; f(); print(x). :: 5 (المتغير x داخل f محلي)
+في Python، ماذا يحدث مع: def f(): x = 10; ثم f(); ثم print(x)، إذا لم يوجد x آخر؟ :: خطأ: x غير مُعرَّف (x is not defined)
+في Python، ناتج: def circle(r): return 3.14 * r * r, 2 * 3.14 * r; a, c = circle(10); print(f"{a:.1f} {c:.1f}"). :: 314.0 62.8
+في Python، ناتج: def is_prime(n): if n < 2: return False; for d in range(2, n): if n % d == 0: return False; ثم return True بعد الحلقة; print(is_prime(29)). :: True
+في Python، ناتج: def maximum(a, b): return a if a > b else b; print(maximum(maximum(3, 9), 5)). :: 9
+في Python، ناتج: def factorial(n): result = 1; for k in range(2, n + 1): result *= k; ثم return result بعد الحلقة; print(factorial(5) // factorial(3)). :: 20
+في Python، ناتج: def power(base, exp=2): return base ** exp; print(power(2) + power(2, 3)). :: 12
+في Python، ناتج: def f(a, b, c=0): return a + b + c; print(f(1, 2), f(1, 2, 3)). :: 3 6
+في Python، ناتج: def stats(a, b): return a + b, a * b; s, p = stats(4, 5); print(p - s). :: 11
+في Python، ناتج: def count_e(s): n = 0; for ch in s: if ch == "e": n += 1; ثم return n بعد الحلقة; print(count_e("engineer")). :: 3
+في Python، ناتج: def greet(name, greeting="Hello"): print(greeting + ",", name); greet("Sara"). :: Hello, Sara
+في Python، ناتج: def total(price, qty=1, tax=0): return price * qty + tax; print(total(10, tax=5)). :: 15
+في Python، ناتج: def scale(x, factor=10): return x * factor; print(scale(scale(2), 2)). :: 40
+في Python، ناتج: def f(n): if n % 2 == 0: return "even"; return "odd"; print(f(7), f(8)). :: odd even
+في Python، ناتج: def sum_to(n): total = 0; for i in range(1, n + 1): total += i; ثم return total بعد الحلقة; print(sum_to(100)). :: 5050
+في Python، ناتج: def f(x): y = x * 2; return y; y = 5; print(f(3), y). :: 6 5
+في Python، ناتج: def area(w, h): return w * h; def perimeter(w, h): return 2 * (w + h); print(area(3, 4), perimeter(3, 4)). :: 12 14
+في Python، ناتج: def f(): return 5; print(f() * f()). :: 25
+في Python، ناتج: def f(x): print(x * 2); y = f(4); print(y). :: 8 ثم None
+في Python، ناتج: def f(n): if n > 0: return "pos"; print(f(-2)). :: None (لم يُبلغ أي return)
+في Python، ناتج: def f(x, y=10): return x + y; print(f(y=1, x=2)). :: 3
+في Python، ناتج: def f(a, b): return a * 10 + b; print(f(b=1, a=2)). :: 21
+في Python، ناتج: def mix(a, b=2, c=3): return a * b * c; print(mix(1), mix(1, c=1)). :: 6 2
+في Python، ناتج: def counter(): count = 0; count += 1; return count; counter(); print(counter()). :: 1 (يبدأ count من جديد في كل استدعاء)
+في Python، ناتج: def minmax(a, b): if a < b: return a, b; return b, a; lo, hi = minmax(9, 4); print(lo, hi). :: 4 9
+في Python، ناتج: def is_even(n): return n % 2 == 0; print(is_even(3) or is_even(4)). :: True
+في Python، ناتج: def celsius_to_f(c): return c * 9 / 5 + 32; print(celsius_to_f(-40)). :: -40.0
+في Python، ناتج: def f(n): return n + 1; x = 1; x = f(x); x = f(x); print(x). :: 3
+في Python، ناتج: def f(s): return len(s) * 2; print(f("Ada") + f("")). :: 6
+في Python، ناتج: def count_down(n): while n > 0: print(n, end=" "); n -= 1 ثم count_down(3). :: 3 2 1
+في Python، ناتج: def show(x): print("x is", x); show(show(1)). :: x is 1 ثم x is None
+في Python، ناتج: def f(x): x = x + 100; return x; x = 1; f(x); print(x). :: 1
+في Python، ناتج: def g(n): return n * n; def h(n): return g(n) + 1; print(h(3)). :: 10
+في Python، ناتج: def is_prime(n): if n < 2: return False; for d in range(2, n): if n % d == 0: return False; ثم return True بعد الحلقة; print(is_prime(21)). :: False
+في Python، ناتج: def is_prime(n): if n < 2: return False; for d in range(2, n): if n % d == 0: return False; ثم return True بعد الحلقة; print(is_prime(1), is_prime(2)). :: False True
+في Python، ناتج: def circle(r): return 3 * r * r, 2 * 3 * r; a, c = circle(2); print(a, c). :: 12 12
+في Python، ناتج: def f(x): print(x, end=" "); return x; f(1) + f(2). :: 1 2
+في Python، ناتج: def f(x): print(x, end=" "); return x; print(f(1) + f(2)). :: 1 2 3
+في Python، ناتج: def total(amount, tax=0.1): return amount * (1 + tax); print(f"{total(30):.2f}"). :: 33.00
+في Python، ناتج: def table(n): for i in range(1, 4): print(n * i, end=" ") ثم table(7). :: 7 14 21
+في Python، ناتج: def stars(n): for i in range(n): print("*", end="") ثم print() ثم stars(3); stars(1). :: *** ثم * (سطران)
+في Python، ناتج: def greet(name, greeting="Hello"): return f"{greeting}, {name}!"; print(greet("Ada", "Hi")). :: Hi, Ada!
+في Python، ناتج: def f(a, b=1): return a ** b; print(f(5), f(5, 0)). :: 5 1
+في Python، ناتج: def f(): return "done"; print(f() + "!"). :: done!
+في Python، ناتج: def power(base, exp=2): return base ** exp; print(power(exp=0, base=7)). :: 1
+في Python، ناتج: def grade(m): if m >= 90: return "A" elif m >= 80: return "B"; return "F"; print(grade(85), grade(95), grade(10)). :: B A F
+في Python، ناتج: def add(a, b): return a + b; print(add("Py", "thon")). :: Python
+في Python، ناتج: def f(n): result = 1; for k in range(n): result *= 2; ثم return result بعد الحلقة; print(f(5)). :: 32
+في Python، ناتج: def ratio(a, b): return a / b, a // b; q, w = ratio(7, 2); print(q, w). :: 3.5 3
+في Python، ناتج: def four(): return 4; def double(n): return n * 2; print(double(four())). :: 8
+في Python، ناتج: def f(a, b=2): return a - b; print(f(b=10, a=3)). :: -7
+## 400
+في Python، ناتج: def is_prime(n) (تُعيد False لما دون 2 أو عند إيجاد قاسم في range(2, n)، وإلا True)؛ count = 0; for n in range(1, 20): if is_prime(n): count += 1; ثم print(count) بعد الحلقة. :: 8
+في Python، ناتج: def factorial(n): r = 1; for k in range(1, n + 1): r *= k; ثم return r بعد الحلقة; print(factorial(0), factorial(1)). :: 1 1
+في Python، ناتج: def f(x): print(x, end=" "); return x * 2; print(f(f(3))). :: 3 6 12
+في Python، ناتج: def stats(a, b): return a + b, a * b; t, p = stats(2, 3); t, p = stats(t, p); print(t, p). :: 11 30
+في Python، ناتج: def power(base, exp=2): return base ** exp; print(power(power(3), power(1, 5))). :: 9
+في Python، ناتج: def f(a, b=2, c=3): return a * b + c; print(f(1), f(1, c=0), f(1, 0)). :: 5 2 3
+في Python، ناتج: def sum_digits(n): s = 0; while n > 0: s += n % 10; n = n // 10; ثم return s بعد الحلقة; print(sum_digits(9875)). :: 29
+في Python، ناتج: def count_digits(n): c = 0; while n > 0: n = n // 10; c += 1; ثم return c بعد الحلقة; print(count_digits(1000)). :: 4
+في Python، ناتج: def f(n): return n * 2 if n < 10 else n; x = 1; for i in range(5): x = f(x); ثم print(x) بعد الحلقة. :: 16
+في Python، ناتج: def maximum(a, b): return a if a > b else b; m = 0; for v in [4, 11, 7]: m = maximum(m, v); ثم print(m) بعد الحلقة. :: 11
+في Python، ناتج: def rev(s): out = ""; for ch in s: out = ch + out; ثم return out بعد الحلقة; print(rev("code")). :: edoc
+في Python، ناتج: def common(a, b): g = 1; for d in range(1, a + 1): if a % d == 0 and b % d == 0: g = d; ثم return g بعد الحلقة; print(common(84, 36)). :: 12
+في Python، ناتج: def f(n): total = 0; for i in range(n): total += i; ثم return total بعد الحلقة; print(f(f(4))). :: 15
+في Python، ناتج: def f(n): for i in range(n): if i * i > n: return i; ثم return -1 بعد الحلقة؛ print(f(10), f(0)). :: 4 -1
+في Python، ناتج: def area(r): """Return the area of a circle of radius r."""; return 3.14159 * r ** 2; print(f"{area(3):.2f}"). :: 28.27
+في Python، ناتج: def circle(r): return 3.14159 * r ** 2, 2 * 3.14159 * r; a, c = circle(1); print(f"{a:.2f} {c:.2f}"). :: 3.14 6.28
+في Python، ناتج: def show(a, b=1, c=2): print(a, b, c); show(0, c=9). :: 0 1 9
+في Python، ناتج: def f(n): if n > 5: return "big"; if n > 2: return "mid"; return "small"; print(f(6), f(3), f(1)). :: big mid small
+في Python، ناتج: def f(n): if n > 2: return "mid"; if n > 5: return "big"; return "small"; print(f(6)). :: mid
+في Python، ناتج: def is_even(n): return n % 2 == 0; c = 0; for k in range(1, 11): if not is_even(k): c += k; ثم print(c) بعد الحلقة. :: 25
+في Python، ناتج: def row(n): for i in range(1, 4): print(n * i, end=" ") ثم print() ثم for n in range(1, 3): row(n). :: 1 2 3 ثم 2 4 6 (سطران)
+في Python، ناتج: def f(): x = 1; x += 1; return x; print(f() + f() + f()). :: 6
+في Python، ناتج: def f(a, b): return b, a; x, y = f(1, 2); x, y = f(x, y); print(x, y). :: 1 2
+في Python، ناتج: def avg(a, b): return (a + b) / 2; print(avg(avg(2, 4), avg(6, 8))). :: 5.0
+في Python، ناتج: def tri(n): total = 0; for i in range(1, n + 1): total += i; ثم return total بعد الحلقة; print(tri(3) + tri(4)). :: 16
+في Python، ناتج: def f(a, b=2, c=3): return a + b * c; print(f(1, c=10)). :: 21
+في Python، ناتج: def f(n): return n % 3 == 0 or n % 5 == 0; c = 0; for i in range(1, 16): if f(i): c += 1; ثم print(c) بعد الحلقة. :: 7
+في Python، ناتج: def f(a, b=10): return a + b; print(f(f(1)), f(1, f(1))). :: 21 12
+في Python، ناتج: def pair(): return 3, 4; a, b = pair(); print(a ** 2 + b ** 2). :: 25
+في Python، ناتج: def f(n): count = 0; while n != 1: if n % 2 == 0: n = n // 2 else: n = 3 * n + 1; ثم count += 1 بعد if/else داخل الحلقة; ثم return count بعد الحلقة; print(f(3)). :: 7
+في Python، ناتج: def f(x): return x * x; def g(x): return x + 1; print(f(g(2)), g(f(2))). :: 9 5
+في Python، ناتج: def f(n): result = ""; for i in range(n): result = result + str(i); ثم return result بعد الحلقة; print(f(4)). :: 0123
+في Python، ناتج: def f(a, b): if b == 0: return "no"; return a / b; print(f(6, 0), f(6, 4)). :: no 1.5
+في Python، ناتج: def f(): return 1, 2; a, b = f(); print(b, a, a + b). :: 2 1 3
+في Python، ناتج: def f(): print("A", end=""); return "B"; x = f(); print(x). :: AB
+في Python، ناتج: def f(x): if x: return "yes"; else: return "no"; print(f([]), f([0])). :: no yes
+في Python، ناتج: def swap(a, b): return b, a; x, y = 1, 2; x, y = swap(x, y); print(x, y). :: 2 1
+في Python، ناتج: def squares(n): total = 0; for i in range(n): total += i * i; ثم return total بعد الحلقة; print(squares(4)). :: 14
+في Python، ناتج: def f(x, y): return x // y, x % y; q, r = f(17, 5); print(q, r). :: 3 2
+في Python، ناتج: def to_seconds(h, m=0, s=0): return h * 3600 + m * 60 + s; print(to_seconds(1, s=5)). :: 3605
+في Python، ناتج: def f(n): if n % 2 == 0: return n // 2; return n * 3; x = 4; x = f(x); x = f(x); x = f(x); print(x). :: 3
+في Python، ناتج: def power(b, e=2): return b ** e; print(power(power(2), 3)). :: 64
+في Python، ناتج: x = 10; def f(x): x = x + 1; return x; print(f(x), x). :: 11 10
+في Python، ناتج: def f(x): x = x * 2; print(x, end=" ") ثم x = 5; f(x); print(x). :: 10 5
+في Python، ناتج: def show(): msg = "local"; print(msg) ثم msg = "outside"; show(); print(msg). :: local ثم outside
+في Python، ناتج: def bits(n): b = ""; while n > 0: b = str(n % 2) + b; n = n // 2; ثم return b بعد الحلقة; print(bits(10)). :: 1010
+في Python، ناتج: def f(a, b=3, c=4): print(a, b, c); f(1, 2). :: 1 2 4
+في Python، ناتج: def biggest(a, b, c): m = a; if b > m: m = b; if c > m: m = c; return m; print(biggest(4, 9, 2)). :: 9
+في Python، ناتج: def f(n): if n > 0: return n; print(f(3), f(-3)). :: 3 None
+في Python، ناتج: def f(s): out = ""; for ch in s: out = out + ch + ch; ثم return out بعد الحلقة; print(f("ab")). :: aabb
+## 500
+في Python، مجموع كل n في range(1, 30) التي تكون لها is_prime(n) قيمتها True، حيث تُعيد is_prime القيمة False لما دون 2 أو عند إيجاد قاسم في range(2, n). :: 129
+في Python، ناتج: def f(n): r = 1; for k in range(1, n + 1): r *= k; ثم return r بعد الحلقة; print(f(5) // f(4) + f(3)). :: 11
+في Python، ناتج: def f(a, b=2): return a ** b; print(f(f(2), f(1, 5))). :: 4
+في Python، ناتج: def stats(a, b): return a + b, a * b; s, p = stats(1, 2); for i in range(3): s, p = stats(s, p) ثم print(s, p). :: 41 330
+في Python، ناتج: def fib(n): a = 0; b = 1; for i in range(n): c = a + b; a = b; b = c; ثم return a بعد الحلقة; print(fib(12)). :: 144
+في Python، ناتج: def count(n): c = 0; for a in range(1, n): for b in range(a + 1, n): if a + b == n: c += 1; ثم return c بعد الحلقة; print(count(10)). :: 4
+في Python، ناتج: def h(n): moves = 0; for i in range(n): moves = moves * 2 + 1; ثم return moves بعد الحلقة; print(h(10)). :: 1023
+في Python، ناتج: def f(x): return x // 2 if x % 2 == 0 else 3 * x + 1; n = 9; steps = 0; while n != 1: n = f(n); steps += 1; ثم print(steps) بعد الحلقة. :: 19
+في Python، ناتج: def is_pal(s): rev = ""; for ch in s: rev = ch + rev; ثم return s == rev بعد الحلقة; print(is_pal("racecar"), is_pal("abca")). :: True False
+في Python، ناتج: def f(n): print(n, end=""); return n + 1; x = f(f(f(1))); print(x). :: 1234
+في Python، ناتج: def digit_sum(n): s = 0; while n > 0: s += n % 10; n = n // 10; ثم return s بعد الحلقة; n = 9875; while n >= 10: n = digit_sum(n); ثم print(n) بعد الحلقة. :: 2
+في Python، ناتج: def f(a, b): return a + b, a - b; x, y = f(10, 4); x, y = f(x, y); print(x, y). :: 20 8
+في Python، ناتج: def count_calls(n): calls = 0; calls += n; return calls; print(count_calls(2) + count_calls(3)). :: 5
+في Python، ناتج: def f(a, b): while b > 0: a += 1; b -= 1; ثم return a بعد الحلقة; print(f(3, 4)). :: 7
+في Python، ناتج: def m(a, b): total = 0; for i in range(b): total += a; ثم return total بعد الحلقة; print(m(6, 7)). :: 42
+في Python، ناتج: def f(n): s = ""; for i in range(1, n + 1): s = s + str(i); ثم return s بعد الحلقة; print(f(3) + f(2)). :: 12312
+في Python، ناتج: def lcm(a, b): m = a; while m % b != 0: m += a; ثم return m بعد الحلقة; print(lcm(4, 6)). :: 12
+في Python، ناتج: x = "g"; def f(): x = "e"; return x; print(f(), x). :: e g
+في Python، ناتج: def f(): total = 0; for i in range(3): total += i; ثم return total بعد الحلقة; ثم total = 100; print(f() + total). :: 103
+في Python، ناتج: def f(n, step=1): out = ""; for i in range(0, n, step): out = out + str(i); ثم return out بعد الحلقة; print(f(10, step=3)). :: 0369
+في Python، ناتج: def f(a, b=1, c=2): return a + b * c; print(f(1, c=10), f(c=1, a=2, b=3)). :: 11 5
+في Python، ناتج: def mx(a, b): return a if a > b else b; print(mx(mx(3, 8), mx(10, 2))). :: 10
+في Python، ناتج: def classify(n): if n > 0: return "Positive" elif n < 0: return "Negative" else: return "Zero"; print(classify(3 - 3), classify(-2 * -2)). :: Zero Positive
+في Python، ناتج: def f(): print("call", end=" "); return 1; print(f() + f()). :: call call 2
+في Python، ناتج: def f(x): return x * 2; def g(x): return f(x) + f(x + 1); print(g(3)). :: 14
+في Python، ناتج: def sq_sum(n): return n * (n + 1) * (2 * n + 1) // 6; print(sq_sum(10)). :: 385
+في Python، ناتج: def f(n): count = 0; for d in range(1, n + 1): if n % d == 0: count += 1; ثم return count بعد الحلقة; print(f(36)). :: 9
+في Python، ناتج: def f(n): return n * n; total = 0; for i in range(1, 5): total += f(i); ثم print(total) بعد الحلقة. :: 30
+في Python، ناتج: def f(): print("run", end=" "); return 1 ثم print("made", end=" "); x = f(); print(x). :: made run 1
+في Python، ناتج: def f(a, b): return a * b, a + b; p, s = f(2, 2); print(p == s, p, s). :: True 4 4
+في Python، ناتج: def twice(n): return n * 2; def inc(n): return n + 1; print(twice(inc(5)), inc(twice(5))). :: 12 11
+في Python، ناتج: def tri(n): return n * (n + 1) // 2; print(tri(tri(3))). :: 21
+في Python، ناتج: def prod(a, b, c): return a * b * c; r = 1; for i in range(1, 4): r = prod(r, i, 1); ثم print(r) بعد الحلقة. :: 6
+في Python، ناتج: def root(n): while n >= 10: s = 0; while n > 0: s += n % 10; n = n // 10; ثم n = s بعد الحلقة الداخلية; ثم return n بعد الحلقة الخارجية; print(root(99999)). :: 9
+في Python، ناتج: def steps(n): c = 0; while n != 1: if n % 2 == 0: n = n // 2 else: n = 3 * n + 1; ثم c += 1 بعد if/else داخل الحلقة; ثم return c بعد الحلقة; print(steps(7)). :: 16
+في Python، ناتج: def f(n): if n < 2: return n; a = 0; b = 1; for i in range(n - 1): c = a + b; a = b; b = c; return b; print(f(30)). :: 832040
+في Python، ناتج: def f(x): print("f", x); return x + 1; def g(x): print("g", x); return x * 2; print(g(f(1))). :: f 1، g 2، 4 (ثلاثة أسطر)
+في Python، ناتج: def f(n=3): s = 0; for i in range(n): s += i; ثم return s بعد الحلقة; print(f(), f(5)). :: 3 10
+في Python، ناتج: def f(a, b=4): return a * b; print(f(b=f(2), a=3)). :: 24
+في Python، ناتج: def f(a, b=2): return a * b; print(f(3, b=4) + f(b=1, a=5)). :: 17
+في Python، ناتج: def total(a, b=0, c=100): return a + b + c; print(total(1, 2, 3), total(1)). :: 6 101
+في Python، ناتج: def f(n): r = 0; for i in range(n): for j in range(i): r += 1; ثم return r بعد الحلقة; print(f(5)). :: 10
+في Python، ناتج: n = 3; def f(m): return m * 2; n = 10; print(f(n)). :: 20
+في Python، ناتج: def f(k): return k + 1; out = ""; for i in range(3): out = out + str(f(i)); ثم print(out) بعد الحلقة. :: 123
+في Python، ناتج: def fact(n): r = 1; for k in range(2, n + 1): r *= k; ثم return r بعد الحلقة; def choose(n, k): return fact(n) // (fact(k) * fact(n - k)); print(choose(6, 2)). :: 15
+في Python، ناتج print(is_prime(97), is_prime(91))، حيث تُعيد is_prime القيمة False لما دون 2 أو عند إيجاد قاسم في range(2, n)، وإلا True. :: True False
+في Python، ناتج: def pattern(n): out = ""; for i in range(1, n + 1): for j in range(i): out = out + str(i); ثم return out بعد الحلقة; print(pattern(4)). :: 1223334444
+في Python، ناتج: def f(n): x = 1; for i in range(n): x = x * 3 - 1; ثم return x بعد الحلقة; print(f(4)). :: 41
+في Python، ناتج: def pw(b, e): r = 1; for i in range(e): r *= b; ثم return r بعد الحلقة; print(pw(3, 5), pw(5, 0)). :: 243 1
+في Python، ناتج: def f(a, b): if a > b: return a - b; return b - a; print(f(3, 10) + f(10, 3)). :: 14
+في Python، ناتج: def f(a, b=0, c=0): return a * 100 + b * 10 + c; print(f(1, c=2), f(c=1, a=2)). :: 102 201

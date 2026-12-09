@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import type { Lang } from '../lib/types'
+import { dirOf } from '../lib/lang'
 import { useDialog } from './Legal'
 
 /**
@@ -55,6 +56,48 @@ const TEXT = {
     go: 'افتح نسخة المقدّم',
     stay: 'ابقَ هنا',
   },
+  ur: {
+    button: 'میزبان ورژن',
+    title: 'ایک اسکرین یا دو؟',
+    intro: 'آپ عام ورژن استعمال کر رہے ہیں۔ میزبان ورژن یہی کھیل ہے، جو حاضرین کے سامنے چلانے کے لیے تیار کیا گیا ہے۔',
+    regularHead: 'عام ورژن (یہی)',
+    regular: [
+      'ایک اسکرین: میزبان سمیت سب ایک ہی بورڈ دیکھتے ہیں۔',
+      'جواب ظاہر کرنے پر اسی اسکرین پر آتا ہے۔',
+      'گھر میں لیپ ٹاپ یا ٹی وی، چھوٹے گروپ یا مشق کے لیے بہترین۔',
+    ],
+    hostHead: 'میزبان ورژن',
+    host: [
+      'دو اسکرینیں: آپ کھیل اپنے لیپ ٹاپ سے چلاتے ہیں اور پروجیکٹر کے لیے حاضرین کی الگ اسکرین کھولتے ہیں۔',
+      'حاضرین بورڈ، سوال اور نمبر دیکھتے ہیں۔ جواب صرف تب دکھتا ہے جب آپ ظاہر کریں۔',
+      'فیصلہ کرنے سے پہلے صرف آپ اپنے لیپ ٹاپ پر جواب دیکھ سکتے ہیں۔',
+      'پروجیکٹر والی کلاسوں، مقابلوں اور تقریبات کے لیے بہترین۔',
+    ],
+    note: 'آپ کے اپنے زمرے زمرہ ساز میں ایکسپورٹ اور امپورٹ سے منتقل ہو سکتے ہیں۔',
+    go: 'میزبان ورژن کھولیں',
+    stay: 'یہیں رہیں',
+  },
+  tr: {
+    button: 'Sunucu sürümü',
+    title: 'Tek ekran mı, iki ekran mı?',
+    intro: 'Normal sürümü kullanıyorsunuz. Sunucu sürümü aynı oyundur; bir salonun önünde yönetmek için hazırlanmıştır.',
+    regularHead: 'Normal sürüm (bu)',
+    regular: [
+      'Tek ekran. Sunucu dahil herkes aynı tahtaya bakar.',
+      'Cevabı açıkladığınızda o ekranda görünür.',
+      'Evde dizüstü bilgisayar ya da televizyon, küçük bir grup veya alıştırma için en iyisi.',
+    ],
+    hostHead: 'Sunucu sürümü',
+    host: [
+      'İki ekran. Oyunu dizüstü bilgisayarınızdan yönetir, projektör için ayrı bir seyirci ekranı açarsınız.',
+      'Salon tahtayı, soruyu ve puanları görür. Cevap yalnızca siz açıkladığınızda görünür.',
+      'Kimin bildiğine karar vermeden önce cevaba yalnızca siz kendi bilgisayarınızda bakabilirsiniz.',
+      'Projektörlü dersler, yarışmalar ve etkinlikler için en iyisi.',
+    ],
+    note: 'Kendi kategorileriniz, kategori oluşturucudaki Dışa aktar ve İçe aktar ile taşınabilir.',
+    go: 'Sunucu sürümünü aç',
+    stay: 'Burada kal',
+  },
 } as const
 
 export function HostLink({ lang, href = HOST_URL }: { lang: Lang; href?: string }) {
@@ -76,7 +119,7 @@ function HostInfo({ lang, href, onClose }: { lang: Lang; href: string; onClose: 
   const x = TEXT[lang]
   return (
     <div className="legal-backdrop" onClick={(e) => e.target === e.currentTarget && onClose()}>
-      <div className="legal-panel host-info" role="dialog" aria-modal="true" aria-labelledby="host-info-title" ref={ref} data-testid="host-info" dir={lang === 'ar' ? 'rtl' : 'ltr'} lang={lang}>
+      <div className="legal-panel host-info" role="dialog" aria-modal="true" aria-labelledby="host-info-title" ref={ref} data-testid="host-info" dir={dirOf(lang)} lang={lang}>
         <div className="legal-head">
           <h1 id="host-info-title">{x.title}</h1>
         </div>

@@ -1,0 +1,262 @@
+# Turkish for cs1-3-selections.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: CS1: Seçim Yapıları
+## 100
+Yalnızca true ve false değerlerini alan Java ilkel türü. :: boolean
+Bir Java boolean değişkeninin alabileceği iki değer. :: true ve false
+Java'daki < ve >= gibi karşılaştırma operatörlerinin diğer adı. :: İlişkisel operatörler
+Java'nın sağladığı ilişkisel (karşılaştırma) operatörü sayısı. :: 6
+Java'da iki değerin eşit olup olmadığını test eden operatör. :: ==
+Java'da iki değerin eşit olmadığını test eden operatör. :: !=
+Java'da "büyük veya eşit" operatörü. :: >=
+Java'da "küçük veya eşit" operatörü. :: <=
+Java'da 1 > 2 ifadesinin değeri. :: false
+Java'da 3 != 4 ifadesinin değeri. :: true
+Else kısmı olmayan, bir bloğu yalnızca koşulu doğruyken çalıştıran Java deyimi. :: Tek yönlü if deyimi
+Doğru durum için bir, yanlış durum için başka bir bloğu olan Java deyimi. :: İki yönlü if-else deyimi
+Java'da bir if deyiminin yanlış durum bloğunu başlatan anahtar kelime. :: else
+Java'da if, else if, else if, ... else zinciri. :: Çok seçenekli (çok yönlü) if deyimi
+Java'da başka bir if deyiminin içine yerleştirilmiş if deyimi. :: İç içe if deyimi
+Java'da ! biçiminde yazılan mantıksal operatör. :: not (mantıksal değil)
+Java'da && biçiminde yazılan mantıksal operatör. :: and (mantıksal ve)
+Java'da || biçiminde yazılan mantıksal operatör. :: or (mantıksal veya)
+Java'da ^ biçiminde yazılan mantıksal operatör. :: exclusive or (dışlayıcı veya, XOR)
+Java'da !true ifadesinin değeri. :: false
+Java'da true && false ifadesinin değeri. :: false
+Java'da true || false ifadesinin değeri. :: true
+Java'da true ^ true ifadesinin değeri. :: false
+Java'da true ^ false ifadesinin değeri. :: true
+Bir operatörün her true/false girdi birleşimi için sonucunu listeleyen tablo. :: Doğruluk tablosu
+Tek bir ifadenin değerine göre birçok daldan birini seçen Java deyimi. :: switch
+Java'da switch deyimi içindeki her dalı başlatan anahtar kelime. :: case
+Java switch'inde case kelimesinden sonra yazılan sabit. :: Case etiketi
+Hiçbir case etiketi eşleşmediğinde çalışan isteğe bağlı Java switch bölümü. :: default
+Java'da switch'ten çıkmak için her case'in sonunda kullanılan deyim. :: break
+Java switch'inde break unutulduğu için bir sonraki case'e akarak devam etme. :: Fall-through (aşağı düşme)
+Bir koşula göre iki değerden birini seçen Java ?: operatörü. :: Üçlü (koşul) operatörü
+Java üçlü operatörünün aldığı işlenen sayısı. :: 3
+Bir ifadede hangi Java operatörünün önce uygulanacağına karar veren kurallar. :: Operatör önceliği
+Aynı önceliğe sahip Java operatörlerinin sırasına karar veren kural. :: Birleşme yönü (associativity)
+Bir programdaki mantık hatalarına genelde verilen ad. :: Bug (hata)
+Bir programdaki hataları bulma ve düzeltme süreci. :: Hata ayıklama (debugging)
+Bir programı her seferinde bir deyim çalıştırarak hata ayıklamaya yardım eden program. :: Hata ayıklayıcı (debugger)
+Hata ayıklayıcıda programın ulaşınca durakladığı yere konan işaret. :: Kesme noktası (breakpoint)
+Java'da i > j gibi bir karşılaştırmanın sonuç türü. :: boolean
+Java'da 5 >= 5 ifadesinin değeri. :: true
+Java'da 4 == 4.0 ifadesinin değeri. :: true
+year % 4 == 0 ifadesinde bir yılın 4'e bölünüp bölünmediğini test eden Java operatörü. :: % (kalan)
+Java'da bir if deyiminin koşulunu çevreleyen parantezler böyledir. :: Zorunlu
+Java'da if (radius >= 0); ifadesinden hemen sonraki noktalı virgülün yol açtığı hata türü. :: Mantık hatası
+Java'nın && ve || operatörleri sonuç zaten belliyse sağ tarafı atlar; buna böyle denir. :: Kısa devre değerlendirmesi
+Hata ayıklayıcıda her seferinde bir satır çalıştırmaya böyle denir. :: Adım adım ilerleme (stepping)
+Java'da !(1 > 2) ifadesinin değeri. :: true
+y = (x > 0) ? 1 : -1; deyiminin if ve else ile yazılmış Java hâli. :: if (x > 0) y = 1; else y = -1;
+Java'da boolean b = (1 > 2); gibi bir Boolean değişken bu değeri alır. :: false
+## 200
+Java'da score 70.0 için şunun çıktısı: if (score >= 90.0) print "A", else if >= 80.0 "B", else if >= 70.0 "C", else if >= 60.0 "D", else "F". :: C
+Java'da Liang'ın A/B/C/D/F if-else zincirinin 89.9 puanı için verdiği not. :: B
+Java'da Liang'ın A/B/C/D/F if-else zincirinin 60 puanı için verdiği not. :: D
+Java'da Liang'ın A/B/C/D/F if-else zincirinin 59.5 puanı için verdiği not. :: F
+Java'da Liang'ın A/B/C/D/F if-else zincirinin 90 puanı için verdiği not. :: A
+Liang'ın not zincirinde puan 70.0 iken test edilen koşul sayısı. :: 3
+"number 5'in katıdır" için Java koşulu. :: number % 5 == 0
+"number çifttir" için Java koşulu. :: number % 2 == 0
+Liang'ın HiFive/HiEven örneğinde 30 için çıktı. :: HiFiveHiEven
+Liang'ın HiFive/HiEven örneğinde 25 için çıktı. :: HiFive
+Liang'ın HiFive/HiEven örneğinde 7 için çıktı. :: Hiçbir şey
+Java'da false || true ifadesinin değeri. :: true
+Java'da false && true ifadesinin değeri. :: false
+Java'da false ^ false ifadesinin değeri. :: false
+Java'da p1 && p2 ifadesinin true olduğu tek durum. :: p1 ve p2'nin ikisi de true
+Java'da p1 || p2 ifadesinin false olduğu tek durum. :: p1 ve p2'nin ikisi de false
+Java'da p1 ^ p2 ifadesinin true olduğu durumlar. :: Tam olarak biri true (farklı olduklarında)
+Liang'ın Java programının denetlediği artık yıl kuralı. :: 4'e bölünür ama 100'e bölünmez, ya da 400'e bölünür
+Liang'ın kuralına göre 2024 artık yıl mıdır? :: Evet
+Liang'ın kuralına göre 2023 artık yıl mıdır? :: Hayır
+Liang'ın kuralına göre 2000 artık yıl mıdır? :: Evet
+Java'da int x = -2; int y = (x > 0) ? 1 : -1; sonrasında y'nin değeri. :: −1
+Java'da int x = 7; int y = (x > 0) ? 1 : -1; sonrasında y'nin değeri. :: 1
+Java'da System.out.println(3 > 2 ? "yes" : "no") deyiminin çıktısı. :: yes
+a ve b'den büyük olanı veren, ?: kullanan Java ifadesi. :: (a > b) ? a : b
+Java'da 1'den 5'e kadar case'lerin "Weekday" yazdırıp break yaptığı, 0 ve 6 case'lerinin "Weekend" yazdırdığı switch (day) için day 2 çıktısı. :: Weekday
+Aynı Java hafta içi switch'inde day 6 için çıktı. :: Weekend
+Aynı Java hafta içi switch'inde hiçbir case'e uymayan day 7 için çıktı. :: Hiçbir şey
+Liang'ın Java ay switch'inde month = -3 için çıktı. :: Invalid Month
+Liang'ın Java ay switch'inde month = 9 için çıktı. :: September
+Liang'ın Java gemi sınıfı switch'inde sClass = 'B' için çıktı. :: Battleship
+Liang'ın Java gemi sınıfı switch'inde sClass = 'f' için çıktı. :: Frigate
+Liang'ın Java gemi sınıfı switch'inde sClass = 'Z' için çıktı. :: Unknown ship class Z
+Java'da gelenek olarak default bölümünün switch içindeki yeri. :: Genelde en sonda
+Her Java switch'inde default bölümü olmak zorunda mı? :: Hayır, isteğe bağlıdır
+Bir switch case'inde break unutulunca Java derleyicisi hata verir mi? :: Hayır
+Java'da case etiketleri derleme zamanında bilinen bu türde değerler olmalıdır. :: Sabitler (sabit ifadeler)
+Java'da aynı case etiketi bir switch'te iki kez yer alabilir mi? :: Hayır, yinelenen case etiketi (duplicate case label) hatası
+Toplama alıştırması için rastgele "What is 7 + 9?" diye soran Java programı. :: AdditionQuiz (basit matematik öğrenme aracı)
+Liang'ın AdditionQuiz programında (int)(System.currentTimeMillis() % 10) bu aralıkta bir sayı verir. :: 0 ile 9 arası (tek basamak)
+Java'da 10 > 5 && 3 > 4 ifadesinin değeri. :: false
+Java'da 10 > 5 || 3 > 4 ifadesinin değeri. :: true
+"x, 1 ile 100 arasında" için doğru yazılmış Java koşulu. :: x > 1 && x < 100 (veya <= ile)
+Java'da 'a' < 'b' ifadesinin değeri. :: true
+Bir Java hata ayıklayıcısı o an süren metot çağrılarının bu listesini gösterebilir. :: Çağrı yığını (call stack)
+Hata ayıklayıcıda "trace into" ve "step over" arasından çağrılan metodun içine giren. :: Trace into (step into)
+Java'da 5 = 5 karşılaştırması derlenmez, çünkü = bu operatördür. :: Atama
+Java'da 7 % 2 == 1 ifadesinin değeri. :: true
+Liang'ın bölünebilirlik örneğinde if (% 2 == 0 && % 3 == 0) dalından 6 sayısı için çıktı. :: 6 is divisible by 2 and 3
+Java'da !(3 > 2) ifadesinin değeri. :: false
+Java'da bu akış diyagramındaki gibi bir if deyiminin başka birinin içinde olmasının adı nedir? {img:fc-max3.svg} :: İç içe if (nested if)
+## 300
+Java'da 3 + 4 * 4 > 5 * (4 + 3) - 1 ifadesinin değeri. :: false
+Liang'ın öncelik örneği 3 + 4 * 4 > 5 * (4 + 3) - 1 ifadesinde her iki tarafın değeri. :: 19 ve 34
+Java'da true || false && false ifadesinin değeri. :: true
+Java'da (true || false) && false ifadesinin değeri. :: false
+Java'da && ve || arasından önceliği yüksek olan. :: &&
+Java'da ! ve && arasından önceliği yüksek olan. :: !
+Java'da < gibi ilişkisel operatörler ile == gibi eşitlik operatörleri arasından önceliği yüksek olan grup. :: İlişkisel (<, <=, >, >=)
+Liang'ın tablosunda Java'nın en düşük öncelikli operatörleri. :: Atama operatörleri (=, +=, ...)
+Java'da atama operatörlerinin birleşme yönü. :: Sağdan sola
+Java'da int a, b, c; a = b = c = 5; sonrasında a, b ve c'nin değerleri. :: 5, 5, 5
+Java'da soldan sağa değerlendirilen 2 * 3 % 4 ifadesinin değeri. :: 2
+Java'da 10 - 4 - 3 ifadesinin değeri. :: 3
+Java'da n = 10 için (n % 2 == 0) ^ (n % 3 == 0) ifadesinin değeri. :: true
+Java'da n = 6 için (n % 2 == 0) ^ (n % 3 == 0) ifadesinin değeri. :: false
+Java'da n = 9 için (n % 2 == 0) ^ (n % 3 == 0) ifadesinin değeri. :: true
+Liang'ın Java örneğinde XOR testinin 9 için yazdırdığı mesaj. :: 9 is divisible by 2 or 3, but not both
+Liang'ın kuralına göre 1900 artık yıl mıdır? :: Hayır
+Liang'ın kuralına göre 2100 artık yıl mıdır? :: Hayır
+Liang'ın kuralına göre 1600 artık yıl mıdır? :: Evet
+Liang'ın artık yıl için kullandığı Java boolean ifadesi. :: (year % 4 == 0 && year % 100 != 0) || (year % 400 == 0)
+Java'da int x = 10; if (x > 5) print "A"; if (x > 8) print "B"; else print "C"; kodunun çıktısı. :: AB
+Java'da int x = 7; if (x > 5) print "A"; else if (x > 3) print "B"; else print "C"; kodunun çıktısı. :: A
+Java'da int y = 0, x = 5; if (x > 3); y++; sonrasında y'nin değeri. :: 1
+Java'da radius -1 iken if (radius >= 0); { System.out.println("Area"); } kodunun çıktısı. :: Area
+if'ten sonraki başıboş noktalı virgül hatasını en olası kılan Java kod stili. :: Sonraki satır (next-line) blok stili
+Java İpucu: if (even == true) ifadesini şöyle yeniden yazın. :: if (even)
+Java Uyarısı: if (even = true) derlenir ama şunu yapar. :: even'a true atar, böylece koşul hep doğru olur
+if (number % 2 == 0) even = true; else even = false; için daha sade Java deyimi. :: boolean even = number % 2 == 0;
+Java'da x = 1 için switch (x) { case 1: print "a"; case 2: print "b"; break; case 3: print "c"; default: print "d"; } kodunun çıktısı. :: ab
+Aynı Java switch'inde x = 3 için çıktı. :: cd
+Aynı Java switch'inde x = 9 için çıktı. :: d
+Aynı Java switch'inde x = 2 için çıktı. :: b
+Java'da int x = 5; x = x > 3 ? x * 2 : x / 2; sonrasında x'in değeri. :: 10
+Java'da int n = 0; System.out.println(n > 0 ? "pos" : n < 0 ? "neg" : "zero"); kodunun çıktısı. :: zero
+Java'da int score = 85; System.out.println(score >= 90 ? "A" : score >= 80 ? "B" : "C"); kodunun çıktısı. :: B
+Java'da int x = 10; x = x > 5 ? x - 5 : x + 5; sonrasında x'in değeri. :: 5
+Java'da 1 + 2 > 2 && 3 < 4 ifadesinin değeri. :: true
+Java'da 5 > 3 == true ifadesinin değeri. :: true
+Java'da !(5 > 3) || 2 > 1 ifadesinin değeri. :: true
+Java'da int x = 1; if (x = 5) { } kodunun derlenmemesinin nedeni. :: int, boolean'a dönüştürülemez
+Java'da 1 < x < 100 ifadesinin derlenmemesinin nedeni. :: 1 < x bir boolean'dır ve 100 ile karşılaştırılamaz
+Java'da Liang'ın tablosuna göre BMI 17 için kategori. :: Underweight (zayıf)
+Java'da Liang'ın tablosuna göre (18.5 altı, 25 altı, 30 altı, diğer) BMI 25 için kategori. :: Overweight (fazla kilolu)
+Java'da Liang'ın tablosuna göre BMI 30 için kategori. :: Obese (obez)
+Java'da int x = 15; System.out.println(x % 3 == 0 && x % 5 == 0 ? "FizzBuzz" : "No"); kodunun çıktısı. :: FizzBuzz
+Java'da süslü parantez olmadan if (x > 0) print("a"); print("b"); else print("c"); için hata. :: 'else' without 'if'
+Liang'ın slaytlarında listelenen Java switch seçici türleri. :: char, byte, short, int
+Java 7'den beri bir switch ifadesinin olabileceği başvuru (referans) türü. :: String
+Java'da String s = "b"; switch (s) { case "a": print "A"; break; case "b": print "B"; break; } kodunun çıktısı. :: B
+Java'da int x ile int y = x ? 1 : 0; örneğindeki gibi üçlü koşul boolean değilse olan şey. :: Derleme hatası: int, boolean'a dönüştürülemez
+Java'da 10 > 5 == 3 < 4 ifadesinin değeri. :: true
+Bu akış diyagramına hangi Java yapısı uyar: if / else if / else mi, tek bir if mi? {img:fc-sign.svg} :: if / else if / else
+Bu akış diyagramıyla aynı sonucu veren Java Math metodu hangisidir? {img:fc-abs.svg} :: Math.abs
+## 400
+Java'da süslü parantez olmadan int i = 1, j = 2, k = 3; if (i > j) if (i > k) print "A"; else print "B"; kodunun çıktısı. :: Hiçbir şey
+Java'da süslü parantezsiz o if'in hiçbir şey yazdırmamasını açıklayan kural. :: else, aynı bloktaki en yakın if ile eşleşir
+Java'da int i = 1, j = 2, k = 3; if (i > j) { if (i > k) print "A"; } else print "B"; kodunun çıktısı. :: B
+Java'da int x = 0; if (x == 0) if (x > 5) print "A"; else print "B"; kodunun çıktısı. :: B
+Java'da int c = 0; boolean r = false & (++c > 0); sonrasında c'nin değeri. :: 1
+Java'da int c = 0; boolean r = false && (++c > 0); sonrasında c'nin değeri. :: 0
+Java'da int c = 0; boolean r = true | (++c > 0); sonrasında c'nin değeri. :: 1
+Java'da int c = 0; boolean r = true || (++c > 0); sonrasında c'nin değeri. :: 0
+Java'da boolean değerlerde & ile && arasındaki fark. :: & her iki tarafı da hep değerlendirir; && sağı atlayabilir
+Java'da int x = 0; (x != 0 && 10 / x > 1) ifadesinin değeri. :: false (bölme yapılmaz)
+Java'da int x = 0; (x == 0 || 10 / x > 1) ifadesinin değeri. :: true (bölme yapılmaz)
+Java'da int x = 0; (x != 0 & 10 / x > 1) ile olan şey. :: ArithmeticException: / by zero
+Java'da switch (5) { default: print "d"; case 1: print "1"; } kodunun çıktısı. :: d1
+Java'da switch (2) { case 1: print "1"; default: print "d"; case 3: print "3"; } kodunun çıktısı. :: d3
+Java'da int x = 3; switch (x * 2) { case 6: print "six"; case 7: print "seven"; break; case 8: print "eight"; } kodunun çıktısı. :: sixseven
+Java'da int x = 2; switch (x) { case 1: print "one "; case 2: print "two "; case 3: print "three "; default: print "many"; } kodunun çıktısı. :: two three many
+Java'da double bir değişken üzerinde switch için derleyici hatası. :: Selector type double is not allowed
+Java'da long bir değişken üzerinde switch için derleyici hatası. :: Selector type long is not allowed
+Java'da boolean bir değişken üzerinde switch için derleyici hatası. :: Selector type boolean is not allowed
+Java'da k sıradan bir int değişkenken case k: için derleyici hatası. :: Constant expression required
+Java'da K, final int K = 2; olarak bildirilmişse case K: kullanılabilir mi? :: Evet, sabit değerli final bir değişken olur
+Java'da boolean b = true; if (b = false) print "yes"; System.out.println(b); kodunun çıktısı. :: false
+Java'da int b = 2; int a = b += 3; sonrasında a ve b'nin değerleri. :: 5 ve 5
+Java'da (4 > 3) ^ (2 > 1) ^ (1 > 0) ifadesinin değeri. :: true
+Java'da int x = 4, y = x > 3 ? x++ : x--; sonrasında y'nin değeri. :: 4
+Java'da int x = 4, y = x > 3 ? x++ : x--; sonrasında x'in değeri. :: 5
+Java'da int x = 5; int y; if (x > 3) y = 1; System.out.println(y); için derleyici hatası. :: Variable y might not have been initialized
+Java'da 2 + 3 > 4 && 6 / 2 == 3 ifadesinin değeri. :: true
+Java'da (3 > 4) ^ (4 > 0) ifadesinin değeri. :: true
+Java'da ^, && ve || operatörlerinin yüksekten düşüğe öncelik sırası. :: ^, sonra &&, sonra ||
+Java'da * ile && arasından önceliği yüksek olan. :: *
+Java'da !false && false ifadesinin değeri. :: false
+Java'da !(false && false) ifadesinin değeri. :: true
+Java'da De Morgan kuralı: !(a && b) buna eşittir. :: !a || !b
+Java'da De Morgan kuralı: !(a || b) buna eşittir. :: !a && !b
+!(x >= 1 && x <= 10) ifadesine denk Java ifadesi. :: x < 1 || x > 10
+!(age > 18) ifadesine denk Java ifadesi. :: age <= 18
+Bir break deyimi dışında bir Java switch deyimini bu da bitirir. :: switch'in sonuna ulaşmak
+Java'da int x = 5; if (x > 2) x *= 2; if (x > 8) x -= 3; sonrasında x'in değeri. :: 7
+Java'da int x = 5; if (x > 2) x *= 2; else if (x > 8) x -= 3; sonrasında x'in değeri. :: 10
+Java'da int a = 7; if (a % 2 == 0) print "even"; else if (a % 3 == 0) print "three"; else print "other"; kodunun çıktısı. :: other
+Java'da char ch = 'b'; switch (ch) { case 'a': print 1; case 'b': print 2; case 'c': print 3; break; default: print 4; } kodunun çıktısı. :: 23
+Java'da üç dallı bir if-else if-else yapısının her dalını kapsamak için gereken en az test sayısı. :: 3
+Java'da if (x > 0 && x < 10 || x == 20) ifadesinin (x > 0 && x < 10) || x == 20 anlamına gelmesi için ek parantez gerekmemesinin nedeni. :: && operatörünün önceliği ||'den yüksektir
+Java'da int t = 25; System.out.println(t > 30 ? "hot" : t > 20 ? "warm" : "cold"); kodunun çıktısı. :: warm
+Java'da int x = 1; x += x > 0 ? 10 : 20; sonrasında x'in değeri. :: 11
+Java'da üçlü ?: operatörünün önceliğinin || ile karşılaştırması. :: ||'den düşük, atamadan yüksek
+Java'da 5 > 3 > 1 ifadesinin sonucu. :: Derleme hatası: boolean, 1 ile karşılaştırılamaz
+Java'da System.out.println(1 > 0 ? 1 : 2.0); deyiminin çıktısı. :: 1.0
+Java'da 'Z' < 'a' ifadesinin değeri. :: true
+Bu akış diyagramının yazdırdığını yazdıran, koşul operatörlü tek bir Java deyimi yazın. {img:fc-pass.svg} :: System.out.println(mark >= 50 ? "Pass" : "Fail");
+## 500
+Java'da int x = 5, y = 10; boolean z = x > 3 && y++ > 10 || ++x > 5; sonrasında z, x ve y yazdırılınca çıktı. :: true 6 11
+Java'da int x = 1, y = 1; boolean z = x++ > 1 && y++ > 1; sonrasında x ve y'nin değerleri. :: x = 2, y = 1
+Java'da int x = 1, y = 1; boolean z = x++ >= 1 || y++ > 1; sonrasında x ve y'nin değerleri. :: x = 2, y = 1
+Java'da int x = 1, y = 1; boolean z = ++x > 1 & ++y > 2; sonrasında z'nin değeri. :: false (ve y 2 olur)
+Java'da int x = 1; if (x == 0) if (x > 5) print "A"; else print "B"; kodunun çıktısı. :: Hiçbir şey
+Java'da int x = 1; if (x == 0) { if (x > 5) print "A"; } else print "B"; kodunun çıktısı. :: B
+Java'da int a = 2; switch (a) { case 1: a++; case 2: a++; case 3: a++; } sonrasında a'nın değeri. :: 4
+Java'da int a = 1; switch (a) { case 1: a++; case 2: a++; break; case 3: a++; } sonrasında a'nın değeri. :: 3
+Java'da int a = 3; switch (a) { default: a = 0; case 1: a += 10; } sonrasında a'nın değeri. :: 10
+Java'da int a = 1; switch (a) { default: a = 0; case 1: a += 10; } sonrasında a'nın değeri. :: 11
+Java'da switch ('A' + 1) { case 'B': print "B"; break; default: print "?"; } kodunun çıktısı. :: B
+Java'da int x = 3; if (x > 2) if (x > 4) print "A"; else print "B"; else print "C"; kodunun çıktısı. :: B
+Java'da int x = 1; if (x > 2) if (x > 4) print "A"; else print "B"; else print "C"; kodunun çıktısı. :: C
+Java'da int a = 5, b = 0; if (a > 3 || (b = 7) > 0) { } sonrasında b'nin değeri. :: 0
+Java'da int a = 1, b = 0; if (a > 3 || (b = 7) > 0) { } sonrasında b'nin değeri. :: 7
+Java'da int a = 1, b = 0; if (a > 3 && (b = 7) > 0) { } sonrasında b'nin değeri. :: 0
+Java'da int a = 1, b = 0; if (a > 3 & (b = 7) > 0) { } sonrasında b'nin değeri. :: 7
+Java'da int x = 5, y = 0; y = x > 3 ? x < 10 ? 1 : 2 : 3; sonrasında y'nin değeri. :: 1
+Java'da int x = 12, y = 0; y = x > 3 ? x < 10 ? 1 : 2 : 3; sonrasında y'nin değeri. :: 2
+Java'da int day = 0; switch (day) { case 0: case 6: print "Weekend"; default: print "!"; } kodunun çıktısı. :: Weekend!
+Java'da int count = 0, x = 6; if (x % 2 == 0) count++; if (x % 3 == 0) count++; if (x % 6 == 0) count++; sonrasında count'un değeri. :: 3
+Java'da int count = 0, x = 6; if (x % 2 == 0) count++; else if (x % 3 == 0) count++; else if (x % 6 == 0) count++; sonrasında count'un değeri. :: 1
+Java'da int x = 4; x = x++ + (x > 4 ? 10 : 20); System.out.println(x); kodunun çıktısı. :: 14
+Java'da System.out.println(false ? 1 : 'a'); deyiminin çıktısı. :: a
+Java'da int i = 0; System.out.println(i++ == 0 ? i : -i); kodunun çıktısı. :: 1
+Java'da int i = 0; boolean b = (i++ > 0) == (i++ > 0); sonrasında i'nin değeri. :: 2
+Java'da int i = 0; boolean b = (i++ > 0) == (i++ > 0); sonrasında b'nin değeri. :: false
+Java'da !(true ^ false) || false && true ifadesinin değeri. :: false
+Java'da true ^ true && false ifadesinin değeri. :: false
+Java'da (true ^ true) && false ifadesinin değeri. :: false
+Java'da ^ operatörünün &&'den sıkı bağlandığını gösteren true ^ false && false ifadesinin değeri. :: false
+Java'da int x = 10; x = x++ > 10 ? x : -x; System.out.println(x); kodunun çıktısı. :: −11
+Java'da yalnızca year % 4 == 0 test edilirse artık yıl kuralı 1900 için yanılır; verdiği yanlış cevap. :: Artık yıl (true)
+Java'da String s = "Hi"; switch (s) { case "hi": print 1; break; default: print 2; } kodunun çıktısı. :: 2 (String case etiketleri büyük/küçük harf duyarlıdır)
+Java'da int x = 4; switch (x % 3) { case 0: print "zero"; case 1: print "one"; case 2: print "two"; } kodunun çıktısı. :: onetwo
+Java'da int x = 9; switch (x % 3) { case 0: print "zero"; case 1: print "one"; break; case 2: print "two"; } kodunun çıktısı. :: zeroone
+Java'da int x = 5; x = x > 5 ? 1 : x == 5 ? 2 : 3; sonrasında x'in değeri. :: 2
+Java'da 3 > 2 == 2 > 1 == true ifadesinin değeri. :: true
+Java'da 5 + 3 > 7 ^ 2 * 2 > 4 ifadesinin değeri. :: true
+Java'da int a = 3, b = 3; if (a == b) if (a > 3) print "X"; else print "Y"; else print "Z"; kodunun çıktısı. :: Y
+2096, 2100 ve 2104 arasından Liang'ın artık yıl kuralına göre artık yıl olmayan. :: 2100
+1900'den 2000'e kadar (ikisi dahil) tüm yıllardan kaçını Liang'ın kuralı artık yıl sayar? :: 25
+Java'da int x = -3, y; y = x < 0 ? -x : x; y = y > 2 ? y * y : y; sonrasında y'nin değeri. :: 9
+Java'da int a = 5; boolean ok = a > 0 & a++ < 6 & a++ < 6; sonrasında ok'un değeri. :: false
+Java'da int a = 5; boolean ok = a > 0 & a++ < 6 & a++ < 6; sonrasında a'nın değeri. :: 7
+Java'da int a = 5; boolean ok = a > 0 && a++ < 6 && a++ < 6; sonrasında a'nın değeri. :: 7
+Java'da int a = 5; boolean ok = a < 0 && a++ < 6 && a++ < 6; sonrasında a'nın değeri. :: 5
+Java'da int m = 2; switch (m) { case 1: case 3: print 31; break; case 2: print 28; case 4: print 30; break; } kodunun çıktısı. :: 2830
+Java'da char g = 'C'; switch (g) { case 'A': case 'B': print "pass"; break; case 'C': print "ok"; default: print "?"; } kodunun çıktısı. :: ok?
+Java'da 10 % 3 == 1 ? 10 / 3 : 10 % 3 ifadesinin değeri. :: 3

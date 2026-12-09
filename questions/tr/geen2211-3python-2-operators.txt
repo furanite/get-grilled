@@ -1,0 +1,257 @@
+# Turkish for geen2211-3python-2-operators.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Python: Operatörler
+## 100
+Her zaman float veren gerçek bölme için Python operatörü. :: /
+Kesirli kısmı atan tam bölme (floor division) için Python operatörü. :: //
+Bir bölmenin kalanını veren Python operatörü. :: %
+Bir sayının kuvvetini alan Python operatörü. :: **
+İki değerin eşit olup olmadığını sınayan Python operatörü. :: ==
+İki değerin eşit olmadığını sınayan Python operatörü. :: !=
+Bir değeri bir değişkene kaydeden Python operatörü. :: =
+Yalnızca iki taraf da True olduğunda True olan Python mantıksal operatörü. :: and
+En az bir taraf True olduğunda True olan Python mantıksal operatörü. :: or
+Bir Boolean değeri tersine çeviren Python mantıksal operatörü. :: not
+Python dersindeki dört operatör ailesi: aritmetik, atama, ilişkisel ve bu. :: Mantıksal
+< > <= >= == != operatörlerini içeren Python operatör ailesi. :: İlişkisel (karşılaştırma)
++ - * / // % ** operatörlerini içeren Python operatör ailesi. :: Aritmetik
+= += -= *= /= operatörlerini içeren Python operatör ailesi. :: Atama
+sqrt, pi ve floor için içe aktarılan (import) Python modülü. :: math
+math modülünün fonksiyonlarını kullanıma açan Python deyimi. :: import math
+Python'da ++ operatörü olmadığından x'e 1 ekleyen deyim. :: x += 1
+int(x) örneğindeki gibi bir değeri bir tipten diğerine dönüştürmek. :: Casting (tip dönüşümü)
+Python'da bir ifadedeki operatörlerin hesaplanma sırasına bu ad verilir. :: Öncelik (precedence)
+Python karşılaştırmalarının her zaman döndürdüğü şey. :: True ya da False (bir bool)
+Python'da 13 + 5 ifadesinin değeri. :: 18
+Python'da 13 - 5 ifadesinin değeri. :: 8
+Python'da 13 * 5 ifadesinin değeri. :: 65
+Python'da 13 / 5 ifadesinin değeri. :: 2.6
+Python'da 13 // 5 ifadesinin değeri. :: 2
+Python'da 13 % 5 ifadesinin değeri. :: 3
+Python'da 13 ** 2 ifadesinin değeri. :: 169
+Python'da 7 / 2 ifadesinin değeri. :: 3.5
+Python'da 7 // 2 ifadesinin değeri. :: 3
+Python'da 10 % 3 ifadesinin değeri. :: 1
+Python'da 2 ** 3 ifadesinin değeri. :: 8
+Python'da 10 > 20 ifadesinin değeri. :: False
+Python'da 25 < 35.5 ifadesinin değeri. :: True
+Python'da 12 >= 12 ifadesinin değeri. :: True
+Python'da 32 != 21 ifadesinin değeri. :: True
+Python'da True and False ifadesinin sonucu. :: False
+Python'da True or False ifadesinin sonucu. :: True
+Python'da not True ifadesinin sonucu. :: False
+Python'da not False ifadesinin değeri. :: True
+Python'da False or False ifadesinin değeri. :: False
+Python'da int("42") ifadesinin değeri. :: 42
+Python'da float(3) ifadesinin değeri. :: 3.0
+Python'da str(99) ifadesinin değeri. :: '99' (99 metni)
+Python'da int(3.9) ifadesinin değeri. :: 3
+Python'da import math sonrasında math.sqrt(900) ifadesinin değeri. :: 30.0
+Python'da import math sonrasında math.ceil(4.1) ifadesinin değeri. :: 5
+Python'da import math sonrasında math.floor(4.9) ifadesinin değeri. :: 4
+Python'da 3.14159... için math modülü sabiti. :: math.pi
+Python'da == ile karşılaştırmak isterken yanlışlıkla atama yapan operatör. :: = (tek eşittir)
+Python'da math modülünün trigonometri fonksiyonlarının beklediği açı birimi. :: Radyan
+## 200
+Python'da 2 + 3 * 4 ifadesinin değeri. :: 14
+Python'da (2 + 3) * 4 ifadesinin değeri. :: 20
+Python'da 2 + 3 * 4 ** 2 ifadesinin değeri. :: 50
+Python'da 10 - 4 - 3 ifadesinin değeri. :: 3
+Python'da 20 / 4 / 5 ifadesinin değeri. :: 1.0
+Python'da 8 / 2 ifadesinin değeri. :: 4.0
+Python'da 9 // 2 ifadesinin değeri. :: 4
+Python'da 9 % 2 ifadesinin değeri. :: 1
+Python'da 8 % 2 ifadesinin değeri. :: 0
+Python'da 3 % 7 ifadesinin değeri. :: 3
+Python'da 7 / 2 + 7 // 2 ifadesinin değeri. :: 6.5
+Python'da 10 ** 0 ifadesinin değeri. :: 1
+Python'da 4 ** 0.5 ifadesinin değeri. :: 2.0
+Python'da import math sonrasında math.pow(2, 10) ifadesinin değeri. :: 1024.0
+Python'da import math sonrasında math.fabs(-7) ifadesinin değeri. :: 7.0
+Python'da import math sonrasında math.sqrt(16) ifadesinin değeri. :: 4.0
+Python'da import math sonrasında math.ceil(4.0) ifadesinin değeri. :: 4
+Python'da import math sonrasında math.floor(7.9) ifadesinin değeri. :: 7
+Python'da import math sonrasında math.ceil(7.1) ifadesinin değeri. :: 8
+Python'da import math sonrasında math.sqrt(49) ifadesinin değeri. :: 7.0
+Python'da 3 == 3 and 4 != 4 ifadesinin değeri. :: False
+Python'da 5 <= 4 ifadesinin değeri. :: False
+Python'da 0 < 5 < 100 ifadesinin değeri. :: True
+Python'da 0 < 150 < 100 ifadesinin değeri. :: False
+Python'da True and True ifadesinin değeri. :: True
+Python'da not (3 > 2) ifadesinin değeri. :: False
+Python'da 5 > 3 and 2 > 4 ifadesinin değeri. :: False
+Python'da 5 > 3 or 2 > 4 ifadesinin değeri. :: True
+Python'da int("7") + 3 ifadesinin değeri. :: 10
+Python'da str(7) + "3" ifadesinin değeri. :: '73'
+Python'da float("2.5") * 2 ifadesinin değeri. :: 5.0
+Python'da int(7.99) ifadesinin değeri. :: 7
+Python'da total = 0, sonra total += 5, sonra total += 5 ardından total değişkeninin değeri. :: 10
+Python'da count = 10, sonra count -= 1 ardından count değişkeninin değeri. :: 9
+Python'da x = 4, sonra x *= 3 ardından x'in değeri. :: 12
+Python'da x = 9, sonra x /= 3 ardından x'in değeri. :: 3.0
+Python'da x = 17, sonra x %= 5 ardından x'in değeri. :: 2
+Python'da x = 17, sonra x -= 5 ardından x'in değeri. :: 12
+Python'da x = 3, sonra x *= x ardından x'in değeri. :: 9
+Python'da total += 5 ifadesinin uzun yazılışı. :: total = total + 5
+Python'da %15 eklemek için price değişkenini 1.15 ile çarpan bileşik atama. :: price *= 1.15
+Python'da bir ifadede ** operatöründen bile önce gelen, en yüksek öncelikli şey. :: Parantezler ( )
+Python'un mantıksal operatörleri arasında en yüksek öncelikli olan. :: not
+Python'un mantıksal operatörleri arasında en düşük öncelikli olan. :: or
+Python'da ** dışında, aynı öncelik seviyesindeki operatörler bu yönde çalışır. :: Soldan sağa
+Python'da öncelikten emin olmadığınızda dersin tavsiyesi. :: Parantez ekleyin
+Python'da e üzeri x'i hesaplayan math modülü fonksiyonu. :: math.exp
+Python'da mutlak değeri float olarak veren math fonksiyonu. :: math.fabs
+Python'da "abc" metnini int() ile dönüştürmeye çalışınca ne olur? :: Başarısız olur: "abc" gibi bir metin sayıya dönüşemez
+Python'da input fonksiyonu metin döndürdüğü için en çok onunla birlikte gereken dönüşüm türü. :: int() ya da float() ile casting
+## 300
+Python'da 47 // 5 ifadesinin değeri. :: 9
+Python'da 47 % 5 ifadesinin değeri. :: 2
+Python'da 2 ** 3 * 2 ifadesinin değeri. :: 16
+Python'da 90 // 4 % 5 ifadesinin değeri. :: 2
+Python'da int(-7 / 2) ifadesinin değeri. :: -3
+Python'da 5 + 2 * 3 ** 2 ifadesinin değeri. :: 23
+Python'da (2 ** 3) ** 2 ifadesinin değeri. :: 64
+Python'da 4 ** 2 / 8 ifadesinin değeri. :: 2.0
+Python'da (-2) ** 2 ifadesinin değeri. :: 4
+Python'da 100 / 10 / 2 ifadesinin değeri. :: 5.0
+Python'da 100 // 10 // 3 ifadesinin değeri. :: 3
+Python'da 2 * 3 % 4 ifadesinin değeri. :: 2
+Python'da 2 * (3 % 4) ifadesinin değeri. :: 6
+Python'da 17 % 5 * 2 ifadesinin değeri. :: 4
+Python'da 10 - 2 * 3 + 4 ifadesinin değeri. :: 8
+Python'da 1 + 2 * 3 ** 2 ifadesinin değeri. :: 19
+Python'da (1 + 2) * 3 ** 2 ifadesinin değeri. :: 27
+Python'da 6 / 2 * 3 ifadesinin değeri. :: 9.0
+Python'da 6 / (2 * 3) ifadesinin değeri. :: 1.0
+Python'da 8 // 3 * 3 + 8 % 3 ifadesinin değeri. :: 8
+Python'da 47'nin onlar ve birler basamağı olan 47 // 10 ve 47 % 10 ifadelerinin değerleri. :: 4 ve 7
+Python'da bir yıldaki tam hafta sayısı olan 365 // 7 ifadesinin değeri. :: 52
+Python'da tam haftalardan sonra kalan gün sayısı olan 365 % 7 ifadesinin değeri. :: 1
+Python'da 100 üründen // ile hesaplanan, 12'lik tam kutu sayısı. :: 8
+Python'da 125 dakikayı tam saate çeviren 125 // 60 ifadesinin değeri. :: 2
+Python'da tam saatlerden sonra kalan dakika olan 125 % 60 ifadesinin değeri. :: 5
+Python'da 1234 % 10 ifadesinin değeri. :: 4
+Python'da 1234 // 100 % 10 ifadesinin değeri. :: 2
+Python'da 3 > 2 > 1 ifadesinin değeri. :: True
+Python'da 1 < 3 > 2 ifadesinin sonucu. :: True
+Python'da 5 == 5 == 5 ifadesinin değeri. :: True
+Python'da 2 != 3 != 2 ifadesinin değeri. :: True
+Python'da not 5 > 3 ifadesinin değeri. :: False
+Python'da True or False and False ifadesinin değeri. :: True
+Python'da (True or False) and False ifadesinin değeri. :: False
+Python'da not True or True ifadesinin değeri. :: True
+Python'da not (True or True) ifadesinin değeri. :: False
+Python'da 3 + 2 > 4 and 10 % 2 == 0 ifadesinin değeri. :: True
+Python'da day = 7 iken day == 6 or day == 7 ifadesinin değeri. :: True
+Python'da age = 25 ve has_id = False iken age >= 21 and has_id ifadesinin değeri. :: False
+Python'da math.sqrt((3 - 2) ** 2 + (4 - 7) ** 2) ifadesinin 4 ondalık basamağa kadar değeri. :: 3.1623
+Python'da import math sonrasında math.sqrt(3 ** 2 + 4 ** 2) ifadesinin değeri. :: 5.0
+Python'da import math sonrasında math.sin(0) ifadesinin değeri. :: 0.0
+Python'da import math sonrasında math.cos(0) ifadesinin değeri. :: 1.0
+Python'da import math sonrasında math.log(1) ifadesinin değeri. :: 0.0
+Python'da import math sonrasında math.exp(0) ifadesinin değeri. :: 1.0
+Python'da import math sonrasında math.sqrt(2 ** 6) ifadesinin değeri. :: 8.0
+Python'da import math sonrasında math.pow(3, 4) ifadesinin değeri. :: 81.0
+Python'da import math sonrasında math.floor(9.99) + math.ceil(0.01) ifadesinin değeri. :: 10
+Python'da import math sonrasında math.tan(0) ifadesinin değeri. :: 0.0
+## 400
+Python'da 2 * 3 ** 2 - 4 // 3 ifadesinin değeri. :: 17
+Python'da 9 ** 0.5 * 2 ifadesinin değeri. :: 6.0
+Python'da 9 ** 0.5 + 16 ** 0.5 ifadesinin değeri. :: 7.0
+Python'da 10 % 3 ** 2 ifadesinin değeri. :: 1
+Python'da 10 - 3 ** 2 + 4 ifadesinin değeri. :: 5
+Python'da 7 // 2 * 2 + 7 % 2 ifadesinin değeri. :: 7
+Python'da 5 - 3 - 2 ** 2 ifadesinin değeri. :: -2
+Python'da 2 * 3 ** 2 // 4 ifadesinin değeri. :: 4
+Python'da 20 // 3 % 4 ifadesinin değeri. :: 2
+Python'da 20 % 6 // 2 ifadesinin değeri. :: 1
+Python'da 4 + 4 / 4 - 4 ifadesinin değeri. :: 1.0
+Python'da 7 // 2 + 7 % 2 * 10 ifadesinin değeri. :: 13
+Python'da 15 % 4 ** 2 ifadesinin değeri. :: 15
+Python'da 100 // 7 % 3 * 2 ifadesinin değeri. :: 4
+Python'da 10 / 4 == 10 // 4 ifadesinin değeri. :: False
+Python'da 7 / 2 == 7 // 2 + 0.5 ifadesinin değeri. :: True
+Python'da 3 + 4 > 6 and not 2 > 5 ifadesinin değeri. :: True
+Python'da not 4 > 3 or 2 + 2 == 4 ifadesinin değeri. :: True
+Python'da 1 < 2 and 3 < 2 or 5 > 4 ifadesinin değeri. :: True
+Python'da int(-3.9) ifadesinin değeri. :: -3
+Python'da import math sonrasında math.floor(2.5) + math.ceil(2.5) ifadesinin değeri. :: 5
+Python'da int(9.99) + int(0.99) ifadesinin değeri. :: 9
+Python'da int("12") + float("0.5") ifadesinin değeri. :: 12.5
+Python'da float("3") + int(2.7) ifadesinin değeri. :: 5.0
+Python'da str(2 + 3) + str(4) ifadesinin değeri. :: '54'
+Python'da int(str(2) + str(3)) * 2 ifadesinin değeri. :: 46
+Python'da str(10) + str(5) + str(10 + 5) ifadesinin değeri. :: '10515'
+Python'da float(str(3) + "." + str(5)) * 2 ifadesinin değeri. :: 7.0
+Python'da int(7 / 2) + 7 // 2 ifadesinin değeri. :: 6
+Python'da int(float("8.9")) ifadesinin değeri. :: 8
+Python'da not (5 != 5) and 3 >= 3 ifadesinin değeri. :: True
+Python'da 0 < 50 < 100 and 50 % 2 == 0 ifadesinin değeri. :: True
+Python'da not True and False ifadesinin değeri. :: False
+Python'da False or not False and True ifadesinin değeri. :: True
+Python'da x = 10, sonra x -= 3, sonra x *= 2 ardından x'in değeri. :: 14
+Python'da x = 7, sonra x %= 4, sonra x *= 5 ardından x'in değeri. :: 15
+Python'da x = 5, sonra x += x * 2 ardından x'in değeri. :: 15
+Python'da x = 2, sonra x += 3, sonra x *= x ardından x'in değeri. :: 25
+Python'da x = 1, sonra x /= 2, sonra x += 1 ardından x'in değeri. :: 1.5
+Python'da a, b, c, d = 1, 4, 2, 2 iken a + b / c / d * 10 * 5 - b ifadesinin değeri. :: 47.0
+Python'da P = 1000, N = 3, R = 5 için P*N*R/100 basit faizi. :: 150.0
+Python'da import math sonrasında math.ceil(7 / 2) ifadesinin değeri. :: 4
+Python'da import math sonrasında math.floor(7 / 2) + math.ceil(7 / 2) ifadesinin değeri. :: 7
+Python'da import math sonrasında math.sqrt(16) * math.pow(2, 2) ifadesinin değeri. :: 16.0
+Python'da import math sonrasında math.ceil(math.sqrt(10)) ifadesinin değeri. :: 4
+Python'da import math sonrasında math.floor(math.pi) ifadesinin değeri. :: 3
+Python'da import math sonrasında math.floor(math.sqrt(50)) ifadesinin değeri. :: 7
+Python'da import math sonrasında math.fabs(3 - 10) ifadesinin değeri. :: 7.0
+Python'da import math sonrasında math.pow(10, 3) / 4 ifadesinin değeri. :: 250.0
+Python'da import math sonrasında math.sqrt((6 - 0) ** 2 + (8 - 0) ** 2) ile hesaplanan, (0, 0) ile (6, 8) arasındaki uzaklık. :: 10.0
+## 500
+Python'da 2 + 3 * 4 ** 2 // 5 % 7 ifadesinin değeri. :: 4
+Python'da (2 + 3) * 4 ** 2 // (5 % 7) ifadesinin değeri. :: 16
+Python'da 100 / 4 / 5 * 2 ifadesinin değeri. :: 10.0
+Python'da 7 + 8 % 3 * 2 ** 3 ifadesinin değeri. :: 23
+Python'da 60 // 7 * 7 + 60 % 7 ifadesinin değeri. :: 60
+Python'da 2 ** 2 * 3 ** 2 ifadesinin değeri. :: 36
+Python'da 81 ** 0.5 / 3 ** 2 ifadesinin değeri. :: 1.0
+Python'da (1 + 2) ** 2 // 4 * 4 ifadesinin değeri. :: 8
+Python'da 100 - 25 * 3 % 4 ifadesinin değeri. :: 97
+Python'da 5 + 4 * 3 // 2 ** 2 - 1 ifadesinin değeri. :: 7
+Python'da (5 + 4) * 3 // (2 ** 2 - 1) ifadesinin değeri. :: 9
+Python'da 1 / 2 / 2 * 4 ** 0.5 ifadesinin değeri. :: 0.5
+Python'da 3 * 3 ** 3 % 10 // 2 ifadesinin değeri. :: 0
+Python'da 3 > 2 and 2 > 1 or 1 > 2 and 0 > 1 ifadesinin değeri. :: True
+Python'da not (3 > 2 and 2 > 1) or 5 != 5 ifadesinin değeri. :: False
+Python'da not 2 + 3 == 5 and 4 > 1 ifadesinin değeri. :: False
+Python'da 10 > 5 > 2 and not 10 > 20 > 5 ifadesinin değeri. :: True
+Python'da 0 < 7 % 3 < 2 ifadesinin değeri. :: True
+Python'da (1 < 2) == True ifadesinin değeri. :: True
+Python'da not 1 == 2 ifadesinin sonucu. :: True
+Python'da not 1 + 1 == 2 ifadesinin değeri. :: False
+Python'da 2 ** 3 > 3 ** 2 or 15 // 4 == 3 ifadesinin değeri. :: True
+Python'da x = 10, sonra x -= 4, sonra x *= 2, sonra x %= 5 ardından x'in değeri. :: 2
+Python'da x = 5, sonra x /= 2, sonra x *= 4 ardından x'in değeri. :: 10.0
+Python'da total = 100, sonra total -= 30, sonra total *= 1.5 ardından total değişkeninin değeri. :: 105.0
+Python'da price = 80, sonra price *= 1.5, sonra price -= 20 ardından price değişkeninin değeri. :: 100.0
+Python'da int("7") * float("1.5") + int(2.9) ifadesinin değeri. :: 12.5
+Python'da str(int(3.99)) + str(float(2)) ifadesinin değeri. :: '32.0'
+Python'da int(str(12) + str(34)) // 100 ifadesinin değeri. :: 12
+Python'da float(str(7) + "5") / 10 ifadesinin değeri. :: 7.5
+Python'da int(int("98") / 10) + 98 % 10 ifadesinin değeri. :: 17
+Python'da int(-9 / 4) ifadesinin değeri. :: -2
+Python'da int(-0.9) + int(0.9) ifadesinin değeri. :: 0
+Python'da import math sonrasında math.ceil(10 / 4) * math.floor(10 / 4) ifadesinin değeri. :: 6
+Python'da import math sonrasında math.sqrt(math.pow(5, 2) + math.pow(12, 2)) ifadesinin değeri. :: 13.0
+Python'da int(float("2.9") + 0.2) ifadesinin değeri. :: 3
+Python'da int(-0.5) ifadesinin değeri. :: 0
+Python'da import math sonrasında math.floor(math.sqrt(99)) + math.ceil(math.sqrt(99)) ifadesinin değeri. :: 19
+Python'da import math sonrasında math.ceil(math.pi) * math.floor(math.pi) ifadesinin değeri. :: 12
+Python'da (1, 1) ve (4, 5) için uzaklık örneğinin çıktısı: d = math.sqrt((x1 - x2) ** 2 + (y1 - y2) ** 2), ardından print(f"{d:.4f}"). :: 5.0000
+Python'da import math sonrasında print(f"Distance = {math.sqrt(2):.4f}") kodunun çıktısı. :: Distance = 1.4142
+Python'da a, b, c, d = 2, 8, 4, 2 iken a + b / c / d * 10 * 5 - b ifadesinin değeri. :: 44.0
+Python'da P = 2500, N = 4, R = 3 için :.2f ile yazdırılan P*N*R/100 basit faizi. :: 300.00
+Python'da 583'ün onlar basamağı olan 583 // 10 % 10 ifadesinin değeri. :: 8
+Python'da // 60 ve % 60 ile hesaplanan, 200 dakikadaki tam saat ve artan dakika. :: 3 ve 20
+Python'da x = 7, sonra x *= 2, sonra x %= 4, sonra x += 1 ardından x'in değeri. :: 3
+Python'da x = 50, sonra x /= 4, sonra x -= 0.5 ardından x'in değeri. :: 12.0
+Python'da (5 > 3) == (2 > 1) ifadesinin değeri. :: True
+Python'da not (10 // 3 == 3) or 10 % 3 == 1 ifadesinin değeri. :: True
+Python'da 12 >= 12 > 11 != 11 ifadesinin değeri. :: False

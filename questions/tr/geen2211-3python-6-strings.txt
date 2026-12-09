@@ -1,0 +1,260 @@
+# Turkish for geen2211-3python-6-strings.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Python: String'ler
+## 100
+Python'da tırnak işaretleri arasına yazılan metin parçası. :: String (str)
+Bir string'deki karakter sayısını veren yerleşik Python fonksiyonu. :: len()
+Python'da bir string'in ilk karakterinin konum (indeks) numarası. :: 0
+Python'da her zaman bir string'in son karakterini gösteren negatif indeks. :: -1
+Python'da şunun değeri: "Python"[0]. :: 'P'
+Python'da şunun değeri: "Python"[-1]. :: 'n'
+Python'da şunun değeri: len("Python"). :: 6
+Tüm harfleri büyük harfe çeviren Python string metodu. :: upper()
+Tüm harfleri küçük harfe çeviren Python string metodu. :: lower()
+Bir string'in iki ucundaki boşlukları silen Python string metodu. :: strip()
+Bir metin parçasını başka bir metinle değiştiren Python string metodu. :: replace()
+Bir metin parçasının bir string içinde geçip geçmediğini kontrol eden Python operatörü. :: in
+Bir metin parçasının konumunu, yoksa -1 veren Python string metodu. :: find()
+Bir metin parçasının bir string'de kaç kez geçtiğini sayan Python string metodu. :: count()
+Bir string'in verilen metinle başlayıp başlamadığını kontrol eden Python string metodu. :: startswith()
+Python'da şunun değeri: "Hello".startswith("He"). :: True
+Metni parçalara ayırıp bir liste yapan Python string metodu. :: split()
+Bir string listesini yeniden tek bir string'de birleştiren Python string metodu. :: join()
+Python'da word[start:stop] ile bir karakter aralığını alma işlemi. :: Dilimleme (slicing)
+Python string'lerinin yerinde değiştirilememe özelliği. :: Değiştirilemezlik (immutability)
+Python'da s.upper() gibi, bir değere nokta ile bağlanan fonksiyon. :: Metot (method)
+Python'da "b" + word[1:] örneğindeki gibi iki string'i birleştiren operatör. :: +
+Python'da şunun değeri: "cat"[1:]. :: 'at'
+Python'da şunun değeri: "h" + "cat"[1:]. :: 'hat'
+Python'da şunun değeri: "ab" + "cd". :: 'abcd'
+Python'da "hello" değerinin tip adı. :: str
+Python'da hiç karakteri olmayan "" string'inin adı. :: Boş string
+Python'da şunun değeri: len(""). :: 0
+42 sayısını "42" metnine çeviren Python fonksiyonu. :: str()
+"42" metnini 42 tam sayısına çeviren Python fonksiyonu. :: int()
+Python'da ayrı bir char tipi olmadığından "a" gibi tek bir karakterin tipi. :: str
+Python'da bir string içinde yeni satır için kullanılan kaçış dizisi. :: \n
+Python'da şunun değeri: "Python"[5]. :: 'n'
+Python'da birkaç satıra yayılan bir string için kullanılan tırnak türü. :: Üçlü tırnak (""" veya ''')
+Python'da şunun değeri: "Python"[0:3]. :: 'Pyt'
+Python'da word'ün tamamını ters çeviren dilim. :: word[::-1]
+Python'da şunun değeri: "gin" in "engineering". :: True
+Python'da şunun değeri: "engineering".count("e"). :: 3
+Python'da şunun değeri: "Hi".upper(). :: 'HI'
+Python'da şunun değeri: "HELLO".lower(). :: 'hello'
+Python'da text string'inin her ch karakterini dolaşan döngü başlığı. :: for ch in text:
+Python'da şunun değeri: len("Sara"). :: 4
+Python'da aranan metin string'de yoksa find() metodunun verdiği değer. :: -1
+Python'da "Python" string'inde "t" karakterinin indeksi. :: 2
+Python'da şunun değeri: "Omar".lower(). :: 'omar'
+Python'da ___"Hi {name}" örneğindeki gibi biçimlendirilmiş string oluşturan önek harf. :: f (f-string)
+Bir karakterin Unicode kod numarasını veren yerleşik Python fonksiyonu. :: ord()
+Bir Unicode kod numarasını karşılık gelen karaktere çeviren yerleşik Python fonksiyonu. :: chr()
+Python'da "level" gibi, baştan ve sondan aynı okunan kelime. :: Palindrom
+Python'da şunun değeri: "Python"[-6]. :: 'P'
+## 200
+Python'da şunun değeri: "Python"[2:]. :: 'thon'
+Python'da şunun değeri: "Python"[:4]. :: 'Pyth'
+Python'da şunun değeri: "Python"[::-1]. :: 'nohtyP'
+Python'da şunun değeri: "Python"[-2]. :: 'o'
+Python'da şunun değeri: "Python"[1]. :: 'y'
+Python'da şunun değeri: "engineering".find("neer"). :: 4
+Python'da şunun değeri: "engineering".startswith("eng"). :: True
+Python'da şunun değeri: "engineering".find("z"). :: -1
+Python'da şunun değeri: " Hello World ".strip(). :: 'Hello World'
+Python'da şunun değeri: len("Hello World"). :: 11
+Python'da şunun değeri: "Sara,Omar,Lina".split(","). :: ['Sara', 'Omar', 'Lina']
+Python'da şunun değeri: " & ".join(["Sara", "Omar"]). :: 'Sara & Omar'
+Python'da şunun değeri: "cat".replace("c", "b"). :: 'bat'
+Python'da word = "cat" ardından word[0] = "b" yazmanın sonucu. :: Hata (string yerinde değiştirilemez)
+Python'da bir dilimden yeni string kurarak word = "cat" değerini "bat" yapan ifade. :: "b" + word[1:]
+Python'da dersteki sesli harf sayma döngüsünün "Engineering" kelimesi için yazdırdığı sonuç. :: Vowels: 5
+Python'da sesli harf sayma döngüsünün girdiye önce .lower() uygulamasının nedeni. :: "E" gibi büyük sesli harfler de sayılsın diye
+Python'da şunun değeri: "a b c".split(). :: ['a', 'b', 'c']
+Python'da şunun değeri: len("to be or not".split()). :: 4
+Python'da şunun değeri: "-".join(["a", "b", "c"]). :: 'a-b-c'
+Python'da şunun değeri: "Hello"[1:4]. :: 'ell'
+Python'da şunun değeri: "hello world".upper(). :: 'HELLO WORLD'
+Python'da şunun değeri: "Hello World".lower(). :: 'hello world'
+Python'da şunun değeri: "engineer".find("gin"). :: 2
+Python'da şunun değeri: "Omar".find("m"). :: 1
+Python'da şunun değeri: "Python".startswith("py"). :: False
+Python'da şunun değeri: "data.csv".replace("csv", "txt"). :: 'data.txt'
+Python'da şunun değeri: ord("A"). :: 65
+Python'da şunun değeri: chr(65). :: 'A'
+Python'da şunun değeri: "5" + "3". :: '53'
+Python'da şunun değeri: "Room " + str(5 * 3). :: 'Room 15'
+Python'da "Age: " + 20 ifadesini bir dönüşüm fonksiyonuyla Age: 20 verecek şekilde düzelten ifade. :: "Age: " + str(20)
+Python'da şunun çıktısı: name = "Omar"; print(f"Hi {name}!"). :: Hi Omar!
+Python'da şunun değeri: "abc" == "ABC". :: False
+Python'da şunun değeri: "banana".count("a"). :: 3
+Python'da şunun değeri: "banana".find("a"). :: 1
+Python'da şunun değeri: "Sara"[1:3]. :: 'ar'
+Python'da şunun değeri: "Python"[2:5]. :: 'tho'
+Python'da şunun değeri: "  Lina  ".strip(). :: 'Lina'
+Python'da şunun değeri: len("  hi  ".strip()). :: 2
+Python'da şunun değeri: "Python"[-3]. :: 'h'
+Python'da uzunluğu n olan bir string'in geçerli son pozitif indeksi. :: n - 1
+Python'da s'nin son üç karakterini veren dilim. :: s[-3:]
+Python'da s'nin ilk üç karakterini veren dilim. :: s[:3]
+Python'da şunun değeri: "lina".upper()[0]. :: 'L'
+Python'da şunun değeri: "banana".replace("a", "o"). :: 'bonono'
+Python'da şunun değeri: "Lina,Ada".split(",")[0]. :: 'Lina'
+Python'da şunun değeri: "engineering".count("n"). :: 3
+Python'da word'ün palindrom olup olmadığını bir dilimle kontrol eden ifade. :: word == word[::-1]
+Python'da şunun değeri: "b" in "banana". :: True
+## 300
+Python'da şunun değeri: "Python"[-3:]. :: 'hon'
+Python'da şunun değeri: "Python"[1:-1]. :: 'ytho'
+Python'da şunun değeri: "Python"[-4:]. :: 'thon'
+Python'da şunun değeri: "Python"[-4:-1]. :: 'tho'
+Python'da şunun değeri: "Python"[3:3]. :: '' (boş string)
+Python'da şunun değeri: "Python"[:-2]. :: 'Pyth'
+Python'da şunun değeri: "Mississippi".count("ss"). :: 2
+Python'da şunun değeri: "Mississippi".find("ss"). :: 2
+Python'da şunun değeri: "Mississippi".replace("ss", "SS"). :: 'MiSSiSSippi'
+Python'da şunun değeri: "12,7,22".split(",")[2]. :: '22'
+Python'da şunun değeri: len("Sara,Omar,Lina,Ada".split(",")). :: 4
+Python'da şunun değeri: "".join(["P", "y"]). :: 'Py'
+Python'da şunun değeri: "Sara Omar".split()[1][0]. :: 'O'
+Python'da şunun değeri: "lina"[0].upper() + "sara"[0].upper(). :: 'LS'
+Python'da şunun değeri: "hello".find("l"). :: 2
+Python'da şunun değeri: "hello".count("l"). :: 2
+Python'da şunun değeri: "hello".replace("l", "L"). :: 'heLLo'
+Python'da şunun değeri: "hello".find("lo"). :: 3
+Python'da şunun değeri: "Hello World".lower().count("o"). :: 2
+Python'da şunun değeri: "abc" + "abc"[::-1]. :: 'abccba'
+Python'da şunun değeri: len("abc" + "defg"). :: 7
+Python'da şunun değeri: "Engineering".lower().startswith("eng"). :: True
+Python'da şunun değeri: "Engineering".startswith("eng"). :: False
+Python'da şunun değeri: "10" + "9". :: '109'
+Python'da şunun değeri: int("10") + int("9"). :: 19
+Python'da şunun değeri: chr(ord("A") + 1). :: 'B'
+Python'da şunun değeri: "  Sara  ".strip().upper(). :: 'SARA'
+Python'da şunun değeri: "x".join(["1", "2", "3"]). :: '1x2x3'
+Python'da şunun değeri: "car".replace("r", "t") + "s". :: 'cats'
+Python'da şunun çıktısı: s = "hi"; s.upper(); print(s). :: hi
+Python'da şunun çıktısı: for ch in "abc": print(ch, end="-"). :: a-b-c-
+Python'da şunun değeri: "level" == "level"[::-1]. :: True
+Python'da şunun değeri: "Racecar" == "Racecar"[::-1]. :: False
+Python'da şunun değeri: "E" in "engineering". :: False
+Python'da şunun değeri: "eng" in "Engineering". :: False
+Python'da şunun değeri: len("Python"[1:4]). :: 3
+Python'da şunun değeri: "data, more, end".split(", "). :: ['data', 'more', 'end']
+Python'da şunun değeri: "2024-11-29".split("-")[1]. :: '11'
+Python'da şunun değeri: int("2024-11-29".split("-")[0]) + 1. :: 2025
+Python'da şunun değeri: "hello world".split("o"). :: ['hell', ' w', 'rld']
+Python'da şunun değeri: f"{3.14159:.2f}". :: '3.14'
+Python'da şunun değeri: "Sara Omar".lower().count("a"). :: 3
+Python'da şunun değeri: "hello world".find("world"). :: 6
+Python'da şunun değeri: "Hi There".upper().count("H"). :: 2
+Python'da şunun değeri: "Omar" + str(len("Omar")). :: 'Omar4'
+Python'da şunun değeri: str(7) + str(0) + str(7). :: '707'
+Python'da şunun değeri: "banana".replace("an", "AN"). :: 'bANANa'
+Python'da şunun değeri: "a-b-c".split("-")[1:]. :: ['b', 'c']
+Python'da şunun değeri: "python"[len("python") // 2]. :: 'h'
+Python'da şunun değeri: "cab"[::-1]. :: 'bac'
+Python'da şunun değeri: " ".join(["Hello", "World"]). :: 'Hello World'
+## 400
+Python'da şunun değeri: "Python"[::-1][:3]. :: 'noh'
+Python'da şunun değeri: "Python"[-1] + "Python"[0]. :: 'nP'
+Python'da şunun değeri: "Python"[2:4] + "Python"[-1]. :: 'thn'
+Python'da şunun değeri: "Python"[1:-2]. :: 'yth'
+Python'da şunun değeri: "Python"[-5:3]. :: 'yt'
+Python'da şunun değeri: "engineering".count("e") + "engineering".count("i"). :: 5
+Python'da şunun değeri: "engineering".find("e") + "engineering".find("r"). :: 7
+Python'da şunun değeri: "banana".count("an"). :: 2
+Python'da şunun değeri: "Sara Omar Lina".split()[2].upper(). :: 'LINA'
+Python'da şunun değeri: "-".join("Sara Omar".split()). :: 'Sara-Omar'
+Python'da şunun değeri: len("10,20,30".split(",")[1]). :: 2
+Python'da şunun değeri: int("10,20,30".split(",")[1]) + 5. :: 25
+Python'da şunun değeri: ",".join("1 2 3".split()). :: '1,2,3'
+Python'da şunun değeri: "engineering".replace("neer", "NEER").find("NEER"). :: 4
+Python'da şunun değeri: "PY" in "Python".upper(). :: True
+Python'da şunun değeri: "Hello".replace("l", ""). :: 'Heo'
+Python'da şunun değeri: "Lina"[::-1] + "Lina". :: 'aniLLina'
+Python'da şunun değeri: "  Omar  ".strip()[::-1]. :: 'ramO'
+Python'da şunun çıktısı: word = "cat"; word.replace("c", "b"); print(word). :: cat
+Python'da dersteki sesli harf döngüsünden .lower() çağrısı kaldırılırsa "AEIOU" için verdiği sayı. :: 0
+Python'da dersteki sesli harf döngüsünün "Programming" kelimesi için verdiği sayı. :: 3
+Python'da dersteki sesli harf döngüsünün "Sequence" kelimesi için verdiği sayı. :: 4
+Python'da dersteki sesli harf döngüsünün "Education" kelimesi için verdiği sayı. :: 5
+Python'da şunun çıktısı: word = "cat"; word = word[0] + "u" + word[2]; print(word). :: cut
+Python'da şunun değeri: "Sara"[::-1].lower(). :: 'aras'
+Python'da şunun değeri: "data.txt".split(".")[0].upper(). :: 'DATA'
+Python'da şunun değeri: "data.txt".replace(".txt", "").startswith("da"). :: True
+Python'da şunun değeri: "a,b".split(",")[1] + "a,b".split(",")[0]. :: 'ba'
+Python'da şunun değeri: len(str(2 ** 10)). :: 4
+Python'da şunun değeri: "Hello"[len("Hello") - 1]. :: 'o'
+Python'da şunun değeri: "ab" in "a b". :: False
+Python'da şunun değeri: "Mississippi".lower().count("i"). :: 4
+Python'da şunun değeri: "Mississippi".replace("i", "").count("s"). :: 4
+Python'da şunun değeri: len("Mississippi".replace("ss", "")). :: 7
+Python'da şunun değeri: "one two three".split()[-1][0]. :: 't'
+Python'da şunun değeri: "Sara".lower() == "SARA".lower(). :: True
+Python'da şunun değeri: "Sara".upper()[1:]. :: 'ARA'
+Python'da şunun değeri: "hello"[1:3] + "hello"[-1]. :: 'elo'
+Python'da şunun değeri: "one,two".split(",")[1].upper(). :: 'TWO'
+Python'da şunun değeri: str(len("engineering")) + "!". :: '11!'
+Python'da şunun değeri: "The cat".lower().find("cat"). :: 4
+Python'da şunun değeri: len("Python" + "Python"[::-1]). :: 12
+Python'da şunun çıktısı: s = "abc"; s += "d"; print(s, len(s)). :: abcd 4
+Python'da şunun değeri: "level"[::-1] == "level" and "Level"[::-1] == "Level". :: False
+Python'da şunun değeri: chr(ord("A") + 1) + chr(ord("A")). :: 'BA'
+Python'da şunun çıktısı: s = "ab"; s += s; print(s, len(s)). :: abab 4
+Python'da şunun çıktısı: s = "Lina"; t = s.upper(); print(s, t). :: Lina LINA
+Python'da şunun değeri: "hello world".split("o")[1].strip(). :: 'w'
+Python'da şunun değeri: f"{10 / 3:.2f}". :: '3.33'
+Python'da şunun değeri: "Python".find("o") - "Python".find("y"). :: 3
+Python'da şunun değeri: "Sara Omar".split()[1].lower().count("a"). :: 1
+## 500
+Python'da şunun değeri: "Python"[::-1][1:4]. :: 'oht'
+Python'da şunun değeri: "Python"[1:5][::-1]. :: 'ohty'
+Python'da şunun değeri: "Python"[::-1][-2:]. :: 'yP'
+Python'da şunun değeri: "Python"[-4:][::-1]. :: 'noht'
+Python'da şunun değeri: "Python"[::-1][2:] + "Python"[:2]. :: 'htyPPy'
+Python'da şunun değeri: "Engineering"[::-1].lower().find("e"). :: 4
+Python'da şunun değeri: "abcdef"[1:-1][::-1]. :: 'edcb'
+Python'da şunun değeri: "abcdef"[-3:] + "abcdef"[:-3]. :: 'defabc'
+Python'da şunun değeri: "banana".replace("a", "").replace("n", "N"). :: 'bNN'
+Python'da şunun değeri: "banana".count("a") * "banana".find("n"). :: 6
+Python'da şunun değeri: "banana".replace("na", "").count("a"). :: 1
+Python'da şunun değeri: len("Sara,Omar,Lina".replace(",", "")). :: 12
+Python'da şunun değeri: "Sara,Omar,Lina".split(",")[1][::-1].upper(). :: 'RAMO'
+Python'da şunun değeri: "Sara Omar Lina".split()[1] + "Sara Omar Lina".split()[2][0]. :: 'OmarL'
+Python'da şunun değeri: "-".join("2024-11-29".split("-")).replace("-", "/"). :: '2024/11/29'
+Python'da şunun değeri: int("2024-11-29".split("-")[2]) - int("2024-11-29".split("-")[1]). :: 18
+Python'da şunun değeri: "hello world".split()[1][::-1].upper(). :: 'DLROW'
+Python'da şunun değeri: "  Hello World  ".strip().lower().replace("world", "Python"). :: 'hello Python'
+Python'da şunun değeri: len("  Hello World  ") - len("  Hello World  ".strip()). :: 4
+Python'da şunun değeri: "Hello World".lower().count("l") + "Hello World".find("W"). :: 9
+Python'da şunun değeri: "10" + str(int("10") + 10). :: '1020'
+Python'da kullanıcı "AUDIO" yazdığında dersteki sesli harf sayma programının çıktısı. :: Vowels: 4
+Python'da .lower() çağrısı kaldırılırsa dersteki sesli harf sayma programının "Engineering" için çıktısı. :: Vowels: 4
+Python'da şunun çıktısı: word = "cat"; word = word[::-1] + word; print(word). :: taccat
+Python'da şunun çıktısı: s = "abc"; t = s.upper(); s = s + t; print(s). :: abcABC
+Python'da şunun değeri: int(str(12) + str(34)) + 1. :: 1235
+Python'da şunun değeri: float("2.5") + int("3"). :: 5.5
+Python'da şunun çıktısı: s = "abc"; t = s; s = s + "d"; print(t). :: abc
+Python'da kullanıcı "Why" yazdığında dersteki sesli harf sayma programının çıktısı. :: Vowels: 0
+Python'da kullanıcı "Queue" yazdığında dersteki sesli harf sayma programının çıktısı. :: Vowels: 4
+Python'da şunun değeri: "Python".find("th") + "Python".count("o") + len("Py"). :: 5
+Python'da şunun değeri: "-".join("a b c".split()).upper(). :: 'A-B-C'
+Python'da şunun değeri: "Mississippi".find("ss") + "Mississippi".count("ss"). :: 4
+Python'da şunun değeri: "Sara,Omar,Lina".split(",")[-1][::-1]. :: 'aniL'
+Python'da şunun değeri: len(" & ".join(["Sara", "Omar", "Lina"])). :: 18
+Python'da şunun değeri: "Mississippi"[::-1].find("ss"). :: 4
+Python'da şunun değeri: "racecar"[:3] == "racecar"[::-1][:3]. :: True
+Python'da şunun değeri: "abc"[-1:] + "abc"[:-1]. :: 'cab'
+Python'da şunun değeri: "rotate"[2:] + "rotate"[:2]. :: 'tatero'
+Python'da şunun değeri: "Engineering".lower().count("e") + "Engineering".count("n"). :: 6
+Python'da şunun değeri: "noon"[::-1] == "noon" and "noon".count("o") == 2. :: True
+Python'da şunun değeri: f"{10/4:.1f}". :: '2.5'
+Python'da şunun değeri: f"{2/3:.3f}". :: '0.667'
+Python'da şunun değeri: chr(ord("A")) + chr(66) + "C".lower(). :: 'ABc'
+Python'da şunun çıktısı: for ch in "abc": print(ch.upper(), end=""), ardından print("!"). :: ABC!
+Python'da şu koddan sonra total değeri: total = 0, ardından for ch in "a1b2": if ch in "0123456789": total += int(ch). :: 3
+Python'da şunun değeri: "Sara"[0] + "Omar"[0] + "Lina"[0]. :: 'SOL'
+Python'da şunun değeri: str(3.0) + str(3). :: '3.03'
+Python'da şunun değeri: "x=5".split("=")[1] + "0". :: '50'
+Python'da şunun değeri: int("x=5".split("=")[1]) * 2. :: 10
+Python'da şunun değeri: "engineering".upper().count("E") - "engineering".count("g"). :: 1

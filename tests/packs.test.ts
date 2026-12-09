@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 // @ts-expect-error plain JS build script
-import { parsePack, mergeArabic, coursePacks } from '../scripts/build-packs.mjs'
+import { parsePack, mergeArabic, mergeLang, coursePacks } from '../scripts/build-packs.mjs'
 
 const dir = join(__dirname, '..', 'questions')
 
@@ -108,8 +108,10 @@ describe('built-in question files', () => {
       const min = chapter ? 50 : allPics ? 30 : 100
       r.levels.forEach((l: unknown[]) => expect(l.length).toBeGreaterThanOrEqual(min))
       for (const l of r.levels) for (const q of l as { img?: string }[]) if (q.img) expect(existsSync(join(dir, 'img', q.img.replace('packs/img/', ''))), q.img).toBe(true)
-      const arPath = join(dir, 'ar', f)
-      if (existsSync(arPath)) expect(mergeArabic(r.levels, readFileSync(arPath, 'utf8'), f).errors).toEqual([])
+      for (const lang of ['ar', 'ur', 'tr']) {
+        const path = join(dir, lang, f)
+        if (existsSync(path)) expect(mergeLang(r.levels, readFileSync(path, 'utf8'), `${lang}/${f}`, lang, r.modes).errors).toEqual([])
+      }
     })
   }
 })
@@ -124,5 +126,27 @@ describe('picture nights', () => {
         const { levels } = parsePack(readFileSync(join(dir, `${c}.txt`), 'utf8'), `${c}.txt`)
         levels.forEach((l: { img?: string }[], i: number) => expect(l.some((q) => q.img), `${n.id}: ${c} level ${i + 1} has no picture`).toBe(true))
       }
+  })
+})
+
+describe('Urdu and Turkish question files', () => {
+  const text = `id: t\nname: T\ngroup: general\n## 100\nOne :: 1\n## 200\nTwo :: b\n## 300\nThree :: c\n## 400\nFour :: d\n## 500\nFive :: e\n## clues\nHard | easy :: X\n## odd\nA | B | C | D :: D, because\n`
+  const en = parsePack(text, 't.txt')
+  it('pairs each line with its English question, and takes the name and special rounds', () => {
+    const tr = `name: Tee\n## 100\nBir :: 1\n## 200\nİki :: b\n## 300\nÜç :: c\n## 400\nDört :: d\n## 500\nBeş :: e\n## clues\nZor | kolay :: X\n## odd\nA | B | C | D :: D, çünkü\n`
+    const r = mergeLang(en.levels, tr, 'tr/t.txt', 'tr', en.modes)
+    expect(r.errors).toEqual([])
+    expect(r.name).toBe('Tee')
+    expect(r.levels[0][0]).toMatchObject({ q: 'One', qTr: 'Bir', aTr: '1' })
+    expect(r.modes!.clues![0]).toMatchObject({ q: 'Hard | easy', qTr: 'Zor | kolay' })
+    expect(r.modes!.odd![0].aTr).toBe('D, çünkü')
+  })
+  it('keeps the special rounds English when a section is left out, and checks the clue count', () => {
+    const ur = `## 100\nایک :: 1\n## 200\nدو :: b\n## 300\nتین :: c\n## 400\nچار :: d\n## 500\nپانچ :: e\n`
+    const r = mergeLang(en.levels, ur, 'ur/t.txt', 'ur', en.modes)
+    expect(r.errors).toEqual([])
+    expect(r.modes!.clues![0].qUr).toBeUndefined()
+    const bad = mergeLang(en.levels, ur + '## clues\nصرف ایک :: X\n', 'ur/t.txt', 'ur', en.modes)
+    expect(bad.errors.join()).toMatch(/needs 2 parts/)
   })
 })

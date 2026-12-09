@@ -1,0 +1,662 @@
+# Turkish for graphic.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Grafik Tasarım
+## 100
+Bu aracın adı nedir? {img:colour-wheel.svg} :: Renk çemberi
+Üst üste binen ışıkları gösteren bu resmin adı nedir? {img:colour-rgb.svg} :: Eklemeli renk (RGB)
+Üst üste binen mürekkepleri gösteren bu resmin adı nedir? {img:colour-cmy.svg} :: Çıkarmalı renk (CMY)
+Bu simge genellikle ne anlama gelir? {img:sym-power.svg} :: Güç (aç/kapat)
+Bu simge genellikle ne anlama gelir? {img:sym-wifi.svg} :: Wi-Fi (kablosuz sinyal)
+Bu simge genellikle ne anlama gelir? {img:sym-play.svg} :: Oynat
+Bu üç çizgili simge genellikle neyi açar? {img:sym-hamburger.svg} :: Menü (hamburger menü)
+Bu eski simge genellikle hangi işlemi temsil eder? {img:sym-floppy.svg} :: Kaydet
+Bu simge genellikle hangi işlemi temsil eder? {img:sym-share.svg} :: Paylaş
+Ekrandaki ışığın üç ana rengi. :: Kırmızı, yeşil ve mavi (RGB)
+Normal renkli baskıda kullanılan dört mürekkep. :: Camgöbeği, macenta, sarı ve siyah (CMYK)
+CMYK'de K harfi bu rengi temsil eder. :: Siyah ("key" kalıbı)
+Kırmızı, sarı ve mavi bunun geleneksel ana renkleridir. :: Boya (ressamların renk çemberi)
+Mavi ve sarı boyayı karıştırmak bu rengi verir. :: Yeşil
+Kırmızı ve sarı boyayı karıştırmak bu rengi verir. :: Turuncu
+Kırmızı ve mavi boyayı karıştırmak bu rengi verir. :: Mor
+Renk çemberinde birbirinin karşısındaki renklere bu ad verilir. :: Tamamlayıcı (komplementer) renkler
+Renk çemberinde yan yana duran renklere bu ad verilir. :: Analog (komşu) renkler
+Kırmızı, turuncu ve sarı bu tür renklerdir. :: Sıcak renkler
+Mavi, yeşil ve mor bu tür renklerdir. :: Soğuk renkler
+Beyazla karıştırılmış bir renge bu ad verilir. :: Açık ton (tint)
+Siyahla karıştırılmış bir renge bu ad verilir. :: Koyu ton (shade)
+Griyle karıştırılmış bir renge bu ad verilir. :: Ara ton (tone)
+"Kırmızı" ya da "mavi" gibi saf bir rengin adı onun budur. :: Renk özü (ton, hue)
+Bir rengin ne kadar açık ya da koyu olduğu. :: Değer (açıklık)
+Bir rengin ne kadar canlı ya da donuk olduğu. :: Doygunluk (kroma)
+Tek bir rengin farklı tonlarından oluşan tasarıma bu ad verilir. :: Monokromatik
+Çizgilerin uçlarında küçük çıkıntılar olan harflerin yazı tipi türü. :: Serifli
+Çizgilerin uçlarında küçük çıkıntılar olmayan harflerin yazı tipi türü. :: Serifsiz (sans serif)
+Fransızca "sans" sözcüğü bu anlama gelir. :: -sız (olmadan)
+El yazısına benzeyen yazı tiplerine bu ad verilir. :: El yazısı (script) fontlar
+Daktilodaki gibi her harfin aynı genişlikte olduğu yazı tipi. :: Eş aralıklı (monospace)
+Normal küçük harf yüksekliğindeki küçük büyük harflere bu ad verilir. :: Küçük büyük harfler (small caps)
+Vurgu için kullanılan eğik harflere bu ad verilir. :: İtalik
+Vurgu için kullanılan kalın, ağır harflere bu ad verilir. :: Kalın (bold)
+Metin satırları arasındaki boşluk. :: Satır aralığı (leading)
+Belirli iki harf arasındaki boşluk. :: Harf çifti aralığı (kerning)
+Bütün bir sözcük ya da satır boyunca eşit eklenen boşluk. :: Harf aralığı (tracking)
+Sola dayalı, sağ kenarı düzensiz metin. :: Sola hizalı
+Her iki kenarı düz olacak şekilde yayılmış metin. :: İki yana yaslı
+Ortaya göre hizalanmış metin. :: Ortalanmış
+Harflerin üzerine oturduğu hayalî çizgi. :: Taban çizgisi
+Ekranda ya da uygulamada işaret olarak kullanılan küçük resim. :: Simge (ikon)
+Bir şirketi temsil eden sembol ya da tasarım. :: Logo
+Yalnızca şirket adının özel bir biçimde yazılmasından oluşan logo. :: Yazı logo (logotype, wordmark)
+Tasarımda kullanılan yaklaşık 1,618'lik ünlü oran. :: Altın oran
+Ana öğeyi merkezin dışına yerleştirmek için kullanılan dokuz kutulu ızgara. :: Üçler kuralı
+Tasarım öğelerinin çevresindeki boş alan. :: Beyaz alan (negatif alan)
+Bir web sayfası ya da uygulama ekranının kutular ve çizgilerle gösterilen planı. :: Tel kafes (wireframe)
+Bir tasarımın nasıl görüneceğinin tam renkli, gerçekçi görüntüsü. :: Mockup
+Bir uygulama ya da ürünün test edilecek ilk çalışan modeli. :: Prototip
+Bir tasarım için seçilen renkler bütünü. :: Renk paleti
+Bir markanın nasıl görüneceğine ve konuşacağına dair kurallar. :: Marka kılavuzu (stil rehberi)
+Bir fikri denemek için yapılan kaba ilk çizim. :: Eskiz (küçük taslak)
+Duvarlara asılan büyük basılı ilan. :: Afiş (poster)
+Bir ürünü ya da yeri tanıtan katlanmış basılı kâğıt. :: Broşür
+Bir etkinlik için dağıtılan küçük tek basılı yaprak. :: El ilanı (flyer)
+Bir derginin ön sayfası. :: Kapak
+Bir sayfadaki büyük başlık. :: Manşet (başlık)
+Bir resmin altındaki yazı. :: Resim altı yazısı
+Bez çanta ya da tişört baskısında mürekkebi bir elekten geçiren bu yöntem sık kullanılır. :: Serigrafi (elek baskı)
+Ekranda küçük karelerden oluşan resim. :: Raster (bitmap) görüntü
+Dijital bir resmi oluşturan küçük kareler. :: Pikseller
+Bulanıklaşmadan büyütülebilen çizgi ve eğrilerden oluşan resim. :: Vektör görüntü
+Piksellerden oluşan resimler çok büyütülünce böyle olur. :: Bulanık ya da pikselli
+Webde logolar için sık kullanılan, "saydam arka plan" destekli dosya türü. :: PNG
+Kayıplı sıkıştırma kullanan yaygın fotoğraf dosya türü. :: JPEG (JPG)
+Web sitelerinde kullanılan, kod olarak yazılan vektör dosya türü. :: SVG
+Mizahi paylaşımlarla (meme) ünlü kısa animasyon dosya türü. :: GIF
+Bir sayfa düzenini her bilgisayarda aynı tutan belge dosya türü. :: PDF
+DPI bunun kısaltmasıdır. :: Dots per inch (inç başına nokta)
+Baskı görüntüleri için olağan çözünürlük, dpi olarak. :: 300 dpi
+Fotoğraf düzenlemek için Adobe programı. :: Photoshop
+Vektör logolar çizmek için Adobe programı. :: Illustrator
+Kitap ve dergi sayfa düzeni için Adobe programı. :: InDesign
+Sosyal medya gönderileri için kullanılan, Avustralya çıkışlı ücretsiz çevrim içi tasarım aracı. :: Canva
+Ortak çalışma için uygulama ve web tasarımcıları arasında popüler çevrim içi tasarım aracı. :: Figma
+Illustrator'a açık kaynak rakip olan ücretsiz vektör çizim programı. :: Inkscape
+Photoshop'a rakip sayılan ücretsiz fotoğraf düzenleyici. :: GIMP
+Benzer renkleri seçen, sihirli değnek biçimli Photoshop aracı. :: Sihirli değnek
+Bağlantı noktalarıyla tam vektör eğrileri çizmek için kullanılan araç. :: Kalem aracı
+Bir tasarımın parçalarını ayrı tutan, üst üste dizilmiş şeffaf yapraklar. :: Katmanlar
+Bir resmin kenarlarını kesip atmak için kullanılan araç. :: Kırpma aracı
+Çoğu programda bir işlemi geri almak Ctrl (ya da Cmd) artı bu harfle yapılır. :: Z
+Çoğu programda kopyalamak Ctrl (ya da Cmd) artı bu harfle yapılır. :: C
+Çoğu programda yapıştırmak Ctrl (ya da Cmd) artı bu harfle yapılır. :: V
+Bilgisayar ekranında gösterilen bir tasarım bu birimle ölçülür. :: Piksel
+Kâğıda basılan bir tasarım genellikle bu birimlerle ölçülür. :: Milimetre ya da inç (ve punto)
+Suudi Arabistan'da ve Avrupa'da yaygın ofis kâğıdı boyutu. :: A4
+A4'ün iki katı büyüklüğündeki kâğıt boyutu. :: A3
+Gerçek metin hazır olmadan önce dolgu olarak kullanılan, "Lorem ipsum" diye başlayan metin. :: Yer tutucu (sahte) metin
+Renk kodu #000000 olan renk. :: Siyah
+Renk kodu #FFFFFF olan renk. :: Beyaz
+Renk kodu #FF0000 olan renk. :: Kırmızı
+Bir orta çizginin iki yanında aynı görünen tasarımda bu vardır. :: Simetri
+İki yanı farklı görünen ama yine de dengeli hissettiren tasarımda bu vardır. :: Asimetrik denge
+Bir öğeyi diğerlerinden daha çok öne çıkarmak. :: Vurgu (kontrast)
+Öğeleri açık bir önem sırasına göre yerleştirmek. :: Görsel hiyerarşi
+İlgili şeyleri birbirine yakın koyma tasarım kuralı. :: Yakınlık
+Bir tasarımı bütünleştirmek için renk ya da biçimleri tekrarlamak. :: Tekrar (tutarlılık)
+Öğeleri ortak kenarlar boyunca hizalamak. :: Hizalama
+Açık arka plan üzerindeki koyu metin bundan güçlü bir miktar verir. :: Kontrast
+Bir kişinin baş ve omuzlarını gösteren resim. :: Portre
+Eni boyundan büyük resim. :: Yatay yönlendirme (manzara)
+Boyu eninden büyük resim. :: Dikey yönlendirme (portre)
+Özelliklerini abartarak bir kişiyi komik gösteren çizim. :: Karikatür
+Kutular içinde anlatılan çizgi roman tarzı öykü. :: Çizgi bant (comic strip)
+Bilgiyi resimler, sayılar ve kısa metinlerle gösteren çizim. :: İnfografik
+Tuvalet kapısındaki insan figürü gibi işaretlerde kullanılan küçük figür resmi. :: Piktogram
+Sıkça alay konusu olan, çizgi roman konuşma balonlarında kullanılan ünlü yazı tipi. :: Comic Sans
+1957'de yapılan klasik İsviçre serifsiz yazı tipi. :: Helvetica
+Calibri'den önce uzun süre Microsoft Word'ün varsayılanı olan serifli yazı tipi. :: Times New Roman
+2007'den itibaren Microsoft Office'in varsayılanı olan serifsiz yazı tipi. :: Calibri
+Google'ın Android için tasarladığı yazı tipi ailesi. :: Roboto
+Apple'ın cihazları için yaptığı yazı tipi ailesi. :: San Francisco
+Düz, köşeli harfli Arap hat üslubu. :: Kûfî
+Basılı kitapların çoğunda kullanılan yuvarlak Arap yazısı. :: Nesih
+Osmanlı saray belgelerinde kullanılan süslü Arap yazısı. :: Divanî
+Arapça bu yönde yazılır. :: Sağdan sola
+İngilizce bu yönde yazılır. :: Soldan sağa
+UI bunun kısaltmasıdır. :: User interface (kullanıcı arayüzü)
+UX bunun kısaltmasıdır. :: User experience (kullanıcı deneyimi)
+Marka adından sonraki küçük üst simge TM bu anlama gelir. :: Ticari marka (trademark)
+Marka adından sonra daire içindeki büyük R bu anlama gelir. :: Tescilli marka
+© sembolü bu anlama gelir. :: Telif hakkı
+Tek bir renk özünün koyu ve açık tonlarından oluşan renk şeması. :: Monokromatik
+1450 civarında Avrupa'da hareketli harfle baskıyı başlattığı kabul edilen kişi. :: Johannes Gutenberg
+Gutenberg'in ünlü basılı kitabı. :: Gutenberg İncili
+Adını 18. yüzyılda Parmalı bir matbaacıdan alan, yüksek kontrastlı serifli yazı tipi. :: Bodoni
+Bir tilki hakkındaki ünlü İngilizce pangram (tüm harfleri içeren cümle). :: The quick brown fox jumps over the lazy dog
+Bir kitabın sayfaların birleştiği dar kenarı. :: Sırt
+Bir uygulama ekranının ana parçalarını renksiz gösteren çizim. :: Tel kafes (wireframe)
+Video düzenleme için Adobe programı. :: Premiere Pro
+Procreate uygulaması bu cihazda çizim yapmak için kullanılır. :: iPad
+Bir renkten diğerine yumuşak geçiş. :: Renk geçişi (gradyan)
+Bir nesneyi sayfadan kaldırmak için arkasına konan yumuşak gölge. :: Gölge (drop shadow)
+Full HD denen olağan ekran çözünürlüğü. :: 1920 × 1080 piksel
+Instagram kare gönderisinin en-boy oranı. :: 1:1
+Medine'deki Kral Fahd Kompleksi bu kitabın nüshalarını basar. :: Kur'an-ı Kerim
+Uygulamalarda koyu arka planlı tasarım seçeneği. :: Karanlık mod
+Yasak işaretlerinde kullanılan renk. :: Kırmızı
+Üçgen uyarı işaretlerinde kullanılan renk. :: Sarı
+Çıkışlar gibi güvenli durum işaretlerinde kullanılan renk. :: Yeşil
+Fibonacci dizisi 0, 1, 1, 2, 3, 5 diye başlar, sonra bu gelir. :: 8
+8-bit oyunlardaki gibi küçük kare bloklar ve çok az renkle yapılan oyun sanatı üslubu. :: Piksel sanatı
+Renkli taş ya da karoları yerleştirerek resim yapma sanatı. :: Mozaik
+Paralel çizgilerin bir noktada birleştiği çizim üslubu. :: Perspektif
+## 200
+Bu çemberde işaretlenen renk şemasının adı nedir? {img:colour-complementary.svg} :: Tamamlayıcı (komplementer)
+Bu çemberde işaretlenen renk şemasının adı nedir? {img:colour-analogous.svg} :: Analog (komşu)
+Bu çemberde işaretlenen renk şemasının adı nedir? {img:colour-triadic.svg} :: Üçlü (triadik)
+Bu resimde soldaki grubun adı nedir? {img:colour-warm-cool.svg} :: Sıcak renkler
+Bu resim bir rengin adım adım açıldığını gösteriyor. Bu açık adımlara ne denir? {img:colour-tints.svg} :: Açık tonlar (tint)
+Bu resim harflerin hangi kısmını karşılaştırıyor? {img:type-serif-sans.svg} :: Serifler (serifli ve serifsiz fontlar)
+Bu resimde işaretlenen çizginin adı nedir? {img:type-baseline.svg} :: Taban çizgisi
+Bu resimde işaretlenen yüksekliğin adı nedir? {img:type-xheight.svg} :: x yüksekliği
+Bu resimde düzeltilen aralığın adı nedir? {img:type-kerning.svg} :: Harf çifti aralığı (kerning)
+Gösterilen metin hizalamasının adı nedir? {img:type-justified.svg} :: İki yana yaslı
+Gösterilen metin hizalamasının adı nedir? {img:type-centred.svg} :: Ortalanmış
+Bu resimde çizilen eğrinin adı nedir? {img:golden-spiral.svg} :: Altın sarmal
+Bu resimde çizilen kompozisyon kılavuzunun adı nedir? {img:rule-of-thirds.svg} :: Üçler kuralı
+Çember üzerinde eşit aralıklı üç renk bu şemayı oluşturur. :: Üçlü (triadik)
+Bir renk ile tamamlayıcısının iki yanındaki renkler bu şemayı oluşturur. :: Bölünmüş tamamlayıcı
+Çember üzerinde dikdörtgen oluşturan dört renk bu şemayı oluşturur. :: Dörtlü (tetradik, çift tamamlayıcı)
+Ekranlar için kullanılan renk modeli. :: RGB
+Baskı için kullanılan renk modeli. :: CMYK
+Işığın tüm renklerini karıştırmak bunu verir. :: Beyaz
+Kuramsal olarak tüm baskı mürekkeplerini karıştırmak bunu verir. :: Siyah (pratikte bulanık koyu bir kahverengi)
+Rengi ton, doygunluk ve açıklıkla tanımlayan renk modeli. :: HSL
+Pantone bu tür bir renk sistemiyle ünlüdür. :: Spot (özel) renk eşleme (PMS)
+Hazır karıştırılmış tek bir özel mürekkeple basılan renk. :: Spot renk
+CMYK noktalarını karıştırarak basılan renk. :: Proses (dört renk) baskı rengi
+Pantone her yıl bunu seçer. :: Yılın Rengi
+Web sitelerinde kullanılan altı haneli renk kodu. :: Hex kodu
+Bir hex kodundaki her rakam çifti bu renklerden birini temsil eder. :: Kırmızı, yeşil ya da mavi
+Renk kodu #00FF00 olan renk. :: Yeşil (limon yeşili)
+Renk kodu #0000FF olan renk. :: Mavi
+RGB değerleri 0'dan bu sayıya kadar gider. :: 255
+Birçok bankanın kullandığı, güven ve sakinlikle ilişkilendirilen renk. :: Mavi
+Tehlike, enerji ve indirimlerle sıkça ilişkilendirilen renk. :: Kırmızı
+Doğa ve sağlıkla sıkça ilişkilendirilen renk. :: Yeşil
+Lüks ve kraliyetle sıkça ilişkilendirilen renk. :: Mor
+Renklerin duyguları nasıl etkilediğini inceleyen alan. :: Renk psikolojisi
+Kırmızıyı yeşilden kolayca ayıramayan kişide bu vardır. :: Renk körlüğü (renk görme eksikliği)
+Tasarımcılar görmesi zayıf kişiler metni okuyabilsin diye bunu kontrol eder. :: Kontrast oranı (erişilebilirlik)
+Dört harfli web erişilebilirlik kuralları. :: WCAG
+x gibi küçük harflerin yüksekliği. :: x yüksekliği
+b ve d'deki gibi harfin x yüksekliğinin üstüne çıkan kısmı. :: Çıkıntı (ascender)
+g ve p'deki gibi harfin taban çizgisinin altına inen kısmı. :: İniş (descender)
+Büyük harflerin yüksekliği. :: Büyük harf yüksekliği
+fi gibi tek bir biçimde birleştirilmiş iki harf. :: Bitişik harf (ligatür)
+Aynı tasarımın birçok kalınlık ve stildeki fontlarından oluşan küme. :: Yazı tipi ailesi
+Baskıda yazı boyutunu ölçmek için kullanılan birim. :: Punto
+Bir inçte yaklaşık bu kadar punto vardır. :: 72
+Latince "italicus" sözcüğü, italik yazının doğduğu bu ülkeyi anlatır. :: İtalya
+Bir paragrafın sonundan bir sayfanın başına tek başına kalan kısa satır. :: Dul satır (widow)
+Bir paragrafın son satırında tek başına kalan sözcük. :: Yalnız sözcük (runt, bazen öksüz satır denir)
+Bir bölümün başındaki büyük ilk harf. :: Büyük başharf (drop cap)
+Düşüncedeki kesinti için kullanılan uzun tire. :: Uzun tire (em dash)
+10–20 gibi sayılar arasında kullanılan kısa tire. :: Orta tire (en dash)
+"Ve" anlamına gelen "&" sembolünün adı. :: Ampersand (ve işareti)
+E-posta adreslerinde "@" sembolü İngilizcede bu sözcükle okunur. :: At (Türkçede "et" işareti)
+"#" işaretine sık sık hash ya da bu ad verilir. :: Pound işareti (oktotorp)
+Rockwell gibi kalın blok serifli fontlar. :: Slab serif (kalın serifli)
+Bodoni gibi çok güçlü kalın-ince kontrastıyla çizilen fontlar. :: Didone (modern serif)
+Adını 1500'lerden Fransız bir matbaacıdan alan, kitaplarda popüler font. :: Garamond
+1927'de Almanya'da yapılan, birçok markanın kullandığı geometrik serifsiz font. :: Futura
+Adını İsviçreli tasarımcısından alan, birçok yol ve hastane tabelasında kullanılan net serifsiz yazı tipi. :: Frutiger
+1932'de The Times gazetesi için yapılan serifli font. :: Times New Roman
+"I ♥ NY" logosunun ünlü tasarımcısı. :: Milton Glaser
+1950'ler-60'larda IBM, ABC ve UPS logolarının tasarımcısı. :: Paul Rand
+Modern tasarımı biçimlendiren 1919 tarihli Alman sanat okulu. :: Bauhaus
+Bauhaus'u bu mimar kurdu. :: Walter Gropius
+Izgaraları ve sade serifsiz yazısıyla bilinen İsviçre kökenli tasarım üslubu. :: İsviçre Üslubu (Uluslararası Tipografik Üslup)
+2010'larda 3B görünümlü simgelerin yerini alan, düz ve sade uygulama simgesi üslubu. :: Düz tasarım (flat design)
+Simgelerin deri bir defter gibi gerçek nesnelere benzediği tasarım üslubu. :: Skeuomorfizm
+Google'ın 2014'te tanıttığı tasarım dili. :: Material Design
+Apple'ın uygulama tasarımı kılavuzlarının adı. :: Human Interface Guidelines
+Tarayıcı sekmesinde gösterilen küçük resim dosyası. :: Favicon
+12 sütunlu ızgara bu tür tasarımda yaygındır. :: Web sayfası düzeni
+Telefon, tablet ve bilgisayara uyacak şekilde değişen düzen. :: Duyarlı (responsive) tasarım
+Web sayfasının üstünde açılan kutu. :: Modal (iletişim kutusu)
+Bir sitenin üstündeki küçük bağlantılar çubuğu. :: Gezinme çubuğu (navbar)
+Ana sayfanın en üstündeki büyük afiş görseli. :: Hero görseli (kahraman görsel)
+Kullanıcıya sonra ne yapacağını söyleyen, "Hemen al" gibi buton. :: Eylem çağrısı (CTA)
+Yeni mesaj sayısını gösteren küçük yuvarlak nokta. :: Rozet (bildirim rozeti)
+Bir kaydırıcının altındaki küçük yuvarlak noktalar sırası bunu gösterir. :: Hangi slaytta olduğunuzu (sayfalama)
+Kullanıcıların bir web sitesinde nasıl ilerleyeceğini planlama süreci. :: Kullanıcı akışı (kullanıcı yolculuğu)
+Bir kullanıcı türünü temsil eden uydurma kişi. :: Persona
+Hangisinin daha iyi çalıştığını görmek için bir tasarımın iki versiyonunu test etmek. :: A/B testi
+Izgaradaki sütunlar arasındaki boşluk. :: Oluk (gutter)
+Basılı sayfanın kenarındaki boşluk. :: Kenar boşluğu
+Basılı sayfanın kesim kenarının ötesindeki fazladan resim alanı. :: Taşma payı (bleed)
+Basılı bir yaprağın nereden kesileceğini gösteren işaretler. :: Kesim işaretleri
+Basılı işler için milimetre olarak olağan taşma payı. :: 3 mm
+Metnin kalması gereken, kesim çizgisinin içindeki güvenli alan. :: Güvenli alan
+Tüm baskıdan önce kontrol edilen deneme baskısı. :: Prova
+Kalıplar, mürekkepler ve merdanelerle çok sayıda kopya basma. :: Ofset baskı
+Küçük tirajlar için iyi olan, doğrudan bilgisayar dosyasından baskı. :: Dijital baskı
+Kâğıda bastırarak kabarık biçimler oluşturan baskı. :: Kabartma (gofre)
+Kâğıda bastırarak çökük biçimler oluşturan baskı. :: Çökertme (deboss)
+Kâğıda bastırılan parlak metal folyo. :: Yaldız baskı (sıcak folyo)
+Basılı bir kart üzerindeki ince parlak ya da mat plastik katman. :: Laminasyon (selefon)
+Kâğıt ağırlığı bu birimle ölçülür. :: GSM (metrekare başına gram)
+Bir kutu ya da şişe üzerine basılan tasarım. :: Ambalaj tasarımı
+Bir ürünün içeriğini listeleyen etiketi. :: Ürün etiketi
+Bir videonun başındaki kısa animasyonlu logo. :: Logo animasyonu (intro)
+Hareketli başlıklar gibi hareket eden tasarım. :: Hareketli grafik (motion graphics)
+Tek bir üslupta çizilmiş uyumlu simgeler kümesi. :: Simge seti
+Bir logo fikrinin kâğıda çizilmiş basit, kaba versiyonu. :: Küçük eskiz (thumbnail)
+Bir adın baş harflerinden yapılan logo. :: Monogram (harf logo)
+Sözcük olmadan yalnızca resimden oluşan logo. :: Resimsel işaret (logo sembolü)
+Adın rozet gibi bir biçimin içine yerleştirildiği logo. :: Amblem
+Sevimli bir çizgi film karakteri kullanan logo. :: Maskot logo
+Gerçek bir nesne değil, basit uydurma bir biçim kullanan logo. :: Soyut işaret
+Hem sembol hem sözcük içeren logo. :: Birleşik işaret
+Ünlü bir kargo şirketinin logosundaki gizli ok, bunu kullanmanın bir örneğidir. :: Negatif alan
+Bir markayla kullanılan çok kısa sözcük ya da ifade. :: Slogan
+Harf ve font tasarlayan tasarımcı. :: Yazı tipi tasarımcısı
+Kitap ve dergiler için resim çizen tasarımcı. :: İllüstratör
+Herkesin lisans alabileceği şekilde satılan profesyonel fotoğraflar. :: Stok fotoğraflar
+Tasarımcının özgün eserini koruyan yasal hak. :: Telif hakkı
+Bir marka adını ya da logoyu koruyan yasal hak. :: Ticari marka (tescil)
+Full HD'nin en-boy oranı. :: 16:9
+Filmlerde animasyon için olağan kare hızı. :: Saniyede 24 kare
+72 dpi'lik bir baskı dosyası nasıl görünür? :: Bulanık ya da pikselli
+Bir yaprağı mektup gibi üç panele katlamak. :: Üçlü katlama (mektup katı)
+AAA düzeyinde normal metin için WCAG kontrast oranı. :: 7'ye 1
+Suudi yıllık tasarım haftası bu şehirde düzenlenir. :: Riyad
+HSB renk modelinde B bunu temsil eder. :: Brightness (parlaklık)
+8 bitlik renkte kanal başına ton sayısı. :: 256
+Normal mesafede gözün seçebileceğinden fazla inç başına piksel içeren ekrana Apple bu adı verdi. :: Retina
+Tasarımları Hollanda örneklerinden yararlanan dökümcü William Caslon harf dökümhanesini bu şehirde kurdu. :: Londra
+Bir markanın her yerde aynı görünmesi için tasarım terimi. :: Marka tutarlılığı
+Marka kimliği çalışmasının üç türü logo, renkler ve bununla başlar. :: Tipografi
+Fibonacci sayıları arasındaki oran buna giderek yaklaşır. :: Altın oran (yaklaşık 1,618)
+Perspektif çiziminde çizgilerin buluştuğu nokta. :: Kaçış noktası
+Aralarında boşluk kalmadan birbirine oturan biçimler deseni. :: Mozaikleme (tesselasyon)
+İslam yıldız desenleri sıklıkla bu araç ve bir cetvelle kurulur. :: Pergel
+## 300
+Bir renk özü ile tamamlayıcısının yanındaki iki renk özünden oluşan renk uyumu. :: Bölünmüş tamamlayıcı
+1963'te "Renklerin Etkileşimi"ni yazan renk kuramcısı. :: Josef Albers
+Albers Bauhaus'ta, ardından bu ABD kolejinde ders verdi. :: Black Mountain College (sonra Yale)
+Prizmalarla yaptığı çalışmalardan ilk renk çemberini çıkaran bilim insanı. :: Isaac Newton
+Newton beyaz ışığı bu kadar adlandırılmış renge ayırdı. :: Yedi
+"Renk Sanatı"nı yazan Bauhaus hocası. :: Johannes Itten
+Itten'in renk çemberinde bu kadar renk vardır. :: 12
+Albert Munsell'in renk sistemi rengi ton, değer ve bununla tanımlar. :: Kroma
+Açıklık ve iki renk ekseni olan CIE renk uzayı. :: CIELAB (L*a*b*)
+HP ve Microsoft'un 1996'da yaptığı ekran renk standardı. :: sRGB
+Adobe'nin 1998'de yaptığı, sRGB'den daha geniş renk uzayı. :: Adobe RGB
+Birçok Apple ekranında kullanılan yeni geniş renk uzayı. :: Display P3
+Ekran ile baskı arasında renkleri aynı tutma süreci. :: Renk yönetimi
+Bir cihazın rengi nasıl gösterdiğini tanımlayan dosya. :: ICC profili
+Ekranda gösterilemeyen baskı renkleri ekranın bunun dışındadır. :: Renk gamı (gamut)
+Daha derin koyuluk için dört CMYK mürekkebinin hepsinden yapılan siyah. :: Zengin siyah (rich black)
+Toplam mürekkep sınırı, kâğıda bunun fazlasını kullanmaya karşı uyarır. :: Mürekkep yükü (kaplama)
+Baskıda tonları oluşturan küçük mürekkep noktaları. :: Raster (yarım ton) noktaları
+Üst üste binen raster noktalarının yanlış görünen desenine bu ad verilir. :: Moiré (hare)
+Her CMYK rengi noktaları farklı bir bununla basılır. :: Raster açısı
+Boşlukları gizlemek için açık bir mürekkebi komşusunun biraz üstüne basmak. :: Trapping (bindirme)
+Doğruluğu kontrol etmek için kullanılan küçük basılı renk örneği. :: Renk skalası (kontrol şeridi)
+Ofset baskıda kullanılan metal ya da polimer levha. :: Baskı kalıbı (plaka)
+Gazetelerde uzun kâğıt rulolarıyla kullanılan baskı yöntemi. :: Rotatif (web) ofset
+Plastik poşet ve etiketlerde kauçuk kalıplarla kullanılan baskı yöntemi. :: Fleksografi
+Dergilerde kullanılan, kazınmış metal silindirli baskı yöntemi. :: Gravür (rotogravür)
+Kabarık metal harfleri kâğıda bastıran eski baskı yöntemi. :: Tipo baskı (letterpress)
+1040 civarında kilden hareketli harfi icat eden Çinli mucit. :: Bi Sheng
+Üzerine tek bir harf dökülmüş metal blok. :: Hurufat (harf parçası)
+Büyük harfler hurufat kasasının bu bölümünde tutulurdu. :: Üst kasa (upper case)
+Küçük harfler hurufat kasasının bu bölümünde tutulurdu. :: Alt kasa (lower case)
+Metal harf satırları arasındaki kurşun şeritler bu terime adını verdi. :: Leading (satır aralığı)
+M harfinin genişliğine eşit boşluk. :: Em
+Bir em'in yarısına eşit boşluk. :: En
+Kalınlığı yumuşakça değişebilen tek dosyalı font. :: Değişken font
+Adobe ve Microsoft'un gelişmiş özelliklerle yaptığı font dosya biçimi. :: OpenType
+Apple'ın 1980'lerin sonunda yaptığı daha eski font biçimi. :: TrueType
+Web sayfaları için yapılan font biçimi. :: WOFF
+Google'ın ücretsiz font kütüphanesi sitesi. :: Google Fonts
+Geniş uçlu kalemle el yazısına dayanan yazı tipi kategorisi. :: Hümanist
+Helvetica gibi çok düzenli, sade biçimli serifsiz fontlar. :: Neo-grotesk
+Max Miedinger ve Eduard Hoffmann'ın tasarladığı yazı tipi. :: Helvetica
+Helvetica'yı piyasaya süren İsviçre harf dökümhanesi. :: Haas
+Adrian Frutiger'in 1957'de numaralı kalınlık sistemiyle tasarladığı yazı tipi. :: Univers
+Paul Renner'ın tasarladığı geometrik serifsiz yazı tipi. :: Futura
+Eric Gill'in Johnston'a dayanan İngiliz yazı tipi. :: Gill Sans
+Stanley Morison'ın bir gazete için tasarladığı serifli font. :: Times New Roman
+1750'lerdeki yazı tipi hâlâ popüler olan İngiliz matbaacı. :: John Baskerville
+Scotch Roman harflerinden esinlenen, Microsoft'un Matthew Carter ile ekranlar için yaptığı geçiş dönemi serifli fontu. :: Georgia
+Matthew Carter'ın ekranlar için tasarladığı, 1996'da çıkan serifsiz font. :: Verdana
+ABD otoyol tabelaları için yapılan font. :: Highway Gothic
+1970'lerde Charles de Gaulle Havalimanı tabelaları için tasarlanan yazı tipi. :: Frutiger
+Nadine Chahine'in Linotype için tasarladığı Arapça font ailesi. :: Frutiger Arabic (ve Neue Helvetica Arabic)
+Birbirine uyacak şekilde hem Arapça hem Latin harfli tasarlanan yazı tipine bu ad verilir. :: İki dilli (çok yazılı) yazı tipi
+Arap harfleri buna göre biçim değiştirir. :: Sözcükteki konumlarına (baş, orta, son ya da tek)
+Bir satırı doldurmak için Arap harflerinin uzatılmasına bu ad verilir. :: Keşide (tatvil)
+Arapça iki yana yaslamada sıklıkla bunun yerine keşide kullanılır. :: Daha geniş sözcük aralıkları
+Arap harflerinin üstündeki ya da altındaki ünlüleri gösteren nokta ve küçük işaretler. :: Hareke (teşkil)
+Bir sultanın süslü Osmanlı imzası. :: Tuğra
+Arap hat sanatına Arapçada bu ad verilir. :: Hat
+Hat sanatında kullanılan kamış kalem. :: Kalem (kamış kalem)
+Arap hat sanatında harf boyutları bunlarla ölçülür. :: Kalemle konan noktalar (nokta ölçüsü)
+900'lerde oranlı yazıların kurallarını koyan Arap yazısı hattatı. :: İbn Mukle ﵀
+Şiir için kullanılan Fars ta'lik yazısı. :: Nesta'lik
+Camilerde başlıklar için kullanılan büyük yuvarlak Arap yazısı. :: Sülüs
+Mağrip'te kullanılan Arap yazısı. :: Mağribî
+Güçlü ızgaralarla beyaz üzerine yalnızca siyah harf kullanan grafik tasarım. :: İsviçre Üslubu
+1917'den sonra cesur kırmızı-siyah afişleriyle Rus sanat hareketi. :: Konstrüktivizm
+Kırmızı, sarı, mavi ve siyah çizgileriyle Hollanda sanat hareketi. :: De Stijl
+De Stijl ızgaralarıyla ünlü ressam. :: Piet Mondrian
+1890–1910 arasının kıvrımlı bitki çizgileriyle süsleme üslubu. :: Art Nouveau
+Art Nouveau afişleriyle ünlü Çek sanatçı. :: Alphonse Mucha
+Cesur geometrik biçimler ve altın rengiyle 1920'ler-30'lar üslubu. :: Art Deco
+1890'larda Moulin Rouge kabare afişleriyle ünlü Fransız sanatçı. :: Henri de Toulouse-Lautrec
+Burgaç gibi parlak renkler ve dalgalı harflerle 1960'lar üslubu. :: Psikedelik tasarım
+Afişleri etkileyen Japon ahşap baskı sanatı. :: Ukiyo-e
+"Biçim işlevi izler" tasarım fikri bu Amerikalı mimardan geldi. :: Louis Sullivan
+"Az çoktur" bu mimarla anılır. :: Ludwig Mies van der Rohe
+"İyi tasarım mümkün olduğunca az tasarımdır" sözü bu Alman tasarımcıya aittir. :: Dieter Rams
+Dieter Rams bu Alman radyo ve tıraş makinesi üreticisinde çalıştı. :: Braun
+Dieter Rams'ın iyi tasarım ilkelerinin sayısı. :: On
+İnsanların parçalardan çok bütün biçimleri gördüğü fikri. :: Gestalt
+Bir biçimin eksik kısımlarını tamamladığımız Gestalt fikri. :: Kapanma (tamamlama)
+Benzer şeylerin birbirine aitmiş gibi göründüğü Gestalt fikri. :: Benzerlik
+Bir biçimi ve arka planını gördüğümüz Gestalt fikri. :: Şekil ve zemin
+Gözün düzgün çizgileri izlediği Gestalt fikri. :: Süreklilik
+Birçok web sayfasını okurken gözün izlediği, bir harf biçimindeki yol. :: F deseni
+Az metinli sade sayfalarda gözün izlediği, bir harf biçimindeki yol. :: Z deseni
+Bir hedefe ulaşma süresinin hedefin büyüklüğüne ve uzaklığına bağlı olduğunu söyleyen yasa. :: Fitts yasası
+Daha fazla seçeneğin karar vermeyi yavaşlattığını söyleyen yasa. :: Hick yasası
+İnsanların kısa süreli bellekte yaklaşık yedi öğe tutabildiğine dair pratik kural. :: Miller yasası
+Alfabenin her harfini içeren örnek metin. :: Pangram
+Latince dolgu metni "Lorem ipsum" bu Romalı yazarın bir eserinden alınmıştır. :: Cicero (Çiçero)
+Bir sayfa düzeninde öğeleri yerleştirmek için kullanılan küçük kareler ızgarası. :: Modüler ızgara
+Yalnızca sütunlardan oluşan ızgara. :: Sütun ızgarası
+Metin satırlarını sütunlar arasında hizalı tutmak için kullanılan ızgara. :: Taban çizgisi ızgarası
+Bir derginin karşılıklı iki sayfasını birlikte düzenlemek. :: Çift sayfa (spread)
+Bir kitabın sağdaki sayfası. :: Recto (sağ sayfa)
+Bir kitabın soldaki sayfası. :: Verso (sol sayfa)
+Her sayfanın üstündeki, kitap ya da bölüm adını içeren yazı. :: Sayfa başlığı (üst bilgi)
+Bir kitaptaki sayfa numarasına bu ad verilir. :: Folyo
+Katlanmış yaprakların birlikte dikilmesiyle oluşan kâğıt kitapçık. :: Forma
+Kıvrımdan zımbayla yapılan cilt. :: Tel dikiş
+Ciltsiz kitaplardaki gibi düz sırta tutkalla yapılan cilt. :: Amerikan cilt (perfect binding)
+Bir şirketin tüm renk, font ve logo kurallarını içeren liste. :: Marka kitabı (marka kılavuzu)
+Bir şirketin tasarımının bütün görünümü. :: Görsel kimlik
+Bir uygulama için hazır arayüz parçaları ve kurallar koleksiyonu. :: Tasarım sistemi
+Figma'da kopyaları olabilen yeniden kullanılabilir parça. :: Bileşen (component)
+Bir tasarım sisteminde kaydedilmiş renkler ve font boyutları. :: Tasarım belirteçleri (design tokens)
+Gerçek bir uygulama gibi davranan tıklanabilir mockup. :: Etkileşimli prototip
+Bir hizmeti kullanırken kullanıcıların adımlarını ve duygularını çizmek. :: Yolculuk haritası
+Site menülerini planlamak için kartları gruplara ayırmak. :: Kart sıralama
+İnsanların bir tasarımı kullanmaya çalışmasını izlemek. :: Kullanılabilirlik testi
+Bir fontun ince, hafif versiyonu. :: İnce (light) kalınlık
+400 font kalınlığına genellikle bu ad verilir. :: Normal (regular)
+700 font kalınlığına genellikle bu ad verilir. :: Kalın (bold)
+Hareketli grafik ve video efektleri için Adobe programı. :: After Effects
+Modelleme ve animasyon için kullanılan ücretsiz 3B programı. :: Blender
+Figma büyümeden önce arayüz tasarımında kullanılan, Bohemian Coding'in Mac tasarım uygulaması. :: Sketch
+Illustrator'a rakip Affinity uygulaması. :: Affinity Designer
+Bir katmanın parçalarını silmeden gizleyen Photoshop maskesi. :: Katman maskesi
+Pikselleri bir alandan diğerine kopyalayan Photoshop aracı. :: Klonlama damgası
+Küçük lekeleri harmanlayarak düzelten Photoshop aracı. :: İyileştirme fırçası
+Bir katmanın alttakiyle nasıl karışacağını denetleyen ayar. :: Karışım modu
+Üst üste binen mürekkepler gibi renkleri her zaman koyulaştıran karışım modu. :: Çarp (Multiply)
+Renkleri her zaman açan karışım modu. :: Ekran (Screen)
+Bir alanın çevresini serbest elle çizen seçim aracı. :: Kement aracı
+Yumuşak kenarları solarak kaybolan resim. :: Vinyet (yumuşatılmış kenar)
+Bir eğrinin yön değiştirebildiği vektör noktası. :: Bağlantı noktası
+Vektör programlarında bir eğriyi denetleyen tutamaçlar. :: Bézier tutamaçları
+Eğrileri vektör çiziminde kullanılan Fransız mühendis. :: Pierre Bézier
+Bézier bu otomobil üreticisinde çalıştı. :: Renault
+Microsoft Office'in 2023'te yeni varsayılan olarak geçtiği font. :: Aptos
+Masaüstü yayıncılıkta kullanılan "punto" tam olarak inçin bu kesridir. :: 1/72
+24 bitlik bir görüntünün renk derinliği. :: Kanal başına 8 bit (üç kanal)
+## 400
+A serisi kâğıt kenarlarının oranı. :: 1'e 2'nin karekökü
+Bir A0 yaprağının alanı. :: Bir metrekare
+A4 sayfasının milimetre olarak ölçüleri. :: 210 × 297 mm
+ABD letter sayfasının inç olarak ölçüleri. :: 8,5 × 11 inç
+A serisi kâğıt boyutlarını tanımlayan standart. :: ISO 216
+B serisi kâğıt boyutları pasaport ve afiş gibi bunlar için kullanılır. :: Afişler, kitaplar ve pasaportlar (daha büyük boyutlar)
+Avrupa'da bir kartvizit genellikle yaklaşık bu boyuttadır. :: 85 × 55 mm
+CSS'te kök öğenin font boyutuna eşit birim. :: rem
+CSS'te görüntü alanı genişliğinin %1'ine eşit birim. :: vw
+CSS'te satır ve sütunları birlikte düzenleyen sistem. :: CSS Grid
+CSS'te bir seferde tek satır ya da sütun düzenleyen sistem. :: Flexbox
+Neredeyse her bilgisayarla birlikte gelen fontlara bu ad verilir. :: Web güvenli fontlar
+Eksik bir fontu başkasıyla değiştirmenin adı. :: Font ikamesi (yedek font, fallback)
+Henüz yüklenmemiş bir fontun boş metin göstermesine bu ad verilir. :: Görünmez metin parlaması (FOIT)
+Bir dosyayı baskıya göndermeden önce metni vektör biçimlere dönüştürmek. :: Anahat oluşturma (outline'a çevirme)
+Tüm fontları ve görselleri bir baskı dosyasının içine koymak. :: Paketleme (gömme)
+Güvenilir baskı için yapılan PDF standardı. :: PDF/X
+Uzun süreli arşivleme için PDF standardı. :: PDF/A
+Overprint (üst baskı), bir mürekkebin diğerinin üzerine bu yapılmadan basılmasıdır. :: Alttaki rengi boşaltmak (knockout)
+Bir nesnenin altındaki rengi temiz basılsın diye kaldırmak. :: Boşaltma (knockout)
+Pürüzsüz, parlak yüzeyli kâğıt. :: Kuşe (parlak) kâğıt
+Pürüzlü ve mürekkebi emen kâğıt. :: Kuşe olmayan (birinci hamur) kâğıt
+Kuşe olmayan kâğıtta mürekkep yayılır; buna bu ad verilir. :: Nokta kazancı (dot gain)
+Kâğıttaki liflerin yönü. :: Elyaf yönü
+Panellerin yelpaze gibi ileri geri katlandığı kırım. :: Akordeon (Z) katlama
+Keskin çelik bir bıçakla kâğıda kesilen biçim. :: Kesim (die-cut, bıçaklı kesim)
+Yalnızca bazı alanlara basılan parlak vernik. :: Kısmi lak (spot UV)
+Kadife gibi yumuşak hissettiren plastik kaplama. :: Soft-touch (kadife) laminasyon
+Braille gibi kabarık duran özel mürekkeple baskı. :: Kabarık (termografik) baskı
+"Grafik Tasarımda Grid Sistemleri"ni yazan İsviçreli tasarımcı. :: Josef Müller-Brockmann
+Amsterdam Stedelijk Müzesi kimliğini ve New Alphabet'i tasarlayan Hollandalı tasarımcı. :: Wim Crouwel
+Bob Noorda ile New York metrosu yönlendirme sistemini yaratan tasarımcı. :: Massimo Vignelli
+Jock Kinneir ile yol tabelalarıyla ünlü İngiliz tasarımcı. :: Margaret Calvert
+Deneysel afişleri ve "Things I Have Learned in My Life So Far" kitabıyla tanınan, New York'ta çalışan Avusturya doğumlu tasarımcı. :: Stefan Sagmeister
+"Nihon Buyo" afişleri ve beyaz alan üslubuyla tanınan Japon tasarımcı. :: Ikko Tanaka
+Polonya afiş okulu bu savaştan sonra ünlendi. :: İkinci Dünya Savaşı
+1962'de Lufthansa turna logosunu yeniden tasarlayan Alman tasarımcı. :: Otl Aicher
+Otl Aicher bu Olimpiyat Oyunları'nın piktogramlarını tasarladı. :: Münih 1972
+Tam bir piktogram sistemiyle ünlü, Asya'daki ilk Olimpiyat Oyunları. :: Tokyo 1964
+Avusturyalı filozofun resim dili "Isotype"ı yapan kişi. :: Otto Neurath
+Isotype bu amaçla kullanılır. :: Tekrarlanan piktogramlarla istatistik göstermek
+Neurath ile çalışan "Isotype" piktogramlarının tasarımcısı. :: Gerd Arntz
+"Beyazları Kızıl Kamayla Vur" afişiyle ünlü Rus sanatçı. :: El Lissitzky
+Tümü küçük harfli "universal" yazı tipini yapan Bauhaus ustası. :: Herbert Bayer
+Jan Tschichold 1928'de modern tipografi hakkında bu kitabı yazdı. :: Die neue Typographie (Yeni Tipografi)
+Tschichold daha sonra bu İngiliz cep kitabı yayınevinin kapaklarını yeniden tasarladı. :: Penguin Books
+Sarı, kırmızı ve mavinin bir üçgene yerleştirildiği renk kuramı bu okulda öğretildi. :: Bauhaus
+Kandinsky üçgeni bu renkle ilişkilendirdi. :: Sarı
+Kandinsky daireyi bu renkle ilişkilendirdi. :: Mavi
+Harf biçimleri daireler ve düz çizgilere dayanan font için terim. :: Geometrik serifsiz
+Herb Lubalin'in 1968 tarihli bu dergi için yaptığı logo, sonra ünlü bir geometrik yazı tipine dönüştü. :: Avant Garde
+Windows ile gelen, eski nesihe dayanan Arapça font ailesi. :: Traditional Arabic (ya da Arabic Typesetting)
+Arapça Dubai Font yazı tipi bu yılda tanıtıldı. :: 2017
+Kendinden sonraki harfe bağlanamayan Arap harfi. :: Elif (ve dal, zel, ra, ze, vav)
+Lam-elif özel biçiminde birleşen iki harf bunun bir örneğidir. :: Bitişik harf (ligatür)
+Körfez'de kullanılan ٣ gibi Arap rakamlarına bu ad verilir. :: Doğu Arap rakamları
+Avrupa'da kullanılan 0–9 rakamları bu kaynaktan geldi. :: Arap rakamları (Hindistan'dan Araplar aracılığıyla)
+Hareketli harfle basılan ilk Kur'an 1537 civarında bu İtalyan şehrinde basıldı. :: Venedik
+İstanbul'da ilk Arap harfli matbaayı kuran Osmanlı. :: İbrahim Müteferrika
+Müteferrika bu yılda baskıya başladı. :: 1727 (ilk kitap 1729)
+Medine Mushafı'nı bu Suriyeli hattat yazdı. :: Osman Taha
+Kırmızı-yeşil türü renk körlüğü erkeklerin yaklaşık bu kadarını etkiler. :: Yaklaşık 12'de 1 (%8)
+İnsanların kırmızı ışığı iyi göremediği renk körlüğü türü. :: Protanopi
+Yeşil konilerin eksik olduğu renk körlüğü türü. :: Döteranopi
+Mavi ve sarı için renk körlüğü türü. :: Tritanopi
+AA düzeyinde büyük metin için WCAG kontrast oranı. :: 3'e 1
+Ekran okuyucular için bir görseli tanımlayan metin. :: Alternatif metin (alt text)
+Apple'ın önerdiği en küçük dokunma hedefi boyutu. :: 44 × 44 punto (point)
+Google Material Design'ın önerdiği en küçük dokunma hedefi boyutu. :: 48 × 48 dp
+Android tasarımında kullanılan boyut birimi. :: dp (yoğunluktan bağımsız piksel)
+iOS tasarımında kullanılan boyut birimi. :: Point (punto)
+Önce küçük ekranlar, sonra büyükleri için tasarlamak. :: Önce mobil (mobile-first) tasarım
+Material Design aralıkları bu sayının katlarına dayanır. :: 8 (8 noktalık ızgara)
+İçerik yüklenirken gösterilen iskelet ekranlar bunun bir türüdür. :: Yer tutucu (yükleme durumu)
+Kalbin dolması gibi kullanıcının eylemine yanıt veren küçük animasyon. :: Mikro etkileşim
+Kullanıcıların bariz bir değişikliği fark etmemesine bu ad verilir. :: Değişim körlüğü
+Kullanıcıların reklama benzeyen her şeyi görmezden gelmesi. :: Afiş körlüğü (banner blindness)
+Kullanıcıları istemedikleri seçimlere iten hileli tasarım. :: Karanlık desenler (dark patterns)
+Abonelikten çıkmayı kaydolmaktan çok daha zor kılan karanlık desen. :: Hamamböceği oteli (roach motel)
+"Don't Make Me Think" (Beni Düşündürme) kitabını yazan tasarımcı. :: Steve Krug
+"Gündelik Şeylerin Tasarımı"nı yazan tasarımcı. :: Don Norman
+Don Norman, bir şeyin nasıl kullanılacağına dair ipuçları için bu terimi popüler yaptı. :: Olanak sunma (affordance, işaretleyiciler)
+Norman'ın "Norman kapısı" bunu yapan bir kapıdır. :: İtilecek mi çekilecek mi diye kafanızı karıştırır
+Nielsen Norman Group'un on tasarım kuralına bu ad verilir. :: Kullanılabilirlik sezgiselleri (heuristics)
+Kullanıcıların ihtiyaçlarından başlayan tasarım yöntemi. :: İnsan odaklı tasarım
+Tasarım odaklı düşünmenin beş adımı bununla başlar. :: Empati kurmak
+Ünlü beş adımlı tasarım odaklı düşünme modeli bu üniversite okuluyla anılır. :: Stanford d.school
+Tasarım odaklı düşünmeyi yaymasıyla bilinen tasarım firması. :: IDEO
+Google Ventures'tan, bir ürün fikrini test etmek için beş günlük süreç. :: Tasarım sprinti
+Bir sıradaki öğelerin eşit ölçülmüş değil, eşit aralıklı görünmesi gerektiğini söyleyen tasarım kuralı. :: Optik aralık
+O gibi yuvarlak harfler bu nedenle düz olanlardan biraz daha uzun çizilir. :: Taşma (overshoot)
+O ve e gibi harflerin iç boşluğunun biçimi. :: İç boşluk (counter)
+Küçük e harfindeki birleştirici çizgi. :: Yatay çizgi (bar)
+Bazı fontlarda küçük g harfinin tepesindeki küçük çizgi. :: Kulak (ear)
+Çift katlı g harfinin kapalı alt kısmına bu ad verilir. :: Halka (loop)
+A ve H harflerindeki yatay çizgi. :: Yatay çizgi (crossbar)
+Bir harfin ana dikey çizgisi. :: Gövde (stem)
+b ve p gibi harflerin kavisli kısmı. :: Göbek (bowl)
+Küçük a harfinin tepesindeki kavisli çizginin serbest ucu. :: Uç (terminal)
+Bir metin satırının uzunluğu, yani sütun genişliği için kullanılan dizgi terimi. :: Satır uzunluğu (measure)
+Kolay okuma için karakter olarak ideal satır uzunluğu. :: Yaklaşık 45 ile 75 karakter
+İki yana yaslı metindeki "nehirler" bunlardır. :: Satırlar boyunca aşağı inen beyaz boşluk aralıkları
+Düz değil kıvrık tırnak işareti. :: Tipografik (akıllı) tırnak
+Fit ya da dakika için kullanılan, sıkça tırnakla karıştırılan düz işaret. :: Üs işareti (prime)
+Eski Roma taş yazıtlarına benzetilerek yapılan fontlar. :: Trajan
+Trajan bu Roma anıtının yazılarına dayanır. :: Traianus Sütunu
+Roma büyük harflerine dayanan, birçok film afişinde kullanılan yazı tipi. :: Trajan
+Erik Spiekermann'ın Alman posta idaresi için tasarladığı yazı tipi ailesi. :: FF Meta
+Tobias Frere-Jones ve Jonathan Hoefler'in ABD bina tabelalarına dayanan yazı tipi. :: Gotham
+Gotham bu 2008 seçim kampanyasıyla ünlendi. :: Obama kampanyası
+Matthew Carter'ın Microsoft için tasarladığı, 1800'lerin Scotch Roman harflerinden yararlanan yazı tipi. :: Georgia
+Fedra'yı ve birçok Arapça-Latin yazı tipi ailesini yapan, Lahey'de çalışan Slovakya doğumlu yazı tipi tasarımcısı. :: Peter Bil'ak
+Google Fonts'taki Kûfî üsluplu açık kaynak Arapça font ailesi. :: Noto Kufi Arabic
+Suudi Arabistan'da tasarım, mimarlık ve modadan sorumlu kurum. :: Mimarlık ve Tasarım Komisyonu
+Suudi Arabistan'ın "Arap Hat Sanatı Yılı" ilan ettiği yıl. :: 2020 (2021'e uzatıldı)
+WCAG'nin AA düzeyinde normal metin için istediği en düşük kontrast oranı. :: 4,5'e 1
+1916'da Londra Metrosu için yapılan font. :: Johnston
+Kinneir ve Calvert'in tasarladığı İngiltere yol tabelası fontu. :: Transport
+1810'da bir "Renk Kuramı" yazan Alman şair. :: Goethe
+## 500
+CIELAB renk uzayında "a" yeşilden bu renge gider. :: Kırmızı
+CIELAB'de "b" maviden bu renge gider. :: Sarı
+Baskı kontrollerinde renk farkını ölçmek için kullanılan sayı. :: Delta E
+Yaklaşık bunun altındaki bir Delta E gözle zor fark edilir. :: 1 (yaklaşık 1–2)
+Ekranlar için yaklaşık 2,2'lik gama düzeltmesi bu standartta kullanılır. :: sRGB
+Kanal başına 8 bitlik bir RGB ekranın gösterebildiği renk sayısı. :: Yaklaşık 16,7 milyon
+Eşit adımlarla açıklık, kroma ve ton kullanan CSS renk işlevi. :: OKLCH
+Pantone 448 C rengine 2016'da haberlerde bu ad verildi. :: Dünyanın en çirkin rengi
+Pantone'daki C son eki bunu temsil eder. :: Kuşe (coated) kâğıt
+Pantone'daki U son eki bunu temsil eder. :: Kuşe olmayan (uncoated) kâğıt
+Kâğıdın kendi rengi için baskı terimi. :: Kâğıt beyazı (baskı altlığı)
+GRACoL ve FOGRA bunun için standartlardır. :: Ofset baskı rengi (baskı makinesi koşulları)
+Raster tramları bu birimle ölçülür. :: LPI (inç başına çizgi)
+Dergi baskısı için olağan tram sıklığı. :: Yaklaşık 150 lpi
+Pratik kurala göre görüntü çözünürlüğü lpi'nin bu kadar katıdır. :: Yaklaşık iki
+Stokastik tramlama bu tür noktalar kullanır. :: Rastgele (frekans modülasyonlu) noktalar
+Ofset baskıda mürekkep bu nedenle görüntüye yapışır. :: Yağ ve su karışmaz
+Ofset baskı adını, mürekkebin kalıptan buna, sonra kâğıda geçmesinden alır. :: Kauçuk blanket
+Ofset baskıyı başlatan Senefelder buluşu. :: Litografi (taş baskı)
+Alois Senefelder litografiyi bu on yılda icat etti. :: 1790'lar
+Daha eski Didot puntosu Avrupa'nın bu kesiminde kullanılır. :: Kıta Avrupası (Fransa ve Almanya)
+Bir pika bu kadar puntoya eşittir. :: 12
+Lazer yazıcılarla masaüstü yayıncılığı başlatan 1984 bilgisayarı. :: Apple Macintosh
+Adobe'nin, masaüstü yayıncılığın ardındaki sayfa tanımlama dili. :: PostScript
+1985'te masaüstü yayıncılığı başlatan program. :: Aldus PageMaker
+InDesign'dan önce 1990'larda yayıncılığa hâkim olan sayfa düzeni programı. :: QuarkXPress
+Adobe'nin multiple master font teknolojisi bunun erken bir biçimiydi. :: Değişken fontlar
+Eski üslup rakamları açan OpenType özelliği. :: onum (eski üslup rakamlar)
+Standart bitişik harfleri açan OpenType özelliği. :: liga
+Tablolar için hepsi aynı genişlikte rakamlar veren OpenType özelliği. :: tnum (tablo rakamları)
+Kesirler için OpenType özelliği. :: frac
+Süslü kuyrukları (swash) açan OpenType özelliği. :: swsh
+Arap harflerine bağlı biçimlerini veren OpenType özelliği. :: init, medi, fina (konuma bağlı biçimler)
+Windows'ta Arapça gibi karmaşık yazılar için kullanılan teknoloji. :: Uniscribe (ve DirectWrite)
+Tarayıcıların kullandığı açık kaynak metin şekillendirme motoru. :: HarfBuzz
+Arabic Presentation Forms Unicode bloğu bunun için kullanılır. :: Eski sabit harf biçimleri (uyumluluk biçimleri)
+Arapça elif harfinin Unicode kod noktası. :: U+0627
+Sevgilimiz ve Efendimiz Hz. Muhammed'in ﷺ adından sonra yazılan Unicode işareti ﷺ bu bloktadır. :: Arabic Presentation Forms-A
+Sözcük başlarında harflerin üst üste bindiği Arapça dizgi anlayışı. :: Dikey bitişik harfler (istifleme)
+Harflerinde yaprak ve çiçek süslemeleri olan Fâtımî dönemi "Kûfî" Arapçası. :: Çiçekli (yapraklı) Kûfî
+Osmanlı resmî kayıtlarında hız için kullanılan Arap harfli yazı. :: Siyakat (ve Divanî)
+Büyük Osmanlı hattatı Hâfız Osman ﵀ bunun birçok nüshasını yazmasıyla ünlüdür. :: Kur'an-ı Kerim (mushaf)
+Hattat Hamid Aytaç ﵀ bu ülkedendi. :: Türkiye
+Iraklı hattat Haşim el-Bağdadi bu konuda ünlü bir kitap yazdı. :: Arap hat sanatının kuralları (Kavâidü'l-Hatti'l-Arabî)
+Harfleri fazla keskin olduğu için alay edilen 1700'lerin İngiliz tipografı. :: John Baskerville
+ABD Bağımsızlık Bildirgesi ilk kez bu yazı tipiyle basıldı. :: Caslon
+Fransız yazı tipi tasarımcısı Claude Garamont bu yüzyılda yaşadı. :: 16. yüzyıl
+Yazı tiplerini 1954'te sınıflara ayıran sanat tarihçisi. :: Maximilien Vox
+Vox'un sistemini bu uluslararası dernek benimsedi. :: ATypI
+Vox'un sisteminde Bembo gibi yazı tiplerine bu ad verilir. :: Garalde
+Vox'un sisteminde Bodoni gibi yazı tiplerine bu ad verilir. :: Didone
+Vox'un sisteminde Baskerville gibi yazı tiplerine bu ad verilir. :: Geçiş dönemi (Réale)
+Hermann Zapf'ın 1950'lerde genişleyen çizgilerle tasarladığı yazı tipi. :: Optima
+Hermann Zapf'ın 1948 tarihli ünlü serifli yazı tipi. :: Palatino
+Zapf'ın resim ve sembollerden oluşan yazı tipi. :: Zapf Dingbats
+Telefon rehberleri için Bell Centennial'ı yapan yazı tipi tasarımcısı. :: Matthew Carter
+Bell Centennial'da bu nedenle "mürekkep tuzakları" vardır. :: Ucuz kâğıtta küçük harflerin mürekkeple dolmasını önlemek için
+Susan Kare bu bilgisayarın ilk simgelerini tasarladı. :: Apple Macintosh
+Susan Kare simgeleri bu kadar piksellik bir ızgarada yaptı. :: 32 × 32
+Gülümseyen bir bilgisayarı gösteren ünlü erken Mac simgesi. :: Happy Mac
+İlk grafik kullanıcı arayüzü bu araştırma merkezinde yapıldı. :: Xerox PARC
+Pencereler, simgeler, menüler ve işaretçi fikirlerine bu ad verilir. :: WIMP
+Xerox'un fareli ve grafik arayüzlü ilk ticari bilgisayarı. :: Xerox Star (8010)
+Güvenlik işaretleri ve renkleri için ISO standardı. :: ISO 7010
+"Bunu yapın" anlamına gelen güvenlik işaretlerinde kullanılan renk. :: Mavi
+Kamusal bilgi sembollerinin biçimlerini belirleyen ISO standardı. :: ISO 7001
+Japonya'da "koşan adam" çıkış işaretini tasarlayan kişi. :: Yukio Ota
+AIGA ve ABD Ulaştırma Bakanlığı 1974'te bu kadar sembolden oluşan bir set yaptı. :: 34 (sonra 50)
+IKEA ürün adları bu markalama fikrinin bir türüdür. :: Adlandırma sistemi
+"Hope" afişindeki gibi bir portreyi yalnızca birkaç düz renkle basma üslubu. :: Serigrafi (afiş) üslubu
+2008 "Hope" afişini bu sokak sanatçısı yaptı. :: Shepard Fairey
+Bir logonun her kullanımda değiştiği ama bir sistemi koruduğu tasarım yöntemi. :: Dinamik (esnek) kimlik
+Münih Olimpiyatları'nın 1972 kimliği bu tür bir renk paleti kullandı. :: Açık pastel renkler (kırmızı ya da siyah yok)
+Josef Müller-Brockmann'ın konser afişlerinde kullandığı ızgara buna dayanıyordu. :: Matematiksel oranlar (modüler ızgaralar)
+"Le Modulor" denen oran sistemini bu mimar yaptı. :: Le Corbusier
+1'e 2'nin karekökü oranına Japonlar bu adı verir. :: Gümüş oran (Yamato oranı)
+Kusursuz kenar boşlukları için köşegenler kullanan kitap sayfası düzeni yöntemi. :: Van de Graaf kanonu
+Başka resimlerin küçük parçalarından oluşan resim. :: Fotomozaik
+Bir resmin kırmızı-camgöbeği gözlükle 3B göründüğü görsel etki. :: Anaglif
+2B çizimi kaçış noktası olmadan bir açıdan 3B binalar gibi gösteren sanat üslubu. :: İzometrik
+İmkânsız merdivenleri ve mozaiklemeleriyle tanınan Hollandalı sanatçı. :: M. C. Escher
+Escher bu İspanyol sarayındaki çinilerden esinlendi. :: Elhamra
+Düz bir yüzeyi tek başlarına kaplayabilen düzgün biçimler. :: Üçgenler, kareler ve altıgenler
+Roger Penrose'un bulduğu tekrar etmeyen döşeme. :: Penrose döşemesi
+Çokgenlerin orta noktalarından çizgi geçirme İslam desen tekniği. :: Temas eden çokgenler (Hankin yöntemi)
+Merkez çevresinde 12 köşeli yıldızı olan İslam yıldız deseni bu katlı simetriyle ilişkilidir. :: 12 katlı
+İslam tasarımı camilerde canlı resimlerinden kaçınır; bu yüzden sanatçılar desenler, hat ve bunu kullandı. :: Arabesk (bitkisel desenler)
+At nalı biçimli CIE 1931 diyagramında çizilen iki renklilik koordinatı. :: x ve y
+sRGB'nin beyaz noktası olarak kullanılan, yaklaşık 6500 K'lik CIE standart aydınlatıcısı. :: D65
+Grafik sanatlarda baskıları değerlendirmek için standart ışık olarak kullanılan, yaklaşık 5000 K'lik CIE aydınlatıcısı. :: D50
+Renk ilişkilerini korumak için tüm kaynak gamı sıkıştıran ICC yorumlama amacı. :: Algısal (perceptual)
+Tüm tonlarda CMY karışımlarının gri kısmını siyah mürekkeple değiştiren ayrım yöntemi. :: GCR (gri bileşen değiştirme)
+İki renk örneğinin bir ışık altında eşleşip başka bir ışık altında farklı görünmesi etkisi. :: Metamerizm
+WCAG kontrast oranı her rengin bu ağırlıklı ölçüsünden hesaplanır. :: Bağıl parıltı (relative luminance)
+WCAG formülüne göre olabilecek en yüksek kontrast oranı. :: 21'e 1
+Küçük boyutlarda anahatları piksel ızgarasına uyduran, fontun içindeki talimatlar. :: Hinting (ipucu verme)
+TrueType anahatlarında kullanılan Bézier eğrisi türü. :: Kuadratik (ikinci dereceden)
+Van de Graaf kanonuyla kurulan klasik 2:3 kitap sayfasının iç, üst, dış ve alt kenar boşlukları bu orandadır. :: 2:3:4:6
+Aynı yönde hareket eden öğelerin tek bir grup olarak görüldüğü Gestalt ilkesi. :: Ortak kader
+Noktalama işaretlerini metin kenarının dışına asmak bunu düzgün tutmak için yapılır. :: Optik kenar (hizalama)
+## tf
+Doğru mu yanlış mı? Vektör görüntüler büyütülünce bulanıklaşır. :: Yanlış (raster görüntüler bulanıklaşır; vektörler net kalır)
+Doğru mu yanlış mı? Ekranlar rengi kırmızı, yeşil ve mavi ışıktan karıştırır. :: Doğru
+Doğru mu yanlış mı? Tamamlayıcı renkler renk çemberinde yan yana durur. :: Yanlış (birbirlerinin karşısında dururlar)
+Doğru mu yanlış mı? Helvetica serifli bir yazı tipidir. :: Yanlış (serifsizdir)
+Doğru mu yanlış mı? Kerning, belirli iki harf arasındaki boşluğu değiştirir. :: Doğru
+Doğru mu yanlış mı? 72 dpi yüksek kaliteli baskı için normal çözünürlüktür. :: Yanlış (baskı için normal olan yaklaşık 300 dpi'dır)
+Doğru mu yanlış mı? Arap harfleri sözcükteki yerlerine göre biçim değiştirir. :: Doğru
+Doğru mu yanlış mı? CMYK'deki K "kelvin"i temsil eder. :: Yanlış (key, yani siyah kalıp anlamına gelir)
+Doğru mu yanlış mı? Bir PNG dosyasının arka planı saydam olabilir. :: Doğru
+Doğru mu yanlış mı? Garamond serifsiz bir yazı tipidir. :: Yanlış (serifli bir yazı tipidir)
+## odd
+Photoshop | Illustrator | InDesign | Excel :: Excel (diğerleri Adobe tasarım programlarıdır)
+Helvetica | Futura | Garamond | Univers :: Garamond (diğerleri serifsizdir)
+Kırmızı | Sarı | Mavi | Yeşil :: Yeşil (diğerleri ressamların ana renkleridir)
+Camgöbeği | Macenta | Sarı | Turuncu :: Turuncu (diğerleri dört renk baskı mürekkepleridir)
+PNG | JPEG | GIF | SVG :: SVG (diğerleri raster biçimlerdir)
+Kûfî | Nesih | Sülüs | Bodoni :: Bodoni (diğerleri Arap yazı türleridir)
+## clues
+Bauhaus | Öğretmen | Kareler | Renklerin Etkileşimi :: Josef Albers
+İsviçre | 1957 | Serifsiz | Haas dökümhanesi :: Helvetica
+Marka | Yalnızca sözcükler | Özel harfler | Logotype da denir :: Yazı logo (wordmark)
+Prizma | Yedi renk | Çember | Yerçekimi :: Isaac Newton

@@ -1,0 +1,536 @@
+# Turkish for words.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer. English-only word questions are kept as questions about the English words; others adapted to Turkish examples.
+name: Kelimeler ve Dil
+## 100
+"Sıcak" kelimesinin zıt anlamlısı. :: Soğuk
+"Yukarı" kelimesinin zıt anlamlısı. :: Aşağı
+"Mutlu" kelimesinin zıt anlamlısı. :: Üzgün
+"Gündüz" kelimesinin zıt anlamlısı. :: Gece
+"Büyük" kelimesinin zıt anlamlısı. :: Küçük
+"Hızlı" kelimesinin zıt anlamlısı. :: Yavaş
+"Açık" kelimesinin zıt anlamlısı. :: Kapalı
+"Dolu" kelimesinin zıt anlamlısı. :: Boş
+"Erken" kelimesinin zıt anlamlısı. :: Geç
+"Ağır" kelimesinin zıt anlamlısı. :: Hafif
+İngiliz alfabesindeki harf sayısı. :: 26
+Arap alfabesindeki harf sayısı. :: 28
+İngiliz alfabesinin ilk harfi. :: A
+İngiliz alfabesinin son harfi. :: Z
+Arap alfabesinin ilk harfi. :: Elif
+Arap alfabesinin son harfi. :: Ye
+Suudi Arabistan'da konuşulan dil. :: Arapça
+Brezilya'da konuşulan dil. :: Portekizce
+Meksika'da konuşulan dil. :: İspanyolca
+Almanya'da konuşulan dil. :: Almanca
+Japonya'da konuşulan dil. :: Japonca
+Çin'in ana dili. :: Mandarin Çincesi
+İran'da konuşulan dil. :: Farsça
+Türkiye'de konuşulan dil. :: Türkçe
+İngilizcenin yanında Pakistan'ın ana dili. :: Urduca
+Fransa'da konuşulan dil. :: Fransızca
+Arapçanın yazılış yönü. :: Sağdan sola
+Türkçenin ve İngilizcenin yazılış yönü. :: Soldan sağa
+Kelimeleri ve anlamlarını sıralayan kitap. :: Sözlük
+Anlamca yakın kelimeleri sıralayan kitap. :: Eş anlamlılar sözlüğü
+Başka bir kelimeyle aynı anlama gelen kelime. :: Eş anlamlı kelime
+Başka bir kelimenin karşıt anlamını taşıyan kelime. :: Zıt anlamlı kelime
+Özne ve yüklemi olan, tam bir düşünce bildiren kelime grubunun adı. :: Cümle
+Bir sorunun sonuna konan noktalama işareti. :: Soru işareti
+Çoğu cümlenin sonuna konan noktalama işareti. :: Nokta
+Güçlü bir duyguyu gösteren noktalama işareti. :: Ünlem işareti
+Bir kişiyi, yeri ya da şeyi adlandıran kelime türü. :: İsim (ad)
+Bir eylemi bildiren kelime türü. :: Fiil (eylem)
+Bir ismi niteleyen kelime türü. :: Sıfat
+İngilizce "child" kelimesinin çoğulu. :: Children
+İngilizce "mouse" kelimesinin çoğulu. :: Mice
+İngilizce "tooth" kelimesinin çoğulu. :: Teeth
+İngilizce "foot" kelimesinin çoğulu. :: Feet
+İngilizce "man" kelimesinin çoğulu. :: Men
+İngilizce "go" fiilinin geçmiş zamanı. :: Went
+İngilizce "eat" fiilinin geçmiş zamanı. :: Ate
+İngilizce "see" fiilinin geçmiş zamanı. :: Saw
+İngilizce "run" fiilinin geçmiş zamanı. :: Ran
+İngiliz alfabesindeki ünlü harf sayısı (A, E, I, O, U). :: 5
+Arapçada "selam üzerinize olsun" anlamına gelen selamlaşma. :: Esselamü aleyküm
+Arapçada "teşekkürler" anlamına gelen kelime. :: Şükran
+İspanyolcada "merhaba" anlamına gelen kelime. :: Hola
+Fransızcada "merhaba" anlamına gelen kelime. :: Bonjour
+Japoncada "teşekkürler" anlamına gelen kelime. :: Arigatou
+İtalyancada "hoşça kal" ya da "merhaba" anlamına gelen kelime. :: Ciao
+Almancada "teşekkürler" anlamına gelen kelime. :: Danke
+İspanyolcada "teşekkürler" anlamına gelen kelime. :: Gracias
+Fransızcada "teşekkürler" anlamına gelen kelime. :: Merci
+Arapçada "kitap" anlamına gelen kelime. :: Kitâb
+Arapçada "güneş" anlamına gelen kelime. :: Şems
+Arapçada "ay" (gök cismi) anlamına gelen kelime. :: Kamer
+Arapçada "su" anlamına gelen kelime. :: Mâ'
+Arapçada "ev" anlamına gelen kelime. :: Beyt
+Arapçada "okul" anlamına gelen kelime. :: Medrese
+Kedi yavrusunun İngilizcedeki adı. :: Kitten
+Köpek yavrusunun İngilizcedeki adı. :: Puppy
+İnek yavrusuna Türkçede verilen ad. :: Buzağı
+Koyun yavrusuna Türkçede verilen ad. :: Kuzu
+Atın yavrusuna Türkçede verilen ad. :: Tay
+Aslan grubunun İngilizcedeki özel adı. :: Pride
+Balık topluluğunun İngilizcedeki özel adı. :: School (shoal)
+Kuş topluluğunun İngilizcedeki özel adı. :: Flock
+Kurt topluluğunun İngilizcedeki özel adı. :: Pack
+Arı topluluğunun İngilizcedeki özel adı. :: Swarm (hive)
+Yazılışı ve okunuşu aynı, anlamı farklı kelimelere verilen ad; "yüz" (sayı) ve "yüz" (surat) gibi. :: Eş sesli (sesteş) kelime
+Tersten okununca da aynı olan, "kabak" gibi kelimelere verilen ad. :: Palindrom (tersten okunuşu aynı kelime)
+Bir kişinin adı gibi, büyük harfle başlayan isim türü. :: Özel isim
+"As soon as possible" (en kısa zamanda) ifadesinin büyük harfli İngilizce kısaltması. :: ASAP
+"Dr." kısaltmasının açılımı. :: Doktor
+"Bay" kelimesinin kısaltması olan "B." bunun için kullanılır. :: Bir erkek (Bay)
+Ocak'tan sonra gelen ay. :: Şubat
+Cuma'dan sonra gelen gün. :: Cumartesi
+Suudi Arabistan'da hafta sonu olan iki gün. :: Cuma ve Cumartesi
+Bugünden önceki günün adı. :: Dün
+Bugünden sonraki günün adı. :: Yarın
+Bir haftadaki gün sayısı. :: 7
+Bir yıldaki ay sayısı. :: 12
+On yıllık süreye verilen ad. :: On yıl (onyıl)
+Yüz yıllık süreye verilen ad. :: Yüzyıl (asır)
+Bin yıllık süreye verilen ad. :: Binyıl (milenyum)
+Kitap yazan kişiye verilen ad. :: Yazar
+Kitaplar için resim çizen kişiye verilen ad. :: İllüstratör (resimleyici)
+Masallar gibi gerçek olmayan anlatılara verilen ad. :: Kurgu
+Tarih kitapları gibi gerçeğe dayanan yazılara verilen ad. :: Kurgu dışı (olgusal) yazı
+Ezop'unkiler gibi, hayvanlarla ders veren kısa öyküye verilen ad. :: Fabl
+NASA ya da TBMM gibi, kelimelerin baş harflerinden yapılan kelimeye verilen ad. :: Akronim (baş harf kısaltması)
+Bir kişinin hayatını başka birinin yazdığı kitap. :: Biyografi (yaşam öyküsü)
+Bir kişinin kendi hayatını kendisinin yazdığı kitap. :: Otobiyografi
+"Soru" kelimesinin karşıtı. :: Cevap
+Kur'an-ı Kerim'in dili. :: Arapça
+Mısır'ın resmî dili. :: Arapça
+"Eş-şems"teki "ş" gibi, "el" takısıyla kaynaşan Arap harfleri. :: Şemsî (güneş) harfler
+"El-kamer"deki "k" gibi, "el" takısıyla kaynaşmayan Arap harfleri. :: Kamerî (ay) harfler
+"Be" ile aynı şekilde olup üstünde iki nokta bulunan Arap harfi. :: Te
+1440 civarında hareketli harfli matbaayı icat eden Alman. :: Johannes Gutenberg
+"Arabizi" yazımında 3 rakamı bu Arap harfinin yerine geçer. :: Ayn (ع)
+"Arabizi" yazımında 7 rakamı bu Arap harfinin yerine geçer. :: Ha (ح)
+İrlandacanın birinci resmî dil olduğu ülke. :: İrlanda
+Galler'de konuşulan Kelt dili. :: Gal dili
+Endonezya'da konuşulan dil. :: Endonezce (Bahasa Indonesia)
+Kürtlerin dili. :: Kürtçe
+Fars harfi پ'nin karşıladığı, Arapçada bulunmayan ses. :: P
+İngilizcede mezarlık canavarı anlamındaki, Arapça "gul"den gelen kelime. :: Ghoul (gulyabani)
+Svahili dilindeki "kitabu" kelimesi bu Arapça kelimeden gelir. :: Kitâb
+Azerbaycanlıların konuştuğu, 1991'den beri Latin harfleriyle yazılan dil. :: Azerbaycan Türkçesi
+Arap hat sanatında geleneksel olarak kullanılan, kamıştan kesilen alet. :: Kalem
+Abu Dabi'den, büyük ödülü bir milyon dirhem olan Nebati şiir televizyon yarışması. :: Şâiru'l-Milyon
+Kur'an tilavetinin "kuralları" için kullanılan Arapça terim. :: Tecvid
+Suudi Arabistan milli marşının ilk kelimeleri. :: Sâri'î li'l-mecdi ve'l-'alyâ'
+Latince gibi, yaşayan konuşanı olmayan ama hâlâ öğrenilen dile verilen ad. :: Ölü dil (klasik dil)
+Kur'an, Arapça dilini "mübîn" diye niteler; bu kelimenin anlamı. :: Apaçık
+Arapça "El-vaktu ke's-seyf" atasözü zamanı buna benzetir. :: Kılıç
+## 200
+Toplam konuşan sayısına göre dünyada en çok konuşulan dil. :: İngilizce
+Ana dili olarak en çok konuşanı olan dil. :: Mandarin Çincesi
+Birleşmiş Milletler'in resmî dil sayısı. :: 6
+BM'nin her yıl Arap Dili Günü'nü kutladığı gün. :: 18 Aralık
+Rusçayı yazmak için kullanılan alfabe. :: Kiril
+Hintçeyi yazmak için kullanılan yazı. :: Devanagari
+Kore alfabesi. :: Hangıl
+Çin karakterlerinden oluşan Japon yazı sistemi. :: Kanji
+Avusturya'nın büyük bölümünde konuşulan dil. :: Almanca
+Kanada'nın iki resmî dili. :: İngilizce ve Fransızca
+İngilizcenin yanında Tanzanya ve Kenya'nın resmî dili. :: Svahili
+Arjantin'de konuşulan dil. :: İspanyolca
+İran'ın doğu komşusu Afganistan'da Peştuca dışında halkın çoğunun konuştuğu dil. :: Darice (Farsça)
+İsrail'de Arapçanın yanında konuşulan dil. :: İbranice
+Romalıların kadim dili. :: Latince
+Eski Mısır hiyerogliflerinin dili. :: Mısırca
+Mısır hiyerogliflerinin çözülmesine yardım eden taş. :: Rosetta Taşı
+Yeni Ahit'in özgün metninin dili. :: Yunanca
+L. L. Zamenhof'un yarattığı uluslararası yardımcı dil. :: Esperanto
+Dokunarak okunan kabartma noktalar sistemi. :: Braille alfabesi
+Kabartma noktalı okuma sistemini icat eden kişi. :: Louis Braille
+Telgraflarda kullanılan nokta ve çizgilerden oluşan kod. :: Mors alfabesi
+Mors alfabesindeki tehlike sinyali. :: SOS
+ABD'de işitme engellilerin kullandığı işaret dili. :: Amerikan İşaret Dili (ASL)
+NATO fonetik alfabesinde A harfinin karşılığı olan kelime. :: Alfa
+NATO fonetik alfabesinde Z harfinin karşılığı olan kelime. :: Zulu
+NATO fonetik alfabesinde D harfinin karşılığı olan kelime. :: Delta
+Artık yaygın kullanılmayan kelime ya da ifadeye verilen ad. :: Arkaik (eskimiş) söz
+İngilizcede en sık görülen harf. :: E
+İngilizce Scrabble'da 10 puan değerindeki iki harf. :: Q ve Z
+Alfabenin bütün harflerini kullanan cümleye verilen ad. :: Pangram
+"Kalem" ve "kelam" gibi, bir kelimenin harflerinin yer değiştirmesiyle oluşan kelimeye verilen ad. :: Anagram (harf değişimi)
+"Vızıltı" ya da "şırıl şırıl" gibi bir sesi taklit eden kelimeye verilen ad. :: Yansıma (onomatope)
+"Gibi" ya da "kadar" kullanarak yapılan karşılaştırma söz sanatı. :: Benzetme (teşbih)
+"Vakit nakittir" gibi bir şeyin başka bir şey olduğunu söyleyen söz sanatı. :: Metafor (istiare, mecaz)
+Nesnelere insan özellikleri veren söz sanatı. :: Kişileştirme (teşhis)
+Aşırı büyütme söz sanatı. :: Abartma (mübalağa)
+"Peter Piper picked" gibi yakın kelimelerde ilk sesin tekrarlanması. :: Aliterasyon (ses yinelemesi)
+İngilizce "bear" (ayı) ve "bear" (taşımak) bu tür kelimelerdir. :: Eş adlı kelime (homonim)
+İngilizce "smog" kelimesi "smoke" ile bunu birleştirir. :: Fog
+İngilizce "brunch" kelimesi "breakfast" ile bunu birleştirir. :: Lunch
+İngilizce "motel" kelimesi "motor" ile bunu birleştirir. :: Hotel
+"Emoji" kelimesi bu dilden gelir. :: Japonca
+"Tsunami" kelimesi bu dilden gelir. :: Japonca
+Arapça "sefer"den alınmış olan "safari" kelimesi bu dilden gelir. :: Svahili
+"Kindergarten" (anaokulu) kelimesi bu dilden gelir. :: Almanca
+"Bale" kelimesi bu dilden gelir. :: Fransızca
+"Piyano" kelimesi bu dilden gelir. :: İtalyanca
+"Robot" kelimesi bu dilden gelir. :: Çekçe
+"Algebra" (cebir) kelimesi bu Arapça kelimeden gelir. :: El-cebr
+İngilizce "zero" (sıfır) kelimesi bu Arapça kelimeden gelir. :: Sıfr
+İngilizce "coffee" kelimesi bu Arapça kelimeden gelir. :: Kahve
+İngilizce "giraffe" (zürafa) kelimesi bu Arapça kelimeden gelir. :: Zerâfe
+İngilizce "admiral" (amiral) kelimesi "komutanı" anlamındaki bu Arapça unvandan gelir. :: Emîr el-
+"Alkol" kelimesi bu Arapça kelimeden gelir. :: El-kuhl
+İngilizce "magazine" (ve Türkçe "mağaza") kelimesi "depolar" anlamındaki bu Arapça kelimeden gelir. :: Mehâzin
+İngilizce "cotton" (pamuk) kelimesi bu Arapça kelimeden gelir. :: Kutn
+"Sofa" kelimesi bu Arapça kelimeden gelir. :: Suffe
+"Algoritma" kelimesi bu matematikçinin adından gelir. :: Harezmî
+İngilizce "monsoon" (muson) kelimesi "mevsim" anlamındaki bu Arapça kelimeden gelir. :: Mevsim
+İngilizce "sugar" kelimesi bu Arapça kelimeden gelir. :: Sükker
+"Limon" kelimesi bu Arapça kelimeden gelir. :: Leymûn
+İngilizce "jar" (kavanoz) kelimesi toprak kap anlamındaki bu Arapça kelimeden gelir. :: Cerra
+Bir dilde anlamı değiştiren en küçük ses birimi. :: Sesbirim (fonem)
+İlk baskısı 1928'de tamamlanan, en uzun soluklu İngilizce sözlük. :: Oxford English Dictionary
+1755'te ilk büyük İngilizce sözlüğün yazarı. :: Samuel Johnson
+1828'de ünlü bir sözlük yazan ve "colour"ı "color" yapan Amerikalı. :: Noah Webster
+Klasik Arapça sözlük "Lisânü'l-Arab"ı derleyen âlim. :: İbn Manzûr ﵀
+Geleneğe göre Arap dilbilgisinin kurucusu sayılan, ünlüler için noktaları icat eden kişi. :: Ebü'l-Esved ed-Düelî
+İlk Arapça sözlük "Kitâbü'l-Ayn"ı yazan âlim. :: Halil bin Ahmed
+"El-Kitâb" adlı eseri Arap dilbilgisinin temel kitabı olan Fars asıllı âlim. :: Sîbeveyh ﵀
+Arap harflerinin üstüne ya da altına kısa ünlüler için konan işaretler. :: Harekeler (teşkil)
+Arapçada bir harfi ikizleştiren işaret. :: Şedde
+Arapçada ünlü olmadığını gösteren işaret. :: Sükûn
+Arapçaya, ona özgü olduğu söylenen bir harften dolayı "___ dili" denir. :: Dad (ض)
+Arap dünyasında ortak olan, haberlerde ve kitaplarda kullanılan Arapça türü. :: Modern Standart Arapça (Fusha)
+Necid ve Riyad'da konuşulan Arapça lehçesinin adı. :: Necdî
+Cidde ve Mekke'de konuşulan Arapça lehçesinin adı. :: Hicazî
+İki dili akıcı konuşan kişiye verilen ad. :: İki dilli
+Birçok dil konuşan kişiye verilen ad. :: Çok dilli (poliglot)
+Konuşmayı anında sözlü olarak çeviren kişi. :: Tercüman (sözlü çevirmen)
+Dil bilimi. :: Dilbilim
+Kelimelerin kökenini inceleyen bilim. :: Etimoloji
+El yazısını inceleyen bilimin adı. :: Grafoloji
+Arapçada çok değer verilen güzel yazı sanatı. :: Hat sanatı (kaligrafi)
+Eski Kur'an nüshalarında kullanılan köşeli erken dönem Arap yazısı. :: Kûfî
+Basılı kitapların çoğunda kullanılan yuvarlak Arap yazısı. :: Nesih
+Osmanlı saray belgeleri için geliştirilen süslü Arap yazısı. :: Divanî
+Klingonların konuştuğu kurgusal dil bu dizi için yaratıldı. :: Star Trek (Uzay Yolu)
+Tolkien'in yarattığı kurgusal elf dili. :: Elfçe (Quenya ve Sindarin)
+Bir yazarın kullandığı takma ada verilen ad. :: Mahlas (takma ad)
+"Etekleri zil çalmak" gibi anlamı gerçek anlamından farklı olan kalıp söz. :: Deyim
+İngilizce "candy" kelimesi Fransızca üzerinden bu Arapça kelimeden gelir; o da Farsça "kand"dan gelir. :: Kandî
+İngilizce "mattress" (şilte) kelimesi "bir şeyin atıldığı yer" anlamındaki bu Arapça kelimeden gelir. :: Matrah
+"Tarife" kelimesi "bildirme" anlamındaki bu Arapça kelimeden gelir. :: Ta'rîf
+İngilizce "assassin" (suikastçı) kelimesi bu Arapça kelimeden gelir. :: Haşhaşîn
+Yazılı İngilizcede en sık geçen kelime. :: The
+Gutenberg'in bastığı ilk büyük kitap. :: Gutenberg İncili
+Farklı dilleri konuşanlar arasında kullanılan ortak dile verilen ad. :: Lingua franca (ortak dil)
+Türk harf devrimini başlatan lider. :: Mustafa Kemal Atatürk
+Fransızca "chiffre" (rakam) kelimesi bu Arapça kelimeden gelir. :: Sıfr
+Türkçedeki "kafe" gibi başka bir dilden alınmış kelimeye verilen ad. :: Alıntı kelime
+Yunanca eserleri Arapçaya çeviren Bağdat'taki Bilgelik Evi'nin Arapça adı. :: Beytü'l-Hikme
+Medine'de Kur'an-ı Kerim basan Suudi kurumu. :: Kral Fahd Mushaf-ı Şerif Basım Kompleksi
+Cömertliğiyle bilinen, Tay kabilesinden İslam öncesi şair. :: Hâtem et-Tâî
+Ablâ'yı seven İslam öncesi şövalye şair. :: Antere bin Şeddâd
+"Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ'in şairi" olarak bilinen şair. :: Hz. Hassân bin Sâbit ﵁
+## 300
+Arapça, İbranice ve Amharcayı içeren dil ailesi. :: Sami dilleri
+İngilizce, Hintçe ve Farsçayı içeren dil ailesi. :: Hint-Avrupa dilleri
+Türkçe, Özbekçe ve Kazakçayı içeren dil ailesi. :: Türk dilleri
+Fince, Estonca ve Macarcayı içeren dil ailesi. :: Ural dilleri
+Svahili, Zulu ve Xhosa dillerini içeren dil ailesi. :: Bantu (Nijer-Kongo)
+Kuzey İspanya ve güneybatı Fransa'da konuşulan, başka hiçbir dille akraba olmayan yalıtık dil. :: Baskça
+Hz. İsa ﵇'nın konuştuğuna inanılan kadim Sami dili. :: Aramice
+Babil ve Asur imparatorluklarının kadim dili. :: Akadca
+Sümer'den gelen, bilinen en eski yazı sistemi. :: Çivi yazısı
+Fenike yazısı Yunan, Latin ve bu alfabenin doğmasına yol açtı. :: Arap alfabesi (Aramice üzerinden)
+Nebatilerin el-Ula ve Hegra'da kazıdığı kadim yazı bu yazının atasıdır. :: Arap yazısı
+Arapça ve İbranice gibi yalnızca ünsüzlerden oluşan yazı sistemine verilen ad. :: Abjad (ünsüz alfabesi)
+Japon kanası gibi her sembolün bir hece olduğu yazı sistemine verilen ad. :: Hece yazısı (sillabari)
+İki Japon hece yazısı. :: Hiragana ve katakana
+15. yüzyılda Hangıl'ı yaratan Kore kralı. :: Büyük Sejong
+Nötr ton sayılmazsa Mandarin Çincesindeki ton sayısı. :: 4
+Mandarin Çincesini Latin harfleriyle yazma sistemi. :: Pinyin
+Urducanın yükselişinden önce Hindistan'daki Babür sarayının dili. :: Farsça
+Pakistan'ın milli şairi Allâme İkbal, Urduca ve bu dilde yazdı. :: Farsça
+ABD'de en çok konuşulan ikinci dil. :: İspanyolca
+Paraguay'da İspanyolcayla birlikte resmî olan yerli dil. :: Guarani
+En çok Arapça konuşanı olan ülke. :: Mısır
+En çok Portekizce konuşanı olan ülke. :: Brezilya
+En çok İspanyolca konuşanı olan ülke. :: Meksika
+Ana dili İngilizce olan en çok insanın yaşadığı ülke. :: Amerika Birleşik Devletleri
+800'den fazla dille en çok dilin konuşulduğu ülke. :: Papua Yeni Gine
+Moğol İmparatorluğu'nun dili. :: Moğolca
+Maltacayı Avrupa'da benzersiz kılan, bu dilden gelmesidir. :: Arapça
+Malta dili bu yazıyla yazılır. :: Latin alfabesi
+Somali'de Arapçanın yanında konuşulan dil. :: Somalice
+Amharcanın ana resmî dil olduğu ülke. :: Etiyopya
+Kabilce ve Tamazight'i içeren Kuzey Afrika yerli dil ailesi. :: Berberice (Amazigh)
+Fas'ta Tamazight yazmak için kullanılan yazı. :: Tifinag
+"Şehnâme"nin yazıldığı dil. :: Farsça
+"Binbir Gece Masalları"nın yazılı olarak ilk yayıldığı dil. :: Arapça
+"Don Kişot"un yazıldığı dil. :: İspanyolca
+"Savaş ve Barış"ın yazıldığı dil. :: Rusça
+"İlahi Komedya"nın yazıldığı dil. :: İtalyanca
+"İlahi Komedya"yı yazan şair. :: Dante Alighieri
+"Avon Ozanı" denen şair. :: William Shakespeare
+Bir sonedeki dize sayısı. :: 14
+5, 7 ve 5 heceli üç dizeden oluşan Japon şiiri. :: Haiku
+Baştan sona tek kafiye ve vezinle yazılan klasik Arap şiir biçimi. :: Kaside
+Geleneğe göre Kâbe'ye asılan İslam öncesi şiirler. :: Muallakât
+En ünlü muallaka olan "Kıfâ nebki"nin İslam öncesi şairi. :: İmruülkays
+Gururuyla bilinen, adı "peygamberlik taslayan" anlamına gelen büyük Abbasi şairi. :: Mütenebbî
+"Mesnevî"nin Fars şairi. :: Mevlânâ (Rûmî)
+Aynı zamanda matematikçi olan "Rubailer"in Fars şairi. :: Ömer Hayyam
+"Şairlerin emiri" denen Mısırlı Arap şair. :: Ahmed Şevki
+1988 Nobel Edebiyat Ödülü'nü kazanan Mısırlı yazar. :: Necib Mahfuz
+"Kimlik Kartı"nı yazan Filistin milli şairi. :: Mahmud Derviş
+Aşk şiirleriyle ünlü, Şamlı Suriyeli şair. :: Nizar Kabbani
+"Ermiş"in (The Prophet) Lübnan asıllı Amerikalı yazarı. :: Halil Cibran
+Arap şiirinin ritmik vezinlerine verilen ad. :: Buhûr (aruz)
+Arap şiir vezinlerini ilk kez tanımlayan âlim. :: Halil bin Ahmed el-Ferâhîdî
+Halil'in ilk tanımladığı vezin sayısı. :: 15
+Bir kelimenin genellikle üç olan kök harfleri için Arapça terim. :: Cezr (kök)
+"Ketebe", "kitâb" ve "mekteb" kelimelerinin ardındaki üç kök harf. :: K-T-B
+Arapçada ötre (damme) ile gösterilen i'rab hâli. :: Ref' (yalın hâl)
+Arapçada üstün (fetha) ile gösterilen i'rab hâli. :: Nasb (belirtme hâli)
+Arapçada esre (kesre) ile gösterilen i'rab hâli. :: Cer (tamlayan hâli)
+İsimle başlayan Arapça cümle. :: İsim cümlesi (cümle-i ismiyye)
+Fiille başlayan Arapça cümle. :: Fiil cümlesi (cümle-i fi'liyye)
+"Kitâb"tan "kütüb" gibi düzensiz Arapça çoğul. :: Kırık çoğul (cem-i mükesser)
+"Kitâbân" gibi isimlerin Arapça ikil (tesniye) eki. :: -ân
+Arapçadaki şemsî harflerin sayısı. :: 14
+"Günü yakala" anlamına gelen Latince ifade. :: Carpe diem
+"Ve benzerleri, vesaire" anlamına gelen Latince ifade. :: Et cetera
+Latince "e.g." kısaltmasının açılımı. :: Exempli gratia (örneğin)
+Latince "i.e." kısaltmasının açılımı. :: Id est (yani)
+"Geldim, gördüm, yendim" anlamına gelen Latince ifade. :: Veni, vidi, vici
+Bir şeyi daha önce yaşamış olma hissi olan, "zaten görülmüş" anlamındaki Fransızca ifade. :: Déjà vu
+Yaşama sevinci için kullanılan Fransızca ifade. :: Joie de vivre
+Başkalarının talihsizliğine sevinmek anlamındaki Almanca kelime. :: Schadenfreude
+Çağın ruhu anlamındaki Almanca kelime. :: Zeitgeist
+Aşırı çalışmaktan ölüm anlamındaki Japonca kelime. :: Karoşi
+Sıcacık, huzurlu memnuniyet anlamındaki Danca kelime. :: Hygge
+İngilizce "lead" (kurşun) ve "lead" (yönetmek) gibi yazılışı aynı, okunuşu ve anlamı farklı kelimeye verilen ad. :: Heteronim (eş yazılı kelime)
+İngilizcede "telephone" yerine "phone" gibi bir kelimenin kısaltılmasına verilen ad. :: Kırpma (clipping)
+"Öldü" yerine "vefat etti" gibi sert bir söz yerine kullanılan yumuşak söze verilen ad. :: Örtmece (güzel adlandırma)
+"Sağır edici sessizlik" gibi çelişkili kelimelerin bir araya getirilmesine verilen ad. :: Oksimoron (zıt kavramlar)
+Kendisiyle çelişiyor gibi görünen ama doğru olabilecek ifadeye verilen ad. :: Paradoks
+Kelimelerle yapılan oyuna verilen ad. :: Kelime oyunu (cinas)
+"Günün sonunda" gibi çok kullanılmaktan yıpranmış ifadeye verilen ad. :: Klişe
+"Sandviç" gibi bir kişinin adından gelen kelimeye verilen ad. :: Eponim
+Kur'an'da ve hutbelerde kullanılan, Arapça nesirde kafiyeli sözlere verilen ad. :: Seci'
+Bedîüzzaman el-Hemedânî'nin ünlendirdiği kafiyeli nesir öyküleri türü. :: Makame
+"Makamât"ı 13. yüzyılda el-Vâsıtî tarafından ünlü biçimde resimlenen şair. :: Harîrî
+"Özgürlük Dairesi"ni (Şakkatü'l-Hürriye) yazan Suudi şair ve diplomat. :: Gazi el-Kusaybi
+"Tuz Şehirleri"ni yazan Suudi romancı. :: Abdurrahman Münif
+"Güvercin Gerdanlığı" ile 2011 Uluslararası Arap Romanı Ödülü'nü paylaşan Suudi romancı. :: Raca Âlim
+"Arap Booker'ı" diye bilinen ödül. :: Uluslararası Arap Romanı Ödülü
+"El-Bedr" adıyla birçok şarkının sözünü yazan Suudi şair. :: Prens Bedr bin Abdülmuhsin
+Kendinden sonraki harfe hiç bağlanmayan altı Arap harfi elif, dal, zel, ra, ze ve bunu içerir. :: Vav
+Batı'da kullanılan Arap rakamları, Hindistan'da geliştirildikten sonra bu bölgeden Avrupa'ya geldi. :: Arap dünyası (Kuzey Afrika ve Endülüs)
+1202'de Hint-Arap rakamlarını Avrupa'da yaygınlaştıran İtalyan matematikçi. :: Fibonacci
+Deve yavrusunun Arapçadaki adı. :: Huvâr
+İngilizce "all hands on deck" deyimindeki gibi parçanın bütün yerine kullanıldığı söz sanatı. :: Sinekdoki (kapsamlayış)
+"Geri iade" ya da "sonuç olarak netice" gibi aynı şeyi gereksiz yere iki kez söylemeye verilen ad. :: Totoloji (gereksiz tekrar)
+Dünyanın en çok çevrilen kitaplarından "Küçük Prens"in Fransız yazarı. :: Antoine de Saint-Exupéry
+## 400
+Büyük İngilizce sözlüklerdeki en uzun kelime olan, volkanik tozdan kaynaklanan akciğer hastalığının harf sayısı. :: 45
+"Supercalifragilisticexpialidocious" kelimesini ünlü yapan 1960'ların Disney filmi. :: Mary Poppins
+Çoğu sayıma göre Oxford English Dictionary'de en çok tanımı olan İngilizce kelime. :: Set (ya da run)
+"-mt" ile biten tek İngilizce kelime. :: Dreamt
+İngilizceye "shampoo", "pyjamas" ve "bungalow" kelimelerini veren dil. :: Hintçe (Hindustani)
+İngilizceye Malayca üzerinden "ketchup" kelimesini veren dil. :: Hokkien Çincesi
+İngilizceye "kayak" kelimesini veren dil. :: İnuitçe (Inuktitut)
+İngilizceye "tomato" ve "chocolate" kelimelerini veren dil. :: Nahuatl
+İngilizceye "ski" kelimesini veren dil. :: Norveççe
+İngilizceye "tycoon" kelimesini veren dil. :: Japonca
+İngilizceye "caravan" ve "bazaar" kelimelerini veren dil. :: Farsça
+İngilizceye "loot" ve "jungle" kelimelerini veren dil. :: Hintçe
+İngilizceye "yacht" ve "cookie" kelimelerini veren dil. :: Felemenkçe (Hollandaca)
+Grendel ile savaşan bir kahramanı anlatan Eski İngilizce destan. :: Beowulf
+İngiliz edebiyatının babası denen "Canterbury Hikâyeleri"nin yazarı. :: Geoffrey Chaucer
+İngilizceye binlerce Fransızca kelime getiren 1066 olayı. :: Norman Fethi
+1400 ile 1700 arasında İngilizce ünlü seslerinde yaşanan tarihî değişim. :: Büyük Ünlü Kayması
+1476'da İngiltere'deki ilk matbaayı kuran İngiliz matbaacı. :: William Caxton
+1727'de İstanbul'da Arap harfli ilk matbaayı kuran Macar asıllı Osmanlı matbaacısı. :: İbrahim Müteferrika
+1822'de Mısır hiyerogliflerini çözen Fransız dilbilimci. :: Jean-François Champollion
+1952'de Lineer B yazısını çözen İngiliz mimar. :: Michael Ventris
+Rosetta Taşı'ndaki üç yazı: hiyeroglif, demotik ve bu. :: Yunanca
+Kadim İndus Vadisi'nin çözülememiş yazısı. :: İndus yazısı
+Adını bir kitapçıdan alan, 15. yüzyıldan kalma çözülememiş resimli el yazması. :: Voynich el yazması
+1887'de Esperanto'yu yaratan Polonyalı Yahudi doktor. :: L. L. Zamenhof
+Game of Thrones'un Dothraki dilini yaratan dilbilimci. :: David J. Peterson
+"Evrensel dilbilgisi" ile tanınan Amerikalı dilbilimci. :: Noam Chomsky
+Modern yapısal dilbilimi kuran İsviçreli dilbilimci. :: Ferdinand de Saussure
+Dilin düşünceyi biçimlendirdiğini öne süren, adını iki dilbilimciden alan hipotez. :: Sapir-Whorf hipotezi
+"Mukaddime"sinde dil üzerine yazan 14. yüzyıl Arap tarihçi. :: İbn Haldun ﵀
+Bir pidginden gelişip ana dile dönüşen dile verilen ad. :: Kreol
+Ortak dili olmayan gruplar arasında kullanılan basitleştirilmiş karma dil. :: Pidgin
+Arapçadan önce Yakın Doğu'nun ortak dili olan dil. :: Aramice
+Roma döneminde Doğu Akdeniz'in ortak dili olan dil. :: Yunanca (Koine)
+Fusha ve lehçeler gibi farklı ortamlarda kullanılan yüksek ve alçak biçimleri olan dil durumuna verilen ad. :: İki dil düzeyliliği (diglossia)
+1959'da Arapçayı örnek alarak "diglossia" terimini ortaya atan dilbilimci. :: Charles Ferguson
+Bir konuşmada iki dil arasında geçiş yapmaya verilen ad. :: Dil değiştirme (code-switching)
+İnternette 3 ve 7 gibi rakamlarla Arapçayı Latin harfleriyle yazma biçimi. :: Arabizi (Franko-Arapça)
+20. yüzyılda ulusal dil olarak yeniden canlandırılan ölü dil. :: İbranice
+Avrupa'nın en uzun yer adına sahip Galler köyü. :: Llanfairpwllgwyngyll
+Faroe Adaları'nda konuşulan dil. :: Faroece
+İzlanda'da konuşulan, Eski İskandinavcanın yaşayan en yakın akrabası olan dil. :: İzlandaca
+Pakistan'ın nüfusça en büyük eyaleti Pencap'ın dili. :: Pencapça
+Bangladeş'in dili. :: Bengalce (Bangla)
+1952'de Dakka'daki hareketi anan Uluslararası Ana Dili Günü'nün tarihi. :: 21 Şubat
+Yaşayan en eski klasik dillerden biri olan, güney Hindistan ve Sri Lanka'nın Dravid dili. :: Tamilce
+Filipinceye temel oluşturan, Filipinler'de konuşulan dil. :: Tagalogca
+Afganistan'da Darice dışında konuşulan dil. :: Peştuca
+Arap yazısını kullanan ama پ ve چ gibi ek harfleri olan İran dili. :: Farsça
+Mısır lehçesinde "g" sesi için kullanılan Arap harfi. :: Cim (ج)
+Arapçadaki kaf harfi bu bölgenin lehçelerinde çoğu zaman "g" diye söylenir. :: Körfez ve bedevi lehçeleri (Necid)
+İngilizcede "check" ve "cheque" (çek) olan Arapça kelime. :: Sakk
+İngilizce "sherbet" (şerbet) kelimesi bu Arapça kelimeden gelir. :: Şerbe (içecek)
+İspanyolca "ojalá" kelimesi bu Arapça ifadeden gelir. :: İnşallah
+Arapça kökenli İspanyolca kelimelerin yaklaşık sayısı. :: 4.000
+İspanyolca "aceite" (yağ) kelimesi bu Arapça kelimeden gelir. :: Ez-zeyt
+Türkçenin Arap harflerinden Latin harflerine geçtiği yıl. :: 1928
+2017'de dilini Kiril'den Latin harflerine geçireceğini açıklayan Orta Asya ülkesi. :: Kazakistan
+Malaycanın resmî yazısını Cavi'den Latin'e çeviren ülke. :: Malezya
+Bir zamanlar Malayca yazmak için kullanılan Arap kökenli yazı. :: Cavi (Jawi)
+Urduca yazmak için kullanılan, eğik üsluplu Arap kökenli yazı. :: Nestalik (talik)
+Başlıklarda ve camilerde en çok kullanılan, büyük ve akıcı Arap hat türü. :: Sülüs
+Altı klasik yazıyı inceltip geliştiren ünlü 13. yüzyıl hattatı. :: Yâkūt el-Müsta'sımî
+Arap harflerinin oranlarını noktalarla belirleyen 10. yüzyıl veziri. :: İbn Mukle
+Hat sanatında oran birimi olarak kullanılan, tek dikey çizgiden oluşan Arap harfi. :: Elif
+Suudi Kültür Bakanlığı'nın "Arap Hat Sanatı Yılı"nı başlattığı yıl. :: 2020
+Suudi Kültür Bakanlığı'nın "Arap Şiiri Yılı"nı kutladığı yıl. :: 2023
+Riyad'daki, Arap diline adanmış Kral Selman merkezinin adı. :: Kral Selman Küresel Arap Dili Akademisi
+Abu Dabi'den uluslararası Arap şiiri televizyon yarışması. :: Şairlerin Emiri (Emîrü'ş-Şuarâ)
+Körfez halk şiirinin türü. :: Nebatî şiir
+Taif yakınında şairlerin yarıştığı ünlü İslam öncesi panayır. :: Ukaz Panayırı
+"Elfiyye" adlı eseri dilbilgisini bin beyitte öğreten Arap dilbilimci. :: İbn Mâlik ﵀
+Basra dilbilgisi ekolünün bu şehirde ünlü bir rakip ekolü vardı. :: Kûfe
+Arapçada belagat ve fesahat bilimi. :: Belâgat
+"El-Kāmûsü'l-Muhît" Arapça sözlüğünü derleyen âlim. :: Fîrûzâbâdî ﵀
+İngilizce "racket" (tenis raketi) kelimesi avuç içi anlamındaki bu Arapça kelimeden gelir. :: Râha
+İngilizce "elixir" (iksir) kelimesi bu Arapça kelimeden gelir. :: El-iksîr
+İngilizce "arsenal" (tersane, cephanelik) kelimesi "imalat evi" anlamındaki bu Arapça ifadeden gelir. :: Dâru's-sınâa
+İngilizce "average" (ortalama) kelimesi hasarlı mal anlamındaki bu Arapça kelimeden gelmiş olabilir. :: Avâriyye
+İngilizceye "pundit" ve "guru" kelimelerini veren dil. :: Sanskritçe
+Arapçanın BM resmî dili olduğu yıl. :: 1973
+"Şampuan" kelimesi bu dilden gelir. :: Hintçe
+Monarşi yerine "Taç" demek gibi bir şeyi ona yakından bağlı bir şeyle adlandıran söz sanatı. :: Metonimi (ad aktarması)
+"Kitap" ve "patik" gibi tersten okununca başka bir kelime veren kelimeye verilen ad. :: Semordnilap
+Mükemmel bir şey için "fena değil" demek gibi olumsuzlukla yapılan küçültme söz sanatı. :: Litotes
+İngilizce "the rain in Spain" gibi yakın kelimelerde ünlü seslerin tekrarı. :: Asonans (ünlü yinelemesi)
+Sesleri benzeyip anlamları farklı iki kelimenin kullanıldığı Arapça söz sanatı. :: Cinas
+Gece ve gündüz gibi karşıtların bir cümlede bir arada kullanıldığı Arapça söz sanatı. :: Tıbâk (tezat)
+İngilizceye aslen bir klanın savaş çığlığı olan "slogan" kelimesini veren dil. :: İskoç Galcesi
+İngilizceye "sauna" kelimesini veren dil. :: Fince
+Fiil cümlesinde eylemi yapanı belirten Arapça dilbilgisi terimi. :: Fâil
+İsim cümlesini başlatan ismi belirten Arapça dilbilgisi terimi. :: Mübtedâ
+"Ketebe"den "kitâbe" gibi eylemin kendisini adlandıran Arapça isim-fiil terimi. :: Masdar
+Elif, vav ve ye harflerine topluca verilen ad. :: Hurûf-ı illet (illet harfleri)
+Rahiplerin kullandığı, kamış kalemle yazılan eski Mısır'ın el yazısı. :: Hiyeratik
+İzlandacada hâlâ "th" sesi için kullanılan Eski İngilizce harfi "þ". :: Thorn
+Hindistan'ın Kerala eyaletinde resmî olan Dravid dili. :: Malayalam
+Riyad ya da Cidde gibi yer adları için dilbilimci terimi. :: Yer adı (toponim)
+Soru işareti ile ünlem işaretini birleştiren noktalama işareti. :: Interrobang (‽)
+Sebe Krallığı'nın kullandığı kadim Güney Arabistan yazısı. :: Müsned
+## 500
+Ethnologue'a göre dünyadaki yaşayan dillerin yaklaşık sayısı. :: 7.000
+Dünya dillerinden tehlike altında sayılanların yaklaşık oranı. :: Yüzde 40
+Tık sesleriyle ünlü, Nelson Mandela'nın Güney Afrika dili. :: Xhosa
+Daniel Everett'in incelediği, sayıları olmadığı söylenen Amazon dili. :: Pirahã
+Sadece 11 sesbirimle en küçük ses envanterlerinden birine sahip Pasifik dili. :: Rotokas
+Malayca, Tagalogca ve Hawaii dilini içeren Pasifik ve Güneydoğu Asya dil ailesi. :: Avustronezya dilleri
+Avustronezya dillerinin başladığına inanılan ada. :: Tayvan
+Yazılı en eski Hint-Avrupa dili olan, Anadolu'nun ölü kadim dili. :: Hititçe
+Sanskritçe, Yunanca ve Latince arasındaki bağı fark eden 18. yüzyılda Hindistan'daki İngiliz yargıç. :: Sir William Jones
+"Aştadhyayi"nin yazarı olan kadim Sanskritçe dilbilgisi âlimi. :: Panini
+Masallarıyla da ünlü olan, Cermen ses değişimleri yasasına adını veren Alman. :: Jacob Grimm
+Çivi yazısı bir alfabeyle yazılan, Ugarit'in kadim Sami dili. :: Ugaritçe
+Aksum Krallığı'nın, hâlâ Etiyopya kilise ayinlerinde kullanılan Sami dili. :: Ge'ez
+Teyma ve Dedan'da bulunan, Arap Yarımadası'nda kullanılan kadim Kuzey Arap yazıları. :: Dedanca ve Teymaca
+Başkenti bugünkü el-Ula olan Dedan'daki kadim Arap krallığı. :: Lihyan
+Arap dilindeki en eski uzun metin olan MS 328 tarihli Nemâre yazıtının yazısı. :: Nebati yazısı
+Nemâre yazıtında "bütün Arapların kralı" diye anılan hükümdar. :: İmruülkays bin Amr
+Eğik ve noktasız olan en eski Kur'an nüshalarının yazısı. :: Hicazî
+Reformlarıyla Arapçayı devlet yönetiminin dili yapan Emevi halifesi. :: Abdülmelik bin Mervan
+Geleneğe göre Arap harflerini ayırt etmek için noktaların eklenmesini emreden Irak valisi. :: Haccâc bin Yûsuf
+Galen'in Arapçaya çevirisine öncülük eden Nasturi Hristiyan çevirmen. :: Huneyn bin İshak
+12. yüzyılda Arapçadan Latinceye çeviri merkezi olan Endülüs şehri. :: Toledo (Tuleytula)
+Toledo'da Batlamyus'un Almagest'i dahil 70'ten fazla Arapça eseri çeviren İtalyan çevirmen. :: Cremonalı Gerard
+"Almagest" kitabı adını bir Yunanca kelimenin bu Arapça biçiminden alır. :: El-Mecistî
+Adı Arapça "yedü'l-cevzâ" (devin eli) ifadesinden gelen Avcı takımyıldızındaki yıldız. :: Betelgeuse
+Adı Arapça "ed-debarân" (izleyen) kelimesinden gelen parlak yıldız. :: Aldebaran
+Adı Arapça "en-nesru'l-vâkı'" (pike yapan kartal) ifadesinden gelen yıldız. :: Vega
+Adı Arapça "zenebü'd-decâce" (tavuğun kuyruğu) ifadesinden gelen yıldız. :: Deneb
+Adı Arapça "re'sü'l-gūl" (iblisin başı) ifadesinden gelen Perseus'taki yıldız. :: Algol
+İngilizce "nadir" (ayak ucu) kelimesi "karşı" anlamındaki bu Arapça kelimeden gelir. :: Nazîr
+İngilizce "zenith" (başucu) kelimesi "yol" anlamındaki bu Arapça kelimenin yanlış okunmasından gelir. :: Semt
+İngilizce "azimuth" (azimut) kelimesi "yönler" anlamındaki bu Arapça ifadeden gelir. :: Es-sümût
+"Simya" anlamındaki İngilizce "alchemy", Arapça "el-kîmyâ"dan gelir; o da bu Yunanca kelimeden gelmiş olabilir. :: Khemeia (Chemeia)
+"Karat" kelimesi, Yunancada keçiboynuzu çekirdeği anlamındaki kelimeden gelen bu Arapça kelimeden gelir. :: Kırat
+İngilizce "mummy" (mumya) kelimesi zift anlamındaki bu Farsça-Arapça kelimeden gelir. :: Mûmiyâ
+"Tılsım" kelimesi Yunanca "telesma"dan gelen bu Arapça kelimeden gelir. :: Tılsam
+İngilizce "sequin" (pul) kelimesi darphane anlamındaki bu Arapça kelimeden gelir. :: Sikke
+"Dara" (ambalaj ağırlığı) anlamındaki İngilizce "tare" kelimesi "atılan şey" anlamındaki bu Arapça kelimeden gelir. :: Tarha
+İspanyolca "alcalde" (belediye başkanı) kelimesi bu Arapça kelimeden gelir. :: El-kādî
+İspanyolca "almohada" (yastık) kelimesi bu Arapça kelimeden gelir. :: El-mihadde
+Portekizce ve İspanyolca "azulejo" (çini) kelimesi bu Arapça kelimeden gelir. :: Ez-züleyc
+Kelimeleri köklerden kalıplara yerleştirerek türeten Arapça sistemin dilbilimsel adı. :: Evzân (vezin, biçim kalıpları)
+F-'-L harfleri üzerine kurulan, tüm diğerlerine örnek olan Arapça fiil kalıbı. :: Fe'ale
+"İstağfera" gibi çoğunlukla "istemek" anlamı veren onuncu Arapça fiil kalıbı. :: İstef'ale
+Batı dilbilgisi kitaplarında yaygın kullanılan Arapça fiil kalıbı sayısı. :: 10
+Kur'an'ı okumanın yedi ya da on meşhur yolu. :: Kıraatler
+Kûfe'den Hafs yoluyla gelen, bugün en yaygın Kur'an kıraati. :: Hafs an Âsım
+Kuzey ve Batı Afrika'nın büyük kısmında kullanılan Kur'an kıraati. :: Verş an Nâfi'
+Medine Mushafı'nın hattatı Osman Taha'nın yazı türü. :: Nesih
+Medine Mushafı'nı yazan Suriyeli hattat. :: Osman Taha
+En büyük klasik Arapça sözlük olan "Tâcü'l-Arûs"u derleyen âlim. :: Murtazâ ez-Zebîdî ﵀
+Şam'da kurulan en eski Arap dil akademisinin kuruluş yılı. :: 1919
+"Ölümsüzler Akademisi" lakaplı Kahire Arap Dili Akademisi'nin kuruluş yılı. :: 1932
+Çocukluğundan beri görme engelli, "Arap edebiyatının dekanı" denen Mısırlı yazar. :: Taha Hüseyin
+Suudi yer adları sözlüğünü derleyen ve Suudi gazeteciliğinin öncüsü olan Suudi âlim. :: Hamed el-Câsir
+"Riyad Kızları"nın Suudi kadın romancısı. :: Recâ es-Sânî
+"Kıvılcım Atmak" ile 2010 Uluslararası Arap Romanı Ödülü'nü kazanan Suudi romancı. :: Abduh Hâl
+İslam öncesi "eşkıya şairlerin" şiirine, şairlerin adından gelen bu ad verilir. :: Sa'âlik şiiri
+"Lâmiyyetü'l-Arab" ile ünlü İslam öncesi eşkıya şair. :: Şenfera
+Kardeşi Sahr için yazdığı ağıtlarla ünlü, sonradan sahabe olan kadın şair. :: Hz. Hansâ ﵂
+"Bânet Suâd" kasidesinde Sevgilimiz ve Efendimiz Hz. Muhammed ﷺ'i öven şair. :: Hz. Ka'b bin Züheyr ﵁
+Leylâ'yı seven, "Mecnun" denen Emevi dönemi aşk şairi. :: Kays bin Mülevveh
+Şiir atışmalarıyla (nekâiz) ünlü Emevi şairleri: Cerîr ve bu rakibi. :: Ferezdak
+Maarra'nın görme engelli Abbasi şair-filozofu. :: Ebü'l-Alâ el-Maarrî
+Hârûnürreşîd'in sarayındaki esprili şiirleriyle ünlü Abbasi şairi. :: Ebû Nüvâs
+Kıtalar hâlinde söylenen, nakaratlı Endülüs şiir biçimi. :: Muvaşşah
+Prenses Vellâde'yi seven Endülüslü şair. :: İbn Zeydûn
+"El-Beyân ve't-Tebyîn" ve "Kitâbü'l-Hayevân"ın yazarı olan edebiyat eleştirmeni ve yazar. :: Câhiz
+"Kelîle ve Dimne"yi Farsçadan Arapçaya kazandıran yazar. :: İbnü'l-Mukaffa'
+"Kelîle ve Dimne"ye dönüşen özgün Sanskritçe fabl derlemesi. :: Pançatantra
+"Kuzeye Göç Mevsimi" Arapça romanının yazarı. :: Tayyib Salih
+Suudi milli marşının sözlerini yazan Suudi şair. :: İbrahim Hafâcî
+Bugünkü Suudi milli marş sözlerinin kabul edildiği yıl. :: 1984
+İngilizce "checkmate" ifadesi bu Farsça ifadeden gelir. :: Şah mat
+Gürcücenin dil ailesi. :: Kartvel dilleri
+Afrika'da ana dili olarak en çok insanın konuştuğu dil. :: Arapça
+Batı Afrika'da en çok konuşanı olan, ticarette yaygın kullanılan Nijerya dili. :: Hausa
+"Un-" ya da "-ed" gibi en küçük anlam birimi için dilbilimci terimi. :: Biçimbirim (morfem)
+Dilde anlamı inceleyen bilim. :: Anlambilim (semantik)
+Bağlamın anlamı nasıl biçimlendirdiğini inceleyen bilim. :: Edimbilim (pragmatik)
+Cümle yapısını inceleyen bilim. :: Sözdizimi (sentaks)
+Uluslararası Fonetik Alfabe'nin bilinen kısaltması. :: IPA
+Arapçadaki hemze gibi bir sesi gösteren IPA sembolü "ʔ". :: Gırtlak vuruşu (glottal stop)
+Arapçadaki "ع" sesinin fonetikteki adı. :: Ötümlü yutak sürtünmelisi
+ص ve ط gibi Arapça "kalın" harfler bu dil hareketiyle çıkarılır. :: Yutaklaşma (artdamaklaşma)
+Mısırlı rahiplerin, bebeklerin ilk hangi dili konuştuğunu sınayan bir kraldan söz ettiğini yazan Antik Yunan tarihçisi. :: Herodot
+Herodot'un anlattığı dil deneyindeki firavun. :: I. Psamtik
+"El-Kitâb"ına "dilbilgisinin Kur'an'ı" denen Basralı âlim. :: Sîbeveyh ﵀
+"Hemze" harfinin Arapça adı bu anlama gelen bir kökten gelir. :: Bastırmak (ya da dürtmek)
+Hiç yazıya geçmemiş, Hintçeden İngilizceye kadar dillerin yeniden kurulan ortak atası. :: Ana Hint-Avrupa dili (Proto-Hint-Avrupaca)
+"Ahmed" ve "mesâcid" gibi tenvin almayan, cer hâlinde fetha alan Arapça isim sınıfı. :: Gayr-ı munsarif (memnû' mine's-sarf)
+"Enne", "keenne" ve "lâkinne"yi içeren, özneyi nasb hâline sokan Arapça edatlar. :: İnne ve kardeşleri
+Devanagari gibi her ünsüzün işaretlerle değişen yerleşik bir ünlü taşıdığı yazı sistemi. :: Abugida
+Hintçe ve Tamilcede yaygın olan, dil ucu geriye kıvrılarak çıkarılan ünsüzler. :: Retrofleks ünsüzler
+Üç dilli Behistun yazıtını kopyalayıp çivi yazısının çözülmesine yardım eden İngiliz subay. :: Henry Rawlinson
+Arapçada "ezdâd" denen, İngilizce "cleave" gibi iki zıt anlamı olan kelimeye verilen ad. :: Kontronim (kendi zıt anlamlısı)
+Japonya'nın kuzeyindeki Hokkaido'nun yerli halkının yalıtık dili. :: Aynuca
+Bir kelimenin sıklığının, sıklık listesindeki sırasıyla kabaca ters orantılı olduğunu söyleyen yasa. :: Zipf yasası
+Lineer B'den daha eski, çözülememiş Girit Minos yazısı. :: Lineer A
+İngilizceye "kangaroo" kelimesini veren dil. :: Guugu Yimidhirr (Avustralya Aborjin dili)

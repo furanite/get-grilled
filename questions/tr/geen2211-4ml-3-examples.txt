@@ -1,0 +1,258 @@
+# Turkish for geen2211-4ml-3-examples.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Makine Öğrenmesi: Gerçek Veride Modeller
+## 100
+Çözümlü örnekler sunumunun her model için yerleşik veri kümelerini kullandığı Python kütüphanesi. :: scikit-learn (sklearn)
+Python kodunda scikit-learn'ün import adı. :: sklearn
+Çözümlü örnekler sunumunun internetten indirmesi gereken veri kümesi sayısı. :: Sıfır (scikit-learn ile birlikte gelirler)
+On vücut ölçümünü bir yıl sonraki hastalık ilerlemesiyle eşleştiren veri kümesinin scikit-learn yükleyicisi. :: load_diabetes()
+İki tümör sınıflı otuz tarama ölçümü içeren veri kümesinin scikit-learn yükleyicisi. :: load_breast_cancer()
+El yazısı rakamların 8×8 görüntüleri için scikit-learn yükleyicisi. :: load_digits()
+İç içe geçmiş iki hilal şeklinde noktalar üreten scikit-learn fonksiyonu. :: make_moons()
+Hiyerarşik kümeleme örneğinde kullanılan üç türlü veri kümesinin scikit-learn yükleyicisi. :: load_iris()
+load_diabetes, load_digits ve make_moons fonksiyonlarını barındıran sklearn alt modülü. :: sklearn.datasets
+Sunumda diyabet veri kümesi şu tür görevin deneme alanıdır: bir sayı tahmin etmek. :: Regresyon
+Sunumda meme kanseri veri kümesi şu tür görevin deneme alanıdır: iki sınıftan birini tahmin etmek. :: İkili sınıflandırma
+Sunumda make_moons üzerinde denenen, hiç etiket kullanmadan veriyi gruplama görevi. :: Kümeleme
+d = load_diabetes() sonrasında X özelliklerini tutan nitelik. :: d.data
+d = load_diabetes() sonrasında y cevaplarını tutan nitelik. :: d.target
+load_digits() veri kümesindeki sınıf sayısı. :: 10
+load_breast_cancer() veri kümesindeki sınıf sayısı. :: 2
+load_iris() veri kümesindeki tür sayısı. :: 3
+load_diabetes() veri kümesindeki özellik sayısı. :: 10
+load_breast_cancer() veri kümesindeki özellik sayısı. :: 30
+load_digits() veri kümesindeki özellik sayısı. :: 64
+load_digits() içindeki her resmin piksel cinsinden boyutu. :: 8×8
+make_moons veri kümesi bu tür veridir: ölçülmek yerine kodla üretilmiştir. :: Sentetik
+Sunumda veriyi eğitim kısmına ve ayrılmış test kısmına bölen sklearn fonksiyonu. :: train_test_split
+Sunumdaki her bölmede test için ayrılan veri oranı. :: %30 (test_size=0.3)
+Sunumun regresyon için her zaman ilk çalıştırın dediği model. :: Doğrusal regresyon
+Sunumun sınıflandırma için her zaman ilk çalıştırın dediği model. :: Lojistik regresyon
+Adına rağmen lojistik regresyon bu tür bir modeldir. :: Bir sınıflandırıcı
+Bir modeli X ve y üzerinde eğiten sklearn metodu. :: fit
+Bir modelin test verisindeki puanını (regresörler için R², sınıflandırıcılar için doğruluk) döndüren sklearn metodu. :: score
+Bir modelin yeni satırlar için tahminlerini döndüren sklearn metodu. :: predict
+Bake-off'un en önemli tek dersi: her zaman önce bunu kur. :: En basit (naif) baseline
+Diyabet verisindeki regresyon bake-off'unu kazanan model. :: Doğrusal regresyon
+Meme kanseri verisindeki sınıflandırma bake-off'unu kazanan model. :: Lojistik regresyon
+Sunumda yoğun bölgeler boyunca kümeleri büyüten ve artan noktaları gürültü olarak etiketleyen model. :: DBSCAN
+k merkezi hareket ettirerek veriyi k yuvarlak gruba bölen kümeleme modeli. :: k-Means
+Veriyi, her birinin açıkladığı değişkenlik miktarına göre sıralanmış yeni eksenlerde yeniden kuran teknik. :: PCA
+Sunumun anomali tespiti için kullandığı model. :: Isolation Forest
+Sunumun yalnızca görselleştirme için, modelleme için değil dediği iki resim üretme yöntemi. :: t-SNE ve UMAP
+Evet/hayır bölmelerinden oluşan bir akış şemasından yapılmış model. :: Karar ağacı
+Yüzlerce karar ağacını oylama veya ortalama ile birleştiren model. :: Rastgele orman (random forest)
+Daha önce görülmüş en benzer k satırı bularak tahmin yapan model. :: k-En Yakın Komşu (k-NN)
+Her özelliğin diğer tüm özelliklerden bağımsız olduğunu varsayan model. :: Naive Bayes
+Sınıflar arasında mümkün olan en geniş marjlı sınırı bulan model. :: Destek Vektör Makinesi (SVM)
+Sunumun k-NN kodunda 'isteğe bağlı değil' dediği ve pipeline'ın başına koyduğu sklearn sınıfı. :: StandardScaler
+StandardScaler ve bir model gibi adımları tek bir nesnede zincirleyen sklearn yardımcısı. :: make_pipeline
+IsolationForest'ta predict metodunun bir anomali için döndürdüğü değer. :: −1
+Sunumun kümeleri bilinen gerçek etiketlerle karşılaştırmak için kullandığı metrik. :: Düzeltilmiş Rand İndeksi (ARI)
+Gerçek etiketlerle mükemmel eşleşme anlamına gelen ARI değeri. :: 1.0
+Rastgeleden daha iyi olmama anlamına gelen ARI değeri. :: 0
+Sunumun sınıflandırma bake-off'u için sloganı: "Modeli veri kümesi seçer. ___ değil." :: Moda
+Sunumun t-SNE ve UMAP kullanımına verdiği tek kelimelik kart başlığı. :: Görselleştir (Visualize)
+## 200
+load_diabetes() veri kümesindeki satır sayısı. :: 442
+load_breast_cancer() veri kümesindeki satır sayısı. :: 569
+load_digits() veri kümesindeki satır sayısı. :: 1797
+Çözümlü örnekler başlık slaytının saydığı veri kümesi sayısı. :: 4
+Çözümlü örnekler sunumunun veri kümeleri üzerinde çalıştırdığı model sayısı. :: 18
+Sunuma göre her örneğin çalışmasının yaklaşık süresi. :: Yaklaşık 10 saniye
+Sunumda diyabet veri kümesinde düz doğrusal regresyonun test R² değeri. :: 0.393
+Sunumda diyabet veri kümesinde doğrusal regresyonun ortalama mutlak hatası. :: 44.6
+Her seferinde ortalamayı tahmin eden bir modelin test R² değeri. :: 0.000
+0.393'lük R², doğrusal modelin değişkenliğin yaklaşık bu kadarını açıkladığı anlamına gelir. :: Yaklaşık %39
+Sunumun 'tasmalı doğrusal regresyon' dediği iki doğrusal model. :: Ridge ve Lasso
+Sunumda gereksiz katsayıları tam sıfıra küçültebilen sklearn sınıfı. :: Lasso
+Ridge ve Lasso'da katsayıların ne kadar güçlü küçültüleceğini belirleyen parametre. :: alpha
+Lasso gereksiz özellikleri attığı için bu tür bir araç olarak da işe yarar. :: Özellik seçici
+Özelliklerin karesini ve çapraz çarpımlarını oluşturan sklearn sınıfı. :: PolynomialFeatures
+Tek bir ağaç için sklearn regresör sınıfı. :: DecisionTreeRegressor
+Tek bir ağaç için sklearn sınıflandırıcı sınıfı. :: DecisionTreeClassifier
+Ağacın büyüyebileceği bölme seviyesi sayısını sınırlayan parametre. :: max_depth
+Sunumun hem regresyon hem sınıflandırma slaytlarında rastgele orman ve boosting'e verdiği kart başlığı. :: En iyi varsayılan güç (Best default power)
+Kaç komşu kullanılacağını belirleyen k-NN parametresi. :: n_neighbors
+Sunumun Lasso için print((l.coef_ != 0).sum()) satırının yanına yazdığı yorum. :: fewer than 10 (ondan az)
+k-en yakın komşu için sklearn regresör sınıfı. :: KNeighborsRegressor
+k-en yakın komşu için sklearn sınıflandırıcı sınıfı. :: KNeighborsClassifier
+Lojistik regresyon için sklearn sınıfı. :: LogisticRegression
+Destek vektör sınıflandırıcısı için sklearn sınıfı. :: SVC
+Gauss Naive Bayes için sklearn sınıfı. :: GaussianNB
+Rastgele orman sınıflandırıcısı için sklearn sınıfı. :: RandomForestClassifier
+Gradyan artırma (gradient boosting) regresörü için sklearn sınıfı. :: GradientBoostingRegressor
+Sunumda kullanılan hiyerarşik kümeleme için sklearn sınıfı. :: AgglomerativeClustering
+KMeans ve DBSCAN sınıflarını barındıran sklearn modülü. :: sklearn.cluster
+PCA sınıfını barındıran sklearn modülü. :: sklearn.decomposition
+RandomForestClassifier ve IsolationForest sınıflarını barındıran sklearn modülü. :: sklearn.ensemble
+TSNE sınıfını barındıran sklearn modülü. :: sklearn.manifold
+Düzeltilmiş Rand İndeksini hesaplayan sklearn fonksiyonu. :: adjusted_rand_score
+Küme sayısını belirleyen KMeans parametresi. :: n_clusters
+Sunumun DBSCAN kullanım alanına verdiği kart başlığı. :: Düzensiz + gürültü
+Sunumun hiyerarşik kümeleme kullanım alanına verdiği kart başlığı. :: Bilinmeyen sayı
+PCA'da tutulacak yeni eksen sayısını belirleyen parametre. :: n_components
+IsolationForest'ta beklenen anomali oranını veren parametre. :: contamination
+Sunumda meme kanseri verisinde lojistik regresyonun test doğruluğu. :: %95.9
+Meme kanseri test kümesinde her zaman çoğunluk sınıfını tahmin etmenin doğruluğu. :: %62.6
+Sunumda meme kanseri verisinde rastgele ormanın test doğruluğu. :: %95.3
+Sunumda meme kanseri verisinde Gauss Naive Bayes'in test doğruluğu. :: %92.4
+Sunumda rakam görüntülerinde SVC'nin, tüm modellerin en iyisi olan test doğruluğu. :: %98.1
+Meme kanseri verisinde derinliği 3 olan karar ağacının, oradaki en zayıf sınıflandırıcının test doğruluğu. :: %90.1
+Etiket kullanmadan rakamlarda 10 kümeli k-Means'in ARI değeri. :: 0.666
+Sunumda iki hilal (moons) verisinde DBSCAN'in ARI değeri. :: 1.000 (mükemmel)
+Sunumda iki hilal (moons) verisinde k-Means'in ARI değeri. :: 0.234
+Sunumda Isolation Forest'ın 20 nadir vakadan yakaladığı sayı. :: 12
+Sunuma göre SVM ve k-NN'nin sınıflandırma bake-off'unu kazandığı veri türü. :: Görüntü verisi (rakam pikselleri)
+## 300
+Sunumda sınırsız bir DecisionTreeRegressor'ın diyabet test kümesindeki R² değeri. :: −0.133
+Negatif test R² değeri, modelin bundan daha kötü olduğu anlamına gelir. :: Her zaman ortalamayı tahmin etmek
+max_depth=3 ayarlandıktan sonra diyabet ağacının R² değeri. :: 0.188
+Sunumda diyabet verisinde PolynomialFeatures(2) artı doğrusal regresyonun test R² değeri. :: 0.225
+Sunuma göre 2. derece PolynomialFeatures'ın diyabetin 10 özelliğinden ürettiği özellik sayısı. :: 65
+Sunumun 3. derecenin diyabetin 10 özelliğinden üreteceği konusunda uyardığı özellik sayısı. :: 285
+Diyabet verisindeki polinom regresyon sonucu, sunumun bu sorun için çözümlü örneğidir. :: Aşırı öğrenme (overfitting)
+Sunumda diyabet verisinde Ridge(alpha=1.0) modelinin test R² değeri. :: 0.365
+Sunumda diyabet verisinde Lasso(alpha=0.1) modelinin test R² değeri. :: 0.388
+Sunuma göre Ridge ve Lasso'nun diyabette düz doğrusal regresyonun biraz altında kalmasının nedeni. :: Yalnızca 10 özellik var, önlenecek aşırı öğrenme az
+Sunumda diyabet verisinde 200 ağaçlı RandomForestRegressor'ın test R² değeri. :: 0.316
+Sunumda diyabet verisinde GradientBoostingRegressor'ın test R² değeri. :: 0.281
+Sunumda diyabet verisinde 5 komşulu, ölçeklenmiş KNeighborsRegressor'ın test R² değeri. :: 0.243
+Her zaman ortalama diyabet ilerlemesini tahmin etmenin ortalama mutlak hatası. :: 59.5
+Sunumun regresyon bake-off'u sonrası kuralı: baseline olmadan bu puanın iyi olup olmadığını bilemezsiniz. :: 0.316
+Diyabette test R²'ye göre sıralandığında doğrusal regresyondan sonra ikinci sıradaki model. :: Lasso (0.388)
+Regresyon bake-off'unda test R²'ye göre en kötü model. :: Sınırsız karar ağacı (−0.133)
+Sunumda meme kanseri verisinde gradient boosting'in test doğruluğu. :: %93.6
+Sunumda meme kanseri verisinde SVC'nin test doğruluğu. :: %95.3
+Sunumda meme kanseri verisinde 5 komşulu, ölçeklenmiş k-NN'nin test doğruluğu. :: %94.7
+Sunumda ölçeklenmemiş rakam piksellerinde 5 komşulu k-NN'nin test doğruluğu. :: %98.0
+Sunumda rakam veri kümesinde GaussianNB'nin test doğruluğu. :: %84.8
+Meme kanseri verisinde sınırsız bir karar ağacının, derinlik 3'ten iyi olmayan test doğruluğu. :: %90.6
+Rakamlarda bu iki model yaklaşık %84'e düşer, liderlerin on puandan fazla gerisinde kalır. :: Naive Bayes ve tek karar ağacı
+Sunumda iris verisinde 3 kümeli AgglomerativeClustering'in ARI değeri. :: 0.731
+Sunumda iris verisinde hiyerarşik kümelemeyle neredeyse berabere kalan k-Means'in ARI değeri. :: 0.730
+Sunuma göre iris verisinde hiyerarşik kümelemenin k-Means'e karşı gerçek avantajı. :: Bedavaya elde ettiğiniz ağaç (dendrogram)
+2 bileşenli PCA'nın koruduğu rakam değişkenliği oranı. :: %28.5
+10 bileşenli PCA'nın koruduğu rakam değişkenliği oranı. :: %73.8
+20 bileşenli PCA'nın koruduğu rakam değişkenliği oranı. :: %89.4
+30 bileşenli PCA'nın koruduğu rakam değişkenliği oranı. :: %95.9
+40 bileşenli PCA'nın koruduğu rakam değişkenliği oranı. :: %98.8
+Her bileşenin açıkladığı varyans oranını veren PCA niteliği. :: explained_variance_ratio_
+PCA slaytına göre 64 özelliğin tamamıyla lojistik regresyonun rakamlardaki doğruluğu. :: %97.2
+PCA ile 20 bileşene indirildikten sonra lojistik regresyonun rakamlardaki doğruluğu. :: %95.2
+Sunumdaki Isolation Forest verisinde sıradan satır sayısı. :: 357
+Sunumdaki 377 satırda Isolation Forest'ın verdiği yanlış alarm sayısı. :: 8
+377 satırlık anomali verisinde her seferinde "normal" demenin doğruluğu. :: %94.7
+Sunumun IsolationForest'a verdiği contamination değeri. :: 0.053
+Hangi sütunların önemli olduğunu söyleyen rastgele orman niteliği. :: feature_importances_
+Sunumda bir karar ağacını okunabilir metin kuralları olarak yazdıran sklearn fonksiyonu. :: export_text
+Etiketlerin yanı sıra olasılıklara da ihtiyacınız varsa ayarlamanız gereken SVC seçeneği. :: probability=True
+Sunumdaki meme kanseri bölmesinin test_size ve random_state dışında verdiği ek argüman. :: stratify=b.target
+Sunumdaki her bölme ve modelde kullanılan random_state değeri. :: 0
+DBSCAN örneğinde kullanılan make_moons gürültü düzeyi. :: 0.06
+DBSCAN örneğinde make_moons ile üretilen nokta sayısı. :: 300
+Sunumda hilaller için DBSCAN'de kullanılan eps değeri. :: 0.25
+Sunumun t-SNE'ye verdiği rakam görüntüsü sayısı. :: 600
+Rakam piksel değerleri 0'dan buna kadar uzanır. :: 16
+Sunuma göre rakamlarda k-NN'nin StandardScaler olmadan çalışmasının nedeni. :: Tüm pikseller zaten aynı ölçekte (0 ile 16 arası)
+## 400
+Sunumdaki hilallerde DBSCAN ile k-Means arasındaki ARI farkı. :: 0.766 (1.000 eksi 0.234)
+Meme kanserinde lojistik regresyon (%95.9) ile derinlik 3 ağaç (%90.1) arasındaki doğruluk farkı. :: 5.8 puan
+Sunumun hem meme kanseri hem rakamlar üzerinde çalıştırdığı sınıflandırıcı sayısı. :: Altı
+Diyabette Lasso (0.388) ile Ridge (0.365) arasındaki R² farkı. :: 0.023
+Sunumdaki kodun Lasso'nun tuttuğu özellik sayısı için yazdırdığı ve bunun gösterdiği. :: 10'dan az; Lasso bazı gereksiz özellikleri attı
+PolynomialFeatures(2) diyabeti 10'dan 65 özelliğe çıkardı. Kaç özellik ekledi? :: 55
+Sunumun diyabette uyardığı 3. derece polinom özellik sayısı ile satır sayısı oranı. :: 442 satıra 285 özellik
+Diyabet ağacını derinlik 3'te sınırlamak test R² değerini −0.133'ten bu kadar iyileştirir. :: 0.321 (0.188'e)
+Sunuma göre sınırsız regresyon ağacının sıfırın altında puan almasının nedeni. :: Eğitim kümesini ezberledi (saf yapraklar) ve genel bir şey öğrenmedi
+Sunumun diyabette ormana rağmen düz çizgiyi tercih etmek için verdiği iki neden. :: Daha hızlı ve açıklaması daha kolay (ve daha yüksek puan aldı)
+StandardScaler olmadan k-NN bu yüzden başarısız olur. :: Ham sayıları en büyük olan özellik mesafeye hâkim olur
+Sunumun max_iter çok küçükse lojistik regresyon hakkındaki uyarısı. :: Yakınsamaz, uyarı verir ve erken durur
+Sunumun meme kanserinde LogisticRegression'a verdiği max_iter değeri. :: 5000
+Sunumda meme kanserindeki RandomForestClassifier'ın n_estimators değeri. :: 300
+Sunumda diyabetteki RandomForestRegressor'ın n_estimators değeri. :: 200
+Sunumdaki taramada rakam değişkenliğinin %70'inden fazlasını koruyan ilk PCA bileşen sayısı. :: 10 (%73.8)
+Sunumun SVC(probability=True) ifadesinden bahsetmesinin nedeni. :: SVC varsayılan olarak olasılık vermez
+Sunuma göre derinlik 3 ağacın diyabette doğruluk için hâlâ çözüm olmamasının nedeni. :: 0.188'i hâlâ doğrusal regresyonun 0.393'ünün altında
+Sunumun orman yerine sığ ağaç kullanma zamanı hakkındaki tavsiyesi. :: Bir insanın okuyup savunabileceği kurallara ihtiyacınız olduğunda
+Sunumdaki k-Means rakam kodunda, rakam sınıflarına uyan n_clusters değeri. :: 10
+DBSCAN örneğinde rakip k-Means'e verilen n_clusters değeri. :: 2
+Sunumun örneklerinde KMeans'e verdiği n_init değeri. :: 10
+Sunuma göre Naive Bayes'in meme kanserinde geride kalmasının nedeni. :: 30 tümör ölçümü birlikte hareket eder, bağımsızlık bozulur
+Sunumun Naive Bayes'i baseline olarak önerdiği problem türü. :: Metin sınıflandırma ve spam filtreleme
+Sunuma göre k-NN'nin maliyet dezavantajı. :: Tüm iş tahmin anındadır, saklanan her satırla karşılaştırır
+Sunuma göre SVM'nin ölçeklenme dezavantajı. :: Birkaç on bin satırı geçince ciddi şekilde yavaşlar
+Sunumun adını verdiği hiyerarşik kümeleme dezavantajı. :: Her çifti karşılaştırır, bu yüzden büyük veride kötü ölçeklenir
+Sunumun adını verdiği iki DBSCAN dezavantajı. :: eps'e duyarlıdır; yoğunluk değiştiğinde zorlanır
+Sunumun uyardığı iki k-Means varsayımı. :: k önceden seçilir; kümeler yuvarlak ve benzer boyuttadır
+k-Means'in hilalleri kötü bölmesinin nedeni. :: Hilaller yuvarlak değildir, bu yüzden onları ortadan ikiye keser
+Sunumun adını verdiği PCA dezavantajı. :: Yeni eksenler orijinallerin karışımıdır, fiziksel anlamları yoktur
+Sunumdan iki t-SNE uyarısı. :: Kümeler arasındaki boşluklar anlamsızdır; yerleşim seed ile değişir
+Sunumun t-SNE çıktısı için verdiği kural. :: Üzerinde asla model eğitme
+Isolation Forest'ın arkasındaki fikir. :: Nadir noktalar rastgele bölmelerle daha az adımda yalıtılır
+377 anomali satırından, contamination ayarına uyan nadir vaka oranı. :: Yaklaşık %5.3 (377'de 20)
+Sunumun Isolation Forest'ın 20'de 12'sini %94.7 doğruluktan daha yararlı bulmasının nedeni. :: 'Her zaman normal' hiçbirini yakalamaz; bu 12 nadir vaka yakalar
+Sunumda Isolation Forest'ın 20 nadir vakadan yakaladığı oran, yüzde olarak. :: %60
+Sunumun sınıflar dengesizken doğruluk yerine kullanılmasını söylediği iki metrik. :: Kesinlik ve duyarlılık (precision ve recall)
+Gerçekten hiç etiketiniz yokken sunumun kümeleri değerlendirmek için tavsiyesi. :: Onları çizin ve bir alan uzmanına sorun
+Sunumun hilallerdeki k-Means'ten çıkardığı üç kelimelik ders: "Always ___ ___ ___." :: Plot the clusters (kümeleri her zaman çiz)
+Sunumun 5. dersi: "Choose the ___ before the model." (Modelden önce ___ seç.) :: Metric (metrik)
+Sunumun 2. ders başlığı: "Complexity can score ___ ___." (Karmaşıklık ___ puan alabilir.) :: Below zero (sıfırın altında)
+Sunumun 4. ders başlığı: "The wrong tool fails ___." (Yanlış araç ___ başarısız olur.) :: Quietly (sessizce)
+Altı sınıflandırıcıdan, sunumun tamamen yazdırıp uzman olmayan birine verebilirsiniz dediği. :: Karar ağacı
+Sunumun tek bir ağaç için uyardığı kararsızlık. :: Birkaç satırı değiştirin, tüm yapı değişebilir
+Sunuma göre yorumlanabilir bir ağacın tercih edildiği üç ortam. :: Düzenleyiciler, güvenlik raporları ve tez savunmaları
+Rakamlarda SVC ile GaussianNB arasındaki doğruluk puanı farkı. :: 13.3 (98.1 eksi 84.8)
+Diyabette doğrusal regresyon ile rastgele orman arasındaki test R² farkı. :: 0.077 (0.393 eksi 0.316)
+Sunumdaki Alıştırma 02, k-NN pipeline'ından bu adımı kaldırıp sonucu açıklamanızı ister. :: StandardScaler
+Alıştırma 01, random_state değerini bu değere değiştirip kazananın değişip değişmediğine bakmanızı ister. :: 1
+## 500
+Sunumda bunlardan hangisi diyabette doğrusal regresyonu geçti: Ridge, Lasso, orman, boosting, polinom, k-NN, ağaç? :: Hiçbiri
+Sunumun özetine göre en basit model olarak "iki kez kazanan" iki model. :: Doğrusal regresyon ve lojistik regresyon
+R²'ye göre sunumdaki orman, boosting, k-NN ve polinom sonuçlarını diyabette en iyiden en kötüye sıralayın. :: Orman 0.316, boosting 0.281, k-NN 0.243, polinom 0.225
+Doğrusaldan (0.393) 2. derece polinoma (0.225) test R² düşüşünün orijinale oranı. :: Yaklaşık %43 (neredeyse yarısı)
+Meme kanserinde lojistik regresyonun çoğunluk sınıfı baseline'ına karşı puan cinsinden doğruluk üstünlüğü. :: 33.3 (95.9 eksi 62.6)
+Meme kanserinde çoğunluk tahmini %62.6, en zayıf sınıflandırıcı %90.1 alıyor. En zayıf olan kaç puan farkla yine de kazanıyor? :: 27.5
+12 isabet ve 8 yanlış alarm verildiğine göre, 377 anomali satırından Isolation Forest toplam kaçını işaretler? :: 20
+Sunumdaki örnekte Isolation Forest'ın kaçırdığı nadir vaka sayısı. :: 8
+12 isabet, 8 kaçırma ve 8 yanlış alarm verildiğine göre sunumdaki Isolation Forest'ın 377 satırdaki doğruluğu. :: Yaklaşık %95.8 (377'de 361)
+Sunumdaki %94.7'lik "her zaman normal" doğruluğunun işe yaramamasının nedeni. :: Sıfır nadir vaka yakalar
+377 satırlık anomali verisinde contamination=0.053'e karşılık gelen satır sayısı. :: Yaklaşık 20
+Sunumdaki DBSCAN kodunda DBSCAN'e verilen iki ayar. :: eps=0.25 ve min_samples=5
+Sunumun k-Means'in hilallerde ARI 0.234 ile 'iyi göründüğünü' söylemesinin nedeni. :: Makul görünüyor ama tahmin etmekten zar zor daha iyi
+k-Means hiç etiket kullanmadığı hâlde sunum rakamlarda k-Means'i ARI ile nasıl puanlayabildi? :: Gerçek rakamlar zaten biliniyordu, onlarla karşılaştırdı
+Sunumdaki taramada rakam varyansının en az %95'ini koruyan en küçük PCA bileşen sayısı. :: 30 (%95.9)
+64'ten 20 bileşene PCA, orijinal özellik sayısının yaklaşık bu kadarını tutar. :: Yaklaşık üçte biri (20/64 ≈ %31)
+Rakamlarda 20'den 40 PCA bileşenine geçince kazanılan ek varyans. :: 9.4 puan (%89.4'ten %98.8'e)
+Sunumun PCA dersi: 64'ten 20 özelliğe inmek lojistik regresyona bu kadar doğruluk puanına mal oldu. :: Yaklaşık 2 (%97.2'den %95.2'ye)
+Meme kanserinde orman %95.3 ile SVC'ye eşit; rakamlarda SVC GaussianNB'yi geçiyor. Hangi model iki bake-off'ta da lider oldu? :: Hiçbiri: tablo verisini lojistik, görüntüleri SVC kazandı
+Sunuma göre ham piksellerle k-NN'nin rakamlarda neredeyse kazanmasının nedeni. :: Aynı rakamın iki görüntüsü piksel piksel gerçekten birbirine yakındır
+3. derse göre görüntü verisinde yaklaşık on puan önde olan iki model. :: SVM ve k-NN
+Sunumun 4. dersindeki sayısal karşıtlık: hilallerde DBSCAN ve k-Means ARI değerleri. :: 1.000'e karşı 0.234
+Meme kanserinde sınırsız sınıflandırma ağacı %90.6, derinlik 3 ise %90.1 aldı. Ders nedir? :: Ek derinlik neredeyse hiçbir şey kazandırmadı ama okunabilirliği bozdu
+Sunumdaki 18 modelden "model değil, puan yok" olarak listelenen. :: t-SNE (ve UMAP)
+Sunumun denetimsiz sonuçları değerlendirmenin "farklı bir beceri" olduğunu söylemesinin nedeni. :: Etiket yoktur ve doğruluk puanı yoktur
+Bir kümeleme problemi için tesadüfen etiketleriniz varsa sunumun yapmanızı söylediği. :: Kümeleri onlara göre puanlayın (ör. ARI ile)
+Bir k-NN pipeline'ından StandardScaler'ı kaldırmak, özellikler bu niteliğe sahipse çoğunlukla zarar verir. :: Çok farklı ölçeklerdedir; en büyüğü mesafelere baskın gelir
+Sunumun meme kanserinde StandardScaler ile pipeline'a sardığı sınıflandırıcılar. :: Lojistik regresyon, SVC ve k-NN
+Sunumda lojistik, orman, SVC ve k-NN'yi meme kanseri doğruluğuna göre en iyiden başlayarak sıralayın. :: Lojistik 95.9; orman ve SVC 95.3; k-NN 94.7
+Sunuma göre SVC için ölçekleme budur. :: Zorunlu
+RandomForest, LogisticRegression, SVC ve k-NN'den sunumun meme kanserinde ölçekleme olmadan çalıştırdığı. :: RandomForest (ağaçlar ölçekleme gerektirmez)
+Sunumun 'ikisi de tek ağacın aşırı öğrenmesini düzeltir' dediği iki diyabet modeli. :: Rastgele orman ve gradient boosting
+Rakam görüntülerinde bake-off grafiğinin Naive Bayes'in hemen altında en düşük gösterdiği model. :: Tek karar ağacı (yaklaşık %84)
+Meme kanserinden rakamlara geçerken Naive Bayes %92.4'ten %84.8'e, SVC %95.3'ten %98.1'e gidiyor. Değişim nedir? :: SVC birinciliğe yükselir; Naive Bayes en alta yakın düşer
+Sunumun meme kanserinde geride kalmasına rağmen Naive Bayes'in yine de yararlı olduğunu söylemesinin nedeni. :: Neredeyse anında eğitilir; satırların onda biriyle çalışır
+k-Means'in rakamlar için n_clusters=10'a ihtiyaç duyup DBSCAN'in böyle bir sayıya ihtiyaç duymamasının nedeni. :: k-Means k'yi önceden seçmeli; DBSCAN kümeleri yoğun bölgeler boyunca büyütür
+Rakamlarda 64'ten 20 bileşene PCA: kaç özellik atılır ve ne kadar doğruluk kaybedilir? :: 44 özellik; yaklaşık 2 puan (%97.2'den %95.2'ye)
+Sunumun Isolation Forest'ın contamination ayarı hakkındaki uyarısı. :: Onu sizin vermeniz gerekir ve sonuç onunla birlikte değişir
+Sunumun 3. bölüm slaytındaki üç 'tuzak' sayı. :: %94.7 doğruluk, 0.234 ARI ve puanı olmayan bir t-SNE resmi
+Sunumdaki t-SNE çağrısında kullanılan perplexity. :: 30
+Sunumdaki t-SNE çağrısında kullanılan init ayarı. :: 'pca'
+Sunumun 600 rakamda t-SNE için bildirdiği yaklaşık süre. :: Yaklaşık 1.7 saniye
+Sunumdaki TSNE çağrısının kullandığı, gömmeyi (embedding) tek adımda uydurup döndüren metot. :: fit_transform
+Rakam veri kümesinin diyabetten kaç kat fazla satırı olduğu, bir ondalık basamakla. :: Yaklaşık 4.1 (1797 / 442)
+Diyabette sınırsız ağaç (−0.133) ile doğrusal regresyon (0.393) arasındaki R² farkı. :: 0.526
+Sunumun özetindeki 1. ders başlığı: 'En basit model ___ kazandı'. :: İki kez
+Sunumun regresyon, sınıflandırma ve kümeleme için kullandığı veri kümeleri. :: Diyabet; meme kanseri ve rakamlar; rakamlar, iris ve hilaller (moons)
+Sunumun regresyon bake-off'undaki, hepsi aynı ayrılmış %30'da puanlanan model sayısı. :: 6
+Alıştırma 03, rakamlarda lojistik regresyon doğruluğunu buna karşı çizmenizi ister. :: PCA bileşen sayısı
+Alıştırma 04, kendi alanınızdaki bir problem için bu üç şeyi belirtmenizi ister. :: Aile, metrik ve başlangıç modeli

@@ -1,0 +1,261 @@
+# Urdu for geen2211-4ml-1-regression.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: ML: لکیری ریگریشن (Linear Regression)
+## 100
+linear regression میں ناپی گئی قدر اور لکیر کی پیش گوئی کردہ قدر کے درمیان فرق۔ :: Residual (باقیہ)
+regression کا وہ طریقہ جو اس لکیر کو چنتا ہے جس کے residuals کے مربعوں کا مجموعہ سب سے کم ہو۔ :: Least squares (کم از کم مربعات)
+لکیر کی مساوات y = mx + c میں کون سا حرف ڈھلان (slope) کو ظاہر کرتا ہے؟ :: m
+لکیر کی مساوات y = mx + c میں کون سا حرف intercept کو ظاہر کرتا ہے؟ :: c
+fitted لکیر پر x کی ہر اکائی کے بدلے y کتنا بدلتا ہے، اسے کیا کہتے ہیں؟ :: ڈھلان (slope)
+وہ مقام جہاں fitted لکیر x = 0 کو کاٹتی ہے۔ :: Intercept (مقطع)
+stress-strain لکیر کی ڈھلان سے ملنے والی مادّی خاصیت۔ :: Young's modulus (E)
+0 سے 1 تک کا وہ عدد جو بتاتا ہے کہ fitted لکیر ڈیٹا کے اتار چڑھاؤ کا کتنا حصہ واضح کرتی ہے۔ :: R² (R-squared)
+fitted لکیر سے ناپے گئے نقاط کے درمیان کسی قدر کی پیش گوئی کرنا۔ :: Interpolation (درون یابی)
+fitted لکیر سے ناپی گئی حد سے باہر کسی قدر کی پیش گوئی کرنا۔ :: Extrapolation (برون یابی)
+interpolation اور extrapolation میں سے regression کا سبق کسے محفوظ کہتا ہے؟ :: Interpolation
+وہ machine-learning ماڈل جسے سبق سب سے سادہ کہتا ہے: ڈیٹا میں سے گزرتی ایک سیدھی لکیر۔ :: Linear regression
+Python میں سیدھی لکیر fit کرنے کے لیے scikit-learn کی class۔ :: LinearRegression
+scikit-learn کا وہ module جس سے LinearRegression کو import کیا جاتا ہے۔ :: sklearn.linear_model
+scikit-learn کا وہ method جو دیے گئے ڈیٹا کے لیے بہترین لکیر ڈھونڈتا ہے۔ :: .fit()
+scikit-learn کا وہ method جو fitted لکیر سے کسی نئے سوال کا جواب دیتا ہے۔ :: .predict()
+fitted LinearRegression کی وہ attribute جس میں ڈھلان ہوتی ہے۔ :: coef_
+fitted LinearRegression کی وہ attribute جس میں intercept ہوتا ہے۔ :: intercept_
+وہ MATLAB function جسے regression کا سبق لکیر fit کرنے کا فوری راستہ کہتا ہے۔ :: polyfit
+وہ MATLAB function جو لکیر fit کر کے مکمل شماریاتی خلاصہ print کرتا ہے۔ :: fitlm
+MATLAB کے polyfit(strain, stress, 1) میں 1 کا مطلب۔ :: درجہ 1، یعنی سیدھی لکیر
+machine learning میں ماڈل کا استعمال کردہ input متغیر، جیسے سبق میں strain۔ :: Feature
+machine learning میں ماڈل کا پیش گوئی کردہ output متغیر، جیسے سبق میں stress۔ :: Label (target)
+linear regression میں: residual = ناپی گئی قدر منفی ___۔ :: لکیر کی پیش گوئی کردہ قدر
+linear regression میں صفر residual کا مطلب ہے کہ اس نقطے پر لکیر یہ کرتی ہے۔ :: ٹھیک اس نقطے سے گزرتی ہے
+linear regression میں مثبت residual کا مطلب ہے کہ اس نقطے پر لکیر بہت ___ تھی۔ :: نیچے (Low)
+linear regression میں منفی residual کا مطلب ہے کہ اس نقطے پر لکیر بہت ___ تھی۔ :: اوپر (High)
+کسی لکیر کے residuals کو ایک score میں بدلنے کے لیے پہلے ان کا مربع لیتے ہیں، پھر یہ کرتے ہیں۔ :: ان سب کو جمع کرتے ہیں
+least squares میں بہترین لکیر وہ ہے جس کا score سب سے ___ ہو۔ :: کم
+اگر R² تقریباً 1 ہو تو نقاط تقریباً بالکل ___ ہوتے ہیں۔ :: لکیر پر
+regression کی چاروں خامیاں پکڑنے والی عادت: اپنے ناپے گئے نقاط کے اوپر یہ plot کریں۔ :: fitted لکیر
+regression کے سبق کی تنبیہ: "Correlation is not a ___." (باہمی تعلق ___ نہیں ہوتا) :: Mechanism (یہ سبب کا ثبوت نہیں)
+ایک اکیلی پیمائش جو باقی سب سے بہت دور ہو۔ :: Outlier (شاذ قدر)
+کتنے نقاط ہمیشہ کامل لکیر اور R² = 1 دیتے ہیں؟ :: دو
+سبق کے tensile test میں x-axis پر کون سی مقدار ہے؟ :: Strain
+سبق کے tensile test میں y-axis پر کون سی مقدار ہے؟ :: Stress
+سبق کے tensile test ڈیٹا میں stress کی اکائی۔ :: MPa (megapascals)
+سبق کے tensile test ڈیٹا میں کتنی پیمائشیں ہیں؟ :: چار
+regression code میں np کے نام سے import کی جانے والی Python library۔ :: NumPy
+regression کے سبق میں استعمال ہونے والا scikit-learn کا 442 مریضوں کا dataset۔ :: Diabetes dataset (load_diabetes)
+وہ آن لائن ذخیرہ جہاں سے Auto MPG اور Concrete والے lab datasets download ہوتے ہیں۔ :: UCI Machine Learning Repository
+regression lab میں download شدہ CSV پڑھنے کے لیے pd کے نام سے import کی جانے والی Python library۔ :: pandas
+regression lab کے code میں pandas کا وہ function جو download شدہ CSV file کو df میں پڑھتا ہے۔ :: pd.read_csv
+وہ MATLAB function جسے ___(mdl, 2.5) کی صورت میں لکھ کر fitlm ماڈل سے پیش گوئی لی جاتی ہے۔ :: predict
+"ماڈل fit کرنا" کا مطلب ہے score بمقابلہ slope والے منحنی کی یہ جگہ ڈھونڈنا۔ :: وادی کی تہہ (کم از کم نقطہ)
+residuals کا مربع لینے سے مثبت اور منفی غلطیاں یہ نہیں کر پاتیں۔ :: ایک دوسرے کو ختم (cancel) کرنا
+stress-strain fit کا مثالی intercept، کیونکہ strain نہ ہو تو stress بھی نہیں ہوتا۔ :: صفر
+scikit-learn کا وہ method جو fitted LinearRegression کے لیے R² لوٹاتا ہے۔ :: .score()
+برقی مثال میں درجۂ حرارت کے مقابلے میں resistance کی ڈھلان کا نام۔ :: Temperature coefficient (درجۂ حرارت کا ضریب)
+regression کے سبق کے مطابق ایک fit کے لیے Python code کی کتنی لائنیں درکار ہیں؟ :: تین
+اس plot کی fitted لکیر سے x = 4 پر y کی پیش گوئی کریں۔ {img:ml-fit-line.svg} :: 9
+اس plot میں fitted لکیر کی ڈھلان کیا ہے؟ {img:ml-fit-line.svg} :: 2
+اس plot میں fitted لکیر کا y-intercept کیا ہے؟ {img:ml-fit-line.svg} :: 1
+## 200
+residual کیا ہوگا جب ناپا گیا stress 420 MPa ہو اور لکیر 400 MPa بتائے؟ :: +20 MPa
+residual کیا ہوگا جب ناپا گیا stress 610 MPa ہو اور لکیر 618 MPa بتائے؟ :: −8 MPa
+residual −12 کا مربع۔ :: 144
+اس لکیر کا least-squares score جس کے residuals 0، 20، 10 اور 30 ہیں۔ :: 1400
+اس لکیر کا least-squares score جس کے residuals −6، +8، −8 اور +6 ہیں۔ :: 200
+سبق کے جدول کی امیدوار ڈھلانوں 200، 203، 206، 209 اور 212 میں سے سب سے کم score والی۔ :: 206
+لکیر stress = 200 × strain کے مطابق strain 3 پر stress کی پیش گوئی۔ :: 600 MPa
+سبق ڈھلان 206 سے strain 2.5 پر کتنے stress کی پیش گوئی کرتا ہے؟ :: 515 MPa
+سبق کی لکیر (ڈھلان 206، بغیر intercept) strain 40 پر کتنا stress بتاتی ہے؟ :: 8240 MPa
+سبق strain 40 پر 8240 MPa والی پیش گوئی کو کیوں رد کرتا ہے؟ :: یہ extrapolation ہے؛ steel اس سے بہت پہلے ٹوٹ جائے گا
+ڈھلان 200 والی لکیر کا strain 4 پر residual (ناپا گیا 830 MPa)۔ :: +30 MPa
+ڈھلان 206 والی لکیر کا strain 1 پر residual (ناپا گیا 200 MPa)۔ :: −6 MPa
+regression کا سبق residuals کو جمع کرنے سے پہلے ان کا مربع لینے کی پہلی وجہ کیا بتاتا ہے؟ :: تاکہ مثبت اور منفی غلطیاں ایک دوسرے کو ختم نہ کریں
+10 کی غلطی کا مربع 100 ہے؛ اکیلی 30 کی غلطی کا مربع کتنا ہوگا؟ :: 900
+regression کے سبق کے مطابق تقریباً 0.7 کے R² کا مطلب۔ :: ایک حقیقی رجحان، ساتھ حقیقی بکھراؤ
+regression کے سبق کے مطابق تقریباً 0.1 کے R² کا مطلب۔ :: تعلق بمشکل ہے؛ غالباً لکیر غلط انتخاب تھی
+MATLAB میں p = polyfit(x, y, 1) کے بعد p(1) میں کیا ہوتا ہے؟ :: ڈھلان (slope)
+MATLAB میں p = polyfit(x, y, 1) کے بعد p(2) میں کیا ہوتا ہے؟ :: Intercept
+fitlm ماڈل mdl کے لیے ڈیٹا، fitted لکیر اور confidence band بنانے والی MATLAB call۔ :: plot(mdl)
+سبق کے Python code میں strain array کے ساتھ اس کا کردار بتانے کے لیے لکھا گیا comment۔ :: # feature
+سبق کے Python code میں کبھی نہ ناپے گئے stress کے لیے model.predict کو دی گئی strain کی قدر۔ :: 2.5
+سبق کے Python code میں print(model.intercept_) کے ساتھ لکھا گیا comment۔ :: small, near zero
+سبق کے مطابق stress-strain fit میں بڑا intercept کس چیز سے خبردار کرتا ہے؟ :: calibration offset یا خراب dataset
+سبق کی diabetes مثال میں بیماری کی پیش رفت کے مقابلے میں fit کیا گیا feature۔ :: Body mass index (BMI)
+سبق BMI بمقابلہ diabetes کی پیش رفت کے لیے کتنا R² بتاتا ہے؟ :: 0.344
+سبق کے مطابق 0.344 جیسے کم R² کا اصل مطلب۔ :: دوسری چیزیں بھی اثر رکھتی ہیں؛ یہ نہیں کہ کوئی تعلق نہیں
+سبق tumour ڈیٹا میں mean area بمقابلہ mean radius کے لیے کتنا R² بتاتا ہے؟ :: 0.975
+سبق کے دوسرے dataset میں tumour کے area اور radius کا حقیقی تعلق۔ :: Quadratic: area = pi × radius²
+tumour area کو radius کے مربع کے مقابلے میں fit کرنے پر سبق کتنا R² بتاتا ہے؟ :: 0.998
+اچھے fit کے residuals plot کرنے پر کیسے نظر آنے چاہییں؟ :: بے ترتیب، کسی pattern کے بغیر
+سبق کے دوسرے حقیقی dataset میں tumour scans کی تعداد۔ :: 569
+Auto MPG میں گاڑی کے وزن بمقابلہ fuel economy کی ڈھلان کی متوقع علامت۔ :: منفی
+water–cement ratio بمقابلہ concrete کی مضبوطی کی ڈھلان کی علامت۔ :: منفی
+سبق کے مطابق ماحول کے درجۂ حرارت اور power plant کی پیداوار کا متوقع تعلق۔ :: سخت منفی، بہت کم بکھراؤ کے ساتھ
+Combined Cycle Power Plant dataset میں تقریباً کتنی قطاریں (rows) ہیں؟ :: تقریباً 10,000
+سبق کے مطابق Energy Efficiency dataset کس بات کو دکھانے کے لیے اچھا ہے؟ :: کئی features مل کر کسی ایک سے بہتر ہیں
+Young's modulus حاصل کرنے کے لیے stress-strain منحنی کا کون سا حصہ fit کرنا چاہیے؟ :: Elastic حصہ (yield سے پہلے)
+civil مثال میں strength بمقابلہ water–cement ratio کی منفی ڈھلان کیا ناپتی ہے؟ :: پانی کی ہر اضافی اکائی سے کتنی strength کم ہوتی ہے
+regression کے سبق کی پہلی خامی: ڈیٹا ___ نہیں ہے۔ :: سیدھا (Straight)
+outlier کے بارے میں سبق کا مشورہ۔ :: اس کی جانچ کریں؛ خاموشی سے delete نہ کریں
+diabetes dataset میں ہر مریض کی کتنی پیمائشیں ہیں؟ :: دس
+سبق میں Engineer C کی ڈھلان 212 والی لکیر کا مسئلہ۔ :: بہت ڈھلوان؛ ہر نقطے سے اوپر نکل جاتی ہے
+سبق میں Engineer A کی ڈھلان 200 والی لکیر کا مسئلہ۔ :: بہت ہموار؛ بعد کے نقاط سے نیچے رہتی ہے
+سبق کے مطابق computer ایک ایک ڈھلان آزمانے کے بجائے کیا کرتا ہے؟ :: براہِ راست کم از کم نقطہ حل کرتا ہے
+سبق کے مطابق کیا حقیقی پیمائشوں پر 0.35 کا R² ناکام تجربہ ہے؟ :: نہیں؛ یہ پھر بھی حقیقی اور مفید تعلق ہو سکتا ہے
+regression کے سبق کے وہ دو حقیقی datasets جو internet کے بغیر scikit-learn کے اندر load ہوتے ہیں۔ :: Diabetes اور tumour-scan dataset
+ڈھلان 203 والی لکیر کا strain 2 پر residual (ناپا گیا 420 MPa)۔ :: +14 MPa
+لکیر stress = 206 × strain کے مطابق strain 1.5 پر stress کی پیش گوئی۔ :: 309 MPa
+MATLAB میں fprintf('slope = %.1f\n', 206) کیا print کرتا ہے؟ :: slope = 206.0
+سبق کے مطابق fitlm ماڈل کے لیے disp(mdl) کون سی تین چیزیں دکھاتا ہے؟ :: Slope، intercept اور R-squared
+اس plot کی fitted لکیر سے x = 10 پر y کی پیش گوئی کریں۔ {img:ml-fit-line.svg} :: 21
+## 300
+نقاط (1, 3)، (2, 4) اور (3, 7) پر لکیر y = 2x کا least-squares score۔ :: 2 (residuals +1، 0، +1)
+سبق کے ڈیٹا پر ڈھلان 203 والی لکیر کا least-squares score، جس کے residuals −3، +14، +1، +18 ہیں۔ :: 530
+سبق کے ڈیٹا پر ڈھلان 209 والی لکیر کا least-squares score، جس کے residuals −9، +2، −17، −6 ہیں۔ :: 410
+(0, 1)، (1, 3) اور (2, 5) سے گزرنے والی least-squares لکیر کی ڈھلان اور intercept۔ :: ڈھلان 2، intercept 1
+سبق کے strains 1، 2، 3 اور 4 پر لکیر stress = 205 × strain کے residuals۔ :: −5، +10، −5، +10
+سبق کی چار tensile پیمائشوں پر لکیر stress = 205 × strain کا least-squares score۔ :: 250
+دو نقاط (1, 3) اور (3, 7) سے گزرنے والی لکیر کی ڈھلان اور intercept۔ :: ڈھلان 2، intercept 1
+fitted لکیر y = 2x + 1 کی x = 10 پر پیش گوئی۔ :: 21
+نقاط (1, 4)، (2, 6) اور (3, 10) کے لیے least squares کے لحاظ سے y = 3x اور y = 3x + 1 میں سے بہتر لکیر۔ :: y = 3x + 1 (score 1 بمقابلہ 2)
+لکیر stress = 206 × strain کی strain 3.5 پر پیش گوئی، اور کیا 1 سے 4 تک کے ڈیٹا کے لیے یہ interpolation ہے؟ :: 721 MPa؛ ہاں، interpolation
+ایک thermistor کو 20 °C اور 80 °C کے درمیان calibrate کیا گیا۔ 50 °C پر اس کی پڑھائی interpolation ہے یا extrapolation؟ :: Interpolation
+اس لکیر کا least-squares score جس کے residuals +3، −4، 0 اور +12 ہیں۔ :: 169
+x = 7 پر residual جب ناپی گئی قدر 75 ہو اور لکیر y = 10x + 5 ہو۔ :: 0 (لکیر ٹھیک اسی نقطے سے گزرتی ہے)
+calibration لکیر resistance = 0.5 × T + 80 پر T = 0 °C پر resistance کتنے ohms ہے؟ :: 80 Ω (intercept)
+regression میں residual کیا ہوگا جب لکیر 515 MPa بتائے مگر ناپا گیا 500 MPa ہو، اور اس کی علامت کیا بتاتی ہے؟ :: −15 MPa؛ وہاں لکیر بہت اوپر تھی
+strain کی فی اکائی 200 MPa ڈھلان والی لکیر میں strain 2 سے 3.5 تک پیش گوئی کردہ stress کتنا بڑھتا ہے؟ :: 300 MPa
+MATLAB میں بالکل y = 4x + 7 پر واقع نقاط پر p = polyfit(x, y, 1) کے بعد p(2) کی قدر۔ :: 7
+Python میں بالکل y = 3x + 2 پر واقع نقاط پر LinearRegression fit کرنے کے بعد model.coef_[0] کی قدر۔ :: 3
+LinearRegression().fit(X, y) کیا لوٹاتا ہے، جس سے اسے ایک ہی لائن میں جوڑا (chain) جا سکتا ہے؟ :: خود fitted ماڈل
+MATLAB میں بالکل R = 100 + 0.4t پر واقع resistance پیمائشوں پر p = polyfit(t, R, 1) چلایا گیا۔ p(1) کی قدر۔ :: 0.4
+مربع لینے سے 10 کی غلطی 100 بن جاتی ہے۔ 20 کی غلطی کیا بنے گی، اور وہ کتنے گنا بڑی ہے؟ :: 400؛ چار گنا بڑی
+residual plot میں U شکل کا pattern کیا بتاتا ہے؟ :: تعلق خمیدہ ہے؛ سیدھی لکیر غلط ہے
+tumour area کو کس feature کے مقابلے میں fit کریں کہ تعلق واقعی سیدھا ہو؟ :: Radius کا مربع
+'why this exists' والی slide کہتی ہے کہ بار بار کی پیمائشیں تھوڑی مختلف آتی ہیں۔ fitted لکیر اس noise کے ساتھ کیا کرتی ہے؟ :: noise کا اوسط نکال کر اسے ہٹا دیتی ہے
+1 سے 4 تک کے strains پر ناپے گئے ڈیٹا کے لیے strain 0.5 interpolation ہے یا extrapolation؟ :: Extrapolation (آزمائی گئی حد سے نیچے)
+جب ohms میں resistance کو °C میں درجۂ حرارت کے مقابلے میں fit کیا جائے تو ڈھلان کی اکائی۔ :: Ohms فی °C
+اگر ہر residual دگنا ہو جائے تو لکیر کے least-squares score کا کیا ہوتا ہے؟ :: چار گنا بڑا ہو جاتا ہے
+10 کے کتنے residuals مل کر 40 کے ایک residual جتنا مربع score بناتے ہیں؟ :: 16
+residuals +50 اور −50 کا least-squares score، جن کا سادہ مجموعہ صفر ہے۔ :: 5000
+سبق کا diabetes code BMI کے لیے m.coef_[0] میں کون سی ڈھلان بتاتا ہے؟ :: 949.4
+area بمقابلہ radius fit میں سبق درمیانے سائز کے tumours کا اوسط residual کتنا بتاتا ہے؟ :: −31
+R² = 0.975 والا tumour fit پھر بھی غلط کیوں ہے؟ :: اس کے residuals ایک pattern پر چلتے ہیں، بے ترتیب noise نہیں
+regression کے سبق کے مطابق دو چیزیں جو اونچا R² نہیں بتاتا۔ :: کیا یہ طبعی طور پر حقیقی ہے، یا آزمائی گئی حد سے باہر درست رہتا ہے
+دو نقاط والا fit جس کا R² = 1 ہو، کچھ کیوں نہیں بتاتا؟ :: دو نقاط ہمیشہ لکیر پر بالکل fit ہوتے ہیں
+سبق کے مطابق thermistor کی calibration لکیر کس کام آتی ہے؟ :: thermistor کو thermometer کی طرح پڑھنے کے لیے
+سبق کی ممکنہ لائنوں والی ٹیبل سے ڈھلان 206 کا مطلب، الفاظ اور اکائیوں میں۔ :: strain کے ہر 0.001 پر 206 MPa stress
+اگر سبق کے strains کو 1 سے 4 کے بجائے 0.001 سے 0.004 لکھا جائے تو fit کون سی ڈھلان بتائے گا؟ :: تقریباً 206,000 MPa (1000 گنا بڑی)
+اس resistance لکیر کی ڈھلان جو 10 °C پر 104 Ω سے 30 °C پر 112 Ω تک بڑھتی ہے۔ :: 0.4 Ω فی °C
+ایک لکیر water–cement ratio 0.4 پر concrete کی strength 30 MPa بتاتی ہے، ڈھلان −50 MPa فی اکائی ratio ہے۔ ratio 0.5 پر پیش گوئی۔ :: 25 MPa
+ایک لکیر چار پیمائشوں سے +10، −10، +10 اور −10 سے چوکتی ہے۔ اس کا least-squares score۔ :: 400
+سبق کی وہ MATLAB لائن جو p سے ڈھلان print کرتی ہے، جیسے slide پر لکھی ہے۔ :: fprintf('slope = %.1f\n', p(1))
+سبق کی امیدوار ڈھلانوں میں سے وہ دو جن کے scores 410 اور 530 ہیں۔ :: 209 (410) اور 203 (530)
+ایک اکیلی خراب پیمائش چار خامیوں میں سے کس کی مثال ہے؟ :: ایک خراب نقطہ لکیر کو کھینچ لیتا ہے
+سبق کے مطابق ایک خراب نقطہ least-squares لکیر کو کیوں کھینچ سکتا ہے؟ :: مربع بڑی غلطیوں کو سخت سزا دیتا ہے، اس لیے لکیر اس کی طرف کھسکتی ہے
+regression کے سبق کا پانچ جملوں والا خلاصہ یوں ختم ہوتا ہے: "Trust it between your data points. ___ them." (نقاط کے درمیان بھروسا کریں، ___) :: Doubt it beyond (ان سے باہر شک کریں)
+Auto MPG lab کے code میں df کا وہ column جو feature X کے طور پر استعمال ہوا۔ :: weight
+لکیر y = 1.5x + 2/3 کی x = 4 پر fitted قدر، دو اعشاریہ تک۔ :: 6.67
+سبق کے ڈیٹا پر ڈھلان 206 کا least-squares score، جبکہ ڈھلان 200 کا 1400 ہے۔ :: 200
+نئے مادّے کے لیے stress کو strain کے مقابلے میں fit کرتے ہوئے آپ کون سا طبعی مستقل ناپ رہے ہیں؟ :: اس کا Young's modulus
+least squares کس لکیر کو ترجیح دیتا ہے: residuals 0، 0، 0، 14 والی یا 6، 6، 6، 6 والی؟ :: 6، 6، 6، 6 والی لکیر (144 بمقابلہ 196)
+## 400
+strains 1–4 پر سبق کی پیمائشوں 200، 420، 610 اور 830 MPa پر لکیر stress = 207 × strain کا least-squares score۔ :: 210 (residuals −7، +6، −11، +2)
+strains 1، 2، 3 اور 4 پر لکیر stress = 208 × strain − 5 کے residuals۔ :: −3، +9، −9، +3
+سبق کے ڈیٹا پر لکیر stress = 208 × strain − 5 کے residuals کے مربعوں کا مجموعہ۔ :: 180
+سبق کے tensile ڈیٹا پر کس کا score کم ہے: stress = 206 × strain یا stress = 208 × strain − 5؟ :: 208 × strain − 5 (180 بمقابلہ 200)
+سبق کی چار tensile پیمائشوں پر لکیر stress = 210 × strain − 10 کا least-squares score۔ :: 200 (residuals 0، +10، −10، 0)
+لکیر stress = 208 × strain − 5 strain 2.5 پر کیا بتاتی ہے، جبکہ ڈھلان 206 والی لکیر 515 MPa بتاتی ہے؟ :: 515 MPa، بالکل وہی
+لکیر stress = 208 × strain − 5 کی strain 40 پر پیش گوئی۔ :: 8315 MPa
+Python میں بالکل y = 4x − 1 پر واقع نقاط پر fitted LinearRegression کے لیے model.predict([[3]])۔ :: 11
+مبدا سے گزرنے والی ڈھلانوں 100، 105 اور 110 میں سے نقاط (1, 104)، (2, 212) اور (3, 312) کے لیے least squares کے لحاظ سے بہترین۔ :: 105 (score 14)
+نقاط (1, 1)، (2, 3) اور (3, 2) پر y = 0.5x + 1 کے residuals اور score۔ :: −0.5، +1، −0.5؛ score 1.5
+(1, 1)، (2, 3)، (3, 2) پر y = x + 0.5 کا score، اور کیا یہ 1.5 score والی y = 0.5x + 1 سے بہتر ہے؟ :: 2.75؛ نہیں، یہ بدتر ہے
+نقاط (1, 2)، (2, 4)، (3, 6)، (4, 20): y = 2x کا score، اور وہ اکیلی پیمائش جو پورے score کی ذمہ دار ہے۔ :: 144، سارا (4, 20) سے
+لکیر stress = 208 × strain − 5 کی strain 4.5 پر پیش گوئی، اور کیا 1 سے 4 تک کے ڈیٹا کے لیے یہ interpolation ہے؟ :: 931 MPa؛ نہیں، extrapolation
+stopping-distance ڈیٹا پر fitted لکیر کم سے زیادہ رفتار تک residuals +12، −8، −9، +11 چھوڑتی ہے۔ یہ کیا بتاتا ہے؟ :: یہ pattern ہے، noise نہیں: ڈیٹا خمیدہ ہے، لکیر غلط ہے
+نقاط (−1, 1)، (0, 0) اور (1, 1) کے لیے کس کا score کم ہے: y = 0 یا y = 2/3؟ :: y = 2/3 (تقریباً 0.67 بمقابلہ 2)
+لکیر stress = 208 × strain − 5 کے residuals −3، +9، −9، +3 ہیں۔ 180 کے score کا زیادہ حصہ کن پیمائشوں سے آتا ہے؟ :: Strains 2 اور 3 (ہر ایک 81)
+diabetes fit میں ڈھلان m.coef_[0] = 949.4 ہے۔ اس کی علامت BMI اور بیماری کی پیش رفت کے بارے میں کیا بتاتی ہے؟ :: مثبت: زیادہ BMI، زیادہ پیش رفت
+resistance–temperature fit کی ڈھلان 0.4 Ω فی °C اور intercept 100 Ω ہے۔ 25 °C پر متوقع resistance۔ :: 110 Ω
+ایک test fit کی ڈھلان 70 MPa فی 0.001 strain اور intercept 0 ہے۔ strain 3 (×10⁻³) پر stress، اور کیا 1 سے 5 تک کے tests کے لیے یہ محفوظ ہے؟ :: 210 MPa؛ ہاں، interpolation
+ایک لکیر residuals +4، +4، +4، +4 چھوڑتی ہے۔ score کو صفر کرنے کے لیے لکیر کو کتنا اوپر اٹھانا ہوگا؟ :: 4
+سبق کے ڈیٹا پر ڈھلان 209 والی لکیر کی سب سے بری پیمائش اور اس کا residual مربع۔ :: Strain 3 (−17)، 289
+مبدا سے گزرنے والی لکیر کے لیے least-squares score کو ڈھلان کے مقابلے میں plot کرنے پر شکل۔ :: ایک وادی: U شکل کا منحنی جس کا ایک ہی کم ترین نقطہ ہے
+سبق کے ڈیٹا پر ڈھلان 212 کا score 1160 ہے۔ ڈھلان 215 کا score نکالیں اور بتائیں یہ وادی کی کس طرف ہے۔ :: 2450؛ ڈھلوان کنارے پر اور اوپر
+سبق کے fit میں بیماری کی پیش رفت کے اتار چڑھاؤ کا کتنا حصہ BMI واضح کرتا ہے؟ :: تقریباً 34%
+area بمقابلہ radius ڈیٹا پر سیدھی لکیر دونوں سروں پر نیچے کیوں رہتی ہے؟ :: حقیقت quadratic ہے (area = pi × radius²)، کبھی لکیر نہیں
+سبق میں چھوٹے، درمیانے اور بڑے radius کے لیے tumour ڈیٹا کے اوسط residuals۔ :: +39، −31، +33
+area بمقابلہ radius fit میں چھوٹے radius والے tumours کا سبق میں اوسط residual۔ :: +39
+'why this exists' slide کے وہ تین مسائل جن کا جواب ایک سیدھی لکیر fit کرنا ہے۔ :: خلا (gap)، مستقل (constant) اور noise
+وہ قدم جسے سبق "عادت" کہتا ہے: ہر fit کے بعد کیا کرنا چاہیے؟ :: ناپے گئے نقاط پر fitted لکیر plot کر کے دیکھیں
+E کو fit کرتے وقت mechanical engineer کو yield point کے بعد والے ڈیٹا کے ساتھ کیا کرنا چاہیے؟ :: اسے نکال دیں؛ yield کے بعد ڈیٹا سیدھا نہیں ہوتا
+fitlm والی ہی لکیر کا MATLAB راستہ، شماریاتی رپورٹ کے بغیر۔ :: polyfit(x, y, 1)
+سبق میں diabetes fit کا R² لینے کے لیے scikit-learn method کا نام اور argument۔ :: m.score(X, y)
+diabetes code میں X = d.data[:, [2]] کیا منتخب کرتا ہے؟ :: ہر مریض کا column 2، یعنی BMI کی پیمائش
+سبق کے diabetes code میں بیماری کی پیش رفت کس متغیر میں ہے؟ :: y (y = d.target)
+regression lab کے code میں Auto MPG file سے df بنانے والا مکمل دایاں حصہ۔ :: pd.read_csv("auto-mpg.csv").dropna()
+سبق اپنی پانچ امیدوار لکیروں میں 200 کو جیتنے والا score کیوں کہتا ہے؟ :: یہ column کے ہر دوسرے score سے کم ہے
+سبق کے ڈیٹا پر ڈھلان 212 کا least-squares score۔ :: 1160
+سبق کے ڈیٹا پر ڈھلان 212 والی لکیر کے residuals۔ :: −12، −4، −26، −18
+ہر نقطے سے گزرنے والے کامل fit کے residuals کے مربعوں کا مجموعہ۔ :: 0
+ہر نقطے پر بالکل fit ہونے والی لکیر کا R²۔ :: 1
+"وادی" والے plot میں، جس کے x-axis پر امیدوار ڈھلان ہے، y-axis پر کون سی مقدار ہے؟ :: Score (residuals کے مربعوں کا مجموعہ)
+اگر Auto MPG fit میں ڈھلان تقریباً −0.008 mpg فی pound آئے تو 1000 pounds اضافی وزن پر fuel economy میں تبدیلی۔ :: تقریباً 8 mpg کم
+صاف، calibrated test والے stress-strain fit میں intercept_ کا مطلب۔ :: صفر کے قریب کوئی قدر
+سبق کیوں کہتا ہے کہ ڈھلان رپورٹ کرنے سے پہلے ہمیشہ اسے اپنی اکائیوں میں بیان کریں؟ :: اگر ڈھلان کا کوئی طبعی مطلب نہ ہو تو شاید غلط چیز fit کی گئی
+سبق اپنے جدول میں ہاتھ سے کتنی امیدوار ڈھلانوں کا score نکالتا ہے؟ :: پانچ
+وہ strain جس پر لکیر stress = 208 × strain − 5 صفر stress بتاتی ہے، تین اعشاریہ تک۔ :: تقریباً 0.024
+(1, 4)، (2, 6)، (3, 8) اور (4, 10) سے گزرنے والی least-squares لکیر اور اس کا R²۔ :: y = 2x + 2، اور R² = 1
+نقاط (1, 2)، (2, 4) اور (3, 5) پر لکیر y = 1.5x + 0.5 کا least-squares score۔ :: 0.25
+نقاط (1, 1)، (2, 2)، (3, 2) اور (4, 3) پر لکیر y = 0.6x + 0.5 کے residuals۔ :: −0.1، +0.3، −0.3، +0.1
+لکیر stress = 217 × strain − 20 کے مطابق strain 2.5 پر stress کی پیش گوئی۔ :: 522.5 MPa
+## 500
+نقاط (1, 3)، (2, 6)، (3, 7)، (4, 10) کے لیے least squares سے کون سی لکیر جیتتی ہے: y = 2x + 1 یا y = 2x + 1.5؟ :: y = 2x + 1.5 (score 1 بمقابلہ 2)
+strains 1–4 پر stresses 210، 400، 620، 800 MPa: ڈھلان 200 اور 205 (بغیر intercept) کا score نکالیں۔ کون جیتتی ہے؟ :: ڈھلان 200 (500 بمقابلہ 550)
+سبق کے tensile ڈیٹا پر stress = 206 × strain + 2 اور 206 × strain − 2 کے least-squares scores۔ :: دونوں 216، بغیر intercept والے 200 سے بدتر
+سبق کے code کا comment model.coef_ کو 'your Young's modulus' کیوں کہتا ہے؟ :: coef_ fitted ڈھلان ہے، اور stress بمقابلہ strain کی ڈھلان ہی E ہے
+نقاط (1, 2)، (2, 4)، (3, 6)، (4, 20): y = 2x اور y = 5x − 4 کے scores۔ اس سے کیا ظاہر ہوتا ہے؟ :: 144 اور 46؛ ایک خراب نقطہ بہترین لکیر کو زیادہ ڈھلوان کر دیتا ہے
+y = 2x پر واقع نقاط میں ایک پیمائش (4, 20) کی وجہ سے y = 5x − 4 کا score y = 2x سے بہتر کیوں ہو جاتا ہے؟ :: مربع اس کی 12 والی اکیلی غلطی (144) کو بہت سخت سزا دیتا ہے
+x = 1 سے 5 تک y = x² کو لکیر y = 6x − 7 سے fit کرنے پر residuals کے مربعوں کا مجموعہ۔ :: 14
+x = 1، 2، 3، 4، 5 پر y = x² کے مقابلے میں y = 6x − 7 کے residuals۔ :: +2، −1، −2، −1، +2 (U شکل کا pattern)
+(−2, 4)، (−1, 1)، (0, 0)، (1, 1)، (2, 4) سے گزرتی ہموار لکیر y = 2 کے residuals کے مربعوں کا مجموعہ۔ :: 14
+(−2, 4)، (−1, 1)، (0, 0)، (1, 1)، (2, 4) کے لیے y = 2 اور y = x + 2 کے scores۔ کون سی لکیر بہتر ہے؟ :: 14 اور 24؛ y = 2 بہتر ہے
+سبق کے ڈیٹا پر مبدا سے گزرنے والی ڈھلان 206 کی لکیر کے residuals −6، +8، −8، +6 کا مجموعہ۔ :: 0
+ڈھلان 206 کے residuals −6، +8، −8، +6 ہیں؛ ڈھلان 203 strain 3 پر صرف +1 سے چوکتی ہے۔ سبق پھر بھی 206 کیوں چنتا ہے؟ :: اس کا کل score کم ہے، 200 بمقابلہ 530
+strain 4 پر ڈھلان 206 اور ڈھلان 212 کی پیش گوئیاں اور 830 MPa کے مقابلے میں ان کے residuals۔ :: 824 (+6) اور 848 (−18)
+سبق کے tensile ڈیٹا پر ڈھلان 207.5 (بغیر intercept) کا least-squares score۔ :: 237.5
+اگر سبق کی 830 MPa والی پیمائش 860 MPa ہوتی تو ڈھلان 206 والی لکیر کا نیا score۔ :: 1460 (آخری residual +36 ہو جاتا ہے)
+صرف (2, 420) اور (3, 610) سے گزرنے والی least-squares لکیر اور اس کا R²۔ :: ڈھلان 190، intercept 40، R² = 1
+(2, 420) اور (3, 610) سے گزرنے والے دو نقاطی fit کے بارے میں R² کیا بتاتا ہے؟ :: کچھ نہیں: دو نقاط ہمیشہ R² = 1 دیتے ہیں
+(2, 420) اور (3, 610) والی دو نقاطی لکیر کی strain 4 پر پیش گوئی، ناپے گئے 830 کے مقابلے میں۔ :: 800 MPa، residual +30
+نقاط (1, 3)، (2, 5)، (3, 8) کے لیے کس کا score کم ہے: y = 2.5x + 0.3 یا y = 2x + 1؟ :: y = 2.5x + 0.3 (0.17 بمقابلہ 1)
+نقاط (0, 0)، (1, 1)، (2, 2)، (10, 0): y = x اور ہموار لکیر y = 0.5 کے scores۔ :: 100 بمقابلہ 3؛ خراب پیمائش بہترین لکیر کو ہموار کر دیتی ہے
+نقاط (1, 10)، (2, 8)، (3, 6)، (4, 4) لکیر y = 12 − 2x پر ہیں۔ x = 2.5 اور x = 10 پر اس کی پیش گوئیاں، اور کس پر بھروسا کریں؟ :: 7 اور −8؛ 7 پر بھروسا (interpolation)
+ڈیٹا (1, 3)، (2, 5)، (3, 7) کے لیے لکیر y = 2x کا score، اور least-squares لکیر کا score۔ :: y = 2x کے لیے 3؛ y = 2x + 1 کے لیے 0
+(1, 3)، (2, 5) اور (3, 7) پر مبدا سے گزرنے والی لکیر y = 2.4x کا least-squares score۔ :: 0.44
+40 کی ایک غلطی بمقابلہ 10 کی چار غلطیاں: ان کے مربعوں کے مجموعے، اور score کسے زیادہ اہمیت دیتا ہے؟ :: 1600 بمقابلہ 400؛ 40 کی اکیلی غلطی کو
+سبق کی دوسری خامی کے مطابق اسی مربع لینے کا بنیادی نقصان۔ :: ایک خراب نقطہ پوری لکیر کو کھینچ سکتا ہے
+ایک fit سے stress = 210 × strain − 30 ملتا ہے۔ صفر strain پر اس کا stress، اور سبق اس کا کیا مطلب لیتا ہے؟ :: −30 MPa؛ ایک تنبیہ: calibration offset یا خراب ڈیٹا
+سبق کے ڈیٹا پر stress = 205 × strain + 5 اور stress = 205 × strain کے least-squares scores۔ :: دونوں 250
+مبدا سے گزرنے والی ڈھلانوں 205 اور 207 میں سے سبق کے tensile ڈیٹا پر کس کا score کم ہے، اور کتنا؟ :: 207، 40 سے (210 بمقابلہ 250)
+Engineer C کی ڈھلان 212 والی لکیر: strain 3 پر اس کا residual، اور سبق اسے بہت ڈھلوان کیوں کہتا ہے؟ :: −26 MPa؛ ہر residual منفی ہے، یہ سب سے اوپر نکل جاتی ہے
+tumour fit کے اوسط residuals چھوٹے، درمیانے اور بڑے radius کے لیے +39، −31، +33 ہیں۔ لکیر کہاں بہت اوپر ہے؟ :: درمیان میں (منفی residual کا مطلب بہت اوپر)
+diabetes کی ڈھلان 949.4 استعمال کر کے standardised BMI کے −0.1 سے +0.1 ہونے پر پیش رفت میں متوقع تبدیلی۔ :: تقریباً 190 زیادہ
+سبق کی وہ ایک Python لائن جو ماڈل بنا کر ایک ہی بار میں fit کرتی ہے۔ :: model = LinearRegression().fit(strain, stress)
+بالکل y = 206x پر واقع نقاط پر fitted LinearRegression سے predict([[0.5], [5]]) چلایا گیا۔ دونوں stresses، اور کیا 1 سے 4 کے ڈیٹا کے لیے یہ محفوظ ہیں؟ :: 103 اور 1030؛ دونوں extrapolation ہیں
+strain 2.5 پر سبق کی تین قدمی پیش گوئی: آپ کیا پوچھتے ہیں، لکیر کیا جواب دیتی ہے، آپ کیا رپورٹ کرتے ہیں؟ :: Strain 2.5؛ 206 × 2.5 = 515؛ 515 MPa ± بکھراؤ
+strain 40 پر ڈھلان 206 اور 212 کی لکیروں کی پیش گوئیوں میں کتنا فرق ہے، strain 2.5 کے مقابلے میں؟ :: strain 40 پر 240 MPa، strain 2.5 پر صرف 15 MPa
+سیدھی لکیر کے fit کے بارے میں R² کچھ بتا سکے، اس کے لیے کم از کم کتنے نقاط درکار ہیں؟ :: تین (دو ہمیشہ بالکل fit ہوتے ہیں)
+(1, 10)، (2, 8)، (3, 6)، (4, 4) کے لیے least-squares ڈھلان۔ :: −2
+(1, 10)، (2, 8)، (3, 6)، (4, 4) سے گزرنے والی least-squares لکیر کا intercept۔ :: 12
+وہ x جہاں y = 12 − 2x صفر بتاتی ہے، اور کیا x = 1 سے 4 کے ڈیٹا پر اسے استعمال کرنا محفوظ ہے؟ :: x = 6؛ نہیں، یہ extrapolation ہے
+سبق کی چار regression خامیاں، ترتیب سے۔ :: سیدھا نہیں؛ ایک خراب نقطہ؛ correlation، mechanism نہیں؛ بہت کم نقاط
+30 کی غلطی اور 10 کی غلطی کی مربع سزا کا تناسب۔ :: 9
+thermistor کی لکیر R = 2000 − 25T کو 10 °C سے 50 °C تک fit کیا گیا۔ 30 °C اور 90 °C پر اس کا resistance، اور کسے رد کریں؟ :: 1250 Ω اور −250 Ω؛ 90 °C رد کریں (extrapolation)
+ڈھلان 200 والی لکیر کے score کا کتنا حصہ اس کے اکیلے سب سے برے نقطے سے آتا ہے؟ :: 900 / 1400، تقریباً 64%
+سبق کے tensile ڈیٹا پر مبدا سے گزرنے والی ڈھلان کو 207 سے 208 کرنے پر score بڑھتا ہے یا گھٹتا ہے؟ :: بڑھتا ہے، 210 سے 280
+(1, 5)، (2, 5)، (3, 5) کے لیے least-squares لکیر کی ڈھلان۔ :: 0 (ہموار لکیر، y = 5)
+نقاط (1, 5)، (2, 5)، (3, 5) کے لیے y = 5 اور y = x + 3 کے scores۔ :: 0 اور 2
+(1, 1)، (2, 2)، (3, 2)، (4, 3) کے لیے y = 0.6x + 0.5 اور y = 0.5x + 0.75 کے scores۔ کون بہتر ہے؟ :: 0.2 اور 0.25؛ y = 0.6x + 0.5
+اگر سبق کی 830 MPa والی پیمائش 860 MPa ہوتی تو کس کا score کم ہوتا: ڈھلان 206 یا ڈھلان 212؟ :: ڈھلان 212 (980 بمقابلہ 1460)
+نقاط (1, 2)، (2, 2)، (3, 5): y = 1.5x اور y = x + 1 کے scores، اور جیتنے والی لکیر۔ :: 1.5 اور 2؛ y = 1.5x جیتتی ہے
+لکیر y = 0.5x + 1 کو x = 1 سے 3 تک کے ڈیٹا پر fit کیا گیا۔ x = 6 پر اس کی پیش گوئی، اور اس پر کتنا بھروسا کریں؟ :: 4؛ بمشکل، کیونکہ x = 6 پر extrapolation ہے

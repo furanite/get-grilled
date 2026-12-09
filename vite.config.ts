@@ -22,5 +22,8 @@ export default defineConfig({
   base: './',
   // Fallback colours for browsers without color-mix(), such as older Chrome on school touch screens.
   css: { postcss: { plugins: [colorMixFallbacks()] } },
+  // Never inline fonts as data: URLs (the Content Security Policy only lets fonts load from the site itself); the small latin-ext
+  // subsets for Turkish letters would otherwise be inlined.
+  build: { assetsInlineLimit: (file: string) => (/\.(woff2?|ttf|otf)$/.test(file) ? false : undefined) },
   preview: { headers: SECURITY_HEADERS },
 })

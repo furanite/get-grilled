@@ -1,0 +1,259 @@
+# Arabic for geen2211-2matlab-5-conditions.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: MATLAB: العبارات الشرطية
+## 100
+الكلمة المحجوزة في MATLAB التي تبدأ كتلة شرطية. :: if
+الكلمة المحجوزة في MATLAB (كلمة واحدة) لاختبار شرط آخر بعد أن يفشل شرط if. :: elseif
+الكلمة المحجوزة في MATLAB للفرع الذي يُنفَّذ عندما لا يتحقق أي شرط. :: else
+الكلمة المحجوزة في MATLAB التي تُغلق كتلة if. :: end
+عامل المقارنة في MATLAB الذي يعني "يساوي". :: ==
+في MATLAB، الدالة التي تعرض الرسالة 'Value within specified range.' في الشريحة. :: disp
+في MATLAB، الكلمة المحجوزة في الشريحة التي تختبر شرطًا ثانيًا بعد أن يكون شرط if الأول خطأً. :: elseif
+عامل AND المنطقي ذو الدارة القصيرة (short-circuit) في MATLAB. :: &&
+في MATLAB، عامل المقارنة في (x <= maxVal) الذي يعني "أصغر من أو يساوي". :: <=
+في MATLAB، قيمة maxVal في فحص المدى في الشريحة. :: 6
+في MATLAB، الدالة التي يستخدمها برنامج الصدى (echo) في الشريحة لمقارنة reply بـ 'y'. :: strcmp
+دالة MATLAB التي تتحقق مما إذا كانت سلسلتان نصيتان متطابقتين تمامًا. :: strcmp
+في MATLAB، عدد كلمات end اللازمة لإغلاق كتلة if ... elseif ... else واحدة. :: 1
+في MATLAB، رسالة الشريحة عندما تكون x أصغر من minVal. :: Value is below minimum value.
+في MATLAB، رسالة الشريحة عندما تكون x أكبر من maxVal. :: Value exceeds maximum value.
+في MATLAB، قيمة strcmp('y', 'y'). :: 1 (صحيح)
+في MATLAB، قيمة minVal في فحص المدى في الشريحة. :: 2
+في MATLAB، قيمة strcmp('Omar', 'Omar'). :: 1 (صحيح)
+في MATLAB، نتيجة 86 == 11. :: 0 (خطأ)
+القيمة التي يعطيها MATLAB لمقارنة صحيحة مثل 5 > 3. :: 1 (صحيح منطقيًا)
+القيمة التي يعطيها MATLAB لمقارنة خاطئة مثل 5 < 3. :: 0 (خطأ منطقيًا)
+في MATLAB، ناتج تنفيذ temp = 44; if (temp >= 29), disp('safe'), else, disp('unsafe'), end :: safe
+عامل المقارنة في MATLAB الذي يعني "أكبر من أو يساوي". :: >=
+عامل المقارنة في MATLAB الذي يعني "أصغر من أو يساوي". :: <=
+نتيجة 2 == 3 في MATLAB. :: 0
+في MATLAB، قيمة strcmp('left', 'left'). :: 1 (صحيح)
+في MATLAB، نتيجة 0 <= 0. :: 1 (صحيح)
+في MATLAB، ناتج تنفيذ x = 49; if (x < 49), disp('long'), else, disp('short'), end :: short
+في MATLAB، قيمة strcmp('dog', 'dog'). :: 1 (صحيح)
+في MATLAB، نتيجة 20 <= 20. :: 1 (صحيح)
+في MATLAB، ناتج تنفيذ x = 32; if (x < 32), disp('fast'), else, disp('slow'), end :: slow
+في MATLAB، قيمة strcmp('cat', 'left'). :: 0 (خطأ)
+في MATLAB، نتيجة 79 <= 62. :: 0 (خطأ)
+في MATLAB، ناتج تنفيذ t = 36; if (t >= 39), disp('full'), else, disp('empty'), end :: empty
+في برنامج الصدى في شريحة MATLAB، الدالة المستخدمة لاختبار ما إذا كانت reply تساوي 'y'. :: strcmp
+في فحص المدى في شريحة MATLAB، العامل الذي يربط (x >= minVal) مع (x <= maxVal). :: &&
+في شريحة MATLAB حيث x = 10 وminVal = 2 وmaxVal = 6، الرسالة المعروضة. :: Value exceeds maximum value.
+ما وظيفة علامة = المفردة في MATLAB، بخلاف ==؟ :: الإسناد (Assignment)
+في MATLAB، قيمة strcmp('dog', 'MATLAB'). :: 0 (خطأ)
+في MATLAB، نتيجة 5 < 37. :: 1 (صحيح)
+في MATLAB، ناتج تنفيذ temp = 45; if (temp < 45), disp('big'), else, disp('small'), end :: small
+نتيجة strcmp('cat', 'cat') في MATLAB. :: 1
+في MATLAB، قيمة strcmp('gear', 'go'). :: 0 (خطأ)
+في MATLAB، نتيجة 77 < 56. :: 0 (خطأ)
+في MATLAB، ناتج تنفيذ n = 39; if (n >= 50), disp('safe'), else, disp('unsafe'), end :: unsafe
+في MATLAB، قيمة strcmp('stop', 'stop'). :: 1 (صحيح)
+في MATLAB، نتيجة 50 < 90. :: 1 (صحيح)
+في MATLAB، ناتج تنفيذ score = 16; if (score < 7), disp('fast'), else, disp('slow'), end :: slow
+اسم التعبير في عبارة if في MATLAB الذي يكون إما صحيحًا أو خطأً. :: الشرط (تعبير منطقي)
+في MATLAB، لا تُنفَّذ كتلة العبارات بين if وend إلا عندما يكون الشرط هكذا. :: صحيحًا (غير صفري)
+## 200
+ماذا يطبع MATLAB عند تنفيذ x = 7; if x > 5, disp('big'), else, disp('small'), end؟ :: big
+ماذا يطبع MATLAB عند تنفيذ x = 3; if x > 5, disp('big'), else, disp('small'), end؟ :: small
+في MATLAB، ناتج تنفيذ reply = input('Show it? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end عندما يكتب المستخدم y. :: y
+نتيجة 10 >= 10 في MATLAB. :: 1
+في MATLAB، ناتج تنفيذ temp = 15; if (temp == 14), disp('late'), else, disp('early'), end :: early
+في MATLAB، ناتج تنفيذ speed = 45; if (speed > 20), disp('high'), elseif (speed > 6), disp('medium'), else, disp('low'), end :: high
+في MATLAB، ناتج تنفيذ x = 13; y = 8; if (x < 15) && (y <= 12), disp('long'), else, disp('short'), end :: long
+في MATLAB، رسالة فحص المدى في الشريحة عندما x = 10 وminVal = 10 وmaxVal = 26. :: Value within specified range.
+في MATLAB، ناتج تنفيذ reply = input('Repeat? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end عندما يكتب المستخدم maybe. :: لا شيء
+في MATLAB، ناتج تنفيذ t = 1; if (t == 1), disp('tall'), else, disp('short'), end :: tall
+في MATLAB، ناتج تنفيذ level = 76; if (level > 76), disp('high'), elseif (level > 40), disp('medium'), else, disp('low'), end :: medium
+في MATLAB، ناتج تنفيذ x = 14; y = 10; if (x >= 15) && (y < 12), disp('high'), else, disp('low'), end :: low
+في MATLAB، رسالة فحص المدى في الشريحة عندما x = 6 وminVal = 15 وmaxVal = 18. :: Value is below minimum value.
+في MATLAB، ناتج تنفيذ reply = input('Echo? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end عندما يكتب المستخدم yes. :: لا شيء
+في MATLAB، ناتج تنفيذ score = 11; if (score == 20), disp('late'), else, disp('early'), end :: early
+في MATLAB، ناتج تنفيذ t = 72; if (t > 21), disp('high'), elseif (t > 10), disp('medium'), else, disp('low'), end :: high
+في MATLAB، ناتج تنفيذ x = 8; y = 14; if (x < 5) && (y > 10), disp('high'), else, disp('low'), end :: low
+في MATLAB، رسالة فحص المدى في الشريحة عندما x = 13 وminVal = 2 وmaxVal = 13. :: Value within specified range.
+في MATLAB، ناتج تنفيذ reply = input('Show it? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end عندما يكتب المستخدم yes. :: لا شيء
+في MATLAB، ناتج تنفيذ age = 18; if (age == 18), disp('hot'), else, disp('cold'), end :: hot
+نتيجة strcmp('abc', 'abcd') في MATLAB. :: 0
+في MATLAB، ناتج تنفيذ g = 48; if (g > 77), disp('high'), elseif (g > 48), disp('medium'), else, disp('low'), end :: low
+في MATLAB، ناتج تنفيذ x = 19; y = 10; if (x > 4) && (y > 13), disp('fast'), else, disp('slow'), end :: slow
+في MATLAB، رسالة فحص المدى في الشريحة عندما x = 8 وminVal = 8 وmaxVal = 37. :: Value within specified range.
+في MATLAB، ناتج تنفيذ x = 11; if (x == 11), disp('late'), else, disp('early'), end :: late
+في MATLAB، ناتج تنفيذ load = 69; if (load > 24), disp('high'), elseif (load > 18), disp('medium'), else, disp('low'), end :: high
+في MATLAB، ناتج تنفيذ x = 1; y = 5; if (x > 12) && (y > 4), disp('big'), else, disp('small'), end :: small
+في MATLAB، رسالة فحص المدى في الشريحة عندما x = 10 وminVal = 12 وmaxVal = 24. :: Value is below minimum value.
+في MATLAB، ناتج تنفيذ reply = input('Repeat? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end عندما يكتب المستخدم no. :: لا شيء
+في MATLAB، ناتج تنفيذ temp = 1; if (temp == 1), disp('pass'), else, disp('fail'), end :: pass
+في MATLAB، ناتج تنفيذ speed = 6; if (speed > 32), disp('high'), elseif (speed > 6), disp('medium'), else, disp('low'), end :: low
+في MATLAB، ناتج تنفيذ x = 10; y = 7; if (x >= 11) && (y < 7), disp('pass'), else, disp('fail'), end :: fail
+في MATLAB، رسالة فحص المدى في الشريحة عندما x = 26 وminVal = 13 وmaxVal = 17. :: Value exceeds maximum value.
+ماذا يطبع MATLAB عند تنفيذ g = 85; if g >= 90, disp('A'), elseif g >= 80, disp('B'), else, disp('C'), end؟ :: B
+في MATLAB، ناتج تنفيذ reply = input('Repeat? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end عندما يكتب المستخدم n. :: لا شيء
+في MATLAB، ناتج تنفيذ level = 5; if (level == 4), disp('full'), else, disp('empty'), end :: empty
+في MATLAB، ناتج تنفيذ level = 30; if (level > 89), disp('high'), elseif (level > 75), disp('medium'), else, disp('low'), end :: low
+في MATLAB، ناتج تنفيذ x = 19; y = 18; if (x >= 18) && (y < 8), disp('open'), else, disp('closed'), end :: closed
+في MATLAB، رسالة فحص المدى في الشريحة عندما x = 7 وminVal = 9 وmaxVal = 14. :: Value is below minimum value.
+في MATLAB، ناتج تنفيذ reply = input('Show it? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end عندما يكتب المستخدم n. :: لا شيء
+في MATLAB، ناتج تنفيذ n = 4; if (n == 4), disp('long'), else, disp('short'), end :: long
+في MATLAB، ناتج تنفيذ g = 59; if (g > 70), disp('high'), elseif (g > 59), disp('medium'), else, disp('low'), end :: low
+ماذا يعرض برنامج الصدى في شريحة MATLAB عندما يكتب المستخدم n؟ :: لا شيء
+ماذا يعرض برنامج الصدى في شريحة MATLAB عندما يكتب المستخدم y؟ :: y
+في MATLAB، ناتج تنفيذ x = 16; y = 5; if (x > 13) && (y <= 20), disp('tall'), else, disp('short'), end :: tall
+في MATLAB، رسالة فحص المدى في الشريحة عندما x = 34 وminVal = 4 وmaxVal = 23. :: Value exceeds maximum value.
+في MATLAB، ناتج تنفيذ reply = input('Echo? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end عندما يكتب المستخدم maybe. :: لا شيء
+في MATLAB، ناتج تنفيذ g = 16; if (g == 5), disp('full'), else, disp('empty'), end :: empty
+نتيجة 3 < 2 في MATLAB. :: 0
+في MATLAB، ناتج تنفيذ x = 75; if (x > 25), disp('high'), elseif (x > 4), disp('medium'), else, disp('low'), end :: high
+في MATLAB، ناتج تنفيذ x = 4; y = 18; if (x < 13) && (y > 10), disp('open'), else, disp('closed'), end :: open
+## 300
+في MATLAB، ناتج تنفيذ z = 7 + 24i; if (abs(z) > 9), disp('outside'), else, disp('inside'), end :: outside
+في MATLAB، ناتج تنفيذ g = 45; if (g >= 95), disp('A'), elseif (g >= 90), disp('B'), elseif (g >= 75), disp('C'), else, disp('F'), end :: F
+في MATLAB، ناتج تنفيذ t = 24; if (t < 17), disp('cold'), elseif (t <= 27), disp('mild'), else, disp('hot'), end :: mild
+في MATLAB، ناتج تنفيذ c = input('Command: ', 's'); if strcmp(c, 'add'), disp('Add chosen'), elseif strcmp(c, 'quit'), disp('Quit chosen'), else, disp('Unknown'), end عندما يكتب المستخدم undo. :: Unknown
+في MATLAB، قيمة x بعد تنفيذ x = 8; if (x > 10), x = x * 2; else, x = x + 6; end :: 14
+في MATLAB، ناتج تنفيذ s = sqrt(9); if (s > 2), disp('heavy'), else, disp('light'), end :: heavy
+في MATLAB، ناتج تنفيذ z = 6 + 8i; if (abs(z) > 10), disp('outside'), else, disp('inside'), end :: inside
+في MATLAB، ناتج تنفيذ g = 42; if (g >= 85), disp('A'), elseif (g >= 75), disp('B'), elseif (g >= 65), disp('C'), else, disp('F'), end :: F
+في MATLAB، ناتج تنفيذ t = 9; if (t < 11), disp('cold'), elseif (t <= 31), disp('mild'), else, disp('hot'), end :: cold
+في MATLAB، ناتج تنفيذ c = input('Command: ', 's'); if strcmp(c, 'save'), disp('Save chosen'), elseif strcmp(c, 'run'), disp('Run chosen'), else, disp('Unknown'), end عندما يكتب المستخدم undo. :: Unknown
+في MATLAB، قيمة x بعد تنفيذ x = 10; if (x > 15), x = x * 2; else, x = x + 1; end :: 11
+في MATLAB، ناتج تنفيذ s = sqrt(36); if (s > 2), disp('high'), else, disp('low'), end :: high
+في MATLAB، ناتج تنفيذ z = 7 + 24i; if (abs(z) > 7), disp('outside'), else, disp('inside'), end :: outside
+في MATLAB، ناتج تنفيذ g = 72; if (g >= 80), disp('A'), elseif (g >= 75), disp('B'), elseif (g >= 70), disp('C'), else, disp('F'), end :: C
+في MATLAB، ناتج تنفيذ t = 42; if (t < 17), disp('cold'), elseif (t <= 25), disp('mild'), else, disp('hot'), end :: hot
+في MATLAB، ناتج تنفيذ c = input('Command: ', 's'); if strcmp(c, 'stop'), disp('Stop chosen'), elseif strcmp(c, 'save'), disp('Save chosen'), else, disp('Unknown'), end عندما يكتب المستخدم stop. :: Stop chosen
+في MATLAB، قيمة x بعد تنفيذ x = 2; if (x > 11), x = x * 3; else, x = x + 5; end :: 7
+في MATLAB، ناتج تنفيذ s = sqrt(100); if (s > 4), disp('big'), else, disp('small'), end :: big
+في MATLAB، ناتج تنفيذ z = 6 + 8i; if (abs(z) > 24), disp('outside'), else, disp('inside'), end :: inside
+في MATLAB، ناتج تنفيذ g = 92; if (g >= 90), disp('A'), elseif (g >= 60), disp('B'), elseif (g >= 55), disp('C'), else, disp('F'), end :: A
+في MATLAB، ناتج تنفيذ t = 33; if (t < 15), disp('cold'), elseif (t <= 36), disp('mild'), else, disp('hot'), end :: mild
+في MATLAB، ناتج تنفيذ c = input('Command: ', 's'); if strcmp(c, 'add'), disp('Add chosen'), elseif strcmp(c, 'help'), disp('Help chosen'), else, disp('Unknown'), end عندما يكتب المستخدم list. :: Unknown
+في MATLAB، قيمة x بعد تنفيذ x = 7; if (x > 7), x = x * 4; else, x = x + 8; end :: 15
+في MATLAB، ناتج تنفيذ s = sqrt(4); if (s > 4), disp('pass'), else, disp('fail'), end :: fail
+في MATLAB، ناتج تنفيذ z = 6 + 8i; if (abs(z) > 14), disp('outside'), else, disp('inside'), end :: inside
+في MATLAB، ناتج تنفيذ g = 60; if (g >= 80), disp('A'), elseif (g >= 65), disp('B'), elseif (g >= 55), disp('C'), else, disp('F'), end :: C
+في MATLAB، ناتج تنفيذ t = 4; if (t < 11), disp('cold'), elseif (t <= 28), disp('mild'), else, disp('hot'), end :: cold
+في MATLAB، ناتج تنفيذ c = input('Command: ', 's'); if strcmp(c, 'add'), disp('Add chosen'), elseif strcmp(c, 'run'), disp('Run chosen'), else, disp('Unknown'), end عندما يكتب المستخدم undo. :: Unknown
+في MATLAB، قيمة x بعد تنفيذ x = 3; if (x > 12), x = x * 4; else, x = x + 7; end :: 10
+في MATLAB، ناتج تنفيذ s = sqrt(81); if (s > 10), disp('full'), else, disp('empty'), end :: empty
+ماذا يطبع MATLAB عند تنفيذ x = 15; if x > 10, disp('A'), elseif x > 5, disp('B'), end؟ :: A (فقط)
+في فحص المدى في شريحة MATLAB حيث minVal = 2 وmaxVal = 6، الرسالة عندما تكون x تساوي 4. :: Value within specified range.
+في فحص المدى في شريحة MATLAB حيث minVal = 2 وmaxVal = 6، الرسالة عندما تكون x تساوي 1. :: Value is below minimum value.
+في فحص المدى في شريحة MATLAB حيث minVal = 2 وmaxVal = 6، الرسالة عندما تكون x تساوي 6. :: Value within specified range.
+في MATLAB، ناتج تنفيذ z = 9 + 12i; if (abs(z) > 19), disp('outside'), else, disp('inside'), end :: inside
+في MATLAB، ناتج تنفيذ g = 81; if (g >= 95), disp('A'), elseif (g >= 90), disp('B'), elseif (g >= 60), disp('C'), else, disp('F'), end :: C
+في MATLAB، ناتج تنفيذ t = 10; if (t < 18), disp('cold'), elseif (t <= 37), disp('mild'), else, disp('hot'), end :: cold
+في MATLAB، ناتج تنفيذ c = input('Command: ', 's'); if strcmp(c, 'load'), disp('Load chosen'), elseif strcmp(c, 'run'), disp('Run chosen'), else, disp('Unknown'), end عندما يكتب المستخدم run. :: Run chosen
+في MATLAB، قيمة x بعد تنفيذ x = 1; if (x > 12), x = x * 4; else, x = x + 2; end :: 3
+في MATLAB، ناتج تنفيذ s = sqrt(9); if (s > 8), disp('late'), else, disp('early'), end :: early
+في MATLAB، ناتج تنفيذ z = 6 + 8i; if (abs(z) > 20), disp('outside'), else, disp('inside'), end :: inside
+في MATLAB، ناتج تنفيذ g = 78; if (g >= 85), disp('A'), elseif (g >= 65), disp('B'), elseif (g >= 60), disp('C'), else, disp('F'), end :: B
+في MATLAB، ناتج تنفيذ t = 21; if (t < 11), disp('cold'), elseif (t <= 39), disp('mild'), else, disp('hot'), end :: mild
+في MATLAB، ناتج تنفيذ c = input('Command: ', 's'); if strcmp(c, 'load'), disp('Load chosen'), elseif strcmp(c, 'run'), disp('Run chosen'), else, disp('Unknown'), end عندما يكتب المستخدم undo. :: Unknown
+في MATLAB، قيمة x بعد تنفيذ x = 13; if (x > 14), x = x * 4; else, x = x + 7; end :: 20
+في MATLAB، ناتج تنفيذ s = sqrt(36); if (s > 5), disp('long'), else, disp('short'), end :: long
+في MATLAB، ناتج تنفيذ z = 9 + 12i; if (abs(z) > 10), disp('outside'), else, disp('inside'), end :: outside
+في MATLAB، ناتج تنفيذ g = 100; if (g >= 85), disp('A'), elseif (g >= 70), disp('B'), elseif (g >= 60), disp('C'), else, disp('F'), end :: A
+في MATLAB، ناتج تنفيذ t = 31; if (t < 18), disp('cold'), elseif (t <= 26), disp('mild'), else, disp('hot'), end :: hot
+في MATLAB، ناتج تنفيذ c = input('Command: ', 's'); if strcmp(c, 'load'), disp('Load chosen'), elseif strcmp(c, 'stop'), disp('Stop chosen'), else, disp('Unknown'), end عندما يكتب المستخدم load. :: Load chosen
+أي كلمة محجوزة في MATLAB تعالج المعيَّن (رمز القرار) الثاني في هذا المخطط الانسيابي؟ {img:fc-sign.svg} :: elseif
+## 400
+في MATLAB، ناتج تنفيذ x = 30; if (x > 6), if (x > 21), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+في MATLAB، ناتج تنفيذ x = 2; y = 7; z = 5; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+في MATLAB، ناتج تنفيذ u = 'guest'; p = 4207; if strcmp(u, 'admin') && (p == 4207), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+في MATLAB، قيمة y بعد تنفيذ x = 14; if (x > 30), y = x * 3; elseif (x > 10), y = x + 2; else, y = 8; end :: 16
+في MATLAB، رسالة فحص المدى في الشريحة عندما minVal = 4 وmaxVal = 6، مع تنفيذ x = 0; x = x + 1; أولًا. :: Value is below minimum value.
+في MATLAB، قيمة x بعد تنفيذ x = 6; if (x > 10), x = x * 4; end; if (x > 10), x = x + 8; end :: 6
+في MATLAB، ناتج تنفيذ x = 16; if (x > 6), if (x > 15), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+في MATLAB، ناتج تنفيذ x = 10; y = 6; z = 14; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+في MATLAB، ناتج تنفيذ u = 'guest'; p = 4497; if strcmp(u, 'guest') && (p == 4497), disp('Access granted'), else, disp('Access denied'), end :: Access granted
+في MATLAB، قيمة y بعد تنفيذ x = 6; if (x > 23), y = x * 5; elseif (x > 12), y = x + 9; else, y = 6; end :: 6
+في MATLAB، رسالة فحص المدى في الشريحة عندما minVal = 4 وmaxVal = 7، مع تنفيذ x = 1; x = x + 4; أولًا. :: Value within specified range.
+في MATLAB، قيمة x بعد تنفيذ x = 6; if (x > 6), x = x * 2; end; if (x > 13), x = x + 5; end :: 6
+في MATLAB، ناتج تنفيذ x = 22; if (x > 12), if (x > 20), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+في MATLAB، ناتج تنفيذ x = 5; y = 15; z = 9; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+في MATLAB، ناتج تنفيذ u = 'guest'; p = 6360; if strcmp(u, 'Sara') && (p == 6360), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+في MATLAB، قيمة y بعد تنفيذ x = 17; if (x > 26), y = x * 5; elseif (x > 15), y = x + 3; else, y = 6; end :: 20
+في MATLAB، رسالة فحص المدى في الشريحة عندما minVal = 1 وmaxVal = 3، مع تنفيذ x = 2; x = x + 6; أولًا. :: Value exceeds maximum value.
+في MATLAB، قيمة x بعد تنفيذ x = 9; if (x > 9), x = x * 2; end; if (x > 18), x = x + 7; end :: 9
+في MATLAB، ناتج تنفيذ x = 29; if (x > 11), if (x > 18), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+في MATLAB، ناتج تنفيذ x = 2; y = 1; z = 14; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+في MATLAB، ناتج تنفيذ u = 'Omar'; p = 5968; if strcmp(u, 'admin') && (p == 5968), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+في MATLAB، قيمة y بعد تنفيذ x = 24; if (x > 22), y = x * 2; elseif (x > 9), y = x + 9; else, y = 6; end :: 48
+في MATLAB، رسالة فحص المدى في الشريحة عندما minVal = 9 وmaxVal = 18، مع تنفيذ x = 9; x = x + 4; أولًا. :: Value within specified range.
+في MATLAB، قيمة x بعد تنفيذ x = 2; if (x > 4), x = x * 4; end; if (x > 14), x = x + 4; end :: 2
+في MATLAB، ناتج تنفيذ x = 19; if (x > 11), if (x > 17), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+في MATLAB، ناتج تنفيذ x = 3; y = 12; z = 10; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+في MATLAB، ناتج تنفيذ u = 'admin'; p = 5406; if strcmp(u, 'admin') && (p == 5405), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+ماذا يطبع MATLAB عند تنفيذ x = 4; if x > 2, if x > 5, disp('big'), else, disp('mid'), end, end؟ :: mid
+في MATLAB، قيمة y بعد تنفيذ x = 33; if (x > 28), y = x * 5; elseif (x > 13), y = x + 6; else, y = 1; end :: 165
+في MATLAB، رسالة فحص المدى في الشريحة عندما minVal = 4 وmaxVal = 8، مع تنفيذ x = 8; x = x + 5; أولًا. :: Value exceeds maximum value.
+في MATLAB، قيمة x بعد تنفيذ x = 5; if (x > 9), x = x * 3; end; if (x > 26), x = x + 4; end :: 5
+في MATLAB، ناتج تنفيذ x = 3; if (x > 6), if (x > 18), disp('big'), else, disp('mid'), end, else, disp('small'), end :: small
+في MATLAB، ناتج تنفيذ x = 14; y = 12; z = 10; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: falling
+في MATLAB، ناتج تنفيذ u = 'guest'; p = 8107; if strcmp(u, 'guest') && (p == 8107), disp('Access granted'), else, disp('Access denied'), end :: Access granted
+في MATLAB، قيمة y بعد تنفيذ x = 1; if (x > 24), y = x * 4; elseif (x > 10), y = x + 5; else, y = 7; end :: 7
+في MATLAB، رسالة فحص المدى في الشريحة عندما minVal = 1 وmaxVal = 9، مع تنفيذ x = 0; x = x + 2; أولًا. :: Value within specified range.
+في MATLAB، قيمة x بعد تنفيذ x = 2; if (x > 9), x = x * 3; end; if (x > 17), x = x + 1; end :: 2
+في MATLAB، ناتج تنفيذ x = 29; if (x > 7), if (x > 15), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+في MATLAB، ناتج تنفيذ x = 10; y = 15; z = 14; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+في MATLAB، ناتج تنفيذ u = 'guest'; p = 5575; if strcmp(u, 'admin') && (p == 5575), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+في MATLAB، قيمة y بعد تنفيذ x = 11; if (x > 24), y = x * 4; elseif (x > 13), y = x + 6; else, y = 1; end :: 1
+في MATLAB، رسالة فحص المدى في الشريحة عندما minVal = 5 وmaxVal = 9، مع تنفيذ x = 4; x = x + 2; أولًا. :: Value within specified range.
+في MATLAB، قيمة x بعد تنفيذ x = 11; if (x > 3), x = x * 2; end; if (x > 11), x = x + 2; end :: 24
+ماذا يطبع MATLAB عند تنفيذ x = 5; if x > 3, x = x * 2; elseif x > 8, x = 0; end; disp(x)؟ :: 10
+ماذا يطبع MATLAB عند تنفيذ x = 5; if x > 3, x = x * 2; end; if x > 8, x = 0; end; disp(x)؟ :: 0
+في MATLAB، ناتج تنفيذ x = 10; if (x > 12), if (x > 19), disp('big'), else, disp('mid'), end, else, disp('small'), end :: small
+في MATLAB، ناتج تنفيذ x = 6; y = 14; z = 3; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+في MATLAB، ناتج تنفيذ u = 'Sara'; p = 9050; if strcmp(u, 'Sara') && (p == 9049), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+في MATLAB، قيمة y بعد تنفيذ x = 26; if (x > 28), y = x * 4; elseif (x > 13), y = x + 4; else, y = 8; end :: 30
+في MATLAB، رسالة فحص المدى في الشريحة عندما minVal = 8 وmaxVal = 12، مع تنفيذ x = 4; x = x + 5; أولًا. :: Value within specified range.
+## 500
+في MATLAB، ناتج تنفيذ x = 3; y = x^2; if (y > 62), disp('over'), elseif (y == 62), disp('equal'), else, disp('under'), end :: under
+في MATLAB، قيمة x بعد تنفيذ x = 1; if (x < 7), x = x + 7; end; if (x >= (7 * 2)), x = x * 2; else, x = x + 1; end :: 9
+في MATLAB، ناتج تنفيذ x = 38; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 2), elseif strcmp(m, 'f'), disp(x * 2), else, disp('Unknown'), end عندما يكتب المستخدم f. :: 76
+في MATLAB، ناتج تنفيذ z = 1 + 2i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: imaginary part is bigger
+في MATLAB، قيمة y بعد تنفيذ x = 15; if (x >= 12) && (x <= 19), y = x * 4; else, y = x + 5; end; if (y > 40), y = 40; end :: 40
+في MATLAB، ناتج تنفيذ a = 7; b = 4; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: product wins
+في MATLAB، قيمة x بعد تنفيذ x = 9; y = 13; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 90
+في MATLAB، قيمة m بعد تنفيذ a = 8; b = 7; c = 50; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 50
+في MATLAB، ناتج تنفيذ x = 3; y = x^2; if (y > 48), disp('over'), elseif (y == 48), disp('equal'), else, disp('under'), end :: under
+في MATLAB، قيمة x بعد تنفيذ x = 2; if (x < 3), x = x + 3; end; if (x >= (3 * 2)), x = x * 2; else, x = x + 1; end :: 6
+في MATLAB، ناتج تنفيذ x = 35; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 8), elseif strcmp(m, 'f'), disp(x * 8), else, disp('Unknown'), end عندما يكتب المستخدم k. :: Unknown
+في MATLAB، ناتج تنفيذ z = 12 + 17i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: imaginary part is bigger
+في MATLAB، قيمة y بعد تنفيذ x = 2; if (x >= 12) && (x <= 20), y = x * 4; else, y = x + 2; end; if (y > 40), y = 40; end :: 4
+في MATLAB، ناتج تنفيذ a = 3; b = 7; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: product wins
+في MATLAB، قيمة x بعد تنفيذ x = 14; y = 20; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 140
+في MATLAB، قيمة m بعد تنفيذ a = 35; b = 11; c = 6; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 35
+في MATLAB، ناتج تنفيذ x = 3; y = x^3; if (y > 73), disp('over'), elseif (y == 73), disp('equal'), else, disp('under'), end :: under
+في MATLAB، قيمة x بعد تنفيذ x = 2; if (x < 2), x = x + 2; end; if (x >= (2 * 2)), x = x * 2; else, x = x + 1; end :: 3
+في MATLAB، ناتج تنفيذ x = 25; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 8), elseif strcmp(m, 'f'), disp(x * 8), else, disp('Unknown'), end عندما يكتب المستخدم f. :: 200
+في MATLAB، ناتج تنفيذ z = 12 + 14i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: imaginary part is bigger
+في MATLAB، قيمة y بعد تنفيذ x = 14; if (x >= 11) && (x <= 22), y = x * 3; else, y = x + 1; end; if (y > 40), y = 40; end :: 40
+في MATLAB، ناتج تنفيذ a = 4; b = 2; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: sum wins
+في MATLAB، قيمة x بعد تنفيذ x = 6; y = 27; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 60
+في MATLAB، قيمة m بعد تنفيذ a = 17; b = 31; c = 27; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 31
+في MATLAB، ناتج تنفيذ x = 3; y = x^3; if (y > 53), disp('over'), elseif (y == 53), disp('equal'), else, disp('under'), end :: under
+في MATLAB، قيمة x بعد تنفيذ x = 6; if (x < 6), x = x + 6; end; if (x >= (6 * 2)), x = x * 2; else, x = x + 1; end :: 7
+في MATLAB، ناتج تنفيذ x = 11; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 10), elseif strcmp(m, 'f'), disp(x * 10), else, disp('Unknown'), end عندما يكتب المستخدم c. :: 21
+في MATLAB، ناتج تنفيذ z = 13 + 2i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: real part is bigger
+في MATLAB، قيمة y بعد تنفيذ x = 25; if (x >= 11) && (x <= 16), y = x * 4; else, y = x + 2; end; if (y > 40), y = 40; end :: 27
+في MATLAB، ناتج تنفيذ a = 7; b = 5; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: product wins
+في MATLAB، قيمة x بعد تنفيذ x = 30; y = 25; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 250
+في MATLAB، قيمة m بعد تنفيذ a = 8; b = 36; c = 5; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 36
+في MATLAB، ناتج تنفيذ x = 2; y = x^3; if (y > 53), disp('over'), elseif (y == 53), disp('equal'), else, disp('under'), end :: under
+في MATLAB، قيمة x بعد تنفيذ x = 2; if (x < 7), x = x + 7; end; if (x >= (7 * 2)), x = x * 2; else, x = x + 1; end :: 10
+في MATLAB، ناتج تنفيذ x = 28; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 9), elseif strcmp(m, 'f'), disp(x * 9), else, disp('Unknown'), end عندما يكتب المستخدم c. :: 37
+في MATLAB، ناتج تنفيذ z = 19 + 11i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: real part is bigger
+في MATLAB، قيمة y بعد تنفيذ x = 3; if (x >= 7) && (x <= 19), y = x * 3; else, y = x + 5; end; if (y > 40), y = 40; end :: 8
+في MATLAB، ناتج تنفيذ a = 5; b = 6; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: product wins
+في MATLAB، قيمة x بعد تنفيذ x = 26; y = 23; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 230
+في MATLAB، قيمة m بعد تنفيذ a = 49; b = 3; c = 17; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 49
+في MATLAB، ناتج تنفيذ x = 2; y = x^2; if (y > 69), disp('over'), elseif (y == 69), disp('equal'), else, disp('under'), end :: under
+في MATLAB، قيمة x بعد تنفيذ x = 4; if (x < 8), x = x + 8; end; if (x >= (8 * 2)), x = x * 2; else, x = x + 1; end :: 13
+في MATLAB، ناتج تنفيذ x = 10; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 8), elseif strcmp(m, 'f'), disp(x * 8), else, disp('Unknown'), end عندما يكتب المستخدم f. :: 80
+في MATLAB، ناتج تنفيذ z = 8 + 1i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: real part is bigger
+في MATLAB، قيمة y بعد تنفيذ x = 24; if (x >= 9) && (x <= 25), y = x * 2; else, y = x + 5; end; if (y > 40), y = 40; end :: 40
+في MATLAB، ناتج تنفيذ a = 5; b = 5; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: product wins
+في MATLAB، قيمة x بعد تنفيذ x = 28; y = 24; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 240
+في MATLAB، قيمة m بعد تنفيذ a = 12; b = 17; c = 1; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 17
+في MATLAB، ناتج تنفيذ x = 3; y = x^3; if (y > 34), disp('over'), elseif (y == 34), disp('equal'), else, disp('under'), end :: under
+في MATLAB، قيمة x بعد تنفيذ x = 8; if (x < 3), x = x + 3; end; if (x >= (3 * 2)), x = x * 2; else, x = x + 1; end :: 16

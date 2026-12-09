@@ -1,0 +1,266 @@
+# Turkish for geen2211-1c-4-loops.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: C: Döngüler
+## 100
+Bir koşul doğru kaldığı sürece tekrar tekrar çalışan komut grubu. :: Döngü
+Döngü gövdesinin bir kez baştan sona çalışması. :: Yineleme (iterasyon)
+Bir döngünün tekrarladığı komut grubu. :: Döngü gövdesi
+Parantezinde yalnızca koşul bulunan, ilk değer atama ya da güncelleme kısmı olmayan, ön test yapan C döngüsü. :: while
+C'de en sık kullanılan döngü yapısı. :: for
+Gövdesini her zaman en az bir kez çalıştıran C döngüsü. :: do-while
+Döngüden hemen çıkmayı sağlayan anahtar kelime. :: break
+O anki geçişin geri kalanını atlayıp bir sonrakine geçen anahtar kelime. :: continue
+Hiç durmayan döngü. :: Sonsuz döngü
+Başka bir döngünün içindeki döngü. :: İç içe döngü
+Bir sayacın belirli değerler üzerinden adım adım ilerlediği döngü. :: Sayaç denetimli döngü
+Kullanıcı "bitti" anlamına gelen özel bir değer girene kadar tekrarlanan döngü. :: Girdi denetimli döngü
+Eşitlik gibi bir koşul sağlanana kadar tekrarlanan döngü. :: Koşul denetimli döngü
+C'de kullanıcı bu tür bir değeri hiç girmezse döngü sonsuza dek sürebilir. :: Sonlandırıcı değer
+for döngüsünün parantezindeki üç kısım: başlangıç, sınama ve bu. :: Güncelleme
+for (i = 0; i < 10; i++) içindeki i = 0 kısmının adı. :: Başlangıç ataması (ilk değer verme)
+for (i = 0; i < 10; i++) içindeki i < 10 kısmının adı. :: Sınama (koşul)
+for (i = 0; i < 10; i++) içindeki i++ kısmının adı. :: Güncelleme
+for (i = 0; i < 10; i++) döngüsünün gövdesini kaç kez çalıştırdığı. :: 10
+for (i = 1; i <= 5; i++) döngüsünün gövdesini kaç kez çalıştırdığı. :: 5
+for (i = 1; i <= 100; i++) döngüsünün gövdesini kaç kez çalıştırdığı. :: 100
+while döngüsü, koşulu bu olduğu sürece gövdesini çalıştırır. :: Doğru (sıfırdan farklı)
+while döngüsü, koşulu bu olduğunda durur. :: Yanlış (sıfır)
+break içermeyen while (1) döngüsünün türü. :: Sonsuz
+do-while deyiminin sonunda, koşuldan sonra mutlaka gelmesi gereken noktalama işareti. :: Noktalı virgül
+10, 9, 8 diye 1'e kadar sayan döngü bu yönde sayar. :: Geriye doğru (aşağı)
+for (i = 1; i <= 3; i++) printf("%d", i); kodunun çıktısı. :: 123
+for (i = 3; i >= 1; --i) printf("%d", i); kodunun çıktısı. :: 321
+for (i = 0; i < 3; i++) printf("*"); kodunun çıktısı. :: ***
+i = 1; while (i <= 3) { printf("%d", i); i++; } kodunun çıktısı. :: 123
+İlk 5 doğal sayının toplamı. :: 15
+İlk 10 doğal sayının toplamı. :: 55
+5'in faktöriyeli. :: 120
+4'ün faktöriyeli. :: 24
+3'ün faktöriyeli. :: 6
+while'daki gibi koşulun gövdeden önce sınandığı döngü biçimi. :: Ön sınamalı döngü
+Slaytlardaki for döngüsü örneğinde istenen 6'nın faktöriyeli. :: 720
+12 ile 18'in EBOB'u. :: 6
+8 ile 12'nin EBOB'u. :: 4
+7 ile 13'ün EBOB'u. :: 1
+Gövdenin önce çalıştığı, devam koşulunun ondan sonra sınandığı döngü biçimi. :: Son sınamalı döngü
+123'ün rakamları toplamı. :: 6
+405'in rakamları toplamı. :: 9
+Slaytlar sonsuz döngü yazmanın üç yolunu gösterir: while (1), do { } while (1) ve bu for başlığı. :: for (;;)
+Slaytlardaki 5 tamsayı okuyan sayaç denetimli akış şemasında, döngü counter bu değerden küçük olduğu sürece devam eder. :: 6
+9 asal mıdır? :: Hayır
+13 asal mıdır? :: Evet
+break anahtar kelimesi döngüler dışında bu deyimde de çalışır. :: switch
+break'in bir bloktan çıkmak için ÇALIŞMADIĞI deyim. :: if (ya da if-else)
+Yukarı sayan bir sayacın genellikle başladığı değer. :: 0 ya da 1
+
+## 200
+Slaytlardaki "Line no" while döngüsünün n = 4 için kaç satır yazdırdığı. :: 4
+Slaytlardaki "ilk N sayının toplamı" while döngüsünün N = 5 için çıktısı. :: Sum = 15
+Faktöriyel for döngüsünün N = 6 için çıktısı. :: Factorial = 720
+Faktöriyel for döngüsünün N = 1 için çıktısı. :: Factorial = 1
+Faktöriyel döngüsü prod'u 0 değil, bu değerle başlatır. :: 1
+Toplam döngüsü sum'ı bu değerle başlatır. :: 0
+Slaytlardaki "Kaç yineleme?" örneğinde while gövdesindeki i = i + 1 ifadesinin adı. :: Döngü denetim değişkeninin güncellenmesi
+Rakam toplamı döngüsü n'nin son rakamını bu ifadeyle alır. :: n % 10
+Rakam toplamı döngüsü n'nin son rakamını bu ifadeyle atar. :: n = n / 10
+Rakam toplamı döngüsü n bu değere ulaşınca durur. :: 0
+EBOB döngüsü bu ifade 0 olmadığı sürece devam eder. :: B % A
+Slaytlardaki izlemede A = 12 ve B = 45 için bulunan EBOB. :: 3
+EBOB programının 24 ve 36 için çıktısı. :: The GCD is 12
+EBOB programının 17 ve 5 için çıktısı. :: The GCD is 1
+"Girdilerin en büyüğü" döngüsü kullanıcı bunu girince durur. :: 0 ya da negatif bir sayı
+En büyük değer döngüsünün 3, 8, 5, 0 girdileri için çıktısı. :: The maximum number is 8.000000
+i 5'ten başlarken while (i < 0) gövdesinin kaç kez çalıştığı. :: 0
+do { } while (0) gövdesinin kaç kez çalıştığı. :: 1
+Ay (month) do-while döngüsü, month bu durumdayken sormaya devam eder. :: 1'den küçük ya da 12'den büyük
+Ay do-while döngüsündeki koşul. :: (month < 1) || (month > 12)
+Rakamları 9'dan 0'a geri sayan for döngüsü. :: for (digit = 9; digit >= 0; --digit)
+for döngüsünün sınaması başta yanlışsa gövde kaç kez çalışır? :: 0
+C'de koşulu gövdeden önce sınayan iki döngü. :: while ve for
+C'de koşulu gövdeden sonra sınayan tek döngü. :: do-while
+while ya da do-while içinde continue'dan sonra program buraya gider. :: Döngü sınamasına
+for döngüsünde continue'dan sonra program sınamadan önce bunu yapar. :: Güncellemeyi (3. ifade)
+for (i = 1; i <= 5; i++) { if (i == 3) continue; printf("%d", i); } kodunun çıktısı. :: 1245
+for (i = 1; i <= 5; i++) { if (i == 3) break; printf("%d", i); } kodunun çıktısı. :: 12
+for (i = 0; i < 10; i += 2) printf("%d ", i); kodunun çıktısı. :: 0 2 4 6 8
+for (i = 10; i > 0; i = i - 3) printf("%d ", i); kodunun çıktısı. :: 10 7 4 1
+for (i = 0; i <= 10; i++) döngüsünün kaç kez çalıştığı. :: 11
+for (i = 5; i < 5; i++) döngüsünün kaç kez çalıştığı. :: 0
+for (i = 2; i <= 20; i += 2) döngüsünün kaç kez çalıştığı. :: 10
+for (i = 0; i < 5; i++); bittikten sonra i'nin değeri. :: 5
+for (i = 1; i <= 10; i++); bittikten sonra i'nin değeri. :: 11
+5 yıldızdan oluşan 3 satır yazdıran iç içe döngüde toplam yıldız sayısı. :: 15
+Dış döngünün her geçişinde iç döngü bunu yapar. :: Baştan sona tamamen çalışır
+for (i = 0; i < 3; i++) for (j = 0; j < 4; j++) printf("*"); kodunda printf'in kaç kez çalıştığı. :: 12
+İlk 5 tek sayı. :: 1, 3, 5, 7, 9
+50. tek sayı. :: 99
+50. çift sayı. :: 100
+n!'in 100'ü aştığı en küçük n. :: 5
+Asallık sınaması döngüsü bölenleri bu değerden sonra denemeyi bırakabilir. :: n'nin karekökü
+"0 gelene kadar pozitif sayıları topla" programında negatif sayılar bu anahtar kelimeyle atlanır. :: continue
+"0 gelene kadar pozitif sayıları topla" programında 0, döngüyü bu anahtar kelimeyle bitirir. :: break
+Aynı programın 4, −2, 6, 0 girdileri için çıktısı. :: Sum = 10
+while (1) olarak yazılan döngü koşulu her zaman budur. :: Doğru
+for (i = 2; i <= 6; i += 2) printf("%d", i); kodunun çıktısı. :: 246
+for (i = 1; i < 10; i++) döngüsünün gövdesini kaç kez çalıştırdığı. :: 9
+i = 5; while (i > 2) { printf("%d", i); i = i - 1; } kodunun çıktısı. :: 543
+Gövdeyi sınamadan önce çalıştıran bu akış şemasına hangi C döngüsü karşılık gelir? {img:fc-dowhile.svg} :: do-while
+"Done" kutusuna hiç ulaşamayan bu akış şemasındaki hatanın adı. {img:fc-forever.svg} :: Sonsuz döngü
+
+## 300
+i = 1; while (i <= 4) { printf("%d ", i * i); i++; } kodunun çıktısı. :: 1 4 9 16
+i = 10; while (i > 0) { printf("%d ", i); i = i / 2; } kodunun çıktısı. :: 10 5 2 1
+n = 1; while (n < 50) n *= 3; printf("%d", n); kodunun çıktısı. :: 81
+x = 0; for (i = 1; i <= 4; i++) x += i; printf("%d", x); kodunun çıktısı. :: 10
+x = 1; for (i = 1; i <= 4; i++) x *= 2; printf("%d", x); kodunun çıktısı. :: 16
+s = 0; for (i = 1; i <= 10; i += 3) s += i; printf("%d", s); kodunun çıktısı. :: 22
+c = 0; for (i = 1; i <= 20; i++) if (i % 5 == 0) c++; printf("%d", c); kodunun çıktısı. :: 4
+Rakam toplamı döngüsünün 9875 için çıktısı. :: The sum of digits is 29
+Slaytlardaki rakam toplamı while döngüsünün n = 70200 için gövdesini kaç kez çalıştırdığı. :: 5
+Slaytlardaki rakam toplamı programının 60718 için çıktısı. :: The sum of digits is 22
+EBOB döngüsünün 48 ve 18 için çıktısı. :: The GCD is 6
+EBOB programı A bu durumdaysa önce A ile B'yi yer değiştirir. :: B'den büyükse
+EBOB döngüsünün 6 ve 9 için kaç geçiş yaptığı. :: 1
+x = 1 ve term = 1 başlangıcıyla e^x serisi döngüsünde 3 geçişten sonra term'in değeri. :: 1/6 (yaklaşık 0.1667)
+x = 1 için N = 4 terimli e^x serisinin toplamı: 1 + 1 + 1/2 + 1/6. :: Yaklaşık 2.6667
+e^x serisi döngüsü term'i bu deyimle günceller. :: term *= x / count
+e^x serisinin ilk dört terimi. :: 1 + x + x²/2! + x³/3!
+for (i = 1; i <= 3; i++) for (j = 1; j <= i; j++) printf("*"); kodunda yazılan yıldız sayısı. :: 6
+for (i = 1; i <= 3; i++) { for (j = 1; j <= 3; j++) printf("%d", i * j); printf(" "); } kodunun çıktısı. :: 123 246 369
+x = 1, y = 2 için for (k = x; k <= 4 * x * y; k += y / x) döngüsünün yineleme sayısı. :: 4
+do { printf("A"); } while (5 < 3); kodunun çıktısı. :: A
+i = 5; do { printf("%d", i); i = i - 1; } while (i > 3); kodunun çıktısı. :: 54
+i = 0; while (i < 3) printf("%d", i++); kodunun çıktısı. :: 012
+i = 0; while (i < 5) { i = i + 2; printf("%d", i); } kodunun çıktısı. :: 246
+for (i = 0; i < 3; i++) printf("%d", i); printf("%d", i); kodunun çıktısı. :: 0123
+for (i = 1; i <= 10; i++) { if (i % 2) continue; printf("%d ", i); } kodunun çıktısı. :: 2 4 6 8 10
+for (i = 1; ; i++) { if (i * i > 30) break; } printf("%d", i); kodunun çıktısı. :: 6
+Asallık sınamasının 21 için çıktısı. :: Not prime (asal değil)
+Asallık sınamasının 29 için çıktısı. :: Prime (asal)
+limit = sqrt(1) ve i 2'den başlarken slaytlardaki asallık sınamasının n = 1 için çıktısı. :: 1 is a prime
+Döngü tuzağı: for (i = 0; i < 10; i = i - 1) bu yüzden hiç bitmez. :: i 10'dan uzaklaşır, sınama hep doğru kalır
+Döngü tuzağı: while (i < 10) { printf("%d", i); } bu yüzden hiç bitmez. :: i hiç değiştirilmez
+Döngü tuzağı: for (i = 0; i < 10; i++); { printf("x"); } x'i kaç kez yazdırır? :: Bir kez (noktalı virgül döngü gövdesidir)
+Slaytlardaki for (i = 1; i != 10; i = i + 2) tuzağının hiç durmamasının nedeni. :: i yalnızca tek değerler alır, hiçbir zaman 10 olmaz
+Slaytlardaki while (sum <= NUM) ; sum = sum + 2; tuzağının hatalı olmasının nedeni. :: Fazladan noktalı virgül döngü gövdesi olur, sum hiç değişmez
+"İlk N pozitif sayı" programının N = 2 ve 3, −1, 0, 5 girdileri için çıktısı. :: 8
+İlk 5 doğal sayının karelerinin toplamı. :: 55
+4, 15, 10, 21, 7 arasında 0 ile 10 aralığındaki sayıların adedi. :: 3
+4, 15, 10, 21, 7 arasında 20'den büyük sayıların adedi. :: 1
+7, 3, 9, 5 sayılarının en büyüğü ve ikinci en büyüğü. :: 9 ve 7
+"İlk 50 tek sayıyı yazdırma" döngüsünde yazdırılan 10. sayı. :: 19
+2'den başlayarak ilk 50 çift sayıyı yazdıran döngü bu sayıda biter. :: 100
+n = 5; f = 1; while (n > 1) { f *= n; n = n - 1; } printf("%d", f); kodunun çıktısı. :: 120
+Slaytlardaki girdilerin en büyüğü programının 2.5, 9, 4, -1 için çıktısı. :: The maximum number is 9.000000
+Slaytlardaki e^x serisi programının x = 0.5 ve N = 3 için çıktısı. :: The series sum is 1.625000
+for (i = 0; i < 3; i++) for (j = i; j < 3; j++) printf("Hi"); kodunda "Hi"nin kaç kez yazıldığı. :: 6
+3'e 5 yıldız dikdörtgeninde her satırdaki yıldız sayısı. :: 5
+3'e 5 dikdörtgen yazdıran iç içe döngünün satır sayısı. :: 3
+s = 0; for (i = 1; i <= 5; i++) s += i * i; printf("%d", s); kodunun çıktısı. :: 55 (1'den 5'e karelerin toplamı)
+for (i = 1; i <= 16; i *= 2) printf("%d ", i); kodunun çıktısı. :: 1 2 4 8 16
+Bu akış şemasına karşılık gelen C for döngüsü başlığını yazın. {img:fc-count5.svg} :: for (i = 1; i <= 5; i++)
+
+## 400
+x = 1; while (x < 100) x = x * 2 + 1; printf("%d", x); kodunun çıktısı. :: 127
+i = 0; s = 0; while (i++ < 5) s += i; printf("%d", s); kodunun çıktısı. :: 15
+i = 0; s = 0; while (i < 4) { i++; s += i * i; } printf("%d", s); kodunun çıktısı. :: 30
+i = 0; while (i++ < 5); çalıştıktan sonra i'nin değeri. :: 6
+for (i = 2; i <= 30; i *= 2); bittikten sonra i'nin değeri. :: 32
+for (i = 0; i < 10; i++) if (i * i > 20) break; printf("%d", i); kodunun çıktısı. :: 5
+for (i = 1; i < 100; i *= 2); printf("%d", i); kodunun çıktısı. :: 128
+c = 0; for (i = 1; i <= 100; i++) if (i % 3 == 0 && i % 5 == 0) c++; printf("%d", c); kodunun çıktısı. :: 6
+c = 0; for (i = 1; i <= 100; i++) if (i % 3 == 0 || i % 5 == 0) c++; printf("%d", c); kodunun çıktısı. :: 47
+for (i = 1; i <= 3; i++) for (j = 1; j <= 3; j++) if (i == j) continue; else printf("%d%d ", i, j); kodunda yazdırılan çift sayısı. :: 6
+for (i = 1; i <= 3; i++) { for (j = 1; j <= 3; j++) { if (j == 2) break; printf("%d", i); } } kodunun çıktısı. :: 123
+İç döngüdeki bir break yalnızca bu döngüden çıkar. :: İç döngüden
+for (i = 5; i; --i) printf("%d", i); kodunun çıktısı. :: 54321
+digit = 0; do printf("%d", digit++); while (digit <= 3); kodunun çıktısı. :: 0123
+Slaytlardaki do-while örneğinin yazdırdığı son sayı: int digit = 0; do printf("%d\n", digit++); while (digit <= 9);. :: 9
+n = 0; do n++; while (n < 0); printf("%d", n); kodunun çıktısı. :: 1
+for (digit = 9; digit >= 0; --digit) döngüsünün yineleme sayısı. :: 10
+Bu geri sayım döngüsü bittiğinde digit'in değeri. :: −1
+x = 2 için N = 3 terimli e^x serisinin toplamı. :: 5 (1 + 2 + 2)
+x = 2 için 1'den başlayan e^x döngüsünde count = 3'ten sonraki term. :: 8/6 (yaklaşık 1.333)
+Slaytlardaki EBOB programının 1071 ve 462 için çıktısı. :: The GCD is 21
+Slaytlardaki EBOB while döngüsünün 48 ve 18 için, yer değiştirmeden sonra yaptığı geçiş sayısı. :: 2
+Slaytlardaki EBOB programının 100 ve 75 için çıktısı. :: The GCD is 25
+Slaytlardaki "n! > 100 olan en küçük n" programının sınır 1000 olunca çıktısı. :: 7
+1'den başlayıp ikiye katlanan n'nin 1,000'i ilk aştığı değer. :: 1024
+Slaytlardaki rakam toplamı programının 1000000 için çıktısı. :: The sum of digits is 1
+2 üzeri 10'un rakamları toplamı. :: 7
+n = 12345; c = 0; while (n) { if (n % 10 == 5) c++; n = n / 10; } printf("%d", c); kodunun çıktısı. :: 1
+n = 2468; s = 0; while (n != 0) { s = s + (n % 10); n = n / 100; } printf("%d", s); kodunun çıktısı. :: 12
+Slaytlardaki en büyük değer döngüsünde girilen ilk sayı −4 ise çıktı. :: The maximum number is 0.000000
+Slaytlardaki en büyük değer döngüsünün max'ı güvenle 0.0'dan başlatabilmesinin nedeni. :: Yalnızca pozitif sayılar kabul edilir
+Slaytlardaki en büyük değer döngüsü double değerleri bu scanf belirteciyle okur. :: %lf
+for (i = 1; i <= 4; i++) { for (j = 1; j <= i; j++) printf("*"); printf("\n"); } kodunun yazdırdığı satır sayısı. :: 4
+Bu dik üçgenin son satırındaki yıldız sayısı. :: 4
+İç içe döngülerle yapılan 10 satırlık dik üçgendeki toplam yıldız sayısı. :: 55
+for (k = 1; k <= 1000; k *= 10) döngüsünün geçiş sayısı. :: 4
+for (k = 1000; k > 1; k = k / 10) döngüsünün geçiş sayısı. :: 3
+for (i = 0; i < 5; i++) { if (i == 2) continue; if (i == 4) break; printf("%d", i); } kodunun çıktısı. :: 013
+"WRONG INPUT içeren Pass/Fail" döngüsünde 120 girdisinin yazdırdığı. :: WRONG INPUT (sonra yeniden sorar)
+Aynı döngüde 49 notunun yazdırdığı. :: FAIL
+Aynı döngüde 50 notunun yazdırdığı. :: PASS
+"0 ile 100 arası girilene kadar sor" denetiminin döngü türü. :: Koşul denetimli (çoğunlukla do-while)
+Slaytlardaki asallık sınamasının 49 için çıktısı. :: 49 is not a prime
+limit = sqrt(53) iken slaytlardaki asallık sınamasının n = 53 için denediği en büyük i. :: 7 (sonra 53 is a prime yazar)
+Slaytlardaki asallık sınaması döngüsü n = 25 için durduğunda i'nin değeri. :: 5 (25 % 5 == 0, sonra break)
+Okunan ilk N pozitif tamsayıyı toplayan slayt alıştırmasının N = 3 ve 4, 0, -2, 6, 1, 9 girdileri için sonucu. :: 11
+sum = 0; for (count = 1; count <= 7; count++) sum = sum + count; printf("Sum = %d\n", sum); kodunun çıktısı. :: Sum = 28
+Slaytlardaki sayaç denetimli akış şemasında (counter < 6 iken döner) 3, 8, 1, 4, 9 girdilerinin verdiği toplam. :: 25
+Slaytlardaki break ve continue programının 7, -3, 12, 0, 5 girdileri için çıktısı. :: Sum = 19
+Slaytlardaki iç içe for yıldız dikdörtgeninde ROWS 4 ve COLS 2 olsaydı yazılacak toplam yıldız. :: 8
+Bu akış şemasında I hangi değeri alınca döngü biter? {img:fc-sum10.svg} :: 11
+
+## 500
+i = 0; while (i < 10) { i += 3; if (i == 6) continue; printf("%d ", i); } kodunun çıktısı. :: 3 9 12
+for (i = 0; i < 10; i++) { if (i % 3) continue; printf("%d", i); } kodunun çıktısı. :: 0369
+for (i = 1; i <= 4; i++) { j = i; while (j > 0) { printf("%d", i); j = j - 1; } } kodunun çıktısı. :: 1223334444
+for (i = 1; i <= 3; i++) for (j = 3; j >= i; --j) printf("%d", j); kodunun çıktısı. :: 321323
+x = 0; for (i = 0; i < 4; i++) for (j = 0; j < i; j++) x++; printf("%d", x); kodunun çıktısı. :: 6
+x = 0; for (i = 1; i <= 10; i++) for (j = 1; j <= 10; j++) if (i + j == 10) x++; printf("%d", x); kodunun çıktısı. :: 9
+n = 7; c = 0; while (n != 1) { if (n % 2 == 0) n = n / 2; else n = 3 * n + 1; c++; } printf("%d", c); kodunun çıktısı. :: 16
+i = 1; s = 0; while (s < 20) { s = s + i; i = i + 2; } printf("%d %d", i, s); kodunun çıktısı. :: 11 25
+for (i = 1; i <= 1024; i *= 2) döngüsünün gövdesini kaç kez çalıştırdığı. :: 11
+for (i = 0; i < 100; i += 7) döngüsünün gövdesini kaç kez çalıştırdığı. :: 15
+for (i = 100; i > 0; i = i / 2) döngüsünün gövdesini kaç kez çalıştırdığı. :: 7
+for (i = 1; i <= 20; i++) { if (i % 4 != 0) continue; if (i > 13) break; printf("%d ", i); } kodunun çıktısı. :: 4 8 12
+row = 1; while (row <= 3) { col = 1; while (col <= row) { printf("%d", col); col++; } row++; } kodunun çıktısı. :: 112123
+Slaytlardaki ters yıldız üçgeninde ROWS = 5 (row 0'dan 4'e, col 1'den row'a) iken printf("  ") deyiminin kaç kez çalıştığı. :: 10
+i = 10; do { i = i - 4; } while (i > 0); printf("%d", i); kodunun çıktısı. :: -2
+s = 0; i = 1; do { s += i; i += 2; } while (i < 10); printf("%d", s); kodunun çıktısı. :: 25
+p = 1; for (i = 1; i <= 5; i++) if (i % 2 != 0) p *= i; printf("%d", p); kodunun çıktısı. :: 15
+for (i = 1; i < 6; i++) { if (i % 2 == 0) printf("0"); else printf("%d", i); } kodunun çıktısı. :: 10305
+i = 0; for (;;) { i++; if (i > 3) break; printf("%d", i); } kodunun çıktısı. :: 123
+for (i = 0, s = 0; i < 4; i++) { if (i == 2) continue; s += i; } printf("%d", s); kodunun çıktısı. :: 4
+for (i = 3; i > 0; --i) for (j = 0; j < i; j++) printf("%d", i); kodunun çıktısı. :: 333221
+x = 1; for (i = 0; i < 5; i++) x = x * 2 + i; sonrasında x'in değeri. :: 58
+x = 0 için herhangi bir N ile e^x serisinin toplamı. :: 1
+x = 1 için e^x serisinin toplamının 2.7'yi geçmesi için gereken terim sayısı. :: 5 (1 + 1 + 0.5 + 0.1667 + 0.0417 = 2.7083)
+Slaytlardaki e^x programının x = 1 ve N = 3 için çıktısı. :: The series sum is 2.500000
+limit = sqrt(2) iken slaytlardaki asallık sınamasında for döngüsü gövdesinin n = 2 için kaç kez çalıştığı. :: 0 (2 <= 1.414 yanlıştır)
+Slaytlardaki "n! değeri 100'ü aşan en küçük n" kodunda fact 1 yerine 0'dan başlasaydı program bunu yapardı. :: Sonsuza dek döner (fact hep 0 kalır)
+Slaytlardaki ay do-while döngüsünün 0, 13, 7 girdileri için soruyu kaç kez yazdırdığı. :: 3
+Slaytlardaki "Line no" while programının n = 0 için çıktısı. :: Hiçbir şey (döngüye girilmez)
+Slaytlardaki EBOB programının 7 ve 7 için çıktısı. :: The GCD is 7
+Slaytlardaki girdilerin en büyüğü programının 3, 7.5, 2, 0, 99 için çıktısı. :: The maximum number is 7.500000
+n = 7 iken for (i = 0; i < n; i++) for (j = 0; j < n; j++) iç içe döngüsünün geçiş sayısı. :: 49
+n = 7 iken for (i = 0; i < n; i++) for (j = i + 1; j < n; j++) iç içe döngüsünün geçiş sayısı. :: 21
+İlk 20 doğal sayının karelerinin toplamı. :: 2,870
+100'den küçük, 3'ün ya da 5'in katı olan tüm sayıların toplamı. :: 2,318
+1'den 99'a kadar tek sayıların toplamı. :: 2,500
+c = 0; for (i = 1; i <= 100; i++) if (i % 10 == 0 || i % 25 == 0) c++; printf("%d", c); kodunun çıktısı. :: 12
+x = 0; for (i = 1; i <= 4; i++) for (j = i; j <= 4; j++) x = x + j; printf("%d", x); kodunun çıktısı. :: 30
+x = 1; n = 0; while (x <= 1000) { x = x * 3; n++; } printf("%d %d", n, x); kodunun çıktısı. :: 7 2187
+sum = 0; for (i = 1; i <= 10; i++) { if (i % 3 == 0) continue; sum += i; } printf("%d", sum); kodunun çıktısı. :: 37
+n = 9; while (n > 0) { printf("%d", n % 4); n = n / 4; } kodunun çıktısı. :: 12
+for (row = 1; row <= 3; row++) { for (col = 1; col <= 3; col++) if (col == row) printf("*"); else printf("."); printf("\n"); } kodunun yazdırdığı ikinci satır. :: .*.
+for (i = 1; i <= 3; i++) { for (j = 1; j <= 3 - i; j++) printf(" "); for (j = 1; j <= 2 * i - 1; j++) printf("*"); printf("\n"); } kodunun son satırı. :: ***** (5 yıldız, boşluksuz)
+Bu 3 satırlık piramitteki toplam yıldız sayısı. :: 9
+Aynı yolla yapılan 10 satırlık piramitteki yıldız sayısı. :: 100
+10 sayıda durduğu varsayılırsa for (i = 1; ; i += 2) printf("%d ", i) kodunun yazdırdığı 10. sayı. :: 19
+"0 gelene kadar pozitifleri topla" programının −1, −2, 0 girdileri için çıktısı. :: Sum = 0
+Aynı programın 5, 5, −5, 5, 0 girdileri için çıktısı. :: Sum = 15
+for (i = 0; i < 5; i++) döngüsünde koşulun kaç kez sınandığı. :: 6
+for (i = 0; i < 5; i++) döngüsünde güncellemenin kaç kez çalıştığı. :: 5
+Bu akış şemasında "Go" yazdırıldığında N kaçtır? {img:fc-countdown.svg} :: -2

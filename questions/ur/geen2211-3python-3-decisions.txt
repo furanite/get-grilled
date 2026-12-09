@@ -1,0 +1,264 @@
+# Urdu for geen2211-3python-3-decisions.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Python: فیصلے (if/elif/else)
+## 100
+Python میں فیصلے کا بیان شروع کرنے والا کلیدی لفظ۔ :: if
+Python میں اس شاخ کا کلیدی لفظ جو تب چلتی ہے جب کوئی پچھلی شرط True نہ ہو۔ :: else
+Python میں "else if" کا مختصر کلیدی لفظ۔ :: elif
+Python میں وہ علامت جو ہر if، elif اور else لائن کے آخر میں ضروری ہے۔ :: کولن (:)
+Python میں curly braces کی بجائے یہ چیز بتاتی ہے کہ کون سے بیانات if block کا حصہ ہیں۔ :: Indentation (حاشیہ)
+Python کی دو Boolean قدریں، بڑے حرف کے ساتھ۔ :: True اور False
+Python میں 5 > 3 کی قدر کی data type کا نام۔ :: bool
+Python کا وہ منطقی آپریٹر جو صرف تب True دیتا ہے جب دونوں اطراف True ہوں۔ :: and
+Python کا وہ منطقی آپریٹر جو تب True دیتا ہے جب کم از کم ایک طرف True ہو۔ :: or
+Python کا وہ منطقی آپریٹر جو True کو False اور False کو True بنا دیتا ہے۔ :: not
+Python میں موازنے کا وہ آپریٹر جس کا مطلب ہے "برابر ہے"۔ :: ==
+Python میں موازنے کا وہ آپریٹر جس کا مطلب ہے "برابر نہیں ہے"۔ :: !=
+Python میں موازنے کا وہ آپریٹر جس کا مطلب ہے "بڑا ہے یا برابر ہے"۔ :: >=
+Python میں کسی دوسرے if کے block کے اندر لکھا گیا if بیان۔ :: Nested if (اندرونی if)
+Python میں وہ قدر جو if کی شرط میں True شمار ہوتی ہے، جیسے غیر خالی string۔ :: Truthy قدر
+Python میں وہ قدر جو if کی شرط میں False شمار ہوتی ہے، جیسے 0 یا ""۔ :: Falsy قدر
+Python کی یک سطری شکل A if condition else B کا نام۔ :: Conditional expression (ternary)
+Python میں موازنے کا وہ آپریٹر جس کا مطلب ہے "چھوٹا ہے یا برابر ہے"۔ :: <=
+Python میں اس کوڈ کا آؤٹ پٹ: temp = 38; if temp > 37.5: print("You have a fever") :: You have a fever
+Python میں اس کوڈ کا آؤٹ پٹ: score = 62; if score >= 60: print("Pass") else: print("Fail") :: Pass
+Python میں if/else کے دو blocks میں سے ہر بار کتنے چلتے ہیں؟ :: بالکل ایک
+Python میں else شق کی کتنی شرطیں ہوتی ہیں؟ :: کوئی نہیں (else کی اپنی کوئی شرط نہیں)
+Python میں عدد 7 truthy ہے یا falsy؟ :: Truthy
+Python میں string "hello" truthy ہے یا falsy؟ :: Truthy
+Python میں اس کوڈ کا آؤٹ پٹ: score = 45; if score >= 60: print("Pass") else: print("Fail") :: Fail
+Python میں عدد 0 truthy ہے یا falsy؟ :: Falsy
+Python میں خالی string "" truthy ہے یا falsy؟ :: Falsy
+Python میں خالی list [] truthy ہے یا falsy؟ :: Falsy
+Python میں اس کوڈ کا آؤٹ پٹ: x = 10; if x >= 10: print("ten or more") :: ten or more
+Python کا وہ built-in فنکشن جو صارف کی ٹائپ کی ہوئی لائن پڑھتا ہے، اور اکثر if سے جانچا جاتا ہے۔ :: input()
+Python کا وہ فنکشن جو ٹائپ کیے گئے متن کو موازنے سے پہلے پورے عدد میں بدلتا ہے۔ :: int()
+Python میں جفت (even) کی جانچ مکمل کریں: if n % 2 ___ 0: :: ==
+Python میں اس کی قدر: 7 > 3 :: True
+Python میں اس کی قدر: 4 == 5 :: False
+Python میں وہ کلیدی لفظ جو ایک if سلسلے میں کئی بار آ سکتا ہے، ہر بار اپنی شرط کے ساتھ۔ :: elif
+Python میں وہ شق جو اگر استعمال ہو تو if سلسلے میں سب سے آخر میں آنی چاہیے۔ :: else
+Python میں اس کوڈ کا آؤٹ پٹ: x = 5; if x > 0: print("Positive") :: Positive
+Python میں اس کی قدر: 3 != 3 :: False
+Python میں if name: والی جانچ string name کے بارے میں کیا دیکھتی ہے؟ :: یہ کہ name خالی نہیں ہے
+Python میں اس کوڈ کا آؤٹ پٹ: x = 3; status = "big" if x > 10 else "small"; print(status) :: small
+Python میں جفت کی جانچ n % 2 == 0 میں باقی دینے والا آپریٹر۔ :: %
+Python میں یک سطری conditional expression کس قسم کے انتخاب کے لیے استعمال کرنا چاہیے؟ :: سادہ انتخاب، بڑے blocks نہیں
+Python میں اس کوڈ کا آؤٹ پٹ: x = -2; if x > 0: print("Positive") else: print("Not positive") :: Not positive
+Python میں if لائن کے اس expression کا نام جو True یا False بنتا ہے۔ :: شرط (Boolean expression)
+Python میں موازنے کا وہ آپریٹر جس کا مطلب ہے "چھوٹا ہے"۔ :: <
+Python میں اس میں غائب کلیدی لفظ: status = "adult" if age >= 18 ___ "minor" :: else
+Python میں nested if کی ہر اضافی سطح اپنی لائنوں میں کیا بڑھاتی ہے؟ :: ایک مزید indent
+Python میں اس کی قدر: not True :: False
+Python میں اس کی قدر: True and False :: False
+Python میں اس کی قدر: True or False :: True
+## 200
+Python میں جب marks = 85 ہو تو اس کوڈ کا آؤٹ پٹ: if marks >= 90: g = "A" elif marks >= 80: g = "B" elif marks >= 70: g = "C" else: g = "F"; print(g) :: B
+Python میں خالی جگہ پُر کریں: if/elif سلسلے میں Python صرف ___ شاخ چلاتی ہے جس کی شرط True ہو۔ :: پہلی
+Python میں اس کوڈ کا آؤٹ پٹ: age = 20; status = "adult" if age >= 18 else "minor"; print(status) :: adult
+Python میں جب n = -4 ہو تو اس کوڈ کا آؤٹ پٹ: if n > 0: print("Positive") elif n < 0: print("Negative") else: print("Zero") :: Negative
+Python میں جب n = 0 ہو تو اس کوڈ کا آؤٹ پٹ: if n > 0: print("Positive") elif n < 0: print("Negative") else: print("Zero") :: Zero
+Python میں اس کوڈ کا آؤٹ پٹ: age = 20; has_id = True; if age >= 18 and has_id: print("Entry allowed") :: Entry allowed
+Python میں اس کوڈ کا آؤٹ پٹ: x = 10; if x % 2 == 0: print("even") else: print("odd") :: even
+Python میں اس کوڈ کا آؤٹ پٹ: x = 7; print("even" if x % 2 == 0 else "odd") :: odd
+Python میں اس کی قدر: 3 < 5 < 7 :: True (زنجیری موازنہ)
+Python میں اس کی قدر: 5 < 3 or 2 < 4 :: True
+Python میں اس کی قدر: not (4 > 2) :: False
+Python میں وہ واحد زنجیری موازنہ جو جانچے کہ x، 1 سے 10 تک (دونوں شامل) ہے۔ :: 1 <= x <= 10
+Python میں جب logged_in = True, is_admin = True ہو تو اس کوڈ کا آؤٹ پٹ: if logged_in: if is_admin: print("Admin panel") else: print("User dashboard") else: print("Please log in") :: Admin panel
+Python میں اس کوڈ کا آؤٹ پٹ: n = 9; if n % 3 == 0: print("multiple of 3") else: print("not a multiple") :: multiple of 3
+Python میں اس کوڈ کا آؤٹ پٹ: speed = 70; print("slow down" if speed > 60 else "ok") :: slow down
+Python میں اس کوڈ کا آؤٹ پٹ: name = "Lina"; if name: print("Hi", name) else: print("You typed nothing") :: Hi Lina
+Python میں اس کوڈ کا آؤٹ پٹ: age = 16; has_id = True; if age >= 18 and has_id: print("Entry allowed") else: print("Entry denied") :: Entry denied
+Python میں اس کوڈ کا آؤٹ پٹ: name = ""; if name: print("Hi") else: print("Empty") :: Empty
+Python میں اس کوڈ کا آؤٹ پٹ: x = 3; if x > 5: print("big") اور اس کے بعد بغیر indent کے print("done") :: done
+Python میں اس کوڈ کا آؤٹ پٹ: user = "ada"; pw = "1234"; if user == "ada" and pw == "1234": print("Access granted") else: print("Access denied") :: Access granted
+Python میں اس کوڈ کا آؤٹ پٹ: level = 3; if level > 5: print("high") elif level > 2: print("medium") else: print("low") :: medium
+Python میں اس کوڈ کا آؤٹ پٹ: a, b = 12, 7; if a > b: print(a) else: print(b) :: 12
+Python میں اس کوڈ کا آؤٹ پٹ: raining = False; if not raining: print("Walk") else: print("Take the bus") :: Walk
+Python میں marks سے letter grade دینے والے if/elif سلسلے میں سب سے پہلے کون سی صورت جانچنی چاہیے؟ :: سب سے سخت صورت (سب سے زیادہ نمبر)
+Python میں وہ شرط جو جانچے کہ n، 5 پر پورا تقسیم ہوتا ہے۔ :: n % 5 == 0
+Python میں جب logged_in = True, is_admin = False ہو تو اس کوڈ کا آؤٹ پٹ: if logged_in: if is_admin: print("Admin panel") else: print("User dashboard") else: print("Please log in") :: User dashboard
+Python میں جب logged_in = False, is_admin = True ہو تو اس کوڈ کا آؤٹ پٹ: if logged_in: if is_admin: print("Admin panel") else: print("User dashboard") else: print("Please log in") :: Please log in
+Python میں اس کوڈ کا آؤٹ پٹ: a, b = 4, 3; if a > 2 and b > 5: print("both") else: print("not both") :: not both
+Python میں اس کی قدر: not (2 == 2) or 7 > 1 :: True
+Python میں اس کوڈ کا آؤٹ پٹ: items = []; if items: print("full") else: print("empty") :: empty
+Python میں اس کوڈ کا آؤٹ پٹ: x = 15; if x > 10: print("A")؛ پھر ایک الگ if x > 5: print("B") :: A B (دو لائنوں پر)
+Python میں اس کوڈ کا آؤٹ پٹ: x = 15; if x > 10: print("A") elif x > 5: print("B") :: A
+Python میں اس کوڈ کا آؤٹ پٹ: a, b = 4, 9; print(a if a > b else b) :: 9
+Python میں اس کوڈ کا آؤٹ پٹ: t = 25; if t < 0: print("freezing") elif t < 20: print("cool") else: print("warm") :: warm
+Python میں input() ہمیشہ کس type کی قدر دیتا ہے، جس کی وجہ سے اعداد کا موازنہ کرنے سے پہلے اسے بدلنا پڑتا ہے؟ :: string (str)
+Python میں اس کی قدر: not 0 :: True
+Python میں اس کی قدر: not "" :: True
+Python میں وہ مختصر if لائن جو اپنا block صرف تب چلائے جب list items خالی ہو۔ :: if not items:
+Python میں % استعمال کرنے والی وہ شرط جو n کے طاق (odd) ہونے پر True ہو۔ :: n % 2 != 0 (یا n % 2 == 1)
+Python میں اس کوڈ کا آؤٹ پٹ: x = 50; if 0 < x < 100: print("in range") else: print("out") :: in range
+Python میں اس کوڈ کا آؤٹ پٹ: x = 0; if x: print("yes") else: print("no") :: no
+Python میں اس کوڈ کا آؤٹ پٹ: x = 5; if x > 3 and x < 10: print("in range") :: in range
+Python میں اس کوڈ کا آؤٹ پٹ: count = 0; print("none" if count == 0 else "some") :: none
+Python میں اس کوڈ کا آؤٹ پٹ: x = 8; if x > 5: print("big") elif x > 7: print("huge") else: print("small") :: big
+Python میں اس کوڈ کا آؤٹ پٹ: x = 4; if x > 2: if x > 3: print("C") else: print("D") :: C
+Python میں اس کوڈ کا آؤٹ پٹ: pw = "abc"; print("Access granted" if pw == "abc" else "Access denied") :: Access granted
+Python میں اس کوڈ کا آؤٹ پٹ: n = -1; if n >= 0: print("non-negative") else: print("negative") :: negative
+Python میں اگر صارف n = int(input()) پر 7 ٹائپ کرے تو اس کا آؤٹ پٹ: if n % 2 == 0: print("even") else: print("odd") :: odd
+Python میں if کے اندر گہرے nested if کو آسان بنانے کا عام طریقہ۔ :: جانچوں کو and سے ملا دیں (یا elif استعمال کریں)
+Python میں "adult" if age >= 18 else "minor" جیسا conditional expression کیا واپس دیتا ہے؟ :: اپنی دو قدروں میں سے ایک (شرط True ہو تو پہلی)
+اس flowchart کا دوسرا diamond Python کا کون سا کلیدی لفظ سنبھالتا ہے؟ {img:fc-sign.svg} :: elif
+## 300
+Python میں اس کوڈ کا آؤٹ پٹ: x = 7; if x > 5: print("A") elif x > 3: print("B") else: print("C") :: A
+Python میں اس کوڈ کا آؤٹ پٹ: x = 7; if x > 3: print("B") elif x > 5: print("A") :: B
+Python میں جب marks = 90 ہو تو اس کوڈ کا آؤٹ پٹ: if marks >= 90: g = "A" elif marks >= 80: g = "B" elif marks >= 70: g = "C" else: g = "F"; print(g) :: A
+Python میں جب marks = 79.5 ہو تو اس کوڈ کا آؤٹ پٹ: if marks >= 90: g = "A" elif marks >= 80: g = "B" elif marks >= 70: g = "C" else: g = "F"; print(g) :: C
+Python میں جب marks = 69 ہو تو اس کوڈ کا آؤٹ پٹ: if marks >= 90: g = "A" elif marks >= 80: g = "B" elif marks >= 70: g = "C" else: g = "F"; print(g) :: F
+Python میں جب y = 1900 ہو تو اس کوڈ کا آؤٹ پٹ: if y % 4 == 0 and y % 100 != 0 or y % 400 == 0: print("Leap") else: print("Not leap") :: Not leap
+Python میں جب y = 2000 ہو تو اس کوڈ کا آؤٹ پٹ: if y % 4 == 0 and y % 100 != 0 or y % 400 == 0: print("Leap") else: print("Not leap") :: Leap
+Python میں اس کوڈ کا آؤٹ پٹ: x = 12; if x % 2 == 0 and x % 3 == 0: print("div by 6") else: print("no") :: div by 6
+Python میں اس کوڈ کا آؤٹ پٹ: a, b, c = 3, 4, 5; if a + b > c and a + c > b and b + c > a: print("valid") else: print("invalid") :: valid
+Python میں اس کوڈ کا آؤٹ پٹ: x = 0; print("truthy" if x else "falsy") :: falsy
+Python میں اس کوڈ کا آؤٹ پٹ: s = " "; if s: print("not empty") else: print("empty") :: not empty (space بھی ایک حرف ہے)
+Python میں اس کوڈ کا آؤٹ پٹ: x = 5; if x > 3: if x < 10: print("mid") else: print("big") else: print("small") :: mid
+Python میں اس کوڈ کا آؤٹ پٹ: day = 6; print("weekend" if day == 6 or day == 7 else "weekday") :: weekend
+Python میں اس کی قدر: 5 if 0 else 6 :: 6
+Python میں اس کی قدر: "yes" if [] else "no" :: 'no'
+Python میں اس کوڈ کا آؤٹ پٹ: x = 25; if x > 10 and x < 20: print("teen") elif x >= 20: print("twenty plus") :: twenty plus
+Python میں اس کوڈ کا آؤٹ پٹ: a, b = 3, 3; if a > b: print("a") elif a < b: print("b") else: print("tie") :: tie
+Python میں اس کوڈ کا آؤٹ پٹ: x = 10; if x > 5: x -= 3؛ پھر ایک الگ if x > 5: x -= 3؛ پھر print(x) :: 4
+Python میں اس کوڈ کا آؤٹ پٹ: x = 10; if x > 5: x -= 3 elif x > 2: x -= 3؛ پھر print(x) :: 7
+Python میں اس کوڈ کا آؤٹ پٹ: score = 59.9; print("Pass" if score >= 60 else "Fail") :: Fail
+Python میں اس کوڈ کا آؤٹ پٹ: x = 10; if x % 5: print("not a multiple of 5") else: print("multiple of 5") :: multiple of 5
+Python میں اس کوڈ کا آؤٹ پٹ: n = 3; if n > 0: n = n * 2؛ پھر ایک الگ if n > 5: n = n + 1؛ پھر print(n) :: 7
+Python میں اس کوڈ کا آؤٹ پٹ: n = 3; if n > 0: n = n * 2 elif n > 5: n = n + 1؛ پھر print(n) :: 6
+Python میں اس کوڈ کا آؤٹ پٹ: name = ""; if name: print("Hi", name) else: print("You typed nothing") :: You typed nothing
+Python میں اس کوڈ کا آؤٹ پٹ: hour = 14; if hour < 12: print("morning") elif hour < 18: print("afternoon") else: print("evening") :: afternoon
+Python میں اس کوڈ کا آؤٹ پٹ: x = -6; if x < 0: x = x * -1؛ پھر print(x) :: 6
+Python میں اس کوڈ کا آؤٹ پٹ: x, y = 5, 10; if x > 3 or y < 5: print("ok") else: print("no") :: ok
+Python میں اس کوڈ کا آؤٹ پٹ: x, y = 5, 10; if not (x > 3 and y < 5): print("ok") else: print("no") :: ok
+Python میں اس کی قدر: not (6 > 1 and 0 > 4) :: True
+Python میں اس کی قدر: not 9 > 1 or not 0 > 4 :: True
+Python میں اس کوڈ کا آؤٹ پٹ: a = 10; b = 0; if b != 0 and a > b: print("ok") else: print("skip") :: skip
+Python میں اس کوڈ کا آؤٹ پٹ: x = 4; if x >= 4: print("A")؛ پھر ایک الگ if x > 4: print("B") :: A
+Python میں اس کوڈ کا آؤٹ پٹ: user, pw = "ada", "12"; if user == "ada" and pw == "1234": print("Access granted") else: print("Access denied") :: Access denied
+Python میں اس کوڈ کا آؤٹ پٹ: n = 8; print("even" if n % 2 == 0 else "odd", "positive" if n > 0 else "not positive") :: even positive
+Python میں اس کوڈ کا آؤٹ پٹ: age = 17; has_id = True; if not has_id or age < 18: print("Entry denied") else: print("Entry allowed") :: Entry denied
+Python میں اس کوڈ کا آؤٹ پٹ: x = 12; if x % 3 == 0 and x % 4 == 0: print("both") elif x % 3 == 0: print("three") else: print("neither") :: both
+Python میں اس کوڈ کا آؤٹ پٹ: x = 9; if x % 3 == 0 and x % 4 == 0: print("both") elif x % 3 == 0: print("three") else: print("neither") :: three
+Python میں جب n = 15 ہو تو اس کوڈ کا آؤٹ پٹ: if n % 15 == 0: print("FizzBuzz") elif n % 3 == 0: print("Fizz") elif n % 5 == 0: print("Buzz") :: FizzBuzz
+Python میں جب n = 15 ہو تو اس کوڈ کا آؤٹ پٹ: if n % 3 == 0: print("Fizz") elif n % 5 == 0: print("Buzz") elif n % 15 == 0: print("FizzBuzz") :: Fizz
+Python میں اس کوڈ کا آؤٹ پٹ: x = -8; print(x if x >= 0 else -x) :: 8
+Python میں اس کوڈ کا آؤٹ پٹ: t = 37.5; if t > 37.5: print("Fever") else: print("Normal") :: Normal
+Python میں اس کوڈ کا آؤٹ پٹ، جہاں else اندرونی if کی سیدھ میں ہے: x = 15; if x > 10: if x > 20: print("A") else: print("B") :: B
+Python میں اس کوڈ کا آؤٹ پٹ: a, b = 4, 4; print("same" if a == b else "different") :: same
+Python میں اس کوڈ کا آؤٹ پٹ: x = 9; if x > 5 and x % 2 == 0: print("big even") elif x > 5: print("big odd") else: print("small") :: big odd
+Python میں اس کوڈ کا آؤٹ پٹ: x = 3; if not x > 5: print("at most 5") :: at most 5
+Python میں اس کوڈ کا آؤٹ پٹ: temp, raining = 18, True; if temp > 20 or not raining: print("go out") else: print("stay in") :: stay in
+Python میں اس کوڈ کا آؤٹ پٹ: x = 3; result = "odd" if x % 2 else "even"; print(result) :: odd
+Python میں اس کی قدر: 10 if "" else 20 :: 20
+Python میں اس کوڈ کا آؤٹ پٹ: temp = 36; if temp > 37.5: print("Fever") اور اس کے بعد بغیر indent کے print("Drink water") :: Drink water
+Python میں اس کوڈ کا آؤٹ پٹ: x = 6; if x % 2 == 0: print("even")؛ پھر ایک الگ if x % 3 == 0: print("three") :: even، پھر three (دو لائنیں)
+Python میں اس کوڈ کا آؤٹ پٹ: x = 9; if x % 2 == 0: print("even") elif x % 3 == 0: print("three") else: print("other") :: three
+Python میں جب n = 25 ہو تو اس کوڈ کا آؤٹ پٹ: if n % 15 == 0: print("FizzBuzz") elif n % 3 == 0: print("Fizz") elif n % 5 == 0: print("Buzz") :: Buzz
+Python میں وہ شرط جو جانچے کہ x، 3 کا مضرب ہے لیکن 6 کا نہیں۔ :: x % 3 == 0 and x % 6 != 0
+Python میں اس کوڈ کا آؤٹ پٹ: a = 5; if a > 3: اور اس کے نیچے indent کیے ہوئے print("x") اور print("y")، پھر بغیر indent کے print("z") :: x، y اور z تین لائنوں پر
+Python میں اس کوڈ کا آؤٹ پٹ: score = 85; result = "Pass" if score >= 60 else "Fail"; print(result, score) :: Pass 85
+## 400
+Python میں تین الگ الگ if والے اس کوڈ کا آؤٹ پٹ: x = 4; if x > 3: x = x * 2; if x > 7: x = x - 5; if x > 2: x = x + 10; print(x) :: 13
+Python میں اس کوڈ کا آؤٹ پٹ: x = 4; if x > 3: x = x * 2 elif x > 7: x = x - 5 elif x > 2: x = x + 10؛ پھر print(x) :: 8
+Python میں اس کوڈ کا آؤٹ پٹ: x = 6; print("A" if x % 3 else "B") :: B
+Python میں اس کوڈ کا آؤٹ پٹ: print("A" if len("") else "B") :: B
+Python میں اس کوڈ کا آؤٹ پٹ: a, b = True, False; if a and not b: print(1) elif a: print(2) else: print(3) :: 1
+Python میں اس کی قدر: 2 < 3 == 3 :: True (مطلب 2 < 3 and 3 == 3)
+Python میں اس کی قدر: 1 < 2 > 3 :: False
+Python میں اس کوڈ کا آؤٹ پٹ، جہاں else اندرونی if کی سیدھ میں ہے: x = 5; if x > 3: if x > 7: print("A") else: print("B") :: B
+Python میں اس کوڈ کا آؤٹ پٹ، جہاں else بیرونی if کی سیدھ میں ہے: x = 2; if x > 3: if x > 7: print("A") else: print("B") :: B
+Python میں اس کوڈ کا آؤٹ پٹ: x = 5; if x > 3: if x > 7: print("A")، پھر بیرونی if کی سیدھ میں else: print("B") :: (کچھ بھی print نہیں ہوتا)
+Python میں اس کوڈ کا آؤٹ پٹ: a, b = False, False; if a or b: print("one") elif not a and not b: print("none") :: none
+Python میں اس کی قدر: 1 if "False" else 2 :: 1
+Python میں اس کوڈ کا آؤٹ پٹ: a, b, c = 2, 2, 5; if a + b > c and a + c > b and b + c > a: print("valid") else: print("invalid") :: invalid
+Python میں اس کوڈ کا آؤٹ پٹ: x = 15; y = "big" if x > 10 else "small"; z = y if x % 2 else "even"; print(y, z) :: big big
+Python میں اس کوڈ کا آؤٹ پٹ: a, b, c = 5, 9, 2; if a > b: m = a else: m = b؛ پھر if c > m: m = c؛ پھر print(m) :: 9
+Python میں اس کوڈ کا آؤٹ پٹ: x = 0; if x: print("A") elif x == 0: print("B") else: print("C") :: B
+Python میں اگر صارف s = input() پر صرف Enter دبائے اور اس کے بعد یہ کوڈ ہو تو آؤٹ پٹ: if s: print("Hi", s) else: print("You typed nothing") :: You typed nothing
+Python میں اس کوڈ کا آؤٹ پٹ: x = 3; y = 0; if x > 2 and y: print("both") elif x > 2: print("x only") :: x only
+Python میں اس کی قدر: not not 0 :: False
+Python میں جب marks = 95 ہو تو اس کوڈ کا آؤٹ پٹ: if marks >= 70: g = "C" elif marks >= 80: g = "B" elif marks >= 90: g = "A"; print(g) :: C
+Python میں اس کی قدر: (4 > 3) and (3 > 4) or (2 > 1) :: True
+Python میں اس کی قدر: not (3 > 2) or not (4 > 5) :: True
+Python میں اس کی قدر: 1 <= 5 <= 5 :: True
+Python میں اس کوڈ سے چھپنے والی قدر: x = 7; print(0 < x < 5) :: False
+Python میں اس کی قدر: 5 > 3 > 1 > 0 :: True
+Python میں اس کی قدر: 5 < 6 < 6 :: False
+Python میں اس کوڈ کا آؤٹ پٹ: x = 50; if x > 100: print("big") elif x > 10: if x % 2 == 0: print("mid even") else: print("mid odd") else: print("small") :: mid even
+Python میں اس کوڈ کا آؤٹ پٹ: age = 18; has_id = False; if age >= 18 and has_id: print("Entry allowed")؛ پھر ایک الگ if not has_id or age < 18: print("Entry denied") :: Entry denied
+Python میں اس کوڈ کا آؤٹ پٹ: x = 10; label = "big" if x > 5 else "small"; if label == "big": x = x + 1؛ پھر print(x, label) :: 11 big
+Python میں اس کوڈ کا آؤٹ پٹ: x = 4; y = x * 2 if x > 3 else x + 2; print(y) :: 8
+Python میں اس کوڈ کا آؤٹ پٹ: x = 9; y = x if x % 2 else x // 2; print(y) :: 9
+Python میں اس کی قدر: not not "hi" :: True
+Python میں عدد کی درجہ بندی کرنے والے پروگرام (Positive / Negative / Zero) کا آؤٹ پٹ، جب صارف n = int(input("Enter a number: ")) پر 12 ٹائپ کرے۔ :: Positive
+Python میں اگر صارف n = int(input()) پر 0 ٹائپ کرے اور اس کے بعد یہ کوڈ ہو تو آؤٹ پٹ: if n % 2 == 0: print("even") else: print("odd") :: even
+Python میں جب y = 2024 ہو تو اس کوڈ کا آؤٹ پٹ: if y % 4 == 0 and y % 100 != 0 or y % 400 == 0: print("Leap") else: print("Not leap") :: Leap
+Python میں جب y = 2100 ہو تو اس کوڈ کا آؤٹ پٹ: if y % 4 == 0 and y % 100 != 0 or y % 400 == 0: print("Leap") else: print("Not leap") :: Not leap
+Python میں اس کوڈ کا آؤٹ پٹ: name = ""; if not name: print("missing") :: missing
+Python میں بغیر else والے if/elif/elif سلسلے کی کتنی شاخیں چلتی ہیں جب ہر شرط False ہو؟ :: 0 (کوئی نہیں)
+Python میں اضلاع 1، 2، 3 والی مثلث کی جانچ کا آؤٹ پٹ: if a + b > c and a + c > b and b + c > a: print("valid") else: print("invalid") :: invalid
+Python میں تین الگ الگ if والے اس کوڈ کا آؤٹ پٹ: a, b, c = 4, -2, 7; n = 0; if a > 0: n += 1; if b > 0: n += 1; if c > 0: n += 1; print(n) :: 2
+Python میں اس کوڈ کا آؤٹ پٹ: a, b, c = 4, -2, 7; n = 0; if a > 0: n += 1 elif b > 0: n += 1 elif c > 0: n += 1؛ پھر print(n) :: 1
+Python میں اس کی قدر: (not True) == False :: True
+Python میں اس کی قدر: not (True and not False) :: False
+Python میں اس کوڈ کا آؤٹ پٹ: x = 15; if x % 3 == 0 and x % 5 == 0: print("both") elif x % 3 == 0 or x % 5 == 0: print("one") :: both
+Python میں اس کوڈ کا آؤٹ پٹ: x = 10; if x % 3 == 0 and x % 5 == 0: print("both") elif x % 3 == 0 or x % 5 == 0: print("one") :: one
+Python میں if/elif/else سلسلے کی کتنی شاخیں چلتی ہیں جب اس کی دو شرطیں True ہوں؟ :: 1 (صرف پہلی True والی)
+Python میں X = True اور Y = False کے لیے پہلے X and Y کی قدر، پھر X or Y کی قدر۔ :: False، پھر True
+Python میں اس کی قدر: not 0 == 0 :: False
+Python میں اس کوڈ کا آؤٹ پٹ: x = 7; if x > 5 and x < 10 or x == 0: print("ok") else: print("no") :: ok
+Python میں اس کوڈ کا آؤٹ پٹ: x = 3; if x > 5 or x < 10 and x == 0: print("ok") else: print("no") :: no
+## 500
+Python میں اس کوڈ کا آؤٹ پٹ: a, b, c = 3, 8, 5; if a >= b and a >= c: m = a elif b >= c: m = b else: m = c؛ پھر print(m) :: 8
+Python میں اس کوڈ کا آؤٹ پٹ: x = 10; if x > 5: x = x - 5؛ پھر ایک الگ if x > 5: x = x - 5 else: x = x + 100؛ پھر print(x) :: 105
+Python میں اس کوڈ کا آؤٹ پٹ: a, b, c = 5, 5, 10; if a + b > c and a + c > b and b + c > a: print("valid") else: print("invalid") :: invalid
+Python میں اس کوڈ کا آؤٹ پٹ: x, y = 4, 9; if x > y: big, small = x, y else: big, small = y, x؛ پھر print(big - small) :: 5
+Python میں اس کوڈ کا آؤٹ پٹ: a, b = 5, 10; if a > 3: if b > 20: print("A") elif b > 5: print("B") else: print("C") else: print("D") :: B
+Python میں اس کوڈ کا آؤٹ پٹ: x = 20; if x % 4 == 0: if x % 5 == 0: print("20s") else: print("4s") elif x % 5 == 0: print("5s") else: print("none") :: 20s
+Python میں اس کوڈ کا آؤٹ پٹ: age, has_id, vip = 25, False, True; if age >= 18 and has_id or vip: print("in") else: print("out") :: in
+Python میں اس کوڈ کا آؤٹ پٹ: x, y = 0, 5; if x and y: print("both") elif x or y: print("one") else: print("none") :: one
+Python میں 1896 سے 1904 تک (دونوں شامل) کتنے سال اس جانچ پر پورے اترتے ہیں: y % 4 == 0 and y % 100 != 0 or y % 400 == 0؟ :: 2 (1896 اور 1904؛ 1900 ناکام)
+Python میں اس کوڈ کا آؤٹ پٹ: name = "Ada"; if name and len(name) > 3: print("long name") elif name: print("short name") else: print("no name") :: short name
+Python میں جب marks = 89.5 ہو تو اس کوڈ کا آؤٹ پٹ: if marks >= 90: g = "A" elif marks >= 80: g = "B" elif marks >= 70: g = "C" else: g = "F"; print(g) :: B
+Python میں اس کوڈ کا آؤٹ پٹ: x = 5; x = x * 2 if x > 3 else x - 1; x = x * 2 if x > 3 else x - 1; print(x) :: 20
+Python میں اس کوڈ کا آؤٹ پٹ: a = 4; b = "even" if a % 2 == 0 else "odd"; c = "big" if a > 10 else "small"; print(b + " and " + c) :: even and small
+Python میں اس کوڈ کا آؤٹ پٹ: x = 100; if x > 10: print("A") elif x > 50: print("B") elif x > 90: print("C") :: A (Python پہلی True شاخ پر رک جاتی ہے)
+Python میں اس کوڈ سے چھپنے والی لائنیں: x = 6; if x > 5: print(1)؛ پھر if x > 4: print(2) elif x > 3: print(3)؛ پھر if x > 2: print(4) else: print(5) :: 1، 2 اور 4 (تین لائنیں)
+Python میں x = 3 ہو تو not (x > 5 or x < 0) کی قدر۔ :: True
+Python میں اس کوڈ کا آؤٹ پٹ، جہاں ہر else سب سے اندرونی if کی سیدھ میں ہے: x = 7; if x > 5: if x > 6: if x > 7: print("A") else: print("B") :: B
+Python میں اس کوڈ کا آؤٹ پٹ: s = "abc"; if s == "abc" and len(s) == 3: print("match") else: print("no match") :: match
+Python میں اس کوڈ کا آؤٹ پٹ: if "0": print("yes") else: print("no") :: yes ("0" ایک غیر خالی string ہے)
+Python میں اس کوڈ کا آؤٹ پٹ: n = 4; is_even = n % 2 == 0; if is_even and n > 2: print("big even") else: print("other") :: big even
+Python میں اس کوڈ کا آؤٹ پٹ: n = 3; is_odd = n % 2 == 1; print(is_odd, not is_odd) :: True False
+Python میں اس کوڈ کا آؤٹ پٹ: x = 15; if x > 10 and x < 20: x = x + 10؛ پھر ایک الگ if x > 20: x = x * 2؛ پھر print(x) :: 50
+Python میں اس کوڈ کا آؤٹ پٹ: price = 120; if price > 100: price = price - 20 elif price > 50: price = price - 10؛ پھر print(price) :: 100
+Python میں اس کوڈ کا آؤٹ پٹ: n = 0; if n: print("non-zero") elif n == 0 and not n: print("zero") :: zero
+Python میں اس کوڈ کا آؤٹ پٹ: x = 12; y = x % 5; if y: print("remainder", y) else: print("exact") :: remainder 2
+Python میں اس کی قدر: 2 ** 3 == 8 > 7 :: True
+Python میں اس کی قدر: -1 if -1 else 1 :: -1 (ہر غیر صفر عدد truthy ہے)
+Python میں اس کوڈ کا آؤٹ پٹ: score = int("5" + "9") + 1; print("Pass" if score >= 60 else "Fail") :: Pass
+Python میں x = 9 ہو تو 0 < x < 10 and x % 2 == 1 کی قدر۔ :: True
+Python میں اس کی قدر: not (1 < 2 < 3) :: False
+Python میں اس کی قدر: 3 < 5 > 4 == 4 :: True
+Python میں اس کی قدر: 1 < 3 != 3 :: False
+Python میں اگر صارف n = int(input()) پر 7 ٹائپ کرے، پھر یہ کوڈ ہو تو آؤٹ پٹ: if n % 2 == 0 and n > 0: print("positive even") elif n % 2 == 0: print("even") elif n > 0: print("positive odd") else: print("other") :: positive odd
+Python میں اس کوڈ کا آؤٹ پٹ: a, b = 6, 3; if a % b == 0: print(b, "divides", a) else: print("no") :: 3 divides 6
+Python میں تین الگ الگ if والے اس کوڈ کا آؤٹ پٹ: x = 25; count = 0; if x > 10: count += 1; if x > 20: count += 1; if x > 30: count += 1; print(count) :: 2
+Python میں اس کوڈ کا آؤٹ پٹ: x = 25; count = 0; if x > 10: count += 1 elif x > 20: count += 2 else: count += 3؛ پھر print(count) :: 1
+Python میں اس کی قدر: not 1 + 1 == 3 :: True (یعنی not (2 == 3))
+Python میں اس کوڈ کا آؤٹ پٹ: temp, raining = 38, False; outdoor = temp < 35 and not raining; print("go" if outdoor else "stay") :: stay
+Python میں اس کوڈ کا آؤٹ پٹ: x = 4; y = 4 * x if x > 2 else x; z = y - 10 if y > 10 else y; print(z) :: 6
+Python میں تین الگ الگ if والے اس کوڈ کا آؤٹ پٹ: x = 3; if x > 1: x = x * 3; if x > 5: x = x - 4; if x > 6: x = x * 10; print(x) :: 5
+Python میں اس کوڈ کا آؤٹ پٹ: a, b, c = 2, 3, 4; if a < b < c: print("increasing") elif a > b > c: print("decreasing") else: print("mixed") :: increasing
+Python میں اس کوڈ کا آؤٹ پٹ: speed, limit = 100, 80; over = speed - limit; if over > 30: print("big fine") elif over > 10: print("fine") elif over > 0: print("warning") else: print("ok") :: fine
+Python میں اس کوڈ کا آؤٹ پٹ: day = 7; print(day == 6 or day == 7, not (day == 6 or day == 7)) :: True False
+Python میں اس کوڈ کا آؤٹ پٹ: logged_in, is_admin = True, False; if logged_in and is_admin: print("Admin panel") elif logged_in: print("User dashboard") else: print("Please log in") :: User dashboard
+Python میں اس کوڈ کا آؤٹ پٹ: x = -5; sign = "Positive" if x > 0 else "Not positive"; print(sign, x * -1) :: Not positive 5
+Python میں اس کی قدر: 7 % 2 == 1 and 8 % 2 == 0 :: True
+Python میں اس کی قدر: not 7 % 2 :: False
+Python میں اس کی قدر: not 10 % 5 :: True
+Python میں اس کوڈ کا آؤٹ پٹ: x = 5; if x - 5: print("A") else: print("B") :: B
+Python میں اس کوڈ کا آؤٹ پٹ: n = 13; if n % 2 and n % 3: print("not div by 2 or 3") else: print("div") :: not div by 2 or 3
+Python میں اس کوڈ کا آؤٹ پٹ: x = 12; label = "small"; if x > 10: label = "medium"؛ پھر ایک الگ if x > 20: label = "large"؛ پھر print(label) :: medium

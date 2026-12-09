@@ -1,0 +1,539 @@
+# Turkish for logicdesign.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Sayısal Mantık Tasarımı
+## 100
+Herhangi bir girişi 1 olduğunda çıkışı 1 olan kapı. :: OR (VEYA)
+Girişleri farklı olduğunda çıkışı 1 olan kapı. :: XOR (ÖZEL VEYA)
+Ucunda küçük bir daire olan üçgen olarak çizilen kapı. :: NOT (DEĞİL, evirici)
+Kapı sembolündeki küçük daire bunu ifade eder. :: Evirme (NOT)
+Ardından NOT gelen AND kapısı. :: NAND (VE DEĞİL)
+Ardından NOT gelen OR kapısı. :: NOR (VEYA DEĞİL)
+Tek başına diğer tüm kapıları oluşturabilen iki kapı. :: NAND ve NOR
+İki girişi birbirine bağlanmış NAND kapısı bu şekilde davranır. :: Evirici (NOT kapısı)
+Bir girişi 0 olan iki girişli AND kapısının çıkışı. :: 0
+Bir girişi 1 olan iki girişli OR kapısının çıkışı. :: 1
+Her iki girişi 1 olduğunda XOR kapısının çıkışı. :: 0
+Her iki girişi 0 olduğunda NOR kapısının çıkışı. :: 1
+Bir devrenin her giriş kombinasyonu için çıkışını listeleyen tablo. :: Doğruluk tablosu
+3 girişli bir devrenin doğruluk tablosundaki satır sayısı. :: 8
+4 girişli bir devrenin doğruluk tablosundaki satır sayısı. :: 16
+Mantık 1'e çoğu zaman bu ad verilir. :: Yüksek (doğru)
+Mantık 0'a çoğu zaman bu ad verilir. :: Düşük (yanlış)
+Mantık devreleri tasarlamak için kullanılan doğru ve yanlış cebri. :: Boole cebri
+Boole cebrinde artı işareti genellikle bu işlemi ifade eder. :: OR (VEYA)
+Boole cebrinde değişkenler arasındaki nokta genellikle bu işlemi ifade eder. :: AND (VE)
+Bir değişkenin üstündeki çizgi bunu ifade eder. :: NOT (tümleyen)
+Çıkışı yalnızca o anki girişlerine bağlı olan devre. :: Kombinasyonel devre
+Çıkışı hem girişlerine hem geçmişine bağlı olan devre. :: Ardışıl (sıralı) devre
+Bir bit saklayan temel bellek elemanı. :: Flip-flop (tutucu, latch)
+Sayısal bir devreyi uyum içinde tutmak için düzenli aralıklarla vuran sinyal. :: Saat (clock)
+Saatin 0'dan 1'e geçtiği an. :: Yükselen (pozitif) kenar
+Saatin 1'den 0'a geçtiği an. :: Düşen (negatif) kenar
+Saat kenarında D girişini kopyalayan flip-flop. :: D flip-flop
+Birkaç girişten birini seçip çıkışa geçiren devre. :: Çoklayıcı (MUX)
+Üç biti toplayan devre: iki giriş ve bir elde girişi. :: Tam toplayıcı
+Bir toplayıcıdan bir sonraki basamağa giden çıkış. :: Elde (carry)
+Breadboard'a takılan, iki sıra bacaklı küçük siyah yongalar. :: DIP (çift sıralı kılıf)
+Bir yonga üzerindeki çentik ya da nokta bunu gösterir. :: 1 numaralı bacak
+Parça numaraları 74 ile başlayan ünlü mantık yongası ailesi. :: 7400 serisi
+7400 yongası bu kadar 2 girişli NAND kapısı içerir. :: Dört
+Klasik TTL yongalarının besleme gerilimi. :: 5 V
+Bir yongada pozitif beslemeye bağlanan bacak. :: VCC (VDD)
+0 V'a bağlanan bacak. :: GND (toprak)
+MOSFET'leri çiftler hâlinde kullanan ve çok az güç harcayan mantık ailesi. :: CMOS
+Bipolar transistörlerden yapılan daha eski mantık ailesi. :: TTL (transistör-transistör mantığı)
+Bir kart üzerinde mantık seviyelerini ışık olarak görmek için kullanılan bileşen. :: LED
+Rakamları yedi çubukla gösteren ekran. :: Yedi segmentli gösterge
+Bir BCD sayıyı yedi segment sinyallerine çeviren yonga. :: BCD'den yedi segmente kod çözücü (7447 ya da 4511)
+Hangi bacakların ortak olduğuna göre iki tür yedi segmentli gösterge. :: Ortak anot ve ortak katot
+Gerilimlerin zamanla nasıl değiştiğini gösteren cihaz. :: Osiloskop
+Birçok sayısal sinyali zaman içinde aynı anda gösteren cihaz. :: Mantık analizörü
+Bir noktanın yüksek mi düşük mü olduğunu gösteren kalem benzeri basit araç. :: Mantık probu
+Mantık devrelerini kurmadan önce benzetimini yapmak için kullanılan yazılım. :: Mantık simülatörü (örn. Logisim)
+Tekrar tekrar programlanıp neredeyse her sayısal devreye dönüşebilen yonga. :: FPGA
+Tek bir iş için yapılan ve fabrikada sabitlenen özel yonga. :: ASIC
+En yaygın iki donanım tanımlama dili. :: Verilog ve VHDL
+Bir adımlar listesi yerine donanımı tanımlayan kod. :: Donanım tanımlama dili (HDL)
+HDL kodunu kapı seviyesinde bir devreye dönüştürme. :: Sentez
+Bir HDL tasarımına giriş vererek onu test eden program. :: Testbench (test tezgâhı)
+Bir benzetimde sinyallerin zamana karşı resmi. :: Dalga biçimi (zamanlama diyagramı)
+Bir sayıcıyı ya da flip-flop'u sıfıra döndüren giriş. :: Reset (temizle)
+0'dan 9'a sayıp yeniden başlayan sayıcı. :: Onlu sayıcı (decade)
+4 bitlik bir sayıcı 0'dan bu sayıya kadar sayar. :: 15
+Her saat darbesinde bitlerini sola ya da sağa kaydıran yazmaç. :: Kaydırmalı yazmaç
+0'dan 9'a ve A'dan F'ye rakamlar kullanan sayı sistemi. :: Onaltılık (heksadesimal)
+Onluk 10'un onaltılık rakamı. :: A
+Onluk 5'in ikilik karşılığı. :: 101
+İşaretsiz bir baytın tutabileceği en büyük sayı. :: 255
+İki sayıyı karşılaştırıp hangisinin büyük olduğunu söyleyen devre. :: Karşılaştırıcı (büyüklük karşılaştırıcı)
+Basit bir anahtar girişinin boşta kalmaması için gereken direnç. :: Pull-up (ya da pull-down) direnci
+Mekanik bir anahtarın sıçraması bir sayıcıya bunu yaptırır. :: Birkaç kez sayma
+Mantık projelerinde saat darbeleri üretmek için kullanılan ünlü zamanlayıcı yonga. :: 555 zamanlayıcı
+555'in sürekli darbe dizisi üreten modu. :: Kararsız (astable) mod
+555'in her tetiklendiğinde bir darbe üreten modu. :: Tek kararlı (monostable) mod
+Birkaç biti birlikte taşıyan tel grubu. :: Veri yolu (bus)
+Kontrol hatları hariç 8 bitlik paralel bir veri yolu için gereken tel sayısı. :: 8
+Okunabilen ama normalde yazılamayan bellek yongası. :: ROM
+Okunup yazılabilen, güç kesilince unutan bellek yongası. :: RAM
+Mantık sembolleriyle çizilen bağlantı şeması. :: Mantık (şematik) diyagramı
+Boole ifadelerini 1'leri gruplayarak sadeleştirmek için kullanılan ızgara. :: Karnaugh haritası
+Bir bilgisayarın 'beyni' olan sayısal sistem. :: CPU (işlemci)
+Her mantık kapısının yapıldığı küçük anahtar. :: Transistör
+Yongaların ve parçaların bakır yollarla lehimlendiği kart. :: Baskılı devre kartı (PCB)
+Derslerde mantık devrelerini denemek için sık kullanılan, Autodesk'in ücretsiz çevrimiçi aracı. :: Tinkercad Circuits
+Tüm flip-flop'ların aynı saat kenarında değiştiği tasarım. :: Senkron tasarım
+3'ten 8'e kod çözücüdeki çıkış hattı sayısı. :: 8
+8'den 1'e çoklayıcıdaki seçme hattı sayısı. :: 3
+Girişleri eşit olduğunda çıkışı 1 olan kapı. :: XNOR (ÖZEL VEYA DEĞİL)
+Trafik ışığı denetleyicisi bu tür bir devrenin klasik örneğidir. :: Durum makinesi (ardışıl devre)
+Tek girişli tek temel kapı. :: NOT (evirici)
+Bir ikilik sayıyı 2 ile çarpmak bunu yaparak gerçekleştirilebilir. :: Bir basamak sola kaydırarak
+Bir NAND kapısı ve ardından bir evirici bu kapıyı oluşturur. :: AND
+Saat frekansını 2'ye, 4'e, 8'e vb. bölmek için kullanılan devre. :: Sayıcı (frekans bölücü)
+Aynı saati paylaşan sekiz D flip-flop bunu oluşturur. :: 8 bitlik bir yazmaç
+Hangi bellek yongasının etkin olacağını seçmek için kullanılan 2'den 4'e hat devresi. :: Kod çözücü (decoder)
+Yarım toplayıcının toplam çıkışı bu kapıdan gelir. :: XOR
+İkilik 1010'un onluk değeri. :: 10
+A = 10 ve B = 01 iken 2 bitlik bir karşılaştırıcının A > B çıkışı. :: 1
+Çift eşlik üreteci tüm bitleri XOR'lar. Eşlik biti 1'lerin sayısını böyle yapar. :: Çift
+Ünlü bir dersin, Tetris oynamaya kadar her yongayı ondan inşa ettiği evrensel mantık kapısı. :: NAND
+Çıkışı yalnızca tüm girişleri 1 olduğunda 1 olan kapı. :: AND (VE)
+Yalnızca 0 ve 1 rakamlarını kullanan sayı sistemi. :: İkilik (binary)
+Çıkışı her zaman girişinin tersi olan tek girişli kapı. :: NOT kapısı (evirici)
+Bir nibble'daki bit sayısı. :: 4
+İkilik 11 sayısının onluk değeri. :: 3
+Hangi mantık kapısı bu doğruluk tablosuna sahiptir? {img:logicdesign-truth-table.svg} :: NAND
+## 200
+Bir DIP yonganın bacakları, üstten bakıldığında bu şekilde numaralanır. :: 1 numaralı bacaktan saat yönünün tersine
+14 bacaklı 74 serisi bir yongada VCC 14. bacaktır, GND ise bu bacaktır. :: 7 numaralı bacak
+74HC serisi bu tür bir mantık ailesidir. :: Yüksek hızlı CMOS
+74HCT serisi 74HC'den farklıdır, çünkü girişleri bu seviyeleri kabul eder. :: TTL seviyeleri
+74LS serisi bu anlama gelir. :: Düşük güçlü Schottky TTL
+Parça numaraları 4011 gibi 40 ile başlayan CMOS mantık ailesi. :: 4000 serisi
+74HC00'ın normal besleme aralığı. :: 2 V ile 6 V arası
+7474 yongası bunları içerir. :: İki D flip-flop
+7476 yongası bunları içerir. :: İki JK flip-flop
+74138 yongası budur. :: 3'ten 8'e hat kod çözücü
+74151 yongası budur. :: 8'den 1'e çoklayıcı
+74283 yongası budur. :: 4 bitlik ikilik tam toplayıcı
+74595 yongası bunun için popülerdir. :: Seri giriş, paralel çıkış kaydırmalı yazmaç (çıkış çoğaltma)
+74165 yongası bunun için popülerdir. :: Paralel giriş, seri çıkış kaydırmalı yazmaç (giriş çoğaltma)
+74193 yongası budur. :: 4 bitlik yukarı/aşağı ikilik sayıcı
+7490 yongası budur. :: Onlu sayıcı (decade)
+74244 yongası budur. :: Sekizli üç durumlu tampon
+74373 yongası budur. :: Sekizli saydam tutucu (latch)
+CMOS 4017 yongası bununla ünlüdür. :: 10 kodu çözülmüş çıkışlı onlu sayıcı (LED kovalamaca)
+CMOS 4511 bunu sürer. :: Yedi segmentli gösterge (BCD kod çözücü/sürücü)
+7447 bu tür yedi segmentli göstergeyi sürer. :: Ortak anot
+Bir TTL kapısının kesinlikle yüksek okuduğu en düşük giriş gerilimi. :: 2.0 V
+Bir TTL kapısının kesinlikle düşük okuduğu en yüksek giriş gerilimi. :: 0.8 V
+Garanti edilen TTL çıkış yüksek gerilimi. :: 2.4 V
+Garanti edilen TTL çıkış düşük gerilimi. :: 0.4 V
+Çıkış ve giriş seviyeleri arasındaki güvenlik payı. :: Gürültü payı
+TTL yüksek seviye gürültü payı. :: 0.4 V
+Bağlanmamış bir TTL girişi genellikle böyle davranır. :: Yüksek
+Kullanılmayan CMOS girişleri yükseğe ya da düşüğe bağlanmalıdır, çünkü boşta kalan girişler bunu yapar. :: Gürültü toplar ve fazla akım çeker
+Bir çıkışın güvenilir biçimde sürebildiği giriş sayısı. :: Fan-out (çıkış yelpazesi)
+Bir TTL kapısının diğer standart TTL kapılarına standart fan-out değeri. :: 10
+Bir kapının sahip olduğu giriş sayısı. :: Fan-in (giriş yelpazesi)
+Bir kapı çıkışının giriş değişikliğine tepki verme süresi. :: Yayılım gecikmesi
+Bir sinyalin salınımının %10'undan %90'ına çıkma süresi. :: Yükselme süresi
+CMOS güç tüketimi esas olarak bununla artar. :: Anahtarlama frekansı
+Bir CMOS kapısının anahtarlama yapmazken harcadığı güç. :: Statik (kaçak) güç
+Yalnızca düşüğe çekebilen, pull-up direnci gerektiren çıkış türü. :: Açık kolektör (açık drain)
+Açık kolektörlü çıkışları tek bir pull-up'a bağlamak bu işlevi verir. :: Kablolu AND (wired-AND)
+Standart bir TTL kapısının çıkış katı. :: Totem direği (totem pole)
+İki normal totem direği çıkışını birbirine bağlamak buna yol açar. :: Çakışma (farklı değer verdiklerinde kısa devre)
+Üç durumlu bir tamponu yüksek empedansa sokan kontrol bacağı. :: Çıkış etkinleştirme (OE)
+Çoğu etkinleştirme bacağı aktif düşüktür; bu, bir çizgiyle ya da bununla gösterilir. :: Küçük bir daire (ya da sondaki N veya #)
+Besleme sıçramalarını emmek için her yonganın yanına konan kondansatör. :: Dekuplaj kondansatörü
+Mantık yongaları için tipik bir dekuplaj kondansatörü. :: 100 nF
+Eşit olmayan yol gecikmelerinin yol açtığı kapı çıkışı aksaklığı. :: Hazard (glitch)
+Çapraz bağlı iki NOR kapısından yapılan tutucu. :: SR tutucu (SR latch)
+NOR SR tutucunun yasak girişi. :: S = 1 ve R = 1
+Etkinleştirme yüksekken D'yi geçiren tutucu. :: Saydam (D) tutucu
+Tutucu bir seviyeye tepki verir; flip-flop ise buna tepki verir. :: Bir saat kenarı
+JK flip-flop J = K = 1 olduğunda bunu yapar. :: Durum değiştirir (toggle)
+Girişi 1 iken her saat darbesinde durum değiştiren flip-flop. :: T flip-flop
+Saati yok sayarak hemen etki eden flip-flop girişleri. :: Asenkron preset ve clear
+Verinin saat kenarından önce sabit kalması gereken süre. :: Kurulum süresi (setup)
+Verinin saat kenarından sonra sabit kalması gereken süre. :: Tutma süresi (hold)
+Saat kenarından çıkışın değişmesine kadar geçen gecikme. :: Clock-to-Q gecikmesi
+Bir devrenin çalışabileceği en yüksek saat frekansını bu yol belirler. :: Kritik (en uzun) yol
+Her flip-flop'un bir öncekiyle saatlendiği sayıcı. :: Dalgalı (asenkron) sayıcı
+Tüm flip-flop'ların tek bir saati paylaştığı sayıcı. :: Senkron sayıcı
+Mod-6 sayıcı bu kadar durumdan geçer. :: Altı
+Mod-10 sayıcı için gereken en az flip-flop sayısı. :: Dört
+Çıkışı girişine geri beslenen kaydırmalı yazmaç. :: Halka sayıcı
+Ters çevrilmiş çıkışı geri beslenen halka sayıcı. :: Johnson (bükümlü halka) sayıcı
+4 bitlik bir Johnson sayıcının bu kadar durumu vardır. :: Sekiz
+Sözde rastgele diziler üreten, XOR geri beslemeli kaydırmalı yazmaç. :: LFSR (doğrusal geri beslemeli kaydırmalı yazmaç)
+n bitlik bir LFSR'nin en uzun dizisi. :: 2ⁿ − 1
+Sözel bir problemi durumlara, geçişlere ve çıkışlara dönüştüren yöntem. :: Durum diyagramı (sonlu durum makinesi tasarımı)
+Çıkışları yalnızca mevcut duruma bağlı olan durum makinesi. :: Moore makinesi
+Çıkışları duruma ve girişlere bağlı olan durum makinesi. :: Mealy makinesi
+5 durumlu bir makine için gereken en az flip-flop sayısı. :: Üç
+Her duruma kendi flip-flop'unu vermek. :: One-hot kodlama
+Her durum için ikilik kod seçmek. :: Durum ataması
+Bir tasarımdan eşdeğer durumları çıkarmak. :: Durum minimizasyonu (indirgeme)
+'1011' dizi dedektörü bunun klasik bir örneğidir. :: Sonlu durum makinesi
+K-haritası satır ve sütunları, komşular bir bitte farklı olacak şekilde bu kodla dizer. :: Gray kodu
+K-haritasında gruplar bu kadar hücreye sahip olmalıdır. :: İkinin bir kuvveti (1, 2, 4, 8...)
+K-haritasında hücre grupları bunun etrafından dolanabilir. :: Kenarlar (üst-alt, sol-sağ)
+K-haritasında 0 ya da 1 olabilen, daha büyük gruplar yapmak için kullanılan hücre. :: Önemsiz (don't care, X)
+AND terimlerini OR'layan biçim. :: Çarpımlar toplamı (SOP)
+OR terimlerini AND'leyen biçim. :: Toplamlar çarpımı (POS)
+De Morgan yasası: NOT (A AND B) buna eşittir. :: NOT A OR NOT B
+De Morgan yasası: NOT (A OR B) buna eşittir. :: NOT A AND NOT B
+A + AB'nin sadeleştirilmiş hâli. :: A
+A + A′B'nin sadeleştirilmiş hâli. :: A + B
+A·A′'nün sadeleştirilmiş hâli. :: 0
+4 bitlik dalgalı elde toplayıcısı bu kadar tam toplayıcıdan oluşur. :: Dört
+Bir toplayıcı, B'yi tersleyip bunu 1 yaparak çıkarıcıya dönüşür. :: Elde girişi (carry in)
+Bir sayıyı ikiye tümleyeniyle toplamak, eldeyi yok sayarsak bunu verir. :: Sıfır
+0011'in 4 bitlik ikiye tümleyeni. :: 1101
+Seçme girişi S ve girişleri A, B olan 2'den 1'e MUX'un çıkışı. :: S′A + SB
+Her 3 değişkenli fonksiyon, seçme girişleri değişkenlere ve veri girişleri buna bağlanarak 8'den 1'e MUX ile kurulabilir. :: Doğruluk tablosu değerleri (0 ya da 1)
+Bir kod çözücü ve bir OR kapısı bunu kurabilir. :: Herhangi bir Boole fonksiyonu (mintermlerin toplamı)
+Öncelikli kodlayıcı bu girişin kodunu verir. :: En yüksek öncelikli etkin giriş
+Bir tasarım bloğunu başlatan Verilog anahtar kelimesi. :: module
+Bir bloğun portlarını ve iç yapısını tanımlayan VHDL ikilisi. :: Entity ve architecture
+Artix-7 yongalı popüler Digilent öğrenci FPGA kartı. :: Basys 3
+7402 yongası bu kapıları içerir. :: Dört adet 2 girişli NOR kapısı
+74157 yongası budur. :: Dörtlü 2'den 1'e çoklayıcı
+Burada çizilen mantık kapısının adı nedir? {img:gate-nor.svg} :: NOR kapısı
+Burada çizilen mantık kapısının adı nedir? {img:gate-xnor.svg} :: XNOR kapısı
+7404 yongası bu kadar evirici içerir. :: Altı
+7408 yongası bu kapıları içerir. :: Dört adet 2 girişli AND kapısı
+7432 yongası bu kapıları içerir. :: Dört adet 2 girişli OR kapısı
+7486 yongası bu kapıları içerir. :: Dört adet 2 girişli XOR kapısı
+Yavaş ya da gürültülü sinyalleri temizleyen histerezisli girişe sahip kapı. :: Schmitt tetikleyici
+Bir veri yolunu paylaşmak için kullanılan, ne 0 ne 1 olan çıkış durumu. :: Yüksek empedans (üç durumlu)
+Etkinleştirme bacağı veri girişi olarak kullanılan bir kod çözücü bu işi görür. :: Çoğullama çözücü (demultiplexer)
+2¹⁰ adresli bir bellek bu kadar adres hattı gerektirir. :: 10
+Üç girişin çoğunluğunu çıkış veren devre. :: Çoğunluk oylayıcı
+Saat alanları arasındaki el sıkışma istek ve bunu kullanır. :: Onay (acknowledge)
+Asenkron bir FIFO'daki işaretçi karşılaştırmaları bu iki bayrağı belirler. :: Dolu ve boş
+Asenkron mantığın çift raylı kodlaması bit başına bu kadar tel kullanır. :: İki
+Tamamen paralel 16 katsayılı bir FIR filtresi bu kadar çarpıcı gerektirir. :: 16
+Veriyi saatin her iki kenarında göndermek. :: Çift veri hızı (DDR)
+1854'te 'The Laws of Thought' kitabını yayımlayan İngiliz matematikçi. :: George Boole
+Sonradan Moore yasası olarak bilinecek şeyi 1965'te ilk tanımlayan mühendis. :: Gordon Moore
+Minecraft'ta çalışan mantık kapıları ve bilgisayarlar kurmak için kullanılan malzeme. :: Redstone (kızıltaş)
+Tayvan'daki, dünyanın en büyük sözleşmeli yonga üreticisi. :: TSMC
+Cray-1 süperbilgisayarı ECL mantığıyla yapılan tasarımcı. :: Seymour Cray
+A ve B bitlerini toplayıp S toplamını ve C eldesini veren bu devrenin adı nedir? {img:logicdesign-half-adder.svg} :: Yarım toplayıcı
+Bu kod çözücünün girişleri A1 = 1 ve A0 = 0. Hangi çıkış etkin olur? {img:logicdesign-decoder.svg} :: Y2
+## 300
+Çoğu FPGA'nın herhangi bir küçük fonksiyonu gerçekleştiren temel yapı taşı. :: LUT (look-up table, arama tablosu)
+4 girişli bir LUT aslında bu kadar bitlik küçük bir bellektir. :: 16
+Modern Xilinx (AMD) FPGA'ları bu kadar girişli LUT'lar kullanır. :: Altı
+FPGA'da LUT'ları, flip-flop'ları ve elde mantığını gruplayan bloklar. :: CLB'ler (yapılandırılabilir mantık blokları) ya da slice'lar
+FPGA'nın özel bellek blokları. :: Blok RAM (BRAM)
+FPGA'nın özel çarp-topla blokları. :: DSP slice'ları
+Küçük bellek olarak kullanılan LUT'lara bu ad verilir. :: Dağıtılmış RAM
+FPGA'nın düşük kaymalı saatler için özel ağı. :: Global saat ağı (saat ağacı)
+Bir giriş saatinden yeni saat frekansları üreten FPGA bloğu. :: PLL (ya da MMCM)
+FPGA'yı yapılandırmak için ona yüklenen dosya. :: Bitstream
+Çoğu FPGA yapılandırmasını burada sakladığı için güç kesilince kaybeder. :: SRAM
+FPGA'lar bitstream'lerini açılışta bu tür bir yongadan yükler. :: Yapılandırma flash'ı (SPI flash)
+Sentezden sonraki FPGA tasarım akışı adımı. :: Yerleştirme ve yönlendirme (place and route)
+Araçlara hangi FPGA bacaklarının kullanılacağını söyleyen dosya. :: Kısıt dosyası (XDC ya da SDC)
+AMD'nin (Xilinx'in) FPGA tasarım yazılımı. :: Vivado
+Altera'nın (bir dönem Intel'in) FPGA tasarım yazılımı. :: Quartus
+GTKWave ile sık kullanılan ücretsiz Verilog simülatörü. :: Icarus Verilog
+Verilog benzetimlerinin ürettiği dalga biçimi dosya formatı. :: VCD (value change dump)
+FPGA'lardan önceki, AND-OR dizilerinden oluşan programlanabilir mantık aygıtları. :: PAL'ler ve GAL'ler (PLD'ler)
+PLD'ler ile FPGA'lar arasında, birkaç PAL benzeri blok içeren aygıt türü. :: CPLD
+Programlanabilir AND dizisi ve sabit OR dizisi olan PLD. :: PAL
+Hem AND hem OR dizisi programlanabilir olan PLD. :: PLA
+CPLD'ler bunu kullandıkları için kapalıyken yapılandırmalarını korur. :: Kalıcı (flash ya da EEPROM) bellek
+Verilog'da saatli bloklarda flip-flop'lar için kullanılan atama. :: Bloklamayan (<=)
+Verilog'da always bloklarında kombinasyonel mantık için kullanılan atama. :: Bloklayan (=)
+Kombinasyonel mantık için Verilog bloğu. :: always @(*) (ya da always_comb)
+Yükselen kenarlı bir flip-flop için Verilog duyarlılık listesi. :: @(posedge clk)
+Sürekli kombinasyonel atama için Verilog anahtar kelimesi. :: assign
+Kombinasyonel bir always bloğunda else'i unutmak bu istenmeyen elemanı oluşturur. :: Tutucu (latch)
+Always bloklarında atanan sinyaller için Verilog veri türü. :: reg
+Assign ile sürülen teller için Verilog veri türü. :: wire
+Bilinmeyen bir sinyal için Verilog değeri. :: x
+Yüksek empedans için Verilog değeri. :: z
+Hem reg'in hem wire'ın yerini alan SystemVerilog veri türü. :: logic
+std_logic'i tanımlayan VHDL kütüphanesi. :: IEEE.std_logic_1164
+VHDL'in std_logic türündeki değer sayısı. :: Dokuz
+Yükselen saat kenarını algılayan VHDL fonksiyonu. :: rising_edge(clk)
+VHDL'de ardışıl mantığı tanımlamak için kullanılan deyim. :: process
+Benzetimi yapılabilen ama donanıma dönüşemeyen, #10 gibi gecikmeler içeren Verilog kodu. :: Sentezlenemez kod
+Yalnızca saat kenarında etki eden reset. :: Senkron reset
+Saatten bağımsız olarak hemen etki eden reset. :: Asenkron reset
+Yaygın uygulama: reset'i asenkron olarak uygula, bu şekilde bırak. :: Senkron olarak (reset senkronlayıcı)
+Kurulum ya da tutma süresi ihlal edildiğinde flip-flop'un girebileceği kararsız ara durum. :: Metastabilite (yarı kararlılık)
+Asenkron bir giriş için olağan çözüm: onu bu kadar flip-flop'tan geçirmek. :: İki (iki flop'lu senkronlayıcı)
+Çok bitlik bir sayıcıyı saat alanları arasında güvenle taşımak çoğu zaman bu kodu kullanır. :: Gray kodu
+İki saat alanı arasında veri aktarmak için kullanılan FIFO. :: Asenkron FIFO
+Birbiriyle ilişkisiz saatler arasında geçen sinyaller. :: Saat alanı geçişi (CDC)
+İki flip-flop arasındaki saat varış zamanı farkı. :: Saat kayması (clock skew)
+Bir saat kenarının zamanlamasındaki küçük rastgele değişim. :: Saat titreşimi (jitter)
+Saat için fazla yavaş olan yolları bulan zamanlama denetimi. :: Kurulum denetimi (statik zamanlama analizi)
+Benzetim vektörleri olmadan her yolda zamanlamayı denetlemek. :: Statik zamanlama analizi (STA)
+Kurulum boşluğu (slack), gereken zaman eksi budur. :: Varış zamanı
+Negatif slack bu anlama gelir. :: Yol zamanlamayı karşılamıyor
+Saat hızını artırmak için uzun bir yolu bölmek üzere yazmaç eklemek. :: Boru hattı (pipelining)
+Yol gecikmelerini dengelemek için yazmaçları mantık boyunca kaydırmak. :: Yeniden zamanlama (retiming)
+Güç tasarrufu için boştaki mantığın saatini kapatmak. :: Saat geçitleme (clock gating)
+Sıradan bir AND kapısıyla özensizce yapılan saat geçitleme buna yol açabilir. :: Saatte aksaklıklar (glitch)
+Araçlara zamanlama analizinde yok saymaları söylenen yollar. :: Yanlış yollar (false paths)
+Birden fazla saat periyoduna izin verilen yollar. :: Çok çevrimli yollar (multicycle paths)
+Üret ve yay sinyallerinden tüm eldeleri paralel hesaplayan hızlı toplayıcı. :: Elde öngörülü toplayıcı (carry-lookahead)
+Bir toplayıcıda G = A·B'ye bu ad verilir. :: Üret (generate)
+Bir toplayıcıda P = A ⊕ B'ye bu ad verilir. :: Yay (propagate)
+FPGA'lar toplayıcıları bu özel donanımla hızlandırır. :: Elde zincirleri (carry chains)
+AND kapıları ve toplayıcılardan oluşan bir diziden yapılan kombinasyonel çarpıcı. :: Dizi çarpıcı
+Yeniden kodlama kullanarak çarpıcı kısmi çarpımlarını yarıya indiren algoritma. :: Booth algoritması (radix-4)
+Bir sözcüğü tek adımda istenen sayıda basamak kaydıran devre. :: Namlu kaydırıcı (barrel shifter)
+32 bit için bir namlu kaydırıcı bu kadar çoklayıcı katı gerektirir. :: Beş
+Sıfır, negatif, elde ve taşma gibi sonuçları bildiren ALU bayrakları. :: Durum bayrakları
+İşaretli toplamada taşma, aynı işaretli iki sayının sonucu bununla verdiğinde olur. :: Zıt işaret
+Döner kodlayıcılarda konumlar arasında yalnızca bir bit değişsin diye kullanılan kod. :: Gray kodu
+3 bitte onluk 3'ün Gray kodu. :: 010
+İkilikten Gray'e kuralı: her Gray biti, komşu ikilik bitlerin budur. :: XOR'u
+İkinin kuvveti konumlarındaki eşlik bitleriyle tek bitlik hataları düzelten hata düzeltme kodu. :: Hamming kodu
+(7,4) Hamming kodunda bu kadar veri biti vardır. :: Dört
+LFSR ile kurulan, polinom bölmesi kullanan sağlama yöntemi. :: CRC (döngüsel artıklık denetimi)
+1K × 8 bellek bu kadar bit saklar. :: 8,192
+İki 1K × 8 yongayı 1K × 16 bellek yapmak için birleştirmek bunu genişletmektir. :: Sözcük genişliği (veri genişliği)
+İki 1K × 8 yongayı 2K × 8 bellek yapmak için birleştirmek bu ek parçayı gerektirir. :: Yonga seçimleri için bir kod çözücü
+Statik RAM hücresi genellikle bu kadar transistör kullanır. :: Altı
+Dinamik RAM hücresi bir biti bunun üzerindeki yük olarak saklar. :: Bir kondansatör
+DRAM bunu düzenli olarak gerektirir, yoksa veriyi kaybeder. :: Tazeleme (refresh)
+EEPROM'dan önceki, bir pencereden morötesi ışıkla silinen eski bellek yongası. :: EPROM
+Bütün bir bloğun aynı anda silindiği bellek türü. :: Flash
+Bir CMOS evirici bir PMOS ve bunlardan birinden yapılır. :: NMOS
+CMOS'ta yukarı çekme ağı bu transistör türünü kullanır. :: PMOS
+CMOS NAND kapısında PMOS transistörler paralel, NMOS'lar ise bu şekildedir. :: Seri
+2 girişli bir CMOS NAND kapısı bu kadar transistör kullanır. :: Dört
+CMOS iletim kapısı bir NMOS ve bir PMOS'u bu düzende kullanır. :: Paralel
+Bir CMOS eviricinin girişinin ve çıkışının eşit olduğu gerilim. :: Anahtarlama eşiği (VM)
+Dinamik CMOS gücü α C V² f'dir. V'yi yarıya indirmek onu bu oranda azaltır. :: Dört kat
+Hızlı bağlantılar için düşük gerilimli diferansiyel sinyalleşme standardı. :: LVDS
+Bir LVDS çiftinin uçlarına genellikle konan sonlandırma direnci. :: 100 Ω
+Hızlı bir PCB yolunda yansımalar, yol buna uyumlu olmadığında oluşur. :: Karakteristik empedansı
+Birkaç çıkış aynı anda anahtarlandığında toprak geriliminin zıplamasının adı. :: Toprak zıplaması (eşzamanlı anahtarlama gürültüsü)
+FPGA'nın kenarında bacaklarına bağlanan bloklar. :: IOB'ler (giriş/çıkış blokları)
+Bir entegre devre kılıfının içindeki küçük silisyum parçası. :: Kalıp (die)
+4000 serisi CMOS 3 V'tan buna kadar beslemelerle çalışabilir. :: 15 V (en fazla 18 V)
+74245 yongası bunun için kullanılır. :: Veri yolu alıcı-vericisi (çift yönlü tampon)
+Robert Noyce, Fairchild'ı ve bu şirketi kurucu ortak olarak kurdu. :: Intel
+2022'de Xilinx'i satın alan şirket. :: AMD
+2015'te Altera'yı satın alan şirket. :: Intel
+1985 tarihli kayan nokta aritmetiği IEEE standardı. :: IEEE 754
+İki girişten birini çıkışa geçiren bu devre bloğunun adı nedir? {img:mux-2to1.svg} :: 2'den 1'e çoklayıcı
+Saat kenarında girişini Q'ya kopyalayan bu saklama elemanının adı nedir? {img:d-flipflop.svg} :: D flip-flop
+Bu K-haritasında daire içine alınan grubun en basit ifadesi nedir? {img:logicdesign-kmap3.svg} :: C
+Gösterilen girişler için bu devrenin Y çıkışı nedir? {img:logicdesign-gate-circuit.svg} :: 0
+Bu flip-flop'un Q çıkışı saatinin altında çizilmiştir. Saat 10 MHz ise Q'nun frekansı nedir? {img:logicdesign-toggle-timing.svg} :: 5 MHz
+Bu üç durumlu makineyi kurmak için gereken en az flip-flop sayısı nedir? {img:logicdesign-state-diagram.svg} :: 2
+## 400
+AMD (Xilinx) FPGA aileleri: Spartan, Artix, Kintex ve bu üst seviye aile. :: Virtex
+2011'de çıkan, Arm çekirdeklerini ve FPGA dokusunu tek yongada birleştiren AMD (Xilinx) ailesi. :: Zynq (SoC FPGA)
+Altera'nın (bir dönem Intel) düşük maliyetli FPGA ailesi. :: Cyclone
+Altera'nın (bir dönem Intel) üst seviye FPGA ailesi. :: Stratix
+Düşük güçlü iCE40 ailesine sahip FPGA şirketi. :: Lattice Semiconductor
+iCE40 bitstream'ini ilk kez tersine mühendislikle çözen açık kaynak araç zinciri projesi. :: Project IceStorm
+Yosys ile kullanılan açık kaynak yerleştirme ve yönlendirme aracı. :: nextpnr
+Microchip'in (eski Microsemi/Actel) flash kullanan ve radyasyona daha dayanıklı FPGA ailesi. :: PolarFire (ve IGLOO, ProASIC)
+Antifuse FPGA'lar bu kadar kez programlanabilir. :: Bir kez
+Bir FPGA'nın mantığının bir kısmını, geri kalanı çalışmaya devam ederken değiştirme. :: Kısmi yeniden yapılandırma (partial reconfiguration)
+FPGA yapılandırma belleğinde bir biti çeviren radyasyon etkisi. :: Tek olay bozulması (SEU)
+Radyasyona dayanmak için mantığı üçe katlayıp oylama yapma tekniği. :: Üçlü modüler artıklık (TMR)
+Bir tutucu (latch) çıkarılacaksa uyarı veren SystemVerilog bloğu. :: always_comb
+Yalnızca flip-flop'lar için tasarlanmış SystemVerilog bloğu. :: always_ff
+Simülasyon sırasında tasarım özelliklerini denetleyen SystemVerilog ifadeleri. :: Doğrulama ifadeleri (assertions, SVA)
+SystemVerilog sınıfları üzerine kurulu doğrulama metodolojisi. :: UVM (Universal Verification Methodology)
+Testlerin bir tasarımın davranışının ne kadarını çalıştırdığını ölçme. :: Kapsam (coverage: kod ve işlevsel)
+Bir tasarım özelliğini simülasyon yapmadan matematiksel olarak kanıtlama. :: Biçimsel doğrulama (formal verification)
+Kapı netlist'inin RTL ile eşleştiğini denetleme. :: Eşdeğerlik denetimi (equivalence checking)
+HDL simülasyonu için Python tabanlı testbench çatısı. :: cocotb
+Berkeley'nin Scala tabanlı donanım inşa dili. :: Chisel
+Donanımı C ya da C++ ile yazıp RTL'ye dönüştürme. :: Yüksek düzeyli sentez (HLS)
+Yazmaçlar ve aralarındaki mantık düzeyindeki soyutlama seviyesi. :: RTL (yazmaç aktarım düzeyi)
+Aynı reg'e yazan iki Verilog always bloğu buna yol açar. :: Çoklu sürücü (yarış)
+Saatli bloklardaki bloklayan atamaların öngörülemeyen sırayla çalıştığı Verilog yarışı. :: Simülasyon yarış durumu (race condition)
+z ve ? değerlerini önemsiz sayan Verilog 'case' türü. :: casez
+'full_case' ve 'parallel_case' sentez öznitelikleri buna yol açabilir. :: Simülasyon–sentez uyuşmazlığı
+Sonraki durum mantığı ve durum yazmacı için ayrı bloklar kullanan durum makinesi stili. :: İki süreçli (iki always bloklu) FSM
+FSM çıkışlarını yazmaçlamak bunları önler. :: Çıkış aksaklıkları (glitch)
+Geçersiz durumlara karşı güvenli bir durum makinesi, bu durumlardan buraya döner. :: Bilinen bir (reset) durum
+Geçersiz durumlardan otomatik kurtulmayı sağlayan FSM sentez seçeneği. :: Güvenli durum makinesi (safe state machine)
+Sonraki durumları ve çıkışları bellekte saklayan ROM tabanlı durum makinesi. :: Mikroprogramlı (ROM tabanlı) denetleyici
+Bir senkronlayıcının MTBF değeri bununla üstel olarak artar. :: Çözülme (yerleşme) süresi
+Metastabilite MTBF'sindeki τ sabiti esas olarak buna bağlıdır. :: Flip-flop'un teknolojisi (kazanç-bant genişliği)
+Tek darbelik bir olayı saat alanları arasında güvenle geçirmek için bu kullanılır. :: Toggle (darbe) senkronlayıcı
+Bir veri patlamasını (burst) karşılamak için gereken FIFO derinliği, patlama uzunluğuna ve buna bağlıdır. :: Okuma ve yazma hızları arasındaki fark
+Saatin bir flip-flop'a hold koşulunu bozacak kadar geç ulaştığı kayma sorunu. :: Hold ihlali (hold violation)
+Hold ihlalleri saat hızını düşürerek giderilemez. Doğru mu yanlış mı? :: Doğru
+Araçlar hold ihlallerini bunu ekleyerek giderir. :: Veri yoluna gecikme (tampon)
+ASIC akışlarında saat ağacını dengeleme adımı. :: Saat ağacı sentezi (CTS)
+Üretimden kaynaklanan, yonga boyunca zamanlama değişimi. :: Yonga üstü değişim (OCV)
+Üç klasik zamanlama köşesi. :: Yavaş, tipik ve hızlı (süreç, gerilim, sıcaklık)
+Yerleşimi şemayla karşılaştıran ASIC tasarım denetimi. :: LVS (layout versus schematic)
+Bir yerleşimin üretim kurallarına uyduğundan emin olan denetim. :: DRC (tasarım kuralı denetimi)
+Tüm flip-flop'ları uzun bir kaydırmalı yazmaç gibi zincirleyen test yapısı. :: Tarama zinciri (scan chain)
+Bir düğümün 0'a ya da 1'e takılı kaldığını varsayan arıza modeli. :: Takılı kalma (stuck-at) arıza modeli
+Test örüntülerinin otomatik üretimi. :: ATPG
+LFSR'ler kullanan yerleşik kendi kendini test devresi. :: BIST
+Test çıkışlarını sıkıştıran imza yazmacı. :: MISR
+Quine–McCluskey yöntemi önce bunları bulur. :: Asal implikantlar (prime implicants)
+Berkeley'nin sezgisel mantık küçültücüsü. :: Espresso
+Sentez araçlarının Boole fonksiyonlarını kanonik biçimde temsil etmek için kullandığı veri yapısı. :: BDD (ikili karar diyagramı)
+Modern mantık sentezinde kullanılan, AND kapıları ve eviricilerden oluşan grafik. :: AIG (and-inverter graph)
+Yosys içinde kullanılan Berkeley açık kaynak mantık sentez aracı. :: ABC
+Mantığı bir FPGA'nın LUT'larına eşlemeye bu ad verilir. :: Teknoloji eşleme (technology mapping)
+Derinlik açısından en iyi eşlemeyi bulan FPGA LUT eşleme algoritması. :: FlowMap
+Dalga boru hattı tekniği, birkaç veri dalgasının bunlar olmadan mantık içinden geçmesini sağlar. :: Yazmaçlar
+Kapıların saatsiz çalıştığı ve el sıkışma kullandığı mantık. :: Asenkron (kendinden zamanlamalı) mantık
+Asenkron mantıktaki C-elemanı, çıkışını yalnızca girişler bunu yaptığında değiştirir. :: Uyuştuğunda (eşit olduğunda)
+Çıkışların önce ön yüklenip sonra değerlendirildiği mantık stili. :: Domino (dinamik) mantık
+Domino mantık kapıları doğrudan yalnızca bu tür fonksiyonları yapabilir. :: Evirmeyen (monoton)
+Bir sıçramadan sonra büyük bir akım yolunun beslemeyi kısa devre edebildiği CMOS yapısı. :: Latch-up (parazitik tristör)
+Bir eviricide yükselme ve düşme sürelerini dengelemek için PMOS/NMOS genişlik oranı yaklaşık budur. :: 2 ile 3
+Kapı eforu ve elektriksel efor kullanan gecikme modeli. :: Mantıksal efor (logical effort)
+Bir eviricinin mantıksal eforu. :: 1
+Bir kapı zincirinde en az gecikme için en iyi kademe eforu, kabaca. :: Yaklaşık 4
+En az mantık derinliğine ve 2'lik fan-out'a sahip toplayıcı topolojisi. :: Kogge–Stone toplayıcı
+Elde-saklamalı (carry-save) toplayıcı çarpıcılarda bunu önlemek için kullanılır. :: Elde yayılımı
+Çarpıcılarda kısmi çarpımları hızla azaltan ağaç. :: Wallace (ya da Dadda) ağacı
+CORDIC algoritması bu fonksiyonları yalnızca kaydırma ve toplamayla hesaplar. :: Trigonometrik fonksiyonlar (sinüs, kosinüs, döndürme)
+FPGA DSP'de kullanılan, ikilik noktası sabit sayı biçimleri. :: Sabit noktalı (Q biçimi)
+Yalnızca gecikme, çarpıcı ve toplayıcılardan oluşan, geri beslemesiz DSP süzgeç türü. :: FIR süzgeci
+Geri beslemeli süzgeç türü. :: IIR süzgeci
+Dağıtılmış aritmetik ağacı ya da sistolik zincir kullanan FPGA DSP yapısı. :: Sistolik FIR
+Simetrik FIR katsayıları bunu yarıya indirmenizi sağlar. :: Çarpıcı sayısı
+JESD204 standardı, FPGA'lar ile bunlar arasında hızlı bir seri bağlantıdır. :: Veri dönüştürücüler (ADC ve DAC)
+FPGA'larda saniyede birçok gigabit hızında çalışan seri bağlantılar. :: Alıcı-vericiler (SerDes)
+Birçok seri bağlantının kullandığı, 8 biti 10 bit olarak gönderen hat kodu. :: 8b/10b
+10G Ethernet'te kullanılan, ek yükü daha az olan yeni hat kodu. :: 64b/66b
+Bir SerDes'teki saat geri kazanım devresi. :: CDR (saat ve veri geri kazanımı)
+Göz diyagramı seri bir sinyalin bu özelliğini gösterir. :: Sinyal kalitesi (zamanlama ve gürültü payları)
+3.3 V tek uçlu mantık için FPGA G/Ç standardı. :: LVCMOS33
+Bir saati global saat ağına süren AMD (Xilinx) temel bileşeni. :: BUFG
+Çift veri hızlı çıkışlar için AMD (Xilinx) temel bileşeni. :: ODDR
+SDC ve XDC dosyalarında bir saati tanımlayan zamanlama kısıtı komutu. :: create_clock
+Verinin bir giriş bacağına saate göre ne zaman ulaştığını belirten kısıt. :: set_input_delay
+Kompakt bir kaydırmalı yazmaç olarak kullanılan AMD LUT'u. :: SRL (SRL16 ya da SRLC32E)
+Altera'nın üst seviye FPGA'larında basit bir LE'den büyük mantık birimi. :: ALM (adaptive logic module)
+Derleme zamanında bir döngüyle donanımın birçok kopyasını oluşturan Verilog yapısı. :: generate bloğu
+Modüllere aktarılan derleme zamanı sabitleri için Verilog anahtar sözcüğü. :: parameter
+Verilog parametrelerinin VHDL'deki karşılığı. :: Generic'ler
+3 girişli bir NAND kapısının mantıksal eforu. :: 5/3
+3 girişli bir NOR kapısının mantıksal eforu. :: 7/3
+5 V'ta bir 74HC kapısının tipik yayılım gecikmesi. :: Yaklaşık 8 ile 10 ns
+Açık kaynak FPGA sentez aracı. :: Yosys
+Tasarımları hızlı C++ koduna derleyen açık kaynak Verilog simülatörü. :: Verilator
+1'de kalması gereken bir çıkışın kısa süre 0'a düştüğü hazard. :: Statik-1 hazard
+Propagate sinyallerinin hepsi 1 olan bir bloğun üzerinden eldeyi atlatan toplayıcı. :: Elde atlamalı (carry-skip, carry-bypass) toplayıcı
+Her bloğun toplamını iki elde girişi değeri için hesaplayıp birini çoklayıcıyla seçen toplayıcı. :: Elde seçmeli (carry-select) toplayıcı
+Uzlaşma (consensus) teoremine göre AB + A′C + BC bu ifadeye sadeleşir. :: AB + A′C
+Burada çizilen hangi tek kapı yalnızca iki girişi de 0 olduğunda 1 verir? {img:gate-nor.svg} :: NOR kapısı
+Bu durum makinesi S0'da başlıyor. 1, 1, 0 girişlerinden sonra hangi durumdadır? {img:logicdesign-state-diagram.svg} :: S1
+## 500
+1937 yüksek lisans teziyle Boole cebrini röle devrelerine uygulayan Amerikalı mühendis. :: Claude Shannon
+Shannon'ın tezi bu üniversitede yazıldı. :: MIT
+Shannon'ın 1937 tarihli tezinin adı. :: A Symbolic Analysis of Relay and Switching Circuits
+1930'larda anahtarlama kuramını bağımsız olarak geliştiren Japon mühendis. :: Akira Nakashima
+1886'da mantık işlemlerinin elektrikli anahtarlama devreleriyle yapılabileceğini öne süren Amerikalı mantıkçı. :: Charles Sanders Peirce
+1953'te harita yöntemini tanıtan Bell Labs mühendisi. :: Maurice Karnaugh
+Sonradan McCluskey'nin genişlettiği küçültme yöntemini geliştiren Harvard'lı filozof. :: Willard Van Orman Quine
+Karnaugh haritalarının, 1880 tarihli diyagramlarına benzediği İngiliz matematikçi. :: John Venn
+1939–1942 yıllarında Clifford Berry ile ilk elektronik dijital bilgisayar prototipini yapan Amerikalı. :: John Atanasoff
+1943'te Bletchley Park için Colossus'un yapımını yöneten İngiliz mühendis. :: Tommy Flowers
+Yaklaşık 18,000 vakum tüplü 1946 tarihli Amerikan bilgisayarı. :: ENIAC
+ENIAC'ın iki mucidi. :: J. Presper Eckert ve John Mauchly
+1941'de çalışan bir röle bilgisayarı olan Z3'ü yapan Alman mühendis. :: Konrad Zuse
+1918'de vakum tüplerle flip-flop devresini icat eden İngiliz fizikçiler. :: William Eccles ve F. W. Jordan
+Flip-flop'un özgün adı. :: Eccles–Jordan tetikleme devresi
+1947'de transistörü icat eden üç Bell Labs bilim insanı. :: Bardeen, Brattain ve Shockley
+1958 ve 1959'da tümleşik devreyi birbirinden bağımsız olarak icat eden iki mühendis. :: Jack Kilby ve Robert Noyce
+Jack Kilby ilk tümleşik devreyi bu şirkette yaptı. :: Texas Instruments
+Jean Hoerni'nin icat ettiği, düzlemsel tümleşik devreleri mümkün kılan süreç. :: Düzlemsel süreç (planar process)
+1963'te Fairchild'da CMOS'u icat eden mühendisler. :: Frank Wanlass ve Chih-Tang Sah
+TTL'den önce gelen, direnç ve transistör kullanan mantık ailesi. :: RTL (direnç–transistör mantığı)
+Apollo Yönlendirme Bilgisayarı neredeyse tamamen bu tek kapı türünden yapıldı. :: NOR kapıları
+1960'larda 7400 TTL serisini piyasaya süren şirket. :: Texas Instruments
+TTL'den önce gelen, diyot ve transistörlü mantık ailesi. :: DTL (diyot–transistör mantığı)
+Süper bilgisayarlarda kullanılan en hızlı klasik bipolar mantık ailesi. :: ECL (emetör kuplajlı mantık)
+1985'te ilk ticari FPGA olan XC2064'ü satan şirket. :: Xilinx
+FPGA'yı icat ettiği kabul edilen Xilinx kurucu ortağı. :: Ross Freeman
+XC2064'te bu kadar yapılandırılabilir mantık bloğu vardı. :: 64
+1978'de ilk PAL aygıtlarını yapan şirket. :: Monolithic Memories (MMI)
+2025'te Intel, Altera'nın %51 hissesini bu yatırım şirketine sattı. :: Silver Lake
+VHDL 1980'lerde bu ABD kurumu için geliştirildi. :: Savunma Bakanlığı (VHSIC programı)
+VHDL, VHSIC Hardware Description Language'in kısaltmasıdır. VHSIC neyin kısaltmasıdır? :: Very High Speed Integrated Circuit
+1984'te Verilog'u geliştiren şirket. :: Gateway Design Automation
+Verilog'u geliştiren mühendis. :: Phil Moorby
+Verilog'un IEEE standart numarası. :: IEEE 1364
+SystemVerilog'un IEEE standart numarası. :: IEEE 1800
+VHDL'in IEEE standart numarası. :: IEEE 1076
+Carver Mead ve Lynn Conway'in VLSI tasarım devrimini başlatan 1979 tarihli kitabı. :: Introduction to VLSI Systems
+Transistörler küçüldükçe güç yoğunluğunun sabit kaldığını söyleyen 1974 tarihli ölçekleme kuralı. :: Dennard ölçeklemesi
+1966'da MOSFET tabanlı DRAM hücresini icat eden mühendis. :: Robert Dennard
+Yaklaşık 2,300 transistörden oluşan 1971 tarihli mikroişlemci. :: Intel 4004
+4004'ün tasarımını yöneten ve silisyum kapı teknolojisini icat eden Intel mühendisi. :: Federico Faggin
+1950'lerdeki kendini çoğaltan otomatlar fikirleri hücresel mantığı etkileyen ABD'li matematikçi. :: John von Neumann
+"Planör"leri (glider) mantık kapıları oluşturabilen hücresel otomat. :: Conway'in Hayat Oyunu (Game of Life)
+CDC 6600'ü Seymour Cray'in mantık tasarımını kullanan 1960'ların ABD bilgisayar şirketi. :: Control Data Corporation
+1945 EDVAC raporunun ortak yazarı olan Macar asıllı Amerikalı matematikçi. :: John von Neumann
+1960'larda 'flip-chip' mantık kartları kullanan DEC mini bilgisayarı. :: PDP-8
+Ev bilgisayarı çılgınlığını başlatan, Intel 8080 tabanlı 1975 tarihli kit bilgisayar. :: Altair 8800
+Mantık kartını Steve Wozniak'ın çok az yongayla tasarladığı 1976 tarihli bilgisayar. :: Apple I
+74 serisi yongalarla devre tahtaları üzerinde 8 bitlik bilgisayar yapmasıyla ünlü YouTuber. :: Ben Eater
+Albert Malvino'nun SAP ('Simple-As-Possible') bilgisayarını tanıttığı kitap. :: Digital Computer Electronics
+Klasik 'Digital Design' ders kitabının yazarı. :: M. Morris Mano
+'Digital Design and Computer Architecture' kitabı David ve Sarah Harris'e aittir. Sonraki bir baskısı hangi ISA'yı kullanır? :: RISC-V (ve Arm)
+Nand to Tetris'in arkasındaki kitabın adı. :: The Elements of Computing Systems
+Claire Wolf'un FPGA'lar için yazdığı küçük açık kaynak RISC-V işlemci çekirdeği. :: PicoRV32
+İnsanların SkyWater 130 nm üzerinde ücretsiz açık kaynak yonga yapmasını sağlayan Google destekli program. :: Open MPW (Efabless servisleri)
+SkyWater'ın PDK'sı ile kullanılan açık kaynak ASIC akışı. :: OpenLane
+Öğrencilerin küçük tasarımlarını gerçek, ortak bir yongaya koymasını sağlayan proje. :: Tiny Tapeout
+Tiny Tapeout'un tasarımları ilk kez üretime gönderdiği yıl. :: 2022
+Bir yonga tasarımının üretime gönderildiği an için kullanılan terim. :: Tape-out
+En küçük yongalar için EUV makineleri gerekli olan Hollandalı şirket. :: ASML
+1994'te Pentium'un bölme arama tablosundaki yonga hatası. :: FDIV hatası
+Pentium FDIV hatası Intel'e yaklaşık bu kadara mal oldu. :: Yaklaşık 475 milyon ABD doları
+1950'de kendi adıyla anılan hata düzeltme kodunu icat eden Bell Labs matematikçisi. :: Richard Hamming
+1953'te yansıtılmış ikilik kodun patentini alan Bell Labs araştırmacısı. :: Frank Gray
+1870'lerdeki telgrafı her seferinde tek bitin değiştiği bir kod kullanan Fransız mühendis. :: Émile Baudot
+1703'te ikilik aritmetiği tarif eden Alman düşünür. :: Gottfried Wilhelm Leibniz
+De Morgan, yasalarını Formal Logic adlı eserinde bu yıl yayımladı. :: 1847
+1937'de mutfak masasında röleli bir ikilik toplayıcı yapan Bell Labs matematikçisi. :: George Stibitz
+Stibitz'in Model K toplayıcısındaki 'K' bunun kısaltmasıdır. :: Kitchen (mutfak)
+Harvard Mark I'i tasarlayan mühendis. :: Howard Aiken
+İlk düzenli bilgi işlem hizmetini veren 1949 tarihli Cambridge bilgisayarı. :: EDSAC
+1951'de mikroprogramlamayı öneren İngiliz mühendis. :: Maurice Wilkes
+1948 tarihli Manchester Baby, bitlerini bu tür bir tüpte saklıyordu. :: Williams tüpü (CRT)
+1950'lerin ortasından 1970'lere kadar kullanılan, küçük manyetik halkalardan oluşan bellek. :: Manyetik çekirdekli bellek
+Çekirdek belleği ilk kullanan 1950'lerin başındaki MIT bilgisayarı. :: Whirlwind
+Çekirdek belleği icat ettiği kabul edilen MIT mühendisi. :: Jay Forrester
+Intel'in 1970'te sattığı ilk ticari DRAM yongası. :: Intel 1103
+Intel'in ilk ürünü olan 1969 tarihli 64 bitlik bipolar SRAM. :: Intel 3101
+1961 tarihli Micrologic ailesi ilk ticari tümleşik devre mantığı olan şirket. :: Fairchild Semiconductor
+ULA kapı dizileri ZX Spectrum'da kullanılan İngiliz şirketi. :: Ferranti
+1985'te yeniden programlanabilir GAL aygıtını piyasaya süren şirket. :: Lattice Semiconductor
+Altera'nın 1984'teki ilk ürünü bu tür bir aygıttı. :: EPLD (silinebilir programlanabilir mantık aygıtı)
+ASIC boyutlarını karşılaştırmak için kullanılan, 2 girişli NAND'e dayanan birim. :: Kapı eşdeğeri (gate equivalent)
+Üç değerli mantık kullanan 1958 tarihli Sovyet bilgisayarı. :: Setun
+Setun'da kullanılan üç değerli sayı sistemi. :: Dengeli üçlük (balanced ternary)
+Bell Labs'in 1954 tarihli TRADIC transistörlü bilgisayarı bu askeri kuvvet için yapıldı. :: ABD Hava Kuvvetleri
+1953'te bu üniversitede çalışan ilk transistörlü bilgisayar. :: Manchester Üniversitesi
+İlk açık kaynak FPGA araçlarıyla kullanılan ucuz Lattice USB kartı. :: iCEstick
+'Byte' sözcüğünü ortaya atan IBM mühendisi. :: Werner Buchholz
+CORDIC algoritması bu uçağın seyrüsefer bilgisayarı için icat edildi. :: B-58 Hustler
+En az kablolamalı, fan-out'u 2 ve derinliği yaklaşık 2 log₂ n olan paralel önek toplayıcı. :: Brent–Kung toplayıcı
+Derinliği log₂ n olan ve son düzeyde fan-out'u n/2'ye çıkan önek toplayıcı. :: Sklansky toplayıcı
+Çarpımlar toplamı devresindeki statik-1 hazard, bu artık terim eklenerek giderilir. :: Uzlaşma (consensus) terimi
+Bir senkronlayıcının MTBF'si, e^(t_r/τ) bölü T0 ile bu iki büyüklüğün çarpımıdır. :: Saat ve veri frekansları
+Durumları, her bloktaki durumlar aynı davranana dek bloklara bölen durum indirgeme yöntemi. :: Bölüntü iyileştirme (Moore yöntemi)
+Birleştirilemeyen çiftleri çizerek eşdeğer durumları bulmak için kullanılan üçgen tablo. :: İmplikasyon tablosu
+Asal implikant çizelgesinden, toplamların çarpımını açarak tüm minimal örtüleri bulan yöntem. :: Petrick yöntemi
+Asenkron bir devrede iki durum değişkeni birlikte değişir ve son durum hangisinin kazandığına bağlıdır. :: Kritik yarış
+Geri beslemenin, bir giriş değişikliği tam yayılmadan ulaştığı asenkron devre hazard'ı. :: Temel hazard (essential hazard)
+Bu 4 değişkenli K-haritası için en basit çarpımlar toplamı ifadesi nedir? {img:logicdesign-kmap4.svg} :: B′D′ (NOT B AND NOT D)

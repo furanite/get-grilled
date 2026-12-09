@@ -1,0 +1,261 @@
+# Urdu for geen2211-3python-8-dicts.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Python: ڈکشنریز اور سیٹس
+## 100
+پائتھن میں key-value جوڑوں کا مجموعہ جو کرلی بریکٹس میں لکھا جاتا ہے۔ :: ڈکشنری (dict)
+پائتھن میں ڈکشنری کے جوڑے کا وہ حصہ جس سے ڈیٹا تلاش کیا جاتا ہے۔ :: کی (Key)
+پائتھن میں ڈکشنری کے اندر کسی key کے تحت محفوظ ڈیٹا۔ :: ویلیو (Value)
+پائتھن ڈکشنری لکھنے کے لیے استعمال ہونے والے بریکٹس کی قسم۔ :: کرلی بریکٹس (Curly braces) { }
+پائتھن ڈکشنری میں key کو اس کی value سے الگ کرنے والی علامت۔ :: کولن (:)
+پائتھن میں خالی ڈکشنری لکھنے کا طریقہ۔ :: {}
+پائتھن میں ایسا مجموعہ جو صرف منفرد ویلیوز رکھتا ہے اور کوئی ترتیب نہیں رکھتا۔ :: سیٹ (Set)
+پائتھن میں {"name": "Sara", "age": 20, "major": "CE"}["major"] کی قدر۔ :: 'CE'
+پائتھن میں {"name": "Sara", "age": 20}["name"] کی قدر۔ :: 'Sara'
+پائتھن میں وہ اسٹیٹمنٹ جو ڈکشنری prices میں juice کو قیمت 6 کے ساتھ شامل کرے۔ :: prices["juice"] = 6
+پائتھن کا وہ کی ورڈ جو prices سے "tea" والا جوڑا ہٹاتا ہے، جیسے ___ prices["tea"]۔ :: del
+پائتھن کا وہ آپریٹر جو جانچتا ہے کہ کوئی key ڈکشنری میں موجود ہے یا نہیں۔ :: in
+پائتھن کا ڈکشنری میتھڈ جو لوپ کے لیے ہر key اور value ایک ساتھ دیتا ہے۔ :: items()
+پائتھن کا ڈکشنری میتھڈ جو تمام keys دیتا ہے۔ :: keys()
+پائتھن کا ڈکشنری میتھڈ جو تمام values دیتا ہے۔ :: values()
+پائتھن کا ڈکشنری میتھڈ جو key نہ ہونے پر ایرر کے بجائے ڈیفالٹ ویلیو لوٹاتا ہے۔ :: get()
+پائتھن میں ڈکشنری پر سادہ for لوپ آپ کو کیا دیتا ہے؟ :: keys
+پائتھن کا سیٹ میتھڈ جو ایک آئٹم شامل کرتا ہے۔ :: add()
+پائتھن کا سیٹ آپریٹر جو دونوں سیٹس میں مشترک آئٹمز دیتا ہے۔ :: & (intersection)
+پائتھن کا سیٹ آپریٹر جو کسی بھی ایک سیٹ میں پائے جانے والے آئٹمز دیتا ہے۔ :: | (union)
+پائتھن کا سیٹ آپریٹر جو پہلے سیٹ کے وہ آئٹمز دیتا ہے جو دوسرے میں نہیں۔ :: - (difference)
+پائتھن میں & سے لکھے جانے والے سیٹ آپریشن کا نام۔ :: انٹرسیکشن (Intersection)
+پائتھن میں | سے لکھے جانے والے سیٹ آپریشن کا نام۔ :: یونین (Union)
+پائتھن میں - سے لکھے جانے والے سیٹ آپریشن کا نام۔ :: ڈفرنس (Difference)
+پائتھن میں print({3, 1, 3, 2, 1}) کیا دکھاتا ہے؟ :: {1, 2, 3}
+پائتھن میں 5 in {3, 1, 3, 2, 1} کی قدر۔ :: False
+پائتھن میں 2 in {1, 2, 3} کی قدر۔ :: True
+پائتھن میں {1, 2, 3} & {2, 3, 4} کی قدر۔ :: {2, 3}
+پائتھن میں {"tea": 5, "coffee": 8}["coffee"] کی قدر۔ :: 8
+پائتھن میں "cocoa" in {"tea": 5, "coffee": 8} کی قدر۔ :: False
+پائتھن میں "tea" in {"tea": 5, "coffee": 8} کی قدر۔ :: True
+پائتھن میں وہ اسٹیٹمنٹ جو ڈکشنری prices سے key "coffee" ہٹا دے۔ :: del prices["coffee"]
+پائتھن میں وہ اسٹیٹمنٹ جو سیٹ nums میں 7 شامل کرے۔ :: nums.add(7)
+تیز رکنیت جانچ (membership test) کے علاوہ، کورس میں بتایا گیا پائتھن سیٹس کا بنیادی استعمال۔ :: دہرائی گئی ویلیوز (duplicates) ہٹانا
+پائتھن میں وہ اسٹیٹمنٹ جو ڈکشنری prices میں tea کی قیمت 4 کر دے۔ :: prices["tea"] = 4
+پائتھن میں ڈکشنری کی پہلے سے موجود key کو ویلیو دینے سے کیا ہوتا ہے؟ :: اس کی ویلیو اپڈیٹ (تبدیل) ہو جاتی ہے
+پائتھن میں ڈکشنری کی ایسی key کو ویلیو دینے سے کیا ہوتا ہے جو ابھی موجود نہیں؟ :: نیا جوڑا شامل ہو جاتا ہے
+پائتھن میں {"tea": 5}.get("tea", 0) کی قدر۔ :: 5
+پائتھن میں {"tea": 5}.get("milk", 0) کی قدر۔ :: 0
+پائتھن میں {1, 2} | {3} کی قدر۔ :: {1, 2, 3}
+پائتھن میں وہ لوپ ہیڈر جو ڈکشنری d سے key k اور value v دیتا ہے۔ :: for k, v in d.items():
+پائتھن میں {1, 2, 3} - {3} کی قدر۔ :: {1, 2}
+کورس کی student ڈکشنری کے لیے پائتھن میں print(student["name"]) کیا دکھاتا ہے؟ :: Sara
+کورس کی student ڈکشنری میں، جس میں name، age اور major ہیں، key-value جوڑوں کی تعداد۔ :: 3
+پائتھن کی ڈکشنریز اور سیٹس میں سے وہ جو key-value جوڑے محفوظ کرتی ہے۔ :: ڈکشنری (Dictionary)
+پائتھن میں سیٹ کسی دہرائی گئی ویلیو، جیسے {3, 1, 3} میں دوسرے 3، کے ساتھ کیا کرتا ہے؟ :: صرف ایک کاپی رکھتا ہے (دہرائی ہٹا دیتا ہے)
+پائتھن میں ڈکشنری عددی پوزیشن کے بجائے ویلیو تلاش کرنے کے لیے کیا استعمال کرتی ہے؟ :: key
+پائتھن میں {"a": 1, "b": 2}["b"] کی قدر۔ :: 2
+پائتھن میں counts.get("to", 0) for counts = {"to": 2, "be": 2} کی قدر۔ :: 2
+کورس کی word-count لائن counts[word] = counts.get(word, 0) ___ 1 میں غائب آپریٹر۔ :: +
+## 200
+پائتھن میں کورس کا word-frequency کوڈ "to be or not to be" کے لیے کیا پرنٹ کرتا ہے؟ :: {'to': 2, 'be': 2, 'or': 1, 'not': 1}
+پائتھن میں for item in {"tea": 5, "coffee": 8}: print(item) کا آؤٹ پٹ۔ :: tea، پھر coffee
+پائتھن میں for item, cost in {"tea": 5, "coffee": 8}.items(): print(item, "costs", cost) سے چھپنے والی پہلی لائن۔ :: tea costs 5
+پائتھن میں prices = {"tea": 5, "coffee": 8}; prices["juice"] = 6 کے بعد prices کی قدر۔ :: {'tea': 5, 'coffee': 8, 'juice': 6}
+پائتھن میں prices = {"tea": 5, "coffee": 8}; del prices["tea"] کے بعد prices کی قدر۔ :: {'coffee': 8}
+پائتھن میں prices = {"tea": 5}; prices["tea"] = 4 کے بعد prices کی قدر۔ :: {'tea': 4}
+پائتھن میں nums = {1, 2, 3}; nums.add(5) کے بعد nums کی قدر۔ :: {1, 2, 3, 5}
+پائتھن میں nums = {1, 2, 3}; nums.add(2) کے بعد nums کی قدر۔ :: {1, 2, 3}
+پائتھن میں {1, 2, 3} | {2, 3, 4} کی قدر۔ :: {1, 2, 3, 4}
+پائتھن میں {1, 2, 3} - {2, 3, 4} کی قدر۔ :: {1}
+پائتھن میں {2, 3, 4} - {1, 2, 3} کی قدر۔ :: {4}
+پائتھن میں prices = {"tea": 5}; prices["milk"] = 3 کے بعد prices کی قدر۔ :: {'tea': 5, 'milk': 3}
+پائتھن میں prices = {"tea": 5, "milk": 3}; del prices["milk"] کے بعد prices کی قدر۔ :: {'tea': 5}
+پائتھن میں prices = {"tea": 5}; prices["tea"] = prices["tea"] + 1 کے بعد prices کی قدر۔ :: {'tea': 6}
+پائتھن میں prices = {"tea": 5}; prices["juice"] = 6 کے بعد prices["juice"] کی قدر۔ :: 6
+پائتھن میں prices = {"tea": 5}; prices["juice"] = 6 کے بعد "juice" in prices کی قدر۔ :: True
+پائتھن میں prices = {"tea": 5, "coffee": 8}; del prices["tea"] کے بعد "tea" in prices کی قدر۔ :: False
+پائتھن میں 1 in {"a": 1} کی قدر۔ :: False (in صرف keys کو جانچتا ہے)
+پائتھن میں "a" in {"a": 1} کی قدر۔ :: True
+پائتھن میں ویلیو {} کی ٹائپ۔ :: dict
+پائتھن میں ویلیو {1, 2} کی ٹائپ۔ :: set
+پائتھن میں {5, 6} & {6, 7} کی قدر۔ :: {6}
+پائتھن میں {5, 6} | {6, 7} کی قدر۔ :: {5, 6, 7}
+پائتھن میں student["age"] + 1 for student = {"name": "Sara", "age": 20} کی قدر۔ :: 21
+پائتھن میں {5, 6} - {6, 7} کی قدر۔ :: {5}
+پائتھن میں print({4, 4, 4}) کیا دکھاتا ہے؟ :: {4}
+پائتھن میں nums = {1, 2}; nums.add(3); nums.add(1) کے بعد nums کی قدر۔ :: {1, 2, 3}
+پائتھن میں nums = {1, 2, 3}; nums.add(4) کے بعد 4 in nums کی قدر۔ :: True
+پائتھن میں for k in {"pen": 2, "ink": 4}: print(k) سے چھپنے والی دو لائنیں۔ :: pen، پھر ink
+پائتھن میں for item, cost in {"tea": 5, "coffee": 8}.items(): print(item, "costs", cost) سے چھپنے والی دوسری لائن۔ :: coffee costs 8
+پائتھن میں for item, cost in {"pen": 2}.items(): print(item, cost * 2) کا آؤٹ پٹ۔ :: pen 4
+پائتھن میں {"a": 3, "b": 1}["a"] * 2 کی قدر۔ :: 6
+پائتھن میں student["name"] + " " + student["major"] for student = {"name": "Sara", "age": 20, "major": "CE"} کی قدر۔ :: 'Sara CE'
+پائتھن میں capitals["Oman"] for capitals = {"Oman": "Muscat", "Egypt": "Cairo"} کی قدر۔ :: 'Muscat'
+کورس کے word-count نتیجے {"to": 2, "be": 2, "or": 1, "not": 1} کے لیے پائتھن میں counts.get("or", 0) کی قدر۔ :: 1
+کورس کے word-count نتیجے {"to": 2, "be": 2, "or": 1, "not": 1} کے لیے پائتھن میں counts.get("is", 0) کی قدر۔ :: 0
+پائتھن میں {"a": 1, "b": 2}["a"] + {"a": 1, "b": 2}["b"] کی قدر۔ :: 3
+پائتھن میں len({"a": [1, 2, 3]}["a"]) کی قدر۔ :: 3
+پائتھن میں {"a": [1, 2, 3]}["a"][-1] کی قدر۔ :: 3
+پائتھن میں {"pt": (3, 4)}["pt"][0] کی قدر۔ :: 3
+پائتھن میں prices = {"tea": 5}; prices["tea"] = 4 کے بعد prices["tea"] * 2 کی قدر۔ :: 8
+پائتھن میں for v in {"a": 1, "b": 2}.values(): print(v, end=" ") کا آؤٹ پٹ۔ :: 1 2
+پائتھن میں for k in {"a": 1, "b": 2}.keys(): print(k, end=" ") کا آؤٹ پٹ۔ :: a b
+پائتھن میں سیٹ کو s[0] کی طرح انڈیکس کیوں نہیں کیا جا سکتا؟ :: سیٹ کوئی ترتیب نہیں رکھتا (پوزیشنز نہیں)
+پائتھن میں "CE" in {"name": "Sara", "major": "CE"} کی قدر۔ :: False (in صرف keys کو جانچتا ہے)
+پائتھن میں {"CS", "MA"} & {"MA", "PH"} کی قدر۔ :: {'MA'}
+پائتھن میں {"tea": 5, "coffee": 8}.get("coffee", 0) + 1 کی قدر۔ :: 9
+پائتھن میں {"CS", "MA"} - {"MA", "PH"} کی قدر۔ :: {'CS'}
+پائتھن میں {10, 20} | {20, 30} کی قدر۔ :: {10, 20, 30}
+پائتھن میں counts = {}; counts["a"] = counts.get("a", 0) + 1 کے بعد counts کی قدر۔ :: {'a': 1}
+پائتھن میں counts = {"a": 1}; counts["a"] = counts.get("a", 0) + 1 کے بعد counts کی قدر۔ :: {'a': 2}
+## 300
+پائتھن میں کورس کا word-frequency کوڈ متن "a b a" کے لیے کیا پرنٹ کرتا ہے؟ :: {'a': 2, 'b': 1}
+پائتھن میں "to be or not to be" کے کورس والے word count کے بعد counts["be"] کی قدر۔ :: 2
+پائتھن میں "to be or not to be" کے کورس والے word count سے بننے والی keys کی تعداد۔ :: 4
+پائتھن میں counts = {}، پھر for ch in "hello": counts[ch] = counts.get(ch, 0) + 1 کے بعد counts کی قدر۔ :: {'h': 1, 'e': 1, 'l': 2, 'o': 1}
+پائتھن میں کورس کا word-count لوپ متن "go go stop" پر چلنے کے بعد counts کی قدر۔ :: {'go': 2, 'stop': 1}
+پائتھن میں {"a": 1, "b": 2}.get("c", "none") کی قدر۔ :: 'none'
+پائتھن میں counts[ch] = counts.get(ch, 0) + 1 سے "hello" کے حروف گننے کے بعد counts["l"] کی قدر۔ :: 2
+پائتھن میں {} سے شروع کر کے counts[ch] = counts.get(ch, 0) + 1 سے "noon" کے حروف گننے کے بعد counts کی قدر۔ :: {'n': 2, 'o': 2}
+پائتھن میں "to be or not to be" کے کورس والے word count کے بعد counts["to"] + counts["not"] کی قدر۔ :: 3
+پائتھن میں marks.items() پر لوپ چلا کر سب سے زیادہ نمبر رکھنے سے ملنے والا ٹاپر، جبکہ marks = {"Sara": 88, "Omar": 95, "Lina": 72}۔ :: Omar
+پائتھن میں [k for k, v in {"a": 1, "b": 5, "c": 7}.items() if v > 3] کی قدر۔ :: ['b', 'c']
+پائتھن میں total = 0; for v in {"Sara": 88, "Omar": 95, "Lina": 72}.values(): total += v کے بعد total کی قدر۔ :: 255
+پائتھن میں total = 0; for item, cost in {"tea": 5, "coffee": 8}.items(): total += cost کے بعد total کی قدر۔ :: 13
+پائتھن میں for item, cost in {"tea": 5, "coffee": 8}.items(): print(f"{item}: {cost}") سے چھپنے والی دو لائنیں۔ :: tea: 5، پھر coffee: 8
+پائتھن میں [k for k in {"a": 1, "b": 5, "c": 7}] کی قدر۔ :: ['a', 'b', 'c']
+پائتھن میں [v * 2 for v in {"a": 1, "b": 5}.values()] کی قدر۔ :: [2, 10]
+پائتھن میں [k for k, v in {"tea": 5, "coffee": 8, "juice": 6}.items() if v < 7] کی قدر۔ :: ['tea', 'juice']
+پائتھن میں {1, 2, 3, 4} - {2} - {4} کی قدر۔ :: {1, 3}
+پائتھن میں prices = {"tea": 5, "coffee": 8}; prices["juice"] = 6; prices["tea"] = 4; del prices["coffee"] کے بعد prices کی قدر۔ :: {'tea': 4, 'juice': 6}
+پائتھن میں prices = {"tea": 5}; prices["tea"] = 4; prices["tea"] = 3 کے بعد prices کی قدر۔ :: {'tea': 3}
+پائتھن میں d = {"a": 1}; d["b"] = d["a"] * 5; del d["a"] کے بعد d کی قدر۔ :: {'b': 5}
+پائتھن میں {1, 2, 3, 4} & {2, 4, 6} & {4, 8} کی قدر۔ :: {4}
+پائتھن میں {1, 2} | {3} | {1, 4} کی قدر۔ :: {1, 2, 3, 4}
+پائتھن میں d = {"a": 1}; d["b"] = d["a"] + 1 کے بعد d کی قدر۔ :: {'a': 1, 'b': 2}
+پائتھن میں ({1, 2, 3} - {1}) | {9} کی قدر۔ :: {2, 3, 9}
+پائتھن میں {1, 2, 3} - ({1, 2} & {2, 3}) کی قدر۔ :: {1, 3}
+پائتھن میں nums = {3, 1, 3, 2, 1}; nums.add(5); nums.add(3) کے بعد nums کی قدر۔ :: {1, 2, 3, 5}
+پائتھن میں 1 in (a & b) for a = {1, 2, 3} and b = {2, 3, 4} کی قدر۔ :: False
+پائتھن میں {"CS101", "MA201", "PH110"} & {"MA201", "PH110", "EN100"} کی قدر۔ :: {'MA201', 'PH110'}
+پائتھن میں for k in {"x": 1, "y": 2}: print(k, end="") کا آؤٹ پٹ۔ :: xy
+پائتھن میں for k, v in {"x": 1, "y": 2}.items(): print(v, end="") کا آؤٹ پٹ۔ :: 12
+پائتھن میں {"CS101", "MA201"} | {"MA201"} کی قدر۔ :: {'CS101', 'MA201'}
+پائتھن میں capitals = {"France": "Paris"}; capitals["Japan"] = "Tokyo" کے بعد capitals["Japan"] کی قدر۔ :: 'Tokyo'
+پائتھن میں capitals = {"France": "Paris", "Japan": "Tokyo"}; del capitals["Japan"] کے بعد "Japan" in capitals کی قدر۔ :: False
+پائتھن میں for k in {"x": 1, "y": 2}: print(k.upper(), end="") کا آؤٹ پٹ۔ :: XY
+پائتھن میں for k, v in {"x": 1, "y": 2}.items(): print(k, v + 10) سے چھپنے والی دو لائنیں۔ :: x 11، پھر y 12
+پائتھن میں counts = {}، پھر for n in [3, 1, 3]: counts[n] = counts.get(n, 0) + 1 کے بعد counts کی قدر۔ :: {3: 2, 1: 1}
+پائتھن میں capitals["France"] for capitals = {"France": "Paris", "Japan": "Tokyo"} کی قدر۔ :: 'Paris'
+پائتھن میں student = {"name": "Sara", "age": 20}; student["age"] += 2 کے بعد student["age"] کی قدر۔ :: 22
+پائتھن میں student = {"name": "Sara"}; student["major"] = "CE" کے بعد student کی قدر۔ :: {'name': 'Sara', 'major': 'CE'}
+پائتھن میں [student[k] for k in ["name", "major"]] for student = {"name": "Sara", "age": 20, "major": "CE"} کی قدر۔ :: ['Sara', 'CE']
+پائتھن میں {"a": 0}.get("b", 5) + {"a": 0}["a"] کی قدر۔ :: 5
+پائتھن میں prices.get("cocoa", 0) + prices.get("tea", 0) for prices = {"tea": 5, "coffee": 8} کی قدر۔ :: 5
+پائتھن میں sum([v for v in {"a": 3, "b": 10}.values()]) کی قدر۔ :: 13
+پائتھن میں [k for k, v in {"Sara": 88, "Omar": 95, "Lina": 72}.items() if v >= 80] کی قدر۔ :: ['Sara', 'Omar']
+پائتھن میں {"a": 0}.get("a", 5) کی قدر۔ :: 0
+پائتھن میں [w for w in "to be or not to be".split() if w in {"to", "be"}] کی قدر۔ :: ['to', 'be', 'to', 'be']
+پائتھن میں {"red", "blue"} | {"blue", "green"} کی قدر۔ :: {'red', 'blue', 'green'}
+پائتھن میں [x for x in [1, 2, 3, 4] if x in {2, 4, 6}] کی قدر۔ :: [2, 4]
+پائتھن میں {} سے شروع کر کے counts[ch] = counts.get(ch, 0) + 1 سے "abca" کے حروف گننے کے بعد counts کی قدر۔ :: {'a': 2, 'b': 1, 'c': 1}
+پائتھن میں capitals["Egypt"] for capitals = {"France": "Paris", "Egypt": "Cairo", "Japan": "Tokyo"} کی قدر۔ :: 'Cairo'
+## 400
+پائتھن میں counts[ch] = counts.get(ch, 0) + 1 سے "banana" کے حروف گننے کے بعد counts کی قدر۔ :: {'b': 1, 'a': 3, 'n': 2}
+پائتھن میں {} سے شروع کر کے counts[ch] = counts.get(ch, 0) + 1 سے "level" کے حروف گننے کے بعد counts کی قدر۔ :: {'l': 2, 'e': 2, 'v': 1}
+پائتھن میں کورس کا word-count لوپ "the cat and the hat" پر چلنے کے بعد counts کی قدر۔ :: {'the': 2, 'cat': 1, 'and': 1, 'hat': 1}
+پائتھن میں counts[ch] = counts.get(ch, 0) + 1 سے "Banana".lower() کے حروف گننے کے بعد counts["a"] کی قدر۔ :: 3
+پائتھن میں {} سے شروع کر کے، lower() کے بغیر، counts[ch] = counts.get(ch, 0) + 1 سے "Aa" کے حروف گننے کے بعد counts کی قدر۔ :: {'A': 1, 'a': 1}
+پائتھن میں marks.items() پر لوپ چلا کر سب سے زیادہ نمبر رکھنے سے ملنے والا ٹاپر، جبکہ marks = {"Ada": 70, "Lina": 91, "Omar": 85}۔ :: Lina
+پائتھن میں low = 100، پھر for m in marks.values(): if m < low: low = m سے ملنے والا سب سے کم نمبر، جبکہ marks = {"Ada": 70, "Lina": 91, "Omar": 85}۔ :: 70
+پائتھن میں total = 0; n = 0; for m in marks.values(): total += m; n += 1 کے بعد total / n کی قدر، جبکہ marks = {"Ada": 70, "Lina": 91, "Omar": 85}۔ :: 82.0
+پائتھن میں prices = {"tea": 5, "coffee": 8}; prices["tea"] = 4; for item, cost in prices.items(): print(item, cost) سے چھپنے والی دو لائنیں۔ :: tea 4، پھر coffee 8
+پائتھن میں "to be or not to be" کے کورس والے word count کے بعد [k for k, v in counts.items() if v == 2] کی قدر۔ :: ['to', 'be']
+پائتھن میں "to be or not to be" کے کورس والے word count کے بعد [w for w in counts if counts[w] == 1] کی قدر۔ :: ['or', 'not']
+پائتھن میں "to be or not to be" کے کورس والے word count کے بعد sum([v for v in counts.values()]) کی قدر۔ :: 6
+پائتھن میں counts.get سے "a b a" کے الفاظ گننے، پھر counts["c"] = counts.get("c", 10) کے بعد counts کی قدر۔ :: {'a': 2, 'b': 1, 'c': 10}
+پائتھن میں d = {"x": 1, "y": 2}; d["x"] = d["y"]; d["y"] = 0 کے بعد d کی قدر۔ :: {'x': 2, 'y': 0}
+پائتھن میں d = {"x": 1}; d["y"] = d.get("x", 0) + d.get("z", 5) کے بعد d کی قدر۔ :: {'x': 1, 'y': 6}
+پائتھن میں d = {"a": 1, "b": 2}; del d["a"]; d["c"] = d["b"] * 3 کے بعد d کی قدر۔ :: {'b': 2, 'c': 6}
+پائتھن میں stock = {"pen": 10}; stock["pen"] -= 3; stock["ink"] = stock["pen"] + 1 کے بعد stock کی قدر۔ :: {'pen': 7, 'ink': 8}
+پائتھن میں ({1, 2, 3} | {3, 4, 5}) - ({2, 3} & {3, 4}) کی قدر۔ :: {1, 2, 4, 5}
+پائتھن میں ({1, 2} & {2, 4}) | {5} کی قدر۔ :: {2, 5}
+پائتھن میں (a | b) - (a & b) for a = {1, 2, 3} and b = {2, 3, 4} کی قدر۔ :: {1, 4}
+پائتھن میں (a - b) | (b - a) for a = {"x", "y"} and b = {"y", "z"} کی قدر۔ :: {'x', 'z'}
+پائتھن میں (a & b) & c for a = {1, 2, 3}, b = {2, 3, 4} and c = {3, 4, 5} کی قدر۔ :: {3}
+پائتھن میں tags = {"a"}; tags.add("b"); tags.add("a") کے بعد tags کی قدر۔ :: {'a', 'b'}
+پائتھن میں [n for n in [4, 4, 7, 1, 7] if n in {4, 7}] کی قدر۔ :: [4, 4, 7, 7]
+پائتھن میں "to be or not to be" کے ہر لفظ کو سیٹ میں شامل کر کے ملنے والے مختلف الفاظ کی تعداد۔ :: 4
+پائتھن میں ({1, 2} | {3}) & {2, 3, 4} کی قدر۔ :: {2, 3}
+پائتھن میں لفظ "Mississippi" کے مختلف حروف کی تعداد (بڑے اور چھوٹے حروف الگ شمار)۔ :: 4
+پائتھن میں seen = {0}; for n in [3, 1, 3]: seen.add(n) کے بعد seen کی قدر۔ :: {0, 1, 3}
+پائتھن میں seen = {0}، پھر for n in [3, 1, 3]: if n in seen: print(n)، پھر لوپ کے اندر ہی seen.add(n) سے پرنٹ ہونے والی ویلیو۔ :: 3
+پائتھن میں لفظ "engineering" کے مختلف حروف کی تعداد۔ :: 5
+پائتھن میں [k for k in {"b": 2, "a": 1, "c": 3} if k != "a"] کی قدر۔ :: ['b', 'c']
+پائتھن میں [k for k in {"b": 2, "a": 1}] کی قدر۔ :: ['b', 'a']
+پائتھن میں [v for k, v in {"b": 2, "a": 1, "c": 3}.items() if v > 1] کی قدر۔ :: [2, 3]
+پائتھن میں [k + str(v) for k, v in {"a": 1, "b": 2}.items()] کی قدر۔ :: ['a1', 'b2']
+پائتھن میں [f"{k}={v}" for k, v in {"x": 3, "y": 4}.items()] کی قدر۔ :: ['x=3', 'y=4']
+پائتھن میں d = {}; for name, mark in [("Sara", 88), ("Omar", 95)]: d[name] = mark کے بعد d["Omar"] کی قدر۔ :: 95
+پائتھن میں d.get("a", 0) + d.get("z", 10) for d = {"a": 1} کی قدر۔ :: 11
+پائتھن میں d = {}; for i, ch in enumerate("abc"): d[ch] = i کے بعد d کی قدر۔ :: {'a': 0, 'b': 1, 'c': 2}
+پائتھن میں d = {}; for w in ["hi", "sun", "ok"]: d[w] = len(w) کے بعد d کی قدر۔ :: {'hi': 2, 'sun': 3, 'ok': 2}
+پائتھن میں [d["n"] for d in [{"n": 1}, {"n": 2}]] کی قدر۔ :: [1, 2]
+پائتھن میں d = {}; for n in range(1, 4): d[n] = n * n کے بعد d کی قدر۔ :: {1: 1, 2: 4, 3: 9}
+پائتھن میں [d[k] for k in "ca"] for d = {"a": 1, "b": 2, "c": 3} کی قدر۔ :: [3, 1]
+پائتھن میں d.get("b", 0) * 2 + d["a"] for d = {"a": 1, "b": 2} کی قدر۔ :: 5
+پائتھن میں "to be or not to be" کے کورس والے word count کے بعد [counts.get(w, 0) for w in ["to", "is", "be"]] کی قدر۔ :: [2, 0, 2]
+پائتھن میں text = "be be be" ہونے پر کورس کے word-frequency پروگرام کا آؤٹ پٹ۔ :: {'be': 3}
+پائتھن میں "to be or not to be" کے کورس والے word count کے بعد "be" in counts and "is" in counts کی قدر۔ :: False
+پائتھن میں total = 0; for k in {"tea": 5, "coffee": 8}: total += len(k) کے بعد total کی قدر۔ :: 9
+پائتھن میں codes = {"CS101", "MA201"}; codes.add("PH110"); codes = codes & {"PH110", "CS101"} کے بعد codes کی قدر۔ :: {'CS101', 'PH110'}
+پائتھن میں s = {1, 2, 3}; s = s - {2}; s.add(2); s = s | {4} کے بعد s کی قدر۔ :: {1, 2, 3, 4}
+پائتھن میں [n for n in range(10) if n in ({1, 2, 3} | {8})] کی قدر۔ :: [1, 2, 3, 8]
+پائتھن میں [len(v) for v in {"a": "xyz", "b": "hi"}.values()] کی قدر۔ :: [3, 2]
+## 500
+پائتھن میں {} سے شروع کر کے counts[ch] = counts.get(ch, 0) + 1 سے "Mississippi".lower() کے حروف گننے کے بعد counts کی قدر۔ :: {'m': 1, 'i': 4, 's': 4, 'p': 2}
+پائتھن میں counts.get سے "Mississippi" کے حروف گننے کے بعد counts["s"] - counts["p"] کی قدر۔ :: 2
+پائتھن میں "a b b c c c" کے کورس والے word count کے بعد counts.items() پر لوپ چلا کر اور صرف واضح طور پر بڑی گنتی پر بدل کر ملنے والا سب سے عام لفظ۔ :: c
+پائتھن میں text = "red blue red green blue red" کے لیے کورس کے word-frequency پروگرام کا آؤٹ پٹ۔ :: {'red': 3, 'blue': 2, 'green': 1}
+پائتھن میں counts[w] = counts.get(w, 0) + 1 سے "a b a c b a" کے الفاظ گننے کے بعد counts کی قدر۔ :: {'a': 3, 'b': 2, 'c': 1}
+پائتھن میں کورس کا word count بغیر lower() کے "To be to Be" پر چلنے کے بعد counts کی قدر۔ :: {'To': 1, 'be': 1, 'to': 1, 'Be': 1}
+پائتھن میں کورس کا word count "To be to Be".lower() پر چلنے کے بعد counts کی قدر۔ :: {'to': 2, 'be': 2}
+پائتھن میں "x y z x y x" کے کورس والے word count کے بعد [w for w, c in counts.items() if c > 1] کی قدر۔ :: ['x', 'y']
+پائتھن میں counts = {}; for n in [1, 2, 1, 3, 1]: counts[n % 2] = counts.get(n % 2, 0) + 1 کے بعد counts کی قدر۔ :: {1: 4, 0: 1}
+پائتھن میں groups = {}; for w in ["ant", "bee", "ape"]: groups[w[0]] = groups.get(w[0], "") + w کے بعد groups کی قدر۔ :: {'a': 'antape', 'b': 'bee'}
+پائتھن میں lengths = {}; for w in "to be or not".split(): lengths[len(w)] = lengths.get(len(w), 0) + 1 کے بعد lengths کی قدر۔ :: {2: 3, 3: 1}
+پائتھن میں d = {"a": 1, "b": 2}; for k in ["a", "c"]: d[k] = d.get(k, 0) + 10 کے بعد d کی قدر۔ :: {'a': 11, 'b': 2, 'c': 10}
+پائتھن میں stock = {"pen": 5, "ink": 2}; for item in ["pen", "ink", "pen"]: stock[item] -= 1 کے بعد stock کی قدر۔ :: {'pen': 3, 'ink': 1}
+پائتھن میں prices = {"tea": 5, "coffee": 8, "juice": 6}; total = 0; for item in ["tea", "juice", "tea"]: total += prices[item] کے بعد total کی قدر۔ :: 16
+پائتھن میں prices = {"tea": 5, "coffee": 8}; total = 0; for item in ["tea", "cocoa"]: total += prices.get(item, 0) کے بعد total کی قدر۔ :: 5
+پائتھن میں [i for i in ["tea", "cocoa", "juice"] if prices.get(i, 0) == 0] for prices = {"tea": 5} کی قدر۔ :: ['cocoa', 'juice']
+پائتھن میں marks = {"Sara": 88, "Omar": 95, "Lina": 72}; best = "Sara"; for name in marks: if marks[name] > marks[best]: best = name کے بعد best کی قدر۔ :: 'Omar'
+پائتھن میں marks = {"Sara": 88, "Omar": 88, "Lina": 72}; best = "Lina"; for name in marks: if marks[name] > marks[best]: best = name کے بعد best کی قدر۔ :: 'Sara'
+پائتھن میں [n for n, m in marks.items() if m >= 60] for marks = {"Sara": 88, "Omar": 55, "Lina": 72} کی قدر۔ :: ['Sara', 'Lina']
+پائتھن میں marks = {"Sara": 88, "Omar": 55}; for n in marks: marks[n] = marks[n] + 5 کے بعد marks کی قدر۔ :: {'Sara': 93, 'Omar': 60}
+پائتھن میں inverse = {}; for k, v in {"a": 1, "b": 2}.items(): inverse[v] = k کے بعد inverse کی قدر۔ :: {1: 'a', 2: 'b'}
+پائتھن میں inverse = {}; for k, v in {"a": 1, "b": 1}.items(): inverse[v] = k کے بعد inverse کی قدر۔ :: {1: 'b'}
+پائتھن میں (a | b) - c for a = {1, 2}, b = {2, 3} and c = {3} کی قدر۔ :: {1, 2}
+پائتھن میں ((a | b) - (a & b)) & {1, 2} for a = {1, 2, 3} and b = {2, 3, 4} کی قدر۔ :: {1}
+پائتھن میں a = {"CS", "MA", "PH"}، b = {"MA", "PH", "EN"} اور c = {"PH", "MA"} میں مشترک کورسز، a & b & c کی صورت میں۔ :: {'MA', 'PH'}
+پائتھن میں وہ کورسز جو Sara لیتی ہے مگر Omar نہیں، sara - omar کی صورت میں، جبکہ sara = {"CS", "MA", "PH"} اور omar = {"MA", "EN"}۔ :: {'CS', 'PH'}
+پائتھن میں unique = {0}; for n in [5, 5, 6, 0, 6]: unique.add(n) کے بعد unique کی قدر۔ :: {0, 5, 6}
+پائتھن میں seen = {0}; repeats = []; for n in [5, 5, 6, 0, 6]: (if n in seen: repeats.append(n))، پھر seen.add(n) کے بعد repeats کی قدر۔ :: [5, 0, 6]
+پائتھن میں [n for n in [4, 9, 4, 2] if n in ({2, 4} & {4, 9})] کی قدر۔ :: [4, 4]
+پائتھن میں letters = {"x"}; for ch in "banana": letters.add(ch) کے بعد letters کی قدر۔ :: {'x', 'b', 'a', 'n'}
+پائتھن میں letters = {"a"}; for ch in "Mississippi".lower(): letters.add(ch) کے بعد letters میں آئٹمز کی تعداد۔ :: 5
+پائتھن میں s = {"a", "b"}; s = s - {"b"}; s.add("c") کے بعد "b" in s کی قدر۔ :: False
+پائتھن میں [k for k in d if d[k] in {1, 3}] for d = {"a": 1, "b": 2, "c": 3} کی قدر۔ :: ['a', 'c']
+پائتھن میں [k for k in d if k in {"b", "z"}] for d = {"a": 1, "b": 2, "c": 3} کی قدر۔ :: ['b']
+پائتھن میں sum([d[k] for k in d if k != "b"]) for d = {"a": 1, "b": 2, "c": 3} کی قدر۔ :: 4
+پائتھن میں {"a": 0}.get("a", 5) + {"a": 0}.get("b", 5) کی قدر۔ :: 5
+پائتھن میں d["row2"][1] + d["row1"][-1] for d = {"row1": [1, 2, 3], "row2": [4, 5, 6]} کی قدر۔ :: 8
+پائتھن میں {"pt": (3, 4)}["pt"][0] * {"pt": (3, 4)}["pt"][1] کی قدر۔ :: 12
+پائتھن میں x, y = {"pt": (3, 4)}["pt"] کے بعد x + y کی قدر۔ :: 7
+پائتھن میں student = {"name": "Sara", "age": 20}; student["age"] += 1; print(f"{student['name']} is {student['age']}") کا آؤٹ پٹ۔ :: Sara is 21
+پائتھن میں [d.get(k, "?") for k in "abc"] for d = {"a": 1, "c": 3} کی قدر۔ :: [1, '?', 3]
+پائتھن میں student = {"name": "Sara", "age": 20, "major": "CE"}; del student["age"]; student["major"] = "EE" کے بعد student کی قدر۔ :: {'name': 'Sara', 'major': 'EE'}
+پائتھن میں for item, cost in {"tea": 5, "coffee": 8}.items(): if cost > 6: print(item, "costs", cost) کا آؤٹ پٹ۔ :: coffee costs 8
+پائتھن میں prices = {"tea": 5, "coffee": 8}، پھر for item in prices: prices[item] = prices[item] * 2 کے بعد prices کی قدر۔ :: {'tea': 10, 'coffee': 16}
+پائتھن میں capitals.get("Peru", "unknown") + "/" + capitals["Oman"] for capitals = {"Oman": "Muscat"} کی قدر۔ :: 'unknown/Muscat'
+پائتھن میں {} سے شروع کر کے counts[ch] = counts.get(ch, 0) + 1 سے "a a" کے کیریکٹرز (اسپیس سمیت) گننے کے بعد counts کی قدر۔ :: {'a': 2, ' ': 1}
+پائتھن میں {} سے شروع کر کے counts[ch] = counts.get(ch, 0) + 1 سے str(1221) کے کیریکٹرز گننے کے بعد counts کی قدر۔ :: {'1': 2, '2': 2}
+پائتھن میں counts.get سے str(2 ** 10) کے کیریکٹرز گننے کے بعد counts["1"] کی قدر۔ :: 1
+اگر get والی لائن کی جگہ counts[word] = 1 لکھ دیا جائے تو "to be or not to be" کے لیے کورس کے word-frequency پروگرام کا آؤٹ پٹ (پائتھن)۔ :: {'to': 1, 'be': 1, 'or': 1, 'not': 1}
+پائتھن میں d = {}; for w in "aa b".split(): d[w] = d.get(w, 0) + len(w) کے بعد d کی قدر۔ :: {'aa': 2, 'b': 1}
+پائتھن میں "to be or not to be" کے کورس والے word count کے بعد [len(w) for w in counts] کی قدر۔ :: [2, 2, 2, 3]
