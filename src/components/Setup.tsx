@@ -159,7 +159,6 @@ export default function Setup({ t, lang, index, indexError, custom, pools, onBac
     setError('')
     try {
       const cats = (await Promise.all(ids.map((id) => custom.find((c) => c.id === id) ?? loadPack(id)))).map((c) => applyPool(c, pools[c.id]))
-        .map((c) => (chosenNight?.pictures ? preferPictures(c) : c))
       const bad = cats.find((c) => !isPlayable(c))
       if (bad) throw new Error(`“${bad.name}” ${t.incomplete}`)
       const tiles = { timer, deduct, golden, levelTimers, gameMinutes, ...(difficulty !== 'standard' ? { difficulty } : {}), ...(extras ? { steal, crowd, streak, comeback } : {}) }
@@ -167,12 +166,12 @@ export default function Setup({ t, lang, index, indexError, custom, pools, onBac
       if (tour) {
         const modes = plan.flatMap((r) => (r.kind === 'mode' && r.mode ? [r.mode] : []))
         const more = (await Promise.all(modes.map((m) => borrowFor(m, cats)))).flat().filter((c, i, a) => a.findIndex((x) => x.id === c.id) === i)
-        made = createTournament(splitCategories(cats, boardRounds(plan)), teams, tiles, plan, loadUsed(), Math.random, more)
+        made = createTournament(splitCategories(chosenNight?.pictures ? cats.map(preferPictures) : cats, boardRounds(plan)), teams, tiles, plan, loadUsed(), Math.random, more)
       } else {
         const fun = extras ? { lightning, final, ...(mode ? { mode } : {}) } : {}
         // A special round borrows from other built-in categories when the picked ones have too few of its items.
         const more = extras && mode ? await borrowFor(mode, cats) : []
-        made = createGame(cats, teams, { ...tiles, ...fun }, loadUsed(), Math.random, more)
+        made = createGame(cats, teams, { ...tiles, ...fun }, loadUsed(), Math.random, more, !!chosenNight?.pictures)
         // With team introductions the fanfare waits for the host's Start game instead.
         if (!introOn) sfx.start()
       }

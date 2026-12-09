@@ -14,7 +14,7 @@ import { burst, burstAt, reducedMotion } from '../lib/fx'
 import { CONSENT_TEXT } from '../lib/legal'
 import { HOST_EDITION, type AudView, type Live } from '../lib/edition'
 import { diagramSrc } from '../lib/diagram'
-import { photoCredit } from '../lib/photos'
+import { creditOf } from '../lib/photos'
 import { GameClock, TimerBar, type Clock } from './Timer'
 import { clockStart, clockStop, drumRoll, prepareSuspense, sfx } from '../lib/sound'
 import { BuzzOrder, type BuzzView, useBuzzRound } from './Buzzers'
@@ -345,6 +345,8 @@ function ClueCard({ t, lang, game, open, onJudge, onSteal, onClose, onState, tim
   const [phase, setPhase] = useState<'opening' | 'open' | 'closing'>('opening')
   const [revealed, setRevealed] = useState(false)
   const [wrong, setWrong] = useState<number[]>([])
+  // One right answer per clue: a double tap or a held key must not score twice, or score a second team.
+  const rightGiven = useRef(false)
   const [clock, setClock] = useState<Clock | null>(null)
   const [stealer, setStealer] = useState<number | null>(null)
   const clue = game.clues[open.c][open.l]
@@ -488,9 +490,10 @@ function ClueCard({ t, lang, game, open, onJudge, onSteal, onClose, onState, tim
 
   const judge = useCallback(
     (team: number, right: boolean) => {
-      if (intro || phase === 'closing' || stealer !== null || team >= game.teams.length || wrong.includes(team)) return
+      if (rightGiven.current || intro || phase === 'closing' || stealer !== null || team >= game.teams.length || wrong.includes(team)) return
       onJudge(team, right)
       if (right) {
+        rightGiven.current = true
         if (!revealed) setRevealed(true)
         stopTimer()
         // A Steal tile waits for the host to pick whose points are taken.
@@ -544,8 +547,8 @@ function ClueCard({ t, lang, game, open, onJudge, onSteal, onClose, onState, tim
             <p className="q" data-testid="question" dir="auto">{q}</p>
             {clue.img && (
               <div className="q-fig">
-                <img className={`q-img${photoCredit(clue.img) ? ' photo' : ''}`} src={diagramSrc(clue.img)} alt={t.diagramAlt} data-testid="question-img" />
-                {photoCredit(clue.img) && <p className="q-credit" data-testid="photo-credit">{photoCredit(clue.img)}</p>}
+                <img className={`q-img${creditOf(clue) ? ' photo' : ''}`} src={diagramSrc(clue.img)} alt={t.diagramAlt} data-testid="question-img" />
+                {creditOf(clue) && <p className="q-credit" data-testid="photo-credit">{creditOf(clue)}</p>}
               </div>
             )}
             <div className={`answer${revealed ? ' show' : HOST_EDITION ? ' peek' : ''}`} dir="auto" id="answer" aria-hidden={!revealed && !HOST_EDITION} data-peek={t.hostOnly} data-testid="answer">

@@ -161,6 +161,48 @@ await test('a signed bundle whose files differ from its own list is refused', as
   assert(current() === '2026-11-18-aaa', `current is ${current()}`)
 })
 
+await test('a signed bundle with an extra file is refused', async () => {
+  const files = { ...base, 'pi/extra.mjs': Buffer.from('console.log(1)') }
+  published = [release('2026-11-19-ext', '2026-11-19T08:00:00Z', { files })]
+  const r = await update()
+  assert(/Unexpected file in bundle: pi\/extra.mjs/.test(r.out), r.out)
+  assert(current() === '2026-11-18-aaa', `current is ${current()}`)
+})
+
+await test('a version named "." or ".." (which would point outside the releases folder) is refused', async () => {
+  for (const version of ['..', '.', '.hidden']) {
+    published = [release(version, '2026-11-19T08:00:00Z')]
+    const r = await update()
+    assert(/Bad version name/.test(r.out), `${version}: ${r.out}`)
+    assert(current() === '2026-11-18-aaa' && existsSync(join(env.GG_HOME, 'releases')), `current is ${current()}`)
+  }
+})
+
+await test('signing refuses a bundle whose Pi program files differ from the repository', async () => {
+  const sign = (dir) =>
+    new Promise((done) => {
+      const p = spawn(process.execPath, ['scripts/sign-pi.mjs', dir, '--src', '.'], { env: { ...process.env, PI_SIGNING_KEY: key.privatePem } })
+      let out = ''
+      p.stdout.on('data', (d) => (out += d))
+      p.stderr.on('data', (d) => (out += d))
+      p.on('close', (code) => done({ code, out }))
+    })
+  const write = (rel) => {
+    const dir = mkdtempSync(join(tmpdir(), 'gg-sign-'))
+    for (const [n, data] of Object.entries(rel.files)) if (n !== 'manifest.sig') writeFileSync(join(dir, n), data)
+    return dir
+  }
+  const good = write(release('2026-11-19-sig', '2026-11-19T08:00:00Z'))
+  const r1 = await sign(good)
+  assert(r1.code === 0 && existsSync(join(good, 'manifest.sig')), r1.out)
+  const files = { ...base, 'pi/server.mjs': Buffer.concat([base['pi/server.mjs'], Buffer.from('\n// changed by a build step\n')]) }
+  const bad = write(release('2026-11-19-sig', '2026-11-19T08:00:00Z', { files }))
+  const r2 = await sign(bad)
+  assert(r2.code !== 0 && /pi\/server.mjs in the bundle is not the one in the repository/.test(r2.out) && !existsSync(join(bad, 'manifest.sig')), r2.out)
+  rmSync(good, { recursive: true, force: true })
+  rmSync(bad, { recursive: true, force: true })
+})
+
 await test('a newer good release installs; the last two versions are kept', async () => {
   published = [release('2026-11-20-ddd', '2026-11-20T08:00:00Z'), release('2026-11-19-ccc', '2026-11-19T08:00:00Z')]
   assert((await update()).code === 0, 'update failed')

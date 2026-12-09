@@ -21,12 +21,20 @@ export default function RemoteDevice({ fallbackLang }: { fallbackLang: Lang }) {
   useEffect(() => {
     const link = deviceLink()
     if (!link?.token) return
-    void claim(link.token).then((r) => {
-      // Take the key out of the address bar so it can't be read off the screen or shared from history.
-      history.replaceState(null, '', location.pathname + '?device=1')
-      if (r.ok) setStep('feed')
-      else setStep(r.reason === 'taken' ? 'taken' : 'invalid')
-    })
+    const tryClaim = (n: number) =>
+      void claim(link.token).then((r) => {
+        // A dropped request (the tablet still joining the Wi-Fi) or a busy Pi is tried again a few times,
+        // keeping the key, so the host doesn't have to make a new link.
+        if (!r.ok && r.reason === 'offline' && n < 5) {
+          setTimeout(() => tryClaim(n + 1), 1500 * (n + 1))
+          return
+        }
+        // Take the key out of the address bar so it can't be read off the screen or shared from history.
+        history.replaceState(null, '', location.pathname + '?device=1')
+        if (r.ok) setStep('feed')
+        else setStep(r.reason === 'taken' ? 'taken' : 'invalid')
+      })
+    tryClaim(0)
   }, [])
 
   const feed = useDeviceFeed(step === 'feed')

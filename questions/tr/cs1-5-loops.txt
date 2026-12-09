@@ -163,7 +163,7 @@ Java'da şunun çıktısı: int i = 0; do { i += 2; } while (i < 7); System.out.
 Java'da for (int i = 0, j = 10; i < j; i++, j--) döngüsünün yineleme sayısı. :: 5
 Java'da şunun çıktısı: for (int i = 1; i <= 3; i++) for (int j = 1; j <= 3; j++) if (i == j) System.out.print(i * j);. :: 149
 Java'da slaytlardaki yükselen-sonra-alçalan üçgen programının n = 3 iken yazdırdığı toplam "Omar" kelimesi sayısı. :: 20
-Java'da TestSum döngüsünün, for (float i = 0.01f; i <= 1.0f; i = i + 0.01f) sum += i;, yuvarlama yüzünden ekleyemediği değer. :: 1.0 (son terim)
+Java'da TestSum döngüsünün, for (double i = 0.01; i <= 1.0; i = i + 0.01) sum += i;, yuvarlama yüzünden ekleyemediği değer. :: 1.0 (son terim)
 Java'da ders kitabının TestSum döngüsündeki kayan nokta sorunu için verdiği çözüm. :: Döngüyü bir tam sayı sayaçla denetlemek
 Java'daki FutureTuition'da 10.000 dolardan başlayıp yılda %7 artışla 10 yıl sonraki tutar, en yakın dolara yuvarlanmış. :: $19,672
 Java'da şunun çıktısı: int x = 0; for (int i = 0; i < 5; i++) for (int j = 0; j < i; j++) x++; System.out.print(x);. :: 10

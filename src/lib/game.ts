@@ -215,6 +215,8 @@ export function createGame(
   rng: Rng = Math.random,
   /** Other categories a special round may borrow items from */
   more: Category[] = [],
+  /** Picture night: the board draws picture questions first; the lightning round, final and tie-breaker still use the rest. */
+  pictureBoard = false,
 ): { game: Game; used: Record<string, string[]>; taken?: Set<string> } {
   if (cats.length < 1 || cats.length > 6) throw new Error('Pick between 1 and 6 categories')
   if (teamNames.length < 2 || teamNames.length > 4) throw new Error('Play with 2 to 4 teams')
@@ -222,7 +224,7 @@ export function createGame(
   const taken = new Set<string>()
   // The lightning round, final and tie-breaker follow the overall difficulty too.
   const rows = rowLevels(settings.difficulty)
-  const clues = drawBoard(cats, settings, nextUsed, rng, 1, taken)
+  const clues = drawBoard(pictureBoard ? cats.map(preferPictures) : cats, settings, nextUsed, rng, 1, taken)
   const game: Game = {
     cats: cats.map(namesOf),
     clues,
@@ -279,7 +281,7 @@ export function createGame(
     const list: Question[] = []
     for (let round = 0; list.length < LIGHTNING_MAX && perCat.some((p) => p.length > round); round++)
       perCat.forEach((p, ci) => {
-        if (list.length < LIGHTNING_MAX && p[round]) {
+        if (list.length < LIGHTNING_MAX && p[round] && !taken.has(clueKey(p[round]))) {
           list.push({ ...p[round] })
           take(p[round], cats[ci].id)
         }
@@ -292,7 +294,7 @@ export function createGame(
   const tiePools = cats.map((cat) => shuffle(fresh(cat, uniq(rows[2], rows[3])), rng))
   for (let round = 0; tie.length < TIE_MAX && tiePools.some((p) => p.length > round); round++)
     tiePools.forEach((p, ci) => {
-      if (tie.length < TIE_MAX && p[round]) {
+      if (tie.length < TIE_MAX && p[round] && !taken.has(clueKey(p[round]))) {
         tie.push({ cat: namesOf(cats[ci]), q: { ...p[round] } })
         // Kept back, not marked as played: most games never need them.
         onBoard.add(p[round].id)
@@ -562,9 +564,17 @@ export function addLog(game: Game, e: Omit<LogEntry, 'at' | 'round'>): Game {
   return { ...game, log: [...(game.log ?? []), line].slice(-LOG_MAX) }
 }
 
-/** The teams level in first place, when more than one team is there and the tie-breaker hasn't settled it. */
+/** True once the tie-breaker is over: a team won it, or its last question was played with no winner. */
+export function tieOver(game: Game): boolean {
+  const st = game.tieState
+  if (!st) return false
+  if (st.winner !== undefined) return true
+  return st.i + 1 >= (game.tiebreak?.length ?? 0) && (st.revealed || st.wrong.length >= st.teams.length)
+}
+
+/** The teams level in first place, when more than one team is there and the tie-breaker hasn't been played out. */
 export function tiedLeaders(game: Game): number[] {
-  if (game.teams.length < 2 || game.tieState?.winner !== undefined) return []
+  if (game.teams.length < 2 || tieOver(game)) return []
   const top = Math.max(...game.teams.map((t) => t.score))
   const at = game.teams.map((t, i) => (t.score === top ? i : -1)).filter((i) => i >= 0)
   return at.length > 1 ? at : []

@@ -18,7 +18,7 @@
     "fit:host": "vite build --mode host --outDir dist-host && node e2e/fit-host.mjs",
     "e2e:extras": "vite build && node e2e/extras.mjs",
     "e2e:host": "vite build --mode host --outDir dist-host && node e2e/host.mjs",
-    "build:site": "npm run build && npm run build:host && node scripts/make-site.mjs",
+    "build:site": "npm run build && vite build --mode host --outDir dist-host && node scripts/make-site.mjs",
     "build:pi": "npm run build:site && node scripts/make-pi.mjs",
     "pack:pi": "node scripts/pack-pi.mjs",
     "pi": "node pi/server.mjs",

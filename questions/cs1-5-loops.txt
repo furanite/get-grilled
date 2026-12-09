@@ -170,7 +170,7 @@ In Java, the output of int i = 0; do { i += 2; } while (i < 7); System.out.print
 In Java, the number of iterations of for (int i = 0, j = 10; i < j; i++, j--). :: 5
 In Java, the output of for (int i = 1; i <= 3; i++) for (int j = 1; j <= 3; j++) if (i == j) System.out.print(i * j);. :: 149
 In Java, the total number of "Omar" words the slides' rising-then-falling triangle program prints when n = 3. :: 20
-In Java, the value the TestSum loop for (float i = 0.01f; i <= 1.0f; i = i + 0.01f) sum += i; fails to add because of rounding. :: 1.0 (the last term)
+In Java, the value the TestSum loop for (double i = 0.01; i <= 1.0; i = i + 0.01) sum += i; fails to add because of rounding. :: 1.0 (the last term)
 In Java, the fix the textbook gives for the TestSum loop's floating-point problem. :: Control the loop with an integer count
 In Java, the FutureTuition amount after 10 years, starting at $10,000 with 7% a year, to the nearest dollar. :: $19,672
 In Java, the output of int x = 0; for (int i = 0; i < 5; i++) for (int j = 0; j < i; j++) x++; System.out.print(x);. :: 10

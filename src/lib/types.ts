@@ -27,6 +27,8 @@ export interface Question {
   aTr?: string
   /** A picture or diagram shown with the clue: a data: URL for host-made questions, or a path for built-in ones. */
   img?: string
+  /** Photo credit, sent with the question to the room's devices on the Raspberry Pi (see lib/photos.ts) */
+  credit?: string
   /** Seconds for this question only, overriding the game's setting. */
   secs?: number
 }
@@ -76,6 +78,7 @@ export interface ModeItem {
   qTr?: string
   aTr?: string
   img?: string
+  credit?: string
   v?: 0 | 1
   k?: 'true' | 'halal' | 'legal'
   /** The category it came from (name shown with the item, and its id) */

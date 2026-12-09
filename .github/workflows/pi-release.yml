@@ -5,7 +5,8 @@
 #
 # Two jobs: "build" installs the npm packages, tests and packs the release, but never sees the key.
 # "sign" starts on a clean machine, installs nothing from npm, checks the packed files against their
-# manifest and signs with Node's own crypto, so third-party build code can never read the key.
+# manifest and the Pi's program files (server, updater) against this commit, and signs with Node's own
+# crypto, so third-party build code can never read the key or change the code the Pi itself runs.
 name: Raspberry Pi release
 
 on:
@@ -50,6 +51,9 @@ jobs:
         with:
           sparse-checkout: |
             pi/bundle.mjs
+            pi/server.mjs
+            pi/update.mjs
+            security-headers.mjs
             scripts/sign-pi.mjs
           sparse-checkout-cone-mode: false
       - uses: actions/setup-node@v4
