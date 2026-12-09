@@ -13,6 +13,7 @@ import type { Live } from './edition'
 import type { VoteState } from '../components/Vote'
 import type { LobbyInfo } from './store'
 import type { Division } from './bracket'
+import { photoCredit } from './photos'
 
 /** Everything a screen in the room needs to draw what the projector shows. */
 export interface PublicView {
@@ -140,7 +141,22 @@ export function publicGame(game: Game, screen: Screen, live: Live | null): Game 
   return g
 }
 
+/**
+ * Each built-in photo still on show carries its credit line: on the Raspberry Pi the server renames the
+ * pictures for the room's devices (so a file name can't give the answer away), and they can't look it up.
+ */
+function addCredits<T>(v: T, depth = 0): T {
+  if (!v || typeof v !== 'object' || depth > 12) return v
+  if (Array.isArray(v)) return v.map((x) => addCredits(x, depth + 1)) as T
+  const o = v as Record<string, unknown>
+  const out: Record<string, unknown> = {}
+  for (const [k, x] of Object.entries(o)) out[k] = x && typeof x === 'object' ? addCredits(x, depth + 1) : x
+  const credit = typeof o.img === 'string' ? photoCredit(o.img) : undefined
+  if (credit) out.credit = credit
+  return out as T
+}
+
 /** The view sent to every screen in the room. */
 export function publicView(v: PublicView): PublicView {
-  return { ...v, game: v.game ? publicGame(v.game, v.screen, v.live) : null }
+  return { ...v, game: v.game ? addCredits(publicGame(v.game, v.screen, v.live)) : null }
 }
