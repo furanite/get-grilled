@@ -35,10 +35,14 @@ export function teamStats(game: Game): TeamStats[] {
         if (s) s.bestRun = Math.max(s.bestRun, run[e.team])
         if (e.cat) byCat[e.team].set(e.cat, (byCat[e.team].get(e.cat) ?? 0) + e.delta)
       }
-    } else if (e.kind === 'wrong' || (e.kind === 'tiebreak' && e.delta === 0)) {
+    } else if (e.kind === 'wrong' || (e.kind === 'tiebreak' && e.delta === 0) || (e.kind === 'final' && e.delta === 0)) {
       if (s) s.wrong++
       if (e.kind === 'wrong' && e.team >= 0) run[e.team] = 0
-    } else if (e.kind === 'final' && e.delta < 0 && s) s.right--
+    } else if (e.kind === 'final' && e.delta < 0 && s) {
+      // A right final mark changed to wrong.
+      s.right--
+      s.wrong++
+    }
     else if (e.kind === 'steal') {
       if (s) s.lost += -e.delta
       if (e.by !== undefined && out[e.by]) out[e.by].stole += -e.delta
@@ -56,7 +60,8 @@ const clock = (at: number, lang: Lang) => new Date(at).toLocaleTimeString(lang =
 
 /** One log line in words: "Right", "Wrong", "Steal from", and so on. */
 export function kindText(t: Strings, e: LogEntry): string {
-  if (e.kind === 'final') return e.delta >= 0 ? t.log.kinds.final : t.log.kinds.finalUndo
+  // A wrong mark on the final scores nothing (delta 0): it reads as wrong, not as a right answer.
+  if (e.kind === 'final') return e.delta > 0 ? t.log.kinds.final : e.delta === 0 ? t.log.kinds.wrong : t.log.kinds.finalUndo
   if (e.kind === 'tiebreak') return e.delta > 0 ? t.log.kinds.tiebreak : t.log.kinds.tieMiss
   return t.log.kinds[e.kind]
 }

@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import type { Category, CategorySummary, Game, Lang, PoolEdit, Screen, ThemeId } from './lib/types'
 import { hasConsent, loadBracketRaw, loadCustom, loadFlags, loadGame, loadLobby, loadPools, loadSettings, loadView, saveBracketRaw, saveCustom, saveGame, saveLobby, savePools, saveSettings, saveTipsSeen, saveView, tipsSeen, type LobbyInfo, type ViewPrefs } from './lib/store'
-import { INTRO_MS, enterRound, finishIntro, isEmptyPool, nextRound, nextStage, startTie } from './lib/game'
+import { INTRO_MS, enterRound, finishIntro, isEmptyPool, nextRound, nextStage, startTie, tieOver } from './lib/game'
 import { introSound, prepareIntros, setSoundEnabled, sfx, stopTune, titleTune, unlockAudio } from './lib/sound'
 import { CONSENT_TEXT, LEGAL } from './lib/legal'
 import { ConsentDialog, Footer, LegalViewer } from './components/Legal'
@@ -172,7 +172,7 @@ export default function App() {
       setScreen(nx === 'mode' ? 'mode' : nx === 'lightning' ? 'lightning' : 'final')
     } else setScreen('results')
   }
-  const stageScreen = (g: Game): Screen => (g.tieState && g.tieState.winner === undefined ? 'tiebreak' : g.intro ? 'intro' : g.tournament?.intro ? 'round' : g.stage === 'mode' ? 'mode' : g.stage === 'lightning' ? 'lightning' : g.stage === 'final' ? 'final' : 'game')
+  const stageScreen = (g: Game): Screen => (g.tieState && !tieOver(g) ? 'tiebreak' : g.intro ? 'intro' : g.tournament?.intro ? 'round' : g.stage === 'mode' ? 'mode' : g.stage === 'lightning' ? 'lightning' : g.stage === 'final' ? 'final' : 'game')
 
   const notify = useCallback((text: string) => setToast({ text, id: Date.now() }), [])
 
