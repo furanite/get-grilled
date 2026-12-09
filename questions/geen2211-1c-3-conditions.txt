@@ -174,7 +174,7 @@ The output of int x = 10; if (x > 5) printf("A"); if (x > 8) printf("B"); else p
 The output of int x = 6; if (x > 5) printf("A"); if (x > 8) printf("B"); else printf("C");. :: AC
 The output of int x = 6; if (x > 5) printf("A"); else if (x > 8) printf("B"); else printf("C");. :: A
 In C, the slides' calculator program prints this for 12 / 0, since result keeps its starting value. :: Divide by 0 error, then The answer is 0
-In C, in the slides' calculator program, the default case ends with this statement instead of break. :: return
+In C, in the slides' calculator program, the default case ends with this statement instead of break. :: return (strictly it should be return 0; since main returns int)
 In C, the output of int x = 4; if (x > 2) { if (x > 6) printf("P"); } else printf("Q");. :: Nothing
 In C, the output of int n = 9; if (n > 0) if (n % 2 == 0) printf("even"); else printf("odd");. :: odd
 In C, the output of int income = 900, cost = 1000; if (income >= cost) printf("Profit %d", income - cost); else printf("Loss %d", cost - income);. :: Loss 100

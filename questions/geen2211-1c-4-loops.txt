@@ -9,7 +9,7 @@ sub: C
 A group of instructions that runs again and again while a condition stays true. :: Loop
 One run through the body of a loop. :: Iteration
 The group of instructions a loop repeats. :: The body of the loop
-The C loop that tests its condition before each pass, written with one keyword. :: while
+The pre-test C loop whose brackets hold only a condition, with no initialization or update part. :: while
 The most commonly used looping structure in C. :: for
 The C loop that always runs its body at least once. :: do-while
 The keyword that leaves a loop immediately. :: break

@@ -241,7 +241,7 @@ The unrestrained classification tree on breast cancer scored 90.6%; depth 3 scor
 Of the deck's 18 models, the one listed as "not a model, no score". :: t-SNE (and UMAP)
 The reason the deck gives that judging unsupervised results is "a different skill". :: There are no labels and no accuracy score
 When you happen to have labels for a clustering problem, the deck says to do this. :: Score the clusters against them (e.g. with ARI)
-Removing StandardScaler from a k-NN pipeline on diabetes mostly hurts because of this one feature trait. :: Features on different scales distort distances
+Removing StandardScaler from a k-NN pipeline mostly hurts when the features have this trait. :: They are on very different scales, so the largest dominates the distances
 The breast cancer classifiers the deck wraps with StandardScaler in a pipeline. :: Logistic regression, SVC and k-NN
 Rank logistic, forest, SVC and k-NN by breast cancer accuracy in the deck, best first. :: Logistic 95.9; forest and SVC 95.3; k-NN 94.7
 For SVC, the deck says scaling is this. :: Mandatory

@@ -152,7 +152,7 @@ In Python, the output of n = 15 with: if n % 15 == 0: print("FizzBuzz") elif n %
 In Python, the output of n = 15 with: if n % 3 == 0: print("Fizz") elif n % 5 == 0: print("Buzz") elif n % 15 == 0: print("FizzBuzz"). :: Fizz
 In Python, the output of: x = -8; print(x if x >= 0 else -x). :: 8
 In Python, the output of: t = 37.5; if t > 37.5: print("Fever") else: print("Normal"). :: Normal
-In Python, the output of: x = 15; if x > 10: if x > 20: print("A") else: print("B"). :: B
+In Python, the output of: x = 15; if x > 10: if x > 20: print("A") else: print("B"), where else lines up with the inner if. :: B
 In Python, the output of: a, b = 4, 4; print("same" if a == b else "different"). :: same
 In Python, the output of: x = 9; if x > 5 and x % 2 == 0: print("big even") elif x > 5: print("big odd") else: print("small"). :: big odd
 In Python, the output of: x = 3; if not x > 5: print("at most 5"). :: at most 5

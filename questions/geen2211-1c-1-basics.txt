@@ -228,7 +228,7 @@ By the slides' rule sizeof(float) ≤ sizeof(double) ≤ sizeof(long double), th
 Per the slides' table, how many times the byte size of short int fits into that of long long int. :: 4 (8 bytes vs 2)
 The only valid C identifier among $sum, _aSystemName, sum-salary and 2names. :: _aSystemName
 The two invalid C identifiers among student_name, stdnt Nmbr, INT_MIN and int. :: stdnt Nmbr and int
-How many of these are valid C identifiers: a, $sum, _Bool, 2names, INT_MIN. :: 3 (a, _Bool and INT_MIN)
+How many of these are valid C identifiers: a, $sum, _total, 2names, INT_MIN. :: 3 (a, _total and INT_MIN)
 Because C is case-sensitive, Total, total and TOTAL name this many different variables. :: 3
 The reason Int is a valid C identifier even though int is not. :: C is case-sensitive, so Int is not the keyword int
 In the slides' hello example, the file the loader copies to RAM and the file the linker built it from. :: hello.exe, built from hello.obj

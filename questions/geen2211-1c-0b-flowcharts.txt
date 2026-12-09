@@ -27,7 +27,7 @@ Mouse, keyboard and scanner are examples of these. :: Input devices
 The rules for word use and punctuation in a programming language. :: Syntax
 The language that controls a computer's on/off circuitry. :: Machine language
 A program can only run if it is free of these errors. :: Syntax errors
-Main memory, which loses its contents when the power goes down, is this kind of storage. :: Internal storage
+Main memory, located inside the computer system, is this kind of storage: internal or external. :: Internal storage
 Hard drives, flash media and magnetic tape are this kind of storage. :: External storage
 Storage whose contents are lost when the power goes down is described as this. :: Volatile
 Storage whose contents stay when power is lost is described as this. :: Persistent
@@ -155,8 +155,8 @@ In the slides' "Display the Highest of any Ten Numbers" flowchart, nLargest star
 In the slides' "Count the Number of Odd and Even Numbers" flowchart, nCounter starts at this value. :: 1
 In a flowchart, a loop is drawn as a flow line going back to this. :: An earlier step (above the decision)
 In a flowchart, the loop stops when this symbol's answer changes. :: Decision
-In the slides' "Calculate the Average Marks of Students" flowchart, nTotal is divided by this number to get nAverage. :: 500
-Two flow lines leave the "Is the age negative?" decision because there are this many answers. :: 2
+In the slides' "Calculate the Average Marks of Students" flowchart, the CalculateAvg sub-chart reads marks until nCtr is no longer less than this number. :: 5
+A yes-or-no decision such as "Is nAge > 0?" has this many flow lines leaving it. :: 2
 The symbol that a print step uses in the slides' symbol table: Display or Print or this. :: Output
 The symbol in a flowchart that cannot have a line going into it at the start. :: Start
 The symbol in a flowchart that cannot have a line coming out of it. :: Stop
@@ -188,7 +188,7 @@ To convert −40 °F to Celsius, the answer is this. :: −40
 The product of the first ten even numbers starts 2 × 4 × 6 and ends with this number. :: 20
 The product of the first three even numbers. :: 48
 The product of the first five even numbers. :: 3,840
-In the slides' average-marks flowchart, nAverage = nTotal / 500. A student whose 5 marks total 450 gets this nAverage. :: 0.9
+In the slides' average-marks flowchart, the main chart runs CalculateAvg until nCounter reaches this number, once for each student. :: 20
 In the slides' squares flowchart, nNum = nNum + 1 runs before the test "Is nNum <= 100?"; nNum's value when the loop stops. :: 101
 In the slides' "Check if the Age is Negative" flowchart, the message displayed for an age of 0. :: Age cannot be zero
 In "Count odd and even numbers," the test that decides odd. :: The No branch of "Is nNumber %2 = 0?" (remainder not 0)

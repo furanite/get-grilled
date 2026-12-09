@@ -78,7 +78,7 @@ In Python, the output of: def is_even(n): return n % 2 == 0; print(is_even(0)). 
 In Python, the output of: def celsius_to_f(c): return c * 9 / 5 + 32; print(celsius_to_f(25)). :: 77.0
 In Python, the output of: def maximum(a, b): return a if a > b else b; print(maximum(4, 4)). :: 4
 In Python, the output of: def f(x): return x * 2; print(f(f(3))). :: 12
-In Python, the output of: def f(): return 1; print("after"); print(f()). :: 1 (code after return never runs)
+In Python, the output of: def f(): return 1; print("after"), with print("after") indented under the return, then an unindented print(f()). :: 1 (code after return never runs)
 In Python, the output of: def sign(n): if n < 0: return -1; return 1; print(sign(-5), sign(5)). :: -1 1
 In Python, the output of: def greet(name="friend"): print("Hi", name); greet(). :: Hi friend
 In Python, the output of: def show(a, b): print(a, b); show(b=1, a=2). :: 2 1
@@ -87,7 +87,7 @@ In Python, the output of: def show(): print("in"); x = show(); print(x). :: in, 
 In Python, the output of: def rectangle(width, height=1): return width * height; print(rectangle(height=4, width=2)). :: 8
 In Python, the output of: def area(r): """Return the area of a circle of radius r."""; return 3.14159 * r ** 2; print(area(1)). :: 3.14159
 In Python, what happens to a function's local variables when the function finishes. :: They are discarded
-In Python, the output of: def factorial(n): result = 1; for k in range(1, n + 1): result *= k; return result; print(factorial(6)). :: 720
+In Python, the output of: def factorial(n): result = 1; for k in range(1, n + 1): result *= k; then return result after the loop; print(factorial(6)). :: 720
 In Python, the output of: def f(a, b, c): return a - b - c; print(f(10, 3, 2)). :: 5
 In Python, the output of: def f(a, b, c): return a - b - c; print(f(c=10, a=3, b=2)). :: -9
 In Python, the output of: def add(a, b): return a + b; print(add(2.5, 2.5)). :: 5.0
@@ -105,7 +105,7 @@ In Python, the output of: def avg(a, b): return (a + b) / 2; print(avg(3, 4)). :
 In Python, the output of: def cube(n): return n ** 3; print(cube(cube(2))). :: 512
 In Python, the output of: def f(x): return x > 10; print(f(5), f(50)). :: False True
 In Python, the output of: def avg(a, b, c): return (a + b + c) / 3; print(avg(3, 4, 8)). :: 5.0
-In Python, the output of: def factorial(n): result = 1; for k in range(1, n + 1): result *= k; return result; print(factorial(4)). :: 24
+In Python, the output of: def factorial(n): result = 1; for k in range(1, n + 1): result *= k; then return result after the loop; print(factorial(4)). :: 24
 In Python, the output of: def f(): print("A"); print("B"), when f() is then called twice. :: A, B, A, B on four lines
 In Python, the output of: def sign_word(n): return "pos" if n > 0 else "not pos"; print(sign_word(-3)). :: not pos
 
@@ -113,18 +113,18 @@ In Python, the output of: def sign_word(n): return "pos" if n > 0 else "not pos"
 In Python, the output of: x = 5; def f(): x = 10; f(); print(x). :: 5 (the x inside f is local)
 In Python, what happens with: def f(): x = 10; then f(); then print(x), when no other x exists. :: An error: x is not defined
 In Python, the output of: def circle(r): return 3.14 * r * r, 2 * 3.14 * r; a, c = circle(10); print(f"{a:.1f} {c:.1f}"). :: 314.0 62.8
-In Python, the output of: def is_prime(n): if n < 2: return False; for d in range(2, n): if n % d == 0: return False; return True; print(is_prime(29)). :: True
+In Python, the output of: def is_prime(n): if n < 2: return False; for d in range(2, n): if n % d == 0: return False; then return True after the loop; print(is_prime(29)). :: True
 In Python, the output of: def maximum(a, b): return a if a > b else b; print(maximum(maximum(3, 9), 5)). :: 9
-In Python, the output of: def factorial(n): result = 1; for k in range(2, n + 1): result *= k; return result; print(factorial(5) // factorial(3)). :: 20
+In Python, the output of: def factorial(n): result = 1; for k in range(2, n + 1): result *= k; then return result after the loop; print(factorial(5) // factorial(3)). :: 20
 In Python, the output of: def power(base, exp=2): return base ** exp; print(power(2) + power(2, 3)). :: 12
 In Python, the output of: def f(a, b, c=0): return a + b + c; print(f(1, 2), f(1, 2, 3)). :: 3 6
 In Python, the output of: def stats(a, b): return a + b, a * b; s, p = stats(4, 5); print(p - s). :: 11
-In Python, the output of: def count_e(s): n = 0; for ch in s: if ch == "e": n += 1; return n; print(count_e("engineer")). :: 3
+In Python, the output of: def count_e(s): n = 0; for ch in s: if ch == "e": n += 1; then return n after the loop; print(count_e("engineer")). :: 3
 In Python, the output of: def greet(name, greeting="Hello"): print(greeting + ",", name); greet("Sara"). :: Hello, Sara
 In Python, the output of: def total(price, qty=1, tax=0): return price * qty + tax; print(total(10, tax=5)). :: 15
 In Python, the output of: def scale(x, factor=10): return x * factor; print(scale(scale(2), 2)). :: 40
 In Python, the output of: def f(n): if n % 2 == 0: return "even"; return "odd"; print(f(7), f(8)). :: odd even
-In Python, the output of: def sum_to(n): total = 0; for i in range(1, n + 1): total += i; return total; print(sum_to(100)). :: 5050
+In Python, the output of: def sum_to(n): total = 0; for i in range(1, n + 1): total += i; then return total after the loop; print(sum_to(100)). :: 5050
 In Python, the output of: def f(x): y = x * 2; return y; y = 5; print(f(3), y). :: 6 5
 In Python, the output of: def area(w, h): return w * h; def perimeter(w, h): return 2 * (w + h); print(area(3, 4), perimeter(3, 4)). :: 12 14
 In Python, the output of: def f(): return 5; print(f() * f()). :: 25
@@ -143,8 +143,8 @@ In Python, the output of: def count_down(n): while n > 0: print(n, end=" "); n -
 In Python, the output of: def show(x): print("x is", x); show(show(1)). :: x is 1, then x is None
 In Python, the output of: def f(x): x = x + 100; return x; x = 1; f(x); print(x). :: 1
 In Python, the output of: def g(n): return n * n; def h(n): return g(n) + 1; print(h(3)). :: 10
-In Python, the output of: def is_prime(n): if n < 2: return False; for d in range(2, n): if n % d == 0: return False; return True; print(is_prime(21)). :: False
-In Python, the output of: def is_prime(n): if n < 2: return False; for d in range(2, n): if n % d == 0: return False; return True; print(is_prime(1), is_prime(2)). :: False True
+In Python, the output of: def is_prime(n): if n < 2: return False; for d in range(2, n): if n % d == 0: return False; then return True after the loop; print(is_prime(21)). :: False
+In Python, the output of: def is_prime(n): if n < 2: return False; for d in range(2, n): if n % d == 0: return False; then return True after the loop; print(is_prime(1), is_prime(2)). :: False True
 In Python, the output of: def circle(r): return 3 * r * r, 2 * 3 * r; a, c = circle(2); print(a, c). :: 12 12
 In Python, the output of: def f(x): print(x, end=" "); return x; f(1) + f(2). :: 1 2
 In Python, the output of: def f(x): print(x, end=" "); return x; print(f(1) + f(2)). :: 1 2 3
@@ -157,50 +157,50 @@ In Python, the output of: def f(): return "done"; print(f() + "!"). :: done!
 In Python, the output of: def power(base, exp=2): return base ** exp; print(power(exp=0, base=7)). :: 1
 In Python, the output of: def grade(m): if m >= 90: return "A" elif m >= 80: return "B"; return "F"; print(grade(85), grade(95), grade(10)). :: B A F
 In Python, the output of: def add(a, b): return a + b; print(add("Py", "thon")). :: Python
-In Python, the output of: def f(n): result = 1; for k in range(n): result *= 2; return result; print(f(5)). :: 32
+In Python, the output of: def f(n): result = 1; for k in range(n): result *= 2; then return result after the loop; print(f(5)). :: 32
 In Python, the output of: def ratio(a, b): return a / b, a // b; q, w = ratio(7, 2); print(q, w). :: 3.5 3
 In Python, the output of: def four(): return 4; def double(n): return n * 2; print(double(four())). :: 8
 In Python, the output of: def f(a, b=2): return a - b; print(f(b=10, a=3)). :: -7
 
 ## 400
-In Python, the output of: def is_prime(n) (returns False below 2 or on finding a divisor in range(2, n), else True); count = 0; for n in range(1, 20): if is_prime(n): count += 1; print(count). :: 8
-In Python, the output of: def factorial(n): r = 1; for k in range(1, n + 1): r *= k; return r; print(factorial(0), factorial(1)). :: 1 1
+In Python, the output of: def is_prime(n) (returns False below 2 or on finding a divisor in range(2, n), else True); count = 0; for n in range(1, 20): if is_prime(n): count += 1; then print(count) after the loop. :: 8
+In Python, the output of: def factorial(n): r = 1; for k in range(1, n + 1): r *= k; then return r after the loop; print(factorial(0), factorial(1)). :: 1 1
 In Python, the output of: def f(x): print(x, end=" "); return x * 2; print(f(f(3))). :: 3 6 12
 In Python, the output of: def stats(a, b): return a + b, a * b; t, p = stats(2, 3); t, p = stats(t, p); print(t, p). :: 11 30
 In Python, the output of: def power(base, exp=2): return base ** exp; print(power(power(3), power(1, 5))). :: 9
 In Python, the output of: def f(a, b=2, c=3): return a * b + c; print(f(1), f(1, c=0), f(1, 0)). :: 5 2 3
-In Python, the output of: def sum_digits(n): s = 0; while n > 0: s += n % 10; n = n // 10; return s; print(sum_digits(9875)). :: 29
-In Python, the output of: def count_digits(n): c = 0; while n > 0: n = n // 10; c += 1; return c; print(count_digits(1000)). :: 4
-In Python, the output of: def f(n): return n * 2 if n < 10 else n; x = 1; for i in range(5): x = f(x); print(x). :: 16
-In Python, the output of: def maximum(a, b): return a if a > b else b; m = 0; for v in [4, 11, 7]: m = maximum(m, v); print(m). :: 11
-In Python, the output of: def rev(s): out = ""; for ch in s: out = ch + out; return out; print(rev("code")). :: edoc
-In Python, the output of: def common(a, b): g = 1; for d in range(1, a + 1): if a % d == 0 and b % d == 0: g = d; return g; print(common(84, 36)). :: 12
-In Python, the output of: def f(n): total = 0; for i in range(n): total += i; return total; print(f(f(4))). :: 15
+In Python, the output of: def sum_digits(n): s = 0; while n > 0: s += n % 10; n = n // 10; then return s after the loop; print(sum_digits(9875)). :: 29
+In Python, the output of: def count_digits(n): c = 0; while n > 0: n = n // 10; c += 1; then return c after the loop; print(count_digits(1000)). :: 4
+In Python, the output of: def f(n): return n * 2 if n < 10 else n; x = 1; for i in range(5): x = f(x); then print(x) after the loop. :: 16
+In Python, the output of: def maximum(a, b): return a if a > b else b; m = 0; for v in [4, 11, 7]: m = maximum(m, v); then print(m) after the loop. :: 11
+In Python, the output of: def rev(s): out = ""; for ch in s: out = ch + out; then return out after the loop; print(rev("code")). :: edoc
+In Python, the output of: def common(a, b): g = 1; for d in range(1, a + 1): if a % d == 0 and b % d == 0: g = d; then return g after the loop; print(common(84, 36)). :: 12
+In Python, the output of: def f(n): total = 0; for i in range(n): total += i; then return total after the loop; print(f(f(4))). :: 15
 In Python, the output of: def f(n): for i in range(n): if i * i > n: return i; then return -1 after the loop; print(f(10), f(0)). :: 4 -1
 In Python, the output of: def area(r): """Return the area of a circle of radius r."""; return 3.14159 * r ** 2; print(f"{area(3):.2f}"). :: 28.27
 In Python, the output of: def circle(r): return 3.14159 * r ** 2, 2 * 3.14159 * r; a, c = circle(1); print(f"{a:.2f} {c:.2f}"). :: 3.14 6.28
 In Python, the output of: def show(a, b=1, c=2): print(a, b, c); show(0, c=9). :: 0 1 9
 In Python, the output of: def f(n): if n > 5: return "big"; if n > 2: return "mid"; return "small"; print(f(6), f(3), f(1)). :: big mid small
 In Python, the output of: def f(n): if n > 2: return "mid"; if n > 5: return "big"; return "small"; print(f(6)). :: mid
-In Python, the output of: def is_even(n): return n % 2 == 0; c = 0; for k in range(1, 11): if not is_even(k): c += k; print(c). :: 25
+In Python, the output of: def is_even(n): return n % 2 == 0; c = 0; for k in range(1, 11): if not is_even(k): c += k; then print(c) after the loop. :: 25
 In Python, the output of: def row(n): for i in range(1, 4): print(n * i, end=" "); then print(); then for n in range(1, 3): row(n). :: 1 2 3, then 2 4 6 (two lines)
 In Python, the output of: def f(): x = 1; x += 1; return x; print(f() + f() + f()). :: 6
 In Python, the output of: def f(a, b): return b, a; x, y = f(1, 2); x, y = f(x, y); print(x, y). :: 1 2
 In Python, the output of: def avg(a, b): return (a + b) / 2; print(avg(avg(2, 4), avg(6, 8))). :: 5.0
-In Python, the output of: def tri(n): total = 0; for i in range(1, n + 1): total += i; return total; print(tri(3) + tri(4)). :: 16
+In Python, the output of: def tri(n): total = 0; for i in range(1, n + 1): total += i; then return total after the loop; print(tri(3) + tri(4)). :: 16
 In Python, the output of: def f(a, b=2, c=3): return a + b * c; print(f(1, c=10)). :: 21
-In Python, the output of: def f(n): return n % 3 == 0 or n % 5 == 0; c = 0; for i in range(1, 16): if f(i): c += 1; print(c). :: 7
+In Python, the output of: def f(n): return n % 3 == 0 or n % 5 == 0; c = 0; for i in range(1, 16): if f(i): c += 1; then print(c) after the loop. :: 7
 In Python, the output of: def f(a, b=10): return a + b; print(f(f(1)), f(1, f(1))). :: 21 12
 In Python, the output of: def pair(): return 3, 4; a, b = pair(); print(a ** 2 + b ** 2). :: 25
-In Python, the output of: def f(n): count = 0; while n != 1: if n % 2 == 0: n = n // 2 else: n = 3 * n + 1; count += 1; return count; print(f(3)). :: 7
+In Python, the output of: def f(n): count = 0; while n != 1: if n % 2 == 0: n = n // 2 else: n = 3 * n + 1; then count += 1 after the if/else, inside the loop; then return count after the loop; print(f(3)). :: 7
 In Python, the output of: def f(x): return x * x; def g(x): return x + 1; print(f(g(2)), g(f(2))). :: 9 5
-In Python, the output of: def f(n): result = ""; for i in range(n): result = result + str(i); return result; print(f(4)). :: 0123
+In Python, the output of: def f(n): result = ""; for i in range(n): result = result + str(i); then return result after the loop; print(f(4)). :: 0123
 In Python, the output of: def f(a, b): if b == 0: return "no"; return a / b; print(f(6, 0), f(6, 4)). :: no 1.5
 In Python, the output of: def f(): return 1, 2; a, b = f(); print(b, a, a + b). :: 2 1 3
 In Python, the output of: def f(): print("A", end=""); return "B"; x = f(); print(x). :: AB
 In Python, the output of: def f(x): if x: return "yes"; else: return "no"; print(f([]), f([0])). :: no yes
 In Python, the output of: def swap(a, b): return b, a; x, y = 1, 2; x, y = swap(x, y); print(x, y). :: 2 1
-In Python, the output of: def squares(n): total = 0; for i in range(n): total += i * i; return total; print(squares(4)). :: 14
+In Python, the output of: def squares(n): total = 0; for i in range(n): total += i * i; then return total after the loop; print(squares(4)). :: 14
 In Python, the output of: def f(x, y): return x // y, x % y; q, r = f(17, 5); print(q, r). :: 3 2
 In Python, the output of: def to_seconds(h, m=0, s=0): return h * 3600 + m * 60 + s; print(to_seconds(1, s=5)). :: 3605
 In Python, the output of: def f(n): if n % 2 == 0: return n // 2; return n * 3; x = 4; x = f(x); x = f(x); x = f(x); print(x). :: 3
@@ -208,61 +208,61 @@ In Python, the output of: def power(b, e=2): return b ** e; print(power(power(2)
 In Python, the output of: x = 10; def f(x): x = x + 1; return x; print(f(x), x). :: 11 10
 In Python, the output of: def f(x): x = x * 2; print(x, end=" "); then x = 5; f(x); print(x). :: 10 5
 In Python, the output of: def show(): msg = "local"; print(msg); then msg = "outside"; show(); print(msg). :: local, then outside
-In Python, the output of: def bits(n): b = ""; while n > 0: b = str(n % 2) + b; n = n // 2; return b; print(bits(10)). :: 1010
+In Python, the output of: def bits(n): b = ""; while n > 0: b = str(n % 2) + b; n = n // 2; then return b after the loop; print(bits(10)). :: 1010
 In Python, the output of: def f(a, b=3, c=4): print(a, b, c); f(1, 2). :: 1 2 4
 In Python, the output of: def biggest(a, b, c): m = a; if b > m: m = b; if c > m: m = c; return m; print(biggest(4, 9, 2)). :: 9
 In Python, the output of: def f(n): if n > 0: return n; print(f(3), f(-3)). :: 3 None
-In Python, the output of: def f(s): out = ""; for ch in s: out = out + ch + ch; return out; print(f("ab")). :: aabb
+In Python, the output of: def f(s): out = ""; for ch in s: out = out + ch + ch; then return out after the loop; print(f("ab")). :: aabb
 
 ## 500
 In Python, the sum of all n in range(1, 30) for which is_prime(n) is True, with is_prime returning False below 2 or on finding a divisor in range(2, n). :: 129
-In Python, the output of: def f(n): r = 1; for k in range(1, n + 1): r *= k; return r; print(f(5) // f(4) + f(3)). :: 11
+In Python, the output of: def f(n): r = 1; for k in range(1, n + 1): r *= k; then return r after the loop; print(f(5) // f(4) + f(3)). :: 11
 In Python, the output of: def f(a, b=2): return a ** b; print(f(f(2), f(1, 5))). :: 4
 In Python, the output of: def stats(a, b): return a + b, a * b; s, p = stats(1, 2); for i in range(3): s, p = stats(s, p); then print(s, p). :: 41 330
-In Python, the output of: def fib(n): a = 0; b = 1; for i in range(n): c = a + b; a = b; b = c; return a; print(fib(12)). :: 144
-In Python, the output of: def count(n): c = 0; for a in range(1, n): for b in range(a + 1, n): if a + b == n: c += 1; return c; print(count(10)). :: 4
-In Python, the output of: def h(n): moves = 0; for i in range(n): moves = moves * 2 + 1; return moves; print(h(10)). :: 1023
-In Python, the output of: def f(x): return x // 2 if x % 2 == 0 else 3 * x + 1; n = 9; steps = 0; while n != 1: n = f(n); steps += 1; print(steps). :: 19
-In Python, the output of: def is_pal(s): rev = ""; for ch in s: rev = ch + rev; return s == rev; print(is_pal("racecar"), is_pal("abca")). :: True False
+In Python, the output of: def fib(n): a = 0; b = 1; for i in range(n): c = a + b; a = b; b = c; then return a after the loop; print(fib(12)). :: 144
+In Python, the output of: def count(n): c = 0; for a in range(1, n): for b in range(a + 1, n): if a + b == n: c += 1; then return c after the loop; print(count(10)). :: 4
+In Python, the output of: def h(n): moves = 0; for i in range(n): moves = moves * 2 + 1; then return moves after the loop; print(h(10)). :: 1023
+In Python, the output of: def f(x): return x // 2 if x % 2 == 0 else 3 * x + 1; n = 9; steps = 0; while n != 1: n = f(n); steps += 1; then print(steps) after the loop. :: 19
+In Python, the output of: def is_pal(s): rev = ""; for ch in s: rev = ch + rev; then return s == rev after the loop; print(is_pal("racecar"), is_pal("abca")). :: True False
 In Python, the output of: def f(n): print(n, end=""); return n + 1; x = f(f(f(1))); print(x). :: 1234
-In Python, the output of: def digit_sum(n): s = 0; while n > 0: s += n % 10; n = n // 10; return s; n = 9875; while n >= 10: n = digit_sum(n); print(n). :: 2
+In Python, the output of: def digit_sum(n): s = 0; while n > 0: s += n % 10; n = n // 10; then return s after the loop; n = 9875; while n >= 10: n = digit_sum(n); then print(n) after the loop. :: 2
 In Python, the output of: def f(a, b): return a + b, a - b; x, y = f(10, 4); x, y = f(x, y); print(x, y). :: 20 8
 In Python, the output of: def count_calls(n): calls = 0; calls += n; return calls; print(count_calls(2) + count_calls(3)). :: 5
-In Python, the output of: def f(a, b): while b > 0: a += 1; b -= 1; return a; print(f(3, 4)). :: 7
-In Python, the output of: def m(a, b): total = 0; for i in range(b): total += a; return total; print(m(6, 7)). :: 42
-In Python, the output of: def f(n): s = ""; for i in range(1, n + 1): s = s + str(i); return s; print(f(3) + f(2)). :: 12312
-In Python, the output of: def lcm(a, b): m = a; while m % b != 0: m += a; return m; print(lcm(4, 6)). :: 12
+In Python, the output of: def f(a, b): while b > 0: a += 1; b -= 1; then return a after the loop; print(f(3, 4)). :: 7
+In Python, the output of: def m(a, b): total = 0; for i in range(b): total += a; then return total after the loop; print(m(6, 7)). :: 42
+In Python, the output of: def f(n): s = ""; for i in range(1, n + 1): s = s + str(i); then return s after the loop; print(f(3) + f(2)). :: 12312
+In Python, the output of: def lcm(a, b): m = a; while m % b != 0: m += a; then return m after the loop; print(lcm(4, 6)). :: 12
 In Python, the output of: x = "g"; def f(): x = "e"; return x; print(f(), x). :: e g
-In Python, the output of: def f(): total = 0; for i in range(3): total += i; return total; then total = 100; print(f() + total). :: 103
-In Python, the output of: def f(n, step=1): out = ""; for i in range(0, n, step): out = out + str(i); return out; print(f(10, step=3)). :: 0369
+In Python, the output of: def f(): total = 0; for i in range(3): total += i; then return total after the loop; then total = 100; print(f() + total). :: 103
+In Python, the output of: def f(n, step=1): out = ""; for i in range(0, n, step): out = out + str(i); then return out after the loop; print(f(10, step=3)). :: 0369
 In Python, the output of: def f(a, b=1, c=2): return a + b * c; print(f(1, c=10), f(c=1, a=2, b=3)). :: 11 5
 In Python, the output of: def mx(a, b): return a if a > b else b; print(mx(mx(3, 8), mx(10, 2))). :: 10
 In Python, the output of: def classify(n): if n > 0: return "Positive" elif n < 0: return "Negative" else: return "Zero"; print(classify(3 - 3), classify(-2 * -2)). :: Zero Positive
 In Python, the output of: def f(): print("call", end=" "); return 1; print(f() + f()). :: call call 2
 In Python, the output of: def f(x): return x * 2; def g(x): return f(x) + f(x + 1); print(g(3)). :: 14
 In Python, the output of: def sq_sum(n): return n * (n + 1) * (2 * n + 1) // 6; print(sq_sum(10)). :: 385
-In Python, the output of: def f(n): count = 0; for d in range(1, n + 1): if n % d == 0: count += 1; return count; print(f(36)). :: 9
-In Python, the output of: def f(n): return n * n; total = 0; for i in range(1, 5): total += f(i); print(total). :: 30
+In Python, the output of: def f(n): count = 0; for d in range(1, n + 1): if n % d == 0: count += 1; then return count after the loop; print(f(36)). :: 9
+In Python, the output of: def f(n): return n * n; total = 0; for i in range(1, 5): total += f(i); then print(total) after the loop. :: 30
 In Python, the output of: def f(): print("run", end=" "); return 1; then print("made", end=" "); x = f(); print(x). :: made run 1
 In Python, the output of: def f(a, b): return a * b, a + b; p, s = f(2, 2); print(p == s, p, s). :: True 4 4
 In Python, the output of: def twice(n): return n * 2; def inc(n): return n + 1; print(twice(inc(5)), inc(twice(5))). :: 12 11
 In Python, the output of: def tri(n): return n * (n + 1) // 2; print(tri(tri(3))). :: 21
-In Python, the output of: def prod(a, b, c): return a * b * c; r = 1; for i in range(1, 4): r = prod(r, i, 1); print(r). :: 6
-In Python, the output of: def root(n): while n >= 10: s = 0; while n > 0: s += n % 10; n = n // 10; n = s; return n; print(root(99999)). :: 9
-In Python, the output of: def steps(n): c = 0; while n != 1: if n % 2 == 0: n = n // 2 else: n = 3 * n + 1; c += 1; return c; print(steps(7)). :: 16
+In Python, the output of: def prod(a, b, c): return a * b * c; r = 1; for i in range(1, 4): r = prod(r, i, 1); then print(r) after the loop. :: 6
+In Python, the output of: def root(n): while n >= 10: s = 0; while n > 0: s += n % 10; n = n // 10; then n = s after the inner loop; then return n after the outer loop; print(root(99999)). :: 9
+In Python, the output of: def steps(n): c = 0; while n != 1: if n % 2 == 0: n = n // 2 else: n = 3 * n + 1; then c += 1 after the if/else, inside the loop; then return c after the loop; print(steps(7)). :: 16
 In Python, the output of: def f(n): if n < 2: return n; a = 0; b = 1; for i in range(n - 1): c = a + b; a = b; b = c; return b; print(f(30)). :: 832040
 In Python, the output of: def f(x): print("f", x); return x + 1; def g(x): print("g", x); return x * 2; print(g(f(1))). :: f 1, g 2, 4 (three lines)
-In Python, the output of: def f(n=3): s = 0; for i in range(n): s += i; return s; print(f(), f(5)). :: 3 10
+In Python, the output of: def f(n=3): s = 0; for i in range(n): s += i; then return s after the loop; print(f(), f(5)). :: 3 10
 In Python, the output of: def f(a, b=4): return a * b; print(f(b=f(2), a=3)). :: 24
 In Python, the output of: def f(a, b=2): return a * b; print(f(3, b=4) + f(b=1, a=5)). :: 17
 In Python, the output of: def total(a, b=0, c=100): return a + b + c; print(total(1, 2, 3), total(1)). :: 6 101
-In Python, the output of: def f(n): r = 0; for i in range(n): for j in range(i): r += 1; return r; print(f(5)). :: 10
+In Python, the output of: def f(n): r = 0; for i in range(n): for j in range(i): r += 1; then return r after the loop; print(f(5)). :: 10
 In Python, the output of: n = 3; def f(m): return m * 2; n = 10; print(f(n)). :: 20
-In Python, the output of: def f(k): return k + 1; out = ""; for i in range(3): out = out + str(f(i)); print(out). :: 123
-In Python, the output of: def fact(n): r = 1; for k in range(2, n + 1): r *= k; return r; def choose(n, k): return fact(n) // (fact(k) * fact(n - k)); print(choose(6, 2)). :: 15
+In Python, the output of: def f(k): return k + 1; out = ""; for i in range(3): out = out + str(f(i)); then print(out) after the loop. :: 123
+In Python, the output of: def fact(n): r = 1; for k in range(2, n + 1): r *= k; then return r after the loop; def choose(n, k): return fact(n) // (fact(k) * fact(n - k)); print(choose(6, 2)). :: 15
 In Python, the output of print(is_prime(97), is_prime(91)), where is_prime returns False below 2 or on finding a divisor in range(2, n), else True. :: True False
-In Python, the output of: def pattern(n): out = ""; for i in range(1, n + 1): for j in range(i): out = out + str(i); return out; print(pattern(4)). :: 1223334444
-In Python, the output of: def f(n): x = 1; for i in range(n): x = x * 3 - 1; return x; print(f(4)). :: 41
-In Python, the output of: def pw(b, e): r = 1; for i in range(e): r *= b; return r; print(pw(3, 5), pw(5, 0)). :: 243 1
+In Python, the output of: def pattern(n): out = ""; for i in range(1, n + 1): for j in range(i): out = out + str(i); then return out after the loop; print(pattern(4)). :: 1223334444
+In Python, the output of: def f(n): x = 1; for i in range(n): x = x * 3 - 1; then return x after the loop; print(f(4)). :: 41
+In Python, the output of: def pw(b, e): r = 1; for i in range(e): r *= b; then return r after the loop; print(pw(3, 5), pw(5, 0)). :: 243 1
 In Python, the output of: def f(a, b): if a > b: return a - b; return b - a; print(f(3, 10) + f(10, 3)). :: 14
 In Python, the output of: def f(a, b=0, c=0): return a * 100 + b * 10 + c; print(f(1, c=2), f(c=1, a=2)). :: 102 201

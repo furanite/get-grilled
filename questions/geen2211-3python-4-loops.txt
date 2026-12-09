@@ -23,7 +23,7 @@ In Python, the last number produced by range(5). :: 4
 In Python, how many numbers range(5) produces. :: 5
 In Python, the numbers printed by: for i in range(1, 6): print(i). :: 1 2 3 4 5
 In Python, the numbers printed by: for i in range(0, 10, 2): print(i). :: 0 2 4 6 8
-In Python, the name of the third argument in range(a, b, step). :: step
+In Python, the name the course gives the third argument of range(), which sets how far it skips each time. :: step
 In Python, fill in: range(a, b) counts from a up to ___. :: b - 1 (b itself is left out)
 In Python, the letters printed by: for letter in "Ada": print(letter). :: A d a (one per line)
 In Python, the shortcut operator that adds to a counter, as in count ___ 1. :: +=
@@ -59,66 +59,66 @@ In Python, the type of the values range() produces. :: int (whole numbers)
 
 ## 200
 In Python, the output of: for n in range(1, 10): if n == 5: break; if n % 2 == 0: continue; print(n). :: 1 3
-In Python, the output of: total = 0; for n in [4, 8, 15, 16]: total += n; print(total). :: 43
-In Python, the output of: total = 0; count = 0; for n in [4, 8, 15, 16]: total += n; count += 1; print(total / count). :: 10.75
-In Python, the output of: result = 1; for k in range(1, 5): result *= k; print(result). :: 24
+In Python, the output of: total = 0; for n in [4, 8, 15, 16]: total += n; then print(total) after the loop. :: 43
+In Python, the output of: total = 0; count = 0; for n in [4, 8, 15, 16]: total += n; count += 1; then print(total / count) after the loop. :: 10.75
+In Python, the output of: result = 1; for k in range(1, 5): result *= k; then print(result) after the loop. :: 24
 In Python, the output of: for i in range(3): print(i * 10, end=" "). :: 0 10 20
 In Python, the output of: for i in range(2, 6): print(i, end=" "). :: 2 3 4 5
 In Python, the output of: for i in range(1, 10, 3): print(i, end=" "). :: 1 4 7
 In Python, the output of: for i in range(5, 8): print(i). :: 5 6 7 (one per line)
-In Python, the output of: total = 0; for n in [2, 4, 6]: total += n; print(total). :: 12
-In Python, the output of: count = 0; for ch in "Engineer": count += 1; print(count). :: 8
-In Python, the output of: total = 0; for i in range(1, 11): total += i; print(total). :: 55
+In Python, the output of: total = 0; for n in [2, 4, 6]: total += n; then print(total) after the loop. :: 12
+In Python, the output of: count = 0; for ch in "Engineer": count += 1; then print(count) after the loop. :: 8
+In Python, the output of: total = 0; for i in range(1, 11): total += i; then print(total) after the loop. :: 55
 In Python, the output of: for i in range(3): print(i, end=" "). :: 0 1 2
 In Python, the output of: for ch in "abc": print(ch, end="."). :: a.b.c.
 In Python, the output of: i = 10; while i > 0: print(i, end=" "); i -= 3. :: 10 7 4 1
-In Python, the output of: i = 1; while i < 50: i *= 2; print(i). :: 64
+In Python, the output of: i = 1; while i < 50: i *= 2; then print(i) after the loop. :: 64
 In Python, the output of: for i in range(1, 4): print(i * i, end=" "). :: 1 4 9
 In Python, the range call that produces the even numbers 2, 4, ..., 20. :: range(2, 21, 2)
 In Python, the range call that gives 5, 10, 15, 20. :: range(5, 21, 5)
 In Python, the range call that produces 1 to 10 inclusive. :: range(1, 11)
 In Python, the output of: for i in range(1, 4): for j in range(1, 4): print(i * j, end=" "); print() (the slide's times table), its middle row. :: 2 4 6
 In Python, for nested loops for i in range(3): for j in range(4):, how many times the inner body runs in total. :: 12
-In Python, the output of: count = 0; for ch in "banana": if ch == "a": count += 1; print(count). :: 3
+In Python, the output of: count = 0; for ch in "banana": if ch == "a": count += 1; then print(count) after the loop. :: 3
 In Python, the output of: for name in ["Sara", "Omar"]: print("Hi", name). :: Hi Sara, Hi Omar (two lines)
 In Python, the output of: x = 1; while x < 20: x += 5; then print(x) after the loop. :: 21
 In Python, the output of: for n in [3, 6, 9]: print(n // 3, end=""). :: 123
-In Python, the output of: n = 0; while n < 5: n += 1; print(n). :: 5
+In Python, the output of: n = 0; while n < 5: n += 1; then print(n) after the loop. :: 5
 In Python, the output of: for i in range(5): if i == 3: break; print(i, end=""). :: 012
 In Python, the output of: for i in range(5): if i == 3: continue; print(i, end=""). :: 0124
-In Python, the output of: largest = 0; for n in [3, 9, 2, 7]: if n > largest: largest = n; print(largest). :: 9
+In Python, the output of: largest = 0; for n in [3, 9, 2, 7]: if n > largest: largest = n; then print(largest) after the loop. :: 9
 In Python, the output of: for n in range(1, 6): if n % 2 == 0: continue; print(n, end=" "). :: 1 3 5
 In Python, the output of: for n in range(1, 6): if n == 3: break; print(n, end=" "). :: 1 2
 In Python, the output of: for i in range(3): print("*", end=""). :: ***
 In Python, the loop body count for: for i in range(4, 9): :: 5
-In Python, the output of: s = ""; for ch in "abc": s = ch + s; print(s). :: cba
-In Python, the output of: evens = 0; for n in range(1, 11): if n % 2 == 0: evens += 1; print(evens). :: 5
+In Python, the output of: s = ""; for ch in "abc": s = ch + s; then print(s) after the loop. :: cba
+In Python, the output of: evens = 0; for n in range(1, 11): if n % 2 == 0: evens += 1; then print(evens) after the loop. :: 5
 In Python, the output of: n = 5; while n > 0: print(n, end=" "); n -= 2. :: 5 3 1
-In Python, the output of: result = 1; for k in [2, 3, 5]: result *= k; print(result). :: 30
-In Python, the output of: total = 0; count = 0; for n in [2, 4, 9]: total += n; count += 1; print(total / count). :: 5.0
+In Python, the output of: result = 1; for k in [2, 3, 5]: result *= k; then print(result) after the loop. :: 30
+In Python, the output of: total = 0; count = 0; for n in [2, 4, 9]: total += n; count += 1; then print(total / count) after the loop. :: 5.0
 In Python, the output of: for x in [10, 20, 30]: print(x // 10, end=" "). :: 1 2 3
 In Python, the output of: for i in range(1, 4): print(i, i * i). :: 1 1, 2 4, 3 9 (three lines)
-In Python, the output of: total = 0; for i in range(1, 6): total += i * i; print(total). :: 55
+In Python, the output of: total = 0; for i in range(1, 6): total += i * i; then print(total) after the loop. :: 55
 In Python, the output of: i = 0; while i < 3: i += 1; print(i, end=""), with the print inside the loop. :: 123
 In Python, the output of: word = "loop"; for i in range(len(word)): print(i, end=""). :: 0123
 In Python, the output of: x = 3; while x: print(x, end=" "); x -= 1. :: 3 2 1
 In Python, the output of: for c in "ab": for d in "xy": print(c + d, end=" "). :: ax ay bx by
 In Python, the output of: for c in "Hi!": print(c, end="-"). :: H-i-!-
-In Python, the output of: evens = 0; for n in [3, 8, 10, 7]: if n % 2 == 0: evens += 1; print(evens). :: 2
-In Python, the output of: s = ""; for ch in "dog": s = s + ch + ch; print(s). :: ddoogg
+In Python, the output of: evens = 0; for n in [3, 8, 10, 7]: if n % 2 == 0: evens += 1; then print(evens) after the loop. :: 2
+In Python, the output of: s = ""; for ch in "dog": s = s + ch + ch; then print(s) after the loop. :: ddoogg
 In Python, the output of: x = 2; while x < 100: x = x * x; then print(x) after the loop. :: 256
 In Python, the output of: for i in range(2): for j in range(2): print(i, j). :: 0 0 0 1 1 0 1 1 (one pair per line)
 
 ## 300
 In Python, the output of: for i in range(10, 20, 4): print(i, end=" "). :: 10 14 18
 In Python, the output of: for i in range(1, 4): for j in range(1, 3): print(i * j, end=" "). :: 1 2 2 4 3 6
-In Python, the output of: n = 4096; digits = 0; while n > 0: n = n // 10; digits += 1; print(digits). :: 4
+In Python, the output of: n = 4096; digits = 0; while n > 0: n = n // 10; digits += 1; then print(digits) after the loop. :: 4
 In Python, the number of times the body of for i in range(0, 100, 7): runs. :: 15
-In Python, the output of: total = 0; for i in range(0, 101, 5): total += i; print(total). :: 1050
+In Python, the output of: total = 0; for i in range(0, 101, 5): total += i; then print(total) after the loop. :: 1050
 In Python, the output of: n = 1234; while n > 0: print(n % 10, end=""); n = n // 10. :: 4321
 In Python, the output of: for i in range(1, 10): if i % 3: continue; print(i, end=""). :: 369
 In Python, the output of: for i in range(1, 4): for j in range(i): print(i, end=""). :: 122333
-In Python, the output of: x = 0; for i in range(4): for j in range(i): x += 1; print(x). :: 6
+In Python, the output of: x = 0; for i in range(4): for j in range(i): x += 1; then print(x) after the loop. :: 6
 In Python, the output of: for n in [2, 4, 6]: if n == 4: break; print(n, end=" "). :: 2
 In Python, the output of: for n in [2, 5, 6]: if n == 5: print("found"); break; then print(n) inside the loop after the if. :: 2, then found (two lines)
 In Python, the output of: i = 0; while i < 3: i += 1; then print("done", i) after the loop. :: done 3
@@ -126,145 +126,145 @@ In Python, the output of: for i in range(3): for j in range(2): print("*", end="
 In Python, the output of: total = 0; for n in [10, 20, 30]: total += n; print(total, end=" "), with the print inside the loop. :: 10 30 60
 In Python, the output of: for i in range(1, 4): print(i, end=" "); then print("end") after the loop. :: 1 2 3 end
 In Python, the output of: for word in ["hi", "yo"]: for ch in word: print(ch, end="-"); then print() inside the outer loop. :: h-i- and y-o- on two lines
-In Python, the output of: n = 6; c = 0; while n != 1: n = n // 2 if n % 2 == 0 else 3 * n + 1; c += 1; print(c). :: 8
-In Python, the output of: n = 0; total = 0; while total < 20: n += 1; total += n; print(n). :: 6
+In Python, the output of: n = 6; c = 0; while n != 1: n = n // 2 if n % 2 == 0 else 3 * n + 1; c += 1; then print(c) after the loop. :: 8
+In Python, the output of: n = 0; total = 0; while total < 20: n += 1; total += n; then print(n) after the loop. :: 6
 In Python, the output of: a = 0; b = 1; for i in range(5): c = a + b; a = b; b = c; then print(b). :: 8
-In Python, the output of: s = 0; for ch in "2024": s += int(ch); print(s). :: 8
+In Python, the output of: s = 0; for ch in "2024": s += int(ch); then print(s) after the loop. :: 8
 In Python, the output of: for i in range(3): print(i, end=""); then print(" end"). :: 012 end
 In Python, the output of: for row in range(1, 4): for col in range(row): print("*", end=""); then print() inside the outer loop. :: *, ** and *** (a right triangle)
-In Python, the output of: n = 5; f = 1; while n > 1: f *= n; n -= 1; print(f). :: 120
-In Python, the output of: smallest = 100; for n in [5, 3, 8]: if n < smallest: smallest = n; print(smallest). :: 3
+In Python, the output of: n = 5; f = 1; while n > 1: f *= n; n -= 1; then print(f) after the loop. :: 120
+In Python, the output of: smallest = 100; for n in [5, 3, 8]: if n < smallest: smallest = n; then print(smallest) after the loop. :: 3
 In Python, why largest = 0 is a bad start when finding the largest of [-5, -2, -9]. :: It would wrongly give 0; start with the first item
-In Python, the output of: count = 0; for i in range(1, 101): if i % 7 == 0: count += 1; print(count). :: 14
+In Python, the output of: count = 0; for i in range(1, 101): if i % 7 == 0: count += 1; then print(count) after the loop. :: 14
 In Python, the output of: total = 0; for i in range(1, 6): if i == 4: break; total += i; then print(total). :: 6
-In Python, the output of: x = 100; c = 0; while x > 1: x = x // 2; c += 1; print(c). :: 6
+In Python, the output of: x = 100; c = 0; while x > 1: x = x // 2; c += 1; then print(c) after the loop. :: 6
 In Python, the output of: for word in ["hi", "yo"]: for ch in word: print(ch, end=""); print(end="|"). :: hi|yo|
 In Python, the output of: for i in range(10): if i % 4 == 0: print(i, end=" "). :: 0 4 8
 In Python, the output of: for c in "ab": print(c, c, end=" "). :: a a b b
-In Python, the output of: total = 0; for i in range(5): if i % 2: total += i; print(total). :: 4
+In Python, the output of: total = 0; for i in range(5): if i % 2: total += i; then print(total) after the loop. :: 4
 In Python, the output of: for i in range(3): for j in range(3): if j == 1: break; print(i, j, end="; "). :: 0 0; 1 0; 2 0;
 In Python, which loop a break inside an inner nested loop leaves. :: Only the innermost loop
 In Python, the output of: i = 0; while i <= 7: i += 2; then print(i) after the loop. :: 8
-In Python, the output of: n = 10; while n > 0: n -= 4; print(n). :: -2
+In Python, the output of: n = 10; while n > 0: n -= 4; then print(n) after the loop. :: -2
 In Python, how many times the body of for i in range(3, 30, 3): runs. :: 9
 In Python, the output of: for x in range(2, 20, 5): print(x, end=","). :: 2,7,12,17,
-In Python, the output of: t = 0; for i in range(1, 5): t = t * 10 + i; print(t). :: 1234
-In Python, the output of: p = 1; for _ in range(10): p *= 2; print(p). :: 1024
-In Python, the output of: count = 0; for ch in "level": if ch == "e" or ch == "l": count += 1; print(count). :: 4
+In Python, the output of: t = 0; for i in range(1, 5): t = t * 10 + i; then print(t) after the loop. :: 1234
+In Python, the output of: p = 1; for _ in range(10): p *= 2; then print(p) after the loop. :: 1024
+In Python, the output of: count = 0; for ch in "level": if ch == "e" or ch == "l": count += 1; then print(count) after the loop. :: 4
 In Python, the output of: for i in range(4): print(i % 2, end=""). :: 0101
 In Python, the condition-controlled loop for "keep asking for numbers until the user enters 0". :: A while loop, such as while n != 0:
 In Python, the output of: for i in range(3): print(3 - i, end=" "). :: 3 2 1
 In Python, the output of: for row in range(2): for col in range(3): print(row, end=""); then print() inside the outer loop. :: 000 and 111 on two lines
-In Python, the output of: total = 0; for n in range(1, 4): total += n * 10; print(total). :: 60
+In Python, the output of: total = 0; for n in range(1, 4): total += n * 10; then print(total) after the loop. :: 60
 In Python, the output of: i = 5; while i > 0: i -= 2; if i == 1: continue; print(i, end=" "). :: 3 -1
-In Python, the output of: n = 1; while n < 100: n *= 3; print(n). :: 243
+In Python, the output of: n = 1; while n < 100: n *= 3; then print(n) after the loop. :: 243
 In Python, the output of: for i in range(1, 4): for j in range(i): print(i, end=""); then print(end=" ") inside the outer loop. :: 1 22 333
 In Python, the output of: n = 0; while n < 3: n += 1; if n == 2: continue; print(n). :: 1 and 3 (two lines)
 
 ## 400
 In Python, the output of: i = 0; while i < 10: i += 3; if i == 6: continue; print(i, end=" "). :: 3 9 12
 In Python, the output of: for i in range(1, 4): for j in range(1, i + 1): print(j, end=""). :: 112123
-In Python, the output of: x = 0; for i in range(1, 11): for j in range(1, 11): if i + j == 10: x += 1; print(x). :: 9
-In Python, the output of: n = 100; c = 0; while n > 1: n = 3 * n + 1 if n % 2 else n // 2; c += 1; print(c). :: 25
+In Python, the output of: x = 0; for i in range(1, 11): for j in range(1, 11): if i + j == 10: x += 1; then print(x) after the loop. :: 9
+In Python, the output of: n = 100; c = 0; while n > 1: n = 3 * n + 1 if n % 2 else n // 2; c += 1; then print(c) after the loop. :: 25
 In Python, the number of times the body of i = 1; while i <= 1024: i *= 2 runs. :: 11
 In Python, the number of times the body of i = 100; while i > 0: i = i // 2 runs. :: 7
 In Python, how many times the body of for i in range(7, 50, 6): runs. :: 8
 In Python, the output of: for i in range(0, 10, 3): print(i, end=","). :: 0,3,6,9,
-In Python, the output of: total = 0; for i in range(2, 21, 2): total += i; print(total). :: 110
-In Python, the output of: x = 0; for i in range(1, 5): x += i * i; print(x). :: 30
-In Python, the output of: count = 0; for i in range(1, 51): if i % 6 == 0: count += 1; print(count). :: 8
-In Python, the output of: s = 0; for ch in "12345": s += int(ch) * int(ch); print(s). :: 55
-In Python, the output of: t = 0; for i in range(1, 4): for j in range(1, 4): if i == j: t += i; print(t). :: 6
-In Python, the output of: n = 3; f = 1; for k in range(1, n + 1): f *= k; print(f"{n}! = {f}"). :: 3! = 6
+In Python, the output of: total = 0; for i in range(2, 21, 2): total += i; then print(total) after the loop. :: 110
+In Python, the output of: x = 0; for i in range(1, 5): x += i * i; then print(x) after the loop. :: 30
+In Python, the output of: count = 0; for i in range(1, 51): if i % 6 == 0: count += 1; then print(count) after the loop. :: 8
+In Python, the output of: s = 0; for ch in "12345": s += int(ch) * int(ch); then print(s) after the loop. :: 55
+In Python, the output of: t = 0; for i in range(1, 4): for j in range(1, 4): if i == j: t += i; then print(t) after the loop. :: 6
+In Python, the output of: n = 3; f = 1; for k in range(1, n + 1): f *= k; then print(f"{n}! = {f}") after the loop. :: 3! = 6
 In Python, the output of: for i in range(3): if i == 1: continue; for j in range(2): print(i, j, end="; "). :: 0 0; 0 1; 2 0; 2 1;
 In Python, the output of: n = 0; total = 0; while total < 50: n += 1; total += n * n; then print(n, total). :: 5 55
 In Python, the output of: n = 15; is_prime = True; for d in range(2, n): if n % d == 0: is_prime = False; break; then print(is_prime). :: False
-In Python, the output of: count = 0; for d in range(1, 13): if 12 % d == 0: count += 1; print(count). :: 6
-In Python, the output of: total = 0; for i in range(1, 5): for j in range(i, 5): total += 1; print(total). :: 10
-In Python, the output of: s = 0; i = 0; while i < 10: i += 1; if i % 2: continue; s += i; print(s). :: 30
+In Python, the output of: count = 0; for d in range(1, 13): if 12 % d == 0: count += 1; then print(count) after the loop. :: 6
+In Python, the output of: total = 0; for i in range(1, 5): for j in range(i, 5): total += 1; then print(total) after the loop. :: 10
+In Python, the output of: s = 0; i = 0; while i < 10: i += 1; if i % 2: continue; s += i; then print(s) after the loop. :: 30
 In Python, the output of: for i in range(5): if i == 2: continue; if i == 4: break; print(i, end=""). :: 013
-In Python, the output of: x = 1; for i in range(1, 4): x = x * i + 1; print(x). :: 16
-In Python, the output of: n = 12345; s = 0; while n > 0: s += n % 10; n = n // 10; print(s). :: 15
+In Python, the output of: x = 1; for i in range(1, 4): x = x * i + 1; then print(x) after the loop. :: 16
+In Python, the output of: n = 12345; s = 0; while n > 0: s += n % 10; n = n // 10; then print(s) after the loop. :: 15
 In Python, the output of: x = 1; while x < 1000: x = x * 3; then print(x). :: 2187
 In Python, the output of: for i in range(3): for j in range(i, 3): print(j, end=""); print(end=" "). :: 012 12 2
-In Python, the output of: c = 0; for ch in "Mississippi": if ch == "s": c += 1; elif ch == "i": c -= 1; print(c). :: 0
+In Python, the output of: c = 0; for ch in "Mississippi": if ch == "s": c += 1; elif ch == "i": c -= 1; then print(c) after the loop. :: 0
 In Python, the output of: for i in range(1, 3): for j in range(1, 3): print(i * j, end=" "). :: 1 2 2 4
-In Python, the output of: count = 0; for ch in "hello world": if ch == "o": count += 1; print(count). :: 2
+In Python, the output of: count = 0; for ch in "hello world": if ch == "o": count += 1; then print(count) after the loop. :: 2
 In Python, what happens with: i = 10; while i: i -= 3 :: It never stops (i goes 7, 4, 1, -2, ... and skips 0)
-In Python, the output of: x = 0; for _ in range(3): for _ in range(4): x += 1; print(x). :: 12
-In Python, the output of: s = ""; for n in [3, 1, 2]: s = str(n) + s; print(s). :: 213
-In Python, the output of: k = 0; while k * k < 50: k += 1; print(k). :: 8
-In Python, the output of: last = 0; for i in range(2, 10, 3): last = i; print(last). :: 8
-In Python, the output of: found = 0; for x in [4, 7, 9, 7]: if x == 7: found += 1; print(found). :: 2
+In Python, the output of: x = 0; for _ in range(3): for _ in range(4): x += 1; then print(x) after the loop. :: 12
+In Python, the output of: s = ""; for n in [3, 1, 2]: s = str(n) + s; then print(s) after the loop. :: 213
+In Python, the output of: k = 0; while k * k < 50: k += 1; then print(k) after the loop. :: 8
+In Python, the output of: last = 0; for i in range(2, 10, 3): last = i; then print(last) after the loop. :: 8
+In Python, the output of: found = 0; for x in [4, 7, 9, 7]: if x == 7: found += 1; then print(found) after the loop. :: 2
 In Python, the output of: pos = 0; for x in [4, 7, 9, 7]: pos += 1; if x == 7: break; then print(pos). :: 2
 In Python, the output of: x = 10; while x > 0: x -= 3; if x % 2 == 0: continue; print(x, end=" "). :: 7 1
-In Python, the output of: n = 1; steps = 0; while n < 1000: n *= 10; steps += 1; print(steps). :: 3
+In Python, the output of: n = 1; steps = 0; while n < 1000: n *= 10; steps += 1; then print(steps) after the loop. :: 3
 In Python, the output of: total = 0; for i in range(10): if i == 7: break; total += i; then print(total). :: 21
 In Python, the output of: total = 0; for i in range(5): total += i; then total *= 2 after the loop; then print(total). :: 20
 In Python, the output of: for ch in "abc": if ch != "b": print(ch, end=""). :: ac
 In Python, the output of: x = 5; while x > 0: x -= 2; print(x, end=" "). :: 3 1 -1
-In Python, the output of: n = 0; for i in range(1, 4): for j in range(i, 4): n += j; print(n). :: 14
-In Python, the output of: m = 0; for x in [3, 11, 6]: for y in [2, 4]: if x * y > m: m = x * y; print(m). :: 44
-In Python, the output of: out = ""; for ch in "abcdef": if ch == "c": continue; out = out + ch; print(out). :: abdef
+In Python, the output of: n = 0; for i in range(1, 4): for j in range(i, 4): n += j; then print(n) after the loop. :: 14
+In Python, the output of: m = 0; for x in [3, 11, 6]: for y in [2, 4]: if x * y > m: m = x * y; then print(m) after the loop. :: 44
+In Python, the output of: out = ""; for ch in "abcdef": if ch == "c": continue; out = out + ch; then print(out) after the loop. :: abdef
 In Python, the output of: for i in range(1, 4): t = 0; for j in range(1, i + 1): t += j; then print(t, end=" ") inside the outer loop. :: 1 3 6
-In Python, the output of: count = 0; for i in range(3): for j in range(3): if i == j: continue; count += 1; print(count). :: 6
+In Python, the output of: count = 0; for i in range(3): for j in range(3): if i == j: continue; count += 1; then print(count) after the loop. :: 6
 In Python, the output of: for i in range(3): for ch in "xy": print(i, ch, end=" "). :: 0 x 0 y 1 x 1 y 2 x 2 y
 In Python, the output of: i = 0; for ch in "hi": print(i, ch); i += 1. :: 0 h, then 1 i (two lines)
 In Python, the output of: for x in range(20): if x % 3 == 0 and x % 2 == 0: print(x, end=" "). :: 0 6 12 18
-In Python, the output of: total = 0; for n in range(1, 1001): total += n; print(total). :: 500500
+In Python, the output of: total = 0; for n in range(1, 1001): total += n; then print(total) after the loop. :: 500500
 In Python, the output of: for i in range(4): for j in range(i): print("#", end=""); then print(".") inside the outer loop. :: ., #., ##., ###. (four lines)
 In Python, the output of: n = 20; while n > 0: print(n, end=" "); n -= 6. :: 20 14 8 2
-In Python, the output of: total = 0; for n in range(2, 11, 2): total += n; print(total). :: 30
+In Python, the output of: total = 0; for n in range(2, 11, 2): total += n; then print(total) after the loop. :: 30
 
 ## 500
-In Python, the output of: x = 0; for i in range(1, 4): for j in range(1, 4): for k in range(1, 4): x += 1; print(x). :: 27
-In Python, the output of: n = 12; steps = 0; while n != 1: if n % 2 == 0: n = n // 2 else: n = 3 * n + 1; steps += 1; print(steps). :: 9
+In Python, the output of: x = 0; for i in range(1, 4): for j in range(1, 4): for k in range(1, 4): x += 1; then print(x) after the loop. :: 27
+In Python, the output of: n = 12; steps = 0; while n != 1: if n % 2 == 0: n = n // 2 else: n = 3 * n + 1; then steps += 1 after the if/else, inside the loop; then print(steps) after the loop. :: 9
 In Python, the output of: count = 0; for n in range(2, 20): prime = True; for d in range(2, n): if n % d == 0: prime = False; break; then if prime: count += 1; finally print(count). :: 8
-In Python, the output of: total = 0; n = 1; while n < 100: total += n; n = n * 2; print(total). :: 127
+In Python, the output of: total = 0; n = 1; while n < 100: total += n; n = n * 2; then print(total) after the loop. :: 127
 In Python, the output of: a = 0; b = 1; for i in range(10): c = a + b; a = b; b = c; then print(a). :: 55
 In Python, the output of: for i in range(1, 4): for j in range(1, 4): if (i + j) % 2 == 0: continue; print(i, j, end="; "). :: 1 2; 2 1; 2 3; 3 2;
-In Python, the output of: n = 27; c = 0; while n != 1: n = n // 2 if n % 2 == 0 else 3 * n + 1; c += 1; print(c). :: 111
-In Python, the output of: x = 0; for i in range(5): for j in range(i, 5): for k in range(j, 5): x += 1; print(x). :: 35
-In Python, the output of: x = 0; for i in range(10): if i % 2: continue; if i > 6: break; x += i; print(x). :: 12
+In Python, the output of: n = 27; c = 0; while n != 1: n = n // 2 if n % 2 == 0 else 3 * n + 1; c += 1; then print(c) after the loop. :: 111
+In Python, the output of: x = 0; for i in range(5): for j in range(i, 5): for k in range(j, 5): x += 1; then print(x) after the loop. :: 35
+In Python, the output of: x = 0; for i in range(10): if i % 2: continue; if i > 6: break; x += i; then print(x) after the loop. :: 12
 In Python, how many times the body of for i in range(3, 1000, 7): runs. :: 143
-In Python, the output of: n = 0; for i in range(1, 100, 2): if i % 3 == 0: n += 1; print(n). :: 17
-In Python, the output of: r = 0; n = 1230; while n > 0: r = r * 10 + n % 10; n = n // 10; print(r). :: 321
-In Python, the output of: b = ""; n = 13; while n > 0: b = str(n % 2) + b; n = n // 2; print(b). :: 1101
-In Python, the output of: s = 0; for i in range(1, 101, 2): s += i; print(s). :: 2500
-In Python, the output of: total = 0; for i in range(1, 6): total += i if i % 2 else -i; print(total). :: 3
+In Python, the output of: n = 0; for i in range(1, 100, 2): if i % 3 == 0: n += 1; then print(n) after the loop. :: 17
+In Python, the output of: r = 0; n = 1230; while n > 0: r = r * 10 + n % 10; n = n // 10; then print(r) after the loop. :: 321
+In Python, the output of: b = ""; n = 13; while n > 0: b = str(n % 2) + b; n = n // 2; then print(b) after the loop. :: 1101
+In Python, the output of: s = 0; for i in range(1, 101, 2): s += i; then print(s) after the loop. :: 2500
+In Python, the output of: total = 0; for i in range(1, 6): total += i if i % 2 else -i; then print(total) after the loop. :: 3
 In Python, the output of: n = 0; while n < 100: n += 7; if n % 5 == 0: break; then print(n). :: 35
-In Python, the output of: total = 0; for i in range(1, 6): for j in range(1, 6): if i == j: break; total += 1; print(total). :: 10
-In Python, the output of: count = 0; for n in range(1, 31): if n % 2 == 0 or n % 3 == 0: count += 1; print(count). :: 20
-In Python, the output of: s = 0; for i in range(1, 4): for j in range(1, 4): s += i * j; print(s). :: 36
-In Python, the output of: x = 1; for i in range(1, 5): x = x * 2 + i; print(x). :: 42
-In Python, the output of: n = 9875; s = 0; while n > 0: s += n % 10; n = n // 10; print(s). :: 29
-In Python, the output of: x = 1; while x < 1000: x = x * 2 + 1; print(x). :: 1023
-In Python, the output of: t = 0; for i in range(1, 5): t = t * 10 + i * i; print(t). :: 1506
-In Python, the output of: c = 0; for i in range(100): if i % 3 == 0 or i % 5 == 0: c += 1; print(c). :: 47
-In Python, the output of: s = 0; for i in range(1000): if i % 3 == 0 or i % 5 == 0: s += i; print(s). :: 233168
+In Python, the output of: total = 0; for i in range(1, 6): for j in range(1, 6): if i == j: break; total += 1; then print(total) after the loop. :: 10
+In Python, the output of: count = 0; for n in range(1, 31): if n % 2 == 0 or n % 3 == 0: count += 1; then print(count) after the loop. :: 20
+In Python, the output of: s = 0; for i in range(1, 4): for j in range(1, 4): s += i * j; then print(s) after the loop. :: 36
+In Python, the output of: x = 1; for i in range(1, 5): x = x * 2 + i; then print(x) after the loop. :: 42
+In Python, the output of: n = 9875; s = 0; while n > 0: s += n % 10; n = n // 10; then print(s) after the loop. :: 29
+In Python, the output of: x = 1; while x < 1000: x = x * 2 + 1; then print(x) after the loop. :: 1023
+In Python, the output of: t = 0; for i in range(1, 5): t = t * 10 + i * i; then print(t) after the loop. :: 1506
+In Python, the output of: c = 0; for i in range(100): if i % 3 == 0 or i % 5 == 0: c += 1; then print(c) after the loop. :: 47
+In Python, the output of: s = 0; for i in range(1000): if i % 3 == 0 or i % 5 == 0: s += i; then print(s) after the loop. :: 233168
 In Python, the output of: for i in range(3): for j in range(i): print(i, end=""). :: 122
-In Python, the output of: k = 0; for i in range(4): for j in range(4): if j >= i: k += 1; print(k). :: 10
+In Python, the output of: k = 0; for i in range(4): for j in range(4): if j >= i: k += 1; then print(k) after the loop. :: 10
 In Python, the output of: total = 0; for i in range(1, 11): if i % 2 == 0: total += i * i else: total -= i; then print(total). :: 195
-In Python, the output of: total = 0; for ch in "a1b22c333": if ch == "1" or ch == "2" or ch == "3": total += int(ch); print(total). :: 14
+In Python, the output of: total = 0; for ch in "a1b22c333": if ch == "1" or ch == "2" or ch == "3": total += int(ch); then print(total) after the loop. :: 14
 In Python, the last line printed by: for i in range(1, 5): for j in range(2 * i - 1): print(i, end=""); then print() inside the outer loop. :: 4444444
 In Python, the output of: x = 0; for i in range(5): if i % 2 == 0: x += i else: x -= 1; then print(x). :: 4
-In Python, the output of: i = 0; while i < 5: i += 1; continue; print("never"); print(i). :: 5
+In Python, the output of: i = 0; while i < 5: i += 1; continue; print("never"); then print(i) after the loop. :: 5
 In Python, the output of: for x in "abc": for y in "ab": if x == y: print(x, end=""); break. :: ab
-In Python, the output of: n = 10; total = 0; for i in range(1, n + 1, 2): total += i; print(total). :: 25
+In Python, the output of: n = 10; total = 0; for i in range(1, n + 1, 2): total += i; then print(total) after the loop. :: 25
 In Python, the last line printed by the slide's times table: for i in range(1, 4): for j in range(1, 4): print(i * j, end=" "); then print() inside the outer loop. :: 3 6 9
-In Python, the number of lines printed by: n = 0; while n < 20: n += 3; print(n). :: 7
+In Python, the number of lines printed by: n = 0; while n < 20: n += 3; print(n), with the print inside the loop. :: 7
 In Python, the number of lines printed by for i in range(1, 4): for j in range(i, 4): print(i, j). :: 6
-In Python, the output of: k = 0; for i in range(1, 10): if i % 2 == 0: continue; for j in range(i): k += 1; print(k). :: 25
-In Python, the output of: n = 0; for i in range(5): n = n * 2 + (i % 2); print(n). :: 10 (binary 01010)
-In Python, the output of: big = -100; for x in range(-5, 5, 3): if x > big: big = x; print(big). :: 4
-In Python, the output of: total = 0; for x in range(1, 11): total += x * x * x; print(total). :: 3025
-In Python, the output of: count = 0; for i in range(1, 101): if i % 10 == i // 10: count += 1; print(count). :: 9
-In Python, the output of: m = 1; for i in range(1, 5): m *= i; m %= 7; print(m). :: 3 (24 mod 7)
-In Python, the output of: word = "level"; rev = ""; for ch in word: rev = ch + rev; print(rev == word). :: True
-In Python, the output of: t = 0; for i in range(4): for j in range(4): if j > i: break; t += j; print(t). :: 10
-In Python, the output of: x = 50; count = 0; while x > 1: if x % 2 == 0: x = x // 2 else: x = x - 1; count += 1; print(count). :: 7
-In Python, the output of: s = 0; i = 1; while i <= 100: s += i; i *= 3; print(s). :: 121 (1 + 3 + 9 + 27 + 81)
-In Python, the output of: pairs = 0; for a in range(1, 6): for b in range(a + 1, 6): pairs += 1; print(pairs). :: 10
-In Python, the output of: n = 1; while n % 3 != 0 or n % 4 != 0: n += 1; print(n). :: 12
+In Python, the output of: k = 0; for i in range(1, 10): if i % 2 == 0: continue; for j in range(i): k += 1; then print(k) after the loop. :: 25
+In Python, the output of: n = 0; for i in range(5): n = n * 2 + (i % 2); then print(n) after the loop. :: 10 (binary 01010)
+In Python, the output of: big = -100; for x in range(-5, 5, 3): if x > big: big = x; then print(big) after the loop. :: 4
+In Python, the output of: total = 0; for x in range(1, 11): total += x * x * x; then print(total) after the loop. :: 3025
+In Python, the output of: count = 0; for i in range(1, 101): if i % 10 == i // 10: count += 1; then print(count) after the loop. :: 9
+In Python, the output of: m = 1; for i in range(1, 5): m *= i; m %= 7; then print(m) after the loop. :: 3 (24 mod 7)
+In Python, the output of: word = "level"; rev = ""; for ch in word: rev = ch + rev; then print(rev == word) after the loop. :: True
+In Python, the output of: t = 0; for i in range(4): for j in range(4): if j > i: break; t += j; then print(t) after the loop. :: 10
+In Python, the output of: x = 50; count = 0; while x > 1: if x % 2 == 0: x = x // 2 else: x = x - 1; then count += 1 after the if/else, inside the loop; then print(count) after the loop. :: 7
+In Python, the output of: s = 0; i = 1; while i <= 100: s += i; i *= 3; then print(s) after the loop. :: 121 (1 + 3 + 9 + 27 + 81)
+In Python, the output of: pairs = 0; for a in range(1, 6): for b in range(a + 1, 6): pairs += 1; then print(pairs) after the loop. :: 10
+In Python, the output of: n = 1; while n % 3 != 0 or n % 4 != 0: n += 1; then print(n) after the loop. :: 12
 In Python, the output of: for i in range(4): print(i * 2 if i % 2 else "-", end=""). :: -2-6
-In Python, the output of: total = 0; for i in range(3): for j in range(3): total += 1 if i < j else 0; print(total). :: 3
+In Python, the output of: total = 0; for i in range(3): for j in range(3): total += 1 if i < j else 0; then print(total) after the loop. :: 3

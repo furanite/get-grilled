@@ -45,7 +45,7 @@ In C, the number of bytes in char s[10]. :: 10
 In C, the number of chars stored for the literal "cat", counting the null character. :: 4
 In C, the value returned by strlen("cat"). :: 3
 In C, the scanf format that reads one word into a char array. :: %s
-In C, the number of bytes used to store a single character value such as 'a'. :: 1
+In C, the number of bytes a char variable uses to store a single character such as 'a'. :: 1
 In C, the value strcmp returns when the two strings are equal. :: 0
 In C, the name for the number written in the brackets of a declaration such as double d[15]. :: The size (array length)
 In C, the number of elements in double d[15]. :: 15

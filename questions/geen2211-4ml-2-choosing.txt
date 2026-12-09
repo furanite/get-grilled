@@ -29,7 +29,7 @@ The scikit-learn method shared by every model that makes predictions. :: predict
 The baseline classifier on the model-choosing slides, which also gives probabilities. :: Logistic regression
 The baseline model for predicting a number on the model-choosing slides. :: Linear regression
 A model made of one tree of yes/no questions, great for explaining. :: Decision tree
-A model of many decision trees combined, strong on tabular data with little tuning. :: Random forest
+A model of many decision trees combined, strong on tabular data with little tuning. :: Random forest (or boosting)
 The fast classifier the slides call a classic for text and spam. :: Naive Bayes
 The classifier that looks for a clear margin between classes and is powerful with the right kernel. :: SVM
 The model that labels a point by the closest examples to it. :: k-nearest neighbours (k-NN)
@@ -111,7 +111,7 @@ The six-step recap on the slides begins with this step: number, category, group 
 The lesson the slides say is learned best by watching a wrong tool fail. :: A model's hidden assumption
 Which panel here shows a model that underfits? {img:ml-fits.svg} :: A (a straight line)
 Which panel here shows a model that overfits? {img:ml-fits.svg} :: C (it bends through every point)
-Sorting points into groups, as in this plot, is which kind of machine-learning problem? {img:ml-classes.svg} :: Classification
+Separating two labelled classes of points with a boundary, as in this plot, is which kind of machine-learning problem? {img:ml-classes.svg} :: Classification
 
 ## 300
 A model is right on 180 of 200 test rows. Its accuracy, the slides' 'overall correct' metric. :: 90%

@@ -34,7 +34,7 @@ In Python, opening a file with "w" does this to any content already in the file.
 In Python, opening a file with "a" does this to new text you write. :: Adds it to the end of the file
 In Python, what a program does when an exception is raised and nobody catches it. :: It crashes (stops with a traceback)
 In Python, the data type returned by f.read() on a text file. :: str (a string)
-In Python, the usual name for the variable in with open("data.txt") as f. :: f (the file object)
+In Python, the usual one-letter name for the file variable after as in with open("data.txt") as ___:. :: f (the file object)
 In Python, the simplest way to go through a file one line at a time. :: A for loop over the file object
 In Python, what open() connects your program to. :: A file on disk
 In Python, catching an error so the program keeps going instead of crashing. :: Exception handling

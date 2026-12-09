@@ -102,7 +102,7 @@ In Python, the augmented assignment that multiplies price by 1.15 to add 15%. ::
 In Python, the highest-precedence thing in an expression, above **. :: Parentheses ( )
 Among Python's logical operators, the one with the highest precedence. :: not
 Among Python's logical operators, the one with the lowest precedence. :: or
-In Python, operators on the same precedence level run in this direction. :: Left to right
+In Python, operators on the same precedence level, except **, run in this direction. :: Left to right
 In Python, the advice from the course when you are unsure of precedence. :: Add parentheses
 In Python, the function in the math module that computes e to the power x. :: math.exp
 In Python, the math function that gives the absolute value as a float. :: math.fabs

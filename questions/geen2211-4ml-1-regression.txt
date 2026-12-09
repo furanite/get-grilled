@@ -149,7 +149,7 @@ Why the tumour fit with R² = 0.975 is still wrong. :: Its residuals follow a pa
 Two things a high R² does not tell you, per the regression lesson. :: Whether it is physically real, or holds outside the tested range
 Why a two-point fit with R² = 1 tells you nothing. :: Two points always fit a line perfectly
 What a thermistor calibration line is used for, per the lesson. :: Reading the thermistor as a thermometer
-The meaning of the slope in the lesson's stress-strain fit, in words and units. :: 206 MPa of stress for every 0.001 of strain
+The meaning of the slope 206 from the lesson's table of candidate lines, in words and units. :: 206 MPa of stress for every 0.001 of strain
 The slope a fit would report if the lesson's strains were written as 0.001 to 0.004 instead of 1 to 4. :: About 206,000 MPa (1000 times larger)
 The slope of a resistance line that rises from 104 Ω at 10 °C to 112 Ω at 30 °C. :: 0.4 Ω per °C
 A line predicts 30 MPa concrete strength at water–cement ratio 0.4 with slope −50 MPa per unit ratio. The prediction at ratio 0.5. :: 25 MPa
@@ -207,7 +207,7 @@ The residuals of the slope-212 line on the lesson data. :: −12, −4, −26, �
 The residual sum of squares for a perfect fit through every point. :: 0
 The R² of a line that fits every point exactly. :: 1
 The quantity on the y-axis of a "valley" plot whose x-axis is the candidate slope. :: The score (sum of squared residuals)
-The expected slope of fuel economy against weight if the fit gives about −0.008 mpg per pound, for 1000 extra pounds. :: About 8 mpg lower
+The change in fuel economy for 1000 extra pounds if an Auto MPG fit gives a slope of about −0.008 mpg per pound. :: About 8 mpg lower
 What intercept_ means in a stress-strain fit with a clean, calibrated test. :: Something close to zero
 Why the lesson says always state the slope in your units before reporting it. :: A slope with no physical meaning suggests you fitted the wrong thing
 The number of candidate slopes the lesson scores by hand in its table. :: Five
