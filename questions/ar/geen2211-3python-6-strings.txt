@@ -1,0 +1,260 @@
+# Arabic for geen2211-3python-6-strings.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Python: السلاسل النصية
+## 100
+في Python، نص مكتوب بين علامتي اقتباس. :: سلسلة نصية (str)
+الدالة المدمجة في Python التي تعطي عدد المحارف في سلسلة نصية. :: len()
+في Python، رقم موضع أول محرف في السلسلة النصية. :: 0
+في Python، الفهرس السالب الذي يدل دائمًا على آخر محرف في السلسلة النصية. :: -1
+في Python، قيمة "Python"[0]. :: 'P'
+في Python، قيمة "Python"[-1]. :: 'n'
+في Python، قيمة len("Python"). :: 6
+تابع السلاسل النصية في Python الذي يحوّل كل الحروف إلى حروف كبيرة. :: upper()
+تابع السلاسل النصية في Python الذي يحوّل كل الحروف إلى حروف صغيرة. :: lower()
+تابع السلاسل النصية في Python الذي يزيل المسافات من طرفي السلسلة. :: strip()
+تابع السلاسل النصية في Python الذي يستبدل جزءًا من النص بجزء آخر. :: replace()
+العامل في Python الذي يتحقق من وجود جزء من النص داخل سلسلة نصية. :: in
+تابع السلاسل النصية في Python الذي يعطي موضع جزء من النص، أو -1 إن لم يوجد. :: find()
+تابع السلاسل النصية في Python الذي يعدّ مرات ظهور جزء من النص في السلسلة. :: count()
+تابع السلاسل النصية في Python الذي يتحقق مما إذا كانت السلسلة تبدأ بنص معيّن. :: startswith()
+في Python، قيمة "Hello".startswith("He"). :: True
+تابع السلاسل النصية في Python الذي يقسّم النص إلى قائمة من الأجزاء. :: split()
+تابع السلاسل النصية في Python الذي يضم قائمة من السلاسل في سلسلة واحدة. :: join()
+في Python، استخراج مجموعة متتالية من المحارف بالصيغة word[start:stop]. :: التقطيع (Slicing)
+خاصية السلاسل النصية في Python بأنها لا يمكن تعديلها في مكانها. :: عدم القابلية للتغيير (Immutability)
+في Python، دالة مرتبطة بقيمة وتُستدعى بنقطة، مثل s.upper(). :: تابع (Method)
+في Python، العامل الذي يصل سلسلتين نصيتين معًا، كما في "b" + word[1:]. :: +
+في Python، قيمة "cat"[1:]. :: 'at'
+في Python، قيمة "h" + "cat"[1:]. :: 'hat'
+في Python، قيمة "ab" + "cd". :: 'abcd'
+في Python، اسم نوع القيمة "hello". :: str
+في Python، اسم السلسلة "" التي لا تحتوي أي محرف. :: السلسلة الفارغة
+في Python، قيمة len(""). :: 0
+دالة Python التي تحوّل العدد 42 إلى النص "42". :: str()
+دالة Python التي تحوّل النص "42" إلى العدد الصحيح 42. :: int()
+في Python، نوع المحرف الواحد مثل "a"، إذ لا يوجد في Python نوع char مستقل. :: str
+تسلسل الهروب في Python الذي يمثل سطرًا جديدًا داخل سلسلة نصية. :: \n
+في Python، قيمة "Python"[5]. :: 'n'
+في Python، نوع علامات الاقتباس المستخدمة لسلسلة نصية تمتد على عدة أسطر. :: علامات اقتباس ثلاثية (""" أو ''')
+في Python، قيمة "Python"[0:3]. :: 'Pyt'
+في Python، شريحة word التي تعطي السلسلة كاملة معكوسة. :: word[::-1]
+في Python، قيمة "gin" in "engineering". :: True
+في Python، قيمة "engineering".count("e"). :: 3
+في Python، قيمة "Hi".upper(). :: 'HI'
+في Python، قيمة "HELLO".lower(). :: 'hello'
+في Python، ترويسة الحلقة التي تمر على كل محرف ch في السلسلة text. :: for ch in text:
+في Python، قيمة len("Sara"). :: 4
+في Python، ما يعيده find() عندما لا يوجد النص المبحوث عنه في السلسلة. :: -1
+في Python، فهرس المحرف "t" في السلسلة "Python". :: 2
+في Python، قيمة "Omar".lower(). :: 'omar'
+الحرف الذي يُكتب قبل السلسلة لجعلها سلسلة منسقة في Python، كما في ___"Hi {name}". :: f (f-string)
+الدالة المدمجة في Python التي تعطي رقم Unicode لمحرف. :: ord()
+الدالة المدمجة في Python التي تحوّل رقم Unicode إلى المحرف المقابل له. :: chr()
+في Python، كلمة تُقرأ بالشكل نفسه من الأمام ومن الخلف، مثل "level". :: كلمة متناظرة (Palindrome)
+في Python، قيمة "Python"[-6]. :: 'P'
+## 200
+في Python، قيمة "Python"[2:]. :: 'thon'
+في Python، قيمة "Python"[:4]. :: 'Pyth'
+في Python، قيمة "Python"[::-1]. :: 'nohtyP'
+في Python، قيمة "Python"[-2]. :: 'o'
+في Python، قيمة "Python"[1]. :: 'y'
+في Python، قيمة "engineering".find("neer"). :: 4
+في Python، قيمة "engineering".startswith("eng"). :: True
+في Python، قيمة "engineering".find("z"). :: -1
+في Python، قيمة " Hello World ".strip(). :: 'Hello World'
+في Python، قيمة len("Hello World"). :: 11
+في Python، قيمة "Sara,Omar,Lina".split(","). :: ['Sara', 'Omar', 'Lina']
+في Python، قيمة " & ".join(["Sara", "Omar"]). :: 'Sara & Omar'
+في Python، قيمة "cat".replace("c", "b"). :: 'bat'
+في Python، نتيجة word = "cat" ثم word[0] = "b". :: خطأ (لا يمكن تعديل السلسلة في مكانها)
+في Python، التعبير الذي يحوّل word = "cat" إلى "bat" ببناء سلسلة جديدة من شريحة. :: "b" + word[1:]
+في Python، العدد الذي تطبعه حلقة عدّ أحرف العلة في المقرر للكلمة "Engineering". :: Vowels: 5
+في Python، سبب استدعاء حلقة عدّ أحرف العلة للتابع .lower() على المدخل أولًا. :: لكي تُعدّ أحرف العلة الكبيرة مثل "E" أيضًا
+في Python، قيمة "a b c".split(). :: ['a', 'b', 'c']
+في Python، قيمة len("to be or not".split()). :: 4
+في Python، قيمة "-".join(["a", "b", "c"]). :: 'a-b-c'
+في Python، قيمة "Hello"[1:4]. :: 'ell'
+في Python، قيمة "hello world".upper(). :: 'HELLO WORLD'
+في Python، قيمة "Hello World".lower(). :: 'hello world'
+في Python، قيمة "engineer".find("gin"). :: 2
+في Python، قيمة "Omar".find("m"). :: 1
+في Python، قيمة "Python".startswith("py"). :: False
+في Python، قيمة "data.csv".replace("csv", "txt"). :: 'data.txt'
+في Python، قيمة ord("A"). :: 65
+في Python، قيمة chr(65). :: 'A'
+في Python، قيمة "5" + "3". :: '53'
+في Python، قيمة "Room " + str(5 * 3). :: 'Room 15'
+في Python، تصحيح "Age: " + 20 باستخدام دالة تحويل لتعطي Age: 20. :: "Age: " + str(20)
+في Python، ما تطبعه الشيفرة name = "Omar"; print(f"Hi {name}!"). :: Hi Omar!
+في Python، قيمة "abc" == "ABC". :: False
+في Python، قيمة "banana".count("a"). :: 3
+في Python، قيمة "banana".find("a"). :: 1
+في Python، قيمة "Sara"[1:3]. :: 'ar'
+في Python، قيمة "Python"[2:5]. :: 'tho'
+في Python، قيمة "  Lina  ".strip(). :: 'Lina'
+في Python، قيمة len("  hi  ".strip()). :: 2
+في Python، قيمة "Python"[-3]. :: 'h'
+في Python، آخر فهرس موجب صالح لسلسلة طولها n. :: n - 1
+في Python، شريحة s التي تعطي آخر ثلاثة محارف منها. :: s[-3:]
+في Python، شريحة s التي تعطي أول ثلاثة محارف منها. :: s[:3]
+في Python، قيمة "lina".upper()[0]. :: 'L'
+في Python، قيمة "banana".replace("a", "o"). :: 'bonono'
+في Python، قيمة "Lina,Ada".split(",")[0]. :: 'Lina'
+في Python، قيمة "engineering".count("n"). :: 3
+في Python، التعبير الذي يتحقق مما إذا كانت word متناظرة باستخدام شريحة. :: word == word[::-1]
+في Python، قيمة "b" in "banana". :: True
+## 300
+في Python، قيمة "Python"[-3:]. :: 'hon'
+في Python، قيمة "Python"[1:-1]. :: 'ytho'
+في Python، قيمة "Python"[-4:]. :: 'thon'
+في Python، قيمة "Python"[-4:-1]. :: 'tho'
+في Python، قيمة "Python"[3:3]. :: '' (السلسلة الفارغة)
+في Python، قيمة "Python"[:-2]. :: 'Pyth'
+في Python، قيمة "Mississippi".count("ss"). :: 2
+في Python، قيمة "Mississippi".find("ss"). :: 2
+في Python، قيمة "Mississippi".replace("ss", "SS"). :: 'MiSSiSSippi'
+في Python، قيمة "12,7,22".split(",")[2]. :: '22'
+في Python، قيمة len("Sara,Omar,Lina,Ada".split(",")). :: 4
+في Python، قيمة "".join(["P", "y"]). :: 'Py'
+في Python، قيمة "Sara Omar".split()[1][0]. :: 'O'
+في Python، قيمة "lina"[0].upper() + "sara"[0].upper(). :: 'LS'
+في Python، قيمة "hello".find("l"). :: 2
+في Python، قيمة "hello".count("l"). :: 2
+في Python، قيمة "hello".replace("l", "L"). :: 'heLLo'
+في Python، قيمة "hello".find("lo"). :: 3
+في Python، قيمة "Hello World".lower().count("o"). :: 2
+في Python، قيمة "abc" + "abc"[::-1]. :: 'abccba'
+في Python، قيمة len("abc" + "defg"). :: 7
+في Python، قيمة "Engineering".lower().startswith("eng"). :: True
+في Python، قيمة "Engineering".startswith("eng"). :: False
+في Python، قيمة "10" + "9". :: '109'
+في Python، قيمة int("10") + int("9"). :: 19
+في Python، قيمة chr(ord("A") + 1). :: 'B'
+في Python، قيمة "  Sara  ".strip().upper(). :: 'SARA'
+في Python، قيمة "x".join(["1", "2", "3"]). :: '1x2x3'
+في Python، قيمة "car".replace("r", "t") + "s". :: 'cats'
+في Python، ما تطبعه الشيفرة s = "hi"; s.upper(); print(s). :: hi
+في Python، ما تطبعه الشيفرة for ch in "abc": print(ch, end="-"). :: a-b-c-
+في Python، قيمة "level" == "level"[::-1]. :: True
+في Python، قيمة "Racecar" == "Racecar"[::-1]. :: False
+في Python، قيمة "E" in "engineering". :: False
+في Python، قيمة "eng" in "Engineering". :: False
+في Python، قيمة len("Python"[1:4]). :: 3
+في Python، قيمة "data, more, end".split(", "). :: ['data', 'more', 'end']
+في Python، قيمة "2024-11-29".split("-")[1]. :: '11'
+في Python، قيمة int("2024-11-29".split("-")[0]) + 1. :: 2025
+في Python، قيمة "hello world".split("o"). :: ['hell', ' w', 'rld']
+في Python، قيمة f"{3.14159:.2f}". :: '3.14'
+في Python، قيمة "Sara Omar".lower().count("a"). :: 3
+في Python، قيمة "hello world".find("world"). :: 6
+في Python، قيمة "Hi There".upper().count("H"). :: 2
+في Python، قيمة "Omar" + str(len("Omar")). :: 'Omar4'
+في Python، قيمة str(7) + str(0) + str(7). :: '707'
+في Python، قيمة "banana".replace("an", "AN"). :: 'bANANa'
+في Python، قيمة "a-b-c".split("-")[1:]. :: ['b', 'c']
+في Python، قيمة "python"[len("python") // 2]. :: 'h'
+في Python، قيمة "cab"[::-1]. :: 'bac'
+في Python، قيمة " ".join(["Hello", "World"]). :: 'Hello World'
+## 400
+في Python، قيمة "Python"[::-1][:3]. :: 'noh'
+في Python، قيمة "Python"[-1] + "Python"[0]. :: 'nP'
+في Python، قيمة "Python"[2:4] + "Python"[-1]. :: 'thn'
+في Python، قيمة "Python"[1:-2]. :: 'yth'
+في Python، قيمة "Python"[-5:3]. :: 'yt'
+في Python، قيمة "engineering".count("e") + "engineering".count("i"). :: 5
+في Python، قيمة "engineering".find("e") + "engineering".find("r"). :: 7
+في Python، قيمة "banana".count("an"). :: 2
+في Python، قيمة "Sara Omar Lina".split()[2].upper(). :: 'LINA'
+في Python، قيمة "-".join("Sara Omar".split()). :: 'Sara-Omar'
+في Python، قيمة len("10,20,30".split(",")[1]). :: 2
+في Python، قيمة int("10,20,30".split(",")[1]) + 5. :: 25
+في Python، قيمة ",".join("1 2 3".split()). :: '1,2,3'
+في Python، قيمة "engineering".replace("neer", "NEER").find("NEER"). :: 4
+في Python، قيمة "PY" in "Python".upper(). :: True
+في Python، قيمة "Hello".replace("l", ""). :: 'Heo'
+في Python، قيمة "Lina"[::-1] + "Lina". :: 'aniLLina'
+في Python، قيمة "  Omar  ".strip()[::-1]. :: 'ramO'
+في Python، ما تطبعه الشيفرة word = "cat"; word.replace("c", "b"); print(word). :: cat
+في Python، العدد الذي تعطيه حلقة عدّ أحرف العلة في المقرر للنص "AEIOU" إذا حُذف استدعاء .lower(). :: 0
+في Python، العدد الذي تعطيه حلقة عدّ أحرف العلة في المقرر للكلمة "Programming". :: 3
+في Python، العدد الذي تعطيه حلقة عدّ أحرف العلة في المقرر للكلمة "Sequence". :: 4
+في Python، العدد الذي تعطيه حلقة عدّ أحرف العلة في المقرر للكلمة "Education". :: 5
+في Python، ما تطبعه الشيفرة word = "cat"; word = word[0] + "u" + word[2]; print(word). :: cut
+في Python، قيمة "Sara"[::-1].lower(). :: 'aras'
+في Python، قيمة "data.txt".split(".")[0].upper(). :: 'DATA'
+في Python، قيمة "data.txt".replace(".txt", "").startswith("da"). :: True
+في Python، قيمة "a,b".split(",")[1] + "a,b".split(",")[0]. :: 'ba'
+في Python، قيمة len(str(2 ** 10)). :: 4
+في Python، قيمة "Hello"[len("Hello") - 1]. :: 'o'
+في Python، قيمة "ab" in "a b". :: False
+في Python، قيمة "Mississippi".lower().count("i"). :: 4
+في Python، قيمة "Mississippi".replace("i", "").count("s"). :: 4
+في Python، قيمة len("Mississippi".replace("ss", "")). :: 7
+في Python، قيمة "one two three".split()[-1][0]. :: 't'
+في Python، قيمة "Sara".lower() == "SARA".lower(). :: True
+في Python، قيمة "Sara".upper()[1:]. :: 'ARA'
+في Python، قيمة "hello"[1:3] + "hello"[-1]. :: 'elo'
+في Python، قيمة "one,two".split(",")[1].upper(). :: 'TWO'
+في Python، قيمة str(len("engineering")) + "!". :: '11!'
+في Python، قيمة "The cat".lower().find("cat"). :: 4
+في Python، قيمة len("Python" + "Python"[::-1]). :: 12
+في Python، ما تطبعه الشيفرة s = "abc"; s += "d"; print(s, len(s)). :: abcd 4
+في Python، قيمة "level"[::-1] == "level" and "Level"[::-1] == "Level". :: False
+في Python، قيمة chr(ord("A") + 1) + chr(ord("A")). :: 'BA'
+في Python، ما تطبعه الشيفرة s = "ab"; s += s; print(s, len(s)). :: abab 4
+في Python، ما تطبعه الشيفرة s = "Lina"; t = s.upper(); print(s, t). :: Lina LINA
+في Python، قيمة "hello world".split("o")[1].strip(). :: 'w'
+في Python، قيمة f"{10 / 3:.2f}". :: '3.33'
+في Python، قيمة "Python".find("o") - "Python".find("y"). :: 3
+في Python، قيمة "Sara Omar".split()[1].lower().count("a"). :: 1
+## 500
+في Python، قيمة "Python"[::-1][1:4]. :: 'oht'
+في Python، قيمة "Python"[1:5][::-1]. :: 'ohty'
+في Python، قيمة "Python"[::-1][-2:]. :: 'yP'
+في Python، قيمة "Python"[-4:][::-1]. :: 'noht'
+في Python، قيمة "Python"[::-1][2:] + "Python"[:2]. :: 'htyPPy'
+في Python، قيمة "Engineering"[::-1].lower().find("e"). :: 4
+في Python، قيمة "abcdef"[1:-1][::-1]. :: 'edcb'
+في Python، قيمة "abcdef"[-3:] + "abcdef"[:-3]. :: 'defabc'
+في Python، قيمة "banana".replace("a", "").replace("n", "N"). :: 'bNN'
+في Python، قيمة "banana".count("a") * "banana".find("n"). :: 6
+في Python، قيمة "banana".replace("na", "").count("a"). :: 1
+في Python، قيمة len("Sara,Omar,Lina".replace(",", "")). :: 12
+في Python، قيمة "Sara,Omar,Lina".split(",")[1][::-1].upper(). :: 'RAMO'
+في Python، قيمة "Sara Omar Lina".split()[1] + "Sara Omar Lina".split()[2][0]. :: 'OmarL'
+في Python، قيمة "-".join("2024-11-29".split("-")).replace("-", "/"). :: '2024/11/29'
+في Python، قيمة int("2024-11-29".split("-")[2]) - int("2024-11-29".split("-")[1]). :: 18
+في Python، قيمة "hello world".split()[1][::-1].upper(). :: 'DLROW'
+في Python، قيمة "  Hello World  ".strip().lower().replace("world", "Python"). :: 'hello Python'
+في Python، قيمة len("  Hello World  ") - len("  Hello World  ".strip()). :: 4
+في Python، قيمة "Hello World".lower().count("l") + "Hello World".find("W"). :: 9
+في Python، قيمة "10" + str(int("10") + 10). :: '1020'
+في Python، ما يطبعه برنامج عدّ أحرف العلة في المقرر عندما يكتب المستخدم "AUDIO". :: Vowels: 4
+في Python، ما يطبعه برنامج عدّ أحرف العلة في المقرر للكلمة "Engineering" إذا حُذف استدعاء .lower(). :: Vowels: 4
+في Python، ما تطبعه الشيفرة word = "cat"; word = word[::-1] + word; print(word). :: taccat
+في Python، ما تطبعه الشيفرة s = "abc"; t = s.upper(); s = s + t; print(s). :: abcABC
+في Python، قيمة int(str(12) + str(34)) + 1. :: 1235
+في Python، قيمة float("2.5") + int("3"). :: 5.5
+في Python، ما تطبعه الشيفرة s = "abc"; t = s; s = s + "d"; print(t). :: abc
+في Python، ما يطبعه برنامج عدّ أحرف العلة في المقرر عندما يكتب المستخدم "Why". :: Vowels: 0
+في Python، ما يطبعه برنامج عدّ أحرف العلة في المقرر عندما يكتب المستخدم "Queue". :: Vowels: 4
+في Python، قيمة "Python".find("th") + "Python".count("o") + len("Py"). :: 5
+في Python، قيمة "-".join("a b c".split()).upper(). :: 'A-B-C'
+في Python، قيمة "Mississippi".find("ss") + "Mississippi".count("ss"). :: 4
+في Python، قيمة "Sara,Omar,Lina".split(",")[-1][::-1]. :: 'aniL'
+في Python، قيمة len(" & ".join(["Sara", "Omar", "Lina"])). :: 18
+في Python، قيمة "Mississippi"[::-1].find("ss"). :: 4
+في Python، قيمة "racecar"[:3] == "racecar"[::-1][:3]. :: True
+في Python، قيمة "abc"[-1:] + "abc"[:-1]. :: 'cab'
+في Python، قيمة "rotate"[2:] + "rotate"[:2]. :: 'tatero'
+في Python، قيمة "Engineering".lower().count("e") + "Engineering".count("n"). :: 6
+في Python، قيمة "noon"[::-1] == "noon" and "noon".count("o") == 2. :: True
+في Python، قيمة f"{10/4:.1f}". :: '2.5'
+في Python، قيمة f"{2/3:.3f}". :: '0.667'
+في Python، قيمة chr(ord("A")) + chr(66) + "C".lower(). :: 'ABc'
+في Python، ما تطبعه الشيفرة for ch in "abc": print(ch.upper(), end="")، ثم print("!"). :: ABC!
+في Python، قيمة total بعد total = 0، ثم for ch in "a1b2": if ch in "0123456789": total += int(ch). :: 3
+في Python، قيمة "Sara"[0] + "Omar"[0] + "Lina"[0]. :: 'SOL'
+في Python، قيمة str(3.0) + str(3). :: '3.03'
+في Python، قيمة "x=5".split("=")[1] + "0". :: '50'
+في Python، قيمة int("x=5".split("=")[1]) * 2. :: 10
+في Python، قيمة "engineering".upper().count("E") - "engineering".count("g"). :: 1

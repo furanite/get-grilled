@@ -1,0 +1,261 @@
+# Urdu for cs1-2-elementary.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: CS1: ابتدائی پروگرامنگ
+## 100
+Java میں متغیر، میتھڈ یا کلاس کو دیا جانے والا نام، جو حروف، ہندسوں، underscore اور ڈالر کے نشان سے بنتا ہے۔ :: Identifier (شناخت کنندہ)
+Java میں identifier اس قسم کے حرف سے شروع نہیں ہو سکتا۔ :: ہندسہ
+حرف کے علاوہ وہ دو علامات جن سے Java کا identifier شروع ہو سکتا ہے۔ :: Underscore (_) اور ڈالر کا نشان ($)
+class، int اور public جیسے الفاظ جو Java میں identifier کے طور پر استعمال نہیں ہو سکتے۔ :: محفوظ الفاظ (Reserved words / keywords)
+true اور false کے علاوہ یہ تیسرا literal لفظ بھی Java میں identifier نہیں بن سکتا۔ :: null
+Java پروگرام میں میموری کی نام والی جگہ جس کی قدر پروگرام چلتے وقت بدل سکتی ہے۔ :: متغیر (Variable)
+Java کی وہ primitive type جو بطورِ default مکمل اعداد کے لیے استعمال ہوتی ہے۔ :: int
+Java کی وہ primitive type جو بطورِ default اعشاری اعداد کے لیے استعمال ہوتی ہے۔ :: double
+Java کی وہ primitive type جو 'A' جیسا ایک حرف رکھتی ہے۔ :: char
+x = 1; کی شکل والا Java بیان جو متغیر میں قدر محفوظ کرتا ہے۔ :: Assignment statement (تفویض کا بیان)
+Java میں assignment operator کے طور پر استعمال ہونے والی علامت۔ :: = (برابر کا نشان)
+Java کا وہ کلیدی لفظ جو متغیر کو constant بنا دیتا ہے۔ :: final
+Java میں نام والی قدر جو ایک بار طے ہونے کے بعد نہیں بدلتی، جیسے final double PI = 3.14159;۔ :: Constant (مستقل)
+Java میں computeArea جیسے متغیرات کے نام کا انداز: پہلا لفظ چھوٹے حروف میں، اگلے الفاظ کا پہلا حرف بڑا۔ :: Camel case (lower camel case)
+Java کے نام رکھنے کے اصولوں میں ComputeArea جیسے کلاس نام کیسے لکھے جاتے ہیں؟ :: ہر لفظ کا پہلا حرف بڑا
+Java کے نام رکھنے کے اصولوں میں MAX_VALUE جیسے constant نام کیسے لکھے جاتے ہیں؟ :: تمام حروف بڑے، الفاظ underscore سے جڑے
+Java کا وہ operator جو تقسیم کا باقی دیتا ہے۔ :: % (باقی / remainder)
+Java میں 5 / 2 کی قدر۔ :: 2
+Java میں 5 % 2 کی قدر۔ :: 1
+Java میں 5.0 / 2 کی قدر۔ :: 2.5
+Java میں ایک int کو دوسرے int پر تقسیم کرنا، جس سے کسری حصہ ختم ہو جاتا ہے، کہلاتا ہے۔ :: Integer division (عددی تقسیم)
+Java کا operator ++ جو متغیر میں 1 جمع کرتا ہے۔ :: Increment operator
+Java کا operator -- جو متغیر سے 1 گھٹاتا ہے۔ :: Decrement operator
+java.util کی وہ Java کلاس جو کی بورڈ سے ان پٹ پڑھنے کے لیے استعمال ہوتی ہے۔ :: Scanner
+Java میں کی بورڈ سے int پڑھنے والا Scanner میتھڈ۔ :: nextInt()
+Java میں کی بورڈ سے double پڑھنے والا Scanner میتھڈ۔ :: nextDouble()
+وہ آبجیکٹ جو new Scanner(...) کو دیا جاتا ہے تاکہ Java پروگرام کی بورڈ سے پڑھے۔ :: System.in
+Java میں کوڈ میں براہِ راست لکھی گئی مستقل قدر، جیسے 34 یا 5.0۔ :: Literal
+Java کے integer literal کے آخر میں لگنے والا حرف جو اسے long بنا دیتا ہے۔ :: L
+Java کے اعشاری literal کے آخر میں لگنے والا حرف جو اسے float بنا دیتا ہے۔ :: F (یا f)
+Java کا وہ میتھڈ جو طاقت (exponent) کے لیے استعمال ہوتا ہے، جیسے 2 کی طاقت 3۔ :: Math.pow
+Java میں System.out.println(Math.pow(2, 3)) کا آؤٹ پٹ۔ :: 8.0
+Java کی سب سے چھوٹی integer type، صرف 8 بٹ۔ :: byte
+Java کی وہ integer type جو 16 بٹ استعمال کرتی ہے۔ :: short
+Java کی وہ integer type جو 64 بٹ استعمال کرتی ہے۔ :: long
+Java کی وہ floating-point type جو 32 بٹ استعمال کرتی ہے۔ :: float
+Java کے int میں کتنے بٹ ہوتے ہیں؟ :: 32
+Java کے double میں کتنے بٹ ہوتے ہیں؟ :: 64
+Java میں کسی قدر کو ایک type سے دوسری میں بدلنا، جیسے (int)3.9۔ :: Type casting
+Java میں (int)3.9 کی قدر۔ :: 3
+Java کے operators +=، -=، *=، /= اور %= کا نام۔ :: Augmented (compound) assignment operators
+Java میں x += 3 اس کا مختصر روپ ہے۔ :: x = x + 3
+float اور double میں سے Java کی وہ type جس کی قدریں زیادہ درست ہیں۔ :: double
+Java بطورِ default اعشاری literal جیسے 5.0 کو کون سی type دیتی ہے؟ :: double
+Java کا میتھڈ System.___ یکم جنوری 1970 GMT کی آدھی رات سے اب تک کا وقت ملی سیکنڈ میں دیتا ہے۔ :: currentTimeMillis
+ایک سیکنڈ میں ملی سیکنڈ کی تعداد، جو System.currentTimeMillis() کو بدلتے وقت استعمال ہوتی ہے۔ :: 1000
+وہ غلطی جب Java میں int کا حساب محفوظ ہونے کے لیے بہت بڑا ہو کر پلٹ جائے۔ :: Integer overflow
+اعشاری اعداد کے بالکل درست محفوظ نہ ہونے سے پیدا ہونے والی غلطی، جیسے Java میں 1.0 - 0.9۔ :: Round-off error (گول کرنے کی غلطی)
+Scanner کلاس استعمال کرنے کے لیے فائل کے شروع میں لکھا جانے والا Java بیان۔ :: import java.util.Scanner;
+Java میں int x; لکھنا، جو قدر ملنے سے پہلے متغیر بناتا ہے، یہ کہلاتا ہے۔ :: متغیر کا اعلان (Declaration)
+Java میں متغیر کا اعلان اور اس کی پہلی قدر ایک ہی قدم میں دینا، جیسے int year = 1435;۔ :: Initialization (اعلان کے ساتھ ابتدائی قدر)
+## 200
+Java میں 17 / 5 کی قدر۔ :: 3
+Java میں 17 % 5 کی قدر۔ :: 2
+Java میں 10 / 4.0 کی قدر۔ :: 2.5
+Java میں 1234 % 10 کی قدر، جو آخری ہندسہ دیتی ہے۔ :: 4
+Java میں 1234 / 100 کی قدر۔ :: 12
+Java میں کسی جفت عدد کا % 2 ہمیشہ یہ دیتا ہے۔ :: 0
+Java میں کسی مثبت طاق عدد کا % 2 ہمیشہ یہ دیتا ہے۔ :: 1
+Java میں System.out.println(Math.pow(4, 0.5)) کا آؤٹ پٹ۔ :: 2.0
+Java میں System.out.println(Math.pow(2.5, 2)) کا آؤٹ پٹ۔ :: 6.25
+Java میں System.out.println(Math.pow(2, 10)) کا آؤٹ پٹ۔ :: 1024.0
+کیا 2ndValue ایک جائز Java identifier ہے؟ :: نہیں، یہ ہندسے سے شروع ہوتا ہے
+کیا $total ایک جائز Java identifier ہے؟ :: ہاں
+کیا _count ایک جائز Java identifier ہے؟ :: ہاں
+کیا my-name ایک جائز Java identifier ہے؟ :: نہیں، hyphen کی اجازت نہیں
+کیا class ایک جائز Java identifier ہے؟ :: نہیں، یہ محفوظ لفظ ہے
+Java میں int x = 5; x *= 3; کے بعد x کی قدر۔ :: 15
+Java میں int x = 20; x /= 6; کے بعد x کی قدر۔ :: 3
+Java میں int x = 7; x %= 4; کے بعد x کی قدر۔ :: 3
+Java میں int x = 10; x -= 4; کے بعد x کی قدر۔ :: 6
+Java میں int i = 3; i++; کے بعد i کی قدر۔ :: 4
+Java میں int j = 3; j--; کے بعد j کی قدر۔ :: 2
+Java میں متغیر سے پہلے لکھا جانے والا ++ operator، جیسے ++i۔ :: Preincrement
+Java میں متغیر کے بعد لکھا جانے والا ++ operator، جیسے i++۔ :: Postincrement
+Java میں (double)5 / 2 کی قدر۔ :: 2.5
+Java میں (int)7.99 کی قدر۔ :: 7
+int کو خود بخود double میں بدلنے کے لیے Java کی اصطلاح، جیسے double d = 3;۔ :: Widening (implicit casting)
+cast کے ذریعے double کو int میں بدلنے کے لیے Java کی اصطلاح، جیسے (int)3.0۔ :: Narrowing (explicit casting)
+Java میں (int)3.9 میں کسری حصے کا کیا ہوتا ہے؟ :: کاٹ دیا جاتا ہے (truncate)
+Java میں double d = 3; کے بعد d کی قدر۔ :: 3.0
+جب binary operator کا ایک operand، double اور دوسرا int ہو تو Java کا قاعدہ۔ :: int کو double میں بدل دیا جاتا ہے
+Java کے byte کی حد۔ :: −128 سے 127
+Java کا int زیادہ سے زیادہ کتنی قدر رکھ سکتا ہے؟ :: 2,147,483,647 (2^31 − 1)
+Java کا int کم سے کم کتنی قدر رکھ سکتا ہے؟ :: −2,147,483,648 (−2^31)
+Java میں scientific notation والے literal 1.23456e+2 کی قدر۔ :: 123.456
+Java میں scientific notation والے literal 1.23456e-2 کی قدر۔ :: 0.0123456
+Java میں System.out.println(1e3) کا آؤٹ پٹ۔ :: 1000.0
+وہ Java بیان جو int constant SIZE کو 3 کے برابر declare کرتا ہے۔ :: final int SIZE = 3;
+Java میں رداس 20 کے لیے radius * radius * 3.14159 سے نکلنے والا رقبہ۔ :: 1256.636
+Java میں 2 + 3 * 4 - 6 / 2 کی قدر۔ :: 11
+Java میں operators *، / اور % کی ترجیح ان دو سے زیادہ ہے۔ :: + اور − (جمع اور تفریق)
+Java میں * اور / جیسے برابر ترجیح والے operators کس سمت میں حل ہوتے ہیں؟ :: بائیں سے دائیں
+Java میں 500 / 60 استعمال کرتے ہوئے 500 سیکنڈ میں مکمل منٹ۔ :: 8
+Java میں 500 % 60 استعمال کرتے ہوئے 500 سیکنڈ میں بچنے والے سیکنڈ۔ :: 20
+آج ہفتہ ہے، یعنی دن نمبر 6 جبکہ اتوار 0 ہے۔ Java میں (6 + 10) % 7 سے ملنے والا دن نمبر۔ :: 2 (منگل)
+Java میں long پڑھنے والا Scanner میتھڈ۔ :: nextLong()
+Java میں float پڑھنے والا Scanner میتھڈ۔ :: nextFloat()
+Java میں 10 % 3 * 2 کی قدر۔ :: 2
+سافٹ ویئر بنانے کے عمل کا پہلا مرحلہ، جس میں لکھا جاتا ہے کہ پروگرام کو کیا کرنا ہے۔ :: Requirements specification (ضروریات کی وضاحت)
+سافٹ ویئر بنانے کے عمل کا آخری مرحلہ، جس میں اجرا کے بعد پروگرام کو اپ ڈیٹ اور بہتر کیا جاتا ہے۔ :: Maintenance (دیکھ بھال)
+Java میں 5 / 2 * 2.0 کی قدر۔ :: 4.0
+## 300
+Java میں 1 / 2 + 1 / 2.0 کی قدر۔ :: 0.5
+Java میں 5 / 2 * 1.0 کی قدر۔ :: 2.0
+Java میں 1.0 * 5 / 2 کی قدر۔ :: 2.5
+Java میں (double)(5 / 2) کی قدر۔ :: 2.0
+Java میں 3 / 4 * 2.0 کی قدر۔ :: 0.0
+Java میں 3.0 * 2 / 4 کی قدر۔ :: 1.5
+Java میں 7 / 2 + 7 % 2 کی قدر۔ :: 4
+Java میں 1234 / 10 % 10 کی قدر، جو دہائی کا ہندسہ دیتی ہے۔ :: 3
+Java میں int sum = 0; sum += 4.5; کے بعد sum کی قدر۔ :: 4
+Java میں بیان int sum = 0; sum += 4.5; دراصل اس طرح انجام پاتا ہے۔ :: sum = (int)(sum + 4.5);
+Java میں int i = 10; int k = 10 * i++; کے بعد k کی قدر۔ :: 100
+Java میں int i = 10; int k = 10 * ++i; کے بعد k کی قدر۔ :: 110
+Java میں int i = 10; int k = 10 * i++; کے بعد i کی قدر۔ :: 11
+Java میں int x = 5; x *= 2 + 3; کے بعد x کی قدر۔ :: 25
+Java میں int x = 10; x -= 3 - 1; کے بعد x کی قدر۔ :: 8
+Java میں int x = 5 / 2.0; کمپائل کیوں نہیں ہوتا؟ :: Possible lossy conversion from double to int (قدر ضائع ہونے کا خطرہ)
+Java میں byte b = 1000; کمپائل کیوں نہیں ہوتا؟ :: 1000 بہت بڑا ہے، byte میں نہیں سماتا
+Java میں float f = 5.0; کمپائل کیوں نہیں ہوتا؟ :: 5.0 ایک double ہے؛ 5.0f لکھیں یا cast کریں
+Java میں System.out.println(1.0 / 3.0) کا آؤٹ پٹ۔ :: 0.3333333333333333 (سولہ بار 3)
+Java میں System.out.println(1.0F / 3.0F) کا آؤٹ پٹ۔ :: 0.33333334
+Java میں System.out.println(10 / 3.0) کا آؤٹ پٹ۔ :: 3.3333333333333335
+Java میں System.out.println(1.0 - 0.9) کا آؤٹ پٹ۔ :: 0.09999999999999998
+Java میں System.out.println(0.1 + 0.2) کا آؤٹ پٹ۔ :: 0.30000000000000004
+Java میں System.out.println(Math.pow(2.5, -2)) کا آؤٹ پٹ۔ :: 0.16
+Java میں System.out.println(Math.pow(9, 0.5)) کا آؤٹ پٹ۔ :: 3.0
+Java میں int value = 2147483647 + 1; سے محفوظ ہونے والی قدر۔ :: −2147483648
+Java میں (5.0 / 9) * (212 - 32) سے نکالی گئی 212 فارن ہائیٹ کی سیلسیس قدر۔ :: 100.0
+Java میں celsius = (5 / 9) * (fahrenheit - 32); میں خرابی۔ :: 5 / 9 عددی تقسیم ہے، اس لیے یہ 0 ہے
+Java کا تبدیلی کا قاعدہ: اگر کوئی operand، double یا float نہ ہو مگر ایک long ہو تو دوسرا یہ بن جاتا ہے۔ :: long
+Java کا تبدیلی کا قاعدہ: اگر کوئی operand، double، float یا long نہ ہو تو دونوں operands یہ بن جاتے ہیں۔ :: int
+Java میں byte i = 100; long k = i * 3 + 4; کے بعد k کی قدر۔ :: 304
+Java میں byte i = 100; long k = i * 3 + 4; double d = i * 3.1 + k / 2; کے بعد d کی قدر۔ :: 462.0
+Java میں 11.853 سیلز ٹیکس کو (int)(tax * 100) / 100.0 سے دو اعشاریہ تک رکھنے پر نتیجہ۔ :: 11.85
+Java میں / اور % استعمال کر کے کل 3725 سیکنڈ کو گھنٹے:منٹ:سیکنڈ کی صورت میں دکھائیں۔ :: 1:2:5
+Java میں ms / 1000 / 60 سے نکالے گئے 1,000,000 ملی سیکنڈ میں مکمل منٹ۔ :: 16
+Java میں ms / 1000 % 60 سے نکالے گئے 1,000,000 ملی سیکنڈ میں بچنے والے سیکنڈ۔ :: 40
+آج ہفتہ ہے، یعنی دن نمبر 6 جبکہ اتوار 0 ہے۔ Java میں (6 + 100) % 7 سے ملنے والا دن نمبر۔ :: 1 (پیر)
+ریاضی کے فارمولے (3 + 4x) / 5 کا Java اظہار (expression)۔ :: (3 + 4 * x) / 5
+Java میں 20 / 3 % 4 کی قدر۔ :: 2
+Java میں (2 + 3) * 4 % 7 کی قدر۔ :: 6
+Java میں 10 / 4 * 4 + 10 % 4 کی قدر۔ :: 10
+Java میں 5 + 5 / 2 کی قدر۔ :: 7
+Java میں -3 + 4 * 5 % 3 کی قدر۔ :: −1
+Java کے انداز میں ترجیحی long-literal لاحقہ، کیونکہ چھوٹا حرف ہندسہ 1 جیسا دکھتا ہے۔ :: بڑا L
+Java میں double interestRate = 0.05; double interest = interestrate * 45; میں غلطی۔ :: interestrate کا اعلان نہیں ہوا (Java چھوٹے بڑے حروف میں فرق کرتی ہے)
+Java میں int y; System.out.println(y); کے لیے کمپائلر کا ایرر۔ :: Variable y might not have been initialized
+Java میں final int SIZE = 3; SIZE = 4; سے کیا ہوتا ہے؟ :: کمپائل ایرر: final متغیر کو قدر نہیں دی جا سکتی
+ایک Java پروگرام میں ہر ان پٹ کے لیے نیا Scanner(System.in) بنانا کیوں غلط طریقہ ہے؟ :: غیر ضروری ان پٹ آبجیکٹ؛ ایک Scanner کافی ہے
+1970 کا وہ واقعہ جو بتاتا ہے کہ Java کا System.currentTimeMillis() یکم جنوری 1970 سے کیوں گنتا ہے۔ :: Unix کا باقاعدہ تعارف (Unix epoch)
+Java میں literal 12.5e1 کی قدر۔ :: 125.0
+Java میں literal 2e-3 کی قدر۔ :: 0.002
+## 400
+Java میں int i = 5; int k = ++i + i; کے بعد k کی قدر۔ :: 12
+Java میں int i = 5; int k = i++ + i; کے بعد k کی قدر۔ :: 11
+Java میں -7 % 3 کی قدر۔ :: −1
+Java میں 7 % -3 کی قدر۔ :: 1
+Java میں -17 % 5 کی قدر۔ :: −2
+Java میں -7 / 2 کی قدر۔ :: −3
+Java میں 5.5 % 2 کی قدر۔ :: 1.5
+Java میں (int)-3.9 کی قدر۔ :: −3
+Java میں (int)(12.7 + 0.5) کی قدر، جو آدھا جمع کر کے گول کرنے کی ترکیب ہے۔ :: 13
+Java میں System.out.println(1.0 - 0.1 - 0.1 - 0.1 - 0.1 - 0.1) کا آؤٹ پٹ۔ :: 0.5000000000000001
+Java میں System.out.println(3 * 0.1) کا آؤٹ پٹ۔ :: 0.30000000000000004
+Java میں Integer.MIN_VALUE - 1 کی قدر۔ :: 2147483647
+Java میں (byte)200 کی قدر۔ :: −56
+Java میں (byte)128 کی قدر۔ :: −128
+Java میں System.out.println(5.0 / 0) کا آؤٹ پٹ۔ :: Infinity
+Java میں System.out.println(-5.0 / 0) کا آؤٹ پٹ۔ :: -Infinity
+Java میں System.out.println(0.0 / 0) کا آؤٹ پٹ۔ :: NaN
+Java میں int تقسیم 5 / 0 چلنے پر کیا ہوتا ہے؟ :: ArithmeticException: / by zero
+Java میں 1 / 3 * 3 کی قدر۔ :: 0
+Java میں 1.0 / 3 * 3 کی قدر۔ :: 1.0
+Java میں Math.pow(9, 1 / 2) کی قدر۔ :: 1.0
+Java میں Math.pow(9, 1 / 2) کی قدر 3.0 کی بجائے 1.0 کیوں آتی ہے؟ :: 1 / 2 عددی تقسیم ہے (0)، اس لیے یہ 9 کی طاقت 0 ہے
+Java میں (5.0 / 9) * (100 - 32) سے نکالی گئی 100 فارن ہائیٹ کی سیلسیس قدر۔ :: 37.77777777777778
+Java میں 1 / 2 * 4.0 کی قدر۔ :: 0.0
+بغیر لاحقے کے لکھے گئے long l = 2147483648; کے لیے Java کمپائلر کا ایرر۔ :: Integer number too large
+Java میں short s = 10; s = s + 5; کمپائل کیوں نہیں ہوتا جبکہ s += 5; چل جاتا ہے؟ :: s + 5 ایک int ہے؛ += خود بخود واپس short میں cast کرتا ہے
+Java میں int i = 3; i += i++ * 2; کے بعد i کی قدر۔ :: 9
+Java میں int i = 5; int j = i-- - --i; کے بعد j کی قدر۔ :: 2
+Java میں int i = 5; int j = i-- - --i; کے بعد i کی قدر۔ :: 3
+Java میں hexadecimal literal 0x1F کی اعشاری قدر۔ :: 31
+Java میں binary literal 0b1111 کی اعشاری قدر۔ :: 15
+Java میں صفر سے شروع ہونے والے literal 017 کی اعشاری قدر۔ :: 15 (یہ octal ہے)
+Java 7 کی وہ خصوصیت جس سے دس لاکھ کو 1_000_000 لکھا جا سکتا ہے۔ :: عددی literals میں underscores
+Java میں hexadecimal integer literal کا سابقہ (prefix)۔ :: 0x (یا 0X)
+Java میں binary integer literal کا سابقہ (prefix)۔ :: 0b (یا 0B)
+Java کا long زیادہ سے زیادہ کتنی قدر رکھ سکتا ہے؟ :: 9,223,372,036,854,775,807 (2^63 − 1)
+Java میں System.out.println(1000000 * 1000000) کا آؤٹ پٹ۔ :: −727379968
+Java میں System.out.println(1000000L * 1000000) کا آؤٹ پٹ۔ :: 1000000000000
+Java 2 کے بعد سے، کیا اکیلا x + 1; ایک جائز Java بیان ہے؟ :: نہیں، کمپائل ایرر "not a statement"
+Java کے short کی حد۔ :: −32,768 سے 32,767
+Java میں دو byte قدریں جمع کرنے پر نتیجے کی type۔ :: int
+Java میں (int)(4.35 * 100) کی قدر۔ :: 434
+Java میں (int)(4.35 * 100) کی قدر 434 کیوں آتی ہے؟ :: 4.35 * 100 دراصل 434.99999999999994 ہے، اور cast کسر کاٹ دیتا ہے
+Java میں System.out.println(Math.pow(2, 0.5)) کا آؤٹ پٹ۔ :: 1.4142135623730951
+Java میں System.out.println(Math.pow(0, 0)) کا آؤٹ پٹ۔ :: 1.0
+4 تقسیم 3(r + 34)، منفی 9(a + bc) کا Java اظہار۔ :: 4 / (3 * (r + 34)) - 9 * (a + b * c)
+Liang کے Java موجودہ وقت والے پروگرام میں، totalHours سے موجودہ GMT گھنٹہ دینے والا اظہار۔ :: totalHours % 24
+Liang کے Java موجودہ وقت والے پروگرام میں، totalSeconds سے موجودہ سیکنڈ دینے والا اظہار۔ :: totalSeconds % 60
+Java میں 1.0 * 7 / 2 اور 7 / 2 * 1.0 کی قدریں، جوڑی کی صورت میں۔ :: 3.5 اور 3.0
+Java میں (4 + 4) / 4 * 2 کی قدر۔ :: 4
+Java میں int x = 7; x /= 2; x *= 2; کے بعد x کی قدر۔ :: 6
+## 500
+Java میں int a = 2; a = a++; کے بعد a کی قدر۔ :: 2
+Java میں int i = 1; i = i++ + ++i; کے بعد i کی قدر۔ :: 4
+Java میں float f = 1.1f; double d = f; System.out.println(d); کا آؤٹ پٹ۔ :: 1.100000023841858
+Java میں (int)Math.pow(2, 31) کی قدر۔ :: 2147483647
+Java میں (int)Math.pow(2, 31) کی قدر −2147483648 کی بجائے 2147483647 کیوں ہے؟ :: بہت بڑے double کو int میں cast کرنے پر وہ Integer.MAX_VALUE پر رک جاتا ہے
+Java میں (int)1e10 کی قدر۔ :: 2147483647
+Java میں (byte)(127 + 1) کی قدر۔ :: −128
+Java میں -5.5 % 2 کی قدر۔ :: −1.5
+Java میں 17 % -5 کی قدر۔ :: 2
+Java میں System.out.println(Math.pow(-8, 1.0 / 3)) کا آؤٹ پٹ۔ :: NaN
+Java میں System.out.println(0.1f + 0.2f) کا آؤٹ پٹ۔ :: 0.3
+Java میں int x = 5; System.out.println(x++ + ++x); کا آؤٹ پٹ۔ :: 12
+Java میں int x = 5; x = x++ * 2 + x--; کے بعد x کی قدر۔ :: 16
+Java میں System.out.println(2147483647 + 1L) کا آؤٹ پٹ۔ :: 2147483648
+Java میں System.out.println(Integer.MAX_VALUE * 2) کا آؤٹ پٹ۔ :: −2
+Java میں long m = 24 * 60 * 60 * 1000 * 1000; System.out.println(m); کا آؤٹ پٹ۔ :: 500654080 (long بننے سے پہلے int overflow)
+Java میں long m = 24 * 60 * 60 * 1000 * 1000; کے overflow کا حل۔ :: پہلے literal کو long بنائیں: 24L * 60 * ...
+Java میں 7 / 2 * 2 + 7 % 2 * 0.5 کی قدر۔ :: 6.5
+Java میں System.out.println(1 / 0.0 - 1 / 0.0) کا آؤٹ پٹ۔ :: NaN
+Java میں double x = 0.1 * 3; System.out.println(x == 0.3); کا آؤٹ پٹ۔ :: false
+Java میں int sum = 10; sum -= 2.7; کے بعد sum کی قدر۔ :: 7
+Java میں int x = 7; x *= 1.5; کے بعد x کی قدر۔ :: 10
+Java میں int k = 1; k += (k += 1); کے بعد k کی قدر۔ :: 3
+Java میں int i = 0; i = i++ + i++ + i++; کے بعد i کی قدر۔ :: 3
+Java میں 0x10 + 010 + 0b10 کی قدر۔ :: 26
+Java میں System.out.println(5 / 2 + 5 % 2 + 5.0 / 2) کا آؤٹ پٹ۔ :: 5.5
+Java میں System.out.println(-7 / 2 * 2 + -7 % 2) کا آؤٹ پٹ۔ :: −7
+Java کے ints a اور b کے لیے، جب b صفر نہ ہو، a / b * b + a % b ہمیشہ یہ واپس دیتا ہے۔ :: a
+Java میں System.out.println(0.1 + 0.7) کا آؤٹ پٹ۔ :: 0.7999999999999999
+Java میں System.out.println(2.0 - 1.1) کا آؤٹ پٹ۔ :: 0.8999999999999999
+Java میں 3 + 4 * 2 / 3 % 2 کی قدر۔ :: 3
+Java میں 25 / 2 / 2.0 کی قدر۔ :: 6.0
+Java میں 25 / 2.0 / 2 کی قدر۔ :: 6.25
+Java میں long جمع float کے نتیجے کی type۔ :: float
+Java میں System.out.println(Long.MAX_VALUE + 1) کا آؤٹ پٹ۔ :: −9223372036854775808
+Java میں 10 / 3 * 3.0 + 10 % 3 کی قدر۔ :: 10.0
+Java میں System.out.println(1e308 * 10) کا آؤٹ پٹ۔ :: Infinity
+Java میں System.out.println(Math.pow(10, 2) / 3) کا آؤٹ پٹ۔ :: 33.333333333333336
+Java میں (int)(-2.6 + 0.5) کی قدر، جو دکھاتی ہے کہ آدھا جمع کر کے گول کرنے کی ترکیب منفی اعداد پر ناکام ہے۔ :: −2
+Java میں int x = 5; x = -x++ + 2; کے بعد x کی قدر۔ :: −3
+Java میں System.out.println(1 + 2 * 3 % 4 - 5 / 2) کا آؤٹ پٹ۔ :: 1
+Java میں byte b = 10; b *= 30; کے بعد b کی قدر۔ :: 44
+Java میں short s = 32767; s++; کے بعد s کی قدر۔ :: −32768
+Java میں int x = 9; x /= 2.5; کے بعد x کی قدر۔ :: 3
+Java میں 7.0 % 2.5 کی قدر۔ :: 2.0
+Java میں int k = ++i + i; کمپائل ہونے کے باوجود ناپسندیدہ کیوں ہے؟ :: یہ ایک ہی اظہار میں i کو بدلتا اور پڑھتا ہے، جو پڑھنے میں مشکل ہے
+Java میں System.out.println(1.0 - 0.1 * 9 == 0.1) کا آؤٹ پٹ۔ :: false
+Java میں 1.0 / 0 > Long.MAX_VALUE کی قدر۔ :: true
+Java میں int x = 2147483647; x++; System.out.println(x - 1); کا آؤٹ پٹ۔ :: 2147483647
+Java میں double d = 5 / 2 + 0.5; System.out.println(d); کا آؤٹ پٹ۔ :: 2.5
+Java میں int i = 2; int j = i++ * i++ * i++; کے بعد j کی قدر۔ :: 24

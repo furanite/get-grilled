@@ -1,0 +1,257 @@
+# Urdu for geen2211-3python-1-start.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Python: آغاز
+## 100
+Python کا وہ فنکشن جو اسکرین پر متن دکھاتا ہے۔ :: print()
+Python کا وہ فنکشن جو صارف کی ٹائپ کی ہوئی ایک لائن پڑھتا ہے۔ :: input()
+Python کا وہ فنکشن جو string کے حروف گنتا ہے۔ :: len()
+Python کا وہ فنکشن جو بتاتا ہے کہ variable میں کس قسم کی قدر ہے۔ :: type()
+Python سورس فائل کا extension۔ :: .py
+وہ پروگرام جو Python فائل پڑھ کر اسے لائن بہ لائن چلاتا ہے۔ :: Python انٹرپریٹر (interpreter)
+Python کمپائل کے مرحلے کے بغیر لائن بہ لائن چلتی ہے، اس لیے اسے اس قسم کی زبان کہتے ہیں۔ :: انٹرپریٹڈ (Interpreted)
+Python تقریباً انگریزی کی طرح پڑھی جاتی ہے، اس لیے اسے اس قسم کی زبان کہتے ہیں۔ :: اعلیٰ سطحی (High-level)
+Python میں variable کی type کبھی لکھنی نہیں پڑتی، اس لیے اسے یہ کہا جاتا ہے۔ :: ڈائنامکلی ٹائپڈ (Dynamically typed)
+ٹرمینل میں python ٹائپ کرنے پر ملنے والا Python کا انٹرایکٹو پرامپٹ۔ :: REPL
+Python REPL کے پرامپٹ پر نظر آنے والے تین حروف۔ :: >>>
+Python میں ایک لائن کا تبصرہ (comment) شروع کرنے والی علامت۔ :: #
+Python میں quotes کے اندر لکھا متن اس قسم کی قدر ہوتا ہے۔ :: string (str)
+Python میں 42 اور -7 جیسے پورے اعداد کی type۔ :: int
+Python میں 3.14 جیسے اعشاریہ والے اعداد کی type۔ :: float
+Python میں "Hello" جیسے متن کی type۔ :: str
+Python میں True اور False قدروں کی type۔ :: bool
+Python کی دو Boolean قدریں، بالکل درست ہجے کے ساتھ۔ :: True اور False
+Python میں وہ علامت جو block کے آغاز کو ظاہر کرتی ہے، جیسے if لائن کے آخر میں۔ :: کولن (:)
+Python کورس ہر indent سطح کے لیے کتنی spaces تجویز کرتا ہے؟ :: 4
+Python میں کون سی چیز بتاتی ہے کہ کون سی لائنیں block کے اندر ہیں؟ :: Indentation (حاشیہ)
+پروگرام چلتے وقت Python ان نوٹس کو نظر انداز کر دیتی ہے۔ :: تبصرے (Comments)
+Python کورس کا تجویز کردہ نام رکھنے کا انداز، جیسے student_name۔ :: snake_case
+Python میں constant ظاہر کرنے کے لیے نام رکھنے کا رواج۔ :: ALL_CAPS نام
+Python میں variable یا فنکشن کو دیا گیا نام۔ :: شناخت کنندہ (Identifier)
+Python میں if، for یا class جیسا لفظ جو نام کے طور پر استعمال نہیں ہو سکتا۔ :: کلیدی لفظ (Keyword / reserved word)
+Python میں پہلی بار x = 5 لکھنے سے x کے ساتھ یہ ہوتا ہے۔ :: variable بن جاتا ہے (اسے 5 ملتا ہے)
+Python میں اس کوڈ کا آؤٹ پٹ: print("Hello, world!") :: Hello, world!
+Python میں اس کوڈ کا آؤٹ پٹ: print(len("Ada")) :: 3
+Python میں اس کوڈ کا آؤٹ پٹ: print(10 > 20) :: False
+Python میں اس کوڈ کا آؤٹ پٹ: print(3 == 3) :: True
+Python میں اس کوڈ کا آؤٹ پٹ: print(type(42)) :: <class 'int'>
+Python میں اس کوڈ کا آؤٹ پٹ: print(type(3.14)) :: <class 'float'>
+Python میں اس کوڈ کا آؤٹ پٹ: print(type("hi")) :: <class 'str'>
+Python میں اس کوڈ کا آؤٹ پٹ: print(type(True)) :: <class 'bool'>
+Python میں اس کوڈ کا آؤٹ پٹ: print(2 + 3) :: 5
+Python میں اس کوڈ کا آؤٹ پٹ: print("Ada" + " Lovelace") :: Ada Lovelace
+Python میں formatted string بنانے کے لیے کھلنے والے quote سے پہلے لگایا جانے والا حرف۔ :: f
+Python میں f-string کے اندر variable کو رکھنے والی بریکٹیں۔ :: Curly braces { }
+Python میں input() ہمیشہ کس type کی قدر واپس کرتا ہے؟ :: str (متن)
+Python میں پورا عدد حاصل کرنے کے لیے input() کے گرد لپیٹا جانے والا فنکشن۔ :: int()
+Python میں اعشاری عدد حاصل کرنے کے لیے input() کے گرد لپیٹا جانے والا فنکشن۔ :: float()
+Python کورس کی تجویز کردہ دو مفت آن لائن جگہیں جہاں کچھ انسٹال کیے بغیر Python چلائی جا سکتی ہے۔ :: Google Colab اور replit.com
+Python کورس میں مذکور دو مکمل ایڈیٹر، جن میں run بٹن اور syntax highlighting ہوتی ہے۔ :: VS Code اور IDLE
+Python میں ٹرمینل سے program.py نامی فائل چلانے کی کمانڈ۔ :: python program.py
+Python کی بڑی standard library کے بارے میں اس کا نعرہ: "Batteries ___." :: Included
+Python ایک ہی فائل کو ہر آپریٹنگ سسٹم پر چلا لیتی ہے، اس لیے اسے یہ کہتے ہیں۔ :: پورٹیبل (Portable)
+کیا Python میں speed اور Speed ایک ہی variable ہیں؟ :: نہیں (Python حروف کے چھوٹے بڑے ہونے میں فرق کرتی ہے)
+Python کا وہ فنکشن جو کسی حرف کا character code دیتا ہے۔ :: ord()
+Python کا وہ فنکشن جو کسی code کا حرف دیتا ہے۔ :: chr()
+## 200
+Python میں اس کوڈ کا آؤٹ پٹ: print(ord("A")) :: 65
+Python میں اس کوڈ کا آؤٹ پٹ: print(chr(66)) :: B
+Python میں print(chr(67)) کا آؤٹ پٹ؛ یہ code chr(66) = "B" سے ایک آگے ہے۔ :: C
+Python میں اس کوڈ کا آؤٹ پٹ: print(type(-7)) :: <class 'int'>
+Python میں اس کوڈ کا آؤٹ پٹ: print(len("Hello")) :: 5
+Python میں اس کوڈ کا آؤٹ پٹ: print(len("")) :: 0
+Python میں اس کوڈ کا آؤٹ پٹ: print(len("C")) :: 1
+Python میں اس کوڈ کا آؤٹ پٹ: print(5 / 2) :: 2.5
+Python میں اس کوڈ کا آؤٹ پٹ: print(type(2.0)) :: <class 'float'>
+Python میں اس کوڈ کا آؤٹ پٹ: print(type("42")) :: <class 'str'>
+Python میں اس کوڈ کا آؤٹ پٹ: print("Hello", "Sara") :: Hello Sara
+Python میں اس کوڈ کا آؤٹ پٹ: print(1, 2, 3) :: 1 2 3
+Python میں اس کوڈ کا آؤٹ پٹ: a, b = 15, 23، پھر print(f"{a} + {b} = {a + b}") :: 15 + 23 = 38
+Python میں اس کوڈ کا آؤٹ پٹ: print(f"{19:.2f}") :: 19.00
+Python میں اس کوڈ کا آؤٹ پٹ: x = 4، پھر print(f"x is {x}") :: x is 4
+Python میں اس کوڈ کا آؤٹ پٹ: x = 5، پھر x = "hi"، پھر print(x) :: hi
+Python میں اس کوڈ کا آؤٹ پٹ: print(1_000_000) :: 1000000
+Python میں f-string کی وہ format spec جو عدد کو 2 اعشاری مقامات تک دکھاتی ہے۔ :: :.2f
+Python میں f-string کی وہ format spec جو عدد کو 1 اعشاری مقام تک دکھاتی ہے۔ :: :.1f
+کیا 2names ایک درست Python identifier ہے؟ :: نہیں (یہ عدد سے شروع ہوتا ہے)
+کیا _total ایک درست Python identifier ہے؟ :: ہاں
+کیا grade2 ایک درست Python identifier ہے؟ :: ہاں
+کیا sum-total ایک درست Python identifier ہے؟ :: نہیں (hyphen کی اجازت نہیں)
+کیا my var ایک درست Python identifier ہے؟ :: نہیں (اس میں space ہے)
+کیا class ایک درست Python identifier ہے؟ :: نہیں (یہ محفوظ کلیدی لفظ ہے)
+کیا max_speed ایک درست Python identifier ہے؟ :: ہاں
+Python identifier کو یا تو کسی حرف سے شروع ہونا چاہیے یا اس علامت سے۔ :: انڈر اسکور (_)
+پہلے حرف کے بعد Python identifier میں صرف یہ تین قسم کے حروف ہو سکتے ہیں۔ :: حروف، اعداد اور انڈر اسکور
+Python identifier کی لمبائی کی حد۔ :: کوئی حد نہیں
+Python میں وہ دو قسم کے quotes جن سے string بن سکتی ہے۔ :: سنگل ' اور ڈبل "
+Python میں ایک اکیلا حرف دراصل اس لمبائی کی string ہے۔ :: 1
+Python میں print() عام طور پر اپنے آؤٹ پٹ کے بعد کیا شامل کرتا ہے؟ :: نئی لائن
+Python میں print() کئی comma سے الگ قدروں کے درمیان کیا رکھتا ہے؟ :: ایک space
+Python میں کئی لائنوں پر پھیلا لمبا نوٹ رکھنے والے quotes۔ :: تین quotes (""" """)
+Python کورس کہتا ہے کہ تبصرے واضح "کیا" کی بجائے یہ بتائیں۔ :: کیوں (Why)
+Python میں وہ کلیدی لفظ جو constant کو بدلنے سے بچاتا ہے۔ :: کوئی نہیں (constant کا کوئی keyword نہیں؛ ALL_CAPS صرف رواج ہے)
+Python میں اعداد کے ہندسوں کو گروپ کرنے والا حرف، جیسے 299_792_458 میں۔ :: انڈر اسکور (_)
+Python میں int قدر کے ساتھ یہ کبھی نہیں ہوتا، چاہے وہ کتنی ہی بڑی ہو۔ :: Overflow
+Python میں حساب میں int اور float ملانے سے یہ type ملتی ہے۔ :: float
+Python میں indentation میں کن دو چیزوں کو کبھی نہیں ملانا چاہیے؟ :: spaces اور tabs
+Python میں error آنے پر پیغام اس چیز کی طرف اشارہ کرتا ہے۔ :: لائن نمبر
+Python میں print("Hello") کو مکمل پروگرام کے طور پر چلانے سے پہلے کتنی setup لائنیں درکار ہیں؟ :: کوئی نہیں
+Python کورس کے مطابق ایک حرفی نام صرف اس کے لیے ٹھیک ہے۔ :: کاؤنٹرز (Counters)
+Python میں age = int("20") کے بعد age کی قدر۔ :: 20 (ایک int)
+Python میں input("Your name: ") انتظار سے پہلے یہ متن دکھاتا ہے۔ :: Your name: (پرامپٹ)
+Python میں اس کوڈ کا آؤٹ پٹ: print("Next year you are", 19 + 1) :: Next year you are 20
+Python میں اس کوڈ کا آؤٹ پٹ: print("Sara", "Omar", "Lina") :: Sara Omar Lina
+Python میں اس کوڈ کا آؤٹ پٹ: print("5" + "5") :: 55
+Python میں اس کوڈ کا آؤٹ پٹ: print(int("5") + 5) :: 10
+Python میں اس کوڈ کا آؤٹ پٹ: print(float(7)) :: 7.0
+## 300
+Python میں اس کوڈ کا آؤٹ پٹ: print(2 ** 10) :: 1024
+Python میں اس کوڈ کا آؤٹ پٹ: print(2 ** 100) :: 1267650600228229401496703205376
+Python میں اس کوڈ کا آؤٹ پٹ: print(type(2 ** 100)) :: <class 'int'>
+Python میں اس کوڈ کا آؤٹ پٹ: print(type(2.5 + 4)) :: <class 'float'>
+Python میں اس کوڈ کا آؤٹ پٹ: print(type(10 > 3)) :: <class 'bool'>
+Python میں اس کوڈ کا آؤٹ پٹ: speed = 30، پھر speed = 30.0، پھر print(type(speed)) :: <class 'float'>
+Python میں اس کوڈ کا آؤٹ پٹ: print(ord("A") + 1) :: 66
+Python میں اس کوڈ کا آؤٹ پٹ: print(chr(65) + chr(66)) :: AB
+Python میں اس کوڈ کا آؤٹ پٹ: print(chr(65) + chr(68) + chr(65)) :: ADA
+Python میں اس کوڈ کا آؤٹ پٹ: print(len("Lina" + "Sara")) :: 8
+Python میں اس کوڈ کا آؤٹ پٹ: name = "Omar"، پھر print(name + "!", len(name)) :: Omar! 4
+Python میں اس کوڈ کا آؤٹ پٹ: print(len("Hello, engineers!")) :: 17
+Python میں اس کوڈ کا آؤٹ پٹ: print(len("hi there")) :: 8
+Python میں اس کوڈ کا آؤٹ پٹ: print(len("2026")) :: 4
+Python میں اس کوڈ کا آؤٹ پٹ: print(f"Average is {(15 + 23) / 2:.2f}") :: Average is 19.00
+Python میں اس کوڈ کا آؤٹ پٹ: print(f"{2.345:.1f}") :: 2.3
+Python میں اس کوڈ کا آؤٹ پٹ: print(f"{9.5:.2f}") :: 9.50
+Python میں اس کوڈ کا آؤٹ پٹ: x = 7.25، پھر print(f"{x * 2:.1f}") :: 14.5
+Python میں اس کوڈ کا آؤٹ پٹ: print(f"{7:.1f}") :: 7.0
+Python میں اس کوڈ کا آؤٹ پٹ: r = 2، پھر print(f"{3.14159 * r ** 2:.2f}") :: 12.57
+Python میں اس کوڈ کا آؤٹ پٹ: c = 36.6، پھر print(f"{c:.1f} C") :: 36.6 C
+Python میں اس کوڈ کا آؤٹ پٹ: name = "Omar"، پھر print(f"Hi {name}!") :: Hi Omar!
+Python میں اس کوڈ کا آؤٹ پٹ: print(f"{10 > 5}") :: True
+Python میں اس کوڈ کا آؤٹ پٹ: print(f"{len('Lina')} letters") :: 4 letters
+Python میں اس کوڈ کا آؤٹ پٹ: a, b = 6, 8، پھر print(f"{a} * {b} = {a * b}") :: 6 * 8 = 48
+Python میں اس کوڈ کا آؤٹ پٹ: print("Total:", 15 + 23) :: Total: 38
+Python میں اس کوڈ کا آؤٹ پٹ: x = 4 # explain، پھر print(x) :: 4
+Python میں اپنی الگ لائن پر لکھے # print("hi") کا آؤٹ پٹ۔ :: کچھ نہیں (یہ تبصرہ ہے)
+Python میں اس کوڈ کا آؤٹ پٹ: x = "5"، پھر x = 5، پھر print(type(x)) :: <class 'int'>
+Python میں اس کوڈ کا آؤٹ پٹ: print(type(7 / 2)) :: <class 'float'>
+Python میں print(float(input())) کا آؤٹ پٹ، اگر صارف 4 ٹائپ کرے۔ :: 4.0
+Python میں print(int(input()) + 10) کا آؤٹ پٹ، اگر صارف 32 ٹائپ کرے۔ :: 42
+Python میں اس کوڈ کا آؤٹ پٹ: print(len("Hi") == 2) :: True
+Python میں اس کوڈ کا آؤٹ پٹ: passed = True، پھر print(type(passed)) :: <class 'bool'>
+Python میں اس کوڈ کا آؤٹ پٹ: print(type(1_000)) :: <class 'int'>
+Python میں اس کوڈ کا آؤٹ پٹ: a, b = "Ada", 36، پھر print(a, b) :: Ada 36
+Python میں اس کوڈ کا آؤٹ پٹ: x = 10، پھر x = x + 5، پھر print(x) :: 15
+Python میں اس کوڈ کا آؤٹ پٹ: first = "Sara"، پھر last = "Ali"، پھر print(first + " " + last) :: Sara Ali
+Python میں print("2" + "3") اور print(2 + 3) کے آؤٹ پٹ۔ :: 23 اور 5
+Python میں اس کوڈ کا آؤٹ پٹ: print(type(len("Ada"))) :: <class 'int'>
+Python میں اس کوڈ کا آؤٹ پٹ: print(2 ** 5) :: 32
+Python میں اس کوڈ کا آؤٹ پٹ: x = 3، پھر x = x ** 2، پھر print(x) :: 9
+Python میں اس کوڈ کا آؤٹ پٹ: print(f"{5 / 2:.2f}") :: 2.50
+Python میں temperature = 25 ہو تو آؤٹ پٹ: if temperature > 30: کے نیچے indent کیا ہوا print("It is hot")، پھر بغیر indent کے print("Always runs")۔ :: Always runs
+Python میں print(int(input("n: ")) * 3) کا آؤٹ پٹ، اگر صارف 7 ٹائپ کرے (پرامپٹ شامل نہیں)۔ :: 21
+Python میں age = input() کے بعد صارف 20 ٹائپ کرے، پھر print(age + "1") کا آؤٹ پٹ۔ :: 201
+Python میں age = int(input()) کے بعد صارف 20 ٹائپ کرے، پھر print(age + 1) کا آؤٹ پٹ۔ :: 21
+Python میں print(type(input())) کا آؤٹ پٹ، اگر صارف 42 ٹائپ کرے۔ :: <class 'str'>
+Python میں اس کوڈ کا آؤٹ پٹ: PI = 3.14159، پھر PI = 3، پھر print(PI) :: 3 (ALL_CAPS تبدیلی نہیں روکتا)
+Python میں اس کوڈ کا آؤٹ پٹ: PI = 3.14159، پھر r = 10، پھر print(f"{PI * r ** 2:.1f}") :: 314.2
+## 400
+Python میں اس کوڈ کا آؤٹ پٹ: print(len("Hello" + ", " + "Sara")) :: 11
+Python میں اس کوڈ کا آؤٹ پٹ: print(chr(ord("A") + len("Omar"))) :: E
+Python میں اس کوڈ کا آؤٹ پٹ: x = 4، پھر x = x * 2.5، پھر print(x) :: 10.0
+Python میں اس کوڈ کا آؤٹ پٹ: a, b = "3", "4"، پھر print(a + b, int(a) + int(b)) :: 34 7
+Python میں اس کوڈ کا آؤٹ پٹ: a, b = 2.5, 4، پھر print(f"{a} x {b} = {a * b}") :: 2.5 x 4 = 10.0
+Python میں اس کوڈ کا آؤٹ پٹ: print(f"{len('Ada') * 2.5:.2f}") :: 7.50
+Python میں اس کوڈ کا آؤٹ پٹ: print(type(9 ** 0.5)) :: <class 'float'>
+Python میں n = input() کے بعد صارف 12 ٹائپ کرے، پھر print(n + n) کا آؤٹ پٹ۔ :: 1212
+Python میں n = int(input()) کے بعد صارف 12 ٹائپ کرے، پھر print(n + n) کا آؤٹ پٹ۔ :: 24
+Python میں n = float(input()) کے بعد صارف 12 ٹائپ کرے، پھر print(n + n) کا آؤٹ پٹ۔ :: 24.0
+Python میں اس کوڈ کا آؤٹ پٹ: print(type(len("hi") > 1)) :: <class 'bool'>
+Python میں اس کوڈ کا آؤٹ پٹ: print(1_000 == 1000) :: True
+Python میں اس کوڈ کا آؤٹ پٹ: print((2 ** 10) > 1_000) :: True
+Python میں اس کوڈ کا آؤٹ پٹ: x = 5، پھر y = x، پھر x = "hi"، پھر print(y) :: 5
+Python میں اس کوڈ کا آؤٹ پٹ: print(f"{(7 + 8) / 2:.1f}") :: 7.5
+Python میں اس کوڈ کا آؤٹ پٹ: print(f"{(10 + 15 + 20) / 3:.2f}") :: 15.00
+Python میں اس کوڈ کا آؤٹ پٹ: print(f"Area is {3.14159 * 5 ** 2:.2f}") :: Area is 78.54
+کیا _2names ایک درست Python identifier ہے؟ :: ہاں (یہ انڈر اسکور سے شروع ہوتا ہے)
+کیا total$ ایک درست Python identifier ہے؟ :: نہیں ($ نہ حرف ہے، نہ عدد، نہ انڈر اسکور)
+Python میں ان میں سے کتنے identifier درست ہیں: grade2, 2grade, _grade, grade 2؟ :: 2 (grade2 اور _grade)
+Python میں اس کوڈ کا آؤٹ پٹ: print("Ada", 36, 2.5, True) :: Ada 36 2.5 True
+Python میں اس کوڈ کا آؤٹ پٹ: print(ord("A") * 2) :: 130
+Python میں اس کوڈ کا آؤٹ پٹ: print(len("Ada" + " Lovelace")) :: 12
+Python میں اس کوڈ کا آؤٹ پٹ: print(chr(ord("M") + 1)) :: N
+Python میں اس کوڈ کا آؤٹ پٹ: print(type(ord("A")), type(chr(65))) :: <class 'int'> <class 'str'>
+Python میں اس کوڈ کا آؤٹ پٹ: print(chr(ord("A") + 25)) :: Z
+Python میں اس کوڈ کا آؤٹ پٹ: print(len(chr(65))) :: 1
+Python میں اس کوڈ کا آؤٹ پٹ: a, b = 15, 23، پھر print(f"{a}{b}") :: 1523
+Python میں اس کوڈ کا آؤٹ پٹ: first, last = "Ada", "Lovelace"، پھر print(f"{last}, {first}") :: Lovelace, Ada
+Python میں اس کوڈ کا آؤٹ پٹ: x = 10، پھر x = x / 4، پھر print(x) :: 2.5
+Python میں اس کوڈ کا آؤٹ پٹ: x = "5"، پھر x = int(x)، پھر x = x * 3، پھر print(x) :: 15
+Python میں اس کوڈ کا آؤٹ پٹ: x = 3، پھر x = x + 0.5، پھر print(x, type(x)) :: 3.5 <class 'float'>
+Python میں اس کوڈ کا آؤٹ پٹ: print(type("3.14")) :: <class 'str'>
+Python میں print(float(input()) + 1) کا آؤٹ پٹ، اگر صارف 3.5 ٹائپ کرے۔ :: 4.5
+Python میں اس کوڈ کا آؤٹ پٹ: print("Hello", "Sara" + "!") :: Hello Sara!
+Python میں اس کوڈ کا آؤٹ پٹ: print("Sum:", 2 + 3, "Product:", 2 * 3) :: Sum: 5 Product: 6
+Python میں اس کوڈ کا آؤٹ پٹ: print(len("Hello, world!")) :: 13
+Python میں اس کوڈ کا آؤٹ پٹ: print(f"{len('Lovelace') / 2:.1f}") :: 4.0
+Python میں اس کوڈ کا آؤٹ پٹ: x = 7، پھر print(f"{x} / 2 = {x / 2}") :: 7 / 2 = 3.5
+Python میں اس کوڈ کا آؤٹ پٹ: print(f"{1_000_000 / 8:.2f}") :: 125000.00
+Python میں print("a", "b")، پھر print("c")، پھر print("d", "e", "f") سے کتنی لائنیں دکھائی دیں گی؟ :: 3 (ہر print کی ایک لائن)
+Python میں اس کوڈ کا آؤٹ پٹ: x = 4، پھر x = "four"، پھر print(x, len(x)) :: four 4
+Python میں temperature = 35 ہو تو آؤٹ پٹ: if temperature > 30: کے نیچے indent کیے ہوئے print("It is hot") اور print("Drink water")، پھر بغیر indent کے print("Always runs")۔ :: It is hot، Drink water، Always runs (3 لائنیں)
+Python میں اس کوڈ کا آؤٹ پٹ: x = 4  # double it,، پھر print(x * 2)  # show it :: 8
+Python میں اس پروگرام کا آؤٹ پٹ جس میں صرف تین quotes والا ایک نوٹ اور اس کے بعد print("done") ہو۔ :: done
+Python میں اس کوڈ کا آؤٹ پٹ: MAX_STUDENTS = 50، پھر MAX_STUDENTS = MAX_STUDENTS + 10، پھر print(MAX_STUDENTS) :: 60
+Python میں اس کوڈ کا آؤٹ پٹ: SPEED_OF_LIGHT = 299_792_458، پھر print(SPEED_OF_LIGHT) :: 299792458
+Python میں اس کوڈ کا آؤٹ پٹ: a, b = 15, 23، پھر avg = (a + b) / 2، پھر print(f"Average is {avg:.1f}") :: Average is 19.0
+Python میں اس کوڈ کا آؤٹ پٹ: a, b, c = 4, 5, 6، پھر print(f"{(a + b + c) / 3:.2f}") :: 5.00
+Python میں اس کوڈ کا آؤٹ پٹ: print(ord("A") == 65, chr(66) == "B") :: True True
+## 500
+Python میں اس کوڈ کا آؤٹ پٹ: print(chr(ord("A") + len("Lovelace"))) :: I
+Python میں اس کوڈ کا آؤٹ پٹ: print(chr(ord("A") + (len("Ada") * 2))) :: G
+Python میں print(ord("D") + ord("A")) کا آؤٹ پٹ، ord("A") = 65 سے آگے گنتے ہوئے۔ :: 133
+Python میں a = input() پھر b = int(input())، صارف دونوں بار 7 ٹائپ کرے، پھر print(a + a, b + b) کا آؤٹ پٹ۔ :: 77 14
+Python میں x = input() کے بعد صارف 2.5 ٹائپ کرے، پھر print(float(x) * 4) کا آؤٹ پٹ۔ :: 10.0
+Python میں x = int(input()) کے بعد صارف 9 ٹائپ کرے، پھر print(f"{x / 2:.2f}") کا آؤٹ پٹ۔ :: 4.50
+Python میں اس کوڈ کا آؤٹ پٹ: a, b = 15, 23، پھر a = b، پھر b = a، پھر print(a, b) :: 23 23
+Python میں اس کوڈ کا آؤٹ پٹ: x = 5، پھر y = x، پھر y = y + 1، پھر print(x, y) :: 5 6
+Python میں اس کوڈ کا آؤٹ پٹ: x = "4"، پھر y = int(x) + 0.5، پھر print(y, type(y)) :: 4.5 <class 'float'>
+Python میں اس کوڈ کا آؤٹ پٹ: a, b = 15, 23، پھر print(len(f"{a} + {b} = {a + b}")) :: 12
+Python میں اس کوڈ کا آؤٹ پٹ: print(len(f"Average is {19:.2f}")) :: 16
+Python میں اس کوڈ کا آؤٹ پٹ: print(f"{2 ** 10:.2f}") :: 1024.00
+Python میں اس کوڈ کا آؤٹ پٹ: print(2 ** 64) :: 18446744073709551616
+Python میں اس کوڈ کا آؤٹ پٹ: print(len("Ada" + " " + "Lovelace") + len("Sara")) :: 16
+Python میں اس کوڈ کا آؤٹ پٹ: print(type(2 ** 100 + 0.5)) :: <class 'float'>
+کیا For ایک درست Python identifier ہے، جبکہ for کلیدی لفظ ہے اور نام چھوٹے بڑے حروف میں فرق کرتے ہیں؟ :: ہاں
+Python میں 2nd_place، second-place، second place اور _2nd_place میں سے واحد درست identifier۔ :: _2nd_place
+Python میں class، Class، my_class اور my class میں سے کتنے درست identifier ہیں؟ :: 2 (Class اور my_class)
+Python میں اس کوڈ کا آؤٹ پٹ: x = 5، پھر x = "hi"، پھر print(x + "!", len(x)) :: hi! 2
+Python میں اس کوڈ کا آؤٹ پٹ: PI = 3.14159، پھر PI = PI * 2، پھر print(f"{PI:.2f}") :: 6.28
+Python میں temperature = 30 ہو تو آؤٹ پٹ: if temperature > 30: کے نیچے indent کیا ہوا print("It is hot")، پھر بغیر indent کے print("Always runs")۔ :: Always runs (30 > 30 غلط یعنی False ہے)
+Python میں اس کوڈ کا آؤٹ پٹ: print("Ada", "Lovelace", len("Ada" + "Lovelace")) :: Ada Lovelace 11
+Python میں اس کوڈ کا آؤٹ پٹ: print(ord(chr(66)) + 1) :: 67
+Python میں اس کوڈ کا آؤٹ پٹ: print(chr(ord(chr(65)) + 1)) :: B
+Python میں x = int(input()) پھر y = float(input())، صارف دونوں بار 5 ٹائپ کرے، پھر print(x, y, type(x + y)) کا آؤٹ پٹ۔ :: 5 5.0 <class 'float'>
+Python میں اس کوڈ کا آؤٹ پٹ: r = 2.5، پھر print(f"{3.14159 * r ** 2:.2f}") :: 19.63
+Python میں اس کوڈ کا آؤٹ پٹ: c = 21.36، پھر print(f"{c:.1f} C") :: 21.4 C
+Python میں name = input("Your name: ") کے بعد صارف Omar ٹائپ کرے، پھر print("Hello", name, "has", len(name), "letters") کا آؤٹ پٹ۔ :: Hello Omar has 4 letters
+Python میں age = int(input("Your age: ")) کے بعد صارف 19 ٹائپ کرے، پھر print("In 10 years you are", age + 10) کا آؤٹ پٹ۔ :: In 10 years you are 29
+Python میں print(chr(72) + chr(73)) کا آؤٹ پٹ، chr(65) = "A" سے آگے گنتے ہوئے۔ :: HI
+Python میں print(ord("E")) کا آؤٹ پٹ، ord("A") = 65 سے آگے گنتے ہوئے۔ :: 69
+Python میں print(chr(90)) کا آؤٹ پٹ، chr(65) = "A" سے آگے گنتے ہوئے۔ :: Z
+Python میں اس کوڈ کا آؤٹ پٹ: x = 1_000، پھر x = x * 1_000، پھر print(x) :: 1000000
+Python میں اس کوڈ کا آؤٹ پٹ: x = 2، پھر x = x ** 10، پھر print(x > 1_000) :: True
+Python میں اس کوڈ کا آؤٹ پٹ: print(10 > 20, 3 == 3, type(3 == 3)) :: False True <class 'bool'>
+Python میں اس کوڈ کا آؤٹ پٹ: print(len("True"), type("True")) :: 4 <class 'str'>
+Python میں اس کوڈ کا آؤٹ پٹ: greeting = 'Hello'، پھر name = "Ada"، پھر print(greeting + ", " + name + "!") :: Hello, Ada!
+Python میں اس کوڈ کا آؤٹ پٹ: price = 19.99، پھر print(f"{price * 3:.2f}") :: 59.97
+Python میں اس کوڈ کا آؤٹ پٹ: count = 42، پھر price = 19.99، پھر print(type(count * price)) :: <class 'float'>
+Python میں اس کوڈ کا آؤٹ پٹ: a = 1، پھر b = a، پھر a = 2، پھر print(b) :: 1
+Python میں اس کوڈ کا آؤٹ پٹ: count, price = 42, 19.99، پھر print(f"{count} items cost {count * price:.2f}") :: 42 items cost 839.58
+Python میں اس کوڈ کا آؤٹ پٹ: big = 2 ** 100، پھر print(big == 2 ** 100, type(big)) :: True <class 'int'>
+Python میں اس کوڈ کا آؤٹ پٹ: print(f"{(2 ** 10) / 1_000:.2f}") :: 1.02
+Python میں اس کوڈ کا آؤٹ پٹ: x = 4، پھر x = x / 2، پھر x = x ** 2، پھر print(x) :: 4.0
+Python میں n = int(input()) کے بعد صارف 7 ٹائپ کرے، پھر print(f"{n} squared is {n ** 2} and half is {n / 2}") کا آؤٹ پٹ۔ :: 7 squared is 49 and half is 3.5
+Python میں اس کوڈ کا آؤٹ پٹ: x = "Ada"، پھر y = x + x، پھر print(len(y), y) :: 6 AdaAda
+Python میں اس کوڈ کا آؤٹ پٹ: print(len(f"{3.14159:.2f}")) :: 4
+Python میں اس کوڈ کا آؤٹ پٹ: print(len(f"{1000000 * 2}")) :: 7
+Python میں x = float(input()) کے بعد صارف 7 ٹائپ کرے، پھر print(x, type(x)) کا آؤٹ پٹ۔ :: 7.0 <class 'float'>
+Python میں اس کوڈ کا آؤٹ پٹ: a, b = 15, 23، پھر a = a + b، پھر print(a, b, a + b) :: 38 23 61

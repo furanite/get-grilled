@@ -1,0 +1,528 @@
+# Turkish for code.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Kodlama ve Bilişim
+## 100
+Onluk 5 sayısının ikilik tabanda yazılışı. :: 101
+Bilgisayarların kullandığı, yalnızca 0 ve 1'den oluşan sayı sistemi. :: İkilik sistem (binary)
+Tek bir ikilik basamak. :: Bit
+8 bitlik bir grup. :: Bayt
+Yaklaşık 1.000 bayt. :: Kilobayt
+Yaklaşık bir milyon bayt. :: Megabayt
+Yaklaşık bir milyar bayt. :: Gigabayt
+CPU'nun açılımı. :: Merkezi işlem birimi (Central Processing Unit)
+RAM'in açılımı. :: Rastgele erişimli bellek (Random-Access Memory)
+ROM'un açılımı. :: Salt okunur bellek (Read-Only Memory)
+GPU'nun açılımı. :: Grafik işlem birimi (Graphics Processing Unit)
+Bilgisayarda hesaplamaları yapan ve komutları çalıştıran parça. :: CPU (işlemci)
+Elektrik kesilince içeriğini kaybeden bellek. :: Uçucu bellek (RAM)
+Hareketli parçası olmayan depolama sürücüsü. :: SSD (katı hal sürücüsü)
+Bilgisayardaki ana devre kartı. :: Anakart
+Bilgisayarın donanımını yöneten ve programları çalıştıran yazılım. :: İşletim sistemi
+Microsoft'un yaptığı işletim sistemi. :: Windows
+iPhone'lardaki işletim sistemi. :: iOS
+Apple dışındaki akıllı telefonların çoğundaki işletim sistemi. :: Android
+Linus Torvalds'ın başlattığı ücretsiz işletim sistemi çekirdeği. :: Linux
+Bir problemi çözmek için adım adım talimatlar dizisi. :: Algoritma
+Bir programdaki hata. :: Bug (hata)
+Bir programdaki hataları bulup düzeltme işi. :: Hata ayıklama (debugging)
+Programda bir değeri saklayan, adı olan yer. :: Değişken
+Program çalışırken değişmeyen değer. :: Sabit
+Belirli sayıda tekrar eden döngü. :: For döngüsü
+Bir koşul doğru olduğu sürece tekrar eden döngü. :: While döngüsü
+İki yol arasında seçim yapan ifade. :: If ifadesi (if–else)
+Defalarca çağrılabilen, adı olan kod bloğu. :: Fonksiyon
+Ya doğru ya yanlış olan veri tipi. :: Boolean (mantıksal)
+Tam sayılar için veri tipi. :: Integer (tam sayı)
+Metin için veri tipi. :: String (karakter dizisi)
+Ondalıklı sayılar için veri tipi. :: Float (kayan noktalı sayı)
+Python'da köşeli parantezle yazılan sıralı öğe topluluğu. :: List (liste)
+Python'da anahtar–değer çiftlerinden oluşan topluluk. :: Dictionary (sözlük)
+Guido van Rossum'un yarattığı dil. :: Python
+Her web tarayıcısında çalışan dil. :: JavaScript
+Web sayfalarının yapısını tanımlamak için kullanılan dil. :: HTML
+HTML'nin açılımı. :: HyperText Markup Language
+Web sayfalarına stil vermek için kullanılan dil. :: CSS
+CSS'nin açılımı. :: Cascading Style Sheets
+Veritabanlarını sorgulamak için kullanılan dil. :: SQL
+Sun Microsystems'in 'bir kez yaz, her yerde çalıştır' sloganıyla yaptığı dil. :: Java
+Apple'ın 2014'te iPhone uygulamaları için tanıttığı dil. :: Swift
+Bjarne Stroustrup'un yarattığı C uzantısı. :: C++
+Adı 'matrix laboratory'den gelen, matris hesapları için mühendislik yazılımı. :: MATLAB
+Python'da yorumlar için kullanılan sembol. :: # (diyez)
+C, Java ve JavaScript'te tek satırlık yorumlar için kullanılan sembol. :: // (iki eğik çizgi)
+Python'da metni ekrana yazdıran fonksiyon. :: print()
+Çoğu dilde bir dizinin ilk elemanının indeksi. :: 0
+Bölmeden kalanı veren operatör. :: Mod (%)
+7 mod 3'ün sonucu. :: 1
+Bütün bir programı çalıştırmadan önce makine koduna çeviren program. :: Derleyici (compiler)
+Kodu önceden derlemeden satır satır çalıştıran program. :: Yorumlayıcı (interpreter)
+Bilgisayar ağlarından oluşan dünya çapındaki ağ. :: İnternet
+WWW'nin açılımı. :: World Wide Web
+World Wide Web'i icat eden bilim insanı. :: Tim Berners-Lee
+Web sayfalarını görüntülemek için kullanılan program. :: Web tarayıcısı
+URL'nin açılımı. :: Uniform Resource Locator
+Tarayıcıda kilit simgesiyle gösterilen güvenli web sayfası protokolü. :: HTTPS
+Ağdaki bir cihazı tanımlayan benzersiz numara. :: IP adresi
+Web sitesi adlarını IP adreslerine çeviren sistem. :: DNS
+Yerel alanlar için kablosuz ağ. :: Wi-Fi
+Kulaklık ve klavyeler için kısa menzilli kablosuz teknoloji. :: Bluetooth
+Ağlar arasında veri ileten cihaz. :: Yönlendirici (router)
+Dosyaları saklamak ve yazılım çalıştırmak için internet üzerinden uzak sunucuları kullanma. :: Bulut bilişim
+Kendini kopyalayan ve bilgisayarlara zarar veren program. :: Virüs (kötü amaçlı yazılım)
+Şifrenizi çalmaya çalışan sahte e-posta. :: Oltalama (phishing)
+Ağ trafiğini süzen güvenlik sistemi. :: Güvenlik duvarı (firewall)
+Verileri yalnızca doğru kişilerin okuyabileceği şekilde karıştırma. :: Şifreleme
+Şifreye ek olarak telefona gelen bir kodu kullanma. :: İki faktörlü kimlik doğrulama
+Giriş yapmak için kullanılan gizli kelime veya ifade. :: Şifre (parola)
+Ekrandaki bir görüntünün temel birimi. :: Piksel
+Windows'ta kopyalama kısayolu. :: Ctrl + C
+Windows'ta yapıştırma kısayolu. :: Ctrl + V
+Windows'ta geri alma kısayolu. :: Ctrl + Z
+Yeni bir dilde ekrana selam yazdıran ilk programın adı. :: Hello, World!
+Geliştiricilerin Git ile kod barındırdığı site. :: GitHub
+Linus Torvalds'ın yarattığı sürüm kontrol sistemi. :: Git
+Telefona yüklenen küçük program. :: Uygulama
+Galaxy telefonlarını yapan şirket. :: Samsung
+Bill Gates ve Paul Allen'ın kurduğu şirket. :: Microsoft
+Steve Jobs ve Steve Wozniak'ın kurduğu şirket. :: Apple
+Arama motorunun adı googol sayısından gelen şirket. :: Google
+Bir googol, 1'in ardından bu kadar sıfırdır. :: 100
+Bilgisayarların veriden öğrenmesini sağlayan alan. :: Makine öğrenmesi
+AI'nın açılımı. :: Yapay zekâ (Artificial Intelligence)
+1950'de bir makinenin insan gibi düşünüp düşünemediğini ölçmek için önerilen test. :: Turing testi
+Turing testine adını veren bilim insanı. :: Alan Turing
+Genellikle ilk bilgisayar programcısı olarak anılan kadın. :: Ada Lovelace
+Elektronik tabloda satır ve sütunların kesiştiği kutular. :: Hücreler
+Microsoft'un elektronik tablo programı. :: Excel
+=SUM(A1:A3) formülü bunu yapar. :: A1'den A3'e kadar hücreleri toplar
+CPU'nun çalıştırdığı makine kodu bunlardan oluşur. :: İkilik komutlar
+Birçok okul sınıfında bloklarla programlanan, LEGO'nun yaptığı robot. :: LEGO Mindstorms (veya SPIKE)
+İngiltere'de eğitim için yapılmış minik tek kartlı bilgisayar. :: Raspberry Pi
+Birçok öğrenci projesinde kullanılan, İtalya çıkışlı açık kaynak mikrodenetleyici kartı. :: Arduino
+QR kodundaki QR'nin açılımı. :: Quick Response
+Guido van Rossum'un yarattığı ve adını bir komedi grubundan alan programlama dili. :: Python (Monty Python'dan)
+Pasaport ve ikamet yenileme gibi hizmetler için Suudi İçişleri Bakanlığı platformu. :: Absher
+## 200
+Python'da print(len('hello')) ifadesinin yazdırdığı değer. :: 5
+Döngünün bir sonraki adımına atlatan anahtar kelime. :: continue
+Son giren ilk çıkar (LIFO) veri yapısı. :: Yığın (stack)
+İlk giren ilk çıkar (FIFO) veri yapısı. :: Kuyruk (queue)
+Yığına bir öğe ekleme. :: Push
+Yığının en üstündeki öğeyi çıkarma. :: Pop
+Her düğümün bir sonrakini gösterdiği veri yapısı. :: Bağlı liste
+Kökü ve çocukları olan, döngü içermeyen veri yapısı. :: Ağaç
+Her düğümün en fazla iki çocuğu olan ağaç. :: İkili ağaç
+Sol çocukların küçük, sağ çocukların büyük olduğu ikili ağaç. :: İkili arama ağacı
+Kenarlarla bağlanmış köşeler kümesi. :: Graf (çizge)
+Bir hash fonksiyonuyla anahtarları değerlere eşleyen veri yapısı. :: Hash tablosu
+Hash tablosunda bir anahtarı aramanın ortalama süresi. :: O(1)
+Sırasız bir listeyi tek tek arama işleminin zaman karmaşıklığı. :: O(n)
+İkili aramanın zaman karmaşıklığı. :: O(log n)
+İkili arama yalnızca bu durumdaki verilerde çalışır. :: Sıralı
+Sırası yanlış olan komşu öğeleri tekrar tekrar yer değiştiren basit sıralama. :: Kabarcık sıralaması (bubble sort)
+Kabarcık sıralamasının en kötü durum süresi. :: O(n²)
+Listeyi ikiye bölüp yarıları birleştiren böl ve fethet sıralaması. :: Birleştirmeli sıralama (merge sort)
+Birleştirmeli sıralamanın zaman karmaşıklığı. :: O(n log n)
+Bir pivot seçip diğer öğeleri onun etrafında bölen sıralama. :: Hızlı sıralama (quicksort)
+Hızlı sıralamanın en kötü durum süresi. :: O(n²)
+Eldeki kartları dizer gibi, sıralı listeyi her seferinde bir öğe ekleyerek kuran sıralama. :: Eklemeli sıralama (insertion sort)
+Kendini çağıran fonksiyon. :: Özyineleme (recursion)
+Özyinelemeli bir fonksiyonu durduran koşul. :: Temel durum (base case)
+Özyineleme çok derine indiğinde oluşan hata. :: Stack overflow (yığın taşması)
+Her sayının kendinden önceki iki sayının toplamı olduğu dizi. :: Fibonacci dizisi
+1, 1, 2... diye başlayan Fibonacci dizisinin 10. terimi. :: 55
+5'in faktöriyeli. :: 120
+Bir algoritmanın süresinin girdi boyutuyla nasıl büyüdüğünü anlatan gösterim. :: Büyük-O gösterimi (Big-O)
+Onluk 255 sayısının on altılık tabanda yazılışı. :: FF
+On altılık sayı sisteminin tabanı. :: 16
+Sekizlik sayı sisteminin tabanı. :: 8
+İkilik 1111 sayısının onluk karşılığı. :: 15
+İkilik 1010 sayısının onluk karşılığı. :: 10
+Bir baytın alabileceği farklı değer sayısı. :: 256
+Bir baytın tutabileceği en büyük işaretsiz sayı. :: 255
+İngilizce metin için 7 bit kullanan karakter kodlaması. :: ASCII
+Büyük A harfinin ASCII kodu. :: 65
+Arapça dahil neredeyse tüm yazı sistemlerini kapsayan karakter kodlaması. :: Unicode (UTF-8)
+Veri ve metot içeren nesneler üzerine kurulu programlama yaklaşımı. :: Nesne yönelimli programlama
+Nesne oluşturmak için kullanılan şablon. :: Sınıf (class)
+Bir sınıfa ait fonksiyon. :: Metot
+Bir nesnenin iç verisini gizleme fikri (OOP). :: Kapsülleme (encapsulation)
+Bir sınıfın özelliklerini üst sınıftan alması fikri (OOP). :: Kalıtım (inheritance)
+Tek bir arayüzün birçok biçimi olabilmesi fikri (OOP). :: Çok biçimlilik (polymorphism)
+Bir nesne oluşturulurken çalışan özel metot. :: Yapıcı metot (constructor)
+Python'da fonksiyon tanımlayan anahtar kelime. :: def
+Python'da yeni bir nesne tipinin tanımını başlatan anahtar kelime. :: class
+Fonksiyondan değer döndüren anahtar kelime. :: return
+Program çalışırken ortaya çıkan hata. :: Çalışma zamanı hatası (istisna)
+Python'da istisnaları yakalamak için kullanılan anahtar kelime ikilisi. :: try ve except
+Python'da sıfıra bölünce oluşan hata. :: ZeroDivisionError
+Python'da bir listedeki öğe sayısını veren fonksiyon. :: len()
+Python'da 7 // 2 işleminin sonucu. :: 3
+Python'da 2 ** 3 işleminin sonucu. :: 8
+Python'da 'ab' * 3 işleminin sonucu. :: 'ababab'
+Python'da "True and False" ifadesinin sonucu. :: False
+Python'da "True or False" ifadesinin sonucu. :: True
+Python kod bloklarını gruplamak için süslü parantez yerine bunu kullanır. :: Girinti
+Programın her yerinde kullanılabilen değişken. :: Global değişken
+Veritabanı tablosundaki bir satırın diğer adı. :: Kayıt
+Tablodaki her satırı benzersiz biçimde tanımlayan sütun. :: Birincil anahtar (primary key)
+Başka bir tablonun birincil anahtarına bağlanan sütun. :: Yabancı anahtar (foreign key)
+Veri okuyan SQL komutu. :: SELECT
+Satır ekleyen SQL komutu. :: INSERT
+Satırları süzen SQL deyimi. :: WHERE
+İki tablodaki satırları birleştiren SQL komutu. :: JOIN
+Veriyi ilişkili tablolarda saklayan veritabanı sistemi. :: İlişkisel veritabanı
+MongoDB gibi sabit tablo kullanmayan veritabanı. :: NoSQL veritabanı
+İnternetin 7 katmanlı modeli. :: OSI modeli
+Paketlerin güvenilir ve sırayla ulaşmasını sağlayan protokol. :: TCP
+Teslimatı garanti etmeyen, görüntülü görüşmelerde kullanılan hızlı protokol. :: UDP
+HTTP'nin varsayılan portu. :: 80
+HTTPS'nin varsayılan portu. :: 443
+Bir IPv4 adresindeki bit sayısı. :: 32
+Cihazlara otomatik olarak IP adresi veren protokol. :: DHCP
+Bir web sitesinin tarayıcınızda sakladığı küçük veri parçası. :: Çerez (cookie)
+Web API'lerinde kullanılan, JavaScript nesnelerine benzeyen veri biçimi. :: JSON
+API'nin açılımı. :: Uygulama programlama arayüzü (Application Programming Interface)
+Veri çekmek için kullanılan web istek metodu. :: GET
+'Bulunamadı' anlamındaki HTTP durum kodu. :: 404
+'OK' anlamındaki HTTP durum kodu. :: 200
+Sunucu hatasını gösteren HTTP durum kodu. :: 500
+Web isteklerini yanıtlamak için sunucu tarafında çalışan program. :: Backend (arka uç, sunucu)
+Bir web sitesinin kullanıcıların gördüğü ve etkileştiği kısmı. :: Frontend (ön uç)
+Daha hızlı erişim için yakında tutulan veri kopyası. :: Önbellek (cache)
+CPU'nun kendi içindeki çok küçük ve çok hızlı depolama alanı. :: Yazmaçlar (registers)
+CPU'nun komutları çalıştırmak için tekrarladığı döngü. :: Getir–çöz–yürüt döngüsü
+CPU'nun saat hızı bu birimle ölçülür. :: Hertz (genelde GHz)
+Tek bir yonga üzerinde birden çok işlem birimi olan CPU. :: Çok çekirdekli işlemci
+Bellekte çalışan bir programa verilen ad. :: Süreç (process)
+Bir süreç içindeki hafif yürütme birimi. :: İş parçacığı (thread)
+Kutu ve oklarla bir algoritmayı planlamanın görsel yolu. :: Akış şeması
+Bir algoritmayı planlamak için sade dille yazılan kod. :: Sözde kod (pseudocode)
+Kaynak kodunu herkesin görüp değiştirebildiği yazılım. :: Açık kaynak yazılım
+Java dilini yaratan şirket. :: Sun Microsystems
+İstatistikte kullanılan, adı tek harften oluşan dil. :: R
+Sayısal diziler için popüler Python kütüphanesi. :: NumPy
+Veri tabloları için popüler Python kütüphanesi. :: pandas
+Dennis Ritchie'nin Bell Labs'ta yarattığı dil. :: C
+Hangi kod satırını kimin, ne zaman değiştirdiğini izleyen araç. :: Sürüm kontrolü (Git)
+Bir Git dalındaki değişiklikleri başka bir dala katma. :: Merge (birleştirme)
+Kripto paralarda blokları hash'lerle birbirine bağlayan yapı. :: Blokzincir (blockchain)
+Kuantum bilgisinin temel birimi. :: Kübit
+Olasılıkları yeni kanıtlarla güncelleme kuralı. :: Bayes teoremi
+Adı 'algoritma' kelimesine kaynak olan İranlı matematikçi. :: Harezmî
+'Cebir' kelimesi, bu âlimin bir kitabının başlığındaki 'el-cebr'den gelir. :: Harezmî
+Bernoulli sayıları için ilk yayımlanmış bilgisayar programını yazan kadın. :: Ada Lovelace
+Turing'in kırılmasına yardım ettiği Alman şifre makinesi. :: Enigma
+1991'de Linux'u başlatan Finli öğrenci. :: Linus Torvalds
+Cidde yakınındaki, yüksek başarımlı hesaplama merkezi ve Shaheen süper bilgisayarıyla bilinen Suudi üniversitesi. :: KAUST
+2019'da logosunu küçük harflere çeviren Suudi telekom şirketi. :: stc
+Suudi Arabistan'da yaşayanların devlet hizmetleri için kullandığı ulusal tek oturum açma sistemi. :: Nafath
+Transistör sayısının yaklaşık her iki yılda bir ikiye katlandığını söyleyen yasa. :: Moore yasası
+Tarihleri iki haneyle saklayan sistemlerin çökeceğine dair ünlü 1999 endişesi. :: Y2K hatası (milenyum hatası)
+Bilgisayar biliminin Nobel'i olarak anılan en yüksek ödül. :: Turing Ödülü
+2016'da Go şampiyonu Lee Sedol'u yenen DeepMind programı. :: AlphaGo
+## 300
+Uzak bir depoyu bilgisayarınıza kopyalayan Git komutu. :: git clone
+GitHub'da incelenen, değişikliklerinizi birleştirme isteği. :: Pull request
+Metin eşleştirmek için düzenli bir kalıbı tanımlayan biçim. :: Düzenli ifade (regular expression)
+En iyi karşılaştırmaya dayalı sıralama algoritmalarının zaman karmaşıklığı. :: O(n log n)
+Negatif olmayan kenarlarda bir düğümden en kısa yolları bulan algoritma. :: Dijkstra algoritması
+Negatif kenarlarla da çalışan en kısa yol algoritması. :: Bellman–Ford algoritması
+Tüm düğüm çiftleri arasındaki en kısa yolları bulan algoritma. :: Floyd–Warshall algoritması
+Oyunlarda ve haritalarda popüler, sezgisel fonksiyon kullanan arama algoritması. :: A* araması
+Kuyruk kullanarak seviye seviye ilerleyen graf araması. :: Genişlik öncelikli arama (BFS)
+Yığın veya özyineleme ile önce derine inen graf araması. :: Derinlik öncelikli arama (DFS)
+Döngü oluşturmayan en ucuz kenarları ekleyerek minimum kapsayan ağacı bulan algoritma. :: Kruskal algoritması
+Bir başlangıç düğümünden tek bir ağaç büyüten minimum kapsayan ağaç algoritması. :: Prim algoritması
+Yönlü döngüsüz bir grafı tüm kenarlar ileriyi gösterecek şekilde sıralama. :: Topolojik sıralama
+Her ebeveynin çocuklarından büyük olduğu ağaç tabanlı yapı. :: Max-heap (en büyük yığın)
+Heap genellikle bu soyut veri tipini kurmak için kullanılır. :: Öncelik kuyruğu
+Heap kullanan sıralama algoritması. :: Heapsort (yığın sıralaması)
+Döndürmeler ve renkler kullanan kendini dengeleyen ikili arama ağacı. :: Kırmızı–siyah ağaç
+Adını iki Sovyet mucitten alan kendini dengeleyen ikili arama ağacı. :: AVL ağacı
+Dizgileri öneklerine göre saklayan ağaç. :: Trie (önek ağacı)
+Üyelik için 'kesinlikle yok' ya da 'belki' diyebilen olasılıksal yapı. :: Bloom filtresi
+Tekrar iş yapmamak için alt problemlerin sonuçlarını saklama tekniği. :: Dinamik programlama (memoization)
+Her adımda yerel olarak en iyi seçimi yapan algoritma stratejisi. :: Açgözlü algoritma (greedy)
+Seçenekleri deneyip başarısız olunca geri alan algoritma stratejisi. :: Geri izleme (backtracking)
+Birbirini tehdit etmeyecek şekilde 8 satranç taşı yerleştirme bulmacası. :: Sekiz vezir problemi
+Bir kapasite içinde değeri en büyükleyecek ağırlıklı eşyaları seçme problemi. :: Sırt çantası problemi
+Tüm şehirleri dolaşan en kısa turu bulma problemi. :: Gezgin satıcı problemi
+Çözümleri hızlıca doğrulanabilen problemler sınıfı. :: NP
+Bilgisayar biliminin bir milyon dolarlık en büyük açık sorusu. :: P ve NP problemi
+Bir problem NP'de ve aynı zamanda bu ise NP-tamdır. :: NP-zor (her NP problemi ona indirgenir)
+NP-tam olduğu kanıtlanan ilk problem. :: Boolean sağlanabilirlik (SAT)
+Turing'in karar verilemez olduğunu kanıtladığı problem: Program bitecek mi? :: Durma problemi
+Hesaplanabilirliği tanımlayan, sonsuz şeritli soyut makine. :: Turing makinesi
+Düzenli dilleri tanıyan en basit makine. :: Sonlu otomat
+Çoğu programlama dilinin sözdizimini tanımlamak için kullanılan dilbilgisi türü. :: Bağlamdan bağımsız dilbilgisi
+Bağlamdan bağımsız dilbilgilerini yazmak için kullanılan gösterim. :: BNF (Backus–Naur formu)
+Derleyicinin kodu belirteçlere (token) ayıran kısmı. :: Sözcük çözümleyici (lexer)
+Derleyicinin sözdizimi ağacını kuran kısmı. :: Ayrıştırıcı (parser)
+Ayrıştırıcının ürettiği ağaç. :: Soyut sözdizimi ağacı (AST)
+Kodu davranışını değiştirmeden daha hızlı koda çeviren adım. :: Optimizasyon
+Java'nın JVM'sinde olduğu gibi kodu çalışma anında derleme. :: Anında derleme (JIT)
+Artık kullanılmayan belleğin otomatik olarak serbest bırakılması. :: Çöp toplama
+Stack'in aksine dinamik ayırmalar için kullanılan bellek. :: Heap
+Belleğin ayrılıp hiç serbest bırakılmadığı hata. :: Bellek sızıntısı
+İki iş parçacığının paylaşılan veriyi aynı anda değiştirdiği ve sonucun zamanlamaya bağlı olduğu hata. :: Yarış durumu (race condition)
+Kritik bölgeye aynı anda yalnızca bir iş parçacığının girmesine izin veren kilit. :: Mutex
+İki sürecin sonsuza kadar birbirini beklediği durum. :: Kilitlenme (deadlock)
+Paylaşılan bir kaynağa erişimi denetleyen, Dijkstra'nın icat ettiği sayaç. :: Semafor
+Bilgisayarın diski ek bellek gibi kullanmasını sağlayan teknik. :: Sanal bellek
+Sanal belleğin sabit boyutlu blokları. :: Sayfalar
+RAM'de olmayan bir sayfaya erişim buna yol açar. :: Sayfa hatası (page fault)
+En uzun süredir kullanılmayan sayfayı çıkaran sayfa değiştirme politikası. :: LRU
+İşletim sisteminin sıradaki süreci seçen kısmı. :: Zamanlayıcı (scheduler)
+Her sürece sırayla sabit bir zaman dilimi veren zamanlama yöntemi. :: Round robin (döngüsel)
+CPU'yu bir süreçten diğerine geçirme. :: Bağlam değiştirme (context switch)
+İşletim sisteminin ayrıcalıklı modda çalışan çekirdeği. :: Çekirdek (kernel)
+Bir programın çekirdekten hizmet isteme yolu. :: Sistem çağrısı
+Bellek hiyerarşisinde yazmaçlar ile RAM arasındaki seviye. :: Önbellek (cache)
+Verinin bulunduğu önbellek erişimi. :: Önbellek isabeti (cache hit)
+Programların yakın zamanda kullandıkları veri ve kodu yeniden kullanması ilkesi. :: Zamansal yerellik
+Az sayıda basit komut kullanan CPU tasarım yaklaşımı. :: RISC
+x86 gibi çok sayıda karmaşık komut kullanan CPU tasarım yaklaşımı. :: CISC
+UC Berkeley çıkışlı açık kaynak komut kümesi mimarisi. :: RISC-V
+Çoğu telefonda ve Apple M serisi Mac'lerde kullanılan yonga mimarisi. :: ARM
+CPU'da birden çok komutun aşamalarını üst üste bindirme. :: Boru hattı (pipelining)
+Bir dallanmanın hangi yöne gideceğini tahmin eden CPU tekniği. :: Dallanma tahmini
+Programların ve verinin aynı belleği paylaştığı mimari. :: Von Neumann mimarisi
+Komutlar ve veri için ayrı bellekleri olan mimari. :: Harvard mimarisi
+Paralel hesaplamadaki hızlanmayı seri kısmın oranıyla sınırlayan yasa. :: Amdahl yasası
+8 bitlik işaretli ikiye tümleyen tam sayının aralığı. :: −128 ile 127
+Kayan noktada 0.1 + 0.2'nin tam olarak 0.3 etmemesinin nedeni. :: İkilik yuvarlama hatası
+'Sayı değil' anlamına gelen özel kayan nokta değeri. :: NaN
+Her biti tersine çeviren bit düzeyi işlem. :: NOT (bit tümleyeni)
+İkilik bir sayıyı bir basamak sola kaydırmak değerine bunu yapar. :: İki katına çıkarır
+SHA-256 gibi dosya bütünlüğünü kontrol etmek için kullanılan hash fonksiyonu ailesi. :: Kriptografik hash fonksiyonları
+Kilitleyen ve açan anahtarın aynı olduğu şifreleme. :: Simetrik şifreleme
+Açık anahtar ve özel anahtar kullanan şifreleme. :: Asimetrik (açık anahtarlı) şifreleme
+Büyük sayıları çarpanlara ayırmanın zorluğuna dayanan açık anahtar algoritması. :: RSA
+2001'de ABD standardı olarak seçilen yaygın simetrik şifre. :: AES
+Olası her şifreyi deneyen saldırı. :: Kaba kuvvet saldırısı
+Giriş alanlarından veritabanı komutları enjekte eden web saldırısı. :: SQL enjeksiyonu
+Diğer kullanıcıların gördüğü sayfalara betik enjekte eden web saldırısı. :: Siteler arası betik çalıştırma (XSS)
+Hash'lemeden önce şifrelere rastgele veri ekleme. :: Tuzlama (salting)
+Bir sınıfın yalnızca tek bir örneği olmasını sağlayan tasarım deseni. :: Singleton
+Nesnelerin başka bir nesnenin olaylarına abone olduğu tasarım deseni. :: Observer (gözlemci) deseni
+Bir uygulamayı model, görünüm ve denetleyiciye ayıran mimari desen. :: MVC
+Kısa yinelemeler ve sık geri bildirimle işleyen yazılım süreci. :: Çevik (Agile)
+Sprintleri ve günlük ayakta toplantıları olan Agile çerçevesi. :: Scrum
+Tek bir fonksiyon veya sınıfı yalıtılmış olarak test etme. :: Birim testi
+Kodu yazmadan önce testleri yazma. :: Test güdümlü geliştirme (TDD)
+Her değişiklikte kodu otomatik olarak derleyip test etme. :: Sürekli entegrasyon
+Docker gibi, bir uygulamayı bağımlılıklarıyla paketleyen hafif paket. :: Konteyner
+Konteynerleri büyük ölçekte çalıştırmak için en çok kullanılan araç. :: Kubernetes
+Charles Babbage'ın tasarladığı ve Ada Lovelace'ın programlar yazdığı makine. :: Analitik Makine
+Etiketli örneklerden öğrenen makine öğrenmesi yaklaşımı. :: Denetimli öğrenme
+Etiketsiz verideki örüntüleri bulan makine öğrenmesi yaklaşımı. :: Denetimsiz öğrenme
+Ödül ve cezalardan öğrenen makine öğrenmesi yaklaşımı. :: Pekiştirmeli öğrenme
+Grace Hopper, bir rölede güve bulduktan sonra bu kelimeyi yaygınlaştırdı. :: Bug
+Bitcoin'in takma adlı yaratıcısı. :: Satoshi Nakamoto
+1997'de dünya satranç şampiyonu Garri Kasparov'u yenen program. :: Deep Blue
+KAUST'un süper bilgisayarı adını bu kuştan alır. :: Shaheen (gökdoğan)
+World Wide Web'in CERN'de önerildiği yıl. :: 1989
+John Conway'in 1970'te icat ettiği hücresel otomat. :: Hayat Oyunu (Game of Life)
+Filtreler kullanan, görüntüler için tasarlanmış sinir ağı türü. :: Evrişimli sinir ağı (CNN)
+## 400
+En seyrek kullanılan öğeyi çıkaran önbellek değiştirme politikası. :: LFU
+Aynı isteği her seferinde artan bir beklemeyle yeniden gönderme tekniği. :: Üstel geri çekilme (exponential backoff)
+Bir IPv6 adresindeki bit sayısı. :: 128
+Dağıtık bir sistemin tutarlılık, erişilebilirlik ve bölünme toleransından yalnızca ikisini garanti edebileceğini söyleyen teorem. :: CAP teoremi
+Paxos'tan daha kolay anlaşılsın diye tasarlanmış dağıtık uzlaşı algoritması. :: Raft
+Bazı katılımcıların yalan söyleyebildiği durumda uzlaşmaya varma problemi. :: Bizans generalleri problemi
+Dağıtık sistemde olayları sayarak sıralayan saatler. :: Lamport saatleri
+Vektör saatleri, Lamport saatlerinin yapamadığı bu şeyi tespit edebilir. :: Eşzamanlı olaylar
+ACID kısaltmasıyla anılan veritabanı garantileri. :: Bölünmezlik, tutarlılık, yalıtım, kalıcılık (Atomicity, Consistency, Isolation, Durability)
+NoSQL sistemlerinde sık kullanılan daha zayıf tutarlılık modeli. :: Nihai tutarlılık (eventual consistency)
+Dağıtık bir işlemde tüm düğümlerin birlikte onaylamasını ya da iptal etmesini sağlayan protokol. :: İki aşamalı onay (two-phase commit)
+En yüksek SQL yalıtım seviyesi. :: Serializable
+İki okuma arasında yeni satırların belirdiği okuma anomalisi. :: Hayalet okuma (phantom read)
+Yazanlar yeni sürümler oluştururken okuyanların bir anlık görüntü görmesini sağlayan teknik. :: MVCC (çok sürümlü eşzamanlılık denetimi)
+Veritabanlarının çökme kurtarması için değişikliklerden önce yazdığı günlük. :: Write-ahead log (önceden yazma günlüğü)
+Birçok NoSQL veritabanının rastgele yazmaları sıralı yazmalara çevirmek için kullandığı depolama yapısı. :: LSM ağacı
+Bileşik anahtara kısmi bağımlılıkları ortadan kaldıran normal form. :: İkinci normal form
+Her belirleyicinin bir aday anahtar olduğu normal form. :: Boyce–Codd normal formu
+Sunucular değişince az sayıda anahtar yer değiştirecek şekilde anahtarları dağıtma yöntemi. :: Tutarlı hash'leme (consistent hashing)
+Bir veritabanını makineler arasında yatay olarak bölme. :: Sharding (parçalama)
+Google'ın iki fonksiyonla büyük veri işlemek için geliştirdiği programlama modeli. :: MapReduce
+MapReduce'u uygulayan açık kaynak çerçeve. :: Hadoop
+Veriyi adımlar arasında bellekte tutan büyük veri motoru. :: Apache Spark
+Olayları bölümlenmiş günlüklerde saklayan veri akışı platformu. :: Apache Kafka
+Bir uygulamayı birçok küçük bağımsız servisten kurma fikri. :: Mikroservisler
+Kaynaklar ve HTTP fiilleri üzerine kurulu web API stili. :: REST
+Facebook'un geliştirdiği API sorgu dili. :: GraphQL
+Tarayıcının sunucuyla iki yönlü bir bağlantıyı açık tutmasını sağlayan protokol. :: WebSocket
+TCP'nin ağı boğmamak için yavaş başlayarak kullandığı algoritma. :: Tıkanıklık denetimi (slow start)
+TCP'nin üçlü el sıkışmasında kullanılan üç mesaj. :: SYN, SYN-ACK, ACK
+Ağlar arasında interneti bir arada tutan yönlendirme protokolü. :: BGP
+Kurumların içinde kullanılan, bağlantı durumuna dayalı yönlendirme protokolü. :: OSPF
+Birçok cihazın tek bir genel IP adresini paylaşmasını sağlayan teknik. :: NAT
+Bayt cinsinden genellikle Ethernet MTU boyutu. :: 1,500
+IP adreslerini MAC adreslerine eşleyen protokol. :: ARP
+İki tarafın açık bir kanal üzerinden ortak bir gizli anahtarda anlaşmasını sağlayan anahtar değişimi yöntemi. :: Diffie–Hellman
+Eliptik eğrilere dayanan açık anahtar yöntemi. :: Eliptik eğri kriptografisi
+HTTPS bağlantılarını güvenli kılan protokol. :: TLS
+İki taraf arasındaki mesajları araya girerek ele geçiren saldırı. :: Ortadaki adam saldırısı
+Bitcoin'in kullandığı uzlaşı yöntemi. :: İş kanıtı (proof of work)
+Hesaplaması kolay ama tersine çevirmesi zor fonksiyon. :: Tek yönlü fonksiyon
+Kuantum bilgisayarda sayıları hızla çarpanlarına ayıran algoritma. :: Shor algoritması
+Karekök hızlanma sağlayan kuantum arama algoritması. :: Grover algoritması
+İki kübitin durumlarını birbirine bağlayan kuantum etkisi. :: Dolanıklık
+Hataları geriye doğru ileterek sinir ağlarını eğitmekte kullanılan algoritma. :: Geri yayılım (backpropagation)
+Gradyanın tersi yönde adım atan optimizasyon yöntemi. :: Gradyan inişi
+Eğitim verisine fazla uyup yeni veride başarısız olan model durumu. :: Aşırı uyum (overfitting)
+Eğitim sırasında nöronları rastgele kapatan teknik. :: Dropout
+max(0, x) aktivasyon fonksiyonu. :: ReLU
+Modern dil modellerinin temelindeki, dikkat mekanizması kullanan sinir ağı mimarisi. :: Transformer
+Transformer'ı tanıtan 2017 makalesi. :: Attention Is All You Need
+Bir modeli test etmek için veriyi k parçaya bölen yöntem. :: K-katlı çapraz doğrulama
+Noktaları k merkezden en yakınına atayan basit kümeleme algoritması. :: K-means (k-ortalamalar)
+En çok varyansın olduğu yönleri bularak boyut azaltan yöntem. :: Temel bileşenler analizi (PCA)
+En geniş marjlı sınır kullanan sınıflandırıcı. :: Destek vektör makinesi
+Rastgele özellikler seçen birçok karar ağacından oluşan topluluk. :: Rastgele orman
+Pozitif tahmin edilenler içindeki gerçek pozitiflerin oranı. :: Kesinlik (precision)
+Gerçekte pozitif olanlar içindeki gerçek pozitiflerin oranı. :: Duyarlılık (recall)
+Kesinlik ve duyarlılığın harmonik ortalaması. :: F1 skoru
+Gerçek pozitif oranını yanlış pozitif oranına karşı çizen grafik. :: ROC eğrisi
+En uzun ortak alt diziyi bulan algoritma bu tekniği kullanır. :: Dinamik programlama
+Ekleme, silme ve değiştirme sayarak iki dizgi arasındaki düzenleme uzaklığı. :: Levenshtein uzaklığı
+Hata tablosu kullanarak metinde asla geri gitmeyen dizgi arama algoritması. :: Knuth–Morris–Pratt
+Kayan hash kullanan dizgi arama algoritması. :: Rabin–Karp
+Bir ağda maksimum akışı bulmak için kullanılan algoritma. :: Ford–Fulkerson (Edmonds–Karp)
+Maksimum akışın minimum kesime eşit olduğunu söyleyen teorem. :: Maksimum akış minimum kesim teoremi
+Tek bir DFS ve low-link değerleriyle güçlü bağlı bileşenleri bulan algoritma. :: Tarjan algoritması
+İlk Google'ın kullandığı, web sayfalarını bağlantılara göre sıralayan algoritma. :: PageRank
+Sık görülen sembollere kısa kodlar veren kayıpsız sıkıştırma yöntemi. :: Huffman kodlaması
+Ayrık kosinüs dönüşümüne dayanan kayıplı görüntü sıkıştırma standardı. :: JPEG
+Polinom bölmesinden kalan ekleyen hata tespit kodu. :: CRC (döngüsel artıklık denetimi)
+Eşlik bitleriyle her tek bitlik hatayı düzeltebilen hata düzeltme kodu. :: Hamming kodu
+CD'lerde ve QR kodlarında kullanılan hata düzeltme kodları. :: Reed–Solomon kodları
+Dinamik diziye eleman eklemenin amortize maliyeti. :: O(1)
+n öğeyi sıralamak için gereken karşılaştırma sayısının alt sınırı. :: Ω(n log n)
+Küçük tam sayı anahtarlarında sayarak doğrusal zamanda çalışan sıralama algoritması. :: Sayma sıralaması (counting sort)
+Basamakları tek tek işleyen, karşılaştırmasız sıralama. :: Taban sıralaması (radix sort)
+k'ıncı en küçük öğeyi bulan quickselect'in beklenen süresi. :: O(n)
+T(n) = aT(n/b) + f(n) gibi yinelemeleri çözen teorem. :: Master teoremi (ana teorem)
+List<T>'de olduğu gibi bir fonksiyonun her tiple çalışmasını sağlayan tip sistemi özelliği. :: Generics (soysal tipler)
+Saf fonksiyonlar ve değişmez veri üzerine kurulu programlama paradigması. :: Fonksiyonel programlama
+Başka fonksiyonları alan veya döndüren fonksiyon. :: Yüksek mertebeden fonksiyon
+Kapsayan kapsamdaki değişkenleri yakalayan dil özelliği. :: Closure (kapanış)
+Fonksiyonel dillerin kuramsal temeli olan hesap. :: Lambda hesabı
+Adını mantıkçı Curry'den alan saf fonksiyonel programlama dili. :: Haskell
+Çok argümanlı bir fonksiyonu tek argümanlı fonksiyonlar zincirine çevirme. :: Currying
+Sahiplik ve ödünç alma kullanan bellek güvenli sistem dili. :: Rust
+2009'da Google'da yaratılan, goroutine'leri olan dil. :: Go
+Bir sınıfın değişmek için yalnızca tek bir nedeni olması gerektiğini söyleyen ilke. :: Tek sorumluluk ilkesi
+Bu kısaltmayla bilinen beş nesne yönelimli tasarım ilkesi. :: SOLID
+Bir sınıfa bağımlılıklarını içinde oluşturmak yerine dışarıdan verme deseni. :: Bağımlılık enjeksiyonu
+En düşük set bitini kullanarak önek toplamı sorgularını ve nokta güncellemelerini O(log n)'de yanıtlayan ağaç. :: Fenwick ağacı (binary indexed tree)
+Ana belleği yalnızca değiştirilmiş bir blok çıkarılınca güncelleyen önbellek yazma politikası. :: Write-back (geri yazma)
+Nesneleri sayaçları sıfıra düşünce serbest bırakan ama döngülerde başarısız olan çöp toplama yöntemi. :: Referans sayma
+Her zaman kalan süresi en az olan işi çalıştıran kesintili zamanlama algoritması. :: En kısa kalan süre önce (SRTF)
+Hangi elemanın hangi kümeye ait olduğunu izleyen veri yapısı. :: Union–find (ayrık küme)
+Kayan noktalı sayılar için IEEE standardı. :: IEEE 754
+Veritabanları ve dosya sistemlerinin hızlı disk aramaları için kullandığı ağaç. :: B-ağacı
+8 bitlik 00000001'in ikiye tümleyeni. :: 11111111
+2024 Nobel Fizik Ödülü, Hopfield ile bu yapay zekâ öncüsüne verildi. :: Geoffrey Hinton
+## 500
+Adı 'global regular expression print' anlamına gelen Unix komut satırı aracı. :: grep
+1986'da Pakistan'da yazılan, PC'lerde geniş çapta yayılan ilk bilgisayar virüsü. :: Brain
+Harezmî'nin çalıştığı Bağdat'taki ünlü ilim merkezi. :: Beytü'l-Hikme (Bilgelik Evi)
+Frekans analiziyle şifre çözme üzerine bilinen ilk eseri yazan 9. yüzyıl Arap âlimi. :: Kindî
+Bağdatlı Benû Mûsâ kardeşler 9. yüzyılda bu erken programlanabilir makineyi tarif etti. :: Otomatik flüt çalan makine
+1206'da programlanabilir kale saati ve müzisyen robot grubu yapan mühendis. :: El-Cezerî
+1804'te icat edilen, delikli kartlarla kontrol edilen dokuma tezgâhı. :: Jacquard tezgâhı
+Turing'in makinesini tanımladığı 1936 makalesi. :: On Computable Numbers
+Lambda hesabını icat eden matematikçi. :: Alonzo Church
+Hesaplanabilen her şeyin bir Turing makinesiyle hesaplanabileceğini söyleyen tez. :: Church–Turing tezi
+Turing'in İkinci Dünya Savaşı'nda çalıştığı İngiliz şifre çözme merkezi. :: Bletchley Park
+1943–44'te Bletchley Park'ta yapılan ilk programlanabilir elektronik bilgisayar. :: Colossus
+1945'te ABD'de tamamlanan ilk genel amaçlı elektronik bilgisayar. :: ENIAC
+1945'te program saklayan bilgisayarı tarif eden raporu yazan matematikçi. :: John von Neumann
+1949'da Cambridge'de çalıştırılan ilk pratik program saklayan bilgisayar. :: EDSAC
+'Baby' lakaplı ilk program saklayan bilgisayar 1948'de bu şehirde çalıştı. :: Manchester
+İlk derleyiciyi icat eden ve COBOL'un yaratılmasına katkı veren bilgisayar bilimci. :: Grace Hopper
+IBM'in 1957'de çıkardığı ilk yaygın yüksek seviyeli dil. :: FORTRAN
+FORTRAN'ı yaratan ekibe liderlik eden mühendis. :: John Backus
+John McCarthy'nin 1958'de yarattığı, hâlâ kullanılan en eski ikinci yüksek seviyeli dil. :: Lisp
+1955'te 'yapay zekâ' terimini ortaya atan kişi. :: John McCarthy
+Yapay zekâyı bir alan olarak başlatan 1956 çalıştayı. :: Dartmouth çalıştayı
+İlk sinir ağı makinesi Perceptron'u yapan kişi. :: Frank Rosenblatt
+Bell Labs'ta Unix'i yaratan ikili. :: Ken Thompson ve Dennis Ritchie
+1968'de 'Go To Statement Considered Harmful' yazısını yazan bilgisayar bilimci. :: Edsger Dijkstra
+The Art of Computer Programming'i yazan bilgisayar bilimci. :: Donald Knuth
+Knuth, kitaplarının görünüşünü beğenmediği için bu dizgi sistemini yarattı. :: TeX
+1959'da hızlı sıralamayı (quicksort) icat eden bilgisayar bilimci. :: Tony Hoare
+Tony Hoare'ın 'milyar dolarlık hatam' dediği icadı. :: Null referansı
+Pascal'ı yaratan bilgisayar bilimci. :: Niklaus Wirth
+İlk nesne yönelimli dil Simula'yı yaratan Norveçli ikili. :: Ole-Johan Dahl ve Kristen Nygaard
+OOP'yi popüler yapan Xerox PARC çıkışlı dil. :: Smalltalk
+Smalltalk'a liderlik eden ve Dynabook'u hayal eden bilgisayar bilimci. :: Alan Kay
+1968'de 'The Mother of All Demos' gösterisinde fareyi ve hipermetni tanıtan bilim insanı. :: Douglas Engelbart
+1969'da başlayan, internete dönüşen paket anahtarlamalı ağ. :: ARPANET
+TCP/IP'yi tasarlayan iki mühendis. :: Vint Cerf ve Bob Kahn
+Ağa bağlı bilgisayarlar arasında ilk e-postayı gönderen ve @ işaretini seçen mühendis. :: Ray Tomlinson
+1993'te çıkan ilk yaygın popüler grafik web tarayıcısı. :: Mosaic
+1995'te JavaScript'i yaklaşık on günde tasarlayan bilim insanı. :: Brendan Eich
+GNU projesinin ve Özgür Yazılım Vakfı'nın kurucusu. :: Richard Stallman
+1977'de RSA'yı icat eden kriptograflar. :: Rivest, Shamir ve Adleman
+1948 makalesiyle bilgi kuramını kuran matematikçi. :: Claude Shannon
+Shannon'ın adlandırdığı, John Tukey'nin önerdiği bilgi birimi. :: Bit
+2006'da Turing Ödülü'nü kazanan ilk kadın. :: Frances Allen
+2018 Turing Ödülü'nü paylaşan üç 'derin öğrenmenin babası'. :: Hinton, LeCun ve Bengio
+ImageNet'i kazanıp derin öğrenme patlamasını başlatan 2012 sinir ağı. :: AlexNet
+Protein yapılarını tahmin eden ve 2024 Nobel Kimya Ödülü'nü paylaşan DeepMind sistemi. :: AlphaFold
+2019'da kurulan Suudi veri ve yapay zekâ kurumu. :: SDAIA
+SDAIA'nın yayımladığı Suudi Arapça büyük dil modeli. :: ALLaM
+Suudi Arabistan Kamu Yatırım Fonu'nun 2025'te kurduğu yapay zekâ şirketi. :: HUMAIN
+Arap harflerini içeren Unicode bloğu bu on altılık kod noktasında başlar. :: U+0600
+Arap harflerinin kelimedeki konumuna göre şeklini değiştiren tipografik özellik. :: Bağlamsal şekillendirme (bitiştirme)
+Karışık sağdan sola ve soldan sağa metni görüntüleme için sıralayan algoritma. :: Unicode Çift Yönlü Algoritması
+Dünyanın en hızlı 500 süper bilgisayarının sıralama listesi. :: TOP500
+Saniyede 10¹⁸ işlem olarak ölçülen hesaplama hızı birimi. :: Exaflop
+2022'de Oak Ridge'de TOP500'e giren ilk exa ölçekli süper bilgisayar. :: Frontier
+Yazılımın, donanımın hızlandığından daha hızlı yavaşladığını söyleyen 'yasa'. :: Wirth yasası
+Geciken bir yazılım projesine insan eklemenin onu daha da geciktirdiğini söyleyen ilke. :: Brooks yasası
+Brooks yasası bu 1975 kitabından gelir. :: The Mythical Man-Month
+Kurumların, iletişim yapılarını kopyalayan sistemler tasarladığını söyleyen yasa. :: Conway yasası
+'Sıfırıncı gün' açığındaki 'sıfırıncı gün' bunu ifade eder. :: Üreticinin açığı düzeltmek için sahip olduğu gün sayısı (hiç)
+2010'da İran'daki santrifüjlere zarar veren bilgisayar solucanı. :: Stuxnet
+2012'de Saudi Aramco'da yaklaşık 30,000 bilgisayarı silen kötü amaçlı yazılım. :: Shamoon
+2017'de EternalBlue adlı bir NSA açığıyla yayılan fidye yazılımı. :: WannaCry
+2014'te OpenSSL'de sunucu belleğini sızdıran hata. :: Heartbleed
+2021'de bir Java günlükleme kütüphanesinde saldırganların uzaktan kod çalıştırmasına izin veren hata. :: Log4Shell
+2018'de spekülatif yürütmeyle veri sızdıran CPU açıkları. :: Spectre ve Meltdown
+32 bitlik Unix zamanının taştığı 2038'deki tarih. :: 19 Ocak 2038
+Unix zamanı bu tarihten beri geçen saniyeleri sayar. :: 1 Ocak 1970
+64 bitlik bir kayan noktalı sayı 16 bitlik tam sayıya çevrildiği için 1996'da patlayan roket. :: Ariane 5 (501. Uçuş)
+Bir ekip İngiliz, diğeri metrik birim kullandığı için 1999'da kaybedilen Mars sondası. :: Mars Climate Orbiter
+1980'lerde yazılımındaki yarış durumu ölümcül aşırı dozlara yol açan radyoterapi cihazı. :: Therac-25
+Programları soyut tablolara benzeyen, adını Hollandalı bir ressamdan alan ezoterik dil. :: Piet
+Python ve MATLAB'da yaygın kullanılan sözde rastgele sayı üreteci. :: Mersenne Twister
+0x5F3759DF sabitli ünlü ters karekök hilesi bu oyundan çıktı. :: Quake III Arena
+Şaka olarak, sıralanana kadar rastgele karıştıran sıralama algoritması. :: Bogosort
+En büyük 7 bitlik değer olan ASCII 'DEL' karakterinin sayısı. :: 127
+Olası IPv4 adreslerinin yaklaşık sayısı. :: Yaklaşık 4.3 milyar
+1985'te kaydedilen ilk alan adı. :: symbolics.com
+Kilitlenmenin dört koşulu bu kişinin adıyla anılır. :: Coffman
+Çok az bellekle farklı öğe sayısını tahmin eden olasılıksal algoritma. :: HyperLogLog
+Öğeleri beşli gruplara ayıran deterministik doğrusal zamanlı seçim algoritması. :: Medyanların medyanı
+Hopcroft–Karp algoritması bu problemi O(E√V) sürede çözer. :: Maksimum iki parçalı eşleme
+Programların önemsiz olmayan her anlamsal özelliğinin karar verilemez olduğunu söyleyen teorem. :: Rice teoremi
+aⁿbⁿ gibi bir dilin düzenli olmadığını kanıtlamakta kullanılan lemma. :: Pompalama lemması
+ML ve Haskell'de kullanılan tip çıkarım algoritması. :: Hindley–Milner
+Modified, Exclusive, Shared ve Invalid durumlarından adını alan önbellek tutarlılık protokolü. :: MESI
+İlk kez IBM System/360 Model 91'de kullanılan, rezervasyon istasyonlu sırasız yürütme algoritması. :: Tomasulo algoritması
+Erişilen her düğümü köke taşıyan kendini ayarlayan ikili arama ağacı. :: Splay ağacı
+Beklenen O(log n) aramalı, katmanlı bağlı listelerden oluşan rastgele yapı. :: Atlamalı liste (skip list)
+En uzun palindrom alt dizgiyi doğrusal zamanda bulan algoritma. :: Manacher algoritması
+Hata bağlantılı bir trie kuran çok kalıplı dizgi arama algoritması. :: Aho–Corasick algoritması
+İki büyük sayıyı dört yerine üç yarım boyutlu çarpmayla çarpan algoritma. :: Karatsuba algoritması
+2 × 2 bloklar için sekiz yerine yedi çarpma kullanan matris çarpımı algoritması. :: Strassen algoritması
+Her işlemin, çağrısı ile dönüşü arasında tek bir anda gerçekleşmiş gibi göründüğü tutarlılık modeli. :: Doğrusallaştırılabilirlik (linearizability)
+Tek bir hatalı süreç olan asenkron sistemde hiçbir deterministik uzlaşı algoritmasının garanti edilemeyeceğini gösteren 1985 sonucu. :: FLP imkânsızlığı
+1971'de SAT'ın NP-tam olduğunu kanıtlayan teorem. :: Cook–Levin teoremi
+Leslie Lamport'un, adını bir Yunan adasından alan uzlaşı algoritması. :: Paxos
+Tekrarlanan dizgilerden sözlük kullanan, ZIP ve GIF'in arkasındaki sıkıştırma ailesi. :: Lempel–Ziv (LZ77/LZW)
+FIFO sayfa değiştirmede daha fazla çerçeve vermenin daha çok sayfa hatasına yol açtığı anomali. :: Belady anomalisi

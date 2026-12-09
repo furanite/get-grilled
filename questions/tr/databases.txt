@@ -1,0 +1,530 @@
+# Turkish for databases.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Veritabanları
+## 100
+Bir bilgisayarda saklanan düzenli veri topluluğu. :: Veritabanı
+Veritabanlarını oluşturup yöneten yazılım; dört harfle kısaltılır. :: DBMS (VTYS)
+İlişkisel bir veritabanına soru sormak için kullanılan dil. :: SQL
+SQL bunun kısaltmasıdır. :: Structured Query Language (Yapılandırılmış Sorgu Dili)
+İlişkisel bir veritabanında veriyi tutan satır ve sütun ızgarası. :: Tablo
+Bir tabloda tek bir öğeyi tanımlayan yatay veri dizisi. :: Satır (kayıt)
+Bir tabloda tek bir tür değer tutan dikey veri dizisi. :: Sütun (alan)
+Bir tablodaki her satırı benzersiz biçimde tanımlayan sütun. :: Birincil anahtar (primary key)
+Başka bir tablonun birincil anahtarını gösteren sütun. :: Yabancı anahtar (foreign key)
+Bir tablodan veri okuyan SQL komutu. :: SELECT
+Yeni bir satır ekleyen SQL komutu. :: INSERT
+Var olan satırları değiştiren SQL komutu. :: UPDATE
+Satırları silen SQL komutu. :: DELETE
+Okunacak tablonun adını veren SQL anahtar sözcüğü. :: FROM
+Satırları bir koşula göre süzen SQL anahtar sözcüğü. :: WHERE
+Sonuçları sıralayan SQL anahtar sözcükleri. :: ORDER BY
+SQL'de "tüm sütunlar" anlamına gelen simge. :: * (yıldız)
+Yeni bir tablo oluşturan SQL komutu. :: CREATE TABLE
+Bütün bir tabloyu silen SQL komutu. :: DROP TABLE
+Eksik ya da bilinmeyen bir değer için özel işaret. :: NULL
+Tam sayılar için veri türü. :: Integer (tam sayı)
+Değişken uzunlukta metin için veri türü. :: VARCHAR
+Ya doğru ya yanlış olan veri türü. :: Boolean (mantıksal)
+Takvim günleri için veri türü. :: DATE
+Satırları sayan SQL fonksiyonu. :: COUNT
+Bir sütunu toplayan SQL fonksiyonu. :: SUM
+Bir sütunun ortalamasını veren SQL fonksiyonu. :: AVG
+En büyük değeri veren SQL fonksiyonu. :: MAX
+En küçük değeri veren SQL fonksiyonu. :: MIN
+Sonuçlardaki yinelenen satırları kaldıran SQL anahtar sözcüğü. :: DISTINCT
+İlişkili bir sütunu kullanarak iki tablonun satırlarını birleştiren SQL işlemi. :: JOIN
+Aynı değeri paylaşan satırları gruplayan SQL anahtar sözcüğü. :: GROUP BY
+Büyükten küçüğe sıralayan SQL anahtar sözcüğü. :: DESC
+Bir metin desenini eşleştirmek için WHERE ile kullanılan SQL anahtar sözcüğü. :: LIKE
+LIKE deseninde herhangi sayıda karakterle eşleşen joker karakter. :: % (yüzde işareti)
+İki koşulun ikisinin de doğru olmasını gerektiren SQL anahtar sözcüğü. :: AND
+İki koşuldan en az birinin doğru olmasını gerektiren SQL anahtar sözcüğü. :: OR
+MySQL ve PostgreSQL'de döndürülen satır sayısını sınırlayan SQL anahtar sözcüğü. :: LIMIT
+Veriyi ilişkili tablolarda saklayan veritabanı türü. :: İlişkisel veritabanı
+Yunus logolu popüler açık kaynaklı veritabanı. :: MySQL
+Fil logolu açık kaynaklı veritabanı. :: PostgreSQL
+Microsoft'un sunucular için yaptığı veritabanı. :: SQL Server
+Microsoft Office'teki basit masaüstü veritabanı. :: Access
+Veritabanıyla aynı adı taşıyan, Larry Ellison'ın kurucuları arasında olduğu şirket. :: Oracle
+Telefonlara ve tarayıcılara gömülü, tek bir dosyada saklanan minik veritabanı motoru. :: SQLite
+Adı "humongous" (devasa) sözcüğünden gelen popüler doküman veritabanı. :: MongoDB
+MongoDB dokümanlarının benzediği veri biçimi. :: JSON
+Geleneksel tablo modelini kullanmayan veritabanları için terim. :: NoSQL
+Asıl veri kaybolursa diye saklanan veri kopyası. :: Yedek (backup)
+Bir kurumun veritabanlarını yöneten kişi; üç harfle kısaltılır. :: DBA (veritabanı yöneticisi)
+Bir veritabanından veri isteği. :: Sorgu
+Sanal bir tablo gibi davranan kayıtlı sorgu. :: Görünüm (view)
+Bir kitabın sonundaki dizin gibi, tabloda aramayı hızlandıran yapı. :: İndeks (dizin)
+Bir sütun üzerindeki "boş bırakılamaz" gibi bir kural. :: Kısıt (constraint)
+Bir sütunun boş bırakılmasını engelleyen kısıt. :: NOT NULL
+İki satırın bir sütunda aynı değere sahip olmasını engelleyen kısıt. :: UNIQUE
+Değer verilmediğinde bir sütunun aldığı değer. :: Varsayılan değer
+Her yeni satıra sıradaki numarayı otomatik veren özellik. :: Otomatik artış (auto-increment)
+Veri üzerindeki dört temel işlem (oluşturma, okuma, güncelleme ve silme); dört harfle kısaltılır. :: CRUD
+Varlıkların ve aralarındaki ilişkilerin diyagramı; iki ya da üç harfle kısaltılır. :: ER diyagramı (ERD)
+Bir ER diyagramında, Öğrenci gibi hakkında veri sakladığımız şey. :: Varlık (entity)
+Bir ER diyagramında, Ad gibi bir varlığın özelliği. :: Nitelik (attribute)
+Bir bölüm ile onun birçok çalışanı arasındaki ilişki türü. :: Bire çok
+Her birinin diğerinden birçoğuna sahip olabildiği öğrenciler ve dersler arasındaki ilişki türü. :: Çoka çok
+Bir kişi ile pasaportu arasındaki ilişki türü. :: Bire bir
+Çoka çok ilişkiyi saklamak için kullanılan ek tablo. :: Ara tablo (bağlantı tablosu)
+Bir veritabanının tablolarının ve sütunlarının planı. :: Şema
+Tekrarlanan veriyi azaltmak için tabloları düzenleme süreci. :: Normalizasyon
+Aynı bilgiyi birden fazla yerde saklamak. :: Veri tekrarı (fazlalık)
+Hepsi birlikte ya başarılı olması ya da başarısız olması gereken veritabanı adımları grubu. :: İşlem (transaction)
+Bir işlemin değişikliklerini kalıcı yapan SQL komutu. :: COMMIT
+Bir işlemin değişikliklerini geri alan SQL komutu. :: ROLLBACK
+Kullanıcı girdisi yoluyla bir sorguya gizlice komut sokan saldırı. :: SQL enjeksiyonu
+Erişim vermeden önce kullanıcının kim olduğunu kanıtlama süreci. :: Kimlik doğrulama
+Bir kullanıcıya yetki veren SQL komutu. :: GRANT
+Yetkileri geri alan SQL komutu. :: REVOKE
+Sık sık basit bir veritabanı olarak kullanılan, Microsoft'un satır ve sütunlu programı. :: Excel
+Virgüllerle ayrılmış düz metin değerlerinden oluşan dosya biçimi. :: CSV
+Bir veritabanını saklayan ve diğer bilgisayarlardan gelen isteklere yanıt veren bilgisayar. :: Sunucu
+Sorgu göndermek için bir veritabanı sunucusuna bağlanan program. :: İstemci
+SQL'in IBM'de ilk geliştirildiği on yıl. :: 1970'ler
+Google'ın bazen minik bir veritabanı olarak kullanılan hesap tablosu aracı. :: Google Sheets (E-Tablolar)
+Veriyi internet üzerinden ulaşılan uzak sunucularda saklamak. :: Bulut depolama
+Bir dosyanın boyutu ve tarihi gibi, veri hakkındaki veri. :: Üst veri (metadata)
+Veriyi bir sistemden diğerine taşıma süreci. :: Taşıma (migration)
+Girilen verinin mantıklı olduğunu, örneğin yaşın negatif olmadığını kontrol etmek. :: Doğrulama (validation)
+Verinin ömrü boyunca doğruluğu ve tutarlılığı. :: Veri bütünlüğü
+Raporlar ve analiz için kullanılan, birçok kaynaktan gelen çok büyük veri deposu. :: Veri ambarı
+Büyük miktarda veride örüntü bulmak. :: Veri madenciliği
+"Üç V" ile tanımlanan, çok büyük ve hızla büyüyen veri kümeleri. :: Büyük veri
+Sonuçlarda bir sütunu yeniden adlandıran SQL anahtar sözcüğü. :: AS
+Bir değerin bir aralıkta olup olmadığını kontrol eden SQL operatörü. :: BETWEEN
+Bir değerin bir listede olup olmadığını kontrol eden SQL operatörü. :: IN
+"= NULL" çalışmadığı için eksik değerleri bulmakta kullanılan SQL sınaması. :: IS NULL
+Bir sütun eklemek gibi, tablonun yapısını değiştiren SQL komutu. :: ALTER TABLE
+Bir tabloyu boşaltıp yapısını koruyan SQL komutu. :: TRUNCATE
+Bir birleştirmede iki tablonun paylaştığı sütuna bu ad verilir. :: Birleştirme anahtarı (ortak sütun)
+PDPL kısaltmasıyla bilinen Suudi yasası, veritabanlarındaki bu tür veriyi korur. :: Kişisel veriler
+Küçükten büyüğe sıralayan, varsayılan olarak kullanılan SQL anahtar sözcüğü. :: ASC
+LIKE deseninde tam olarak tek bir karakterle eşleşen joker karakter. :: _ (alt çizgi)
+Bu Müşteriler tablosu tek bir hücrede iki telefon numarası tutarak hangi normal formu bozuyor? {img:databases-1nf.svg} :: Birinci normal form (1NF)
+## 200
+Güvenilir işlemlerin dört özelliği; dört harfle kısaltılır. :: ACID
+ACID'deki "A": bir işlem ya tamamen gerçekleşir ya hiç gerçekleşmez. :: Bölünmezlik (Atomicity)
+ACID'deki "C": bir işlem veritabanını tüm kurallarına uyar hâlde bırakır. :: Tutarlılık (Consistency)
+ACID'deki "I": eşzamanlı işlemler birbirine karışmaz. :: Yalıtım (Isolation)
+ACID'deki "D": onaylanmış değişiklikler bir çökmeden sonra da kalır. :: Kalıcılık (Durability)
+Her hücrenin tek bir değer tutmasını gerektiren normal form. :: Birinci normal form (1NF)
+Bileşik anahtarın bir kısmına olan kısmi bağımlılıkları kaldıran normal form. :: İkinci normal form (2NF)
+Anahtar olmayan sütunlar arasındaki bağımlılıkları kaldıran normal form. :: Üçüncü normal form (3NF)
+Üçüncü normal formun iki kişinin adını taşıyan daha katı sürümü. :: Boyce-Codd normal formu (BCNF)
+Birden fazla sütundan oluşan birincil anahtar. :: Bileşik anahtar
+Birincil anahtar olabilecek herhangi bir sütun ya da sütun kümesi. :: Aday anahtar
+Kimlik numarası gibi, gerçek dünyada anlamı olmayan uydurma anahtar. :: Vekil anahtar (surrogate key)
+Ulusal kimlik numarası gibi gerçek dünyada anlamı olan anahtar. :: Doğal anahtar
+Satırları benzersiz tanımlayan ama fazladan sütun da içerebilen sütun kümesi. :: Süper anahtar
+Sütunlar arasındaki "X, Y'yi belirler" ilişkisi. :: Fonksiyonel bağımlılık
+Her yabancı anahtar değerinin var olan bir birincil anahtarla eşleşmesi gerektiği kuralı. :: Referans bütünlüğü
+Ana satır silindiğinde alt satırları da silen yabancı anahtar seçeneği. :: ON DELETE CASCADE
+Yalnızca her iki tabloda eşleşmesi olan satırları döndüren birleştirme. :: INNER JOIN
+Eşleşsin ya da eşleşmesin, soldaki tablonun tüm satırlarını döndüren birleştirme. :: LEFT JOIN
+Eşleşsin ya da eşleşmesin, her iki tablonun tüm satırlarını döndüren birleştirme. :: FULL OUTER JOIN
+Bir tablonun her satırını diğerinin her satırıyla eşleştiren birleştirme. :: CROSS JOIN
+Bir tablonun kendisiyle birleştirilmesi. :: Kendi kendine birleştirme (self join)
+Çapraz birleştirmenin sonucuna bu çarpım adı verilir. :: Kartezyen çarpım
+3 satırlık bir tablo ile 4 satırlık bir tablonun çapraz birleştirmesinin ürettiği satır sayısı. :: 12
+GROUP BY'dan sonra grupları süzen SQL yan tümcesi. :: HAVING
+Başka bir sorgunun içine yazılmış sorgu. :: Alt sorgu
+Dış sorgunun bir sütununa başvuran alt sorgu. :: İlişkili alt sorgu (correlated subquery)
+İki sonuç kümesini birleştirip yinelenenleri kaldıran SQL operatörü. :: UNION
+İki sonuç kümesini birleştirip yinelenenleri koruyan SQL operatörü. :: UNION ALL
+Yalnızca her iki sonuç kümesinde bulunan satırları döndüren SQL operatörü. :: INTERSECT
+Bir alt sorgunun herhangi bir satır döndürüp döndürmediğini sınayan SQL operatörü. :: EXISTS
+if-then-else gibi çalışan SQL ifadesi. :: CASE
+NULL olmayan ilk değeri döndüren SQL fonksiyonu. :: COALESCE
+SQL'in yapıları tanımlayan kısmı: CREATE, ALTER, DROP. :: DDL (Veri Tanımlama Dili)
+SQL'in veriyi değiştiren kısmı: INSERT, UPDATE, DELETE. :: DML (Veri İşleme Dili)
+SQL'in yetkileri yöneten kısmı: GRANT, REVOKE. :: DCL (Veri Kontrol Dili)
+SQL'in COMMIT ve ROLLBACK'i yöneten kısmı. :: TCL (İşlem Kontrol Dili)
+Veritabanında saklanan ve istendiğinde çalıştırılan adlandırılmış SQL bloğu. :: Saklı yordam (stored procedure)
+Bir tablo değiştiğinde otomatik çalışan kod bloğu. :: Tetikleyici (trigger)
+Sonuçları diskte saklanan ve yenilenen görünüm. :: Somutlaştırılmış görünüm (materialised view)
+Sorgu sonuçlarında satır satır ilerleyen işaretçi. :: İmleç (cursor)
+Bir işlemin içinde geri dönülebilecek adlandırılmış nokta. :: Kayıt noktası (savepoint)
+Çoğu ilişkisel veritabanının indeksler için kullandığı veri yapısı. :: B-ağacı (B+ ağacı)
+Bir tablodaki satırların fiziksel sırasını belirleyen indeks. :: Kümelenmiş indeks (clustered index)
+Bir tablonun sahip olabileceği kümelenmiş indeks sayısı. :: 1
+Birden fazla sütun üzerine kurulan indeks. :: Bileşik indeks
+Tam eşleşme aramaları için en iyi olan ama aralıklar için uygun olmayan indeks türü. :: Hash indeks
+Veritabanının bir sorguyu nasıl çalıştıracağını gösteren SQL anahtar sözcüğü. :: EXPLAIN
+Hiçbir indeks yardımcı olmadığı için tablonun her satırını okumak. :: Tam tablo taraması
+DBMS'nin bir sorguyu çalıştırmanın en hızlı yolunu seçen bileşeni. :: Sorgu iyileştirici (query optimiser)
+İki işlemin her birinin diğerinin tuttuğu kilidi beklemesi sorunu. :: Kilitlenme (deadlock)
+Birçok işlemin okumasına izin verip hiçbirinin yazmasına izin vermeyen kilit. :: Paylaşımlı kilit
+Bir işlemin yazmasına izin verip diğer tümünü engelleyen kilit. :: Özel (dışlayıcı) kilit
+Başka bir işlemin değiştirdiği ama henüz onaylamadığı veriyi okumak. :: Kirli okuma (dirty read)
+Bir işlemde aynı satırı iki kez okuyup farklı değerler almak. :: Tekrarlanamayan okuma
+Aynı işlem içinde tekrarlanan bir sorguda yeni satırların ortaya çıkması. :: Hayalet okuma (phantom read)
+En katı SQL yalıtım düzeyi. :: Serializable
+En zayıf SQL yalıtım düzeyi. :: Read uncommitted
+MySQL'in varsayılan depolama motoru. :: InnoDB
+Bir veritabanının değişiklikleri uygulamadan önce kaydettiği, kurtarma için kullanılan dosya. :: Önceden yazma günlüğü (işlem günlüğü)
+Yedek kopyalar olsun diye veriyi başka sunuculara kopyalamak. :: Çoğaltma (replikasyon)
+Büyük bir veritabanını bir anahtara göre birkaç sunucuya bölmek. :: Parçalama (sharding)
+Büyük bir tabloyu tek bir veritabanı içinde daha küçük parçalara bölmek. :: Bölümleme (partitioning)
+Daha çok yükü kaldırmak için tek bir sunucuya daha fazla güç eklemek. :: Dikey ölçekleme
+Daha çok yükü kaldırmak için daha fazla sunucu eklemek. :: Yatay ölçekleme
+Dağıtık bir deponun tutarlılık, erişilebilirlik ve bölünme toleransından yalnızca ikisini garanti edebileceğini söyleyen teorem. :: CAP teoremi
+ACID'e NoSQL alternatifi; "Basically Available, Soft state" ve bunun kısaltması. :: Nihai tutarlılık (eventual consistency)
+Redis gibi basit anahtar-değer çiftleri saklayan NoSQL türü. :: Anahtar-değer deposu
+MongoDB gibi JSON benzeri dokümanlar saklayan NoSQL türü. :: Doküman veritabanı
+Neo4j gibi düğümleri ve ilişkileri saklayan NoSQL türü. :: Çizge (graf) veritabanı
+Cassandra gibi veriyi sütun aileleriyle saklayan NoSQL türü. :: Geniş sütunlu depo
+Sık sık önbellek olarak kullanılan, adı "Remote Dictionary Server" anlamına gelen bellek içi anahtar-değer deposu. :: Redis
+Günlük aramada yaygın kullanılan, Apache Lucene üzerine kurulu arama motoru. :: Elasticsearch
+Açık veritabanı bağlantılarını yeniden kullanmak için havuzda toplamak. :: Bağlantı havuzu (connection pooling)
+Veritabanı tablolarını koddaki nesnelere eşleyen araç; üç harfle kısaltılır. :: ORM
+Veritabanlarına bağlanmak için Java API'si. :: JDBC
+Microsoft'un 1992 tarihli, veritabanlarına bağlanmak için standart API'si. :: ODBC
+SQL enjeksiyonuna karşı koruyan, değerler için yer tutucular içeren sorgu. :: Hazır ifade (parametreli sorgu)
+Her kullanıcıya yalnızca ihtiyaç duyduğu yetkileri verme ilkesi. :: En az yetki ilkesi
+Saklanan veriyi anahtar olmadan okunamayacak biçimde karıştırmak. :: Şifreleme
+Parolaların bir veritabanında saklanması gereken biçim; asla düz metin olarak değil. :: Özetlenmiş (hash, tuzla birlikte)
+Veriyi bir ambara taşımanın üç adımlı süreci. :: ETL (çıkar, dönüştür, yükle)
+Birçok küçük gündelik işlem için ayarlanmış sistem türü. :: OLTP
+Büyük miktarda verinin analizi için ayarlanmış sistem türü. :: OLAP
+Bir olgu tablosunun boyut tablolarıyla çevrili olduğu ambar tasarımı. :: Yıldız şema
+Yıldız şemanın ölçümleri tutan merkez tablosu. :: Olgu tablosu (fact table)
+Okumaları hızlandırmak için bilerek tekrar eklemek. :: Denormalizasyon
+OVER kullanarak geçerli satırla ilişkili satırlar üzerinde hesap yapan SQL özelliği. :: Pencere fonksiyonu
+Her bölümdeki satırları numaralandıran pencere fonksiyonu. :: ROW_NUMBER
+WITH anahtar sözcüğüyle tanımlanan geçici adlandırılmış sonuç. :: Ortak tablo ifadesi (CTE)
+Birçok web API'si ve doküman veritabanının kullandığı anahtar-değer çiftli dosya biçimi. :: JSON
+Bir zamanlar veri alışverişinde yaygın kullanılan, etiketli eski işaretleme biçimi. :: XML
+Edgar Codd'un ilişkisel model hakkındaki makalesini yayımladığı yıl. :: 1970
+SQL'in, okunuşunda hâlâ duyulan bir kelime oyunu olan ilk adı. :: SEQUEL
+ER diyagramlarında karga ayağı (crow's foot) simgesi bunu ifade eder. :: Çok
+Karga ayağı gösteriminde bu çizgi ne tür bir ilişkiyi gösteriyor? {img:er-one-to-many.svg} :: Bire çok
+5 düğümlü bir kümede çoğunluk oluşturmak için anlaşması gereken sunucu sayısı. :: 3
+MapReduce'u uygulayan, adını bir oyuncak filden alan açık kaynaklı çatı. :: Hadoop
+Oracle veritabanlarının prosedürel dili. :: PL/SQL
+Microsoft SQL Server'ın prosedürel dili. :: T-SQL
+2010'da Sun'ı ve onunla birlikte MySQL'i satın alan şirket. :: Oracle
+Apache Kafka'ya adını veren yazar. :: Franz Kafka
+İnsanlara verilerini sildirme hakkı veren 2018 tarihli AB düzenlemesi. :: GDPR
+Bir veritabanında kimin neyi ne zaman değiştirdiğinin kaydı. :: Denetim izi (audit trail)
+3 satırlık ve 5 satırlık tabloların hiç eşleşen değeri yoksa bir INNER JOIN'in döndürdüğü satır sayısı. :: 0
+64 bitlik bir tam sayı sütununun kullandığı bayt sayısı. :: 8
+Karga ayağı gösteriminde A ile işaretli çizgi ucu ne anlama gelir? {img:databases-crows-foot.svg} :: Tam olarak bir (bir ve yalnızca bir)
+Bu tablolar için Students INNER JOIN Depts ON dept_id kaç satır döndürür? {img:databases-join-tables.svg} :: 3
+Bu Sales tablosu için SELECT SUM(amount) FROM Sales WHERE region = 'East' ne döndürür? {img:databases-sales.svg} :: 75
+## 300
+Satır seçen, Yunanca sigma harfiyle yazılan ilişkisel cebir işlemi. :: Seçme (selection)
+Sütun seçen, Yunanca pi harfiyle yazılan ilişkisel cebir işlemi. :: İzdüşüm (projection)
+Bir ilişkiyi yeniden adlandıran, Yunanca rho harfiyle yazılan ilişkisel cebir işlemi. :: Yeniden adlandırma (rename)
+İlişkisel cebirde aynı adlı tüm sütunlar üzerinden eşleştiren birleştirme. :: Doğal birleştirme (natural join)
+Başka bir tablonun her satırıyla ilişkili satırları bulan ilişkisel cebir işlemi. :: Bölme (division)
+İlişkisel modelde satırın biçimsel adı. :: Demet (tuple)
+İlişkisel modelde tablonun biçimsel adı. :: İlişki (relation)
+Bir ilişkideki sütun sayısı. :: Derece (arity)
+Bir ilişkideki satır sayısı. :: Kardinalite
+Bir sütun için izin verilen değerler kümesi. :: Etki alanı (domain)
+Fonksiyonel bağımlılıklar için üç çıkarım kuralı: yansıma, genişleme ve geçişlilik. :: Armstrong aksiyomları
+Belirli bir sütun kümesinin belirlediği tüm sütunların kümesi. :: Nitelik kapanışı (closure)
+Verilen bir kümeye eşdeğer en küçük fonksiyonel bağımlılık kümesi. :: Minimal örtü (kanonik örtü)
+Bir ayrıştırmanın, özgün tablonun birleştirmeyle tam olarak yeniden kurulmasına izin veren özelliği. :: Kayıpsız birleştirme
+Çok değerli bağımlılıklarla ilgilenen normal form. :: Dördüncü normal form (4NF)
+Birleştirme bağımlılıklarıyla ilgilenen normal form. :: Beşinci normal form (5NF)
+Sıfırıncı kural da sayılırsa Codd'un ilişkisel veritabanları için ünlü listesindeki kural sayısı. :: 13
+Codd'un kurallar listesinin adı. :: Codd'un on iki kuralı
+1976'da varlık-ilişki modelini tanıtan bilim insanı. :: Peter Chen
+"Fundamentals of Database Systems" ders kitabının yazarları: Elmasri ve bu kişi. :: Shamkant Navathe
+Okuyucuların yazıcıları hiç engellememesi için satırların eski sürümlerini tutan eşzamanlılık yöntemi. :: MVCC (çok sürümlü eşzamanlılık denetimi)
+Büyüme ve küçülme evresi olan kilitleme protokolü. :: İki evreli kilitleme (2PL)
+Bir koordinatör kullanarak bir işlemin ya tüm sunucularda ya hiçbirinde onaylanmasını sağlayan protokol. :: İki evreli onay (2PC)
+2PC protokolünde "prepare"den sonra değişikliği her yerde kesinleştiren ikinci evre. :: Commit (onay)
+Çakışmaların seyrek olduğunu varsayıp yalnızca onay anında kontrol eden eşzamanlılık yaklaşımı. :: İyimser eşzamanlılık denetimi
+İşlemler arasındaki kilitlenmeleri tespit etmek için kullanılan çizge. :: Bekleme çizgesi (wait-for graph)
+İşlemleri art arda çalıştırmakla aynı sonucu veren bir çizelgenin özelliği. :: Sıralanabilirlik (serializability)
+Döngü arayarak çakışma sıralanabilirliğini sınayan çizge. :: Öncelik çizgesi (precedence graph)
+IBM'in analiz, yineleme (redo) ve geri alma (undo) evreli kurtarma algoritması. :: ARIES
+Çökme kurtarmanın günlüğü okumaya başladığı kayıtlı nokta. :: Denetim noktası (checkpoint)
+Bir günlük kaydının, tanımladığı veri sayfasından önce diske ulaşması gerektiği kuralı. :: Önceden yazma günlüğü (write-ahead logging)
+İşlem günlüğündeki her kaydı tanımlayan numara. :: LSN (günlük sıra numarası)
+Bir DBMS'nin disk sayfalarını önbellekte tuttuğu bellek alanı. :: Tampon havuzu (buffer pool)
+Bir tablonun satırlarının belirli bir sıra olmadan tutulduğu depolama yapısı. :: Yığın dosyası (heap file)
+Bir sorgunun ihtiyaç duyduğu tüm sütunları içeren, böylece tablonun hiç okunmadığı indeks. :: Kapsayan indeks (covering index)
+Yalnızca bir koşulu sağlayan satırlar üzerine kurulan indeks. :: Kısmi indeks
+İyileştiricinin kullandığı, bir koşulun eşleşmesi beklenen satır oranı. :: Seçicilik
+Küçük girdi üzerinde bir hash tablosu kuran birleştirme algoritması. :: Hash birleştirme
+İki sıralı girdiyi birlikte gezen birleştirme algoritması. :: Sıralı birleştirme (sort-merge join)
+Bir döngünün içinde başka bir döngü olan en basit birleştirme algoritması. :: İç içe döngü birleştirme
+İyileştiricinin tuttuğu, bir sütunun değer dağılımının özeti. :: Histogram
+İyileştirici için istatistik toplayan PostgreSQL komutu. :: ANALYZE
+Ölü satır sürümlerini temizleyen PostgreSQL süreci. :: VACUUM
+Cassandra ve RocksDB'nin kullandığı, rastgele yazmaları ardışık yazmalara çeviren depolama yapısı. :: LSM ağacı (log-structured merge tree)
+LSM ağacının bellek içi kısmı. :: Memtable
+LSM ağacında diskteki sıralı dosyalar. :: SSTable'lar
+SSTable'ları birleştiren arka plan süreci. :: Sıkıştırma (compaction)
+LSM depolarının bir anahtarı içeremeyecek dosyaları atlamak için kullandığı olasılıksal yapı. :: Bloom filtresi
+Geniş sütunlu bir depoyu tanımlayan 2006 tarihli Google makalesi. :: Bigtable
+Yüksek erişilebilirlikli bir anahtar-değer deposunu tanımlayan 2007 tarihli Amazon makalesi. :: Dynamo
+Atom saatleri kullanarak küresel işlemler sunan Google veritabanı. :: Spanner
+Birçok dağıtık veritabanında kullanılan, Leslie Lamport'un uzlaşma algoritması. :: Paxos
+2014'te Paxos'tan daha kolay anlaşılsın diye tasarlanan uzlaşma algoritması. :: Raft
+Bir kümenin iki kısmının da kendisini lider sandığı durum. :: Bölünmüş beyin (split brain)
+Yeni düğüm eklemenin az anahtar taşıması için anahtarları bir halka üzerine yayan teknik. :: Tutarlı hashleme (consistent hashing)
+Cassandra tarzı depolarda R + W > N olarak yazılan ayar bunu garanti eder. :: Güçlü tutarlılık (yeter sayı örtüşmesi)
+Bölünme yokken gecikme ödünleşimini ekleyen CAP uzantısı. :: PACELC
+2000'de CAP teoremini öneren bilgisayar bilimci. :: Eric Brewer
+Olayları gerçek zaman yerine sayaçlarla sıralayan saat türü. :: Lamport saati (mantıksal saat)
+Düğüm başına bir sayaç olarak tutulan, iki olayın eşzamanlı olup olmadığını söyleyebilen saat. :: Vektör saati
+Çakışma olmadan otomatik olarak birleşen veri türleri; dört harfle kısaltılır. :: CRDT
+Bir düğümün yazmaları kabul edip diğerlerinin onu kopyaladığı çoğaltma biçimi. :: Lider-takipçi (birincil-kopya)
+Liderde yapılan bir değişikliğin bir kopyada görünmesinden önceki gecikme. :: Çoğaltma gecikmesi
+Analitik için kullanılan, her sütunu bir arada tutan depolama düzeni. :: Sütunlu depolama
+Hadoop ve Spark ile yaygın kullanılan açık sütunlu dosya biçimi. :: Parquet
+Google'ın devasa veri kümelerini iki fonksiyonla işlemek için 2004 tarihli programlama modeli. :: MapReduce
+Dosyaları birçok makinede saklayan Hadoop bileşeni. :: HDFS
+MapReduce'un yerini büyük ölçüde alan hızlı, bellek içi veri işleme motoru. :: Apache Spark
+LinkedIn'den çıkan, akış verisi için kullanılan dağıtık günlük sistemi. :: Apache Kafka
+Veriyi daha üst bir düzeyde özetleyen veri küpü işlemi. :: Yukarı toplama (roll-up)
+Özetten daha fazla ayrıntıya inen veri küpü işlemi. :: Detaya inme (drill-down)
+Boyut tablolarının da normalleştirildiği ambar tasarımı. :: Kar tanesi şema
+Değişiklik geçmişi tutulan boyut; üç harfle kısaltılır. :: SCD (yavaş değişen boyut)
+Veri ambarı tasarımının iki önde gelen ismi: Bill Inmon ve bu kişi. :: Ralph Kimball
+TPC-C gibi veritabanı performansını karşılaştırmak için kullanılan kıyaslama ailesi. :: TPC
+Birçok sistemde her işleme verinin tutarlı bir görüntüsünü vererek uygulanan SQL yalıtım düzeyi. :: Anlık görüntü yalıtımı (snapshot isolation)
+Anlık görüntü yalıtımının hâlâ izin verdiği, iki işlemin her birinin diğerinin kontrol ettiği bir kuralı bozduğu anomali. :: Yazma çarpıklığı (write skew)
+SQL standardı ISO ve bu Amerikan kuruluşu tarafından yayımlanır. :: ANSI
+Özyinelemeli bir sorguyu başlatan SQL anahtar sözcük çifti. :: WITH RECURSIVE
+Bir pencere fonksiyonu için satırları gruplara bölen SQL anahtar sözcüğü. :: PARTITION BY
+Eşitliklerden sonra sıralamada boşluk bırakan pencere fonksiyonu. :: RANK
+Eşitliklerden sonra sıralamada boşluk bırakmayan pencere fonksiyonu. :: DENSE_RANK
+Önceki satırdan bir değer okuyan pencere fonksiyonu. :: LAG
+NULL'un SQL'e getirdiği üç değerli mantık: doğru, yanlış ve bu. :: Bilinmeyen (unknown)
+SQL'de NULL = NULL karşılaştırmasının sonucu. :: Bilinmeyen (NULL)
+Ingres ve Postgres projelerinin başladığı üniversite. :: California Üniversitesi, Berkeley
+Ingres ve Postgres'i yöneten ve 2014 Turing Ödülü'nü kazanan bilgisayar bilimci. :: Michael Stonebraker
+1970'te ilişkisel modeli öneren IBM'deki bilim insanı. :: Edgar F. Codd
+Amazon'un bulut veritabanı hizmeti; üç harfle kısaltılır. :: RDS
+SQL'de 5 + NULL ifadesinin sonucu. :: NULL
+Sol tabloda 4 satır varken hiçbiri eşleşmezse bir LEFT JOIN'in döndürdüğü satır sayısı. :: 4
+Solda 7 değeri iki kez, sağda üç kez geçiyorsa iki tabloyu bu sütun üzerinden birleştirince çıkan satır sayısı. :: 6
+A → B ve B → C verildiğinde {A}'nın kapanışı. :: {A, B, C}
+ARIES kurtarma algoritmasındaki evre sayısı. :: 3
+N kopya ile bir okumanın en son yazmayı görmesini sağlayan yeter sayı koşulu. :: R + W > N
+Tekrarlanan bir değeri bir sayaçla birlikte bir kez saklayan kodlama. :: Ardışık uzunluk kodlaması (run-length encoding)
+Bir ilişkinin başka bir ilişkide olmayan satırlarını döndüren ilişkisel cebir işlemi. :: Küme farkı
+Bir ER diyagramında, birkaç değer tutabildiği için çift ovalle çizilen nitelik. :: Çok değerli nitelik
+Kendi nitelikleriyle tanımlanamayan ve bir sahip varlığa bağlı olan varlık. :: Zayıf varlık
+Çift çizgiyle çizilen, her varlığın bir ilişkiye katılması gerektiğini söyleyen ER kısıtı. :: Tam katılım
+Karga ayağı gösteriminde C ile işaretli çizgi ucu ne anlama gelir? {img:databases-crows-foot.svg} :: Bir ya da çok
+Karga ayağı gösteriminde D ile işaretli çizgi ucu ne anlama gelir? {img:databases-crows-foot.svg} :: Sıfır ya da çok
+Bu tablolar için Students LEFT JOIN Depts ON dept_id kaç satır döndürür? {img:databases-join-tables.svg} :: 5
+Bu Sales tablosu için SELECT region, SUM(amount) FROM Sales GROUP BY region kaç satır döndürür? {img:databases-sales.svg} :: 3
+## 400
+Codd'un 1970 makalesi: "A Relational Model of Data for Large Shared ___". Boşluğa gelen sözcükler neler? :: Data Banks
+Codd'un 1970 makalesinin yayımlandığı dergi. :: Communications of the ACM
+Codd'un çalıştığı, Kaliforniya'daki IBM laboratuvarı. :: San Jose Araştırma Laboratuvarı
+Apollo programı için yapılan, hiyerarşik tasarımlı eski IBM veritabanı ürünü. :: IMS
+İlişkisel modelden önceki, kayıtların bir çizgede bağlandığı ve CODASYL tarafından standartlaştırılan veritabanı modeli. :: Ağ modeli
+CODASYL'in veritabanı çalışmalarını yöneten ve 1973 Turing Ödülü'nü kazanan bilgisayar bilimci. :: Charles Bachman
+Bachman'ın Turing konuşması: "The Programmer as ___". Boşluğa gelen sözcük nedir? :: Navigator (Dümenci)
+IBM'in 1983'te ana bilgisayarlar için çıkardığı ilişkisel ürünü. :: DB2
+Özgün Ingres sisteminin, SQL'e rakip sorgu dili. :: QUEL
+Postgres projesinin Berkeley'de başladığı yıl. :: 1986
+PostgreSQL'in SQL desteği ekleyerek bugünkü adını aldığı yıl. :: 1996
+MySQL'in ilk çıktığı yıl. :: 1995
+MySQL'e adını veren kız çocuğu. :: My
+2008'de MySQL AB'yi satın alan şirket. :: Sun Microsystems
+SQLite'ın yaratıcısı. :: D. Richard Hipp
+SQLite'ın ilk çıktığı yıl. :: 2000
+SQLite kaynak kodunun lisans durumu. :: Kamu malı (public domain)
+İşlem işleme alanında 1998 Turing Ödülü'nü kazanan ve kuramının büyük kısmını oluşturan bilim insanı. :: Jim Gray
+Jim Gray'in 1981 makalesi: "The Transaction Concept: Virtues and ___". Boşluğa gelen sözcük nedir? :: Limitations (Sınırlılıklar)
+1983'te ACID kısaltmasını ortaya atan iki araştırmacı: Theo Härder ve bu kişi. :: Andreas Reuter
+Eswaran, Gray, Lorie ve Traiger'in 1976 makalesi bu kilitleme protokolünü tanıttı. :: İki evreli kilitleme
+IBM'de ARIES'in tasarımını yöneten araştırmacı. :: C. Mohan
+ARIES makalesinin yayımlandığı yıl. :: 1992
+1995 tarihli "A Critique of ANSI SQL Isolation Levels" makalesi bu yalıtım düzeyini tanımladı. :: Anlık görüntü yalıtımı (snapshot isolation)
+2002'de CAP teoremini biçimsel olarak kanıtlayan iki MIT araştırmacısı: Seth Gilbert ve bu kadın. :: Nancy Lynch
+Tek bir hatalı süreç bulunan eşzamansız bir sistemde uzlaşmanın imkânsız olduğunu gösteren, üç baş harfle bilinen 1985 sonucu. :: FLP
+Lamport uzlaşma algoritmasını bir Yunan adasının hayali meclisiyle anlattı; algoritma adanın adını taşır. :: Paxos
+Lamport'un Paxos'u tanıtan makalesinin adı. :: The Part-Time Parliament
+Raft makalesinin iki yazarı: Diego Ongaro ve bu kişi. :: John Ousterhout
+Paxos üzerine kurulu Google kilit hizmeti. :: Chubby
+Chubby'den esinlenen, Yahoo kökenli açık kaynaklı koordinasyon hizmeti. :: ZooKeeper
+Raft kullanan ve Kubernetes'in arkasındaki dağıtık anahtar-değer deposu. :: etcd
+Dynamo ile Bigtable'ın fikirlerini birleştiren, Facebook'ta doğan geniş sütunlu veritabanı. :: Cassandra
+Cassandra'nın açık kaynak olarak yayımlandığı yıl. :: 2008
+Doğrudan Bigtable örnek alınarak yapılan, Hadoop ailesinden NoSQL veritabanı. :: HBase
+"NoSQL" teriminin dağıtık ilişkisel olmayan veritabanları üzerine bir buluşma için yeniden canlandırıldığı yıl. :: 2009
+SQL ve ACID'i koruyup NoSQL gibi yatay ölçeklenen veritabanları sınıfı. :: NewSQL
+Spanner'dan esinlenen, adını dayanıklı bir böcekten alan açık kaynaklı dağıtık SQL veritabanı. :: CockroachDB
+Hadoop'un iki yaratıcısı: Doug Cutting ve bu kişi. :: Mike Cafarella
+MapReduce makalesini yazan iki Google mühendisi: Jeffrey Dean ve bu kişi. :: Sanjay Ghemawat
+Apache Spark'ın doğduğu üniversite laboratuvarı. :: AMPLab (UC Berkeley)
+Apache Spark'ın yaratıcısı. :: Matei Zaharia
+İlk Spark'ın temel veri soyutlaması; üç harfle kısaltılır. :: RDD
+2012'de başlatılan Amazon bulut veri ambarı. :: Redshift
+Dremel makalesine dayanan Google'ın sunucusuz veri ambarı. :: BigQuery
+Sık sık "analitik için SQLite" denen gömülü analitik veritabanı. :: DuckDB
+MIT'nin, Vertica ürününe dönüşen araştırma amaçlı sütunlu deposu. :: C-Store
+Amsterdam'daki CWI'nin, bu yaklaşımın öncüsü olan araştırma amaçlı sütunlu deposu. :: MonetDB
+Tek satır yerine bir seferde bir yığın sütun değerini işleme tekniği. :: Vektörel yürütme
+Her operatörün open, next ve close'a sahip olduğu klasik sorgu yürütme modeli. :: Volcano (yineleyici) modeli
+Volcano ve Cascades iyileştirici çatılarını tasarlayan araştırmacı. :: Goetz Graefe
+System R'nin kendini sınırladığı birleştirme sıralaması arama uzayı. :: Sola derin ağaçlar (left-deep trees)
+System R iyileştiricisinin en ucuz birleştirme sırasını bulmak için kullandığı teknik. :: Dinamik programlama
+System R iyileştiricisinin sonradan işe yarayabilecekleri için sakladığı sıralama düzenlerinin adı. :: İlginç sıralamalar (interesting orders)
+LRU'ya dairesel bir liste ve bir başvuru bitiyle yaklaşan tampon değiştirme politikası. :: Saat (clock) algoritması
+Her sayfaya yapılan son iki başvuruyu izleyen tampon değiştirme politikası. :: LRU-2 (LRU-K)
+Bütün yolları kilitlemeden eşzamanlı erişime izin veren, kardeş bağlantılı B-ağacı türü. :: B-link ağacı
+1981'de B-link ağacını tanıtan iki araştırmacı: Lehman ve bu kişi. :: S. Bing Yao
+İndeks gezinmesi sırasında ağaç düğümlerinde kısa süre tutulan kilitler tekniği. :: Mandal bağlama (latch coupling, crabbing)
+PostgreSQL'de tam metin araması ve diziler için uygun indeks türü. :: GIN
+PostgreSQL'de geometrik veri için kullanılan genişletilebilir indeks çatısı. :: GiST
+Yalnızca blok aralıklarının özetlerini saklayan, devasa sıralı tablolar için iyi PostgreSQL indeksi. :: BRIN
+Coğrafi nesneler ekleyen PostgreSQL eklentisi. :: PostGIS
+PostgreSQL'in büyük alan değerlerini satır dışında saklama tekniği. :: TOAST
+32 bitlik işlem kimliklerinden kaynaklanan, PostgreSQL'in eski satırları dondurarak önlemesi gereken sorun. :: İşlem kimliği taşması (transaction ID wraparound)
+InnoDB'de MVCC için eski satır sürümlerinin tutulduğu yapı. :: Geri alma günlüğü (undo log)
+Yarım yazılmış sayfalara karşı koruyan InnoDB yapısı. :: Çift yazma tamponu (doublewrite buffer)
+InnoDB'nin birincil anahtar üzerine her zaman kurduğu indeks türü. :: Kümelenmiş indeks
+InnoDB'den önce varsayılan olan MySQL depolama motoru. :: MyISAM
+Bir sorgunun veriyi daha önceki bir andaki hâliyle görmesini sağlayan Oracle özelliği. :: Flashback sorgusu
+Birkaç sunucunun tek bir veritabanını paylaşmasını sağlayan Oracle kümeleme teknolojisi. :: Real Application Clusters (RAC)
+Oracle'da tam olarak bir satırı olan sözde tablo. :: DUAL
+Microsoft SQL Server'da geçici nesneleri tutan sistem veritabanı. :: tempdb
+Veritabanının bir sorguyu çalışma anında makine koduna derlediği teknik. :: JIT derleme
+Uber'in, dünyayı altıgenlere bölen coğrafi indeksleme veri yapısı. :: H3
+Yakın noktaları yakın tutarak iki boyutu bire eşleyen, uzamsal indekslerde kullanılan eğri. :: Z-sıralı eğri (Morton sırası)
+Neredeyse yinelenen kayıtları bulmak için kullanılan, kümeler arası benzerliği tahmin eden hashleme yöntemi. :: MinHash
+Her kaydın en az k − 1 başka kayıttan ayırt edilemez olmasını gerektiren gizlilik modeli. :: k-anonimlik
+Sorgu yanıtlarına ayarlanmış gürültü ekleyen gizlilik tekniği. :: Diferansiyel gizlilik
+Kişisel Verilerin Korunması Kanunu'nu denetleyen Suudi kurumu. :: SDAIA (Suudi Veri ve Yapay Zekâ Otoritesi)
+Uygulamaları değiştirmeden durağan veritabanı dosyalarını şifreleyen güvenlik özelliği; üç harfle kısaltılır. :: TDE
+Test için hassas değerleri gerçekçi sahte değerlerle değiştirme tekniği. :: Veri maskeleme
+Kabul edilebilir en fazla veri kaybını belirten kurtarma ölçütü. :: RPO (kurtarma noktası hedefi)
+Kabul edilebilir en uzun kesinti süresini belirten kurtarma ölçütü. :: RTO (kurtarma süresi hedefi)
+Yalnızca son tam yedekten bu yana değişenleri kopyalayan yedek türü. :: Fark yedeği (differential)
+Yalnızca herhangi bir türdeki son yedekten bu yana değişenleri kopyalayan yedek türü. :: Artımlı yedek (incremental)
+Bir veritabanını seçilen herhangi bir ana geri getiren kurtarma özelliği. :: Zamanda belirli bir noktaya kurtarma
+Yalnızca güncel durumu saklamak yerine her değişikliği bir olay olarak kaydetme kalıbı. :: Olay kaynaklı tasarım (event sourcing)
+Yazma modelini okuma modelinden ayıran kalıp. :: CQRS
+Satır değişikliklerini günlükten yakalayıp başka yere akıtma tekniği. :: Değişiklik verisi yakalama (CDC)
+Telafi edici eylemler kullanan, servisler arası uzun işlemler için kalıp. :: Saga
+Kodun bir liste için bir sorgu, ardından her öğe için bir sorgu daha çalıştırdığı anti-kalıp. :: N+1 sorgu sorunu
+Her niteliğin varlık, nitelik ve değerden oluşan bir satır olduğu tasarım. :: EAV (varlık-nitelik-değer)
+PostgreSQL'in varsayılan yalıtım düzeyi. :: Read committed
+MySQL InnoDB motorunun varsayılan yalıtım düzeyi. :: Repeatable read
+Neo4j çizge veritabanının kullandığı sorgu dili. :: Cypher
+1970'lerde SQL'i ilk uygulayan IBM araştırma veritabanı projesi. :: System R
+SQL'i yaratan iki IBM araştırmacısı: Donald Chamberlin ve bu kişi. :: Raymond Boyce
+PostgreSQL'de bir veritabanı sayfasının olağan boyutu, kilobayt cinsinden. :: 8
+InnoDB'nin varsayılan sayfa boyutu, kilobayt cinsinden. :: 16
+System R'nin 1979'da bu araştırmacı tarafından yayımlanan ünlü sorgu iyileştirici tasarımı. :: Patricia Selinger
+Spanner'da zaman belirsizliğini gösteren saat API'si. :: TrueTime
+ANSI'nin ilk SQL standardını yayımladığı yıl. :: 1986
+Özyinelemeli sorgular ve tetikleyiciler ekleyen SQL standardı sürümü. :: SQL:1999
+Sonradan MariaDB adıyla çatallayan MySQL'in yaratıcısı. :: Michael "Monty" Widenius
+Karga ayağı gösteriminde B ile işaretli çizgi ucu ne anlama gelir? {img:databases-crows-foot.svg} :: Sıfır ya da bir
+Bu tablolar için Students RIGHT JOIN Depts ON dept_id kaç satır döndürür? {img:databases-join-tables.svg} :: 4
+Bu Sales tablosu için SELECT region FROM Sales GROUP BY region HAVING SUM(amount) > 30 hangi bölgeleri döndürür? {img:databases-sales.svg} :: East ve West
+## 500
+Boş bir tabloda SELECT COUNT(*) sorgusunun döndürdüğü satır sayısı. :: 1
+Sıfır satır üzerinde SELECT SUM(x) sorgusunun döndürdüğü değer. :: NULL
+Bir tablonun 5 satırının hepsinde x NULL iken COUNT(x)'in değeri. :: 0
+SQL'de NULL OR TRUE ifadesinin sonucu. :: TRUE
+SQL'de NULL AND FALSE ifadesinin sonucu. :: FALSE
+SQL'de NULL AND TRUE ifadesinin sonucu. :: Bilinmeyen (NULL)
+x 2 iken WHERE x NOT IN (1, NULL) koşulunun sonucu: satır böyle olur. :: Dışarıda kalır (döndürülmez)
+Yalnızca sola derin ağaçlar sayılırsa 4 tablo için olası birleştirme sırası sayısı. :: 24
+Tek aday anahtarı bir nitelik olan 3 nitelikli bir ilişkinin süper anahtar sayısı. :: 4
+A → B ve B → A iken R(A, B)'nin aday anahtar sayısı. :: 2
+Anahtarı A, bağımlılıkları A → B ve B → C olan R(A, B, C)'nin en yüksek normal formu. :: İkinci normal form
+Yalnızca iki niteliği olan her ilişki için garanti edilen en yüksek normal form. :: BCNF
+Bir ayrıştırmanın hem kayıpsız birleştirmeyi hem tüm bağımlılıkları koruyarak her zaman ulaşabildiği normal form. :: Üçüncü normal form
+A → BC, B → C, A → B kümesinin minimal örtüsündeki fonksiyonel bağımlılık sayısı. :: 2
+SQL'in yan tümceleri işlediği mantıksal sıra bu yan tümceyi en başa koyar. :: FROM
+GROUP BY'dan sonra ve SELECT'ten önce mantıksal olarak işlenen SQL yan tümcesi. :: HAVING
+SELECT, ORDER BY ve LIMIT arasında mantıksal olarak en son işlenen SQL yan tümcesi. :: LIMIT
+Standart SQL'de SELECT'teki bir sütun takma adının WHERE'de kullanılamamasının nedeni. :: WHERE, SELECT'ten önce değerlendirilir
+100 anahtar tutan bir B+ ağacı düğümünün en fazla çocuk sayısı. :: 101
+En küçük derecesi 3 olan bir B-ağacında kök olmayan bir düğümdeki en az anahtar sayısı. :: 2
+En küçük derecesi 3 olan bir B-ağacında bir düğümdeki en fazla anahtar sayısı. :: 5
+Bir milyon satırı indekslemek için gereken, dallanma derecesi 100 olan B+ ağacının seviye sayısı. :: 3
+Kökü önbellekte olan 3 seviyeli bir B+ ağacıyla bir kaydı bulmak için gereken disk okuma sayısı, satır için bir okuma dâhil. :: 3
+Bellekte değişip henüz yazılmamış sayfaları listeleyen ARIES tablosu. :: Kirli sayfa tablosu
+Geri alma hiç tekrarlanmasın diye ARIES'in geri alma sırasında yazdığı günlük kayıtları. :: Telafi günlük kayıtları (CLR'ler)
+Onaylanmamış sayfaların onaydan önce diske yazılmasına izin veren tampon politikası. :: Steal
+Onay anında bir işlemin tüm sayfalarının yazılmasını gerektirmeyen tampon politikası. :: No-force
+ARIES'in tasarlandığı tampon politikası çifti. :: Steal ve no-force
+Özel kilitleri onaya kadar tutarak zincirleme iptalleri önleyen iki evreli kilitleme türü. :: Katı iki evreli kilitleme (strict two-phase locking)
+Daha eski işlemin daha genç olanı beklediği, gencin ise iptal edildiği kilitlenme önleme şeması. :: Wait-die (bekle-öl)
+Daha eski işlemin daha genç olanı iptale zorladığı kilitlenme önleme şeması. :: Wound-wait (yarala-bekle)
+Daha eski zaman damgalı sonraki bir yazmanın basitçe yok sayılmasını sağlayan kural. :: Thomas yazma kuralı
+Bir işlemin satırlarında paylaşımlı kilit almadan önce tabloda aldığı kilit modu. :: Niyet paylaşımlı (IS)
+IS ile ve kendisiyle uyumlu olan ama IX ya da X ile uyumlu olmayan, bütün bir tabloyu okumak için alınan kilit modu. :: Paylaşımlı (S)
+İki işlemin bir değeri okuyup geri yazdığı ve birinin ötekinin üzerine yazdığı anomali. :: Kayıp güncelleme
+SQL standardına göre hayaletlere hâlâ izin verilen ama kirli ve tekrarlanamayan okumalara izin verilmeyen yalıtım düzeyi. :: Repeatable read
+PostgreSQL'in gerçek sıralanabilirlik uygulaması; üç harfle kısaltılır. :: SSI (sıralanabilir anlık görüntü yalıtımı)
+SSI'yi tanıtan 2008 makalesini Cahill, Röhm ve bu kişi yazdı. :: Alan Fekete
+3 katılımcılı ve hatasız iki evreli onayda koordinatörün gönderdiği toplam mesaj sayısı. :: 6
+Katılımcılar evet oyu verdikten sonra koordinatör çöktüğünde iki evreli onayın zayıflığı. :: Engelleme (blocking)
+Engellemeyi azaltmak için bir ön onay evresi ekleyen protokol. :: Üç evreli onay
+Çoğunluk yeter sayılarıyla 2 çökme hatasını tolere etmek için gereken en az düğüm sayısı. :: 5
+1 Bizans hatasını tolere etmek için gereken en az düğüm sayısı. :: 4
+N = 3 ve W = 2 iken en son yazmayı okumayı garanti eden en küçük R. :: 2
+Bölünme yokken bir sistemin ödünleştirdiği iki şey; PACELC'deki "ELC". :: Gecikme ve tutarlılık
+Her okumanın gerçek zaman sırasına göre en son tamamlanan yazmayı gördüğü tutarlılık modeli. :: Doğrusallaştırılabilirlik (linearizability)
+1990'da doğrusallaştırılabilirliği tanımlayan iki araştırmacı: Maurice Herlihy ve bu kadın. :: Jeannette Wing
+Dağıtık veritabanlarını tutarlılık hatalarına karşı sınayan, Kyle Kingsbury'nin test aracı. :: Jepsen
+Lamport'un mantıksal saatleri tanıtan 1978 makalesi: "Time, Clocks, and the Ordering of Events in ___". Boşluğa ne gelir? :: A Distributed System
+Spanner'ın onaydan önce beklediği belirsizlik sınırına bu ad verilir. :: Commit wait (onay beklemesi)
+Dynamo'da aralıkları hashleyerek kopyaları verimli biçimde karşılaştırmak için kullanılan veri yapısı. :: Merkle ağacı
+Çökmüş bir düğüm adına başka bir düğümün yazmaları geçici olarak kabul ettiği Dynamo tekniği. :: İpuçlu devir (hinted handoff)
+Küme düğümlerinin üyelik bilgisini rastgele eşlere yaydığı protokol. :: Dedikodu (gossip) protokolü
+Eski sürümlerde her Cassandra düğümünün varsayılan olarak kullandığı sanal düğüm sayısı. :: 256
+Cassandra birincil anahtarının bir satırı hangi düğümün saklayacağına karar veren kısmı. :: Bölüm anahtarı (partition key)
+Her yazma komutunu günlüğe kaydeden Redis kalıcılık seçeneği. :: AOF (yalnızca ekleme dosyası)
+Belirli anlarda anlık görüntü kaydeden Redis kalıcılık seçeneği. :: RDB
+PostgreSQL'in varsayılan portu. :: 5432
+MySQL'in varsayılan portu. :: 3306
+Microsoft SQL Server'ın varsayılan portu. :: 1433
+MongoDB'nin varsayılan portu. :: 27017
+Redis'in varsayılan portu. :: 6379
+Oracle dinleyicisinin (listener) varsayılan portu. :: 1521
+MongoDB'de tek bir BSON dokümanının en büyük boyutu, megabayt cinsinden. :: 16
+Bir MongoDB ObjectId'sindeki bayt sayısı. :: 12
+Standart bir UUID'deki bit sayısı. :: 128
+Ünlü kimlik sütunlarının taştığı sınır olan işaretli 32 bitlik tam sayının en büyük değeri. :: 2,147,483,647
+32 bitlik Unix zaman damgalarının taştığı yıl. :: 2038
+Zaman dilimine göre geçmiş tutan tablolar için 2011 özelliğinin SQL standardındaki adı. :: Zamansal tablolar (temporal tables)
+JSON fonksiyonları ve satır desen eşleştirme ekleyen 2016 tarihli SQL standardı sürümü. :: SQL:2016
+Özellik çizgesi sorguları ekleyen 2023 tarihli SQL standardı sürümü. :: SQL:2023
+2024'te ISO standardı olarak kabul edilen çizge sorgu dili. :: GQL
+RDF verisi için W3C sorgu dili. :: SPARQL
+Bir RDF ifadesinin üç parçası: özne, yüklem ve bu. :: Nesne (object)
+SQL'in özyinelemeli sorgularını etkileyen, kurallar ve özyineleme içeren mantık tabanlı sorgu dili. :: Datalog
+Codd'un ilk ilişkisel önerilerinin yüklem mantığına dayalı bildirimsel sorgu dili. :: İlişkisel hesap (relational calculus)
+İlişkisel cebir ile güvenli ilişkisel hesabın aynı ifade gücüne sahip olduğunu söyleyen teorem. :: Codd teoremi
+İlişkisel cebirin ifade edemediği ve özyinelemeli SQL'e yol açan sorgu. :: Geçişli kapanış
+İkili birleştirmelerin aksine en kötü durumda optimal olan, çok tablolu sorgular için birleştirme tekniği. :: Leapfrog triejoin (en kötü durumda optimal birleştirme)
+Bir birleştirme sorgusunun çıktı boyutunun girdi boyutları cinsinden üç araştırmacının adını taşıyan sınırı. :: AGM sınırı
+Yannakakis algoritmasının doğrusal zamanda değerlendirdiği birleştirme sorguları sınıfı. :: Döngüsüz (asiklik) sorgular
+Hash'lerdeki ilk 1 bitinin konumunu kullanarak farklı değer sayısını tahmin eden teknik. :: Flajolet-Martin (HyperLogLog)
+m yazmaçlı HyperLogLog'un standart hatası yaklaşık 1.04'ün buna bölümüdür. :: √m
+Önbellek performansı için her niteliği bir sayfa içinde gruplayan, 2001'de önerilen depolama düzeni. :: PAX
+Sütun değerlerini bir arama tablosundaki küçük tam sayı kodlarıyla değiştiren kodlama. :: Sözlük kodlaması
+Taramaların blokları atlamasını sağlayan, blok başına en küçük ve en büyük değer özetleri. :: Bölge haritaları (zone maps)
+Microsoft Hekaton'un mandalsız (latch-free), belleğe göre iyileştirilmiş indeksi. :: Bw-ağacı
+Uyarlanabilir radix ağacı indeksi 2013'te bu Alman şehrindeki araştırmacılar tarafından tanıtıldı. :: Münih
+Sorguları makine koduna derlemenin öncüsü olan TU Münih araştırma veritabanı. :: HyPer
+Thomas Neumann'ın 2011'de tanıttığı, operatörlerin satırları yukarı ittiği sorgu derleme modeli. :: Veri merkezli (produce/consume) model
+Kraska ve arkadaşlarının 2018'de önerdiği, veri dağılımından öğrenilen indeks. :: Öğrenilmiş indeks (learned index)
+Edgar Codd'un Turing Ödülü'nü aldığı yıl. :: 1981
+1979'da Oracle Version 2 olarak ilk çıkan veritabanını çıkaran şirketin o zamanki adı. :: Relational Software, Inc.
+SQLite'ın ilk kez yazılımı için tasarlandığı güdümlü füze muhribinin üreticisi. :: General Dynamics
+FLP sonucunun üç yazarı: Fischer, Lynch ve bu kişi. :: Michael Paterson
+InnoDB'yi varsayılan motor yapan MySQL sürümü. :: 5.5
+TokuDB'nin kullandığı, değişiklikleri iç düğümlerde tamponlayan yazmaya göre iyileştirilmiş B-ağacı türü. :: Fraktal ağaç (Bε-ağacı)
+Değiştirdiği sütun üzerindeki bir indeksi tarayan bir UPDATE'in aynı satırlarla yeniden karşılaşıp onları iki kez güncellediği hata. :: Cadılar Bayramı sorunu (Halloween problem)
+LevelDB'nin kullandığı, her seviyede tek bir sıralı dizi tutan ve her seviyenin sabit bir oranda daha büyük olduğu LSM sıkıştırma stratejisi. :: Seviyeli sıkıştırma (leveled compaction)
+Farklı sütunlardaki koşulların ilişkisiz olduğunu varsayan ve ilişkili sütunlarda kötü tahminlere yol açan iyileştirici varsayımı. :: Nitelik değeri bağımsızlığı
+Bu tablolar için Students FULL OUTER JOIN Depts ON dept_id kaç satır döndürür? {img:databases-join-tables.svg} :: 6

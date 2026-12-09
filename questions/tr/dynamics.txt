@@ -1,0 +1,536 @@
+# Turkish for dynamics.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Dinamik ve Titreşimler
+## 100
+Hareket eden cisimleri ve bu hareketi doğuran kuvvetleri inceleyen mekanik dalı. :: Dinamik
+Hareketi, nedenini sormadan inceleyen bilim dalı. :: Kinematik
+Hareketi, ona neden olan kuvvetlerle birlikte inceleyen dal. :: Kinetik
+Bir cismin birim zamanda aldığı yol; yön içermez. :: Sürat
+Belirli bir yöndeki sürat. :: Hız
+Hızın değişim oranı. :: İvme
+İvmenin SI birimi. :: Metre bölü saniye kare (m/s²)
+Dünya yüzeyine yakın serbest düşme ivmesi, iki ondalık basamakla. :: 9.81 m/s²
+Newton'un birinci yasasına bu yasası da denir. :: Eylemsizlik
+Newton'un ikinci yasası üç sembolle. :: F = ma
+Bir cismin hareketindeki değişikliğe karşı direnci. :: Eylemsizlik
+Kütle çarpı hız. :: Momentum
+Momentumun SI birimi. :: Kilogram metre bölü saniye (kg·m/s)
+Dış kuvvetin olmadığı bir çarpışmada her zaman korunan büyüklük. :: Momentum
+Bir cismin yüksekliğinden dolayı sahip olduğu enerji. :: Yerçekimi potansiyel enerjisi
+Kinetik enerji, kütlenin yarısı çarpı bu büyüklüğe eşittir. :: Hızın karesi
+Bir arabanın hızını iki katına çıkarmak kinetik enerjisini bu kadar katına çıkarır. :: Dört
+Bir beygir gücü yaklaşık bu kadar watt'tır. :: Yaklaşık 746 W
+İş, kuvvet çarpı buna eşittir. :: Kuvvet doğrultusunda alınan yol
+İş ve enerjinin SI birimi. :: Joule (J)
+Gerilmiş ya da sıkıştırılmış bir yayda depolanan enerji. :: Esneklik (şekil değiştirme) potansiyel enerjisi
+Enerjinin yoktan var edilemeyeceğini ve yok edilemeyeceğini söyleyen yasa. :: Enerjinin korunumu
+Kinetik enerjinin korunduğu çarpışma. :: Esnek çarpışma
+Cisimlerin birbirine yapıştığı çarpışma. :: Tamamen esnek olmayan çarpışma
+Bir cismi çember üzerinde hareket ettirmek için gereken, merkeze yönelik kuvvet. :: Merkezcil kuvvet
+Dönen bir arabadaki yolcunun dışa doğru hissettiği kuvvet. :: Merkezkaç kuvvet
+Hava direnci ihmal edildiğinde havaya atılan bir topun yörüngesi. :: Parabol
+Hava ihmal edilirse bir mermi bu açıyla atıldığında en uzağa gider. :: 45 derece
+Yalnızca yerçekimi etkisiyle hareket eden bir cisim. :: Serbest düşme
+Sürükleme kuvveti ağırlığı dengelediğinde paraşütçünün ulaştığı sabit hız. :: Limit hız (terminal hız)
+Yüzüstü pozisyondaki bir paraşütçünün tipik limit hızı, km/sa cinsinden yaklaşık. :: Yaklaşık 200 km/h
+Yörüngede ağırlıksızlık hissi, bunu yaptığınız için oluşur. :: Serbestçe düşmek (serbest düşme)
+Dakikadaki devir sayısı bu kısaltmayla yazılır. :: rpm (dev/dk)
+Birim zamanda dönülen açı. :: Açısal hız
+Açısal hızın SI birimi. :: Radyan bölü saniye (rad/s)
+Bir kuvvetin döndürme etkisi. :: Tork (moment)
+Kütlenin dönme hareketindeki karşılığı. :: Eylemsizlik momenti
+Momentumun dönme hareketindeki karşılığı. :: Açısal momentum
+Buz patencileri kollarını içe çekince daha hızlı döner, çünkü bu korunur. :: Açısal momentum
+Dönme enerjisini depolamak için kullanılan ağır tekerlek. :: Volan
+Eksenini sabit tutan ve seyrüseferde kullanılan dönen tekerlek. :: Jiroskop
+Dönmeyi ileten dişli tekerlekler. :: Dişliler
+Birbirine geçmiş iki dişli bu yönlerde döner. :: Zıt yönlerde
+Daha büyük bir dişliyi süren küçük dişli. :: Pinyon
+Küçük dişli büyük dişliyi sürdüğünde çıkış daha yavaş döner ama bunu artırır. :: Tork
+Sürülen dişlinin diş sayısının süren dişlinin diş sayısına oranı. :: Dişli oranı
+İki dişlinin aynı yönde dönmesi için aralarına konan dişli. :: Avara dişli
+Düz dişli bir çubukla kavrayan dişli. :: Kremayer ve pinyon
+Arabalarda kremayer-pinyon esas olarak bu sistemde kullanılır. :: Direksiyon
+Bisikletteki zincir-dişli tahrik pedalları buna bağlar. :: Arka tekerlek
+Güç iletmek için kasnaklar üzerinden geçen kauçuk halka. :: Kayış tahriki
+Aşağı-yukarı hareketi dönmeye çeviren motor parçası. :: Krank mili
+Motor supaplarını açan kamlı dönen parça. :: Eksantrik mili (kam mili)
+Virajlarda arabanın iki tahrik tekerleğinin farklı hızlarda dönmesini sağlayan düzenek. :: Diferansiyel
+Bir denge konumu etrafında ileri-geri hareket. :: Titreşim (salınım)
+Saniyedeki salınım sayısı. :: Frekans
+Bir tam salınım için geçen süre. :: Periyot
+Denge konumundan en büyük uzaklaşma. :: Genlik
+İpe bağlı, sallanan basit ağırlık. :: Sarkaç
+Basit sarkacın periyodu, uzunluğuna ve buna bağlıdır. :: Yerçekimi ivmesi (g)
+Basit sarkacın periyodu ucundaki kütleye bağlı mıdır? :: Hayır
+Bir sistemin kendi kendine titreşmeyi "sevdiği" frekans. :: Doğal frekans
+Bir kuvvet doğal frekansta ittiğinde oluşan büyük titreşimler. :: Rezonans
+Bir sesle kristal bardak kırma numarası bunu gösterir. :: Rezonans
+Enerji kaybıyla titreşimin yavaş yavaş sönmesi. :: Sönümleme
+Yayların zıplamasını sönümleyen araba parçaları. :: Amortisörler (sönümleyiciler)
+Yay kuvvetinin uzama miktarıyla orantılı olduğunu söyleyen yasa. :: Hooke yasası
+Yay sabiti k'nın SI birimi. :: Newton bölü metre (N/m)
+Daha sert bir yay doğal frekansı bu yönde değiştirir. :: Yukarı (artar)
+Yay-kütle sistemine kütle eklemek doğal frekansı bu yönde değiştirir. :: Aşağı (azalır)
+İvmenin yer değiştirmeyle orantılı ve merkeze yönelik olduğu hareket. :: Basit harmonik hareket
+Basit harmonik hareket zamana karşı bu tür bir eğri çizer. :: Sinüs dalgası
+Deprem sarsıntısını ölçen cihaz. :: Sismometre (sismograf)
+Telefonda eğimi ve hareketi algılayan cihaz. :: İvmeölçer
+Lunaparklarda ve jetlerde ivme için kullanılan 'g' birimi buna eşittir. :: 9.81 m/s²
+Hız trenindeki çukurun dibinde binicilerin daha ağır hissetmesine yol açan kuvvet. :: g kuvveti
+Savaş pilotları yüksek g altında bayılmamak için bunları giyer. :: G elbisesi (anti-g elbisesi)
+Emniyet kemeri, çarpışma sırasında bunu artırarak yaralanmayı azaltır. :: Durma süresi (mesafesi)
+Arabalardaki çarpılma bölgeleri, bunun süresini uzatarak yaralanmayı azaltır. :: Darbe (yavaşlama)
+Kuvvet çarpı etki ettiği süre. :: İmpuls (itme)
+İmpuls, bunun değişimine eşittir. :: Momentum
+Roketler egzozu geriye iterek ileri gider; bu, bu yasayı gösterir. :: Newton'un üçüncü yasası
+Rüzgârsız bir günde bisikletlinin yüzünde rüzgâr hissetmesini açıklayan kavram. :: Bağıl hız
+Eğimli virajda dönen bir araba bu nedenle daha az sürtünmeye ihtiyaç duyar. :: Eğim açısı merkezcil kuvvet sağlar
+Kaymadan hem dönen hem ileri giden bir tekerleğin hareketi. :: Yuvarlanma
+Kaymadan yuvarlanan bir tekerleğin temas noktasının hızı. :: Sıfır
+Yuvarlanan bir lastiği yavaşlatan direnç. :: Yuvarlanma direnci
+Bir arabanın freni kinetik enerjiyi esas olarak buna çevirir. :: Isı
+Elektrikli arabalar fren enerjisini bu sistemle geri kazanır. :: Rejeneratif frenleme
+Araba jantlarına takılan balans ağırlıkları bunu önler. :: Tekerlek titreşimi (yalpalama)
+Dengesiz kütlesi titreşime neden olan dönen makine parçası. :: Dengesiz rotor
+Motor takozları bunu yapmak için kauçuktan yapılır. :: Titreşimi yalıtmak
+Doğal frekansında itilen salıncağın daha yükseğe çıkması buna bir örnektir. :: Rezonans
+Titreşen bir gitar telinin en düşük frekansta çıkardığı ses. :: Temel ton (birinci harmonik)
+Askerler köprülerde bundan kaçınmak için adım uydurmayı bozar. :: Rezonans
+Üç yasası cisimlerin hareketini açıklayan bilim insanı. :: Isaac Newton
+Bir milin ne kadar hızlı döndüğünü ölçen alet. :: Takometre
+Frenleme sırasındaki gibi yavaşlamanın adı. :: Negatif ivme (yavaşlama)
+Momentumun değişim oranı buna eşittir. :: Net kuvvet
+60 rpm ile dönen bir tekerlek saniyede bu kadar tur atar. :: Bir
+Bu basit makinenin adı nedir? {img:machine-pulley.svg} :: Makara
+Bu basit makinenin adı nedir? {img:machine-incline.svg} :: Eğik düzlem (rampa)
+Bu basit makinenin adı nedir? {img:machine-wedge.svg} :: Kama
+## 200
+Ortalama hız, yer değiştirmenin buna bölümüdür. :: Zaman
+v = u + at denklemi bu sabitken geçerlidir. :: İvme
+v² = u² + 2as denklemi hızı bununla ilişkilendirir. :: Yer değiştirme
+Hız-zaman grafiğinin altındaki alan bunu verir. :: Yer değiştirme
+Hız-zaman grafiğinin eğimi bunu verir. :: İvme
+Konum-zaman grafiğinin eğimi bunu verir. :: Hız
+Hava direnci yoksa bir merminin yatay hızı bunu yapar. :: Sabit kalır
+Düz zeminde u hızı ve θ açısıyla atılan bir merminin uçuş süresi. :: 2u sin θ / g
+Düz zeminde bir merminin menzili. :: u² sin 2θ / g
+Bir merminin maksimum yüksekliği. :: u² sin²θ / (2g)
+Merkezcil ivme, v²'nin buna bölümüdür. :: Yarıçap
+Merkezcil ivme ayrıca yarıçap çarpı bunun karesidir. :: Açısal hız (ω)
+Bir tekerlek üzerindeki noktanın çizgisel hızı, yarıçap çarpı buna eşittir. :: Açısal hız
+Bir devir bu kadar radyandır. :: 2π
+rpm'yi rad/s'ye çevirmek için bununla çarpılır. :: 2π/60
+Newton'un ikinci yasasının dönme hareketi biçimi. :: Tork = I α
+Dönme kinetik enerjisi, I'nın yarısı çarpı buna eşittir. :: ω² (açısal hızın karesi)
+Dönen bir mildeki güç, tork çarpı buna eşittir. :: Açısal hız
+m kütleli, r yarıçaplı ince bir halkanın kendi eksenine göre eylemsizlik momenti. :: m r²
+Dolu bir diskin kendi eksenine göre eylemsizlik momenti. :: ½ m r²
+Dolu bir kürenin çapına göre eylemsizlik momenti. :: (2/5) m r²
+İnce bir çubuğun merkezine göre eylemsizlik momenti. :: (1/12) m L²
+İnce bir çubuğun bir ucuna göre eylemsizlik momenti. :: (1/3) m L²
+Eylemsizlik momentini kütle merkezinden paralel bir eksene taşıyan teorem. :: Paralel eksen teoremi (Steiner)
+Tüm kütlenin yerleştirildiğinde aynı eylemsizlik momentini verdiği eksen uzaklığı. :: Jirasyon yarıçapı (atalet yarıçapı)
+Bir eğimden aşağı yuvarlanırken hangisi önce varır: dolu silindir mi, içi boş boru mu? :: Dolu silindir
+Sabit bir kuvvetin yaptığı iş, F çarpı d çarpı bunun kosinüsüdür. :: Kuvvet ile yer değiştirme arasındaki açı
+Bir cisme yapılan işin kinetik enerjisindeki değişime eşit olduğunu söyleyen ilke. :: İş-enerji ilkesi
+Yaptığı iş izlenen yola bağlı olmayan kuvvet. :: Korunumlu kuvvet
+Yaygın bir korunumsuz kuvvete örnek verin. :: Sürtünme
+Çarpışma sonrası bağıl hızın çarpışma öncesi bağıl hıza oranı. :: Geri sıçrama katsayısı (restitüsyon katsayısı)
+Tamamen esnek bir çarpışmada geri sıçrama katsayısı. :: 1
+Tamamen esnek olmayan bir çarpışmada geri sıçrama katsayısı. :: 0
+Eşit kütleli cisimlerin kafa kafaya esnek çarpışmasında hareketli cisim bunu yapar. :: Durur (diğeri hareket eder)
+Dinamikte tüm kütlenin etki ettiği kabul edilebilen nokta. :: Kütle merkezi
+Dış kuvvet yoksa bir sistemin kütle merkezi böyle hareket eder. :: Sabit hızla düz bir çizgide
+İvmeli bir referans sisteminde hareketi incelemek için kullanılan sanal kuvvet. :: Eylemsizlik (d'Alembert) kuvveti
+−ma ekleyerek bir dinamik problemini statik probleme çeviren yöntem. :: D'Alembert ilkesi
+İçindeki her doğrunun kendisine paralel kaldığı hareket. :: Öteleme
+Tüm noktaların sabit bir eksen etrafında çemberler çizdiği hareket. :: Sabit eksen etrafında dönme
+Bir cisimde belirli bir anda hızı sıfır olan nokta. :: Ani dönme merkezi
+Bir mekanizmada iki mafsalı birleştiren krank ya da biyel gibi rijit çubuğun genel adı. :: Uzuv
+Dört çubuk mekanizmasında tam tur dönebilen en kısa uzuv. :: Krank
+Dört çubuk mekanizmasında yalnızca ileri-geri salınan uzuv. :: Sarkaç kol (rocker)
+Bir dört çubuk mekanizmasında tam dönen bir uzuv olup olmayacağını söyleyen kural. :: Grashof koşulu
+Pistonlu motordaki mekanizma. :: Krank-biyel mekanizması
+Bir mekanizmanın ya da cismin yapabileceği bağımsız hareketlerin sayısı. :: Serbestlik derecesi
+Uzaydaki bir rijit cismin bu kadar serbestlik derecesi vardır. :: Altı
+Düzlemsel bir mekanizmanın serbestlik derecesini veren formül. :: Gruebler (Kutzbach) denklemi
+Çoğu dişli diş profilinde kullanılan eğri. :: Evolvent
+Dişleri mile paralel olan dişliler. :: Düz dişliler
+Dişleri açılı kesilmiş, düz dişlilerden daha sessiz dişliler. :: Helisel dişliler
+Milleri dik açıyla birleştiren, koni biçimli dişliler. :: Konik dişliler
+Çok büyük hız düşürmesi sağlayan, vidalı dişli takımı. :: Sonsuz vida dişlisi
+Güneş, gezegenler ve bir halkadan oluşan dişli takımı. :: Planet (episiklik) dişli takımı
+Bölüm dairesi boyunca dişler arasındaki mesafe. :: Dairesel adım (hatve)
+Metrik dişlilerde bölüm dairesi çapının diş sayısına bölümü. :: Modül
+İki dişli ancak bunlar aynıysa birbirine geçebilir. :: Modül (adım)
+Dişlerin birbirini ittiği açı; çoğu zaman 20°. :: Kavrama açısı (basınç açısı)
+Birbirine geçen dişli dişleri arasındaki küçük boşluk. :: Diş boşluğu (backlash)
+Motoru şanzımandan ayıran düzenek. :: Debriyaj
+Küçük tekerlekli kam izleyicisi. :: Makaralı izleyici
+İzleyici konumunun kam açısına karşı grafiği. :: Yer değiştirme diyagramı
+Konumun zamana göre üçüncü türevi. :: Sarsıntı (jerk)
+Pürüzsüz kam profilleri bunu sonlu tutmaya çalışır. :: Sarsıntı (jerk)
+Basit bir sarkacın serbestlik derecesi sayısı. :: Bir
+Bir yay-kütle sisteminin rad/s cinsinden doğal frekansı. :: √(k/m)
+L uzunluğundaki basit sarkacın periyodu. :: 2π √(L/g)
+Saniyede bir tıklayan (periyodu 2 s olan) sarkacın uzunluğu, yaklaşık. :: Yaklaşık 1 metre
+Seri bağlı iki yayın toplam sertliği, her birine göre böyledir. :: Daha düşük
+Paralel bağlı iki yayın toplam sertliği buna eşittir. :: Sertliklerinin toplamı
+Kuvvetin hızla orantılı olduğu sönüm türü. :: Viskoz sönüm
+Kuru sürtünmeden kaynaklanan sönüm türü. :: Coulomb sönümü
+Gerçek sönümün kritik sönüme oranı. :: Sönüm oranı
+Sönüm oranı 1'den küçük olan sistem. :: Az sönümlü
+Sönüm oranı 1'e eşit olan sistem. :: Kritik sönümlü
+Sönüm oranı 1'den büyük olan sistem. :: Aşırı sönümlü
+Sistemi aşma yapmadan en hızlı şekilde durgun hâle getiren sönüm. :: Kritik sönüm
+Serbest titreşimde ardışık iki tepenin oranının doğal logaritması. :: Logaritmik azalma
+İlk itmeden sonra dış kuvvet olmadan gerçekleşen titreşim. :: Serbest titreşim
+Bir dış kuvvetle sürülen titreşim. :: Zorlanmış titreşim
+Dengesiz dönen bir kütlenin yol açtığı titreşimin frekansı buna eşittir. :: Dönme hızı
+Eğilmedeki doğal frekansa eşit olan mil hızı. :: Kritik hız (salgı hızı)
+İletilen kuvvetin uygulanan kuvvete oranı. :: İletkenlik oranı (transmissibilite)
+Titreşim yalıtımının işe yaraması için zorlama frekansı, doğal frekans çarpı bunun üzerinde olmalıdır. :: √2
+Rezonanstaki titreşim büyümesini yalnızca bu sınırlar. :: Sönüm
+Bir yapının doğal frekansta titreşirken aldığı şekil. :: Mod şekli
+Titreşen bir telde hareket etmeyen nokta. :: Düğüm
+Titreşen bir telde hareketin en büyük olduğu nokta. :: Karın
+İki ucu sabit bir tel bu tür bir dalgayla titreşir. :: Duran dalga
+Bir yapıya tek frekanstaki titreşimi yok etmek için eklenen ek kütle ve yay. :: Ayarlı kütle sönümleyici (titreşim yutucu)
+Taipei 101'deki dev sarkaç budur. :: Ayarlı kütle sönümleyici
+Titreşim ya da sesin şiddetinin logaritmik ölçekteki ölçüsü. :: Desibel
+Makine durum izlemede titreşime çoğu zaman bu tür bir grafikte bakılır. :: Frekans spektrumu (FFT)
+Bir arabanın gövdesinin yüksek sesle uğuldadığı motor devri çoğu zaman buna denk gelir. :: Bir doğal frekans (rezonans)
+Bir uçağın üç dönme hareketi. :: Yuvarlanma, yunuslama ve sapma (roll, pitch, yaw)
+Sabit eksen etrafındaki rijit cismin açısal momentumu, I çarpı buna eşittir. :: Açısal hız (ω)
+Sürtünmesiz eğimli virajda tan θ, v²'nin buna bölümüdür. :: r g
+r yarıçaplı düşey bir çemberin tepesinde arabanın rayda kalması için gereken en düşük hız. :: √(g r)
+Yuvarlanan bir tekerleğin kinetik enerjisi, öteleme kinetik enerjisi artı budur. :: Dönme kinetik enerjisi
+Destek noktası yük ile kuvvet arasında. Bu hangi sınıf kaldıraçtır? {img:lever-1.svg} :: Birinci sınıf kaldıraç
+Kendinden uyarılmalı titreşimi ünlü yapan köprü çöküşü. :: Tacoma Narrows Köprüsü (1940)
+Virajda araba gövdesinin uzun ekseni etrafında dönmesi. :: Yalpa (roll)
+Bir arabanın iki gövde titreşimi: zıplama ve bu dönme hareketi. :: Yunuslama (pitch)
+Kulaklıklardaki gibi, zıt dalgalar kullanarak sesin yok edilmesi. :: Aktif gürültü engelleme
+Kaotik hareket buna karşı çok hassastır. :: Başlangıç koşulları
+Küçük nedenlerin büyük sonuçlar doğurabileceği fikri; bir böceğin adını taşır. :: Kelebek etkisi
+Newton'un hareket yasalarını ortaya koyduğu 1687 tarihli kitap. :: Philosophiæ Naturalis Principia Mathematica
+Eğik düzlemler kullanarak düşen cisimlerin düzgün ivmelendiğini gösteren İtalyan bilim insanı. :: Galileo Galilei
+Galileo'nun bu şehrin katedralinde sallanan bir kandilin süresini nabzıyla ölçtüğü söylenir. :: Pisa
+Dönen referans sistemlerinin etkisini 1835'te açıklayan ve bu etkiye adını veren Fransız mühendis. :: Gaspard-Gustave de Coriolis
+1807'deki çalışmasıyla fonksiyonların sinüs ve kosinüslerden oluşturulabileceğini gösteren Fransız matematikçi. :: Joseph Fourier
+Dean Kamen'in icadı, ters sarkaç gibi dengede duran iki tekerlekli kişisel taşıt. :: Segway
+'Rüzgârı şaşırtmak' ve girdap kopmasını bozmak için kademeli tasarlanmış dünyanın en yüksek binası. :: Burj Khalifa
+1935'te bir büyüklük ölçeği geliştiren Amerikalı sismolog. :: Charles Richter
+Newton beşiği momentumun ve bunun korunumunu gösterir. :: Enerji
+1971'de bir Apollo 15 astronotu Ay'da bir çekiçle bunu birlikte bıraktı. :: Bir tüy
+## 300
+Dönen bir sistemdeki noktanın ivmesi bu ek terimi, 2ω × v'yi içerir. :: Coriolis ivmesi
+Genel bağıl ivme denklemi öteleme, teğetsel, normal terimleri ve bu terimi içerir. :: Coriolis
+Eğrilik yarıçapı ivmenin bu bileşeninde yer alır. :: Normal (merkezcil) bileşen
+Yörünge koordinatlarında ivmenin iki bileşeni. :: Teğetsel ve normal
+Düzlemsel hareket için kullanılan r ve θ koordinat sistemi. :: Kutupsal (radyal-enine) koordinatlar
+Kutupsal koordinatlarda radyal ivme, r̈ eksi budur. :: r θ̇²
+Kutupsal koordinatlarda enine ivme, r θ̈ artı budur. :: 2 ṙ θ̇
+Bir parçacığın bir noktaya göre açısal momentumu, r ile bunun vektörel çarpımıdır. :: Doğrusal momentum (m v)
+Kepler'in ikinci yasası bunun korunumuna bir örnektir. :: Açısal momentum
+Cisme bağlı eksenlerde, 3B'de dönen rijit cismin hareket denklemleri. :: Euler hareket denklemleri
+3B dönmede kütlenin nasıl dağıldığını tanımlayan matris. :: Eylemsizlik tensörü
+Eylemsizlik tensörünün köşegen dışı terimlerinin olmadığı eksenler. :: Asal eksenler
+Eylemsizlik tensöründeki köşegen dışı terimler. :: Eylemsizlik çarpımları
+Dönen bir topacın ekseninin düşey etrafında yavaşça dönmesi. :: Presesyon
+Dönen bir topacın ekseninin küçük baş sallama hareketi. :: Nütasyon
+Bir jiroskobun kararlı presesyon hızı, torkun buna bölümüdür. :: Dönme (spin) açısal momentumu
+'Tenis raketi teoremi'ne göre bu eksen etrafındaki dönme kararsızdır. :: Ortanca asal eksen
+Rijit bir cismin yönelimini tanımlayan üç açı. :: Euler açıları
+Euler açılarında bir serbestlik derecesinin kaybolduğu sorun. :: Gimbal kilidi
+Gimbal kilidinden kaçınan, dönmenin dört sayılı gösterimi. :: Kuaterniyonlar
+Hareket denklemlerini T ve V ile yazan enerji yöntemi. :: Lagrange mekaniği
+Lagrange fonksiyonu böyle tanımlanır. :: T − V (kinetik eksi potansiyel enerji)
+Lagrange mekaniğinde bir sistemin konfigürasyonunu tanımlamak için kullanılan koordinatlar. :: Genelleştirilmiş koordinatlar
+Gerçek yolun eylemi durağan kıldığını söyleyen ilke. :: Hamilton ilkesi (en az eylem)
+Konum ve momentumu eşit ortaklar olarak ele alan mekanik formülasyonu. :: Hamilton mekaniği
+Eylemsizlik kuvvetleriyle dinamikte virtüel iş ilkesi. :: D'Alembert ilkesi (Lagrange biçimi)
+Dönme için impuls-momentum ilkesi, açısal impulsun bunun değişimine eşit olduğunu söyler. :: Açısal momentum
+Topa vurulduğunda ellere sarsıntı iletmeyen sopa üzerindeki nokta. :: Vuruş merkezi (tatlı nokta)
+Sallanan bir blokla mermi hızını ölçen balistik düzenek. :: Balistik sarkaç
+Roket denklemi hız değişimini egzoz hızına ve bunun logaritmasına bağlar. :: Kütle oranı (ilk kütle bölü son kütle)
+Roket denklemini 1903'te türeten bilim insanı. :: Konstantin Tsiolkovsky
+Dünya yüzeyinden kaçış hızı, yaklaşık. :: Yaklaşık 11.2 km/s
+Alçak Dünya yörüngesindeki hız, yaklaşık. :: Yaklaşık 7.8 km/s
+Bir elips boyunca iki motor ateşlemesi kullanan yörünge geçişi. :: Hohmann transferi
+Tek serbestlik dereceli sönümlü bir sistemin hareket denklemi. :: m ẍ + c ẋ + k x = F(t)
+Kritik sönüm katsayısı, 2 çarpı bunun kareköküdür. :: k m
+Sönümlü doğal frekans, doğal frekans çarpı bunun kareköküdür. :: 1 − ζ²
+Hafif sönümde rezonanstaki genlik, yaklaşık olarak statik sehimin buna bölümüdür. :: 2ζ
+Rezonans frekansının tepe bant genişliğine oranı. :: Q faktörü (kalite faktörü)
+Hafif sönümde Q faktörü yaklaşık olarak bir bölü budur. :: 2ζ
+Tepkinin tepe değerin 0.707'si olduğu frekanslardan sönümü bulan yöntem. :: Yarım güç bant genişliği yöntemi
+Rezonansta kuvvet ile yer değiştirme arasındaki faz gecikmesi. :: 90 derece
+Rezonansın çok üstünde kütlenin hareketi kuvvete göre böyledir. :: 180 derece faz dışı
+Kütlenin itilmesi yerine tabanın hareket ettiği titreşim. :: Taban uyarımı (mesnet hareketi)
+Yalıtım frekansının üstünde sönüm eklemek yalıtımı böyle etkiler. :: Kötüleştirir
+n serbestlik dereceli bir sistemin bu kadar doğal frekansı vardır. :: n
+Titreşimdeki özdeğer problemi kütle matrisini ve bu matrisi kullanır. :: Rijitlik matrisi
+Mod şekillerinin bağımsız koordinatlar olarak kullanılmasını sağlayan özellik. :: Modların ortogonalliği
+Çok serbestlik dereceli tepkiyi tek modlara ayıran yöntem. :: Modal analiz (modal süperpozisyon)
+Kütle ve rijitlik matrisleriyle orantılı, yaygın basit sönüm varsayımı. :: Rayleigh (orantılı) sönümü
+Rayleigh yöntemi temel frekansı bu ikisini eşitleyerek tahmin eder. :: Maksimum kinetik ve potansiyel enerjiler
+Rayleigh tahminini birçok varsayılan şekil kullanarak iyileştiren yöntem. :: Rayleigh-Ritz yöntemi
+Birkaç diskli bir milin en düşük doğal frekansını terslerin toplamı olarak veren yöntem. :: Dunkerley yöntemi
+Çok diskli millerin burulma titreşimi için kullanılan iteratif yöntem. :: Holzer yöntemi
+Gergin bir telin temel frekansı gerilmeye, uzunluğa ve buna bağlıdır. :: Birim uzunluk başına kütle
+Gergin bir telde ikinci modun birinci moda frekans oranı. :: 2
+Kirişin eğilme titreşimi diferansiyel denklemi uzayda bu mertebedendir. :: Dördüncü mertebe
+Kayma şekil değiştirmesini ve dönme eylemsizliğini ekleyen kiriş teorisi. :: Timoshenko kiriş teorisi
+Modlarını bulmak için yapıya ölçüm donanımlı bir çekiçle vurulan test. :: Darbe (vurma) testi
+Bir kristal kullanarak titreşim ivmesini ölçen sensör. :: Piezoelektrik ivmeölçer
+Frekans alanında çıkışın girişe oranı olan fonksiyon. :: Frekans tepki fonksiyonu (FRF)
+Bir zaman sinyalini hızla frekanslara çeviren algoritma. :: FFT (hızlı Fourier dönüşümü)
+Bir sinyal çok yavaş örneklendiğinde oluşan hata. :: Örtüşme (aliasing)
+Örtüşmeyi önlemek için bunun iki katından fazla hızda örnekleyin. :: En yüksek frekans (Nyquist hızı)
+FFT analizinde sızıntıyı azaltmak için uygulanan pencere fonksiyonu. :: Hanning penceresi
+Mil merkezinin çember çizdiği rotor titreşimi. :: Salgı (whirl)
+Bir rotoru iki düzlemde düzelten balans. :: Dinamik balans
+İnce bir diski tek düzlemde dengeleme. :: Statik balans
+Birincil ve ikincil dengesi kusursuz olan motor düzeni. :: Sıralı altı silindir
+Tek silindirli motorda krank hızının iki katındaki titreşim bundan kaynaklanır. :: İkincil kuvvetler (biyel açısallığı)
+Burulma titreşimini azaltmak için krank milinin önüne cıvatalanan düzenek. :: Harmonik dengeleyici (burulma sönümleyici)
+Her tekerlek için bir kütle ve bir yay içeren araç modeli. :: Çeyrek araç modeli
+Salıncakta ayağa kalkarak pompalamadaki gibi rijitliğin ya da kütlenin zamanla değiştiği titreşim. :: Parametrik uyarım
+Hareketli mesnetli bir sarkacı tanımlayan denklem. :: Mathieu denklemi
+Bir keman yayı gibi sürekli bir enerji kaynağından beslenen titreşim. :: Kendinden uyarılmalı titreşim
+Frenlerin yapış-kay gıcırtısı bu tür bir titreşimdir. :: Sürtünme kaynaklı (kendinden uyarılmalı) titreşim
+Buzla kaplı elektrik hatlarının rüzgârla salınımı. :: Dörtnala salınım (galloping)
+Duffing denkleminde rijitliği yer değiştirmeyle artan doğrusal olmayan yay. :: Sertleşen yay
+Duffing osilatöründe tepe bir yana eğilir ve buna yol açar. :: Sıçrama olayı
+Doğrusal olmayan bir sistemin başlangıç noktasından bağımsız olarak oturduğu periyodik çözüm. :: Limit çevrim
+Küçük genlikte negatif sönümlü, kalp atışı ve vanalar için kullanılan osilatör denklemi. :: Van der Pol denklemi
+Bir vektörün dönen eksenlerdeki değişim hızını sabit eksenlerdeki hızına bağlayan kural. :: Taşınım teoremi (Ω × A terimi)
+Uydular yakıt harcamadan yönelimlerini bu dönen tekerleklerle değiştirir. :: Reaksiyon (momentum) tekerlekleri
+Vis-viva denklemi yörünge hızını yarıçaptan ve bundan verir. :: Büyük yarı eksen
+Bir roket motorunun özgül itkisinin olağan birimi. :: Saniye
+Ekvatorun üstündeki yer eşzamanlı yörüngenin yüksekliği, yaklaşık. :: Yaklaşık 35,786 km
+Her iki kütle merkezinin de çarpışma doğrusu üzerinde olduğu çarpışma. :: Merkezi çarpışma
+Hızların çarpışma doğrusu boyunca olmadığı çarpışma. :: Eğik çarpışma
+Sürekli bir kirişin doğal frekans sayısı. :: Sonsuz sayıda
+Bir milin ileri-geri burulduğu titreşim. :: Burulma titreşimi
+Burulma titreşiminde ω = √(kt/J); burada J budur. :: Kütle eylemsizlik momenti
+ISO 10816 ve ISO 20816, makine titreşim sınırlarını esas olarak mm/s cinsinden bu büyüklükle belirler. :: Titreşim hızı (RMS)
+Yüksek frekanslı titreşimi demodüle ederek rulman arızalarını bulan sinyal yöntemi. :: Zarf analizi
+Sönümsüz bir sisteme aniden uygulanan basamak yük bu dinamik yük faktörünü verir. :: 2
+Gergin bir telde enine dalganın hızı √(gerilme ÷ bu)'dur. :: Birim uzunluk başına kütle
+1851'de dev bir sarkaçla Dünya'nın dönüşünü gösteren Fransız fizikçi. :: Léon Foucault
+1765'te rijit cisimler üzerine kitabında dönme denklemlerini tanıtan İsviçreli matematikçi. :: Leonhard Euler
+Reuleaux'nun adını taşıyan sabit genişlikli eğri. :: Reuleaux üçgeni
+Hareketin nedeni olarak meyl (eğilim) kavramını yazan 11. yüzyıl İranlı âlimi. :: İbn Sina (Avicenna)
+Bir uzay aracını hızlandırmak için bir gezegenin hareketinden yararlanan teknik. :: Kütleçekim yardımı (sapan etkisi)
+Kütleçekim yardımlarıyla dört dev gezegenin hepsini ziyaret eden sonda. :: Voyager 2
+Saturn V roketinin geliştirilmesine öncülük eden mühendis. :: Wernher von Braun
+Coriolis 1829'da kinetik enerjiyi tanımlamak için m v²'nin önüne bu katsayıyı koydu. :: Yarım
+Yük destek noktası ile kuvvet arasında; bu hangi sınıf kaldıraçtır? {img:lever-2.svg} :: İkinci sınıf kaldıraç
+Kuvvet destek noktası ile yük arasında; bu hangi sınıf kaldıraçtır? {img:lever-3.svg} :: Üçüncü sınıf kaldıraç
+## 400
+En genel rijit cisim hareketinin bir öteleme ile bir eksen etrafında dönmenin toplamı olduğunu söyleyen teorem. :: Chasles teoremi
+Rijit cismin bir nokta etrafındaki her dönmesinin tek bir eksen etrafında dönme olduğunu söyleyen teorem. :: Euler dönme teoremi
+Rijit cismin torksuz hareketini gösteren geometrik yapı. :: Poinsot yapısı
+Poinsot yapısında değişmez düzlem üzerinde yuvarlanan yüzey. :: Eylemsizlik elipsoidi
+Açısal hızın cisim içinde çizdiği koni. :: Cisim konisi
+Açısal hızın uzayda çizdiği koni. :: Uzay konisi
+Torksuz eksenel simetrik bir cisimde dönme ekseni açısal momentum vektörü etrafında böyle hareket eder. :: Serbest presesyon
+Dünya'nın ekseni yaklaşık bu kadar yılda bir presesyon yapar. :: Yaklaşık 26,000 yıl
+Bir koordinata bağlı olmayan Lagrange fonksiyonu korunan bir momentum verir. Bu koordinata ne denir? :: Çevrimsel (ihmal edilebilir) koordinat
+Her simetriyi korunan bir büyüklüğe bağlayan teorem. :: Noether teoremi
+Yalnızca koordinatların denklemleri olarak yazılabilen kısıtlar. :: Holonom kısıtlar
+Dönebilen, yuvarlanan bir diskin kısıtı bu türdendir. :: Holonom olmayan
+Kısıtları Lagrange denklemlerine katma yöntemi. :: Lagrange çarpanları
+Viskoz sönümü modellemek için Lagrange denklemlerine eklenen fonksiyon. :: Rayleigh sönüm (dissipasyon) fonksiyonu
+Hamilton denklemleri konumun değişim hızını H'nin buna göre kısmi türevi olarak verir. :: Momentum
+Hamilton mekaniğinde herhangi bir büyüklüğün zamanla değişimini veren parantez. :: Poisson parantezi
+Hamilton sistemlerinde faz uzayı hacminin korunduğunu söyleyen teorem. :: Liouville teoremi
+Robotikte kullanılan, mafsallarla bağlı cisimlerin hareket denklemleri. :: Çok gövdeli dinamik
+Robot kollarını tanımlamak için mafsal başına dört parametre içeren tablo. :: Denavit-Hartenberg parametreleri
+Robot elini belirli bir noktaya koymak için mafsal açılarını bulmak. :: Ters kinematik
+Mafsal hızlarını uç işlevci hızına bağlayan matris. :: Jakobiyen
+Robot kolunun Jakobiyen'in rank kaybettiği konumu. :: Tekillik
+Tekrarlanan temas gerilmesiyle oyuklaşmadan kaynaklanan dişli dişi hasarı. :: Yüzey yorulması (pitting)
+Bir dişli dişindeki eğilme gerilmesi 1892'den kalma bu denklemle bulunur. :: Lewis denklemi
+Dişlilerde kavrama yayının dairesel adıma oranı. :: Kavrama oranı
+Evolvent dişlilerde pinyonun bunlardan çok az olduğunda girişim olur. :: Diş
+20° tam derinlikli dişlerde alt kesme olmadan minimum pinyon diş sayısı yaklaşık budur. :: 17 (18)
+Kolu sabitleyerek episiklik dişli takımının hız oranını veren formül. :: Willis denklemi (tablo yöntemi)
+İvmesi sinüs eğrisini izleyen, iki ucunda da pürüzsüz kam profili. :: Sikloidal hareket
+İki ucunda sıfır ivmeli, beşinci dereceden polinom kam yasası. :: 3-4-5 polinomu
+Üç cismin üç ani dönme merkezinin bir doğru üzerinde olduğunu söyleyen teorem. :: Aronhold-Kennedy teoremi
+n uzuvlu bir mekanizmadaki ani dönme merkezi sayısı. :: n(n−1)/2
+James Watt'ın icat ettiği düz çizgi mekanizması. :: Watt mekanizması
+1864'te icat edilen ilk tam düz çizgi mekanizması. :: Peaucellier-Lipkin mekanizması
+Dönmeyi kesikli dönmeye çeviren, film projektörlerinde kullanılan mekanizma. :: Malta haçı (Geneva mekanizması)
+Vargel tezgâhlarında kullanılan hızlı geri dönüş mekanizması. :: Whitworth hızlı geri dönüş mekanizması
+İki mili açılı birleştiren ve düzensiz çıkış hızı veren kavrama. :: Hooke (kardan) mafsalı
+Açılı olarak sabit hız ileten, önden çekişli arabalarda kullanılan mafsal. :: Sabit hızlı mafsal (homokinetik, CV)
+Darbeye verilen tepkinin doğrusal bir sistemi tamamen tanımladığını söyleyen teorem. :: Konvolüsyon (Duhamel integrali)
+Herhangi bir kuvvete tepkiyi darbe tepkilerinin toplamı olarak veren integral. :: Duhamel integrali
+Tek serbestlik dereceli sistemlerin bir depreme maksimum tepkisinin doğal periyotlarına karşı grafiği. :: Tepki spektrumu
+Modal tepe tepkileri karelerin toplamının karekökü olarak birleştiren yöntem. :: SRSS
+Modlar birbirine yakın olduğunda kullanılan modal birleştirme kuralı. :: CQC (tam karesel birleştirme)
+Yapı dinamiğinde yaygın, β ve γ parametreli zaman adımlama yöntemi. :: Newmark-beta yöntemi
+Newmark ortalama ivme yöntemi bu türden kararlıdır. :: Koşulsuz kararlı
+Kütleyi yalnızca düğümlerde tutan kütle matrisi. :: Toplanmış (lumped) kütle matrisi
+Rijitlikle aynı şekil fonksiyonlarını kullanan kütle matrisi. :: Tutarlı kütle matrisi
+Büyük sonlu eleman modellerinin en düşük modlarını bulmak için kullanılan alt uzay yöntemi. :: Lanczos yöntemi
+Ana serbestlik derecelerini tutup geri kalanını yoğunlaştıran indirgeme. :: Guyan indirgemesi (statik yoğunlaştırma)
+Büyük yapıları bileşen modlarından oluşturan yöntem. :: Bileşen mod sentezi (Craig-Bampton)
+Ölçülen giriş kuvveti olmadan, yalnızca tepki verilerinden modları bulan teknik. :: Operasyonel modal analiz
+İki mod şekli kümesinin ne kadar benzer olduğunu gösteren grafiksel kontrol. :: MAC (modal güvence kriteri)
+Bir FRF'nin reel kısmının sanal kısmına karşı grafiği; rezonans yakınında bir çemberdir. :: Nyquist grafiği
+Nyquist grafiğinde bir çember uyduran modal parametre kestirim yöntemi. :: Çember uydurma
+Rastgele bir titreşim sinyalinin frekans içeriği bununla tanımlanır. :: Güç spektral yoğunluğu (PSD)
+Dar bantlı rastgele titreşimde tepelerin olasılık dağılımı. :: Rayleigh dağılımı
+Rastgele bir yük geçmişinde yorulma çevrimlerini sayma yöntemi. :: Rainflow sayımı (yağmur akışı)
+Frekansları yavaşça tarayan titreşim sarsıcı testi. :: Sinüs tarama testi
+Kanatçıkların hava akışında çırpındığı jet motoru titreşim sorunu. :: Kanat çırpınması (blade flutter)
+Yağ salgısının birinci kritik hıza kilitlendiği yatak kararsızlığı. :: Yağ kırbacı (oil whip)
+Birinci kritik hızlarının üzerinde dönen rotorlara bu ad verilir. :: Esnek (süperkritik) rotorlar
+Doğal frekansların rotor hızına karşı diyagramı. :: Campbell diyagramı
+Jiroskopik etki rotor salgı frekanslarını bu ikiye ayırır. :: İleri ve geri salgı
+Kütlesiz esnek bir mil üzerinde tek diskli rotor modeli. :: Jeffcott rotoru
+Bir rotoru temassız olarak manyetik alanla taşıyan yatak türü. :: Manyetik yatak
+Süspansiyonun sürüş konforu ile bu arasında bir ödünleşim olduğu fikri. :: Yol tutuş (yol tutma)
+Gövde hareketini kontrol etmek için eyleyiciler kullanan süspansiyon. :: Aktif süspansiyon
+Viskozitesi manyetik alanda değişen bir akışkanla sertliği hızla değişen sönümleyiciler. :: Manyetoreolojik (MR) sönümleyiciler
+Sensörler ve karşı eyleyiciler kullanarak titreşimi azaltan sistem. :: Aktif titreşim kontrolü
+Bir binanın salınım frekansı yaklaşık olarak 10'un buna bölümüdür. :: Kat sayısı
+Bir tankta çalkalanan su kullanan yüksek bina sönümleyicisi. :: Ayarlı sıvı sönümleyici
+Kauçuk ve çelik katmanlardan yapılan taban yalıtım mesnetleri. :: Lamine elastomer mesnetler
+Eğri bir yüzey üzerinde sarkaç gibi kayan taban yalıtım mesnedi. :: Sürtünmeli sarkaç mesnedi
+Hasarı taban yalıtımını öne çıkaran 1995 Japonya depremi. :: Kobe (Büyük Hanshin) depremi
+Kaosun klasik örneği olan iki kollu basit mekanik sistem. :: Çift sarkaç
+Periyodik bir sistemi her zorlama çevriminde bir kez örnekleyen grafik. :: Poincaré haritası (kesiti)
+Yakın yörüngelerin ne kadar hızlı ayrıldığını ölçen üstel. :: Lyapunov üsteli
+Hava durumu modellerinden yola çıkarak 'kelebek etkisi' terimini ortaya atan bilim insanı. :: Edward Lorenz
+Sarkacın doğrusal olmayan denklemi, periyodunun bununla arttığını gösterir. :: Genlik
+Titreşen bir tel için dalga denklemi ilk kez 1747'de bu Fransız matematikçi tarafından türetildi. :: Jean le Rond d'Alembert
+Kumla görünür hâle getirilen titreşen plaka desenleri. :: Chladni figürleri
+Serbest-serbest kirişin birinci doğal frekans sabiti (βL), yaklaşık. :: Yaklaşık 4.73
+Konsol kirişin birinci doğal frekans sabiti (βL), yaklaşık. :: Yaklaşık 1.875
+Toplam enerjisi tam sıfır olan yörüngeler bu şekildedir. :: Parabol
+Küçük bir cismin birbirinin etrafında dönen iki büyük cisme göre sabit kalabildiği noktalar. :: Lagrange noktaları
+Birbirinin etrafında dönen iki cisim için Lagrange noktası sayısı. :: Beş
+James Webb Uzay Teleskobu'nun yakınında yörüngede döndüğü Lagrange noktası. :: L2 (Güneş-Dünya)
+Ortalama ve eksantrik anomaliyi bağlayan M = E − e sin E denklemi. :: Kepler denklemi
+Jiroskopik etkiler, hız arttıkça rotorun ileri salgı frekansını böyle değiştirir. :: Artırır
+Karmaşık yapıların yüksek frekanslı titreşimini tahmin etmek için enerji akışı yöntemi. :: İstatistiksel enerji analizi (SEA)
+Dönen bir milin içinde, onu birinci kritik hızın üzerinde kararsız yapabilen sönüm türü. :: İç (dönen) sönüm
+Dengeyi doğrusallaştırıp özdeğerlere bakarak küçük salınımları inceleme. :: Doğrusal kararlılık analizi
+Sabit dış bilezikteki bir kusur için rulman arıza frekansı, kısaca BPFO. :: Bilye geçiş frekansı, dış bilezik
+Bir kozmonotun kelebek somun videosundan sonra tenis raketi teoremine verilen diğer ad. :: Canibekov etkisi
+Konsol kirişte ikinci modun birinci moda frekans oranı, yaklaşık. :: Yaklaşık 6.3
+Explorer 1, enerji kaybederken bu eksen etrafında döndüğü için takla atmaya başladı. :: En küçük eylemsizlik momenti ekseni
+Dairesel silindir için yaklaşık 0.2 olan ve girdap kopma frekansını belirleyen boyutsuz sayı. :: Strouhal sayısı
+Büyük genlikte basit sarkacın tam periyodu bu özel fonksiyonla verilir. :: Birinci türden tam eliptik integral
+Rayleigh yöntemi, düzgün bir yayın kütlesinin bu kesrini uçtaki kütleye ekler. :: Üçte bir
+İkinci mertebe basamak tepkisinde yaklaşık %4.3 aşma veren sönüm oranı. :: Yaklaşık 0.707 (1/√2)
+El arabası burada çizilen kaldıraç sınıfına bir örnektir. Hangi sınıftır? {img:lever-2.svg} :: İkinci sınıf kaldıraç
+Mühendisler bugün Tacoma Narrows çöküşünü basit rezonansa değil, buna bağlıyor. :: Aeroelastik çırpınma (flutter)
+## 500
+Newton'un Principia'sının basım masrafını karşılayan astronom. :: Edmond Halley
+Galileo'nun İki Yeni Bilim'i yayımladığı yıl. :: 1638
+1586'da, Galileo'dan önce, Delft'te bir kilise kulesinden kurşun toplar bırakan Flaman mühendis. :: Simon Stevin
+1788 tarihli Mécanique analytique kitabında hiç şekil bulunmamasıyla ünlü Fransız matematikçi. :: Joseph-Louis Lagrange
+Mekaniği 1833 ve 1834'te yeniden formüle eden İrlandalı matematikçi. :: William Rowan Hamilton
+En az eylem ilkesini 1744'te ortaya koyan Fransız matematikçi. :: Pierre-Louis Maupertuis
+1918'de simetrilerin korunum yasalarını verdiğini kanıtlayan Alman matematikçi. :: Emmy Noether
+Coriolis 1829'da kuvvet çarpı mesafe anlamına gelen bu terimi tanıttı. :: İş
+Foucault'nun ünlü halka açık sarkacı Paris'teki bu binada asılıydı. :: Panthéon
+Foucault 1852'de dönen bir tekerlek düzeneğine bu adı da verdi. :: Jiroskop
+Merkezkaç kuvvet ve sarkaç periyodu formülünü çıkaran Hollandalı bilim insanı. :: Christiaan Huygens
+Huygens 1665'te aynı kirişe asılı iki sarkaçlı saatin bunu yaptığını fark etti. :: Eşzamanlanır (senkronize olur)
+Huygens'in bulduğu, sarkacın periyodunun genliğe bağlı olmadığı eğri. :: Sikloid (tautokron)
+1696'da en hızlı iniş (brakistokron) problemini ortaya atan İsviçreli matematikçi. :: Johann Bernoulli
+Deniz kronometreleriyle boylam problemini çözen İngiliz marangoz. :: John Harrison
+Harrison'ın 1759'da tamamlanan en ünlü saati. :: H4
+1753'te titreşen bir telin hareketinin bunların toplamı olduğunu gösteren İsviçreli matematikçi. :: Normal modlar (harmonikler)
+1877 tarihli The Theory of Sound kitabıyla titreşim teorisini kuran İngiliz fizikçi. :: Lord Rayleigh (John William Strutt)
+1787'de titreşen plakalar üzerinde kum desenleri oluşturan Alman fizikçi. :: Ernst Chladni
+Doğrusal olmayan yaylar için klasik denklemi 1918'de yayımlayan Alman mühendis. :: Georg Duffing
+1920'lerde vakum tüplü devrelerdeki salınımları inceleyen Hollandalı fizikçi. :: Balthasar van der Pol
+1928'de 'Vibration Problems in Engineering' kitabını yazan Ukrayna asıllı Amerikalı mühendis. :: Stephen Timoshenko
+1900'lerin başındaki patentiyle dinamik titreşim yutucusunu tanıtan, ilk kez gemilerde kullanılan Alman mühendis. :: Hermann Frahm
+1869'da millerin salgısını inceleyen İskoç mühendis. :: William Rankine
+Esnek mil üzerindeki disk hakkındaki 1919 makalesiyle kritik hızın üstünde çalışmayı açıklayan İngiliz mühendis. :: Henry Jeffcott
+1880'lerde buhar türbinleri kritik hızlarının üstünde çalışan İsveçli mühendis. :: Gustaf de Laval
+1892'de hareketin kararlılık teorisini kuran Rus matematikçi. :: Aleksandr Lyapunov
+1880'lerde üç cisim probleminde kaotik davranış bulan Fransız matematikçi. :: Henri Poincaré
+Poincaré 1889'da bu kralın koyduğu bir ödülü kazandı. :: İsveç Kralı II. Oscar
+Edward Lorenz'in kaosu tanıtan 1963 tarihli makalesinin başlığı. :: Deterministic Nonperiodic Flow
+1868 tarihli 'On Governors' makalesiyle kontrol teorisini kuran İskoç fizikçi. :: James Clerk Maxwell
+Watt'ın 1788'de buhar makineleri için uyarladığı, dönen ağırlıklı hız regülatörü. :: Merkezkaç (toplu) regülatör
+Watt'ın makineleri için güneş-gezegen dişlisini icat ettiği kabul edilen mühendis. :: William Murdoch
+Watt güneş-gezegen dişlisini kullandı, çünkü başka bir mucit bu parçanın patentini almıştı. :: Krank
+Kinematiğin babası denen, Theoretische Kinematik (1875) kitabının yazarı Alman mühendis. :: Franz Reuleaux
+İngiliz 20p ve 50p madeni paraları bu kadar kenarlı sabit genişlikli eğrilerdir. :: Yedi
+Dört parametreli uzuv kuralını 1955'te yayımlayan Amerikalı mühendisler. :: Denavit ve Hartenberg
+Düz çizgi mekanizmalarını inceleyen ve adını bir polinom ailesine veren Rus matematikçi. :: Pafnuti Çebişev
+1864'te ilk tam düz çizgi mekanizmasını icat eden Fransız subay. :: Charles-Nicolas Peaucellier
+Sabit bir kuvvetin ivme ürettiğini savunan 12. yüzyıl Bağdatlı âlim. :: Ebü'l-Berekât el-Bağdâdî
+Impetus teorisini geliştiren 14. yüzyıl Fransız filozof. :: Jean Buridan
+Âlimleri 1330'larda ortalama hız teoremini kanıtlayan Oxford koleji. :: Merton College
+Fransız astronom Jean Richer 1672'de sarkaçlı saatinin ekvator yakınındaki bu yerde geri kaldığını buldu. :: Cayenne (Fransız Guyanası)
+O dönem İngiltere'de kullanılan Jülyen takvimine göre Newton'un doğduğu yıl. :: 1642
+1985'teki gözlemi uzayda takla atan bir kelebek somunu gösteren Sovyet kozmonot. :: Vladimir Canibekov
+1900'lerin başında cayro pusulayı icat eden Alman mucit. :: Hermann Anschütz-Kaempfe
+Cayro pusula üretmek için 1910'da jiroskop şirketini kuran Amerikalı mühendis. :: Elmer Sperry
+Antikythera mekanizmasının günümüze kalan dişli sayısı, yaklaşık en az bu kadardır. :: Yaklaşık 30
+12. yüzyıl âlimi el-Hâzinî, teraziler ve özgül ağırlıklar üzerine bu kitabı yazdı. :: Kitâbu Mîzâni'l-Hikme (Hikmet Terazisi Kitabı)
+11. yüzyılda her enlemde çalışan evrensel usturlabı yapan Endülüslü astronom. :: Zerkâlî
+1559'da mekanik saatler üzerine bir kitap yazan Osmanlı âlimi. :: Takiyüddin
+Kitaplarında otomatik bir flüt çalıcıyı, erken bir programlanabilir makineyi anlatan 9. yüzyıl Bağdatlı kardeşler. :: Benû Mûsâ
+1817'de tersinir bir sarkaçla g'yi hassas biçimde ölçen İngiliz fizikçi. :: Henry Kater
+Cavendish'in 1798'de kurşun toplar arasındaki kütleçekimini ölçmek için kullandığı düzenek. :: Burulma terazisi
+2000'deki açılış gününde yana doğru sallanan Londra yaya köprüsü. :: Millennium Köprüsü
+Millennium Köprüsü sallandıktan sonra Londralıların ona taktığı lakap. :: Wobbly Bridge (Sallanan Köprü)
+Taipei 101 ayarlı kütle sönümleyicisinin kütlesi, yaklaşık. :: Yaklaşık 660 ton
+Taipei 101'in açıldığı yıl. :: 2004
+1978'de çapraz rüzgârlarda risk altında olduğu anlaşılıp gizlice onarılan New York gökdeleni. :: Citicorp Center
+Gizli onarımları emreden Citicorp Center'ın yapı mühendisi. :: William LeMessurier
+1970'lerde camlarını kaybeden ve sonra ayarlı kütle sönümleyicileri takılan Boston kulesi. :: John Hancock Tower
+1850'de bir tabur asker geçerken çöken Fransız asma köprü. :: Angers Köprüsü (Basse-Chaîne Köprüsü)
+İngiliz Ordusunun askerlere köprülerde adım bozdurmasına yol açan 1831 İngiltere köprü çöküşü. :: Broughton Asma Köprüsü
+Tacoma Narrows Köprüsü yaklaşık bu hızdaki bir rüzgârda çöktü. :: Yaklaşık 65 km/h (40 mph)
+1959 ve 1960 Lockheed Electra kazaları bu pervane ve motor kararsızlığından kaynaklandı. :: Girdap çırpınması (whirl flutter)
+1948 raporunda hızlı jetlerde yalpa (eylemsizlik) bağlaşımını öngören NACA mühendisi. :: William H. Phillips
+1985 Mexico City depremi orta yükseklikteki binaları en çok vurdu, çünkü yumuşak göl tabanı zemini bunu yaptı. :: Binaların doğal periyoduna yakın rezonansa girdi
+1880'lerde Japonya'da ilk pratik modern sismografları yapan İngiliz jeolog. :: John Milne
+MS 132'de ejderhalı ve kurbağalı bir deprem dedektörü yapan Çinli âlim. :: Zhang Heng
+1961'de kütleçekim yardımı yörüngelerini hesaplayan UCLA öğrencisi. :: Michael Minovitch
+1926'da ilk sıvı yakıtlı roketi fırlatan Amerikalı fizikçi. :: Robert Goddard
+Çoğu kuvars saat kristali, ikinin bir kuvveti olan bu frekansta titreşir. :: 32,768 Hz
+Seiko'nun 1969'da sattığı ilk kuvars kol saati. :: Astron
+Wright kardeşler ilk uçaklarında yalpayı kanatlara bunu yaparak kontrol etti. :: Kanat bükme (wing warping)
+2005'te ayarlı kütle sönümleyiciyle yarışan, 2006'da bu yasaklanan Formula 1 takımı. :: Renault
+Bağıl ivmeye bağlı mekanik bir eleman olan inerteri icat eden Cambridge mühendisi. :: Malcolm Smith
+Formula 1'de inerter bu kod adın arkasına gizlendi. :: J-damper
+Principia'da Newton'un ikinci yasası bunun değişimi cinsinden ifade edildi. :: Hareket (momentum)
+1686'da m v²'ye 'vis viva' (canlı kuvvet) diyen Alman düşünür. :: Gottfried Wilhelm Leibniz
+'Enerji' kelimesini 1807'de bugünkü anlamıyla ilk kullanan İngiliz bilim insanı. :: Thomas Young
+Ernst Mach, Newton'un mutlak uzayını 1883 tarihli bu kitapta eleştirdi. :: The Science of Mechanics (Mekanik Bilimi)
+Dünya'nın 1891'de keşfedilen serbest presesyonunun periyodu yaklaşık budur. :: Yaklaşık 433 gün (Chandler yalpası)
+1980'de iki araştırmacının adını alan, robot dinamiği için özyinelemeli algoritma. :: Newton-Euler (Luh, Walker ve Paul) algoritması
+Kaosa götüren periyot ikilenmeleri dizisi bu kişinin adını taşıyan evrensel bir sabite sahiptir. :: Mitchell Feigenbaum
+Kütle oranı μ için Den Hartog'un yutucu frekansının ana frekansa optimal ayar oranı. :: 1/(1 + μ)
+Sönümlü yutuculu bir sistemin tüm tepki eğrilerinin, sönüm ne olursa olsun kesiştiği frekanslar. :: Sabit (değişmez) noktalar
+Mathieu denklemi için kararlı ve kararsız parametre bölgelerinin haritası. :: Ince-Strutt diyagramı
+Periyodik katsayılı doğrusal ADD'lerin çözümlerinin periyodik fonksiyon çarpı üstel olduğunu söyleyen teori. :: Floquet teorisi
+Ana parametrik rezonans, parametre doğal frekansın bu katında değiştiğinde oluşur. :: İki katı
+Çevrim başına enerji kaybı frekanstan bağımsız olan, k(1 + iη) karmaşık rijitliğini kullanan sönüm modeli. :: Histeretik (yapısal) sönüm
+Rezonansta kayıp faktörü η, viskoz sönüm oranı ζ'ye bu bağıntıyla bağlıdır. :: η = 2ζ
+Bir parametre değişirken iki doğal frekans eğrisinin yaklaşıp kesişmek yerine mod şekillerini değiş tokuş etmesi. :: Eğri sapması (kaçınılan kesişme)
+Bir kanadın eğilme ve burulma frekanslarının birleştiği aeroelastik kararsızlık. :: Bağlaşık mod (eğilme-burulma) çırpınması
+Girdap kopma frekansının Strouhal değeri yerine yapının doğal frekansını izlediği aralık. :: Kilitlenme (lock-in, eşzamanlanma)
+Kısıtlı üç cisim probleminin L4 ve L5 noktaları yalnızca kütle oranı yaklaşık bunun altındaysa kararlıdır. :: Yaklaşık 0.0385 (Routh kriteri)
+Dairesel kısıtlı üç cisim problemindeki tek hareket sabiti. :: Jacobi integrali
+Mekaniğin üreteç fonksiyonu için ∂S/∂t + H(q, ∂S/∂q, t) = 0 kısmi diferansiyel denklemi. :: Hamilton-Jacobi denklemi
+İntegrallenebilir bir Hamilton sisteminin küçük pertürbasyonlarında çoğu yarı periyodik yörüngenin korunduğunu söyleyen teorem. :: KAM teoremi
+Mesnedi hızla aşağı-yukarı titreştirildiğinde baş aşağı kararlı duran sarkaç. :: Kapitza sarkacı
+Gösterilen sönen titreşimde ln(x₁ / x₂) neye denir? {img:damped-peaks.svg} :: Logaritmik azalma
+Çizildiği gibi k₁ ve k₂ yayları kütleyi seri tutuyor. Eşdeğer rijitlik nedir? {img:springs-series.svg} :: k₁k₂ / (k₁ + k₂)
+Frekans oranına karşı genlik çizen bu eğriler 1 civarında tepe yapar; sönüm azaldıkça daha keskin. Hangi etkiyi gösterirler? {img:resonance-curves.svg} :: Rezonans (farklı sönüm oranları için frekans tepkisi)

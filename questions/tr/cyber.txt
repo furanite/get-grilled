@@ -1,0 +1,540 @@
+# Turkish for cyber.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Siber Güvenlik
+## 100
+Bilgisayarları, ağları ve verileri saldırılardan korumak. :: Siber güvenlik
+Oturum açmak için kullanılan gizli sözcük veya ifade. :: Parola (şifre)
+İki İngilizce sözcüğün (malicious software) kısaltmasından oluşan "kötü amaçlı yazılım" adı. :: Malware
+Kendini dosyalara ekleyen ve dosyalar çalıştırıldığında yayılan program. :: Virüs
+Kullanıcı bir şey yapmadan ağlar üzerinden kendi kendine yayılan kötü amaçlı yazılım. :: Solucan (worm)
+Yararlı bir yazılım kılığına giren, adını tahta bir attan alan kötü amaçlı yazılım. :: Truva atı
+Dosyalarınızı kilitleyip ödeme talep eden kötü amaçlı yazılım. :: Fidye yazılımı (ransomware)
+Ne yaptığınızı gizlice izleyip bilgi çalan yazılım. :: Casus yazılım (spyware)
+İstenmeyen reklamlar gösteren yazılım. :: Reklam yazılımı (adware)
+Kötü amaçlı yazılımları tespit edip kaldıran yazılım. :: Antivirüs
+İnsanları kandırıp parolalarını vermelerini sağlayan sahte e-postalar. :: Oltalama (phishing)
+Belirli bir kişiyi veya kurumu hedefleyen oltalama. :: Hedefli oltalama (spear phishing)
+Kısa mesajlarla yapılan oltalama. :: Smishing (SMS oltalaması)
+Telefon aramalarıyla yapılan oltalama. :: Vishing (sesli oltalama)
+Bilgisayarları hacklemek yerine insanları kandırarak güvenlik kurallarını çiğnetmek. :: Sosyal mühendislik
+Kendi kartınızı kullanmadan güvenli bir kapıdan birinin peşinden geçmek. :: Tailgating (peşinden girme)
+Parolasını görmek için birinin omzunun üzerinden bakmak. :: Omuz sörfü (shoulder surfing)
+Bilgisayar sistemlerine izinsiz giren kişi. :: Hacker (bilgisayar korsanı)
+Sistemleri izinle test eden etik hacker. :: Beyaz şapkalı hacker
+Zarar vermek veya kazanç sağlamak için sisteme sızan suçlu hacker. :: Siyah şapkalı hacker
+Parolaya ek olarak telefonunuza gelen kod gibi ikinci bir kanıtla oturum açmak. :: İki faktörlü kimlik doğrulama (2FA)
+Parmak izinizle veya yüzünüzle oturum açmak. :: Biyometri
+Sizin için güçlü parolalar oluşturan ve saklayan program. :: Parola yöneticisi
+Veriyi yalnızca anahtarı olan birinin okuyabileceği şekilde karıştırmak. :: Şifreleme
+Şifrelenmiş veriyi yeniden okunabilir hâle getirmek. :: Şifre çözme
+Bir mesajın karıştırılmış, okunamaz biçimi. :: Şifreli metin (ciphertext)
+Bir mesajın şifrelemeden önceki okunabilir biçimi. :: Açık metin (plaintext)
+Şifrelemek ve şifre çözmek için kullanılan gizli değer. :: Anahtar
+Ağ trafiğini kurallara göre süzen engel. :: Güvenlik duvarı (firewall)
+Halka açık Wi-Fi'de kullanılan, internet üzerinden güvenli tünel. :: VPN
+HTTPS'deki "S" bunun kısaltmasıdır. :: Secure (güvenli)
+Bir saldırganın kullanabileceği zayıflık. :: Güvenlik açığı (zafiyet)
+Bir zayıflıktan yararlanan kod parçası veya teknik. :: Exploit (istismar kodu)
+Bir güvenlik zayıflığını gideren yazılım güncellemesi. :: Yama (patch)
+Üreticinin bilmediği ve henüz düzeltmesi olmayan zayıflık. :: Sıfırıncı gün (zero-day)
+Bir saldırganın denetlediği, virüslü bilgisayarlardan oluşan ağ. :: Botnet
+Bir botnet içindeki virüslü bilgisayar. :: Zombi (bot)
+Bir hizmeti çökertmek için birçok bilgisayardan trafikle boğmak. :: DDoS saldırısı
+Kullanıcının bastığı her tuşu gizlice kaydetmek. :: Tuş kaydı (keylogging)
+Olası her parolayı deneyen saldırı. :: Kaba kuvvet saldırısı (brute force)
+Yaygın sözcükleri parola olarak deneyen saldırı. :: Sözlük saldırısı
+Sızdırılan birçok listede en yaygın zayıf parola. :: 123456
+Bir saldırganın konuşan iki tarafın arasına gizlice girmesi. :: Ortadaki adam saldırısı (MITM)
+Sahte bir e-posta adresi kullanmak gibi başka biri ya da başka bir şeymiş gibi davranmak. :: Sahtecilik (spoofing)
+Oturum bilgilerini çalmak için gerçek bir siteye benzeyen web sitesi. :: Sahte web sitesi
+İstenmeyen gereksiz e-posta. :: Spam
+Eğri büğrü harfler veya resimlerle insan olduğunuzu denetleyen test. :: CAPTCHA
+Normal oturum açmayı atlayan, sisteme gizli giriş yolu. :: Arka kapı (backdoor)
+Saldırıya karşı ayrı bir yerde saklanan önemli verilerin kopyası. :: Yedek
+Bilgi güvenliğinin üç hedefi: gizlilik, bütünlük ve bu. :: Erişilebilirlik (kullanılabilirlik)
+Verileri yalnızca yetkili kişilerin okuyabilmesi hedefi. :: Gizlilik
+Verilerin izinsiz değiştirilmemesi hedefi. :: Bütünlük
+Bir sisteme kim olduğunuzu kanıtlamak. :: Kimlik doğrulama
+Kimliği doğrulanmış bir kullanıcının neler yapabileceğine karar vermek. :: Yetkilendirme
+Kullanıcılara yalnızca ihtiyaç duydukları erişimi verme ilkesi. :: En az ayrıcalık ilkesi
+Bir sistemde kimin ne yaptığının kaydını tutmak. :: Günlük kaydı (denetim)
+Bir kurumun içinden risk oluşturan kişi. :: İç tehdit
+Bir kişiyi tanımlayabilen verilerin üç harfli kısaltması. :: PII
+Özel verilerin çalındığı veya ifşa edildiği olay. :: Veri ihlali
+Saldırganları çekmek ve incelemek için kurulan sahte sistem. :: Bal küpü (honeypot)
+Bir sistemin savunmasını izinle saldırarak test etmek. :: Sızma testi
+Bir güvenlik tatbikatında saldırganı oynayan takım. :: Kırmızı takım
+Bir güvenlik tatbikatında savunan takım. :: Mavi takım
+Takımların gizli bayrakları bulmak için güvenlik bulmacaları çözdüğü yarışma. :: Bayrak yakalama (CTF)
+Siber güvenlikten sorumlu Suudi ulusal kurumunun dört harfli kısaltması. :: NCA
+Halka açık Wi-Fi risklidir çünkü saldırganlar trafiğe bunu yapabilir. :: Gizlice dinleme (sniffing)
+Bir mesajdaki bilinmeyen bir bağlantıya tıklamak buna yol açabilir. :: Kötü amaçlı yazılım bulaşması (oltalama sitesi)
+Tarayıcıda oturumları saklayan ve çalınabilen küçük dosya. :: Çerez (cookie)
+Telefonda bu ayarı kapatmak, yabancıların size yakından dosya göndermesini engeller. :: Bluetooth (AirDrop)
+Klavye kablosundan tuş vuruşlarını kaydeden takılabilir cihaz. :: Donanımsal tuş kaydedici (keylogger)
+Bilgisayarın başından kalkarken ekranı kilitlemek bunu önler. :: Yetkisiz erişim
+İnsanlar bulsun diye otoparka virüslü USB bellekler bırakan saldırı türü. :: Yemleme (baiting)
+Hemen harekete geçmezseniz hesabınızın kapatılacağını yalan yere söyleyen mesaj bu hileyi kullanır. :: Aciliyet (baskı)
+Tıklamadan önce gönderenin adresini ve bağlantıları denetlemek bu saldırıyı önlemeye yardımcı olur. :: Oltalama (phishing)
+Birkaç rastgele sözcükten oluşan uzun parola. :: Parola cümlesi (passphrase)
+2017'de Birleşik Krallık'taki hastaneleri vuran ünlü fidye yazılımı. :: WannaCry
+Fidye yazılımı saldırılarında sıkça talep edilen kripto para. :: Bitcoin
+Tor gibi özel yazılımlarla ulaşılan, internetin derin kısmı. :: Karanlık ağ (dark web)
+Kullanıcıyı gizlemek için trafiği birçok aktarıcı üzerinden yönlendiren tarayıcı. :: Tor Browser
+SHA-256'nın ürettiği, bir dosyanın kısa ve sabit uzunluklu parmak izi. :: Özet (hash)
+Bir web sitesinin kimliğini kanıtlayan dijital belge. :: Dijital sertifika
+Tarayıcıdaki kilit simgesi bağlantının böyle olduğunu gösterir. :: Şifreli
+Bir ağı şüpheli etkinliklere karşı izleyen yazılımın üç harfli kısaltması. :: IDS
+Şüpheli etkinlikleri otomatik olarak engelleyen yazılımın üç harfli kısaltması. :: IPS
+Güvenlik olaylarına müdahale eden ekibin dört harfli kısaltması. :: CERT (veya CSIRT)
+Bir kurumun güvenliğini gece gündüz izleyen merkezin üç harfli kısaltması. :: SOC
+Bir dosyaya güvenmeden önce onu güvenli, yalıtılmış bir alanda denetleme uygulaması. :: Kum havuzu (sandboxing)
+Gizli bir mesajı bir resim veya ses dosyasının içine saklamak. :: Steganografi
+Gizli şifreler yazma bilimi. :: Kriptografi
+Her harfi sabit bir sayı kadar kaydıran antik şifre. :: Sezar şifresi
+İkinci Dünya Savaşı'nda şifre kırıcıların çözdüğü Alman şifre makinesi. :: Enigma
+Bletchley Park'ta Enigma'nın kırılmasına yardım eden İngiliz matematikçi. :: Alan Turing
+Kullanıcının hatırlamasına gerek kalmadan güvenlik düzeltmelerini yükleyen ayar. :: Otomatik güncellemeler
+A harfini 3 kaydırmalı Sezar şifresiyle şifrelemenin sonucu. :: D
+Olası 4 haneli PIN sayısı. :: 10.000
+OWASP Top 10'daki kategori sayısı. :: 10
+Sizi korkutup işe yaramaz "güvenlik" yazılımına para ödetmeye çalışan sahte açılır uyarı. :: Korku yazılımı (scareware)
+Oturum açmayı onaylamak için çoğu zaman kısa mesajla gönderilen, yalnızca bir kez çalışan kodun üç harfli kısaltması. :: OTP (tek kullanımlık parola)
+Beyaz ve siyah şapkalılar arasında, izinsiz ama zarar verme niyeti olmadan sisteme giren hacker. :: Gri şapkalı hacker
+Parolaları veya şirket sırlarını açığa çıkaran kâğıtlar için çöp kutularını karıştırmak. :: Çöp karıştırma (dumpster diving)
+Bu şemada ? ile işaretlenen, CIA üçlüsünün üçüncü hedefini söyleyin. {img:cyber-cia.svg} :: Erişilebilirlik (kullanılabilirlik)
+Bu ağda A ile işaretlenen cihaz nedir? {img:cyber-dmz.svg} :: Güvenlik duvarı (firewall)
+Bu Sezar şifresi çarkı dıştaki her açık harfi içteki şifreli harfe eşler. Hangi kaydırmayı kullanır? {img:cyber-caesar-wheel.svg} :: 5
+## 200
+Gizlilik, bütünlük ve erişilebilirlik temel güvenlik hedeflerinin üç harfli kısaltması. :: CIA üçlüsü
+Kilitlemek ve açmak için aynı anahtarı kullanan şifreleme. :: Simetrik şifreleme
+Bir açık anahtar ve bir özel anahtar kullanan şifreleme. :: Asimetrik şifreleme
+2001'de ABD standardı olarak seçilen, yaygın kullanılan simetrik şifre. :: AES
+AES'in izin verdiği anahtar boyutları, bit cinsinden: 128, 192 ve bu. :: 256
+AES'in blok boyutu, bit cinsinden. :: 128
+AES'in yerini aldığı, 56 bitlik anahtarlı eski ABD şifreleme standardı. :: DES
+Adını Rivest, Shamir ve Adleman'dan alan asimetrik algoritma. :: RSA
+RSA'nın güvenliğinin dayandığı zor matematik problemi. :: Büyük sayıları çarpanlarına ayırma
+Eğrilere dayanan açık anahtar yöntemleri ailesinin üç harfli kısaltması. :: ECC
+1976'da yayımlanan, iki yabancının ortak bir sır üzerinde anlaşmasını sağlayan anahtar değişim yöntemi. :: Diffie–Hellman
+Her türlü veriyi sabit uzunluklu bir parmak izine dönüştüren tek yönlü fonksiyon. :: Özet fonksiyonu (hash)
+Çıktısı 256 bit olan, yaygın kullanılan özet fonksiyonu. :: SHA-256
+Çakışmalara karşı kırılmış, çıktısı 128 bit olan eski özet fonksiyonu. :: MD5
+Aynı özeti veren iki farklı girdi. :: Çakışma (collision)
+Özetlemeden önce parolaya eklenen rastgele veri. :: Tuz (salt)
+Tuzsuz parolaları kırmak için kullanılan, önceden hesaplanmış özet tablosu. :: Gökkuşağı tablosu (rainbow table)
+Blowfish'e dayanan yavaş parola özetleme fonksiyonu. :: bcrypt
+Bir mesajı kimin imzaladığını ve değiştirilmediğini kanıtlayan değer. :: Dijital imza
+Mesaj bütünlüğünü denetlemek için kullanılan anahtarlı özetin dört harfli kısaltması. :: HMAC
+Açık anahtarları destekleyen sertifika ve otorite sisteminin üç harfli kısaltması. :: PKI
+Dijital sertifika veren güvenilir kuruluş. :: Sertifika otoritesi
+Süresi dolmadan iptal edilen sertifikaların listesinin üç harfli kısaltması. :: CRL
+Bir sertifikanın iptal edilip edilmediğini denetlemek için çevrimiçi protokol. :: OCSP
+Uzun vadeli bir anahtar daha sonra çalınsa bile geçmiş oturumların güvende kalması özelliği. :: İleri gizlilik (forward secrecy)
+Giriş alanları üzerinden veritabanı komutları enjekte eden saldırı. :: SQL enjeksiyonu
+Bir koşulu her zaman doğru yapan klasik SQL enjeksiyonu metni. :: ' OR '1'='1
+Saldırganın betiğini başka bir kullanıcının tarayıcısında çalıştıran saldırı. :: Siteler arası betik çalıştırma (XSS)
+Oturum açmış bir kullanıcının tarayıcısını istenmeyen bir istek göndermeye kandıran saldırı. :: Siteler arası istek sahteciliği (CSRF)
+CSRF'yi durdurmak için formlara eklenen gizli değer. :: CSRF belirteci (sahtecilik önleme belirteci)
+Bellek tamponunun sonunun ötesine yazan saldırı. :: Tampon taşması (buffer overflow)
+Bir sunucunun saldırgan adına iç URL'leri getirmesini sağlayan saldırının dört harfli kısaltması. :: SSRF
+"../" kullanarak amaçlanan klasörün dışındaki dosyaları okuyan saldırı. :: Dizin geçişi (path traversal)
+Gerçek bir sayfayı görünmez bir çerçevede sahte bir düğmenin altına saklayan saldırı. :: Tıklama korsanlığı (clickjacking)
+Bir sunucuya girdi üzerinden sistem komutları çalıştırtan saldırı. :: Komut enjeksiyonu
+"Top 10" web uygulaması risklerini yayımlayan kuruluş. :: OWASP
+Bir sayfanın başka bir siteden veri okumasını engelleyen tarayıcı kuralı. :: Aynı köken politikası (same-origin policy)
+Tarayıcıya hangi betik kaynaklarına izin verildiğini söyleyen HTTP başlığı. :: Content-Security-Policy (CSP)
+JavaScript'in bir çerezi okumasını engelleyen çerez özniteliği. :: HttpOnly
+Çerezi yalnızca HTTPS üzerinden gönderen çerez özniteliği. :: Secure
+Siteler arası isteklerde çerez gönderimini sınırlayan çerez özniteliği. :: SameSite
+Bir kullanıcının kimliğine bürünmek için geçerli bir oturum kimliğini çalmak. :: Oturum ele geçirme (session hijacking)
+Kullanıcı girdisini kullanmadan önce denetlemek ve temizlemek. :: Girdi doğrulama
+Özel karakterleri tarayıcının metin olarak göstermesi için dönüştürmek; örneğin < karakterini &lt; yapmak. :: Çıktı kodlama (escaping)
+İzinlerin kişilere değil rollere verildiği erişim modeli. :: Rol tabanlı erişim denetimi (RBAC)
+Sistemin "Gizli" gibi etiketleri zorunlu kıldığı erişim modeli. :: Zorunlu erişim denetimi (MAC)
+Ağın içinde bile hiçbir cihaza veya kullanıcıya varsayılan olarak güvenmeyen güvenlik modeli. :: Sıfır güven (zero trust)
+Tek bir başarısızlık her şeyi açığa çıkarmasın diye birkaç savunmayı katmanlamak. :: Derinlemesine savunma
+İnternet ile iç ağ arasında halka açık sunucuları barındıran ağ bölgesi. :: DMZ
+Bağlantıları izleyen ve yanıtlara otomatik olarak izin veren güvenlik duvarı. :: Durum bilgili güvenlik duvarı (stateful)
+Web sitelerini XSS gibi saldırılardan korumak için tasarlanmış güvenlik duvarı. :: Web uygulaması güvenlik duvarı (WAF)
+Birçok kaynaktan günlükleri toplayıp analiz eden sistemin dört harfli kısaltması. :: SIEM
+Dizüstü bilgisayar ve sunuculardaki tehditleri tespit edip yanıt veren yazılımın üç harfli kısaltması. :: EDR
+Her biri CVE-2021-44228 gibi bir kimliğe sahip bilinen güvenlik açıklarının herkese açık listesi. :: CVE
+Güvenlik açıklarını 0'dan 10'a kadar puanlayan sistem. :: CVSS
+Bir Java günlük kütüphanesindeki, 10.0 puan alan 2021 güvenlik açığı. :: Log4Shell
+Sunuculardan bellek sızdıran 2014 OpenSSL hatası. :: Heartbleed
+2010'da keşfedilen ve İran'ın nükleer santrifüjlerine zarar veren solucan. :: Stuxnet
+2012'de yaklaşık 30.000 Saudi Aramco bilgisayarını silen kötü amaçlı yazılım. :: Shamoon
+Ukrayna muhasebe yazılımından yayılan, fidye yazılımı kılığındaki 2017 saldırısı. :: NotPetya
+Ağ yönetim yazılımı güncellemelerine kötü amaçlı yazılım gizleyen 2020 tedarik zinciri saldırısı. :: SolarWinds (Sunburst)
+Müşterilerine ulaşmak için güvenilir bir tedarikçiyi ele geçiren saldırı. :: Tedarik zinciri saldırısı
+İyi finanse edilen bir grubun uzun, gizli kampanyasının üç harfli kısaltması. :: APT
+Lockheed Martin'in tanımladığı saldırı aşamaları. :: Siber ölüm zinciri (cyber kill chain)
+MITRE'nin saldırgan taktik ve teknikleri bilgi tabanı. :: ATT&CK
+Kötü bir IP adresi gibi, bir sistemin ele geçirildiğini gösteren işaretlerin üç harfli kısaltması. :: IOC
+Hazırlıktan sonra olay müdahale planının ilk adımı. :: Tanımlama (tespit)
+Saldırının yayılmasını durdurmak için virüslü makineyi yalıtmak. :: Sınırlama (containment)
+İnceleme için bir diskin birebir kopyasını almak. :: Adli imaj (forensic image)
+Kanıtı kimin ne zaman elinde tuttuğunu gösteren kayıt. :: Delil zinciri (chain of custody)
+Sistemleri bilinen zayıflıklara karşı tarayan yazılım. :: Zafiyet tarayıcı
+Hazır birçok exploit içeren sızma testi çerçevesi. :: Metasploit
+Test için web trafiğini yakalayıp değiştiren araç. :: Burp Suite
+Adını ünlü bir "Karındeşen"den alan parola kırma aracı. :: John the Ripper
+GPU kullanan hızlı parola kırma aracı. :: Hashcat
+Sızma testi için yapılmış Linux dağıtımı. :: Kali Linux
+Saldırıdan önce hedef hakkında açık bilgi toplamanın beş harfli kısaltması. :: OSINT
+Savunucuların kötü amaçlı yazılım kalıplarını eşlemek için yazdığı, adı şaka bir kısaltma ("Yet Another Ridiculous Acronym") olan kurallar. :: YARA kuralları
+Test edenin sistemin iç yapısı hakkında hiçbir şey bilmediği test. :: Kara kutu testi
+Test edenin kaynak koda tam erişimi olduğu test. :: Beyaz kutu testi
+Çökmeleri bulmak için rastgele veya bozuk girdi göndermek. :: Fuzzing (bulanık test)
+Şirketlerin güvenlik açıklarını bildiren kişilere ödediği ödül. :: Hata ödülü (bug bounty)
+Bir açığı üreticiye gizlice bildirip düzeltmesi için zaman tanımak. :: Sorumlu (koordineli) ifşa
+2018'de tanıtılan Wi-Fi güvenlik protokolü. :: WPA3
+"Google ile oturum aç" gibi, bir hizmete başka bir hizmetteki hesapla giriş yapmayı sağlayan protokol. :: OAuth (OpenID Connect)
+FIDO Alliance'ın geçiş anahtarlarıyla parolasız oturum açma standardı. :: FIDO2 (WebAuthn)
+Parolaların yerini alan, cihazınızda saklanan oturum açma kimlik bilgisi. :: Geçiş anahtarı (passkey)
+Web API'lerinde kullanılan, noktayla ayrılmış üç parçadan oluşan kısa ömürlü belirteç biçimi. :: JWT
+Birçok hizmete ulaşmak için bir kez oturum açmak. :: Tek oturum açma (SSO)
+Kartlı ödemeleri güvenceye almak için standart denetimler kümesi. :: PCI DSS
+Bilgi güvenliği yönetim sistemleri için uluslararası standart. :: ISO 27001
+Suudi NCA'nın temel siber güvenlik denetimleri çerçevesinin üç harfli kısaltması. :: ECC
+Suudi Arabistan'ın Ulusal Siber Güvenlik Kurumu'nu kurduğu yıl. :: 2017
+Kişisel verileri koruyan Suudi yasasının dört harfli kısaltması. :: PDPL
+İnternette yaygın olarak yayılan ilk solucan olan 1988 programı. :: Morris solucanı
+Aşk mektubu kılığına giren, Filipinler kaynaklı 2000 e-posta solucanı. :: ILOVEYOU (Love Bug)
+Saldırganın yakaladığı bir mesajı bir eylemi tekrarlamak için yeniden kullandığı saldırı. :: Yeniden oynatma saldırısı (replay)
+Bir sistemin saldırı yüzeyini azaltmak için gereksiz hizmet ve ayarları kaldırma süreci. :: Sıkılaştırma (hardening)
+Bir saldırganın girmeyi deneyebileceği tüm noktaların toplamı. :: Saldırı yüzeyi
+Bir siteden çalınan parolaları başka sitelerde oturum açmak için kullanmak. :: Kimlik bilgisi doldurma (credential stuffing)
+Denetimi elinde tutmak için sistemin derinlerine saklanan kötü amaçlı yazılım. :: Rootkit
+Zararını belirli bir tarihte veya olayda tetikleyen kod. :: Mantık bombası
+Verinin iki tür ortamda üç kopyasını, biri başka bir yerde olacak şekilde tutma kuralı. :: 3-2-1 yedekleme kuralı
+Bilgisayarı gizlice kripto para madenciliğinde kullanan kötü amaçlı yazılım. :: Kripto korsanlığı (cryptojacking)
+Bir RSA modülünü oluşturmak için çarpılan iki asal sayıya p ve bu ad verilir. :: q
+2013'te NSA belgelerini sızdıran yüklenici. :: Edward Snowden
+Dünyanın en bilinen hacker buluşması olan Las Vegas'taki konferans. :: DEF CON
+İngiliz alfabesinde, özdeşlik dışında, Sezar şifresinin olası anahtar sayısı. :: 25
+Frekans analizinde kullanılan, İngilizce metinlerde en sık geçen harf. :: E
+128 bitlik bir anahtarın klasik bilgisayarda kaba kuvvete karşı güvenlik biti sayısı. :: 128
+7 XOR 5 değeri. :: 2
+Herhangi bir değeri kendisiyle XOR'lamanın sonucu. :: 0
+Log4Shell'e verilen CVSS puanı. :: 10.0
+Hizmet sürümlerini tespit eden Nmap seçeneği. :: -sV
+Bu ağda iki güvenlik duvarı arasında halka açık sunucuları barındıran B ile işaretli bölgeye ne ad verilir? {img:cyber-dmz.svg} :: DMZ (silahsızlandırılmış bölge)
+Bu Sezar şifresi çarkıyla (dış açık, iç şifreli) CAT kelimesi neye şifrelenir? {img:cyber-caesar-wheel.svg} :: HFY
+Bu açık anahtarlı şifreleme akışında A anahtarı alıcının hangi anahtarıdır? {img:cyber-public-key.svg} :: Açık anahtar (public key)
+## 300
+Aynı blokları aynı çıktılara şifreleyerek desenleri açığa çıkaran blok şifre modu. :: ECB
+ECB modunun neden güvensiz olduğunu gösteren ünlü görsel. :: ECB pengueni (Tux)
+Her bloğu bir önceki şifreli metin bloğuyla XOR'layan blok şifre modu. :: CBC
+CBC modunda kullanılan rastgele başlangıç değeri. :: Başlatma vektörü (IV)
+Sayaç modunu bir özetle birleştiren, TLS'de yaygın kullanılan kimlik doğrulamalı şifreleme modu. :: GCM
+Daniel Bernstein'ın tasarladığı, TLS'de Poly1305 ile kullanılan akış şifresi. :: ChaCha20
+Anahtar gerçekten rastgele ve asla yeniden kullanılmıyorsa tam güvenli olduğu kanıtlanmış tek şifre. :: Tek kullanımlık şerit (one-time pad)
+Dolgu hatalarının oluşup oluşmadığını izleyerek CBC verisinin şifresini çözen saldırı. :: Dolgu kâhini saldırısı (padding oracle)
+Bir özetin, verilen bir çıktı için herhangi bir girdi bulmayı zorlaştıran özelliği. :: Ön görüntü direnci (preimage resistance)
+Doğum günü sınırına göre n bitlik bir özette çakışma bulmak yaklaşık 2'nin bu kuvveti kadar deneme gerektirir. :: n/2
+Google ve CWI'nin ilk pratik SHA-1 çakışmasını duyurduğu yıl. :: 2017
+2017 SHA-1 çakışma projesinin adı. :: SHAttered
+2012'de Keccak tasarımından seçilen özet standardı. :: SHA-3
+PKCS #5'ten gelen, HMAC'i birçok kez tekrarlayan anahtar türetme fonksiyonu. :: PBKDF2
+Çoğu RSA anahtarının kullandığı açık üs. :: 65.537
+RSA şifrelemesini seçilmiş şifreli metin saldırılarına karşı güvenli kılan dolgu şeması. :: OAEP
+Daniel Bernstein'ın tasarladığı, modern anahtar değişiminde kullanılan eliptik eğri. :: Curve25519
+Curve25519'un bükülmüş Edwards biçimine dayanan imza şeması. :: Ed25519
+Rastgele bir değeri yeniden kullanması hackerların Sony PlayStation 3 anahtarını çıkarmasına izin veren imza algoritması. :: ECDSA
+Arka kapı içerdiğinden şüphelenilen ve 2014'te geri çekilen ABD kurumu rastgele sayı üreteci. :: Dual_EC_DRBG
+RSA ve eliptik eğri kriptografisini kıracak kuantum algoritması. :: Shor algoritması
+Kuantum bilgisayarlara dayanacak şekilde tasarlanan kriptografi. :: Kuantum sonrası kriptografi
+NIST'in 2024'te seçtiği, eskiden Kyber adıyla bilinen kafes tabanlı anahtar kapsülleme standardı. :: ML-KEM
+NIST'in 2024'te seçtiği, eskiden Dilithium adıyla bilinen kafes tabanlı imza standardı. :: ML-DSA
+Kuantum bilgisayarlar ortaya çıktığında çözmek üzere şifreli veriyi şimdiden toplama tehdidi. :: Şimdi topla, sonra çöz (harvest now, decrypt later)
+Birinin bir sırrı açığa vurmadan bildiğini kanıtlamasını sağlayan kriptografik teknik. :: Sıfır bilgi ispatı (zero-knowledge proof)
+Şifreyi çözmeden şifreli veri üzerinde hesaplama yapmaya izin veren şifreleme. :: Homomorfik şifreleme
+Bir sırrı, n parçanın herhangi k tanesi onu yeniden oluşturacak şekilde bölen yöntem. :: Shamir sır paylaşımı
+İşlemlerin ne kadar sürdüğünü ölçerek sırları tahmin eden saldırı. :: Zamanlama saldırısı
+Bir cihazın güç tüketimini ölçerek anahtarları öğrenen saldırı. :: Güç analizi (yan kanal saldırısı)
+Güç kesildikten sonra anahtarları okumak için bellek yongalarını donduran saldırı. :: Soğuk başlatma saldırısı (cold boot)
+Zayıf "export" düzeyi Diffie–Hellman'ı zorlayan 2015 TLS sürüm düşürme saldırısı. :: Logjam
+TLS'yi 512 bitlik export RSA anahtarlarını kullanmaya zorlayan 2015 saldırısı. :: FREAK
+Duong ve Rizzo'nun TLS 1.0'ın CBC moduna yönelik 2011 saldırısı. :: BEAST
+Sıkıştırılmış boyutlardan sırları geri kazanan, TLS sıkıştırmasına yönelik saldırı. :: CRIME
+Bir programın serbest bırakılmış belleği kullandığı bellek güvenliği hatası. :: Use-after-free (serbest bırakma sonrası kullanım)
+Bir programın aynı belleği iki kez serbest bıraktığı hata. :: Double free (çift serbest bırakma)
+%n gibi bir biçim dizesinin kullanıcı girdisinden alındığı hata. :: Biçim dizesi açığı (format string)
+Aritmetik bir sonucun en büyük değeri aşıp başa sardığı hata. :: Tamsayı taşması (integer overflow)
+Yığın ezmeyi (stack smashing) tespit etmek için dönüş adresinin önüne konan değer. :: Yığın kanaryası (stack canary)
+"return" ile biten mevcut küçük kod parçacıklarını zincirleyen istismar tekniği. :: Dönüş yönelimli programlama (ROP)
+Yığını çalıştırılamaz olarak işaretleyen, NX olarak da bilinen savunma. :: Veri Yürütme Engellemesi (DEP)
+Dolaylı atlamaların yalnızca geçerli hedeflere gitmesini denetleyen savunma. :: Denetim akışı bütünlüğü (CFI)
+Kodun bir dosyayı denetleyip, değişmiş olabileceği bir anda kullandığı hata sınıfı. :: TOCTOU (denetim zamanı–kullanım zamanı)
+Bir XML ayrıştırıcıyı dış varlıklar aracılığıyla yerel dosyaları okumaya kandıran saldırı. :: XXE
+Bir programın nesne yükleyicisine özel hazırlanmış nesneler vererek kod çalıştıran saldırı. :: Güvensiz serileştirmeden çıkarma (insecure deserialisation)
+Betiğin sunucuya kaydedilip her ziyaretçiye sunulduğu XSS türü. :: Kalıcı XSS (stored)
+Yükün yalnızca bir bağlantının URL'sinde taşındığı XSS türü. :: Yansıtılan XSS (reflected)
+Tamamen tarayıcının JavaScript'inde gerçekleşen XSS türü. :: DOM tabanlı XSS
+Sayfadaki doğru-yanlış farklarından veri öğrenen SQL enjeksiyonu tekniği. :: Kör SQL enjeksiyonu (blind)
+Veritabanının yanıt verme süresinden veri öğrenen SQL enjeksiyonu tekniği. :: Zamana dayalı kör SQL enjeksiyonu
+SQL enjeksiyonunu bulmayı ve istismar etmeyi otomatikleştiren açık kaynak araç. :: sqlmap
+URL'deki bir kimliği değiştirmenin kullanıcıya başkasının kaydını gösterdiği hatanın dört harfli kısaltması. :: IDOR
+2021'de birinci sıraya yerleşen OWASP Top 10 kategorisi. :: Bozuk erişim denetimi (broken access control)
+Algoritması "none" olarak ayarlanmış bir JWT'nin kabul edildiği saldırı. :: JWT "none" algoritması saldırısı
+Oturum açma sırasında CSRF'ye karşı koruyan OAuth parametresi. :: state
+Herkese açık istemcileri kod ele geçirmeye karşı koruyan OAuth uzantısının dört harfli kısaltması. :: PKCE
+Bir sayfanın başka siteler tarafından çerçeve içine alınmasını engelleyen başlık. :: X-Frame-Options
+Bir betik dosyasının değiştirilmediğini özet kullanarak denetleyen tarayıcı özelliği. :: Subresource Integrity (SRI)
+Bir sunucunun belirli başka kökenlerin yanıtlarını okumasına izin vermesini sağlayan mekanizma. :: CORS
+Kullanıcıyı, adı yanlış yazılmış benzer bir paketi yüklemeye kandıran saldırı. :: Typosquatting (yazım hatası tuzağı)
+İç paket adının herkese açık yayımlandığı ve derlemenin saldırganın sürümünü çektiği saldırı. :: Bağımlılık karışıklığı (dependency confusion)
+Bir yazılımdaki tüm bileşenlerin listesinin dört harfli kısaltması. :: SBOM
+Yayılmayı sınırlamak için ağı küçük bölgelere ayıran güvenlik modeli. :: Mikro bölümleme (microsegmentation)
+Saldırganın ele geçirilmiş bir makineden diğerlerine geçtiği saldırı. :: Yanal hareket (lateral movement)
+Çalınmış bir parola özetini kırmadan Windows'ta oturum açmak için kullanma tekniği. :: Pass-the-hash
+Bilet kullanan Windows kimlik doğrulama protokolü. :: Kerberos
+Bir etki alanına neredeyse sınırsız erişim veren sahte Kerberos bileti. :: Golden ticket (altın bilet)
+Benjamin Delpy'nin Windows belleğinden parolaları çeken aracı. :: Mimikatz
+Hizmet biletleri isteyip bunları çevrimdışı kıran saldırı. :: Kerberoasting
+Saldırganların sık hedef aldığı Windows dizin hizmeti. :: Active Directory
+Tespit edilmemek için bilgisayarın yerleşik araçlarını kullanma tekniği. :: Living off the land (eldekiyle yaşama)
+Saldırganların kötü amaçlı yazılımlarını uzaktan denetlemek için kullandığı sunucunun iki karakterli kısaltması. :: C2 (komuta ve kontrol)
+Komuta ve kontrol trafiğini DNS sorgularının içine gizleyen teknik. :: DNS tünelleme
+C2 sunucularına ulaşmak için kodla üretilen alan adlarını hızla değiştirme tekniği. :: Alan adı üretme algoritması (DGA)
+Sunucuları gizlemek için bir alan adının IP adreslerini hızla değiştirme tekniği. :: Fast flux
+Bir dosyayı çalıştırmadan inceleyen kötü amaçlı yazılım analizi. :: Statik analiz
+Bir dosyayı kum havuzunda çalıştırıp izleyen kötü amaçlı yazılım analizi. :: Dinamik analiz
+NSA'nın 2019'da yayımladığı ücretsiz tersine mühendislik aracı. :: Ghidra
+Tersine mühendislikte yaygın kullanılan ticari tersine derleyici (disassembler). :: IDA Pro
+Bir dosyayı birçok antivirüs motoruyla tarayan web sitesi. :: VirusTotal
+Kötü amaçlı yazılımın her yayılışında kodunu değiştirmek için kullandığı teknik. :: Çok biçimlilik (polymorphism)
+Kötü amaçlı yazılımı tarayıcılardan gizlemek için sıkıştıran veya şifreleyen araç. :: Paketleyici (packer)
+Python ile yazılmış bellek adli analiz çerçevesi. :: Volatility
+Sysinternals'tan gelen, ayrıntılı süreç ve ağ etkinliğini kaydeden Windows özelliği. :: Sysmon
+Martin Roesch'ün 1998'de oluşturduğu açık kaynak ağ saldırı tespit sistemi. :: Snort
+Askerî gizlilik için tasarlanmış "yukarı okuma yok, aşağı yazma yok" güvenlik düzeyleri modeli. :: Bell–LaPadula modeli
+"Aşağı okuma yok, yukarı yazma yok" bütünlük modeli. :: Biba modeli
+Çıkar çatışmalarını önlemek için tasarlanmış ticari güvenlik modeli. :: Brewer–Nash (Çin Seddi) modeli
+Bir sistemin güvenliğinin tasarımını gizli tutmaya bağlı olmaması gerektiği ilkesi. :: Kerckhoffs ilkesi
+Suudi NCA'nın kritik sistemler için denetimlerinin dört harfli kısaltması. :: CSCC
+Anahtarı sahte kaynak adresleriyle boğarak trafiği her porta göndermesini sağlayan saldırı. :: MAC seli (MAC flooding)
+Bir ağın trafiğini yönlendirmek için sahte ARP yanıtları gönderen saldırı. :: ARP zehirleme
+Gerçek bir erişim noktasıyla aynı adda sahte Wi-Fi erişim noktası kuran saldırı. :: Kötü ikiz (evil twin)
+WPA2 el sıkışmasını yakaladıktan sonra Wi-Fi parolasını çevrimdışı tahmin eden saldırı. :: Sözlük (el sıkışma kırma) saldırısı
+Arabayı açmak için araç anahtarının radyo sinyalini kopyalayan saldırı. :: Aktarma saldırısı (relay attack)
+Bir web sitesinin DNS kayıtlarının saldırganın sunucusunu gösterecek şekilde değiştirildiği saldırı. :: DNS ele geçirme (DNS hijacking)
+Siber güvenlik ve programlama yarışmaları ile kampları düzenleyen Suudi federasyonu. :: SAFCSP
+Doğrulayıcı uygulamasında her 30 saniyede bir değişen kodun dört harfli kısaltması. :: TOTP
+2015'teki bir yarışmayı kazanan parola özetleme fonksiyonu. :: Argon2
+"HELLO" sözcüğünün ROT13 kodlaması. :: URYYB
+Şifre kırıcılara yardım eden Enigma makinesi kuralı: bir harf asla buna şifrelenemezdi. :: Kendisine
+İki kişinin aynı doğum gününü paylaşma olasılığının yüzde 50 olması için gereken kişi sayısı. :: 23
+Diffie–Hellman'daki modüler üs almada kullanıldığı gibi 3⁴ mod 7 değeri. :: 4
+Bir p asal sayısının Euler totient değeri. :: p − 1
+p = 61 ve q = 53 olduğunda RSA modülü n. :: 3.233
+p asal ve a, p'ye bölünemezken a^(p−1) ≡ 1 mod p olduğunu söyleyen teorem. :: Fermat'nın küçük teoremi
+RSA anahtar değişimini ve CBC modlu şifreleri kaldıran TLS sürümü. :: TLS 1.3
+Bir web uygulaması güvenlik duvarının bir isteği engellediğinde genellikle döndürdüğü HTTP durum kodu. :: 403
+Bu Sezar şifresi çarkıyla (dış açık, iç şifreli) MJQQT şifreli metni neye çözülür? {img:cyber-caesar-wheel.svg} :: HELLO
+Bu açık anahtarlı şifreleme akışında B anahtarı hangisidir? {img:cyber-public-key.svg} :: Alıcının özel anahtarı
+## 400
+RSA'nın üç mucidi onu bu yıl yayımladı. :: 1977
+1973'te RSA benzeri bir sistem icat eden ve bu 1997'ye kadar gizli tutulan İngiliz GCHQ matematikçisi. :: Clifford Cocks
+1970'te "gizli olmayan şifreleme" fikrini ilk öneren GCHQ araştırmacısı. :: James Ellis
+1976'da "New Directions in Cryptography" makalesini yayımlayan iki Stanford araştırmacısı. :: Whitfield Diffie ve Martin Hellman
+Açık anahtar dağıtımı fikri nedeniyle bazılarının adını Diffie–Hellman'a eklediği üçüncü araştırmacı. :: Ralph Merkle
+Diffie ve Hellman'ın Turing Ödülü'nü aldığı yıl. :: 2015
+Rivest, Shamir ve Adleman'ın Turing Ödülü'nü aldığı yıl. :: 2002
+AES'e dönüşen Rijndael'i tasarlayan iki Belçikalı kriptograf. :: Joan Daemen ve Vincent Rijmen
+AES-128'deki tur sayısı. :: 10
+AES-256'daki tur sayısı. :: 14
+Bir AES turunun dört adımı: SubBytes, ShiftRows, MixColumns ve bu. :: AddRoundKey
+Ross Anderson, Eli Biham ve Lars Knudsen'in, AES yarışmasında ikinci olan şifresi. :: Serpent
+Bruce Schneier'in AES finalisti olan şifresi. :: Twofish
+DES'in kullandığı, adını bir IBM kriptografından alan blok şifre yapısı. :: Feistel ağı
+DES'teki tur sayısı. :: 16
+1998'de bir DES anahtarını 56 saatte kıran EFF makinesi. :: Deep Crack
+DES'i üç kez çalıştıran DES sürümü. :: Üçlü DES (3DES)
+Ron Rivest'in 1987'de tasarladığı, artık TLS'de yasaklanmış akış şifresi. :: RC4
+WEP'in RC4 kullanımını kıran 2001 saldırısı: Fluhrer, Mantin ve bu kişi. :: Adi Shamir
+Eli Biham ve Adi Shamir'in 1990'da yayımladığı blok şifre saldırı tekniği. :: Diferansiyel kriptanaliz
+Mitsuru Matsui'nin 1993'te tanıttığı, DES'i bilinen açık metinlerle kıran kriptanaliz tekniği. :: Doğrusal kriptanaliz
+Enigma'yı 1932'de ilk kez kıran Polonyalı matematikçi. :: Marian Rejewski
+Turing'in Enigma ayarlarını bulmak için tasarladığı elektromekanik makine. :: Bombe
+Alman Lorenz şifresini kırmak için yapılan ilk programlanabilir elektronik bilgisayar. :: Colossus
+Colossus'u yapan mühendis. :: Tommy Flowers
+Frekans analizinin bilinen ilk tanımını yazan 9. yüzyıl Arap âlimi. :: El-Kindî
+Ansiklopedisi birçok şifreyi anlatan ve modern çağda yeniden keşfedilen 14. yüzyıl Arap âlimi. :: İbnü'd-Düreyhim
+Harfleri farklı miktarlarda kaydırmak için bir anahtar sözcük kullanan 16. yüzyıl Fransız şifresi. :: Vigenère şifresi
+Vigenère şifresini kırmanın genel yöntemini 1863'te ilk yayımlayan kişi. :: Friedrich Kasiski
+İkinci Dünya Savaşı'nda Pasifik'te ABD deniz piyadelerinin kullandığı, bir Kızılderili diline dayanan şifre. :: Navajo kodu
+Japonya'nın PURPLE şifresinin kırılmasına öncülük eden Amerikalı kriptanalist. :: William Friedman
+1949'da tek kullanımlık şeridin tam güvenli olduğunu kanıtlayan bilgi kuramının kurucusu. :: Claude Shannon
+Shannon'ın adlandırdığı iyi bir şifrenin iki özelliği: karışıklık (confusion) ve bu. :: Yayılma (diffusion)
+1990'larda ABD'nin şifreleme yongalarına devlet arka kapısı zorunluluğu getirme girişimi. :: Clipper chip
+1990'larda şifreleme ihracat denetimleri üzerine yaşanan kamuoyu mücadeleleri dönemi. :: Kripto Savaşları (Crypto Wars)
+1991'de PGP'yi yayımlayan programcı. :: Phil Zimmermann
+2013'te ortaya çıkan, teknoloji şirketlerinden veri toplayan NSA programı. :: PRISM
+Open Whisper Systems'in WhatsApp'ın da kullandığı güvenli mesajlaşma protokolü. :: Signal Protocol
+Signal Protocol'de her mesaja yeni bir anahtar veren anahtar güncelleme algoritması. :: Double Ratchet
+Hackleyerek neredeyse nükleer savaş başlatan bir genci anlatan ve ABD politikasını etkileyen 1983 filmi. :: WarGames
+Yetkisiz bilgisayar erişimini federal suç yapan 1986 ABD yasası. :: Computer Fraud and Abuse Act
+1986'da gökbilimci Clifford Stoll'un yakaladığı, "The Cuckoo's Egg" kitabında anlatılan hacker. :: Markus Hess
+FBI'ın uzun bir takibinden sonra 1995'te tutuklanan ünlü Amerikalı hacker. :: Kevin Mitnick
+1988'de ilk internet solucanını yayan Cornell öğrencisi. :: Robert Tappan Morris
+Morris solucanının bulaştığı internet bilgisayarlarının yaklaşık yüzde oranı. :: 10
+SQL Server üzerinden yaklaşık on dakikada dünyaya yayılan 2003 solucanı. :: SQL Slammer
+Milyonlarca Windows bilgisayarına bulaşıp devasa bir botnet kuran 2008 solucanı. :: Conficker
+Kaynak kodu 2011'de sızan bankacılık kötü amaçlı yazılım ailesi. :: Zeus
+Bitcoin ile ödeme talep etmeyi yaygınlaştıran 2013 fidye yazılımı. :: CryptoLocker
+Shadow Brokers'ın sızdırdığı ve WannaCry'ın kullandığı NSA exploit'i. :: EternalBlue
+EternalBlue'nun hedef aldığı Windows protokol açığı. :: SMBv1
+Bir "kill switch" (kapatma anahtarı) alan adını kaydederek WannaCry'ı durduran araştırmacı. :: Marcus Hutchins
+Bir ısıtma yüklenicisinin erişimiyle başlayan, bir ABD perakendecisindeki 2013 veri ihlali. :: Target
+Yaklaşık 147 milyon kişinin verisini açığa çıkaran, bir ABD kredi kuruluşundaki 2017 ihlali. :: Equifax
+Kuzey Kore ile ilişkilendirilen, bir film stüdyosuna yönelik 2014 hacklemesi. :: Sony Pictures
+Ukrayna'da yaklaşık 230.000 kişinin elektriğini kesen 2015 saldırısı. :: Ukrayna elektrik şebekesi saldırısı
+Bir Suudi petrokimya tesisindeki güvenlik sistemlerine saldırmak için tasarlanmış 2017 kötü amaçlı yazılımı. :: Triton (Trisis)
+2016 ve 2018'de Suudi kurumlarını vuran Shamoon'un yeni sürümü. :: Shamoon 2 (ve 3)
+Büyük bir ABD yakıt boru hattını durduran 2021 fidye yazılımı saldırısı. :: Colonial Pipeline
+Colonial Pipeline saldırısının arkasındaki fidye yazılımı çetesi. :: DarkSide
+Bir ABD yazılım firmasının uzaktan yönetim aracına yapılan ve fidye yazılımını yaklaşık 1.500 işletmeye yayan 2021 saldırısı. :: Kaseya
+İsrailli NSO Group'un yaptığı casus yazılım. :: Pegasus
+Pegasus'un kullandığı, görüntü ayrıştırmayı kötüye kullanan 2021 sıfır tıklamalı iPhone exploit'i. :: FORCEDENTRY
+2018 Facebook ihlali, kullanıcıların profillerini başkalarının gördüğü gibi görmesini sağlayan bu özellikteki bir hatayı kullandı. :: "View As" (Farklı Görüntüle)
+2019'daki Capital One ihlaline bu bulut sunucu tarafı saldırısı yol açtı. :: SSRF
+Cl0p çetesinin yüzlerce kurumdan veri çalmak için kullandığı 2023 dosya aktarım yazılımı açığı. :: MOVEit
+Bir Linux sıkıştırma kütüphanesine gizlenmiş 2024 arka kapısı. :: XZ Utils arka kapısı
+Barack Obama ve Elon Musk'ın Twitter hesaplarını ele geçiren 2020 saldırısı. :: Twitter Bitcoin dolandırıcılığı (2020 Twitter hacklemesi)
+2022'den beri her yıl Riyad'da düzenlenen büyük siber güvenlik konferansı. :: Black Hat MEA
+NIST'in beş işlevli çerçevesi: tanımla, koru, tespit et, yanıt ver ve kurtar. :: NIST Siber Güvenlik Çerçevesi
+NIST Siber Güvenlik Çerçevesi'ne 2024'te 2.0 sürümüyle eklenen altıncı işlev. :: Yönet (Govern)
+2022'de güncellenen AB ağ ve bilgi güvenliği direktifi. :: NIS2
+Common Criteria değerlendirme güvence düzeyleri bu üç harfle bilinir. :: EAL
+Kriptografik modüller için ABD hükümeti standardı. :: FIPS 140
+Bilinen İstismar Edilmiş Güvenlik Açıkları (KEV) kataloğunu yayımlayan ABD kurumu. :: CISA
+Morris solucanından sonra Carnegie Mellon'da kurulan bilgisayar güvenliği olay müdahale ekibi. :: CERT/CC
+CVE programını yürüten kâr amacı gütmeyen kuruluş. :: MITRE
+CVE listesinin başlatıldığı yıl. :: 1999
+Metasploit Framework'ün ilk yazarı. :: H. D. Moore
+Nmap tarayıcısının yaratıcısı. :: Gordon Lyon (Fyodor)
+2015'te bir Jeep Cherokee'nin uzaktan hacklenmesini gösteren araştırmacılar: Charlie Miller ve bu kişi. :: Chris Valasek
+Operatörü bir numarayı yeni bir SIM karta taşımaya kandıran mobil telefon saldırısı. :: SIM değiştirme (SIM swapping)
+Uyarılara verilen yanıtları senaryolarla (playbook) otomatikleştirme yaklaşımının dört harfli kısaltması. :: SOAR
+Uç nokta, ağ ve bulut tespitinin tek platformda birleşiminin üç harfli kısaltması. :: XDR
+TAXII ile birlikte kullanılan, tehdit istihbaratını yapılandırılmış biçimde paylaşma protokolü. :: STIX
+Özetleri en alta, TTP'leri en üste koyan göstergeler piramidi modeli. :: Pyramid of Pain (Acı Piramidi)
+Pyramid of Pain'i oluşturan analist. :: David Bianco
+Dört köşesi saldırgan, yetenek, altyapı ve kurban olan model. :: Elmas Modeli (Diamond Model)
+İki kümenin ortak öğelerini, öğeleri açığa vurmadan sınayan gizliliği artırıcı tekniğin üç harfli kısaltması. :: PSI (özel küme kesişimi)
+Shannon'ın modern kriptografiyi kuran 1949 makalesi: "Communication Theory of ___". :: Secrecy Systems
+1994'te "Applied Cryptography" kitabını yazan kriptograf. :: Bruce Schneier
+RSA'daki "S" olan İsrailli kriptograf. :: Adi Shamir
+RSA'daki "R" olan ve MD5 özetini tasarlayan MIT kriptografı. :: Ron Rivest
+2004'te pratik MD5 çakışmalarını bulan ekibe liderlik eden araştırmacı. :: Wang Xiaoyun
+Stuxnet ile bağlantılı, bir MD5 çakışması kullanarak Microsoft sertifikası taklit eden 2012 kötü amaçlı yazılımı. :: Flame
+SWIFT ağını kullanarak Bangladeş merkez bankasından 81 milyon dolar çalan 2016 soygunu. :: Bangladeş Bankası soygunu
+Sony hacklemesi ve WannaCry'dan sorumlu tutulan Kuzey Kore grubu. :: Lazarus Group
+Fancy Bear olarak da bilinen Rus istihbarat grubunun sektördeki numaralı adı. :: APT28
+Daniel Bleichenbacher'ın 1998'de RSA PKCS #1 v1.5 dolgusuna yönelik saldırısı. :: Bleichenbacher saldırısı (milyon mesaj saldırısı)
+Kullanıcı programlarının çekirdek belleğini okumasını sağlamak için sıra dışı yürütmeyi kötüye kullanan 2018 işlemci açığı. :: Meltdown
+Bu dijital imza akışında mesajı sabit uzunluklu bir özete dönüştüren X adımı nedir? {img:cyber-signature.svg} :: Özet fonksiyonu (hash)
+## 500
+26 harf üzerinde genel bir yerine koyma şifresindeki olası anahtar sayısı. :: 26! (yaklaşık 4 × 10²⁶)
+Frekans analizinde kullanılan, Arapça metinlerde en sık geçen harf. :: Elif (ا)
+Standart Wehrmacht Enigma makinesinde aynı anda kullanılan rotor sayısı. :: 3
+128 bitlik simetrik bir anahtarın Grover kuantum aramasına karşı bit cinsinden etkin güvenliği. :: 64
+256 bitlik bir eliptik eğri anahtarının sunduğu yaklaşık güvenlik biti sayısı. :: 128
+Yaklaşık 128 bit güvenlik veren RSA modül uzunluğu, bit cinsinden. :: 3.072
+2020'ye kadar herkese açık olarak çarpanlarına ayrılan en büyük RSA sayısı RSA-250'nin bu kadar ondalık basamağı vardır. :: 250
+Yalnızca küçük harflerle oluşturulabilen 8 karakterlik parolaların yaklaşık sayısı. :: 208 milyar
+94 yazdırılabilir karakter arasından rastgele seçilen bir parolanın karakter başına entropi biti, bir ondalığa yuvarlanmış. :: 6,6
+7.776 sözcüklük Diceware listesinden seçilen 4 sözcüklü bir parola cümlesinin yaklaşık entropi biti. :: 51,7
+Standart Diceware listesindeki sözcük sayısı. :: 7.776
+Bir SHA-256 özetinin onaltılık karakter cinsinden uzunluğu. :: 64
+Bir MD5 özetinin onaltılık karakter cinsinden uzunluğu. :: 32
+SHA-1'in bit cinsinden çıktı boyutu. :: 160
+Yalnızca doğum günü sınırına göre bir MD5 çakışması bulmak için gereken özet denemesi sayısı. :: 2⁶⁴
+bcrypt maliyet çarpanı 12'nin anlamına geldiği anahtar kurulum turu sayısı. :: 4.096
+"$2b$10$" ile başlayan bir bcrypt özetinin maliyet çarpanı. :: 10
+Kodlanmış biçimde bir Argon2id özetini tanımlayan önek. :: $argon2id$
+NIST'in önerdiği en kısa tuz uzunluğu, bit cinsinden. :: 32
+NIST'in 2024 yönergesinin, parola tek faktör olduğunda istediği en kısa parola uzunluğu. :: 15
+NIST'in doğrulayıcılardan en büyük parola uzunluğu olarak en az kabul etmelerini istediği karakter sayısı. :: 64
+Alice ve Bob p = 23, g = 5 ve 6 ile 15 özel anahtarlarını kullandığında ortak sır. :: 2
+15'in Euler totient değeri. :: 8
+p = 3, q = 11 ve e = 7 olduğunda RSA özel üssü d. :: 3
+e = 3 ve n = 33 ile 4 mesajının RSA şifreli metni. :: 31
+3'ün mod 7'ye göre modüler tersi. :: 5
+p ve q modülüne ayrı ayrı çalışarak RSA şifre çözmeyi hızlandırmak için kullanılan teorem. :: Çin kalan teoremi
+"Critical" (Kritik) sayılan CVSS v3 puan aralığı. :: 9.0 ile 10.0 arası
+"High" (Yüksek) sayılan CVSS v3 puan aralığı. :: 7.0 ile 8.9 arası
+Log4Shell'in CVE numarası. :: CVE-2021-44228
+Heartbleed'in CVE numarası. :: CVE-2014-0160
+EternalBlue yamasının Microsoft bülten numarası. :: MS17-010
+EternalBlue'nun saldırdığı TCP portu. :: 445
+Eski Windows ağlarında NetBIOS oturumları üzerinden SMB'nin kullandığı port. :: 139
+LDAP'ın TCP portu. :: 389
+LDAPS'in TCP portu. :: 636
+Kerberos'un TCP portu. :: 88
+Tarayıcıların sık sık açıkta bulduğu MySQL'in TCP portu. :: 3306
+SYN "yarı açık" taraması yapan Nmap seçeneği. :: -sS
+İşletim sistemini tespit eden Nmap seçeneği. :: -O
+Nmap'in varsayılan olarak taradığı TCP portu sayısı. :: 1.000
+NTLM özetleri için hashcat mod numarası. :: 1000
+MD5 için hashcat mod numarası. :: 0
+Başarılı oturum açma için Windows olay kimliği. :: 4624
+Başarısız oturum açma için Windows olay kimliği. :: 4625
+Zamanlanmış bir görev oluşturulduğunda kaydedilen Windows olay kimliği. :: 4698
+Güvenlik denetim günlüğü temizlendiğinde kaydedilen Windows olay kimliği. :: 1102
+Parola özetlerini saklayan Linux dosyası. :: /etc/shadow
+/etc/shadow içinde "$6$" ile başlayan özet biçimi. :: SHA-512 crypt
+setuid biti ayarlı dosyaları bulan Linux komutu, find ile bu izin değerini kullanır. :: -perm -4000
+Bash'teki ünlü tek satırlık ters kabuk (reverse shell) bu özel aygıt yoluna yönlendirir. :: /dev/tcp
+"NOP kızakları"nda kullanılan NOP komutunun x86 işlem kodu. :: 0x90
+Bir sayfanın XSS'e açık olup olmadığını sınamak için sık kullanılan dize: bu fonksiyonu çağıran bir script etiketi. :: alert
+Her antivirüsün tespit etmesi gereken, adını bir Avrupa araştırma enstitüsünden alan test dosyası. :: EICAR test dosyası
+TLS 1.3'ün RFC 8446 olarak yayımlandığı yıl. :: 2018
+Büyük tarayıcıların TLS 1.0 ve 1.1'i varsayılan olarak devre dışı bıraktığı yıl. :: 2020
+Bir Let's Encrypt sertifikasının gün cinsinden varsayılan geçerlilik süresi. :: 90
+X25519'un ürettiği ortak sırrın bayt cinsinden uzunluğu. :: 32
+AES-GCM'nin varsayılan etiket uzunluğu, bit cinsinden. :: 128
+NIST'in önerdiği AES-GCM nonce uzunluğu, bit cinsinden. :: 96
+Rastgele 96 bitlik nonce'larla tek bir AES-GCM anahtarını güvenle kullanabilecek en fazla mesaj sayısı, ikinin kuvveti olarak. :: 2³²
+NIST'in dijital kimlik ve parolalar üzerine özel yayınının numarası. :: 800-63
+NIST'in güvenlik denetimlerini kataloglayan özel yayınının numarası. :: 800-53
+Suudi NCA Temel Siber Güvenlik Denetimleri'nin 2018 sürümündeki denetim sayısı. :: 114
+Suudi NCA Temel Siber Güvenlik Denetimleri'ndeki ana alan sayısı. :: 5
+ISO 27001'i desteklemek için denetimleri listeleyen ISO standardı. :: ISO 27002
+ISO 27001:2022'nin Ek A'sındaki denetim sayısı. :: 93
+Bu Ek A denetimlerinin gruplandığı tema sayısı. :: 4
+XML dış varlıklarının (XXE) birleştirildiği OWASP Top 10 2021 kategorisi. :: Güvenlik yanlış yapılandırması (security misconfiguration)
+2024 itibarıyla MITRE ATT&CK Enterprise matrisindeki en yüksek taktik sayısı. :: 14
+MITRE ATT&CK Enterprise matrisindeki ilk taktik. :: Keşif (Reconnaissance)
+Lockheed Martin siber ölüm zincirindeki adım sayısı. :: 7
+Siber ölüm zincirinin son adımı. :: Hedeflere yönelik eylemler (actions on objectives)
+NIST SP 800-61 revizyon 2'nin olay müdahale yaşam döngüsündeki evre sayısı. :: 4
+Hafnium grubunun istismar ettiği 2021 Microsoft Exchange açıklarına verilen takma ad. :: ProxyLogon
+"Kritik" olarak duyurulan ama yükseğe düşürülen 2022 OpenSSL açık dizisi. :: Spooky SSL
+2019 BlueKeep açığının etkilediği Windows uzaktan erişim hizmeti. :: Uzak Masaüstü Protokolü (RDP)
+Sık tarama hedefi olan Microsoft SQL Server veritabanının TCP portu. :: 1433
+Yeni bir hizmet kurulduğunda kaydedilen Windows olay kimliği. :: 7045
+65.535 TCP portunun hepsini tarayan Nmap seçeneği. :: -p-
+XTS iki anahtar gerektirdiğinden, birçok disk şifreleme aracının kullandığı XTS modunda AES-256'nın bit cinsinden anahtar uzunluğu. :: 512
+En az ayrıcalık gibi ilkeleri listeleyen 1975 makalesinin iki yazarı: Saltzer ve bu kişi. :: Michael Schroeder
+Spekülatif yürütmenin başka bir programın sırlarını sızdırması için dal tahmin ediciyi yanlış eğiten 2018 işlemci saldırısı. :: Spectre
+Bir bellek satırını hızla okumanın komşu satırlardaki bitleri çevirdiği DRAM saldırısı. :: Rowhammer
+Dört yönlü el sıkışma sırasında bir cihazı önceden kullanılmış bir anahtarı yeniden yüklemeye kandıran 2017 WPA2 saldırısı. :: KRACK
+SSL 3.0'ın her yerde kapatılmasına yol açan, SSL 3.0'ın CBC moduna yönelik 2014 dolgu kâhini saldırısı. :: POODLE
+Saldırganın bir şifreli metnin seçilmiş iki açık metinden hangisini şifrelediğini ayırt edemeyeceği güvenlik kavramı. :: Ayırt edilemezlik (IND-CPA)
+Sır olmadan H(secret ‖ message) değerinden H(secret ‖ message ‖ extra) değerini hesaplamaya izin veren saldırı. :: Uzunluk uzatma saldırısı (length extension)
+MD5, SHA-1 ve SHA-2'nin arkasındaki, dolgulu bloklar üzerinde bir sıkıştırma fonksiyonunu yineleyen yapı. :: Merkle–Damgård yapısı
+SHA-3'ün arkasındaki, girdiyi büyük bir duruma emip sonra çıktıyı sıkarak çıkaran yapı. :: Sünger yapısı (sponge)
+CSRF belirteçleri gibi sırları TLS içindeki sıkıştırılmış HTTP yanıtlarının boyutundan geri kazanan 2013 saldırısı. :: BREACH
+RSA anahtarını bir SSLv2 hizmetiyle paylaşan bir sunucuyu kullanarak TLS trafiğinin şifresini çözen 2016 saldırısı. :: DROWN
+Uzun ömürlü TLS bağlantılarında 3DES gibi 64 bitlik blok şifrelere yönelik 2016 doğum günü saldırısı. :: Sweet32
+AES-CFB8 tamamı sıfır bir IV kullandığı için saldırganların etki alanı denetleyicisinin parolasını sıfırlamasına izin veren 2020 Netlogon açığı. :: Zerologon
+Ön kimlik doğrulaması olmayan hesaplar için bilet isteyip bunları çevrimdışı kıran Kerberos saldırısı. :: AS-REP roasting
+Bir hizmet hesabının özetiyle yapılan ve etki alanı denetleyicisiyle hiç iletişim kurmayan sahte Kerberos hizmet bileti. :: Silver ticket (gümüş bilet)
+Bir etki alanı denetleyicisi gibi davranıp çoğaltma yoluyla parola özetleri isteyen Active Directory saldırısı. :: DCSync
+Meltdown'a karşı, çekirdek eşlemelerinin çoğunu kullanıcı modu sayfa tablolarından kaldıran Linux çekirdek savunması. :: KPTI (çekirdek sayfa tablosu yalıtımı)
+Birçok TLS sunucusunun hâlâ RSA dolgu hatalarını sızdırdığını bulan, Bleichenbacher saldırısının 2017'deki dönüşü. :: ROBOT
+Zcash'in kullandığı, adı "SNARK" ile biten kısa, etkileşimsiz sıfır bilgi ispatları. :: zk-SNARK
+Bu dijital imza akışında Y anahtarı kimin hangi anahtarıdır? {img:cyber-signature.svg} :: Göndericinin özel anahtarı

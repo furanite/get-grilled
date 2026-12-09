@@ -1,0 +1,260 @@
+# Turkish for geen2211-2matlab-1-variables.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: MATLAB: Değişkenler ve İşlemler
+## 100
+MATLAB'de a^b örneğindeki gibi bir sayının kuvvetini alan operatör. :: ^ (şapka işareti)
+MATLAB'de bir sayının karekökünü döndüren yerleşik fonksiyon. :: sqrt
+MATLAB'de reel ve sanal kısmı olan z = 3 + 4i sayısının türü. :: Karmaşık sayı (kompleks sayı)
+MATLAB'de slaytta real(z) değerini saklayan değişken. :: realPart
+MATLAB'de slaytta (x == y) sonucunu saklayan değişken. :: isEqual
+MATLAB'de slaytta z = 3 + 4i için abs(z) değerini saklayan değişken. :: magnitude
+MATLAB'de bir yorumu (açıklama satırını) başlatan sembol. :: % (yüzde işareti)
+MATLAB'de bir betikte (script) yeni bir kod bölümü başlatan iki karakter. :: %%
+MATLAB'de iki değerin eşit olup olmadığını sınayan ilişkisel operatör. :: ==
+MATLAB'de slaytta imag(z) değerini saklayan değişken. :: imagPart
+MATLAB'de "büyüktür" anlamına gelen ilişkisel operatör. :: >
+MATLAB'de iki karakterle yazılan kısa devre mantıksal VE (AND) operatörü. :: &&
+MATLAB'de product_ab = a * b örneğindeki gibi iki skaleri çarpan operatör. :: * (yıldız işareti)
+MATLAB'de bir çemberin çevresinin çapına oranını veren yerleşik sabit. :: pi
+MATLAB'de slaytta a + b değerini saklayan değişken. :: sum_ab
+MATLAB'de sum_ab = a + b örneğindeki gibi iki sayıyı toplayan operatör. :: + (artı işareti)
+MATLAB'de (x == y) ifadesinin ürettiği, 1 veya 0 olarak gösterilen true ya da false değerin türü. :: Mantıksal (logical)
+MATLAB'de slaytta a = 5 için sqrt(a) değerini saklayan değişken. :: sqrt_a
+MATLAB'de karmaşık bir sayının reel kısmını döndüren fonksiyon. :: real
+MATLAB'de karmaşık bir sayının sanal kısmını döndüren fonksiyon. :: imag
+MATLAB'de karmaşık bir sayının büyüklüğünü (modülünü) döndüren fonksiyon. :: abs
+MATLAB'de karmaşık bir sayının faz açısını radyan cinsinden döndüren fonksiyon. :: angle
+MATLAB'de slaytta angle(z) değerini saklayan değişken. :: angleRad
+MATLAB'de 3 > 2 gibi bir ilişkisel ifadenin doğru olduğunda verdiği sayı. :: 1 (mantıksal true)
+MATLAB'de 2 > 3 gibi bir ilişkisel ifadenin yanlış olduğunda verdiği sayı. :: 0 (mantıksal false)
+MATLAB'de slaytta a = 5 ve b = 3 için a^b değerini saklayan değişken. :: power_ab
+MATLAB'de slayttaki angleRad = angle(z) değişkeninin birimi. :: Radyan
+MATLAB'de z = 3 + 4i örneğindeki gibi bir sayıyı sanal yapmak için hemen arkasına yazılan harf. :: i
+MATLAB'de "küçüktür" anlamına gelen ilişkisel operatör. :: <
+MATLAB'de slaytta (x > 0) && (y < 10) sonucunu saklayan değişken. :: logicalCheck
+MATLAB'de n = 11; w = 10; product_nw = n * w; komutlarından sonra product_nw değişkeninin değeri. :: 110
+MATLAB'de 6^3 ifadesinin değeri. :: 216
+MATLAB'de bir değeri bir değişkende saklayan operatör. :: = (atama)
+MATLAB'de a = 5; b = 3; komutlarından sonra a + b ifadesinin değeri. :: 8
+MATLAB'de a = 5; b = 3; komutlarından sonra a * b ifadesinin değeri. :: 15
+MATLAB'de 2^3 ifadesinin değeri. :: 8
+MATLAB'de sqrt(16) ifadesinin değeri. :: 4
+MATLAB'de real(3 + 4i) ifadesinin değeri. :: 3
+MATLAB'de imag(3 + 4i) ifadesinin değeri. :: 4
+MATLAB'de 10 == 5 ifadesinin değeri. :: 0 (false, yanlış)
+MATLAB'de 10 > 5 ifadesinin değeri. :: 1 (true, doğru)
+MATLAB'de 1'e 1'lik bir dizi olarak saklanan, tek bir değer tutan değişken. :: Skaler
+MATLAB'de sqrt(225) ifadesinin değeri. :: 15
+MATLAB'de imag(28 + 4i) ifadesinin değeri. :: 4
+MATLAB'de 29 < 34 ifadesinin değeri. :: 1 (true, doğru)
+MATLAB'de n = 34; s = 29; total = n + s; komutlarından sonra total değişkeninin değeri. :: 63
+MATLAB'de u = 4; m = 5; prod1 = u * m; komutlarından sonra prod1 değişkeninin değeri. :: 20
+MATLAB'de 5^2 ifadesinin değeri. :: 25
+MATLAB'de sqrt(784) ifadesinin değeri. :: 28
+MATLAB'de "küçük veya eşittir" anlamına gelen ilişkisel operatör. :: <=
+MATLAB'de "büyük veya eşittir" anlamına gelen ilişkisel operatör. :: >=
+## 200
+MATLAB'de u = 2; s = 8; c = (u + s) * 4; komutlarından sonra c değişkeninin değeri. :: 40
+MATLAB'de 9^0.5 ifadesinin değeri. :: 3
+MATLAB'de sqrt(25) + 2 ifadesinin değeri. :: 7
+MATLAB'de x = 1; y = 3; check = (x == y); komutlarından sonra check değişkeninin değeri. :: 0 (false, yanlış)
+MATLAB'de abs(3 + 4i) ifadesinin değeri. :: 5
+MATLAB'de x = 8; y = 13; logicalCheck = (x < 1) && (y >= 0); komutlarından sonra logicalCheck değişkeninin değeri. :: 0 (false, yanlış)
+MATLAB'de (5 > 3) && (2 > 4) ifadesinin değeri. :: 0 (false, yanlış)
+MATLAB'de abs(60 + 80i) ifadesinin değeri. :: 100
+MATLAB'de n = 9; r = sqrt(n) + 10; komutlarından sonra r değişkeninin değeri. :: 13
+MATLAB'de a = 3; b = 3; power_ab = a^b; komutlarından sonra power_ab değişkeninin değeri. :: 27
+MATLAB'de z = 15 + 5i iken real(z) + imag(z) ifadesinin değeri. :: 20
+MATLAB'de 3 == 3 ifadesinin değeri. :: 1
+MATLAB'de total = 4; total = total + 10; total = total * 4; komutlarından sonra total değişkeninin değeri. :: 56
+MATLAB'de a = 5; b = 3; power_ab = a^b; komutlarından sonra power_ab değişkeninin değeri. :: 125
+MATLAB'de x = 10; y = 5; isEqual = (x == y); komutlarından sonra isEqual değişkeninin değeri. :: 0 (false, yanlış)
+MATLAB'de x = 10; y = 5; logicalCheck = (x > 0) && (y < 10); komutlarından sonra logicalCheck değişkeninin değeri. :: 1 (true, doğru)
+MATLAB'de t = 3; c = 4; c = (t + c) * 3; komutlarından sonra c değişkeninin değeri. :: 21
+MATLAB'de x = 8; y = 8; same = (x == y); komutlarından sonra same değişkeninin değeri. :: 1 (true, doğru)
+MATLAB'de x = 0; y = 18; logicalCheck = (x >= 20) && (y <= 4); komutlarından sonra logicalCheck değişkeninin değeri. :: 0 (false, yanlış)
+MATLAB'de abs(30 + 40i) ifadesinin değeri. :: 50
+MATLAB'de n = 16; r = sqrt(n) + 20; komutlarından sonra r değişkeninin değeri. :: 24
+MATLAB'de a = 2; b = 4; power_ab = a^b; komutlarından sonra power_ab değişkeninin değeri. :: 16
+MATLAB'de z = 32 + 11i iken real(z) + imag(z) ifadesinin değeri. :: 43
+MATLAB'de score = 8; score = score + 1; score = score * 4; komutlarından sonra score değişkeninin değeri. :: 36
+MATLAB'de m = 3; t = 2; c = (m + t) * 2; komutlarından sonra c değişkeninin değeri. :: 10
+MATLAB'de x = 6; y = 10; match = (x == y); komutlarından sonra match değişkeninin değeri. :: 0 (false, yanlış)
+MATLAB'de x = 12; y = 14; logicalCheck = (x >= 3) && (y > 15); komutlarından sonra logicalCheck değişkeninin değeri. :: 0 (false, yanlış)
+MATLAB'de abs(4 + 3i) ifadesinin değeri. :: 5
+MATLAB'de n = 144; r = sqrt(n) + 6; komutlarından sonra r değişkeninin değeri. :: 18
+MATLAB'de z = 23 + 6i iken real(z) + imag(z) ifadesinin değeri. :: 29
+MATLAB'de count = 6; count = count + 7; count = count * 2; komutlarından sonra count değişkeninin değeri. :: 26
+MATLAB'de u = 9; n = 4; c = (u + n) * 3; komutlarından sonra c değişkeninin değeri. :: 39
+MATLAB'de x = 6; y = 6; check = (x == y); komutlarından sonra check değişkeninin değeri. :: 1 (true, doğru)
+MATLAB'de imag(5) ifadesinin değeri. :: 0
+MATLAB'de z = 3 + 4i; magnitude = abs(z); komutlarından sonra magnitude değişkeninin değeri. :: 5
+MATLAB'de x = 19; y = 16; logicalCheck = (x < 14) && (y < 8); komutlarından sonra logicalCheck değişkeninin değeri. :: 0 (false, yanlış)
+MATLAB'de abs(40 + 9i) ifadesinin değeri. :: 41
+MATLAB'de n = 9; r = sqrt(n) + 17; komutlarından sonra r değişkeninin değeri. :: 20
+MATLAB'de a = 2; b = 2; power_ab = a^b; komutlarından sonra power_ab değişkeninin değeri. :: 4
+MATLAB'de z = 14 + 10i iken real(z) + imag(z) ifadesinin değeri. :: 24
+MATLAB'de speed = 3; speed = speed + 9; speed = speed * 4; komutlarından sonra speed değişkeninin değeri. :: 48
+MATLAB'de w = 7; s = 8; c = (w + s) * 3; komutlarından sonra c değişkeninin değeri. :: 45
+MATLAB'de x = 17; y = 17; isEqual = (x == y); komutlarından sonra isEqual değişkeninin değeri. :: 1 (true, doğru)
+MATLAB'de x = 14; y = 0; logicalCheck = (x <= 12) && (y <= 1); komutlarından sonra logicalCheck değişkeninin değeri. :: 0 (false, yanlış)
+MATLAB'de abs(6 + 8i) ifadesinin değeri. :: 10
+MATLAB'de n = 169; r = sqrt(n) + 2; komutlarından sonra r değişkeninin değeri. :: 15
+MATLAB'de a = 5; a = a + 1; komutlarından sonra a değişkeninin değeri. :: 6
+MATLAB'de a = 2; b = 3; power_ab = a^b; komutlarından sonra power_ab değişkeninin değeri. :: 8
+MATLAB'de z = 13 + 2i iken real(z) + imag(z) ifadesinin değeri. :: 15
+MATLAB'de load = 10; load = load + 10; load = load * 2; komutlarından sonra load değişkeninin değeri. :: 40
+MATLAB'de q = 8; w = 5; c = (q + w) * 4; komutlarından sonra c değişkeninin değeri. :: 52
+## 300
+MATLAB'de (4 + 5)^2 ifadesinin değeri. :: 81
+MATLAB'de (2 + 3)^2 ifadesinin değeri. :: 25
+MATLAB'de z = 10 + 24i; m = abs(z) * 2; komutlarından sonra m değişkeninin değeri. :: 52
+MATLAB'de x = 121; y = 10; check = (x > y) && (sqrt(x) < y); komutlarından sonra check değişkeninin değeri. :: 0 (false, yanlış)
+MATLAB'de abs(5 + 12i) ifadesinin değeri. :: 13
+MATLAB'de a = 4; b = 3; p = (a * b)^2; komutlarından sonra p değişkeninin değeri. :: 144
+MATLAB'de angle(36 + 36i) ifadesinin pi cinsinden değeri. :: pi/4 (yaklaşık 0.7854)
+MATLAB'de angle(12 + 4i) ifadesinin radyan cinsinden değeri (4 ondalık basamak). :: 0.3218
+MATLAB'de abs(3 + 7i) ifadesinin değeri (4 ondalık basamak). :: 7.6158
+MATLAB'de angle(1 + 1i) ifadesinin pi cinsinden değeri. :: pi/4 (yaklaşık 0.7854)
+MATLAB'de sqrt(17) ifadesinin değeri (4 ondalık basamak). :: 4.1231
+MATLAB'de angle(1i) ifadesinin pi cinsinden değeri. :: pi/2 (yaklaşık 1.5708)
+MATLAB'de x = 12, minVal = 8 ve maxVal = 16 iken (x >= minVal) && (x <= maxVal) ifadesinin değeri. :: 1 (true, doğru)
+MATLAB'de (3 + 3)^3 ifadesinin değeri. :: 216
+MATLAB'de z = 28 + 45i; m = abs(z) * 5; komutlarından sonra m değişkeninin değeri. :: 265
+MATLAB'de x = 121; y = 1; check = (x > y) && (sqrt(x) < y); komutlarından sonra check değişkeninin değeri. :: 0 (false, yanlış)
+MATLAB'de x = 15 iken (x > 0) && (x < 10) ifadesinin değeri. :: 0 (false, yanlış)
+MATLAB'de angle(26 + 26i) ifadesinin pi cinsinden değeri. :: pi/4 (yaklaşık 0.7854)
+MATLAB'de angle(12 + 7i) ifadesinin radyan cinsinden değeri (4 ondalık basamak). :: 0.5281
+MATLAB'de sqrt(35) ifadesinin değeri (4 ondalık basamak). :: 5.9161
+MATLAB'de x = 15, minVal = 7 ve maxVal = 19 iken (x >= minVal) && (x <= maxVal) ifadesinin değeri. :: 1 (true, doğru)
+MATLAB'de (4 + 1)^2 ifadesinin değeri. :: 25
+MATLAB'de z = 4 + 3i; m = abs(z) * 5; komutlarından sonra m değişkeninin değeri. :: 25
+MATLAB'de x = 4; y = 7; check = (x > y) && (sqrt(x) < y); komutlarından sonra check değişkeninin değeri. :: 0 (false, yanlış)
+MATLAB'de a = 5; b = 3; p = (a * b)^2; komutlarından sonra p değişkeninin değeri. :: 225
+MATLAB'de angle(25i) ifadesinin pi cinsinden değeri. :: pi/2 (yaklaşık 1.5708)
+MATLAB'de angle(9 + 1i) ifadesinin radyan cinsinden değeri (4 ondalık basamak). :: 0.1107
+MATLAB'de abs(2 + 5i) ifadesinin değeri (4 ondalık basamak). :: 5.3852
+MATLAB'de sqrt(85) ifadesinin değeri (4 ondalık basamak). :: 9.2195
+MATLAB'de x = 31, minVal = 1 ve maxVal = 28 iken (x >= minVal) && (x <= maxVal) ifadesinin değeri. :: 0 (false, yanlış)
+MATLAB'de (4 + 3)^2 ifadesinin değeri. :: 49
+MATLAB'de z = 28 + 21i; m = abs(z) * 6; komutlarından sonra m değişkeninin değeri. :: 210
+MATLAB'de 4 >= 4 ifadesinin değeri. :: 1 (true, doğru)
+MATLAB'de x = 49; y = 1; check = (x > y) && (sqrt(x) < y); komutlarından sonra check değişkeninin değeri. :: 0 (false, yanlış)
+MATLAB'de a = 3; b = 4; p = (a * b)^2; komutlarından sonra p değişkeninin değeri. :: 144
+MATLAB'de angle(24 + 24i) ifadesinin pi cinsinden değeri. :: pi/4 (yaklaşık 0.7854)
+MATLAB'de angle(2 + 4i) ifadesinin radyan cinsinden değeri (4 ondalık basamak). :: 1.1071
+MATLAB'de abs(1 + 3i) ifadesinin değeri (4 ondalık basamak). :: 3.1623
+MATLAB'de sqrt(28) ifadesinin değeri (4 ondalık basamak). :: 5.2915
+MATLAB'de x = 2, minVal = 2 ve maxVal = 11 iken (x >= minVal) && (x <= maxVal) ifadesinin değeri. :: 1 (true, doğru)
+MATLAB'de z = 39 + 80i; m = abs(z) * 2; komutlarından sonra m değişkeninin değeri. :: 178
+MATLAB'de x = 144; y = 15; check = (x > y) && (sqrt(x) < y); komutlarından sonra check değişkeninin değeri. :: 1 (true, doğru)
+MATLAB'de a = 4; b = 4; p = (a * b)^2; komutlarından sonra p değişkeninin değeri. :: 256
+MATLAB'de angle(15 + 15i) ifadesinin pi cinsinden değeri. :: pi/4 (yaklaşık 0.7854)
+MATLAB'de angle(2 + 12i) ifadesinin radyan cinsinden değeri (4 ondalık basamak). :: 1.4056
+MATLAB'de abs(1 + 1i) ifadesinin değeri (4 ondalık basamak). :: 1.4142 (2'nin karekökü)
+MATLAB'de abs(3 + 6i) ifadesinin değeri (4 ondalık basamak). :: 6.7082
+MATLAB'de sqrt(11) ifadesinin değeri (4 ondalık basamak). :: 3.3166
+MATLAB'de x = 28, minVal = 3 ve maxVal = 15 iken (x >= minVal) && (x <= maxVal) ifadesinin değeri. :: 0 (false, yanlış)
+MATLAB'de (4 + 4)^2 ifadesinin değeri. :: 64
+## 400
+MATLAB'de x = 8; y = 5; c = (x > y) && (x < (y * 3)); komutlarından sonra c değişkeninin değeri. :: 1 (true, doğru)
+MATLAB'de z = 21 + 20i; t = (abs(z) + real(z)) * 4; komutlarından sonra t değişkeninin değeri. :: 200
+MATLAB'de x = 9; y = 5; z = 1; ok = (x < y) && (y < z) && (x < z); komutlarından sonra ok değişkeninin değeri. :: 0 (false, yanlış)
+MATLAB'de a = 3; q = (a^3)^2; komutlarından sonra q değişkeninin değeri. :: 729
+MATLAB'de a = 16; r = sqrt(sqrt(a)); komutlarından sonra r değişkeninin değeri. :: 2
+MATLAB'de v = 7; v = v * 3; v = v + 2; v = v^3; komutlarından sonra v değişkeninin değeri. :: 12167
+MATLAB'de z = 39 + 80i; s = (real(z) * imag(z)) + abs(z); komutlarından sonra s değişkeninin değeri. :: 3209
+MATLAB'de (abs(8 + 6i) == 13) ifadesinin değeri. :: 0 (false, yanlış)
+MATLAB'de sqrt(abs(20 + 15i)) ifadesinin değeri. :: 5
+MATLAB'de x = 6; y = 1; c = (x > y) && (x < (y * 3)); komutlarından sonra c değişkeninin değeri. :: 0 (false, yanlış)
+MATLAB'de z = 60 + 80i; t = (abs(z) + real(z)) * 6; komutlarından sonra t değişkeninin değeri. :: 960
+MATLAB'de x = 1; y = 11; z = 2; ok = (x < y) && (y < z) && (x < z); komutlarından sonra ok değişkeninin değeri. :: 0 (false, yanlış)
+MATLAB'de a = 2; q = (a^2)^2; komutlarından sonra q değişkeninin değeri. :: 16
+MATLAB'de a = 6561; r = sqrt(sqrt(a)); komutlarından sonra r değişkeninin değeri. :: 9
+MATLAB'de v = 6; v = v * 3; v = v + 3; v = v^2; komutlarından sonra v değişkeninin değeri. :: 441
+MATLAB'de z = 72 + 65i; s = (real(z) * imag(z)) + abs(z); komutlarından sonra s değişkeninin değeri. :: 4777
+MATLAB'de (abs(56 + 33i) == 67) ifadesinin değeri. :: 0 (false, yanlış)
+MATLAB'de angle(3 + 4i) ifadesinin radyan cinsinden değeri (4 ondalık basamak). :: 0.9273
+MATLAB'de sqrt(abs(28 + 96i)) ifadesinin değeri. :: 10
+MATLAB'de x = 15; y = 5; c = (x > y) && (x < (y * 3)); komutlarından sonra c değişkeninin değeri. :: 0 (false, yanlış)
+MATLAB'de z = 33 + 56i; t = (abs(z) + real(z)) * 2; komutlarından sonra t değişkeninin değeri. :: 196
+MATLAB'de x = 2; y = 5; z = 14; ok = (x < y) && (y < z) && (x < z); komutlarından sonra ok değişkeninin değeri. :: 1 (true, doğru)
+MATLAB'de a = 4; q = (a^2)^2; komutlarından sonra q değişkeninin değeri. :: 256
+MATLAB'de a = 81; r = sqrt(sqrt(a)); komutlarından sonra r değişkeninin değeri. :: 3
+MATLAB'de v = 2; v = v * 3; v = v + 4; v = v^2; komutlarından sonra v değişkeninin değeri. :: 100
+MATLAB'de z = 8 + 6i; s = (real(z) * imag(z)) + abs(z); komutlarından sonra s değişkeninin değeri. :: 58
+MATLAB'de (abs(24 + 10i) == 27) ifadesinin değeri. :: 0 (false, yanlış)
+MATLAB'de sqrt(abs(119 + 120i)) ifadesinin değeri. :: 13
+MATLAB'de x = 10; y = 6; c = (x > y) && (x < (y * 3)); komutlarından sonra c değişkeninin değeri. :: 1 (true, doğru)
+MATLAB'de z = 16 + 30i; t = (abs(z) + real(z)) * 5; komutlarından sonra t değişkeninin değeri. :: 250
+MATLAB'de x = 12; y = 10; z = 14; ok = (x < y) && (y < z) && (x < z); komutlarından sonra ok değişkeninin değeri. :: 0 (false, yanlış)
+MATLAB'de a = 3; q = (a^2)^2; komutlarından sonra q değişkeninin değeri. :: 81
+MATLAB'de a = 625; r = sqrt(sqrt(a)); komutlarından sonra r değişkeninin değeri. :: 5
+MATLAB'de v = 5; v = v * 4; v = v + 1; v = v^2; komutlarından sonra v değişkeninin değeri. :: 441
+MATLAB'de z = 30 + 40i; s = (real(z) * imag(z)) + abs(z); komutlarından sonra s değişkeninin değeri. :: 1250
+MATLAB'de (abs(10 + 24i) == 26) ifadesinin değeri. :: 1 (true, doğru)
+MATLAB'de sqrt(abs(120 + 119i)) ifadesinin değeri. :: 13
+MATLAB'de x = 18; y = 4; c = (x > y) && (x < (y * 3)); komutlarından sonra c değişkeninin değeri. :: 0 (false, yanlış)
+MATLAB'de z = 14 + 48i; t = (abs(z) + real(z)) * 5; komutlarından sonra t değişkeninin değeri. :: 320
+MATLAB'de x = 4; y = 8; z = 3; ok = (x < y) && (y < z) && (x < z); komutlarından sonra ok değişkeninin değeri. :: 0 (false, yanlış)
+MATLAB'de v = 4; v = v * 3; v = v + 2; v = v^3; komutlarından sonra v değişkeninin değeri. :: 2744
+MATLAB'de z = 24 + 10i; s = (real(z) * imag(z)) + abs(z); komutlarından sonra s değişkeninin değeri. :: 266
+MATLAB'de (abs(48 + 55i) == 74) ifadesinin değeri. :: 0 (false, yanlış)
+MATLAB'de sqrt(abs(24 + 7i)) ifadesinin değeri. :: 5
+MATLAB'de x = 20; y = 10; c = (x > y) && (x < (y * 3)); komutlarından sonra c değişkeninin değeri. :: 1 (true, doğru)
+MATLAB'de z = 24 + 10i; t = (abs(z) + real(z)) * 4; komutlarından sonra t değişkeninin değeri. :: 200
+MATLAB'de x = 13; y = 1; z = 11; ok = (x < y) && (y < z) && (x < z); komutlarından sonra ok değişkeninin değeri. :: 0 (false, yanlış)
+MATLAB'de a = 1296; r = sqrt(sqrt(a)); komutlarından sonra r değişkeninin değeri. :: 6
+MATLAB'de v = 2; v = v * 3; v = v + 8; v = v^3; komutlarından sonra v değişkeninin değeri. :: 2744
+MATLAB'de z = 4 + 3i; s = (real(z) * imag(z)) + abs(z); komutlarından sonra s değişkeninin değeri. :: 17
+## 500
+MATLAB'de a = 22; b = 13; t = a; a = b; b = t; a = a * 2; komutlarından sonra a değişkeninin değeri. :: 26
+MATLAB'de z = 30 + 16i; m = abs(z); m = m * m; m = m + 3; komutlarından sonra m değişkeninin değeri. :: 1159
+MATLAB'de z = 3 + 8i için angle(z) * 3 ifadesinin değeri (4 ondalık basamak). :: 3.6361
+MATLAB'de z = 5 + 1i; w = 6 + 9i; komutlarından sonra imag(z) * real(w) ifadesinin değeri. :: 6
+MATLAB'de a = 3; b = 2; x = a^b; y = x + a; z = y * b; komutlarından sonra z değişkeninin değeri. :: 24
+MATLAB'de z = 16 + 12i iken (abs(z))^2 ifadesinin değeri. :: 400
+MATLAB'de z = 9 + 4i; s = (real(z) + imag(z))^2; komutlarından sonra s değişkeninin değeri. :: 169
+MATLAB'de a = 9; b = 2; c = (sqrt(a) * b) + (b^2); komutlarından sonra c değişkeninin değeri. :: 10
+MATLAB'de a = 8; b = 3; s = a + b; p = a * b; flag = (p > s) && (s > 5); komutlarından sonra flag değişkeninin değeri. :: 1 (true, doğru)
+MATLAB'de a = 30; b = 6; t = a; a = b; b = t; a = a * 2; komutlarından sonra a değişkeninin değeri. :: 12
+MATLAB'de z = 12 + 5i; m = abs(z); m = m * m; m = m + 4; komutlarından sonra m değişkeninin değeri. :: 173
+MATLAB'de z = 8 + 3i için angle(z) * 5 ifadesinin değeri (4 ondalık basamak). :: 1.7939
+MATLAB'de z = 5 + 7i; w = 8 + 3i; komutlarından sonra imag(z) * real(w) ifadesinin değeri. :: 56
+MATLAB'de a = 4; b = 2; x = a^b; y = x + a; z = y * b; komutlarından sonra z değişkeninin değeri. :: 40
+MATLAB'de z = 8 + 15i iken (abs(z))^2 ifadesinin değeri. :: 289
+MATLAB'de a = 144; b = 5; c = (sqrt(a) * b) + (b^2); komutlarından sonra c değişkeninin değeri. :: 85
+MATLAB'de a = 8; b = 2; s = a + b; p = a * b; flag = (p > s) && (s > 5); komutlarından sonra flag değişkeninin değeri. :: 1 (true, doğru)
+MATLAB'de a = 2; b = 25; t = a; a = b; b = t; a = a * 2; komutlarından sonra a değişkeninin değeri. :: 50
+MATLAB'de z = 16 + 12i; m = abs(z); m = m * m; m = m + 3; komutlarından sonra m değişkeninin değeri. :: 403
+MATLAB'de z = 3 + 6i için angle(z) * 5 ifadesinin değeri (4 ondalık basamak). :: 5.5357
+MATLAB'de z = 8 + 3i; w = 8 + 5i; komutlarından sonra imag(z) * real(w) ifadesinin değeri. :: 24
+MATLAB'de a = 4; b = 3; x = a^b; y = x + a; z = y * b; komutlarından sonra z değişkeninin değeri. :: 204
+MATLAB'de z = 12 + 5i iken (abs(z))^2 ifadesinin değeri. :: 169
+MATLAB'de z = 5 + 13i; s = (real(z) + imag(z))^2; komutlarından sonra s değişkeninin değeri. :: 324
+MATLAB'de a = 64; b = 5; c = (sqrt(a) * b) + (b^2); komutlarından sonra c değişkeninin değeri. :: 65
+MATLAB'de a = 9; b = 7; s = a + b; p = a * b; flag = (p > s) && (s > 5); komutlarından sonra flag değişkeninin değeri. :: 1 (true, doğru)
+MATLAB'de a = 27; b = 29; t = a; a = b; b = t; a = a * 2; komutlarından sonra a değişkeninin değeri. :: 58
+MATLAB'de z = 65 + 72i; m = abs(z); m = m * m; m = m + 3; komutlarından sonra m değişkeninin değeri. :: 9412
+MATLAB'de z = 9 + 4i için angle(z) * 3 ifadesinin değeri (4 ondalık basamak). :: 1.2547
+MATLAB'de z = 6 + 1i; w = 1 + 9i; komutlarından sonra imag(z) * real(w) ifadesinin değeri. :: 1
+MATLAB'de z = 12 + 8i; s = (real(z) + imag(z))^2; komutlarından sonra s değişkeninin değeri. :: 400
+MATLAB'de a = 81; b = 5; c = (sqrt(a) * b) + (b^2); komutlarından sonra c değişkeninin değeri. :: 70
+MATLAB'de a = 10; b = 3; s = a + b; p = a * b; flag = (p > s) && (s > 5); komutlarından sonra flag değişkeninin değeri. :: 1 (true, doğru)
+MATLAB'de a = 25; b = 3; t = a; a = b; b = t; a = a * 2; komutlarından sonra a değişkeninin değeri. :: 6
+MATLAB'de z = 56 + 33i; m = abs(z); m = m * m; m = m + 4; komutlarından sonra m değişkeninin değeri. :: 4229
+MATLAB'de z = 9 + 8i; w = 4 + 2i; komutlarından sonra imag(z) * real(w) ifadesinin değeri. :: 32
+MATLAB'de a = 2; b = 3; x = a^b; y = x + a; z = y * b; komutlarından sonra z değişkeninin değeri. :: 30
+MATLAB'de z = 3 + 4i iken real(z) + imag(z) + abs(z) ifadesinin değeri. :: 12
+MATLAB'de z = 28 + 21i iken (abs(z))^2 ifadesinin değeri. :: 1225
+MATLAB'de abs(1 + 1i)^2 ifadesinin değeri. :: 2 (yuvarlama farkı dışında)
+MATLAB'de z = 13 + 3i; s = (real(z) + imag(z))^2; komutlarından sonra s değişkeninin değeri. :: 256
+MATLAB'de a = 16; b = 2; c = (sqrt(a) * b) + (b^2); komutlarından sonra c değişkeninin değeri. :: 12
+MATLAB'de a = 6; b = 10; s = a + b; p = a * b; flag = (p > s) && (s > 5); komutlarından sonra flag değişkeninin değeri. :: 1 (true, doğru)
+MATLAB'de a = 16; b = 19; t = a; a = b; b = t; a = a * 2; komutlarından sonra a değişkeninin değeri. :: 38
+MATLAB'de z = 77 + 36i; m = abs(z); m = m * m; m = m + 3; komutlarından sonra m değişkeninin değeri. :: 7228
+MATLAB'de z = 9 + 3i için angle(z) * 4 ifadesinin değeri (4 ondalık basamak). :: 1.2870
+MATLAB'de z = 5 + 8i; w = 3 + 2i; komutlarından sonra imag(z) * real(w) ifadesinin değeri. :: 24
+MATLAB'de z = 6 + 8i iken (abs(z))^2 ifadesinin değeri. :: 100
+MATLAB'de z = 13 + 9i; s = (real(z) + imag(z))^2; komutlarından sonra s değişkeninin değeri. :: 484
+MATLAB'de a = 144; b = 2; c = (sqrt(a) * b) + (b^2); komutlarından sonra c değişkeninin değeri. :: 28
+MATLAB'de a = 7; b = 8; s = a + b; p = a * b; flag = (p > s) && (s > 5); komutlarından sonra flag değişkeninin değeri. :: 1 (true, doğru)

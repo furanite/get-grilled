@@ -96,7 +96,7 @@ async function run(lang, theme) {
     await page.getByRole('button', { name: /new game|لعبة جديدة/i }).click()
     await page.waitForSelector('.cat-pick')
     // Our two long custom categories and the four built-ins with the longest names.
-    const builtins = await page.$$eval('.cat-pick[data-cat]:not([disabled])', (els) => els.map((e) => [e.dataset.cat, e.textContent.length]).filter(([id]) => !id.startsWith('c-')).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([id]) => id))
+    const builtins = await page.$$eval('.cat-pick[data-cat]:not([disabled])', (els) => els.filter((e) => !e.closest('details:not([open])') && e.getClientRects().length).map((e) => [e.dataset.cat, e.textContent.length]).filter(([id]) => !id.startsWith('c-')).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([id]) => id))
     for (const id of ['c-long', 'c-word', ...builtins]) await page.click(`[data-cat="${id}"]`)
     for (let i = 0; i < 3; i++) if (await page.locator(`#team-${i}`).count()) await page.fill(`#team-${i}`, TEAMS[i])
     const extras = page.locator('#extras'); if (await extras.isChecked()) await extras.uncheck()

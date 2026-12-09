@@ -1,0 +1,259 @@
+# Turkish for geen2211-2matlab-6-loops.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: MATLAB: Döngüler
+## 100
+MATLAB'de tur sayısı önceden bilindiğinde kullanılan döngü anahtar kelimesi. :: for
+MATLAB'de bir koşul doğru kaldığı sürece tekrar eden döngü anahtar kelimesi. :: while
+MATLAB'de bir for veya while döngüsünü kapatan anahtar kelime. :: end
+MATLAB'de slayttaki for döngüsünde Iteration 1, Iteration 2 vb. satırlarını yazdıran fonksiyon. :: fprintf
+MATLAB'de slayttaki while döngüsünde i değişkeninin başlangıç değeri. :: 1
+MATLAB'de for i = 1:5 döngüsünün yaptığı tur (yineleme) sayısı. :: 5
+MATLAB slaytındaki şu döngünün yazdırdığı ilk satır: for i = 1:5, fprintf('Iteration %d\n', i); end :: Iteration 1
+MATLAB slaytındaki şu döngünün yazdırdığı son satır: for i = 1:5, fprintf('Iteration %d\n', i); end :: Iteration 5
+MATLAB slaytındaki şu döngünün yazdırdığı ilk satır: i = 1; while i <= 5, fprintf('Count = %d\n', i); i = i + 1; end :: Count = 1
+MATLAB slaytındaki while döngüsünde i değerini her turda artıran deyim. :: i = i + 1
+MATLAB'de 1:5 aralığını oluşturan operatör. :: İki nokta üst üste (:)
+MATLAB'de 1:5 aralığındaki değerler. :: 1 2 3 4 5
+MATLAB'de şu kodun yazdırdığı son satır: the slide's while loop :: Count = 5
+MATLAB'de slayttaki while döngüsünün Count satırı yazdırma sayısı. :: 5
+MATLAB'de slayttaki while döngüsünün her turdan önce kontrol ettiği koşul. :: i <= 5
+MATLAB'de döngü gövdesinden bir kez geçişin adı. :: Yineleme (iterasyon)
+MATLAB'de slayttaki for döngüsünde i değişkeninin dolaştığı aralık. :: 1:5
+MATLAB'de slayttaki for döngüsünün yazdırdığı ikinci satır. :: Iteration 2
+MATLAB'de slayttaki while döngüsünde her turda fprintf'ten hemen sonra çalışan deyim. :: i = i + 1;
+MATLAB'de for n = 9:16 döngüsünün yaptığı tur (yineleme) sayısı. :: 8
+MATLAB'de şu kodun yazdırdığı son satır: for k = 7:11, fprintf('Level %d\n', k); end :: Level 11
+MATLAB'de şu kodun yazdırdığı ilk satır: i = 2; while i <= 4, fprintf('Value = %d\n', i); i = i + 1; end :: Value = 2
+MATLAB'de şu kodun Ready kelimesini kaç kez gösterdiği: for k = 4:6, disp('Ready'); end :: 3
+MATLAB'de for j = 3:9 döngüsünün yaptığı tur (yineleme) sayısı. :: 7
+MATLAB'de 0:2:6 aralığındaki değerler. :: 0 2 4 6
+MATLAB'de şu kodun yazdırdığı ilk satır: for k = 1:4, fprintf('Item %d\n', k); end :: Item 1
+MATLAB'de 1:2:9 aralığındaki ortadaki 2 sayısının adı. :: Adım (artış miktarı)
+MATLAB'de for i = 1:10 döngüsünün yaptığı tur (yineleme) sayısı. :: 10
+MATLAB'de şu kodun yazdırdığı son satır: i = 4; while i <= 6, fprintf('Value = %d\n', i); i = i + 1; end :: Value = 6
+MATLAB'de şu kodun Next kelimesini kaç kez gösterdiği: for k = 5:6, disp('Next'); end :: 2
+MATLAB'de for m = 10:17 döngüsünün yaptığı tur (yineleme) sayısı. :: 8
+MATLAB'de şu kodun yazdırdığı son satır: for k = 4:7, fprintf('Level %d\n', k); end :: Level 7
+MATLAB'de şu kodun yazdırdığı ilk satır: i = 1; while i <= 5, fprintf('Number = %d\n', i); i = i + 1; end :: Number = 1
+MATLAB'de şu kodun Next kelimesini kaç kez gösterdiği: for k = 3:8, disp('Next'); end :: 6
+MATLAB'de for n = 3:21 döngüsünün yaptığı tur (yineleme) sayısı. :: 19
+MATLAB'de şu kodun yazdırdığı son satır: for k = 3:9, fprintf('Trial %d\n', k); end :: Trial 9
+MATLAB'de şu kodun yazdırdığı ilk satır: i = 2; while i <= 5, fprintf('Number = %d\n', i); i = i + 1; end :: Number = 2
+MATLAB'de şu kodun Ready kelimesini kaç kez gösterdiği: for k = 2:3, disp('Ready'); end :: 2
+MATLAB slaytındaki şu döngünün yazdırdığı satır sayısı: i = 1; while i <= 5, fprintf('Count = %d\n', i); i = i + 1; end :: 5
+MATLAB'de for k = 9:26 döngüsünün yaptığı tur (yineleme) sayısı. :: 18
+MATLAB'de şu kodun yazdırdığı ilk satır: for k = 9:16, fprintf('Round %d\n', k); end :: Round 9
+MATLAB slaytındaki fprintf('Iteration %d\n', i) döngüsünde döngü değişkenini alan biçim belirteci. :: %d
+MATLAB'de şu kodun yazdırdığı son satır: i = 2; while i <= 8, fprintf('Number = %d\n', i); i = i + 1; end :: Number = 8
+Koşulu en başta yanlış olan bir MATLAB while döngüsünün gövdesinin çalışma sayısı. :: 0
+MATLAB'de şu kodun Next kelimesini kaç kez gösterdiği: for k = 5:7, disp('Next'); end :: 3
+MATLAB'de for i = 3:3 döngüsünün yaptığı tur (yineleme) sayısı. :: 1
+MATLAB'de for n = 1:17 döngüsünün yaptığı tur (yineleme) sayısı. :: 17
+MATLAB'de şu kodun yazdırdığı ilk satır: for k = 8:14, fprintf('Level %d\n', k); end :: Level 8
+MATLAB'de şu kodun yazdırdığı ilk satır: i = 4; while i <= 11, fprintf('Value = %d\n', i); i = i + 1; end :: Value = 4
+MATLAB'de bir while döngüsünün her turundan önce kontrol edilen testin adı. :: Döngü koşulu
+## 200
+MATLAB'de 1:2:9 aralığındaki değerler. :: 1 3 5 7 9
+MATLAB'de şu kod çalıştıktan sonra t değeri: t = 0; for k = 1:2, t = t + 11; end :: 22
+MATLAB'de for i = 0:10 döngüsünün yaptığı tur (yineleme) sayısı. :: 11
+MATLAB'de for i = 2:2:10 döngüsünün yaptığı tur (yineleme) sayısı. :: 5
+MATLAB'de şu kod çalıştıktan sonra s değeri: s = 0; for n = 2:8, s = s + n; end :: 35
+MATLAB'de 0:0.5:2 aralığındaki değerler. :: 0 0.5 1 1.5 2
+MATLAB'de şu kod çalıştıktan sonra s değeri: s = 0; for i = 1:4, s = s + i; end :: 10
+MATLAB'de şu kod çalıştıktan sonra p değeri: p = 1; for i = 1:5, p = p * i; end :: 120
+MATLAB'de şu kod çalıştıktan sonra p değeri: p = 1; for k = 3:5, p = p * k; end :: 60
+MATLAB'de şu kodun çıktısı: for i = 1:3, fprintf('%d', i); end :: 123
+MATLAB'de şu kodun çıktısı: for k = 4:3:16, fprintf('%d ', k); end :: 4 7 10 13 16
+MATLAB'de şu kodun çıktısı: for i = 1:2:7, fprintf('%d ', i); end :: 1 3 5 7
+MATLAB'de şu kodun çıktısı: i = 1; while i < 4, fprintf('%d', i); i = i + 1; end :: 123
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 2; while x < 139, x = x * 2; end :: 256
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 1; while x < 20, x = x * 2; end :: 32
+MATLAB'de şu kod çalıştıktan sonra n değeri: k = 4; n = 0; while k < 8, k = k + 2; n = n + 1; end :: 2
+MATLAB'de şu kod çalıştıktan sonra t değeri: t = 0; for k = 1:6, t = t + 8; end :: 48
+MATLAB'de şu kod çalıştıktan sonra s değeri: s = 0; for i = 5:8, s = s + i; end :: 26
+MATLAB'de şu kod çalıştıktan sonra p değeri: p = 1; for k = 2:6, p = p * k; end :: 720
+MATLAB'de şu kodun çıktısı: for k = 2:3:14, fprintf('%d ', k); end :: 2 5 8 11 14
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 5; while x < 50, x = x * 2; end :: 80
+MATLAB'de şu kod çalıştıktan sonra n değeri: k = 0; n = 0; while k < 9, k = k + 1; n = n + 1; end :: 9
+MATLAB'de şu kod çalıştıktan sonra t değeri: t = 0; for k = 1:6, t = t + 2; end :: 12
+MATLAB'de şu kod çalıştıktan sonra s değeri: s = 0; for k = 1:6, s = s + k; end :: 21
+MATLAB'de şu kod çalıştıktan sonra p değeri: p = 1; for k = 2:4, p = p * k; end :: 24
+MATLAB'de şu kod çalıştıktan sonra k değeri: k = 0; while k < 3, k = k + 1; end :: 3
+MATLAB'de şu kodun çıktısı: for k = 3:6, fprintf('%d ', k); end :: 3 4 5 6
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 2; while x < 67, x = x * 2; end :: 128
+MATLAB'de şu kod çalıştıktan sonra n değeri: k = 3; n = 0; while k < 8, k = k + 1; n = n + 1; end :: 5
+MATLAB'de şu kod çalıştıktan sonra s değeri: s = 0; for i = 2:2:10, s = s + i; end :: 30
+MATLAB'de şu kodun Hi kelimesini kaç kez gösterdiği: for i = 1:3, disp('Hi'); end :: 3
+MATLAB'de şu kod çalıştıktan sonra x değeri: for i = 1:4, x = i; end :: 4
+MATLAB'de şu kod çalıştıktan sonra t değeri: t = 0; for k = 1:6, t = t + 4; end :: 24
+MATLAB'de şu kod çalıştıktan sonra s değeri: s = 0; for i = 1:7, s = s + i; end :: 28
+MATLAB'de şu kod çalıştıktan sonra p değeri: p = 1; for k = 3:6, p = p * k; end :: 360
+MATLAB'de şu kodun çıktısı: for k = 3:7, fprintf('%d ', k); end :: 3 4 5 6 7
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 4; while x < 188, x = x * 2; end :: 256
+MATLAB'de şu kod çalıştıktan sonra n değeri: k = 0; n = 0; while k < 5, k = k + 3; n = n + 1; end :: 2
+MATLAB'de şu kodun çıktısı: for i = 1:3, fprintf('*'); end; fprintf('\n') :: ***
+MATLAB'de şu kodun çıktısı: for i = 1:4, fprintf('%d ', i^2); end :: 1 4 9 16
+MATLAB'de şu kod çalıştıktan sonra t değeri: t = 0; for k = 1:3, t = t + 10; end :: 30
+MATLAB'de şu kod çalıştıktan sonra s değeri: s = 0; i = 1; while i <= 5, s = s + i; i = i + 1; end :: 15
+MATLAB'de i = 1; while i <= 10, i = i + 2; end döngüsünün yaptığı tur (yineleme) sayısı. :: 5
+MATLAB'de şu kod çalıştıktan sonra t değeri: t = 0; for k = 1:5, t = t + 13; end :: 65
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = zeros(1, 3); for i = 1:3, x(i) = 10 * i; end :: [10 20 30]
+MATLAB'de şu kod çalıştıktan sonra s değeri: s = 0; for n = 3:7, s = s + n; end :: 25
+MATLAB'de şu kodun çıktısı: for k = 2:3:11, fprintf('%d ', k); end :: 2 5 8 11
+MATLAB'de şu kodun çıktısı: for i = 10:10:50, fprintf('%d ', i); end :: 10 20 30 40 50
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 3; while x < 152, x = x * 2; end :: 192
+MATLAB'de şu kod çalıştıktan sonra n değeri: k = 3; n = 0; while k < 10, k = k + 3; n = n + 1; end :: 3
+Bu akış şemasına karşılık gelen MATLAB for döngüsü başlığını yazın. {img:fc-count5.svg} :: for I = 1:5
+## 300
+MATLAB'de şu kod çalıştıktan sonra s değeri: v = [13 17 9 18 4 18]; s = 0; for k = 1:6, s = s + v(k); end :: 79
+MATLAB'de şu kod çalıştıktan sonra s değeri: s = 0; for i = 1:2:9, s = s + i; end :: 25
+MATLAB'de for k = 9:3:20 döngüsünün yaptığı tur (yineleme) sayısı. :: 4
+MATLAB'de şu kod çalıştıktan sonra s değeri: s = 0; for k = 2:4:27, s = s + k; end :: 98
+MATLAB'de şu kod çalıştıktan sonra s değeri: s = 0; i = 1; while i <= 9, s = s + i; i = i + 1; end :: 45
+MATLAB'de şu kod çalıştıktan sonra i değeri: i = 0; while i < 10, i = i + 3; end :: 12
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 3; while x < 290, x = x * 4; end :: 768
+MATLAB'de şu kodun çıktısı: for k = 1:4, fprintf('%d ', k^2); end :: 1 4 9 16
+MATLAB'de şu kod çalıştıktan sonra p değeri: p = 1; for k = 1:4, p = p * 2; end :: 16
+MATLAB'de şu kod çalıştıktan sonra v değeri: v = zeros(1, 3); for k = 1:3, v(k) = k * 3; end :: [3 6 9]
+MATLAB'de şu kod çalıştıktan sonra s değeri: v = [14 30 7 29 10 17]; s = 0; for k = 1:6, s = s + v(k); end :: 107
+MATLAB'de for k = 9:3:16 döngüsünün yaptığı tur (yineleme) sayısı. :: 3
+MATLAB'de şu kod çalıştıktan sonra s değeri: s = 0; for k = 4:3:20, s = s + k; end :: 69
+MATLAB'de şu kod çalıştıktan sonra s değeri: s = 0; i = 1; while i <= 11, s = s + i; i = i + 1; end :: 66
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 1; while x < 214, x = x * 4; end :: 256
+MATLAB'de şu kodun çıktısı: for k = 3:5, fprintf('%d ', k^2); end :: 9 16 25
+MATLAB'de şu kod çalıştıktan sonra p değeri: p = 1; for k = 1:5, p = p * 3; end :: 243
+MATLAB'de şu kod çalıştıktan sonra v değeri: v = zeros(1, 3); for k = 1:3, v(k) = k * 9; end :: [9 18 27]
+MATLAB'de şu kod çalıştıktan sonra s değeri: v = [14 22 25 22]; s = 0; for k = 1:4, s = s + v(k); end :: 83
+MATLAB'de for k = 0:3:7 döngüsünün yaptığı tur (yineleme) sayısı. :: 3
+MATLAB'de şu kod çalıştıktan sonra s değeri: s = 0; for k = 5:3:16, s = s + k; end :: 38
+MATLAB'de şu kod çalıştıktan sonra s değeri: s = 0; i = 1; while i <= 8, s = s + i; i = i + 1; end :: 36
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 4; while x < 352, x = x * 4; end :: 1024
+MATLAB'de şu kodun çıktısı: for k = 3:6, fprintf('%d ', k^2); end :: 9 16 25 36
+MATLAB'de şu kod çalıştıktan sonra v değeri: v = zeros(1, 3); for k = 1:3, v(k) = k * 2; end :: [2 4 6]
+MATLAB'de şu kod çalıştıktan sonra s değeri: v = [9 29 8 4 27]; s = 0; for k = 1:5, s = s + v(k); end :: 77
+MATLAB'de for k = 0:2:9 döngüsünün yaptığı tur (yineleme) sayısı. :: 5
+MATLAB'de şu kod çalıştıktan sonra s değeri: s = 0; for k = 4:3:19, s = s + k; end :: 69
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 1; while x < 84, x = x * 4; end :: 256
+MATLAB'de şu kod çalıştıktan sonra i değeri: i = 1; while i < 100, i = i * 3; end :: 243
+MATLAB'de şu kodun çıktısı: for k = 4:6, fprintf('%d ', k^2); end :: 16 25 36
+MATLAB'de şu kod çalıştıktan sonra p değeri: p = 1; for k = 1:3, p = p * 3; end :: 27
+MATLAB'de şu kod çalıştıktan sonra v değeri: v = zeros(1, 5); for k = 1:5, v(k) = k * 3; end :: [3 6 9 12 15]
+MATLAB'de şu kod çalıştıktan sonra s değeri: v = [6 24 8 3 18]; s = 0; for k = 1:5, s = s + v(k); end :: 59
+MATLAB'de for k = 6:3:17 döngüsünün yaptığı tur (yineleme) sayısı. :: 4
+MATLAB'de şu kod çalıştıktan sonra s değeri: s = 0; for k = 4:4:21, s = s + k; end :: 60
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 1; while x < 235, x = x * 5; end :: 625
+MATLAB'de şu kod çalıştıktan sonra p değeri: p = 1; for k = 1:6, p = p * 5; end :: 15625
+MATLAB'de şu kod çalıştıktan sonra v değeri: v = zeros(1, 5); for k = 1:5, v(k) = k * 7; end :: [7 14 21 28 35]
+MATLAB'de for i = 1:0.1:2 döngüsünün yaptığı tur (yineleme) sayısı. :: 11
+MATLAB'de şu kod çalıştıktan sonra s değeri: v = [17 2 9 7 20]; s = 0; for k = 1:5, s = s + v(k); end :: 55
+MATLAB'de for k = 6:4:15 döngüsünün yaptığı tur (yineleme) sayısı. :: 3
+MATLAB'de şu kod çalıştıktan sonra s değeri: s = 0; for k = 1:3:17, s = s + k; end :: 51
+MATLAB'de şu kod çalıştıktan sonra s değeri: s = 0; i = 1; while i <= 6, s = s + i; i = i + 1; end :: 21
+MATLAB'de şu kod çalıştıktan sonra p değeri: p = 1; for k = 1:10, p = p * 2; end :: 1024
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 2; while x < 169, x = x * 5; end :: 250
+MATLAB'de şu kodun çıktısı: for k = 2:4, fprintf('%d ', k^2); end :: 4 9 16
+MATLAB'de şu kod çalıştıktan sonra p değeri: p = 1; for k = 1:4, p = p * 5; end :: 625
+MATLAB'de şu kod çalıştıktan sonra v değeri: v = zeros(1, 5); for k = 1:5, v(k) = k * 9; end :: [9 18 27 36 45]
+MATLAB'de şu kod çalıştıktan sonra s değeri: v = [2 23 29 30 9 18]; s = 0; for k = 1:6, s = s + v(k); end :: 111
+MATLAB'de for k = 8:0.5:20 döngüsünün yaptığı tur (yineleme) sayısı. :: 25
+## 400
+MATLAB'de şu kod çalıştıktan sonra s değeri: s = 0; for k = 1:3, s = s + (k^2); end :: 14
+MATLAB'de şu kod çalıştıktan sonra v değeri: v = [5 2 5 3]; for k = 1:4, v(k) = v(k) * 3; end :: [15 6 15 9]
+MATLAB'de şu kod çalıştıktan sonra c değeri: v = [19 25 16 15 30 26 31]; c = 0; for i = 1:7, if (v(i) > 15), c = c + 1; end, end :: 6
+MATLAB'de şu kod çalıştıktan sonra m değeri: v = [19 54 56 38 30]; m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end :: 56
+MATLAB'de şu kod çalıştıktan sonra b değeri: a = 2; b = 1; for k = 1:5, t = a + b; a = b; b = t; end :: 18
+MATLAB'de şu kod çalıştıktan sonra p + s değeri: s = 0; p = 1; for k = 1:6, s = s + k; p = p * k; end :: 741
+MATLAB'de şu kod çalıştıktan sonra n değeri: s = 0; n = 0; while (s <= 94), n = n + 1; s = s + (n^2); end :: 7
+MATLAB'de şu kodun çıktısı: for i = 1:6, if (i >= 3), fprintf('%d', i); end, end :: 3456
+MATLAB'de şu kod çalıştıktan sonra s değeri: s = 0; for k = 1:6, s = s + (k^2); end :: 91
+MATLAB'de şu kod çalıştıktan sonra v değeri: v = [5 1 9 6]; for k = 1:4, v(k) = v(k) * 5; end :: [25 5 45 30]
+MATLAB'de şu kod çalıştıktan sonra c değeri: v = [30 27 31 31 29]; c = 0; for i = 1:5, if (v(i) > 25), c = c + 1; end, end :: 5
+MATLAB'de şu kod çalıştıktan sonra m değeri: v = [42 6 19 43 58]; m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end :: 58
+MATLAB'de şu kod çalıştıktan sonra b değeri: a = 2; b = 1; for k = 1:3, t = a + b; a = b; b = t; end :: 7
+MATLAB'de şu kod çalıştıktan sonra p değeri: p = 1; for k = 1:2:7, p = p * k; end :: 105
+MATLAB'de şu kod çalıştıktan sonra p + s değeri: s = 0; p = 1; for k = 1:3, s = s + k; p = p * k; end :: 12
+MATLAB'de şu kod çalıştıktan sonra n değeri: s = 0; n = 0; while (s <= 53), n = n + 1; s = s + (n^2); end :: 5
+MATLAB'de şu kodun çıktısı: for i = 2:7, if (i >= 4), fprintf('%d', i); end, end :: 4567
+MATLAB'de şu kod çalıştıktan sonra b değeri: a = 1; b = 1; for k = 1:5, t = a + b; a = b; b = t; end :: 13
+MATLAB'de şu kod çalıştıktan sonra v değeri: v = [2 7 6 1]; for k = 1:4, v(k) = v(k) * 3; end :: [6 21 18 3]
+MATLAB'de şu kod çalıştıktan sonra c değeri: v = [29 4 22 8 8 14 25]; c = 0; for i = 1:7, if (v(i) > 30), c = c + 1; end, end :: 0
+MATLAB'de şu kod çalıştıktan sonra m değeri: v = [25 50 56 18 37 46]; m = v(1); for i = 1:6, if (v(i) > m), m = v(i); end, end :: 56
+MATLAB'de şu kod çalıştıktan sonra b değeri: a = 2; b = 3; for k = 1:6, t = a + b; a = b; b = t; end :: 55
+MATLAB'de şu kod çalıştıktan sonra n değeri: s = 0; n = 0; while (s <= 45), n = n + 1; s = s + (n^2); end :: 5
+MATLAB'de şu kodun çıktısı: for i = 2:7, if (i >= 3), fprintf('%d', i); end, end :: 34567
+MATLAB'de şu kod çalıştıktan sonra v değeri: v = [9 7 2 4]; for k = 1:4, v(k) = v(k) * 2; end :: [18 14 4 8]
+MATLAB'de şu kod çalıştıktan sonra c değeri: v = [25 19 39 7 29]; c = 0; for i = 1:5, if (v(i) > 30), c = c + 1; end, end :: 1
+MATLAB'de şu kod çalıştıktan sonra m değeri: v = [22 36 54 34 14 40]; m = v(1); for i = 1:6, if (v(i) > m), m = v(i); end, end :: 54
+MATLAB'de şu kod çalıştıktan sonra b değeri: a = 2; b = 2; for k = 1:4, t = a + b; a = b; b = t; end :: 16
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 1; while x < 1000, x = x * 10; end :: 1000
+MATLAB'de şu kod çalıştıktan sonra n değeri: n = 0; for i = 0.1:0.1:0.5, n = n + 1; end :: 5
+MATLAB'de şu kod çalıştıktan sonra p + s değeri: s = 0; p = 1; for k = 1:5, s = s + k; p = p * k; end :: 135
+MATLAB'de şu kod çalıştıktan sonra n değeri: s = 0; n = 0; while (s <= 105), n = n + 1; s = s + (n^2); end :: 7
+MATLAB'de şu kodun çıktısı: for i = 1:7, if (i >= 2), fprintf('%d', i); end, end :: 234567
+MATLAB'de şu kod çalıştıktan sonra s değeri: s = 0; for k = 1:5, s = s + (k^2); end :: 55
+MATLAB'de şu kod çalıştıktan sonra v değeri: v = [9 1 7 1]; for k = 1:4, v(k) = v(k) * 3; end :: [27 3 21 3]
+MATLAB'de şu kod çalıştıktan sonra c değeri: v = [24 20 38 26 23 16 16]; c = 0; for i = 1:7, if (v(i) > 10), c = c + 1; end, end :: 7
+MATLAB'de şu kod çalıştıktan sonra m değeri: v = [29 25 43 5 20]; m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end :: 43
+MATLAB'de şu kod çalıştıktan sonra b değeri: a = 3; b = 1; for k = 1:6, t = a + b; a = b; b = t; end :: 37
+MATLAB'de şu kodun çıktısı: for i = 1:2:6, fprintf('%d', i); end :: 135 (6'ya hiç ulaşılmaz)
+MATLAB'de şu kod çalıştıktan sonra n değeri: s = 0; n = 0; while (s <= 67), n = n + 1; s = s + (n^2); end :: 6
+MATLAB'de şu kodun çıktısı: for i = 1:5, if (i >= 3), fprintf('%d', i); end, end :: 345
+MATLAB'de şu kod çalıştıktan sonra v değeri: v = [2 9 8 5]; for k = 1:4, v(k) = v(k) * 2; end :: [4 18 16 10]
+MATLAB'de şu kod çalıştıktan sonra c değeri: v = [24 28 39 22 3 36]; c = 0; for i = 1:6, if (v(i) > 15), c = c + 1; end, end :: 5
+MATLAB'de şu kod çalıştıktan sonra m değeri: v = [34 2 50 38 34 41]; m = v(1); for i = 1:6, if (v(i) > m), m = v(i); end, end :: 50
+MATLAB'de şu kod çalıştıktan sonra b değeri: a = 2; b = 4; for k = 1:4, t = a + b; a = b; b = t; end :: 26
+MATLAB'de şu kod çalıştıktan sonra n değeri: s = 0; n = 0; while (s <= 28), n = n + 1; s = s + (n^2); end :: 4
+MATLAB'de şu kodun çıktısı: for i = 1:5, if (i >= 2), fprintf('%d', i); end, end :: 2345
+MATLAB'de şu kod çalıştıktan sonra v değeri: v = [1 7 9 1]; for k = 1:4, v(k) = v(k) * 2; end :: [2 14 18 2]
+MATLAB'de şu kod çalıştıktan sonra k değeri: k = 1; while k < 50, k = k + k; end :: 64
+MATLAB'de şu kod çalıştıktan sonra c değeri: v = [10 23 17 4 33 17 34]; c = 0; for i = 1:7, if (v(i) > 30), c = c + 1; end, end :: 2
+## 500
+MATLAB'de şu kod çalıştıktan sonra x + y değeri: x = 1; y = 0; for k = 1:5, if (x > y), y = y + (x * 2); else, x = x + y; end, end :: 41
+MATLAB'de şu kodun çıktısı: v = [3 5 9 6]; for i = 1:4, if (v(i) >= 4), fprintf('%d', v(i)); end, end :: 596
+MATLAB'de şu kod çalıştıktan sonra n değeri: x = 1; y = 23; n = 0; while (x < y) && (n < 20), x = x + 4; y = y + 2; n = n + 1; end :: 11
+MATLAB'de şu kod çalıştıktan sonra i değeri: f = 1; i = 0; while (f < 3131), i = i + 1; f = f * i; end :: 7
+MATLAB'de şu kodun çıktısı: for k = 1:4, fprintf('%d:%d ', k, k^2); end :: 1:1 2:4 3:9 4:16
+MATLAB'de şu kod çalıştıktan sonra n değeri: x = 449; n = 0; while (x < 898), x = x + (x * 0.5); n = n + 1; end :: 2
+MATLAB'de şu kod çalıştıktan sonra n değeri: n = 0; s = 0; while (s < 40), n = n + 1; s = s + n; end :: 9
+MATLAB'de şu kod çalıştıktan sonra s + c değeri: s = 0; c = 0; for k = 2:10, if (k > 4), s = s + k; else, c = c + 1; end, end :: 48
+MATLAB'de şu kod çalıştıktan sonra k değeri: k = 0; p = 1; while (p < 457), p = p * 3; k = k + 1; end :: 6
+MATLAB'de şu kod çalıştıktan sonra x + y değeri: x = 1; y = 0; for k = 1:6, if (x > y), y = y + (x * 2); else, x = x + y; end, end :: 71
+MATLAB'de şu kodun çıktısı: v = [4 9 8 8 4]; for i = 1:5, if (v(i) >= 5), fprintf('%d', v(i)); end, end :: 988
+MATLAB'de şu kod çalıştıktan sonra n değeri: x = 2; y = 26; n = 0; while (x < y) && (n < 20), x = x + 4; y = y + 1; n = n + 1; end :: 8
+MATLAB'de şu kod çalıştıktan sonra i değeri: f = 1; i = 0; while (f < 2150), i = i + 1; f = f * i; end :: 7
+MATLAB'de şu kodun çıktısı: for k = 3:7, fprintf('%d:%d ', k, k^2); end :: 3:9 4:16 5:25 6:36 7:49
+MATLAB'de şu kod çalıştıktan sonra n değeri: x = 816; n = 0; while (x < 2448), x = x + (x * 0.5); n = n + 1; end :: 3
+MATLAB'de şu kod çalıştıktan sonra n değeri: n = 0; s = 0; while (s < 17), n = n + 1; s = s + n; end :: 6
+MATLAB'de şu kod çalıştıktan sonra s + c değeri: s = 0; c = 0; for k = 3:10, if (k > 4), s = s + k; else, c = c + 1; end, end :: 47
+MATLAB'de şu kod çalıştıktan sonra k değeri: k = 0; p = 1; while (p < 485), p = p * 3; k = k + 1; end :: 6
+MATLAB'de şu kod çalıştıktan sonra x + y değeri: x = 1; y = 0; for k = 1:3, if (x > y), y = y + (x * 2); else, x = x + y; end, end :: 11
+MATLAB'de şu kodun çıktısı: v = [7 5 7 4 9]; for i = 1:5, if (v(i) >= 3), fprintf('%d', v(i)); end, end :: 75749
+MATLAB'de şu kod çalıştıktan sonra n değeri: x = 2; y = 34; n = 0; while (x < y) && (n < 20), x = x + 4; y = y + 2; n = n + 1; end :: 16
+MATLAB'de şu kod çalıştıktan sonra i değeri: f = 1; i = 0; while f < 1000, i = i + 1; f = f * i; end :: 7
+MATLAB'de şu kod çalıştıktan sonra i değeri: f = 1; i = 0; while (f < 692), i = i + 1; f = f * i; end :: 6
+MATLAB'de şu kodun çıktısı: for k = 3:5, fprintf('%d:%d ', k, k^2); end :: 3:9 4:16 5:25
+MATLAB'de şu kod çalıştıktan sonra n değeri: x = 424; n = 0; while (x < 1696), x = x + (x * 0.5); n = n + 1; end :: 4
+MATLAB'de şu kod çalıştıktan sonra n değeri: n = 0; s = 0; while (s < 22), n = n + 1; s = s + n; end :: 7
+MATLAB'de şu kod çalıştıktan sonra s + c değeri: s = 0; c = 0; for k = 3:11, if (k > 4), s = s + k; else, c = c + 1; end, end :: 58
+MATLAB'de şu kod çalıştıktan sonra k değeri: k = 0; p = 1; while (p < 1416), p = p * 3; k = k + 1; end :: 7
+MATLAB'de şu kodun çıktısı: v = [6 7 6 2 7 1]; for i = 1:6, if (v(i) >= 4), fprintf('%d', v(i)); end, end :: 6767
+MATLAB'de şu kod çalıştıktan sonra i değeri: i = 2; while i < 50, i = i^2; end :: 256
+MATLAB'de şu kod çalıştıktan sonra n değeri: x = 4; y = 39; n = 0; while (x < y) && (n < 20), x = x + 8; y = y + 1; n = n + 1; end :: 5
+MATLAB'de şu kod çalıştıktan sonra i değeri: f = 1; i = 0; while (f < 3408), i = i + 1; f = f * i; end :: 7
+MATLAB'de şu kodun çıktısı: for k = 3:6, fprintf('%d:%d ', k, k^2); end :: 3:9 4:16 5:25 6:36
+MATLAB'de şu kod çalıştıktan sonra n değeri: x = 173; n = 0; while (x < 692), x = x + (x * 0.5); n = n + 1; end :: 4
+MATLAB'de şu kod çalıştıktan sonra n değeri: n = 0; s = 0; while (s < 46), n = n + 1; s = s + n; end :: 10
+MATLAB'de şu kod çalıştıktan sonra s + c değeri: s = 0; c = 0; for k = 4:10, if (k > 4), s = s + k; else, c = c + 1; end, end :: 46
+MATLAB'de şu kod çalıştıktan sonra r değeri: r = 1; for k = 1:3, r = r * (k + 1); end :: 24
+MATLAB'de şu kod çalıştıktan sonra k değeri: k = 0; p = 1; while (p < 194), p = p * 3; k = k + 1; end :: 5
+MATLAB'de şu kod çalıştıktan sonra x + y değeri: x = 1; y = 0; for k = 1:4, if (x > y), y = y + (x * 2); else, x = x + y; end, end :: 19
+MATLAB'de şu kodun çıktısı: v = [6 9 7 4 2 1]; for i = 1:6, if (v(i) >= 7), fprintf('%d', v(i)); end, end :: 97
+MATLAB'de şu kod çalıştıktan sonra n değeri: x = 1; y = 35; n = 0; while (x < y) && (n < 20), x = x + 6; y = y + 2; n = n + 1; end :: 9
+MATLAB'de şu kod çalıştıktan sonra i değeri: f = 1; i = 0; while (f < 1775), i = i + 1; f = f * i; end :: 7
+MATLAB'de şu kodun çıktısı: for k = 2:5, fprintf('%d:%d ', k, k^2); end :: 2:4 3:9 4:16 5:25
+MATLAB'de şu kod çalıştıktan sonra n değeri: x = 175; n = 0; while (x < 700), x = x + (x * 0.5); n = n + 1; end :: 4
+MATLAB'de şu kod çalıştıktan sonra n değeri: n = 0; s = 0; while (s < 43), n = n + 1; s = s + n; end :: 9
+MATLAB'de şu kod çalıştıktan sonra s + c değeri: s = 0; c = 0; for k = 3:8, if (k > 4), s = s + k; else, c = c + 1; end, end :: 28
+MATLAB'de şu kod çalıştıktan sonra k değeri: k = 0; p = 1; while (p < 648), p = p * 3; k = k + 1; end :: 6
+MATLAB'de şu kodun çıktısı: v = [3 5 6 8 7 9]; for i = 1:6, if (v(i) >= 4), fprintf('%d', v(i)); end, end :: 56879
+MATLAB'de şu kod çalıştıktan sonra n değeri: x = 3; y = 32; n = 0; while (x < y) && (n < 20), x = x + 4; y = y + 1; n = n + 1; end :: 10
+MATLAB'de şu kod çalıştıktan sonra i değeri: f = 1; i = 0; while (f < 3886), i = i + 1; f = f * i; end :: 7

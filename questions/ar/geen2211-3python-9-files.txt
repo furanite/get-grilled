@@ -1,0 +1,258 @@
+# Arabic for geen2211-3python-9-files.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Python: الملفات والاستثناءات
+## 100
+الدالة المدمجة في Python التي تربط برنامجك بملف على القرص. :: open
+تابع الملفات في Python الذي يحمّل الملف كله سلسلةً نصية واحدة. :: read
+تابع الملفات في Python الذي يكتب سلسلة نصية في ملف. :: write
+الكلمة المحجوزة في Python التي تفتح ملفًا داخل كتلة وتغلقه تلقائيًا عند انتهاء الكتلة. :: with
+تابع السلاسل النصية في Python الذي يزيل محرف السطر الجديد والمسافات من نهاية السطر. :: strip
+سلسلة الوضع ذات الحرف الواحد التي تمررها إلى open() في Python لكتابة ملف. :: "w"
+سلسلة الوضع ذات الحرف الواحد التي تمررها إلى open() في Python للإضافة إلى نهاية ملف. :: "a"
+في Python، الكلمة المحجوزة التي تسمّي متغير الملف في with open("data.txt") ___ f:. :: as
+الكلمة المحجوزة في Python التي تبدأ كتلة شيفرة قد تفشل. :: try
+الكلمة المحجوزة في Python التي تبدأ الكتلة التي لا تُنفَّذ إلا إذا وقع خطأ في كتلة try. :: except
+في Python، الرسالة التي يطبعها مثال try في المقرر عندما يكتب المستخدم hello بدل عمره. :: Please enter a whole number
+في Python، السطر الذي يطبعه مثال try في المقرر عندما يكتب المستخدم 19 عمرًا له. :: Next year: 20
+في Python، خطأ يحدث أثناء تشغيل البرنامج ويمكن التقاطه. :: استثناء (Exception)
+الاستثناء الذي يطلقه int("hello") في Python. :: ValueError
+في Python، المجموع الذي يطبعه مثال "جمع الأعداد من ملف" في المقرر. :: Total: 143.5
+في Python، القيمة الابتدائية للمتغير total قبل حلقة جمع أعداد الملف في المقرر. :: 0
+في Python، ما يحدث لملف فُتح في كتلة with عند انتهاء الكتلة. :: يُغلق تلقائيًا
+في Python، الكلمة المحجوزة للحلقة في السطر ___ line in f: الذي يقرأ الملف سطرًا سطرًا. :: for
+في Python، ما يعطيك إياه f.read(): الملف كله على شكل ___ واحدة. :: سلسلة نصية
+في Python، ما يعطيك إياه المرور على ملف مفتوح واحدًا تلو الآخر. :: الأسطر
+في Python، نص السطرين اللذين يضعهما مثال الكتابة في المقرر داخل out.txt. :: First line وSecond line
+في Python، ما يتيحه except ValueError: للبرنامج عند وصول مدخلات خاطئة بدلًا من الانهيار. :: الاستمرار في العمل
+تسلسل الهروب الذي تضيفه إلى سلسلة Python لتبدأ الكتابة التالية في سطر جديد. :: \n
+في Python، دالة التحويل التي تحيط بـ input() في مثال try في المقرر. :: int
+في Python، فتح ملف بالوضع "w" يفعل هذا بأي محتوى موجود فيه مسبقًا. :: يمحوه (يستبدله)
+في Python، فتح ملف بالوضع "a" يفعل هذا بالنص الجديد الذي تكتبه. :: يضيفه إلى نهاية الملف
+في Python، ما يحدث للبرنامج عند إطلاق استثناء دون أن يلتقطه أحد. :: ينهار (يتوقف مع traceback)
+في Python، نوع البيانات الذي يعيده f.read() لملف نصي. :: str (سلسلة نصية)
+في Python، الاسم المعتاد المكوّن من حرف واحد لمتغير الملف بعد as في with open("data.txt") as ___:. :: f (كائن الملف)
+في Python، أبسط طريقة للمرور على ملف سطرًا سطرًا. :: حلقة for على كائن الملف
+في Python، ما تربط open() برنامجك به. :: ملف على القرص
+في Python، التقاط خطأ ليستمر البرنامج بدلًا من أن ينهار. :: معالجة الاستثناءات
+في Python، المتغير الذي يضيف إليه مثال جمع أعداد الملف في المقرر كل عدد. :: total
+في Python، ما يقرأ منه البرنامج أو يكتب إليه، ويُخزَّن على القرص ويبقى بعد انتهاء البرنامج. :: ملف (نصي)
+في Python، الكلمة التي يرمز إليها الوضع "w" في open("out.txt", "w"). :: Write (كتابة)
+في Python، الدالة المدمجة التي تحوّل السلسلة "42" المقروءة من ملف إلى عدد صحيح. :: int
+في Python، الدالة المدمجة التي تحوّل السلسلة "3.5" المقروءة من ملف إلى عدد عشري. :: float
+في Python، الكلمة التي يرمز إليها الوضع "a" في open("out.txt", "a"). :: Append (إلحاق)
+في Python، علامة الترقيم التي ينتهي بها السطر try. :: النقطتان (:)
+في Python، كتلة عبارة try التي يُتخطّى تنفيذها عندما لا يحدث أي خطأ. :: كتلة except
+في Python، الوسيط الأول المعطى لـ open()، مثل "data.txt". :: اسم الملف
+في Python، اسم الملف الذي تفتحه أمثلة القراءة في المقرر. :: data.txt
+في Python، علامة الترقيم التي ينتهي بها السطر with open("data.txt") as f. :: النقطتان (:)
+الاستثناء في Python الذي يجب ذكره في except عندما يكتب المستخدم حروفًا بدل عمره. :: ValueError
+في Python، مقدار ما يحمّله f.read() من الملف دفعة واحدة. :: كله (الملف بأكمله)
+في Python، الاستدعاء الكامل الذي يفتح "out.txt" للكتابة. :: open("out.txt", "w")
+في Python، الاستدعاء الكامل الذي يفتح "log.txt" للإلحاق. :: open("log.txt", "a")
+في Python، النمط الذي يجمعه مثال جمع أعداد الملف في المقرر مع الملفات والحلقات والتحويل. :: نمط المُراكِم (Accumulator)
+في Python، عدد أسطر النص التي يضعها مثال الكتابة في المقرر في out.txt. :: 2
+في Python، اسم المتغير الذي يستخدمه المقرر لكل سطر في for ___ in f:. :: line
+## 200
+في Python، التابع write() يحتاج أن تضيف إليه هذا بنفسك، لأنه لا يبدأ أسطرًا جديدة من تلقاء نفسه. :: محرف السطر الجديد \n
+في Python، سبب تفضيل with open(...) على open() وحدها. :: يُغلق الملف تلقائيًا حتى لو حدث خطأ
+في Python، ما تطبعه الشيفرة try: age = int("21"); print("Next year:", age + 1) except ValueError: print("Please enter a whole number"). :: Next year: 22
+في Python، ما تطبعه الشيفرة try: n = int("abc"); print("ok") except ValueError: print("bad"). :: bad
+في Python، ما يبقى في نهاية كل سطر من for line in f، والذي يزيله strip(). :: محرف السطر الجديد \n
+في Python، ما تطبعه الشيفرة try: n = int("12"); print(n * 2) except ValueError: print("bad"). :: 24
+في Python، ما تطبعه الشيفرة try: n = int("9"); print("B") except ValueError: print("C"). :: B
+في Python، السطر الذي يلتقط الخطأ الناتج عن int(input()) ويسمّيه، ويُكتب except ___:. :: except ValueError:
+في Python، محتوى out.txt بعد with open("out.txt", "w") as f: f.write("Hi\n"). :: Hi (سطر واحد)
+في Python، محتوى ملف كُتب فيه "old\n" بالوضع "w"، ثم فُتح مجددًا بالوضع "w" وكُتب فيه "new\n". :: new
+في Python، محتوى ملف كُتب فيه "old\n" بالوضع "w"، ثم فُتح بالوضع "a" وكُتب فيه "new\n". :: old، ثم new في السطر التالي
+في Python، محتوى ملف بعد f.write("A"); f.write("B") في كتلة with واحدة فُتحت بالوضع "w". :: AB (في سطر واحد)
+في Python، محتوى ملف بعد f.write("A\n"); f.write("B\n") في كتلة with واحدة فُتحت بالوضع "w". :: A وB في سطرين منفصلين
+في Python، قيمة line.strip() عندما يكون line هو "42\n". :: '42'
+في Python، قيمة float("2.5") + 1، كما عند إضافة عدد مقروء من ملف. :: 3.5
+في Python، قيمة float("10"). :: 10.0
+في Python، ما تطبعه الشيفرة print(int(float("3.5"))). :: 3
+في Python، المجموع الذي تطبعه حلقة جمع أعداد الملف في المقرر لملف يحتوي السطرين 1.5 و2.5. :: Total: 4.0
+في Python، المجموع الذي تطبعه حلقة جمع أعداد الملف في المقرر لملف يحتوي السطرين 2 و3.5. :: Total: 5.5
+في Python، السطران اللذان تطبعهما حلقة القراءة في المقرر print(line.strip()) لملف يحتوي "Sara\nOmar\n". :: Sara، ثم Omar
+في Python، ما تطبعه print(contents) بعد contents = f.read() لملف يحتوي "hi". :: hi
+في Python، ما تطبعه الشيفرة try: x = int("7") except ValueError: x = 0، ثم print(x). :: 7
+في Python، قيمة x بعد try: x = int("seven") except ValueError: x = 0. :: 0
+في Python، ما تطبعه الشيفرة try: print(int("5") + 1) except ValueError: print("error"). :: 6
+في Python، هل تُنفَّذ كتلة except ValueError في مثال try في المقرر عندما يكتب المستخدم 30؟ :: لا (لا يقع أي خطأ)
+في Python، السطر الذي يطبعه مثال try في المقرر عندما يكتب المستخدم 0 عمرًا له. :: Next year: 1
+في Python، قيمة "  7  \n".strip(). :: '7'
+في Python، ما تطبعه الشيفرة d = {"a": 1}; print(d.get("b", 0)). :: 0
+في Python، قيمة int("8\n".strip()) * 2. :: 16
+في Python، قيمة float("2.5\n".strip()). :: 2.5
+في Python، عدد الأسطر في out.txt بعد تشغيل مثال الكتابة في المقرر (الوضع "w") مرتين. :: 2 (الوضع "w" يستبدل المحتوى القديم)
+في Python، عدد الأسطر في out.txt إذا كان يحتوي سطري المقرر مسبقًا ثم شُغّل المثال مرة أخرى بالوضع "a" بدل "w". :: 4
+في Python، السطران اللذان تطبعهما الشيفرة for line in f: print(line.strip().upper()) لملف يحتوي "ab\ncd\n". :: AB، ثم CD
+في Python، عدد مرات تنفيذ print في حلقة القراءة في المقرر لملف من 4 أسطر. :: 4
+في Python، قيمة str(3) + ". " + "dates"، كما عند ترقيم طعام مقروء من ملف. :: '3. dates'
+في Python، السلسلة التي تمررها إلى write() لوضع الكلمة "rice" في سطر مستقل. :: "rice\n"
+في Python، قيمة "First line\n".strip(). :: 'First line'
+في Python، ما تطبعه الشيفرة try: total = 10 / 2 except ValueError: total = 0، ثم print(total). :: 5.0
+في Python، ما تطبعه الشيفرة try: print(int("3") * int("4")) except ValueError: print("oops"). :: 12
+في Python، ما تطبعه الشيفرة try: print(int("3") * int("four")) except ValueError: print("oops"). :: oops
+في Python، قيمة contents.split() بعد contents = f.read() لملف يحتوي "10 20\n30\n". :: ['10', '20', '30']
+في Python، قيمة len(contents) بعد contents = f.read() لملف يحتوي "ab" فقط. :: 2
+في Python، قيمة sum([float(x) for x in ["1.5", "2"]]). :: 3.5
+في Python، ما تطبعه الشيفرة try: v = float("2.5") except ValueError: v = -1، ثم print(v * 2). :: 5.0
+في Python، النص الذي تعرضه print(line.strip()) عندما line = "  Omar \n". :: Omar
+في Python، قيمة line.strip().split(",") عندما line = "Sara,90\n". :: ['Sara', '90']
+في Python، قيمة int(line.strip().split(",")[1]) عندما line = "Sara,90\n". :: 90
+في Python، ما تطبعه الشيفرة with open("out.txt", "w") as f: f.write("x\n")، ثم with open("out.txt") as f: print(f.read().strip()). :: x
+في Python، محتوى ملف بعد for food in ["rice", "dates"]: f.write(food + "\n") في كتلة with فُتحت بالوضع "w". :: rice وdates في سطرين منفصلين
+في Python، قيمة y بعد try: y = int("4") * 2 except ValueError: y = -1. :: 8
+## 300
+في Python، ما تطبعه الشيفرة try: print("a"); n = int("x"); print("b") except ValueError: print("c")، ثم print("d") بعد الكتلة. :: a وc وd (كل منها في سطر)
+في Python، ملف يحتوي "10\n20\n30\n". قيمة total بعد total = 0، ثم for line in f: total += float(line). :: 60.0
+في Python، ملف يحتوي "3\n4\n". المتوسط الذي تطبعه حلقة تضيف float(line) إلى total و1 إلى count، ثم تطبع total / count. :: 3.5
+في Python، ملف يحتوي "Sara\nOmar\nLina\n". ما تطبعه الشيفرة for line in f: print(line.strip()[-1], end=""). :: ara
+في Python، ملف يحتوي "Sara\nOmar\n". السطران اللذان تطبعهما الشيفرة n = 1، ثم for line in f: print(n, line.strip()); n += 1. :: 1 Sara، ثم 2 Omar
+في Python، محتوى الملف بعد with open("t.txt","w") as f: f.write("x"); f.write("y"). :: xy
+في Python، محتوى الملف بعد كتلة with تنفّذ for i in range(3): f.write(str(i)) بالوضع "w". :: 012
+في Python، ملف يحتوي "ab\ncd\n". السطران اللذان تطبعهما print(f.read().strip().upper()). :: AB، ثم CD
+في Python، ملف يحتوي "5\n7\n". قيمة int(f.read().split()[1]) * 2. :: 14
+في Python، ملف يحتوي "rice\ndates\n". قيمة f.read().count("a"). :: 1
+في Python، ملف يحتوي "a\nb\nc\n". قيمة count بعد count = 0، ثم for line in f: count += 1. :: 3
+في Python، ملف يحتوي 10 و20 و30 في أسطر منفصلة. ما تطبعه print(f.read().split()). :: ['10', '20', '30']
+في Python، محتوى الملف بعد with open("t.txt", "w") as f: for food in ["rice", "dates"]: f.write(food). :: ricedates
+في Python، محتوى الملف بعد with open("t.txt", "w") as f: for i in range(1, 4): f.write(str(i * i) + "\n"). :: 1 و4 و9 في أسطر منفصلة
+في Python، كُتب في ملف "1\n" بالوضع "w"، ثم أُلحق "2\n" بالوضع "a"، ثم أُلحق "3\n" بالوضع "a". ما أسطره؟ :: 1 و2 و3 في أسطر منفصلة
+في Python، ملف يحتوي "x\n". فُتح بالوضع "a" وكُتب فيه "y\n"، ثم فُتح بالوضع "w" وكُتب فيه "z\n". ما محتواه؟ :: z
+في Python، ما تطبعه الشيفرة try: n = int("12"); print(n + 1) except ValueError: print("bad")، ثم print("done"). :: 13، ثم done
+في Python، ما تطبعه الشيفرة try: n = int("1two"); print(n + 1) except ValueError: print("bad")، ثم print("done"). :: bad، ثم done
+في Python، قيمة bad بعد bad = 0، ثم for s in ["4", "x", "6", "y"]: try: int(s) except ValueError: bad += 1. :: 2
+في Python، قيمة total بعد total = 0، ثم for s in ["4", "x", "6"]: try: total += int(s) except ValueError: total -= 1. :: 9
+في Python، قيمة nums بعد nums = []، ثم for s in ["3", "a", "5"]: try: nums.append(int(s)) except ValueError: nums.append(0). :: [3, 0, 5]
+في Python، كم مرة تُطبع "again" عندما يكتب المستخدم x ثم y ثم 7، في while True: try: n = int(input()); break except ValueError: print("again"). :: 2
+في Python، قيمة n بعد أن يكتب المستخدم abc ثم 12، في while True: try: n = int(input()); break except ValueError: print("Try again"). :: 12
+في Python، ما تطبعه الشيفرة try: x = int("5"); y = int("z") except ValueError: print(x). :: 5
+في Python، قيمة x بعد x = 1; try: x = int("q") except ValueError: x = x + 1. :: 2
+في Python، قيمة x بعد x = 1; try: x = int("3") except ValueError: x = x + 1. :: 3
+في Python، ما تطبعه الشيفرة try: print(int("7") + float("0.5")) except ValueError: print("bad"). :: 7.5
+في Python، ملف يحتوي "Sara,90\nOmar,75\n". قيمة total بعد for line in f: total += int(line.strip().split(",")[1]) بدءًا من 0. :: 165
+في Python، ملف يحتوي "Sara,90\nOmar,75\n". السطران اللذان تطبعهما الشيفرة for line in f: name, mark = line.strip().split(","); print(name, mark). :: Sara 90، ثم Omar 75
+في Python، ملف يحتوي "2.5\n4\n". قيمة max([float(line) for line in f]). :: 4.0
+في Python، ملف يحتوي "x\ny\n". قيمة [line.strip() for line in f]. :: ['x', 'y']
+في Python، ملف يحتوي "1\n2\n3\n". قيمة len(f.read().split()). :: 3
+في Python، ملف يحتوي "to be or not\n". قيمة f.read().split()[-1]. :: 'not'
+في Python، ملف يحتوي "Sara 90\nOmar 75\nLina 88\n". العدد الكلي للكلمات التي يعيدها f.read().split(). :: 6
+في Python، ملف يحتوي "Sara 90\nOmar 75\nLina 88\n". قيمة [l.strip() for l in f][1]. :: 'Omar 75'
+في Python، ملف يحتوي "Sara 90\nOmar 75\nLina 88\n". قيمة f.read().count("\n"). :: 3
+في Python، سبب استخدام print(line, end="") عند طباعة أسطر مقروءة من ملف. :: كل سطر ينتهي أصلًا بـ \n، فهذا يمنع الأسطر الفارغة بينها
+في Python، شكل المخرجات الذي تراه إذا طبعت print(line) لكل سطر من الملف دون strip(). :: سطر فارغ بعد كل سطر (تباعد مزدوج)
+في Python، كُتب في ملف "A"، ثم أُلحق "B"، ثم كُتب "C"، ثم أُلحق "D". ما محتواه النهائي؟ :: CD
+في Python، ملف يحتوي "Lina\n". قيمة contents بعد contents = f.read().strip() + "!". :: 'Lina!'
+في Python، قيمة out.count("\n") بعد out = ""، ثم for food in ["rice", "dates"]: out += food + "\n". :: 2
+في Python، بعد with open("t.txt", "w") as f: f.write("7\n")، قيمة float(contents) * 2 حيث contents هو الملف بعد قراءته بـ f.read(). :: 14.0
+في Python، ما تطبعه حلقة القراءة في المقرر لملف فيه سطر فارغ بين Sara وOmar. :: Sara، ثم سطر فارغ، ثم Omar
+في Python، ملف يحتوي "3\n4\n". السطران اللذان تطبعهما الشيفرة for line in f: print(float(line) * 2). :: 6.0، ثم 8.0
+في Python، ملف يحتوي "3\n4\n". السطران اللذان تطبعهما الشيفرة for line in f: print(line.strip() + "0"). :: 30، ثم 40
+في Python، ما تطبعه الشيفرة try: v = float("1.5"); print(v + 1) except ValueError: print("bad"). :: 2.5
+في Python، ما تطبعه الشيفرة print(int("-5 ".strip()) * 2). :: -10
+في Python، ما تطبعه الشيفرة a = "10"; try: print(int(a) // 3) except ValueError: print("bad"). :: 3
+في Python، ما تطبعه الشيفرة try: print(int("9") % 4) except ValueError: print("bad"). :: 1
+في Python، ما تطبعه الشيفرة s = "hello"; try: print(int(s)) except ValueError: print(s.upper()). :: HELLO
+## 400
+في Python، ما تطبعه الشيفرة c = 0، ثم for s in ["1", "x", "3", "y", "5"]: try: c += int(s) except ValueError: c += 10، ثم print(c). :: 29
+في Python، قيمة t بعد t = 0، ثم for s in ["2", "two", "3.5", "4"]: try: t += float(s) except ValueError: t -= 1. :: 8.5
+في Python، الأسطر التي تطبعها الشيفرة nums = []، ثم for s in "4,x,9".split(","): try: nums.append(int(s)) except ValueError: print("skip", s)، ثم print(nums). :: skip x، ثم [4, 9]
+في Python، ملف يحتوي "Sara 90\nOmar 75\nLina 87\n". متوسط الدرجات من حلقة تقسّم كل سطر وتضيف float للكلمة الثانية إلى total وتعدّ الأسطر. :: 84.0
+في Python، ملف يحتوي "Sara 90\nOmar 75\nLina 88\n". كم اسمًا تطبع حلقة لا تطبع الاسم إلا إذا كانت الدرجة 80 أو أكثر؟ :: 2
+في Python، ملف يحتوي "Sara 90\nOmar 75\nLina 88\n". قيمة marks بعد marks = {}، ثم for line in f: name, m = line.split(); marks[name] = int(m). :: {'Sara': 90, 'Omar': 75, 'Lina': 88}
+في Python، ملف يحتوي "to be\nor not to be\n". قيمة counts["be"] بعد تشغيل عدّ الكلمات في المقرر على split() لكل سطر. :: 2
+في Python، ملف يحتوي "red\nblue\nred\n". قيمة counts بعد counts = {}، ثم for line in f: c = line.strip(); counts[c] = counts.get(c, 0) + 1. :: {'red': 2, 'blue': 1}
+في Python، ملف يحتوي "4\n4\n7\n". قيمة unique بعد unique = {0}، ثم for line in f: unique.add(int(line.strip())). :: {0, 4, 7}
+في Python، ملف يحتوي "10\n20\n30\n". قيمة big بعد big = 0، ثم for line in f: v = float(line); if v > big: big = v. :: 30.0
+في Python، ملف يحتوي "10\nx\n30\n". قيمة total بعد total = 0، ثم for line in f: try: total += float(line) except ValueError: print("skip"). :: 40.0
+في Python، ملف يحتوي "1\na\n2\nb\n". عدد الأسطر التي تتخطاها حلقة تجرّب float(line) وتعدّ كل ValueError تخطيًا. :: 2
+في Python، محتوى out.txt بعد with open("out.txt", "w") as f: for n in [3, 1, 2]: f.write(str(n * 10) + "\n"). :: 30 و10 و20 في أسطر منفصلة
+في Python، محتوى ملف بعد with open("t.txt", "w") as f: for i, food in enumerate(["rice", "dates"]): f.write(f"{i + 1}. {food}\n"). :: 1. rice و2. dates في سطرين منفصلين
+في Python، ملف يحتوي "rice\ndates\n". السطران اللذان تطبعهما الشيفرة for i, line in enumerate(f): print(i + 1, line.strip()). :: 1 rice، ثم 2 dates
+في Python، عدد الأسطر في log.txt بعد كتابته بالوضع "w" بسطرين، ثم فتحه مرتين بالوضع "a" وإضافة سطر واحد في كل مرة. :: 4
+في Python، عدد الأسطر في log.txt بعد إلحاق 3 أسطر بالوضع "a" بملف من سطرين، ثم كتابته بالوضع "w" بسطر واحد. :: 1
+في Python، بعد with open("t.txt", "w") as f: f.write("a\n")، ثم with open("t.txt", "a") as f: f.write("b\n")، قيمة f.read().split() عند قراءة t.txt مجددًا. :: ['a', 'b']
+في Python، بعد with open("t.txt", "w") as f: f.write("5")، ثم with open("t.txt", "a") as f: f.write("5")، قيمة int(contents) حيث contents هو الملف بعد قراءته. :: 55
+في Python، المجموع الذي تطبعه حلقة جمع أعداد الملف في المقرر بعد with open("numbers.txt", "w") as f: f.write("5\n")، ثم الشيء نفسه بالوضع "a". :: Total: 10.0
+في Python، ما تطبعه حلقة تكرر الطلب حتى ينجح int(input()) ثم تطبع العدد مضاعفًا، عندما يكتب المستخدم five ثم 5. :: 10
+في Python، قيمة safe_int("7") + safe_int("seven")، حيث safe_int(s) تعيد int(s) داخل try و0 في except ValueError. :: 7
+في Python، قيمة [safe_int(s) for s in ["1", "b", "3"]]، حيث safe_int(s) تعيد int(s) داخل try و-1 في except ValueError. :: [1, -1, 3]
+في Python، ملف يحتوي "Sara 90\nOmar 75\nLina 88\n". الاسم الذي تطبعه حلقة تقسّم كل سطر وتحتفظ بأعلى درجة. :: Sara
+في Python، ما تطبعه الشيفرة def to_num(s): try: return float(s) except ValueError: return 0، ثم print(to_num("2.5") + to_num("x")). :: 2.5
+في Python، ما تطبعه الشيفرة try: age = int("20"); print("Next year:", age + 1) except ValueError: print("Please enter a whole number")، ثم print("Bye"). :: Next year: 21، ثم Bye
+في Python، ما تطبعه الشيفرة try: age = int("twenty"); print("Next year:", age + 1) except ValueError: print("Please enter a whole number")، ثم print("Bye"). :: Please enter a whole number، ثم Bye
+في Python، السطران اللذان تطبعهما الشيفرة for s in ["3", "c"]: try: print(int(s) * 2) except ValueError: print("?"). :: 6، ثم ?
+في Python، قيمة ok بعد ok = []، ثم for s in ["7", "x7", "70"]: try: int(s); ok.append(s) except ValueError: ok.append("bad"). :: ['7', 'bad', '70']
+في Python، قيمة count بعد count = 0، ثم for line in f: if line.strip() == "": count += 1، لملف يحتوي "a\n\nb\n\n". :: 2
+في Python، النمط الذي يكرر طلب عدد صحيح حتى يكتب المستخدم عددًا صالحًا. :: while True: try int(input()) ثم break؛ except ValueError: اطلب مجددًا
+في Python، ما تطبعه حلقة تجمع int(s) لكل s في ["4", "four", "6"] دون إضافة شيء للقيم الخاطئة، ثم تطبع المجموع. :: 10
+في Python، ملف يحتوي "a\n\nb\n". الأسطر التي تطبعها الشيفرة for line in f: if line.strip(): print(line.strip()). :: a، ثم b
+في Python، ملف يحتوي "Sara\nOmar\n". قيمة names بعد names = []، ثم for line in f: names.append(line.strip().upper()). :: ['SARA', 'OMAR']
+في Python، ملف يحتوي "Sara\nOmar\n". قيمة names بعد names = []، ثم for line in f: names.append(line) دون strip(). :: ['Sara\n', 'Omar\n']
+في Python، ملف يحتوي "3 4\n5 6\n". قيمة total بعد total = 0، ثم for line in f: for w in line.split(): total += int(w). :: 18
+في Python، ملف يحتوي "3 4\n5 6\n". قيمة [int(line.split()[0]) for line in f]. :: [3, 5]
+في Python، ملف يحتوي "3,4\n5,6\n". قيمة grid بعد grid = []، ثم for line in f: grid.append(line.strip().split(",")). :: [['3', '4'], ['5', '6']]
+في Python، قيمة grid[1][0] بعد بناء grid من ملف يحتوي "3,4\n5,6\n" بإلحاق line.strip().split(",") لكل سطر. :: '5'
+في Python، ملف يحتوي "2024-11-29\n". قيمة int(f.read().strip().split("-")[2]) + 1. :: 30
+في Python، ملف يحتوي "rice\ndates\nrice\n". عدد الأطعمة المختلفة بإضافة كل سطر بعد strip() إلى مجموعة. :: 2
+في Python، ملف يحتوي "rice\ndates\n". قيمة "dates" in f.read(). :: True
+في Python، ملف يحتوي "rice\ndates\n". قيمة f.read().split()[1].upper(). :: 'DATES'
+في Python، ملف يحتوي "a b c\nd\n". قيمة len(contents.split()) بعد contents = f.read(). :: 4
+في Python، ما تطبعه الشيفرة try: a = int("8"); b = int("0x") except ValueError: b = 1، ثم print(a // b). :: 8
+في Python، ما تطبعه الشيفرة x = 0، ثم for s in ["1", "2", "q", "4"]: try: x = x * 10 + int(s) except ValueError: x = 0، ثم print(x). :: 4
+في Python، ما تطبعه الشيفرة total = 0، ثم for s in "3x4": try: total += int(s) except ValueError: total *= 2، ثم print(total). :: 10
+في Python، المجموع الذي يطبعه مثال جمع أعداد الملف في المقرر إذا كان numbers.txt يحتوي "1\n2\n3.5\n". :: Total: 6.5
+في Python، المتوسط total / count عندما تقرأ فكرة جمع أعداد الملف في المقرر 2 و4 و9 من numbers.txt وتعدّ الأسطر أيضًا. :: 5.0
+في Python، بعد with open("t.txt", "w") as f: f.write("Hi")، ثم with open("t.txt", "a") as f: f.write(" there")، النص الذي تطبعه print(f.read().upper()) عند قراءته مجددًا. :: HI THERE
+## 500
+في Python، ملف يحتوي "Sara 90\nOmar 75\nLina 88\n". الاسم الذي تطبعه حلقة تقسّم كل سطر وتحوّل الدرجة بـ int() وتحتفظ بالأدنى. :: Omar
+في Python، ملف يحتوي "Sara 90\nOmar x\nLina 88\n". متوسط الدرجات الصالحة عند تخطي الأسطر التي يفشل فيها int() على الدرجة باستخدام try/except ValueError. :: 89.0
+في Python، عدد أخطاء ValueError الملتقطة عند استدعاء int() على الكلمة الثانية من كل سطر في ملف يحتوي "Sara 90\nOmar x\nLina y\n". :: 2
+في Python، ملف يحتوي "tea 5\ncoffee 8\n". قيمة prices بعد prices = {}، ثم for line in f: item, cost = line.split(); prices[item] = int(cost). :: {'tea': 5, 'coffee': 8}
+في Python، ملف يحتوي "tea 5\ncoffee 8\ntea 4\n". قيمة prices["tea"] بعد تحميل كل سطر باستخدام prices[item] = int(cost). :: 4
+في Python، ملف يحتوي "tea 5\ncoffee 8\ntea 4\n". قيمة totals بعد totals = {}، ثم لكل سطر totals[item] = totals.get(item, 0) + int(cost). :: {'tea': 9, 'coffee': 8}
+في Python، ملف يحتوي "a b a\nb c\n". قيمة counts بعد تشغيل عدّ الكلمات في المقرر على split() لكل سطر. :: {'a': 2, 'b': 2, 'c': 1}
+في Python، ملف يحتوي "a b a\nb c\n". عدد الكلمات المختلفة بإضافة كل كلمة من كل سطر إلى مجموعة. :: 3
+في Python، ملف يحتوي "CS MA\nMA PH\n". قيمة first & second، حيث first وsecond مجموعتان بُنيتا بـ add() من كلمات السطر 1 والسطر 2. :: {'MA'}
+في Python، ملف يحتوي "3\n-1\n4\n". قيمة [float(line) for line in f if float(line) > 0]. :: [3.0, 4.0]
+في Python، ملف يحتوي "3\nx\n4\n". قيمة good بعد good = []، ثم for line in f: try: good.append(int(line.strip())) except ValueError: good.append(-1). :: [3, -1, 4]
+في Python، ملف يحتوي "5\n7\n". محتوى out.txt بعد قراءة كل عدد بـ float(line) وكتابته مضاعفًا بـ f.write(str(n * 2) + "\n")، مع فتح out.txt بالوضع "w". :: 10.0 و14.0 في سطرين منفصلين
+في Python، محتوى copy.txt بعد with open("data.txt") as src: with open("copy.txt", "w") as dst: for line in src: dst.write(line.upper())، عندما يحتوي data.txt على "ab\ncd\n". :: AB وCD في سطرين منفصلين
+في Python، محتوى out.txt بعد with open("out.txt", "w") as f: for line in ["x\n", "y\n"]: f.write(line.strip()). :: xy
+في Python، عدد الأسطر في log.txt بعد حلقة تُنفَّذ 3 مرات، تفتح log.txt في كل مرة بالوضع "w" وتكتب سطرًا واحدًا ينتهي بـ \n. :: 1
+في Python، عدد الأسطر في log.txt بعد حلقة تُنفَّذ 3 مرات، تفتح log.txt في كل مرة بالوضع "a" وتكتب سطرًا واحدًا ينتهي بـ \n، إذا كان log.txt فارغًا في البداية. :: 3
+في Python، محتوى t.txt بعد كتابة "1" فيه بالوضع "w"، ثم إلحاق "2\n" بالوضع "a"، ثم إلحاق "3" بالوضع "a". :: 12 في السطر الأول، و3 في الثاني
+في Python، المجموع الذي تطبعه حلقة جمع أعداد الملف في المقرر لملف يحتوي "12\n3". :: Total: 15.0
+في Python، ملف يحتوي "x\n\ny\n". قيمة [l.strip() for l in f if l.strip()]. :: ['x', 'y']
+في Python، الأسطر التي تطبعها الشيفرة for s in ["5", "five", "0"]: try: n = int(s); print("Next year:", n + 1) except ValueError: print("Please enter a whole number"). :: Next year: 6، Please enter a whole number، Next year: 1
+في Python، قيمة attempts بعد attempts = 0، ثم for s in ["a", "b", "9", "c"]: attempts += 1; try: n = int(s) except ValueError: continue؛ ثم break. :: 3
+في Python، السطران اللذان تطبعهما الشيفرة for s in ["4", "x", "6"]: try: v = int(s) except ValueError: continue؛ ثم print(v * v). :: 16، ثم 36
+في Python، ما تطبعه الشيفرة total = 0، ثم for s in ["4", "x", "6"]: try: total += int(s) except ValueError: break؛ ثم print(total) بعد الحلقة. :: 4
+في Python، ما يحدث في مثال العمر في المقرر إذا نُقل int(input("Age: ")) خارج try وكتب المستخدم hello. :: ينهار البرنامج مع ValueError
+في Python، ما تطبعه الشيفرة try: x = int("3"); y = int("y"); print(x + y) except ValueError: print(x * 10). :: 30
+في Python، ما تطبعه الشيفرة x = 0; try: x = int("4"); x = int("k") except ValueError: x += 100، ثم print(x). :: 104
+في Python، ما تطبعه الشيفرة def parse(s): try: return int(s) except ValueError: return len(s)، ثم print(parse("12") + parse("abc")). :: 15
+في Python، ما تطبعه الشيفرة print([parse(w) for w in "7 is 10".split()])، حيث parse(s) تعيد int(s)، أو len(s) عند ValueError. :: [7, 2, 10]
+في Python، قيمة sum(nums) / len(nums) بعد nums = []، ثم for s in "4 x 8 y".split(): try: nums.append(int(s)) except ValueError: continue. :: 6.0
+في Python، قيمة bad بعد bad = []، ثم for line in ["3\n", "x\n", "5\n", "y\n"]: try: float(line) except ValueError: bad.append(line.strip()). :: ['x', 'y']
+في Python، قيمة total بعد تشغيل حلقة جمع أعداد الملف في المقرر مرتين على ملف يحتوي "1\n2\n" دون إعادة total إلى 0 بين المرتين. :: 6.0
+في Python، ملف يحتوي "1\n2\n3\n". المتوسط total / count بعد حلقة تضيف float(line) إلى total و1 إلى count. :: 2.0
+في Python، ملف يحتوي "9\n1\n5\n". قيمة nums بعد nums = [float(l) for l in f]; nums.sort(). :: [1.0, 5.0, 9.0]
+في Python، ملف يحتوي "9\n1\n5\n". أصغر عدد يُوجد دون min()، مع nums = f.read().split(); small = int(nums[0])، ثم حلقة تحتفظ بأي int(n) أصغر. :: 1
+في Python، ملف يحتوي "Sara,90\nOmar,75\n". قيمة [line.strip().split(",")[0] for line in f]. :: ['Sara', 'Omar']
+في Python، ملف يحتوي "Sara,90\nOmar,75\n". السطران اللذان تطبعهما الشيفرة for line in f: name, mark = line.strip().split(","); print(f"{name}: {int(mark) + 5}"). :: Sara: 95، ثم Omar: 80
+في Python، بعد with open("t.txt", "w") as f: f.write("ab")، ما تطبعه print(contents[::-1]) حيث contents هو t.txt بعد قراءته بـ f.read(). :: ba
+في Python، محتوى t.txt بعد with open("t.txt", "w") as f: f.write("abc")، ثم with open("t.txt", "w") as f: f.write("x"). :: x
+في Python، محتوى t.txt بعد with open("t.txt", "w") as f: f.write("abc")، ثم with open("t.txt", "a") as f: f.write("abc"[::-1]). :: abccba
+في Python، ملف يحتوي "level\nrotor\nhello\n". عدد الكلمات المتناظرة التي نجدها باختبار w == w[::-1] على كل سطر w بعد strip(). :: 2
+في Python، ملف يحتوي "Engineering\n". ما تطبعه حلقة عدّ أحرف العلة في المقرر عند تشغيلها على f.read().lower(). :: Vowels: 5
+في Python، ملف يحتوي "to be or not to be\n". قيمة counts["to"] * counts["be"] بعد تشغيل عدّ الكلمات في المقرر على f.read().split(). :: 4
+في Python، ملف يحتوي "rice\ndates\nfigs\n". الأسطر التي تطبعها الشيفرة for i, line in enumerate(f): if i % 2 == 0: print(line.strip()). :: rice، ثم figs
+في Python، ملف يحتوي "1\n2\n3\n4\n". قيمة [int(l.strip()) for l in f if int(l.strip()) % 2 == 0]. :: [2, 4]
+في Python، ملف يحتوي "1\n2\n3\n4\n". قيمة total بعد total = 0، ثم for line in f: n = int(line.strip()); if n == 3: break; total += n. :: 3
+في Python، ملف يحتوي "1\n2\n3\n4\n". قيمة total بعد total = 0، ثم for line in f: n = int(line.strip()); if n % 2: continue; total += n. :: 6
+في Python، ما تطبعه الشيفرة n = 0; for s in "1a2b": try: n = n * 10 + int(s) except ValueError: n += 1، ثم print(n). :: 23
+في Python، ملف يحتوي "5\nfive\n". السطران اللذان تطبعهما الشيفرة for line in f: try: print(float(line) + 1) except ValueError: print(line.strip().upper()). :: 6.0، ثم FIVE
+في Python، ملف يحتوي "8\n0\n2\n". قيمة total بعد total = 0، ثم for line in f: v = float(line); if v: total += 8 / v. :: 5.0
+في Python، قيمة result بعد result = []، ثم for s in ["10", "abc", "25"]: try: result.append(int(s) // 5) except ValueError: result.append(len(s)). :: [2, 3, 5]
+في Python، ملف يحتوي "2\n4\n". السطر الذي تطبعه print("Average:", total / count) بعد حلقة تضيف float(line) إلى total و1 إلى count. :: Average: 3.0

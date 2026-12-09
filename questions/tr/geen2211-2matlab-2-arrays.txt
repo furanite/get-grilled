@@ -1,0 +1,265 @@
+# Turkish for geen2211-2matlab-2-arrays.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: MATLAB: Vektörler ve Matrisler
+## 100
+MATLAB'de v1 = [1 2 3 4 5] içindeki elemanları çevreleyen parantez türü. :: Köşeli parantez [ ]
+MATLAB'de v2 = 1:5 içinde bir sayı dizisi oluşturan operatör. :: İki nokta operatörü (:)
+MATLAB'de iki değer arasında belirli sayıda eşit aralıklı nokta oluşturan fonksiyon. :: linspace
+MATLAB'de birlerle dolu bir matris oluşturan fonksiyon. :: ones
+MATLAB'de sıfırlarla dolu bir matris oluşturan fonksiyon. :: zeros
+MATLAB'de ones(3) ile oluşan matrisin biçimi. :: 3'e 3 (3 satır, 3 sütun)
+MATLAB'de 0 ile 1 arasında düzgün dağılımlı rastgele sayılar üreten fonksiyon. :: rand
+MATLAB'de bir vektörün ilk elemanının indisi. :: 1
+MATLAB'de A(2,:) içinde "tüm sütunlar" anlamına gelen sembol. :: İki nokta (:)
+MATLAB'de köşeli parantez içinde satırları birbirinden ayıran karakter. :: Noktalı virgül (;)
+MATLAB'de elementWise = v .* 2 içinde eleman eleman çarpma yapan operatör. :: .* (nokta-yıldız)
+MATLAB'de tek satırı ve birden çok sütunu olan vektör. :: Satır vektörü
+MATLAB'de tek sütunu ve birden çok satırı olan vektör. :: Sütun vektörü
+MATLAB'de eleman eleman çarpma operatörü. :: .* (nokta-yıldız)
+MATLAB'de v = [10 20 30 40 50] için v(2) değerine slaytta verilen ad. :: secondElement
+MATLAB'de B = ones(3) içinde matrisi birlerle dolduran fonksiyon. :: ones
+MATLAB'de v3 = linspace(0, 10, 5) içinde eşit aralıklı değerler üreten fonksiyon. :: linspace
+MATLAB'de C = zeros(2, 3) içinde matrisi sıfırlarla dolduran fonksiyon. :: zeros
+MATLAB'de v(2) örneğindeki gibi bir eleman seçmek için kullanılan parantez türü. :: Normal (yuvarlak) parantez
+MATLAB'de v1 = [1 2 3 4 5] içindeki eleman sayısı. :: 5
+MATLAB'de linspace(0, 10, 5) fonksiyonunun üçüncü girdisi olan 5'in belirlediği şey. :: Nokta sayısı
+MATLAB'de ones(3) ile oluşan matrisin boyutu. :: 3'e 3
+MATLAB'de A = [6 9; 9 4] iken A(2,2) ifadesinin değeri. :: 4
+MATLAB'de 13:16 içindeki eleman sayısı. :: 4
+MATLAB'de x = [15 8 30 52 15 3 49] iken x(2) ifadesinin değeri. :: 8
+MATLAB'de 0:4 ile oluşan vektör. :: [0 1 2 3 4]
+MATLAB'de rand(1, 4) ile oluşan matrisin satır sayısı. :: 1
+MATLAB'de v = [10 20 30 40 50]; secondElement = v(2); komutlarından sonra secondElement değişkeninin değeri. :: 20
+MATLAB'de 1:5 ile oluşan vektör. :: [1 2 3 4 5]
+MATLAB'de A = [1 2; 3 4]; element = A(1,2); komutlarından sonra element değişkeninin değeri. :: 2
+MATLAB'de A(r,c), r satırı ile hangisinin kesiştiği yerdeki elemanı seçer? :: c sütunu
+MATLAB'de A(2,:) ifadesinin bir A matrisinden seçtiği kısım. :: 2. satırın tamamı
+MATLAB'de A(:,1) ifadesinin bir A matrisinden seçtiği kısım. :: 1. sütunun tamamı
+MATLAB'de satır ve sütunlara yerleştirilmiş dikdörtgen sayı dizisi. :: Matris
+MATLAB'de ones(8) ile oluşan matrisin boyutu. :: 8'e 8
+MATLAB'de A = [1 7; 8 6] iken A(2,1) ifadesinin değeri. :: 8
+MATLAB'de 3:11 içindeki eleman sayısı. :: 9
+MATLAB'de x = [53 31 26 19 9 54] iken x(6) ifadesinin değeri. :: 54
+MATLAB'de 5:8 ile oluşan vektör. :: [5 6 7 8]
+MATLAB'de rand(6, 2) ile oluşan matrisin satır sayısı. :: 6
+MATLAB'de ones(6) ile oluşan matrisin boyutu. :: 6'e 6
+MATLAB'de A = [8 2; 2 4] iken A(2,2) ifadesinin değeri. :: 4
+MATLAB'de 15:28 içindeki eleman sayısı. :: 14
+MATLAB'de data = [33 28 30 39 7] iken data(3) ifadesinin değeri. :: 30
+MATLAB'de 5:9 ile oluşan vektör. :: [5 6 7 8 9]
+MATLAB'de rand(3, 4) ile oluşan matrisin satır sayısı. :: 3
+MATLAB'de zeros(2, 3) ile oluşan matrisin satır sayısı. :: 2
+MATLAB'de zeros(2, 3) ile oluşan matrisin sütun sayısı. :: 3
+MATLAB'de A = [5 6; 6 9] iken A(2,2) ifadesinin değeri. :: 9
+MATLAB'de 12:34 içindeki eleman sayısı. :: 23
+MATLAB'de data = [31 41 32 25 49 51 29] iken data(4) ifadesinin değeri. :: 25
+MATLAB'de burada çizilen v vektörüne göre v(3) nedir? {img:arr-matlab.svg} :: 6
+MATLAB'de 9:12 ile oluşan vektör. :: [9 10 11 12]
+## 200
+MATLAB'de linspace(0, 10, 5) ile oluşan v3 vektörü. :: [0 2.5 5 7.5 10]
+MATLAB'de v = [10 20 30 40 50]; v(3) = 35; komutlarından sonra v vektörü. :: [10 20 35 40 50]
+MATLAB'de v = [10 20 35 40 50]; sumVec = v + 10; komutlarından sonra sumVec vektörü. :: [20 30 45 50 60]
+MATLAB'de v = [10 20 35 40 50]; elementWise = v .* 2; komutlarından sonra elementWise vektörü. :: [20 40 70 80 100]
+MATLAB'de B = ones(3) ile oluşan B matrisinin boyutu. :: 3'e 3
+MATLAB'de rand(1, 5) ile oluşan v4 dizisinin boyutu. :: 1'e 5 (5 sayılık bir satır)
+MATLAB'de A = [1 2; 3 4]; A(2,1) = 5; komutlarından sonra A matrisi. :: [1 2; 5 4]
+MATLAB'de A = [1 2; 5 4]; row = A(2,:); komutlarından sonra row vektörü. :: [5 4]
+MATLAB'de A = [1 2; 5 4]; column = A(:,1); komutlarından sonra column vektörü. :: [1; 5] (sütun)
+MATLAB'de 0:2:10 ile oluşan vektör. :: [0 2 4 6 8 10]
+MATLAB'de A = [7 7; 4 5]; A(1,2) = 10; komutlarından sonra A matrisi. :: [7 10; 4 5]
+MATLAB'de 1:2:9 ile oluşan vektör. :: [1 3 5 7 9]
+MATLAB'de data = [23 35 35 51 21 5 45]; data(7) = 59; komutlarından sonra data vektörü. :: [23 35 35 51 21 5 59]
+MATLAB'de [13 21 5 35] + 17 ifadesinin değeri. :: [30 38 22 52]
+MATLAB'de [1 3 11 1 5] .* 6 ifadesinin değeri. :: [6 18 66 6 30]
+MATLAB'de 8:3:19 ile oluşan vektör. :: [8 11 14 17]
+MATLAB'de linspace(7, 13, 4) ile oluşan vektör. :: [7 9 11 13]
+MATLAB'de B = [3 9; 3 3; 3 4] iken B(1,:) ifadesinin değeri. :: [3 9]
+MATLAB'de G = [5 6; 5 7; 3 7] iken G(:,2) ifadesinin değeri. :: [6; 7; 7] (sütun)
+MATLAB'de A = [3 6; 6 8]; A(2,1) = 20; komutlarından sonra A matrisi. :: [3 6; 20 8]
+MATLAB'de u = [49 9 32 23]; u(1) = 46; komutlarından sonra u vektörü. :: [46 9 32 23]
+MATLAB'de [25 29 3 43] + 3 ifadesinin değeri. :: [28 32 6 46]
+MATLAB'de [1 2 3] .* [4 5 6] ifadesinin değeri. :: [4 10 18]
+MATLAB'de [12 10 10 6] .* 2 ifadesinin değeri. :: [24 20 20 12]
+MATLAB'de 10:2:21 ile oluşan vektör. :: [10 12 14 16 18 20]
+MATLAB'de linspace(9, 29, 5) ile oluşan vektör. :: [9 14 19 24 29]
+MATLAB'de B = [3 4 6; 2 3 4] iken B(2,:) ifadesinin değeri. :: [2 3 4]
+MATLAB'de M = [8 6 8; 8 4 7] iken M(:,1) ifadesinin değeri. :: [8; 8] (sütun)
+MATLAB'de A = [7 3; 3 2]; A(2,2) = 26; komutlarından sonra A matrisi. :: [7 3; 3 26]
+MATLAB'de w = [5 45 46 41]; w(3) = 4; komutlarından sonra w vektörü. :: [5 45 4 41]
+MATLAB'de [52 27 44] + 17 ifadesinin değeri. :: [69 44 61]
+MATLAB'de [11 3 3 3] .* 2 ifadesinin değeri. :: [22 6 6 6]
+MATLAB'de 10:4:29 ile oluşan vektör. :: [10 14 18 22 26]
+MATLAB'de linspace(6, 10, 5) ile oluşan vektör. :: [6 7 8 9 10]
+MATLAB'de G = [9 1; 3 3] iken G(2,:) ifadesinin değeri. :: [3 3]
+MATLAB'de G = [4 1; 3 8] iken G(:,1) ifadesinin değeri. :: [4; 3] (sütun)
+MATLAB'de A = [6 4; 3 6]; A(2,2) = 19; komutlarından sonra A matrisi. :: [6 4; 3 19]
+MATLAB'de marks = [39 49 1 32 21]; marks(1) = 61; komutlarından sonra marks vektörü. :: [61 49 1 32 21]
+MATLAB'de [8 50 18 47] + 19 ifadesinin değeri. :: [27 69 37 66]
+MATLAB'de [3 11 11 8] .* 5 ifadesinin değeri. :: [15 55 55 40]
+MATLAB'de 4:5:22 ile oluşan vektör. :: [4 9 14 19]
+MATLAB'de linspace(10, 22, 5) ile oluşan vektör. :: [10 13 16 19 22]
+MATLAB'de G = [8 1; 2 8] iken G(2,:) ifadesinin değeri. :: [2 8]
+MATLAB'de M = [7 9; 8 4; 2 1] iken M(:,1) ifadesinin değeri. :: [7; 8; 2] (sütun)
+MATLAB'de linspace(1, 2, 3) ifadesinin değeri. :: [1 1.5 2]
+MATLAB'de A = [8 3; 1 2]; A(1,1) = 19; komutlarından sonra A matrisi. :: [19 3; 1 2]
+MATLAB'de v = [60 57 21 3 37]; v(4) = 77; komutlarından sonra v vektörü. :: [60 57 21 77 37]
+MATLAB'de zeros(1, 3) + 5 ifadesinin değeri. :: [5 5 5]
+MATLAB'de [56 59 24 36 16] + 14 ifadesinin değeri. :: [70 73 38 50 30]
+MATLAB'de [9 6 2 5] .* 6 ifadesinin değeri. :: [54 36 12 30]
+MATLAB'de 1:5:25 ile oluşan vektör. :: [1 6 11 16 21]
+MATLAB'de burada çizilen A matrisine göre A(2,3) nedir? {img:grid-matlab.svg} :: 6
+## 300
+MATLAB'de B = ones(5) .* 8; komutlarından sonra B(4,5) ifadesinin değeri. :: 8
+MATLAB'de [1 2; 3 4] .* [1 2; 3 4] ifadesinin değeri. :: [1 4; 9 16]
+MATLAB'de v = [58 23 26 28 22] iken v(1) + v(3) ifadesinin değeri. :: 84
+MATLAB'de [8 7 7] .* [2 8 3] ifadesinin değeri. :: [16 56 21]
+MATLAB'de v = [7 49 23 1 46]; w = v .* 4; komutlarından sonra w(5) ifadesinin değeri. :: 184
+MATLAB'de linspace(2, 32, 11) dizisinin 11. elemanı. :: 32
+MATLAB'de 5:0.25:10 içindeki eleman sayısı. :: 21
+MATLAB'de A = [8 5; 4 3]; A(1,2) = 17; A(2,1) = 23; komutlarından sonra A matrisi. :: [8 17; 23 3]
+MATLAB'de C = zeros(3, 2); C(3,1) = 8; komutlarından sonra C(3,:) ifadesinin değeri. :: [8 0]
+MATLAB'de rand(4, 2) içindeki toplam eleman sayısı. :: 8
+MATLAB'de B = ones(4) .* 6; komutlarından sonra B(1,2) ifadesinin değeri. :: 6
+MATLAB'de v = [56 20 1 12 37] iken v(1) + v(2) ifadesinin değeri. :: 76
+MATLAB'de [8 3 6 7] .* [8 3 5 1] ifadesinin değeri. :: [64 9 30 7]
+MATLAB'de v = [31 50 18 1 18]; w = v + 10; komutlarından sonra w(4) ifadesinin değeri. :: 11
+MATLAB'de linspace(15, 27, 9) dizisinin 2. elemanı. :: 16.5
+MATLAB'de 3:0.5:5 içindeki eleman sayısı. :: 5
+MATLAB'de A = [2 5; 4 9]; A(1,2) = 10; A(2,1) = 29; komutlarından sonra A matrisi. :: [2 10; 29 9]
+MATLAB'de C = zeros(3, 2); C(2,1) = 4; komutlarından sonra C(2,:) ifadesinin değeri. :: [4 0]
+MATLAB'de rand(5, 5) içindeki toplam eleman sayısı. :: 25
+MATLAB'de B = ones(2) .* 6; komutlarından sonra B(2,1) ifadesinin değeri. :: 6
+MATLAB'de v = [17 9 3 50 54] iken v(5) + v(1) ifadesinin değeri. :: 71
+MATLAB'de [6 8 6 4] .* [4 9 3 9] ifadesinin değeri. :: [24 72 18 36]
+MATLAB'de v = [40 19 40 46 9]; w = v .* 2; komutlarından sonra w(3) ifadesinin değeri. :: 80
+MATLAB'de linspace(2, 4, 9) dizisinin 3. elemanı. :: 2.5
+MATLAB'de 1:0.25:4 içindeki eleman sayısı. :: 13
+MATLAB'de A = [8 6; 1 7]; A(1,2) = 17; A(2,1) = 21; komutlarından sonra A matrisi. :: [8 17; 21 7]
+MATLAB'de C = zeros(3, 4); C(2,3) = 9; komutlarından sonra C(2,:) ifadesinin değeri. :: [0 0 9 0]
+MATLAB'de zeros(2, 7) içindeki toplam eleman sayısı. :: 14
+MATLAB'de B = ones(3) .* 4; komutlarından sonra B(3,1) ifadesinin değeri. :: 4
+MATLAB'de v = [44 4 31 38 34] iken v(4) + v(5) ifadesinin değeri. :: 72
+MATLAB'de [4 6 8] .* [8 1 3] ifadesinin değeri. :: [32 6 24]
+MATLAB'de v = [40 23 47 5 18]; w = v .* 5; komutlarından sonra w(3) ifadesinin değeri. :: 235
+MATLAB'de linspace(13, 37, 9) dizisinin 9. elemanı. :: 37
+MATLAB'de 0:2:3 içindeki eleman sayısı. :: 2
+MATLAB'de A = [4 6; 6 2]; A(1,2) = 11; A(2,1) = 24; komutlarından sonra A matrisi. :: [4 11; 24 2]
+MATLAB'de C = zeros(3, 4); C(1,4) = 9; komutlarından sonra C(1,:) ifadesinin değeri. :: [0 0 0 9]
+MATLAB'de rand(9, 4) içindeki toplam eleman sayısı. :: 36
+MATLAB'de B = ones(3) .* 3; komutlarından sonra B(2,2) ifadesinin değeri. :: 3
+MATLAB'de v = [60 13 5 7 13] iken v(1) + v(5) ifadesinin değeri. :: 73
+MATLAB'de [5 3 5 9] .* [6 9 1 4] ifadesinin değeri. :: [30 27 5 36]
+MATLAB'de v = [25 8 13 21 50]; w = v .* 2; komutlarından sonra w(4) ifadesinin değeri. :: 42
+MATLAB'de linspace(14, 16, 9) dizisinin 7. elemanı. :: 15.5
+MATLAB'de 9:0.2:15 içindeki eleman sayısı. :: 31
+MATLAB'de A = [1 1; 1 5]; A(1,2) = 20; A(2,1) = 34; komutlarından sonra A matrisi. :: [1 20; 34 5]
+MATLAB'de C = zeros(3, 3); C(2,2) = 4; komutlarından sonra C(2,:) ifadesinin değeri. :: [0 4 0]
+MATLAB'de rand(6, 2) içindeki toplam eleman sayısı. :: 12
+MATLAB'de B = ones(3) .* 6; komutlarından sonra B(1,1) ifadesinin değeri. :: 6
+MATLAB'de v = [49 53 10 5 45] iken v(5) + v(4) ifadesinin değeri. :: 50
+MATLAB'de [9 1 5 1] .* [5 7 4 5] ifadesinin değeri. :: [45 7 20 5]
+MATLAB'de v = [38 43 41 25 34]; w = v .* 2; komutlarından sonra w(1) ifadesinin değeri. :: 76
+MATLAB'de linspace(1, 2, 5) dizisinin 3. elemanı. :: 1.5
+MATLAB'de burada çizilen A matrisine göre A(:,2) nedir? {img:grid-matlab.svg} :: [2; 5; 8] (sütun)
+MATLAB'de 0:0.25:6 içindeki eleman sayısı. :: 25
+## 400
+MATLAB'de A = [5 8 1; 1 6 6; 6 2 5]; row = A(2,:); col = A(:,1); komutlarından sonra row(3) + col(1) ifadesinin değeri. :: 11
+MATLAB'de A = [2 9 6; 7 9 1]; A(1,1) = A(2,2) * 2; komutlarından sonra A matrisi. :: [18 9 6; 7 9 1]
+MATLAB'de linspace(2, 4, 5) .* 2 ifadesinin değeri. :: [4 5 6 7 8]
+MATLAB'de 3:0.4:8 dizisinin son elemanı. :: 7.8
+MATLAB'de v = [5 5 3 2]; w = [7 7 5 6]; p = (v .* w) + 6; komutlarından sonra p(4) ifadesinin değeri. :: 18
+MATLAB'de A = [3 7; 7 4]; A(2,2) = 10; column = A(:,2); komutlarından sonra column(1) + column(2) ifadesinin değeri. :: 17
+MATLAB'de zeros(3, 3) + 5 ile oluşan matris. :: [5 5 5; 5 5 5; 5 5 5]
+MATLAB'de v = [6 13 30 19 28]; t = v(5); v(5) = v(4); v(4) = t; komutlarından sonra v vektörü. :: [6 13 30 28 19]
+MATLAB'de v = 5:3:23; v(7) = 52; w = v .* 3; komutlarından sonra w(1) ifadesinin değeri. :: 15
+MATLAB'de 1:3:12 ile oluşan vektör. :: [1 4 7 10]
+MATLAB'de A = [7 7 7; 7 1 1; 4 2 8]; row = A(1,:); col = A(:,1); komutlarından sonra row(1) + col(2) ifadesinin değeri. :: 14
+MATLAB'de A = [9 8 3; 4 7 9]; A(1,3) = A(2,2) * 2; komutlarından sonra A matrisi. :: [9 8 14; 4 7 9]
+MATLAB'de linspace(4, 6, 5) .* 4 ifadesinin değeri. :: [16 18 20 22 24]
+MATLAB'de 2:0.3:7.1 dizisinin son elemanı. :: 7.1
+MATLAB'de v = [2 8 1 7]; w = [4 4 7 4]; p = (v .* w) + 6; komutlarından sonra p(3) ifadesinin değeri. :: 13
+MATLAB'de A = [4 7; 2 1]; A(2,2) = 14; column = A(:,2); komutlarından sonra column(1) + column(2) ifadesinin değeri. :: 21
+MATLAB'de zeros(3, 3) + 3 ile oluşan matris. :: [3 3 3; 3 3 3; 3 3 3]
+MATLAB'de v = [11 25 9 27 20]; t = v(1); v(1) = v(5); v(5) = t; komutlarından sonra v vektörü. :: [20 25 9 27 11]
+MATLAB'de v = 1:3:16; v(6) = 81; w = v .* 3; komutlarından sonra w(5) ifadesinin değeri. :: 39
+MATLAB'de A = [6 9 9; 1 2 3; 7 2 2]; row = A(2,:); col = A(:,2); komutlarından sonra row(3) + col(2) ifadesinin değeri. :: 5
+MATLAB'de A = [9 6 6; 5 8 3]; A(1,2) = A(1,3) * 2; komutlarından sonra A matrisi. :: [9 12 6; 5 8 3]
+MATLAB'de linspace(0, 3, 4) .* 3 ifadesinin değeri. :: [0 3 6 9]
+MATLAB'de 6:0.4:10.1 dizisinin son elemanı. :: 10
+MATLAB'de v = [8 3 9 5]; w = [7 7 4 5]; p = (v .* w) + 8; komutlarından sonra p(1) ifadesinin değeri. :: 64
+MATLAB'de A = [6 9; 2 8]; A(2,2) = 20; column = A(:,2); komutlarından sonra column(1) + column(2) ifadesinin değeri. :: 29
+MATLAB'de zeros(2, 2) + 4 ile oluşan matris. :: [4 4; 4 4]
+MATLAB'de v = [10 5 5 20 13]; t = v(3); v(3) = v(5); v(5) = t; komutlarından sonra v vektörü. :: [10 5 13 20 5]
+MATLAB'de v = 4:3:16; v(3) = 76; w = v .* 2; komutlarından sonra w(2) ifadesinin değeri. :: 14
+MATLAB'de A = [9 1 4; 2 5 9; 1 9 2]; row = A(2,:); col = A(:,1); komutlarından sonra row(1) + col(2) ifadesinin değeri. :: 4
+MATLAB'de A = [2 2 1; 7 7 1]; A(2,3) = A(2,3) * 2; komutlarından sonra A matrisi. :: [2 2 1; 7 7 2]
+MATLAB'de linspace(3, 4.5, 4) .* 4 ifadesinin değeri. :: [12 14 16 18]
+MATLAB'de 5:0.5:9.35 dizisinin son elemanı. :: 9
+MATLAB'de 0:0.3:1 dizisinin son elemanının değeri. :: 0.9
+MATLAB'de v = [9 7 5 9]; w = [3 2 8 7]; p = (v .* w) + 3; komutlarından sonra p(4) ifadesinin değeri. :: 66
+MATLAB'de A = [2 4; 3 2]; A(2,2) = 11; column = A(:,2); komutlarından sonra column(1) + column(2) ifadesinin değeri. :: 15
+MATLAB'de zeros(2, 2) + 2 ile oluşan matris. :: [2 2; 2 2]
+MATLAB'de v = [9 26 15 22 24]; t = v(4); v(4) = v(1); v(1) = t; komutlarından sonra v vektörü. :: [22 26 15 9 24]
+MATLAB'de v = 3:3:15; v(3) = 63; w = v .* 3; komutlarından sonra w(1) ifadesinin değeri. :: 9
+MATLAB'de A = [3 5 7; 5 1 5; 4 2 5]; row = A(2,:); col = A(:,3); komutlarından sonra row(2) + col(1) ifadesinin değeri. :: 8
+MATLAB'de A = [7 7 6; 1 5 1]; A(1,3) = A(1,2) * 2; komutlarından sonra A matrisi. :: [7 7 14; 1 5 1]
+MATLAB'de linspace(0, 3, 4) .* 2 ifadesinin değeri. :: [0 2 4 6]
+MATLAB'de 3:0.5:9.1 dizisinin son elemanı. :: 9
+MATLAB'de v = [4 7 2 5]; w = [1 2 1 7]; p = (v .* w) + 2; komutlarından sonra p(2) ifadesinin değeri. :: 16
+MATLAB'de A = [8 7; 4 5]; A(2,2) = 20; column = A(:,2); komutlarından sonra column(1) + column(2) ifadesinin değeri. :: 27
+MATLAB'de zeros(3, 4) + 2 ile oluşan matris. :: [2 2 2 2; 2 2 2 2; 2 2 2 2]
+MATLAB'de v = [3 15 11 16 28]; t = v(3); v(3) = v(2); v(2) = t; komutlarından sonra v vektörü. :: [3 11 15 16 28]
+MATLAB'de v = 4:4:28; v(2) = 66; w = v .* 2; komutlarından sonra w(7) ifadesinin değeri. :: 56
+MATLAB'de A = [5 3 9; 9 1 1; 1 3 1]; row = A(2,:); col = A(:,2); komutlarından sonra row(2) + col(1) ifadesinin değeri. :: 4
+MATLAB'de A = [2 9 1; 1 7 8]; A(1,2) = A(2,1) * 2; komutlarından sonra A matrisi. :: [2 2 1; 1 7 8]
+MATLAB'de linspace(1, 5, 3) .* 2 ifadesinin değeri. :: [2 6 10]
+## 500
+MATLAB'de v = 1:3:16; komutlarından sonra v(3) ifadesinin değeri. :: 7
+MATLAB'de v = [8 7 1 6 5]; w = (v + 1) .* 5; komutlarından sonra w vektörü. :: [45 40 10 35 30]
+MATLAB'de v = 2:3:11; komutlarından sonra v .* v ifadesinin değeri. :: [4 25 64 121]
+MATLAB'de A = [5 6 9; 6 9 2; 5 6 1]; r = A(2,:) .* 4; c = A(:,2); komutlarından sonra r(1) .* c(1) ifadesinin değeri. :: 144
+MATLAB'de v = zeros(1, 4); v(2) = 4; v(3) = 9; v = v + 1; komutlarından sonra v vektörü. :: [1 5 10 1]
+MATLAB'de v = linspace(4, 14, 5); komutlarından sonra v(5) + v(1) ifadesinin değeri. :: 18
+MATLAB'de B = ones(4) .* 3; B(1,1) = 15; komutlarından sonra B(1,:) ifadesinin değeri. :: [15 3 3 3]
+MATLAB'de A = [2 6 9; 3 2 8] iken A(2,:) .* [1 1 5] ifadesinin değeri. :: [3 2 40]
+MATLAB'de 3:0.5:4 içindeki eleman sayısı ile linspace(0, 1, 4) içindeki eleman sayısının toplamı. :: 7
+MATLAB'de A = [5 3; 4 5]; A(2,1) = 15; row = A(2,:); komutlarından sonra row .* 2 ifadesinin değeri. :: [30 10]
+MATLAB'de v = 2:2:12; komutlarından sonra v(6) ifadesinin değeri. :: 12
+MATLAB'de v = [5 1 1 5 5]; w = (v + 3) .* 4; komutlarından sonra w vektörü. :: [32 16 16 32 32]
+MATLAB'de v = 1:3:10; komutlarından sonra v .* v ifadesinin değeri. :: [1 16 49 100]
+MATLAB'de A = [9 8 6; 5 6 6; 2 6 5]; r = A(3,:) .* 4; c = A(:,2); komutlarından sonra r(1) .* c(1) ifadesinin değeri. :: 64
+MATLAB'de v = zeros(1, 5); v(5) = 5; v(3) = 3; v = v + 1; komutlarından sonra v vektörü. :: [1 1 4 1 6]
+MATLAB'de v = linspace(5, 15, 5); komutlarından sonra v(4) + v(2) ifadesinin değeri. :: 20
+MATLAB'de B = ones(3) .* 4; B(1,3) = 14; komutlarından sonra B(1,:) ifadesinin değeri. :: [4 4 14]
+MATLAB'de A = [2 1 2; 8 9 2] iken A(2,:) .* [1 2 4] ifadesinin değeri. :: [8 18 8]
+MATLAB'de 3:0.2:4 içindeki eleman sayısı ile linspace(0, 1, 17) içindeki eleman sayısının toplamı. :: 23
+MATLAB'de A = [2 4; 4 6]; A(2,1) = 15; row = A(2,:); komutlarından sonra row .* 2 ifadesinin değeri. :: [30 12]
+MATLAB'de v = 2:5:27; komutlarından sonra v(5) ifadesinin değeri. :: 22
+MATLAB'de v = [6 9 4 9 8]; w = (v + 9) .* 2; komutlarından sonra w vektörü. :: [30 36 26 36 34]
+MATLAB'de v = 4:1:7; komutlarından sonra v .* v ifadesinin değeri. :: [16 25 36 49]
+MATLAB'de A = [7 5 5; 5 5 5; 3 8 5]; r = A(1,:) .* 4; c = A(:,1); komutlarından sonra r(1) .* c(1) ifadesinin değeri. :: 196
+MATLAB'de v = zeros(1, 5); v(1) = 5; v(2) = 5; v = v + 1; komutlarından sonra v vektörü. :: [6 6 1 1 1]
+MATLAB'de v = linspace(4, 5, 5); komutlarından sonra v(1) + v(4) ifadesinin değeri. :: 8.75
+MATLAB'de B = ones(3) .* 8; B(2,1) = 26; komutlarından sonra B(3,:) ifadesinin değeri. :: [8 8 8]
+MATLAB'de linspace(0, 1, 11) dizisinin üçüncü elemanının değeri. :: 0.2
+MATLAB'de A = [4 7 5; 3 6 7] iken A(2,:) .* [4 5 1] ifadesinin değeri. :: [12 30 7]
+MATLAB'de 0:0.4:4 içindeki eleman sayısı ile linspace(0, 1, 9) içindeki eleman sayısının toplamı. :: 20
+MATLAB'de A = [9 1; 1 4]; A(2,1) = 15; row = A(2,:); komutlarından sonra row .* 2 ifadesinin değeri. :: [30 8]
+MATLAB'de v = 2:5:37; komutlarından sonra v(7) ifadesinin değeri. :: 32
+MATLAB'de v = [7 2 4 9 5]; w = (v + 3) .* 4; komutlarından sonra w vektörü. :: [40 20 28 48 32]
+MATLAB'de v = 2:1:5; komutlarından sonra v .* v ifadesinin değeri. :: [4 9 16 25]
+MATLAB'de A = [9 4 3; 2 5 9; 1 8 3]; r = A(1,:) .* 4; c = A(:,3); komutlarından sonra r(1) .* c(1) ifadesinin değeri. :: 108
+MATLAB'de v = zeros(1, 4); v(4) = 6; v(1) = 2; v = v + 1; komutlarından sonra v vektörü. :: [3 1 1 7]
+MATLAB'de v = linspace(5, 11, 5); komutlarından sonra v(5) + v(3) ifadesinin değeri. :: 19
+MATLAB'de B = ones(2) .* 4; B(1,2) = 26; komutlarından sonra B(2,:) ifadesinin değeri. :: [4 4]
+MATLAB'de A = [4 4 3; 3 7 1] iken A(2,:) .* [1 2 3] ifadesinin değeri. :: [3 14 3]
+MATLAB'de 0:0.4:1 içindeki eleman sayısı ile linspace(0, 1, 6) içindeki eleman sayısının toplamı. :: 9
+MATLAB'de A = [6 4; 1 1]; A(2,1) = 16; row = A(2,:); komutlarından sonra row .* 2 ifadesinin değeri. :: [32 2]
+MATLAB'de v = 2:5:42; komutlarından sonra v(8) ifadesinin değeri. :: 37
+MATLAB'de v = [9 8 9 4 5]; w = (v + 9) .* 4; komutlarından sonra w vektörü. :: [72 68 72 52 56]
+MATLAB'de v = 4:3:13; komutlarından sonra v .* v ifadesinin değeri. :: [16 49 100 169]
+MATLAB'de A = [1 7 3; 6 9 8; 6 9 8]; r = A(1,:) .* 4; c = A(:,1); komutlarından sonra r(1) .* c(1) ifadesinin değeri. :: 4
+MATLAB'de v = zeros(1, 5); v(1) = 4; v(5) = 5; v = v + 1; komutlarından sonra v vektörü. :: [5 1 1 1 6]
+MATLAB'de v = linspace(2, 4, 5); komutlarından sonra v(2) + v(4) ifadesinin değeri. :: 6
+MATLAB'de B = ones(4) .* 8; B(3,4) = 23; komutlarından sonra B(4,:) ifadesinin değeri. :: [8 8 8 8]
+MATLAB'de A = [2 3 4; 2 1 6] iken A(2,:) .* [5 4 3] ifadesinin değeri. :: [10 4 18]
+MATLAB'de 2:0.1:4 içindeki eleman sayısı ile linspace(0, 1, 6) içindeki eleman sayısının toplamı. :: 27

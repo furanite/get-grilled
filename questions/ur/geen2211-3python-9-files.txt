@@ -1,0 +1,258 @@
+# Urdu for geen2211-3python-9-files.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Python: فائلیں اور ایررز
+## 100
+پائتھن کا بلٹ اِن فنکشن جو آپ کے پروگرام کو ڈسک پر موجود فائل سے جوڑتا ہے۔ :: open
+پائتھن کا فائل میتھڈ جو پوری فائل کو ایک اسٹرنگ کی صورت میں لوڈ کرتا ہے۔ :: read
+پائتھن کا فائل میتھڈ جو فائل میں ایک اسٹرنگ لکھتا ہے۔ :: write
+پائتھن کا وہ کی ورڈ جو فائل کو ایک بلاک میں کھولتا ہے اور بلاک ختم ہونے پر خودبخود بند کر دیتا ہے۔ :: with
+پائتھن کا اسٹرنگ میتھڈ جو لائن کے آخر سے newline اور اسپیسز ہٹا دیتا ہے۔ :: strip
+پائتھن میں فائل لکھنے کے لیے open() کو دی جانے والی ایک حرفی موڈ اسٹرنگ۔ :: "w"
+پائتھن میں فائل کے آخر میں اضافہ (append) کرنے کے لیے open() کو دی جانے والی ایک حرفی موڈ اسٹرنگ۔ :: "a"
+پائتھن میں with open("data.txt") ___ f: میں فائل ویری ایبل کا نام دینے والا کی ورڈ۔ :: as
+پائتھن کا وہ کی ورڈ جو ایسے کوڈ کا بلاک شروع کرتا ہے جو ناکام ہو سکتا ہے۔ :: try
+پائتھن کا وہ کی ورڈ جو وہ بلاک شروع کرتا ہے جو صرف try بلاک میں ایرر آنے پر چلتا ہے۔ :: except
+پائتھن میں کورس کی try مثال کا پیغام جب یوزر اپنی عمر کی جگہ hello ٹائپ کرے۔ :: Please enter a whole number
+پائتھن میں کورس کی try مثال کی پرنٹ کردہ لائن جب یوزر اپنی عمر 19 ٹائپ کرے۔ :: Next year: 20
+پائتھن میں وہ ایرر جو پروگرام چلنے کے دوران آتا ہے اور پکڑا (catch) جا سکتا ہے۔ :: ایکسیپشن (Exception)
+int("hello") سے پیدا ہونے والا پائتھن ایکسیپشن۔ :: ValueError
+پائتھن میں کورس کی "Sum numbers from a file" مثال کا پرنٹ کردہ کل مجموعہ۔ :: Total: 143.5
+پائتھن میں کورس کے فائل والے مجموعہ لوپ سے پہلے total کی ابتدائی قدر۔ :: 0
+پائتھن میں with بلاک میں کھولی گئی فائل کا بلاک ختم ہونے پر کیا ہوتا ہے؟ :: خودبخود بند ہو جاتی ہے
+پائتھن میں ___ line in f: والی لائن کا لوپ کی ورڈ، جو فائل کو ایک ایک لائن کر کے پڑھتا ہے۔ :: for
+پائتھن میں f.read() آپ کو کیا دیتا ہے: پوری فائل ایک ___ کی صورت میں۔ :: اسٹرنگ (String)
+پائتھن میں کھلی فائل پر لوپ چلانے سے ایک ایک کر کے کیا ملتا ہے؟ :: لائنیں (Lines)
+پائتھن میں کورس کی لکھنے والی مثال out.txt میں جو دو لائنیں ڈالتی ہے، ان کا متن۔ :: First line اور Second line
+پائتھن میں except ValueError: غلط ان پٹ آنے پر پروگرام کو کریش ہونے کے بجائے کیا کرنے دیتا ہے؟ :: چلتے رہنا
+پائتھن اسٹرنگ میں شامل کیا جانے والا escape sequence تاکہ اگلی write نئی لائن سے شروع ہو۔ :: \n
+پائتھن میں کورس کی try مثال میں input() کے گرد لپٹا ہوا کاسٹنگ فنکشن۔ :: int
+پائتھن میں فائل کو "w" سے کھولنا اس میں پہلے سے موجود مواد کے ساتھ کیا کرتا ہے؟ :: مٹا دیتا ہے (بدل دیتا ہے)
+پائتھن میں فائل کو "a" سے کھولنا نئے لکھے گئے متن کے ساتھ کیا کرتا ہے؟ :: اسے فائل کے آخر میں شامل کرتا ہے
+پائتھن میں جب ایکسیپشن آئے اور کوئی اسے نہ پکڑے تو پروگرام کیا کرتا ہے؟ :: کریش ہو جاتا ہے (traceback کے ساتھ رک جاتا ہے)
+پائتھن میں ٹیکسٹ فائل پر f.read() کی لوٹائی گئی ڈیٹا ٹائپ۔ :: str (اسٹرنگ)
+پائتھن میں with open("data.txt") as ___: میں as کے بعد فائل ویری ایبل کا عام ایک حرفی نام۔ :: f (فائل آبجیکٹ)
+پائتھن میں فائل کو ایک ایک لائن کر کے پڑھنے کا سب سے آسان طریقہ۔ :: فائل آبجیکٹ پر for لوپ
+پائتھن میں open() آپ کے پروگرام کو کس چیز سے جوڑتا ہے؟ :: ڈسک پر موجود فائل
+پائتھن میں ایرر کو پکڑنا تاکہ پروگرام کریش ہونے کے بجائے چلتا رہے۔ :: ایکسیپشن ہینڈلنگ (Exception handling)
+پائتھن میں کورس کی فائل مجموعہ والی مثال ہر عدد کو کس ویری ایبل میں جمع کرتی ہے؟ :: total
+پائتھن میں وہ فائل جس سے پروگرام پڑھتا یا لکھتا ہے، جو ڈسک پر رہتی ہے اور پروگرام ختم ہونے کے بعد بھی باقی رہتی ہے۔ :: (ٹیکسٹ) فائل
+پائتھن میں open("out.txt", "w") میں موڈ "w" کس لفظ کا مخفف ہے؟ :: Write
+پائتھن کا بلٹ اِن فنکشن جو فائل سے پڑھی گئی اسٹرنگ "42" کو پورے عدد میں بدلتا ہے۔ :: int
+پائتھن کا بلٹ اِن فنکشن جو فائل سے پڑھی گئی اسٹرنگ "3.5" کو اعشاری عدد میں بدلتا ہے۔ :: float
+پائتھن میں open("out.txt", "a") میں موڈ "a" کس لفظ کا مخفف ہے؟ :: Append
+پائتھن میں try والی لائن کے آخر میں آنے والا علامتی نشان۔ :: کولن (:)
+پائتھن میں try اسٹیٹمنٹ کا وہ بلاک جو کچھ غلط نہ ہونے پر چھوڑ دیا جاتا ہے۔ :: except بلاک
+پائتھن میں open() کو دیا جانے والا پہلا آرگیومنٹ، جیسے "data.txt"۔ :: فائل کا نام
+پائتھن میں کورس کی پڑھنے والی مثالیں جو فائل کھولتی ہیں اس کا نام۔ :: data.txt
+پائتھن میں with open("data.txt") as f والی لائن کے آخر میں آنے والا علامتی نشان۔ :: کولن (:)
+جب یوزر عمر کی جگہ حروف ٹائپ کرے تو except میں کس پائتھن ایکسیپشن کا نام لکھنا چاہیے؟ :: ValueError
+پائتھن میں f.read() ایک وقت میں فائل کا کتنا حصہ لوڈ کرتا ہے؟ :: سارا (پوری فائل)
+پائتھن میں "out.txt" کو لکھنے کے لیے کھولنے کی پوری کال۔ :: open("out.txt", "w")
+پائتھن میں "log.txt" کو append کرنے کے لیے کھولنے کی پوری کال۔ :: open("log.txt", "a")
+پائتھن میں کورس کی فائل مجموعہ والی مثال فائلز، لوپس اور کاسٹنگ کے ساتھ کون سا پیٹرن ملاتی ہے؟ :: ایکومولیٹر پیٹرن (accumulator pattern)
+پائتھن میں کورس کی لکھنے والی مثال out.txt میں متن کی کتنی لائنیں ڈالتی ہے؟ :: 2
+پائتھن میں for ___ in f: میں ہر لائن کے لیے کورس کا استعمال کردہ ویری ایبل نام۔ :: line
+## 200
+پائتھن میں فائل میتھڈ write() کے لیے یہ آپ کو خود شامل کرنا پڑتا ہے، کیونکہ یہ خود نئی لائن شروع نہیں کرتا۔ :: newline کیریکٹر \n
+پائتھن میں سادہ open() کے بجائے with open(...) کو ترجیح دینے کی وجہ۔ :: فائل خودبخود بند ہو جاتی ہے، چاہے ایرر ہی کیوں نہ آئے
+پائتھن میں try: age = int("21"); print("Next year:", age + 1) except ValueError: print("Please enter a whole number") کا آؤٹ پٹ۔ :: Next year: 22
+پائتھن میں try: n = int("abc"); print("ok") except ValueError: print("bad") کا آؤٹ پٹ۔ :: bad
+پائتھن میں for line in f سے ملنے والی ہر لائن کے آخر میں ابھی بھی کیا ہوتا ہے، جسے strip() ہٹاتا ہے؟ :: newline کیریکٹر \n
+پائتھن میں try: n = int("12"); print(n * 2) except ValueError: print("bad") کا آؤٹ پٹ۔ :: 24
+پائتھن میں try: n = int("9"); print("B") except ValueError: print("C") کا آؤٹ پٹ۔ :: B
+پائتھن میں int(input()) کا ایرر پکڑنے اور اس کا نام لینے والی لائن، except ___: کی صورت میں۔ :: except ValueError:
+پائتھن میں with open("out.txt", "w") as f: f.write("Hi\n") کے بعد out.txt کا مواد۔ :: Hi (ایک لائن)
+پائتھن میں ایک فائل میں "w" سے "old\n" لکھا جائے، پھر دوبارہ "w" سے کھول کر "new\n" لکھا جائے، تو اس کا مواد۔ :: new
+پائتھن میں ایک فائل میں "w" سے "old\n" لکھا جائے، پھر "a" سے کھول کر "new\n" لکھا جائے، تو اس کا مواد۔ :: old، پھر اگلی لائن پر new
+پائتھن میں "w" سے کھلے ایک ہی with بلاک میں f.write("A"); f.write("B") کے بعد فائل کا مواد۔ :: AB (ایک ہی لائن پر)
+پائتھن میں "w" سے کھلے ایک ہی with بلاک میں f.write("A\n"); f.write("B\n") کے بعد فائل کا مواد۔ :: A اور B الگ الگ لائنوں پر
+پائتھن میں جب line کی قدر "42\n" ہو تو line.strip() کی قدر۔ :: '42'
+پائتھن میں float("2.5") + 1 کی قدر، جیسے فائل سے پڑھا گیا عدد جمع کرتے وقت۔ :: 3.5
+پائتھن میں float("10") کی قدر۔ :: 10.0
+پائتھن میں print(int(float("3.5"))) کا آؤٹ پٹ۔ :: 3
+پائتھن میں کورس کا فائل مجموعہ لوپ 1.5 اور 2.5 والی لائنوں کی فائل کے لیے کیا مجموعہ پرنٹ کرتا ہے؟ :: Total: 4.0
+پائتھن میں کورس کا فائل مجموعہ لوپ 2 اور 3.5 والی لائنوں کی فائل کے لیے کیا مجموعہ پرنٹ کرتا ہے؟ :: Total: 5.5
+پائتھن میں کورس کا پڑھنے والا لوپ print(line.strip())، "Sara\nOmar\n" والی فائل کے لیے کون سی دو لائنیں پرنٹ کرتا ہے؟ :: Sara، پھر Omar
+پائتھن میں "hi" والی فائل پر contents = f.read() کے بعد print(contents) کا آؤٹ پٹ۔ :: hi
+پائتھن میں try: x = int("7") except ValueError: x = 0، پھر print(x) کا آؤٹ پٹ۔ :: 7
+پائتھن میں try: x = int("seven") except ValueError: x = 0 کے بعد x کی قدر۔ :: 0
+پائتھن میں try: print(int("5") + 1) except ValueError: print("error") کا آؤٹ پٹ۔ :: 6
+پائتھن میں کورس کی try مثال میں جب یوزر 30 ٹائپ کرے تو کیا except ValueError بلاک چلتا ہے؟ :: نہیں (کوئی ایرر نہیں آتا)
+پائتھن میں کورس کی try مثال کی پرنٹ کردہ لائن جب یوزر اپنی عمر 0 ٹائپ کرے۔ :: Next year: 1
+پائتھن میں "  7  \n".strip() کی قدر۔ :: '7'
+پائتھن میں d = {"a": 1}; print(d.get("b", 0)) کا آؤٹ پٹ۔ :: 0
+پائتھن میں int("8\n".strip()) * 2 کی قدر۔ :: 16
+پائتھن میں float("2.5\n".strip()) کی قدر۔ :: 2.5
+پائتھن میں کورس کی لکھنے والی مثال (موڈ "w") دو بار چلانے کے بعد out.txt میں لائنوں کی تعداد۔ :: 2 ("w" پرانا مواد بدل دیتا ہے)
+پائتھن میں اگر out.txt میں پہلے سے کورس کی دو لائنیں ہوں اور مثال "w" کی جگہ "a" کے ساتھ دوبارہ چلائی جائے تو لائنوں کی تعداد۔ :: 4
+پائتھن میں "ab\ncd\n" والی فائل کے لیے for line in f: print(line.strip().upper()) سے چھپنے والی دو لائنیں۔ :: AB، پھر CD
+پائتھن میں 4 لائنوں والی فائل کے لیے کورس کے پڑھنے والے لوپ میں print کتنی بار چلتا ہے؟ :: 4
+پائتھن میں str(3) + ". " + "dates" کی قدر، جیسے فائل سے پڑھے گئے کھانے کو نمبر دیتے وقت۔ :: '3. dates'
+پائتھن میں لفظ "rice" کو اپنی الگ لائن پر لکھنے کے لیے write() کو دی جانے والی اسٹرنگ۔ :: "rice\n"
+پائتھن میں "First line\n".strip() کی قدر۔ :: 'First line'
+پائتھن میں try: total = 10 / 2 except ValueError: total = 0، پھر print(total) کا آؤٹ پٹ۔ :: 5.0
+پائتھن میں try: print(int("3") * int("4")) except ValueError: print("oops") کا آؤٹ پٹ۔ :: 12
+پائتھن میں try: print(int("3") * int("four")) except ValueError: print("oops") کا آؤٹ پٹ۔ :: oops
+پائتھن میں contents = f.read() on a file holding "10 20\n30\n" کے بعد contents.split() کی قدر۔ :: ['10', '20', '30']
+پائتھن میں صرف "ab" والی فائل پر contents = f.read() کے بعد len(contents) کی قدر۔ :: 2
+پائتھن میں sum([float(x) for x in ["1.5", "2"]]) کی قدر۔ :: 3.5
+پائتھن میں try: v = float("2.5") except ValueError: v = -1، پھر print(v * 2) کا آؤٹ پٹ۔ :: 5.0
+پائتھن میں line = "  Omar \n" کے لیے print(line.strip()) کا دکھایا گیا متن۔ :: Omar
+پائتھن میں line = "Sara,90\n" کے لیے line.strip().split(",") کی قدر۔ :: ['Sara', '90']
+پائتھن میں line = "Sara,90\n" کے لیے int(line.strip().split(",")[1]) کی قدر۔ :: 90
+پائتھن میں with open("out.txt", "w") as f: f.write("x\n")، پھر with open("out.txt") as f: print(f.read().strip()) کا آؤٹ پٹ۔ :: x
+پائتھن میں "w" سے کھلے with بلاک میں for food in ["rice", "dates"]: f.write(food + "\n") کے بعد فائل کا مواد۔ :: rice اور dates الگ الگ لائنوں پر
+پائتھن میں try: y = int("4") * 2 except ValueError: y = -1 کے بعد y کی قدر۔ :: 8
+## 300
+پائتھن میں try: print("a"); n = int("x"); print("b") except ValueError: print("c")، پھر بلاک کے بعد print("d") کا آؤٹ پٹ۔ :: a، c، d (ہر ایک الگ لائن پر)
+پائتھن میں ایک فائل میں "10\n20\n30\n" ہے۔ total = 0، پھر for line in f: total += float(line) کے بعد total کی قدر۔ :: 60.0
+پائتھن میں ایک فائل میں "3\n4\n" ہے۔ ایک لوپ total میں float(line) اور count میں 1 جمع کر کے total / count پرنٹ کرے تو اوسط۔ :: 3.5
+پائتھن میں ایک فائل میں "Sara\nOmar\nLina\n" ہے۔ for line in f: print(line.strip()[-1], end="") کا آؤٹ پٹ۔ :: ara
+پائتھن میں ایک فائل میں "Sara\nOmar\n" ہے۔ n = 1، پھر for line in f: print(n, line.strip()); n += 1 سے چھپنے والی دو لائنیں۔ :: 1 Sara، پھر 2 Omar
+پائتھن میں with open("t.txt","w") as f: f.write("x"); f.write("y") کے بعد فائل کا مواد۔ :: xy
+پائتھن میں موڈ "w" والے with بلاک میں for i in range(3): f.write(str(i)) چلنے کے بعد فائل کا مواد۔ :: 012
+پائتھن میں ایک فائل میں "ab\ncd\n" ہے۔ print(f.read().strip().upper()) سے چھپنے والی دو لائنیں۔ :: AB، پھر CD
+پائتھن میں ایک فائل میں "5\n7\n" ہے۔ int(f.read().split()[1]) * 2 کی قدر۔ :: 14
+پائتھن میں ایک فائل میں "rice\ndates\n" ہے۔ f.read().count("a") کی قدر۔ :: 1
+پائتھن میں ایک فائل میں "a\nb\nc\n" ہے۔ count = 0، پھر for line in f: count += 1 کے بعد count کی قدر۔ :: 3
+پائتھن میں ایک فائل میں 10، 20 اور 30 الگ الگ لائنوں پر ہیں۔ print(f.read().split()) کا آؤٹ پٹ۔ :: ['10', '20', '30']
+پائتھن میں with open("t.txt", "w") as f: for food in ["rice", "dates"]: f.write(food) کے بعد فائل کا مواد۔ :: ricedates
+پائتھن میں with open("t.txt", "w") as f: for i in range(1, 4): f.write(str(i * i) + "\n") کے بعد فائل کا مواد۔ :: 1، 4 اور 9 الگ الگ لائنوں پر
+پائتھن میں ایک فائل میں "w" سے "1\n" لکھا جائے، پھر "a" سے "2\n" اور پھر "a" سے "3\n" شامل کیا جائے۔ اس کی لائنیں۔ :: 1، 2 اور 3 الگ الگ لائنوں پر
+پائتھن میں ایک فائل میں "x\n" ہے۔ اسے "a" سے کھول کر "y\n" لکھا جائے، پھر "w" سے کھول کر "z\n" لکھا جائے۔ اس کا مواد۔ :: z
+پائتھن میں try: n = int("12"); print(n + 1) except ValueError: print("bad")، پھر print("done") کا آؤٹ پٹ۔ :: 13، پھر done
+پائتھن میں try: n = int("1two"); print(n + 1) except ValueError: print("bad")، پھر print("done") کا آؤٹ پٹ۔ :: bad، پھر done
+پائتھن میں bad = 0، پھر for s in ["4", "x", "6", "y"]: try: int(s) except ValueError: bad += 1 کے بعد bad کی قدر۔ :: 2
+پائتھن میں total = 0، پھر for s in ["4", "x", "6"]: try: total += int(s) except ValueError: total -= 1 کے بعد total کی قدر۔ :: 9
+پائتھن میں nums = []، پھر for s in ["3", "a", "5"]: try: nums.append(int(s)) except ValueError: nums.append(0) کے بعد nums کی قدر۔ :: [3, 0, 5]
+پائتھن میں while True: try: n = int(input()); break except ValueError: print("again") کے لیے، جب یوزر x، پھر y، پھر 7 ٹائپ کرے، تو "again" کتنی بار پرنٹ ہوتا ہے؟ :: 2
+پائتھن میں while True: try: n = int(input()); break except ValueError: print("Try again") کے لیے، جب یوزر abc اور پھر 12 ٹائپ کرے، تو n کی قدر۔ :: 12
+پائتھن میں try: x = int("5"); y = int("z") except ValueError: print(x) کا آؤٹ پٹ۔ :: 5
+پائتھن میں x = 1; try: x = int("q") except ValueError: x = x + 1 کے بعد x کی قدر۔ :: 2
+پائتھن میں x = 1; try: x = int("3") except ValueError: x = x + 1 کے بعد x کی قدر۔ :: 3
+پائتھن میں try: print(int("7") + float("0.5")) except ValueError: print("bad") کا آؤٹ پٹ۔ :: 7.5
+پائتھن میں ایک فائل میں "Sara,90\nOmar,75\n" ہے۔ 0 سے شروع کر کے for line in f: total += int(line.strip().split(",")[1]) کے بعد total کی قدر۔ :: 165
+پائتھن میں ایک فائل میں "Sara,90\nOmar,75\n" ہے۔ for line in f: name, mark = line.strip().split(","); print(name, mark) سے چھپنے والی دو لائنیں۔ :: Sara 90، پھر Omar 75
+پائتھن میں ایک فائل میں "2.5\n4\n" ہے۔ max([float(line) for line in f]) کی قدر۔ :: 4.0
+پائتھن میں ایک فائل میں "x\ny\n" ہے۔ [line.strip() for line in f] کی قدر۔ :: ['x', 'y']
+پائتھن میں ایک فائل میں "1\n2\n3\n" ہے۔ len(f.read().split()) کی قدر۔ :: 3
+پائتھن میں ایک فائل میں "to be or not\n" ہے۔ f.read().split()[-1] کی قدر۔ :: 'not'
+پائتھن میں ایک فائل میں "Sara 90\nOmar 75\nLina 88\n" ہے۔ f.read().split() سے لوٹائے گئے الفاظ کی کل تعداد۔ :: 6
+پائتھن میں ایک فائل میں "Sara 90\nOmar 75\nLina 88\n" ہے۔ [l.strip() for l in f][1] کی قدر۔ :: 'Omar 75'
+پائتھن میں ایک فائل میں "Sara 90\nOmar 75\nLina 88\n" ہے۔ f.read().count("\n") کی قدر۔ :: 3
+پائتھن میں فائل سے پڑھی گئی لائنیں پرنٹ کرتے وقت print(line, end="") کیوں استعمال کیا جاتا ہے؟ :: ہر لائن پہلے ہی \n پر ختم ہوتی ہے، اس لیے درمیان میں خالی لائنیں نہیں آتیں
+پائتھن میں اگر فائل کی ہر لائن کو strip() کے بغیر print(line) کیا جائے تو آؤٹ پٹ کا کیا انداز نظر آتا ہے؟ :: ہر لائن کے بعد ایک خالی لائن (ڈبل اسپیسنگ)
+پائتھن میں ایک فائل میں "A" لکھا جائے، پھر "B" append ہو، پھر "C" لکھا جائے (w)، پھر "D" append ہو۔ اس کا آخری مواد۔ :: CD
+پائتھن میں ایک فائل میں "Lina\n" ہے۔ contents = f.read().strip() + "!" کے بعد contents کی قدر۔ :: 'Lina!'
+پائتھن میں out = ""، پھر for food in ["rice", "dates"]: out += food + "\n" کے بعد out.count("\n") کی قدر۔ :: 2
+پائتھن میں with open("t.txt", "w") as f: f.write("7\n") کے بعد، float(contents) * 2 کی قدر، جبکہ contents وہی فائل f.read() سے واپس پڑھی گئی ہو۔ :: 14.0
+پائتھن میں کورس کا پڑھنے والا لوپ اس فائل کے لیے کیا پرنٹ کرتا ہے جس میں Sara اور Omar کے درمیان ایک خالی لائن ہو؟ :: Sara، ایک خالی لائن، پھر Omar
+پائتھن میں ایک فائل میں "3\n4\n" ہے۔ for line in f: print(float(line) * 2) سے چھپنے والی دو لائنیں۔ :: 6.0، پھر 8.0
+پائتھن میں ایک فائل میں "3\n4\n" ہے۔ for line in f: print(line.strip() + "0") سے چھپنے والی دو لائنیں۔ :: 30، پھر 40
+پائتھن میں try: v = float("1.5"); print(v + 1) except ValueError: print("bad") کا آؤٹ پٹ۔ :: 2.5
+پائتھن میں print(int("-5 ".strip()) * 2) کا آؤٹ پٹ۔ :: -10
+پائتھن میں a = "10"; try: print(int(a) // 3) except ValueError: print("bad") کا آؤٹ پٹ۔ :: 3
+پائتھن میں try: print(int("9") % 4) except ValueError: print("bad") کا آؤٹ پٹ۔ :: 1
+پائتھن میں s = "hello"; try: print(int(s)) except ValueError: print(s.upper()) کا آؤٹ پٹ۔ :: HELLO
+## 400
+پائتھن میں c = 0، پھر for s in ["1", "x", "3", "y", "5"]: try: c += int(s) except ValueError: c += 10، پھر print(c) کا آؤٹ پٹ۔ :: 29
+پائتھن میں t = 0، پھر for s in ["2", "two", "3.5", "4"]: try: t += float(s) except ValueError: t -= 1 کے بعد t کی قدر۔ :: 8.5
+پائتھن میں nums = []، پھر for s in "4,x,9".split(","): try: nums.append(int(s)) except ValueError: print("skip", s)، پھر print(nums) سے چھپنے والی لائنیں۔ :: skip x، پھر [4, 9]
+پائتھن میں ایک فائل میں "Sara 90\nOmar 75\nLina 87\n" ہے۔ ایک لوپ ہر لائن کو split کرے، دوسرے لفظ کا float ‏total میں جمع کرے اور لائنیں گنے، تو اوسط نمبر۔ :: 84.0
+پائتھن میں ایک فائل میں "Sara 90\nOmar 75\nLina 88\n" ہے۔ اگر لوپ صرف 80 یا زیادہ نمبر والوں کا نام پرنٹ کرے تو کتنے نام پرنٹ ہوں گے؟ :: 2
+پائتھن میں ایک فائل میں "Sara 90\nOmar 75\nLina 88\n" ہے۔ marks = {}، پھر for line in f: name, m = line.split(); marks[name] = int(m) کے بعد marks کی قدر۔ :: {'Sara': 90, 'Omar': 75, 'Lina': 88}
+پائتھن میں ایک فائل میں "to be\nor not to be\n" ہے۔ کورس کا word count ہر لائن کے split() پر چلنے کے بعد counts["be"] کی قدر۔ :: 2
+پائتھن میں ایک فائل میں "red\nblue\nred\n" ہے۔ counts = {}، پھر for line in f: c = line.strip(); counts[c] = counts.get(c, 0) + 1 کے بعد counts کی قدر۔ :: {'red': 2, 'blue': 1}
+پائتھن میں ایک فائل میں "4\n4\n7\n" ہے۔ unique = {0}، پھر for line in f: unique.add(int(line.strip())) کے بعد unique کی قدر۔ :: {0, 4, 7}
+پائتھن میں ایک فائل میں "10\n20\n30\n" ہے۔ big = 0، پھر for line in f: v = float(line); if v > big: big = v کے بعد big کی قدر۔ :: 30.0
+پائتھن میں ایک فائل میں "10\nx\n30\n" ہے۔ total = 0، پھر for line in f: try: total += float(line) except ValueError: print("skip") کے بعد total کی قدر۔ :: 40.0
+پائتھن میں ایک فائل میں "1\na\n2\nb\n" ہے۔ جو لوپ float(line) آزمائے اور ہر ValueError کو skip گنے، وہ کتنی لائنیں skip کرے گا؟ :: 2
+پائتھن میں with open("out.txt", "w") as f: for n in [3, 1, 2]: f.write(str(n * 10) + "\n") کے بعد out.txt کا مواد۔ :: 30، 10 اور 20 الگ الگ لائنوں پر
+پائتھن میں with open("t.txt", "w") as f: for i, food in enumerate(["rice", "dates"]): f.write(f"{i + 1}. {food}\n") کے بعد فائل کا مواد۔ :: 1. rice اور 2. dates الگ الگ لائنوں پر
+پائتھن میں ایک فائل میں "rice\ndates\n" ہے۔ for i, line in enumerate(f): print(i + 1, line.strip()) سے چھپنے والی دو لائنیں۔ :: 1 rice، پھر 2 dates
+پائتھن میں log.txt کو "w" سے 2 لائنوں کے ساتھ لکھا جائے، پھر دو بار "a" سے کھول کر ہر بار 1 لائن شامل کی جائے، تو اس میں لائنوں کی تعداد۔ :: 4
+پائتھن میں 2 لائنوں والی log.txt میں "a" سے 3 لائنیں شامل کی جائیں، پھر اسے "w" سے 1 لائن کے ساتھ لکھا جائے، تو لائنوں کی تعداد۔ :: 1
+پائتھن میں with open("t.txt", "w") as f: f.write("a\n")، پھر with open("t.txt", "a") as f: f.write("b\n") کے بعد، t.txt واپس پڑھنے پر f.read().split() کی قدر۔ :: ['a', 'b']
+پائتھن میں with open("t.txt", "w") as f: f.write("5")، پھر with open("t.txt", "a") as f: f.write("5") کے بعد، int(contents) کی قدر جبکہ contents واپس پڑھی گئی فائل ہو۔ :: 55
+پائتھن میں with open("numbers.txt", "w") as f: f.write("5\n")، پھر یہی "a" کے ساتھ، کے بعد کورس کا فائل مجموعہ لوپ کیا مجموعہ پرنٹ کرتا ہے؟ :: Total: 10.0
+پائتھن میں ایسا لوپ جو int(input()) کامیاب ہونے تک پوچھتا رہے اور پھر عدد کا دگنا پرنٹ کرے، جب یوزر five اور پھر 5 ٹائپ کرے، اس کا آؤٹ پٹ۔ :: 10
+پائتھن میں safe_int("7") + safe_int("seven"), where safe_int(s) returns int(s) inside try and 0 in except ValueError کی قدر۔ :: 7
+پائتھن میں [safe_int(s) for s in ["1", "b", "3"]], where safe_int(s) returns int(s) inside try and -1 in except ValueError کی قدر۔ :: [1, -1, 3]
+پائتھن میں ایک فائل میں "Sara 90\nOmar 75\nLina 88\n" ہے۔ ہر لائن split کر کے سب سے زیادہ نمبر رکھنے والا لوپ کون سا نام پرنٹ کرے گا؟ :: Sara
+پائتھن میں def to_num(s): try: return float(s) except ValueError: return 0، پھر print(to_num("2.5") + to_num("x")) کا آؤٹ پٹ۔ :: 2.5
+پائتھن میں try: age = int("20"); print("Next year:", age + 1) except ValueError: print("Please enter a whole number")، پھر print("Bye") کا آؤٹ پٹ۔ :: Next year: 21، پھر Bye
+پائتھن میں try: age = int("twenty"); print("Next year:", age + 1) except ValueError: print("Please enter a whole number")، پھر print("Bye") کا آؤٹ پٹ۔ :: Please enter a whole number، پھر Bye
+پائتھن میں for s in ["3", "c"]: try: print(int(s) * 2) except ValueError: print("?") سے چھپنے والی دو لائنیں۔ :: 6، پھر ?
+پائتھن میں ok = []، پھر for s in ["7", "x7", "70"]: try: int(s); ok.append(s) except ValueError: ok.append("bad") کے بعد ok کی قدر۔ :: ['7', 'bad', '70']
+پائتھن میں "a\n\nb\n\n" والی فائل پر count = 0، پھر for line in f: if line.strip() == "": count += 1 کے بعد count کی قدر۔ :: 2
+پائتھن میں وہ پیٹرن جو یوزر کے درست عدد ٹائپ کرنے تک integer مانگتا رہتا ہے۔ :: while True: try int(input()) and break; except ValueError: ask again
+پائتھن میں ایسے لوپ کا آؤٹ پٹ جو ["4", "four", "6"] میں ہر s کے لیے int(s) جمع کرے، غلط ویلیوز پر کچھ نہ جوڑے، پھر مجموعہ پرنٹ کرے۔ :: 10
+پائتھن میں ایک فائل میں "a\n\nb\n" ہے۔ for line in f: if line.strip(): print(line.strip()) سے چھپنے والی لائنیں۔ :: a، پھر b
+پائتھن میں ایک فائل میں "Sara\nOmar\n" ہے۔ names = []، پھر for line in f: names.append(line.strip().upper()) کے بعد names کی قدر۔ :: ['SARA', 'OMAR']
+پائتھن میں ایک فائل میں "Sara\nOmar\n" ہے۔ names = []، پھر strip() کے بغیر for line in f: names.append(line) کے بعد names کی قدر۔ :: ['Sara\n', 'Omar\n']
+پائتھن میں ایک فائل میں "3 4\n5 6\n" ہے۔ total = 0، پھر for line in f: for w in line.split(): total += int(w) کے بعد total کی قدر۔ :: 18
+پائتھن میں ایک فائل میں "3 4\n5 6\n" ہے۔ [int(line.split()[0]) for line in f] کی قدر۔ :: [3, 5]
+پائتھن میں ایک فائل میں "3,4\n5,6\n" ہے۔ grid = []، پھر for line in f: grid.append(line.strip().split(",")) کے بعد grid کی قدر۔ :: [['3', '4'], ['5', '6']]
+پائتھن میں "3,4\n5,6\n" والی فائل سے ہر لائن کے لیے line.strip().split(",") شامل کر کے grid بنانے کے بعد grid[1][0] کی قدر۔ :: '5'
+پائتھن میں ایک فائل میں "2024-11-29\n" ہے۔ int(f.read().strip().split("-")[2]) + 1 کی قدر۔ :: 30
+پائتھن میں ایک فائل میں "rice\ndates\nrice\n" ہے۔ ہر strip شدہ لائن کو سیٹ میں شامل کر کے ملنے والے مختلف کھانوں کی تعداد۔ :: 2
+پائتھن میں ایک فائل میں "rice\ndates\n" ہے۔ "dates" in f.read() کی قدر۔ :: True
+پائتھن میں ایک فائل میں "rice\ndates\n" ہے۔ f.read().split()[1].upper() کی قدر۔ :: 'DATES'
+پائتھن میں ایک فائل میں "a b c\nd\n" ہے۔ contents = f.read() کے بعد len(contents.split()) کی قدر۔ :: 4
+پائتھن میں try: a = int("8"); b = int("0x") except ValueError: b = 1، پھر print(a // b) کا آؤٹ پٹ۔ :: 8
+پائتھن میں x = 0، پھر for s in ["1", "2", "q", "4"]: try: x = x * 10 + int(s) except ValueError: x = 0، پھر print(x) کا آؤٹ پٹ۔ :: 4
+پائتھن میں total = 0، پھر for s in "3x4": try: total += int(s) except ValueError: total *= 2، پھر print(total) کا آؤٹ پٹ۔ :: 10
+پائتھن میں اگر numbers.txt میں "1\n2\n3.5\n" ہو تو کورس کی فائل مجموعہ والی مثال کیا مجموعہ پرنٹ کرتی ہے؟ :: Total: 6.5
+پائتھن میں جب کورس کا فائل مجموعہ والا طریقہ numbers.txt سے 2، 4 اور 9 پڑھے اور لائنیں بھی گنے، تو اوسط total / count۔ :: 5.0
+پائتھن میں with open("t.txt", "w") as f: f.write("Hi")، پھر with open("t.txt", "a") as f: f.write(" there") کے بعد، واپس پڑھنے پر print(f.read().upper()) کا دکھایا گیا متن۔ :: HI THERE
+## 500
+پائتھن میں ایک فائل میں "Sara 90\nOmar 75\nLina 88\n" ہے۔ جو لوپ ہر لائن split کرے، نمبر کو int() سے بدلے اور سب سے کم رکھے، وہ کون سا نام پرنٹ کرے گا؟ :: Omar
+پائتھن میں ایک فائل میں "Sara 90\nOmar x\nLina 88\n" ہے۔ جن لائنوں کا نمبر int() میں ناکام ہو انہیں try/except ValueError سے چھوڑ دیا جائے تو درست نمبروں کی اوسط۔ :: 89.0
+پائتھن میں "Sara 90\nOmar x\nLina y\n" والی فائل کی ہر لائن کے دوسرے لفظ پر int() چلانے سے کتنے ValueError پکڑے جاتے ہیں؟ :: 2
+پائتھن میں ایک فائل میں "tea 5\ncoffee 8\n" ہے۔ prices = {}، پھر for line in f: item, cost = line.split(); prices[item] = int(cost) کے بعد prices کی قدر۔ :: {'tea': 5, 'coffee': 8}
+پائتھن میں ایک فائل میں "tea 5\ncoffee 8\ntea 4\n" ہے۔ ہر لائن کو prices[item] = int(cost) سے لوڈ کرنے کے بعد prices["tea"] کی قدر۔ :: 4
+پائتھن میں ایک فائل میں "tea 5\ncoffee 8\ntea 4\n" ہے۔ totals = {}، پھر ہر لائن کے لیے totals[item] = totals.get(item, 0) + int(cost) کے بعد totals کی قدر۔ :: {'tea': 9, 'coffee': 8}
+پائتھن میں ایک فائل میں "a b a\nb c\n" ہے۔ کورس کا word count ہر لائن کے split() پر چلنے کے بعد counts کی قدر۔ :: {'a': 2, 'b': 2, 'c': 1}
+پائتھن میں ایک فائل میں "a b a\nb c\n" ہے۔ ہر لائن کا ہر لفظ سیٹ میں شامل کر کے ملنے والے مختلف الفاظ کی تعداد۔ :: 3
+پائتھن میں ایک فائل میں "CS MA\nMA PH\n" ہے۔ first & second کی قدر، جبکہ first اور second لائن 1 اور لائن 2 کے الفاظ سے add() کے ذریعے بنے سیٹس ہوں۔ :: {'MA'}
+پائتھن میں ایک فائل میں "3\n-1\n4\n" ہے۔ [float(line) for line in f if float(line) > 0] کی قدر۔ :: [3.0, 4.0]
+پائتھن میں ایک فائل میں "3\nx\n4\n" ہے۔ good = []، پھر for line in f: try: good.append(int(line.strip())) except ValueError: good.append(-1) کے بعد good کی قدر۔ :: [3, -1, 4]
+پائتھن میں ایک فائل میں "5\n7\n" ہے۔ ہر عدد float(line) سے پڑھ کر f.write(str(n * 2) + "\n") سے دگنا لکھا جائے، out.txt کو "w" سے کھول کر، تو out.txt کا مواد۔ :: 10.0 اور 14.0 الگ الگ لائنوں پر
+پائتھن میں data.txt میں "ab\ncd\n" ہو تو with open("data.txt") as src: with open("copy.txt", "w") as dst: for line in src: dst.write(line.upper()) کے بعد copy.txt کا مواد۔ :: AB اور CD الگ الگ لائنوں پر
+پائتھن میں with open("out.txt", "w") as f: for line in ["x\n", "y\n"]: f.write(line.strip()) کے بعد out.txt کا مواد۔ :: xy
+پائتھن میں ایک لوپ 3 بار چلے اور ہر بار log.txt کو "w" سے کھول کر \n پر ختم ہونے والی ایک لائن لکھے، تو log.txt میں لائنوں کی تعداد۔ :: 1
+پائتھن میں ایک لوپ 3 بار چلے اور ہر بار log.txt کو "a" سے کھول کر \n پر ختم ہونے والی ایک لائن لکھے، اگر log.txt شروع میں خالی ہو، تو لائنوں کی تعداد۔ :: 3
+پائتھن میں t.txt میں "w" سے "1" لکھا جائے، پھر "a" سے "2\n" اور پھر "a" سے "3" شامل کیا جائے، تو اس کا مواد۔ :: پہلی لائن پر 12، دوسری پر 3
+پائتھن میں "12\n3" والی فائل کے لیے کورس کا فائل مجموعہ لوپ کیا مجموعہ پرنٹ کرتا ہے؟ :: Total: 15.0
+پائتھن میں ایک فائل میں "x\n\ny\n" ہے۔ [l.strip() for l in f if l.strip()] کی قدر۔ :: ['x', 'y']
+پائتھن میں for s in ["5", "five", "0"]: try: n = int(s); print("Next year:", n + 1) except ValueError: print("Please enter a whole number") سے چھپنے والی لائنیں۔ :: Next year: 6، Please enter a whole number، Next year: 1
+پائتھن میں attempts = 0، پھر for s in ["a", "b", "9", "c"]: attempts += 1; try: n = int(s) except ValueError: continue; then break کے بعد attempts کی قدر۔ :: 3
+پائتھن میں for s in ["4", "x", "6"]: try: v = int(s) except ValueError: continue؛ پھر print(v * v) سے چھپنے والی دو لائنیں۔ :: 16، پھر 36
+پائتھن میں total = 0، پھر for s in ["4", "x", "6"]: try: total += int(s) except ValueError: break؛ پھر لوپ کے بعد print(total) کا آؤٹ پٹ۔ :: 4
+پائتھن میں کورس کی عمر والی مثال میں اگر int(input("Age: ")) کو try سے باہر لے جائیں اور یوزر hello ٹائپ کرے تو کیا ہوگا؟ :: پروگرام ValueError کے ساتھ کریش ہو جائے گا
+پائتھن میں try: x = int("3"); y = int("y"); print(x + y) except ValueError: print(x * 10) کا آؤٹ پٹ۔ :: 30
+پائتھن میں x = 0; try: x = int("4"); x = int("k") except ValueError: x += 100، پھر print(x) کا آؤٹ پٹ۔ :: 104
+پائتھن میں def parse(s): try: return int(s) except ValueError: return len(s)، پھر print(parse("12") + parse("abc")) کا آؤٹ پٹ۔ :: 15
+پائتھن میں print([parse(w) for w in "7 is 10".split()]), where parse(s) returns int(s), or len(s) on ValueError کا آؤٹ پٹ۔ :: [7, 2, 10]
+پائتھن میں nums = []، پھر for s in "4 x 8 y".split(): try: nums.append(int(s)) except ValueError: continue کے بعد sum(nums) / len(nums) کی قدر۔ :: 6.0
+پائتھن میں bad = []، پھر for line in ["3\n", "x\n", "5\n", "y\n"]: try: float(line) except ValueError: bad.append(line.strip()) کے بعد bad کی قدر۔ :: ['x', 'y']
+پائتھن میں کورس کا فائل مجموعہ لوپ "1\n2\n" والی فائل پر دو بار چلے، درمیان میں total کو 0 کیے بغیر، تو total کی قدر۔ :: 6.0
+پائتھن میں ایک فائل میں "1\n2\n3\n" ہے۔ ایک لوپ total میں float(line) اور count میں 1 جمع کرے تو اوسط total / count۔ :: 2.0
+پائتھن میں ایک فائل میں "9\n1\n5\n" ہے۔ nums = [float(l) for l in f]; nums.sort() کے بعد nums کی قدر۔ :: [1.0, 5.0, 9.0]
+پائتھن میں ایک فائل میں "9\n1\n5\n" ہے۔ min() کے بغیر، nums = f.read().split(); small = int(nums[0]) اور پھر ہر چھوٹا int(n) رکھنے والے لوپ سے ملنے والا سب سے چھوٹا عدد۔ :: 1
+پائتھن میں ایک فائل میں "Sara,90\nOmar,75\n" ہے۔ [line.strip().split(",")[0] for line in f] کی قدر۔ :: ['Sara', 'Omar']
+پائتھن میں ایک فائل میں "Sara,90\nOmar,75\n" ہے۔ for line in f: name, mark = line.strip().split(","); print(f"{name}: {int(mark) + 5}") سے چھپنے والی دو لائنیں۔ :: Sara: 95، پھر Omar: 80
+پائتھن میں with open("t.txt", "w") as f: f.write("ab") کے بعد، print(contents[::-1]) کا آؤٹ پٹ جبکہ contents وہی t.txt ہو جو f.read() سے واپس پڑھی گئی۔ :: ba
+پائتھن میں with open("t.txt", "w") as f: f.write("abc")، پھر with open("t.txt", "w") as f: f.write("x") کے بعد t.txt کا مواد۔ :: x
+پائتھن میں with open("t.txt", "w") as f: f.write("abc")، پھر with open("t.txt", "a") as f: f.write("abc"[::-1]) کے بعد t.txt کا مواد۔ :: abccba
+پائتھن میں ایک فائل میں "level\nrotor\nhello\n" ہے۔ ہر strip شدہ لائن w پر w == w[::-1] آزما کر ملنے والے پیلنڈرومز کی تعداد۔ :: 2
+پائتھن میں ایک فائل میں "Engineering\n" ہے۔ کورس کا vowels گننے والا لوپ f.read().lower() پر چلے تو آؤٹ پٹ۔ :: Vowels: 5
+پائتھن میں ایک فائل میں "to be or not to be\n" ہے۔ کورس کا word count ‏f.read().split() پر چلنے کے بعد counts["to"] * counts["be"] کی قدر۔ :: 4
+پائتھن میں ایک فائل میں "rice\ndates\nfigs\n" ہے۔ for i, line in enumerate(f): if i % 2 == 0: print(line.strip()) سے چھپنے والی لائنیں۔ :: rice، پھر figs
+پائتھن میں ایک فائل میں "1\n2\n3\n4\n" ہے۔ [int(l.strip()) for l in f if int(l.strip()) % 2 == 0] کی قدر۔ :: [2, 4]
+پائتھن میں ایک فائل میں "1\n2\n3\n4\n" ہے۔ total = 0، پھر for line in f: n = int(line.strip()); if n == 3: break; total += n کے بعد total کی قدر۔ :: 3
+پائتھن میں ایک فائل میں "1\n2\n3\n4\n" ہے۔ total = 0، پھر for line in f: n = int(line.strip()); if n % 2: continue; total += n کے بعد total کی قدر۔ :: 6
+پائتھن میں n = 0; for s in "1a2b": try: n = n * 10 + int(s) except ValueError: n += 1، پھر print(n) کا آؤٹ پٹ۔ :: 23
+پائتھن میں ایک فائل میں "5\nfive\n" ہے۔ for line in f: try: print(float(line) + 1) except ValueError: print(line.strip().upper()) سے چھپنے والی دو لائنیں۔ :: 6.0، پھر FIVE
+پائتھن میں ایک فائل میں "8\n0\n2\n" ہے۔ total = 0، پھر for line in f: v = float(line); if v: total += 8 / v کے بعد total کی قدر۔ :: 5.0
+پائتھن میں result = []، پھر for s in ["10", "abc", "25"]: try: result.append(int(s) // 5) except ValueError: result.append(len(s)) کے بعد result کی قدر۔ :: [2, 3, 5]
+پائتھن میں ایک فائل میں "2\n4\n" ہے۔ ایک لوپ total میں float(line) اور count میں 1 جمع کرے، پھر print("Average:", total / count) کون سی لائن پرنٹ کرتا ہے؟ :: Average: 3.0

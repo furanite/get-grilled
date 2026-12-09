@@ -1,0 +1,265 @@
+# Arabic for cs1-6-methods.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: CS1: التوابع (Methods)
+## 100
+في Java، مجموعة من الجمل مجمّعة معًا لأداء عملية ما. :: التابع (Method)
+في Java، اسم التابع مع قائمة معاملاته معًا. :: توقيع التابع (Method signature)
+في Java، المتغيرات المعرّفة في ترويسة التابع. :: المعاملات الشكلية (Formal parameters)
+في Java، القيمة الممررة إلى معامل عند استدعاء التابع. :: المعامل الفعلي (الوسيط argument)
+في Java، الكلمة المفتاحية لنوع الإرجاع في تابع لا يعيد أي قيمة. :: void
+في Java، نوع الإرجاع للتابع main. :: void
+في Java، الجملة التي ترسل قيمة من التابع إلى مستدعيه. :: return
+في Java، نوع بيانات القيمة التي يعيدها التابع، ويُكتب قبل اسمه. :: نوع القيمة المعادة (Return value type)
+في Java، المصطلح الذي يعني استدعاء التابع. :: الاستدعاء (Invoking)
+في Java، السطر الأول من تعريف التابع، وفيه المعدّلات ونوع الإرجاع والاسم والمعاملات. :: ترويسة التابع (Method header)
+في Java، الجمل الواقعة بين قوسي التابع المعقوفين. :: جسم التابع (Method body)
+في Java، المعدّلان في بداية public static int max(int num1, int num2). :: public static
+في Java، متغير معرّف داخل تابع. :: متغير محلي (Local variable)
+في Java، جزء البرنامج الذي يمكن فيه الإشارة إلى المتغير. :: النطاق (Scope)
+في Java، طريقة تمرير الوسائط: تُنسخ قيمة الوسيط إلى المعامل. :: التمرير بالقيمة (Pass-by-value)
+في Java، وجود تابعين في صنف واحد بالاسم نفسه وبقوائم معاملات مختلفة. :: التحميل الزائد للتوابع (Overloading)
+في Java، استدعاء يطابق تابعين محمّلين تحميلًا زائدًا بالدرجة نفسها، فيسبب خطأ ترجمة. :: استدعاء ملتبس (Ambiguous invocation)
+في Java، بنية الذاكرة التي تخزن معاملات كل تابع قيد التنفيذ ومتغيراته المحلية. :: مكدس الاستدعاءات (Call stack)
+في Java، كتلة الذاكرة التي تُدفع إلى مكدس الاستدعاءات لاستدعاء تابع واحد. :: سجل التنشيط (إطار المكدس stack frame)
+في Java، أسلوب "فرّق تسد" لتقسيم برنامج كبير إلى مسائل فرعية أصغر. :: التحسين التدريجي (Stepwise refinement)
+في Java، تشبيه الشرائح لجسم التابع بتفاصيل مخفية لا يحتاج المستدعي إلى رؤيتها. :: الصندوق الأسود (Black box)
+في Java، فائدة التوابع التي تخفي التنفيذ عن المستخدم. :: إخفاء المعلومات (Information hiding)
+في Java، فائدة التوابع التي تُلخَّص هكذا: اكتب التابع مرة واحدة و___ه في أي مكان. :: أعد استخدام (Reuse)
+في Java، اسم تابع الشرائح الذي يعيد الأكبر من عددين. :: max
+في Java، تابع يعيد قيمة إلى مستدعيه. :: تابع يعيد قيمة (Value-returning method)
+في Java، تابع نوع إرجاعه void. :: تابع void
+في Java، علامة الترقيم التي تفصل بين المعاملات في قائمة المعاملات. :: الفاصلة
+في Java، المعدّل الذي يتيح لـ main استدعاء توابع الشرائح دون إنشاء كائن. :: static
+في Java، تابع RandomCharacter الذي يعيد محرف رقم عشوائيًا. :: getRandomDigitCharacter
+في Java، الصنف في الشرائح الذي يحتوي على getRandomLowerCaseLetter. :: RandomCharacter
+في Java، التابع الذي يبدأ منه تنفيذ البرنامج. :: main
+في Java، إلى جانب العدد والترتيب، ما الذي يجب أن تطابق فيه الوسائطُ معاملاتِها. :: النوع (نوع متوافق)
+في Java، خطأ الترجمة عندما قد يصل تابع يعيد قيمة إلى نهايته دون إرجاع. :: Missing return statement (جملة return مفقودة)
+في Java، أساس نظام الأعداد الست عشرية. :: 16
+في Java، القيمة العشرية للرقم الست عشري A. :: 10
+في Java، القيمة العشرية للرقم الست عشري F. :: 15
+في Java، دراسة الحالة التي تستخدم التحسين التدريجي لطباعة تقويم شهر. :: PrintCalendar
+في Java، اسم تابع الشرائح الذي يحسب الراتب من الأجر وعدد ساعات العمل. :: Pay
+في Java، النقطة التي يبدأ عندها نطاق المتغير المحلي. :: عند التصريح عنه
+في Java، النقطة التي ينتهي عندها نطاق المتغير المحلي. :: عند نهاية الكتلة التي تحتويه
+في Java، يجب ___ المتغير المحلي قبل استخدامه. :: التصريح عن (Declared)
+في Java، نوع الإرجاع الذي يوضع في public static ___ max(int num1, int num2) إذا كان يعيد int. :: int
+في Java، القائمة داخل القوسين بعد اسم التابع في ترويسته. :: قائمة المعاملات (Parameter list)
+في Java، تابع يستدعي نفسه. :: تابع تعاودي (Recursive method)
+في Java، أكبر قيمة Unicode بالنظام الست عشري، من دراسة حالة المحرف العشوائي. :: FFFF
+في Java، أكبر قيمة Unicode مكتوبة بالنظام العشري، من دراسة حالة المحرف العشوائي. :: 65535
+في Java، التحويل (cast) الذي يحول عددًا إلى محرف، كما في (___)('a' + 2). :: char
+في Java، توقيع التابع public static int max(int num1, int num2). :: max(int num1, int num2)
+في Java، عدد القيم التي يستطيع التابع إعادتها مباشرة بجملة return واحدة. :: قيمة واحدة
+في Java، مصطلح تنظيم البرنامج في توابع منفصلة لتحسين جودته. :: تقسيم الشيفرة إلى وحدات (Modularizing code)
+في Java، نوع الخطأ في استدعاء مثل max(1, 2) عند وجود max(int, double) وmax(double, int) معًا. :: خطأ ترجمة (Compile error)
+في ترويسة تابع Java هذه، ما الجزء المعلَّم بالحرف C؟ {img:java-header.svg} :: اسم التابع
+## 200
+في Java، ماذا يطبع myPrintln("Welcome to Java", 5)، إذا كان myPrintln(String message, int n) يطبع message عدد n من المرات. :: "Welcome to Java" خمس مرات، كل مرة في سطر
+في Java، هل يُترجم myPrintln(5, "Computer Science") مع myPrintln(String message, int n). :: لا (الوسائط بترتيب خاطئ)
+في Java، هل يُترجم myPrintln("Computer Science") مع myPrintln(String message, int n). :: لا (ينقص وسيط)
+في Java، القيمة التي يعيدها تابع max في الشرائح لـ max(3, 7). :: 7
+في Java، قيمة sum(1, 10) لتابع الشرائح الذي يجمع الأعداد الصحيحة من i1 إلى i2. :: 55
+في Java، قيمة sum(20, 30) لتابع الشرائح الذي يجمع الأعداد الصحيحة من i1 إلى i2. :: 275
+في Java، قيمة sum(35, 45) لتابع الشرائح الذي يجمع الأعداد الصحيحة من i1 إلى i2. :: 440
+في Java، قيمة x بعد الاستدعاء في مثال التمرير بالقيمة في الشرائح، حيث x يساوي 1 والتابع يضيف 1 إلى معامله n. :: 1
+في Java، قيمة n داخل التابع في مثال التمرير بالقيمة في الشرائح، حيث x يساوي 1 والتابع يضيف 1 إلى n. :: 2
+في Java، نوع الإرجاع في public static double max(double num1, double num2). :: double
+في Java، أي max يُنفذ لـ max(3, 4) إذا وُجد max(int, int) وmax(double, double) معًا. :: max(int, int)
+في Java، أي max يُنفذ لـ max(3.0, 4) إذا وُجد max(int, int) وmax(double, double) معًا. :: max(double, double)
+في Java، ناتج System.out.println(max(3, 4.0)) مع max(double num1, double num2). :: 4.0
+في Java، نتيجة max(1, 2) عند وجود max(int, double) وmax(double, int) فقط. :: خطأ ترجمة (استدعاء ملتبس)
+في Java، نتيجة تابع Pay في الشرائح لأجر 10 و40 ساعة. :: 400.0
+في Java، نتيجة تابع Pay في الشرائح لأجر 10 و30 ساعة. :: 300.0
+في Java، معامل الضرب للعمل الإضافي الذي يطبقه تابع Pay في الشرائح على الساعات فوق 40. :: 1.5
+في Java، عدد الساعات في تابع Pay في الشرائح قبل أن يبدأ العمل الإضافي. :: 40
+في Java، القيمة العشرية للعدد الست عشري 1B. :: 27
+في Java، القيمة العشرية للعدد الست عشري FF. :: 255
+في Java، القيمة العشرية للعدد الست عشري 10. :: 16
+في Java، تابع RandomCharacter الذي يعيد حرفًا كبيرًا عشوائيًا. :: getRandomUpperCaseLetter
+في Java، الوسيطان اللذان يمررهما getRandomLowerCaseLetter() إلى getRandomCharacter. :: 'a' و'z'
+في Java، الوسيطان اللذان يمررهما getRandomCharacter() بلا وسائط إلى getRandomCharacter(char, char). :: '\u0000' و'￿'
+في Java، قيمة 'z' - 'a' + 1. :: 26
+في Java، نوع المحرف الذي يعيده getRandomCharacter('0', '9') دائمًا. :: محرف رقم
+في Java، نوع المحرف الذي يعيده getRandomCharacter('A', 'Z'). :: حرف كبير
+في Java، ترويسة تابع public static اسمه isEven يأخذ int ويعيد true أو false. :: public static boolean isEven(int n)
+في Java، نوع الإرجاع لتابع يعيد true أو false. :: boolean
+في Java، المشكلة في incorrectMethod في الشرائح، الذي يصرّح عن int x = 0 داخل حلقة for بينما x مصرّح عنه في التابع أصلًا. :: خطأ ترجمة (x مصرّح عنه مرتين في كتل متداخلة)
+في Java، هل يمكن لتابع واحد أن يصرّح عن for (int i ...) في حلقتي for منفصلتين غير متداخلتين. :: نعم
+في Java، القيمة التي يعيدها تابع max في الشرائح لـ max(-3, -8). :: -3
+في Java، التابع الذي يكون سجل تنشيطه في قمة مكدس الاستدعاءات. :: التابع قيد التنفيذ حاليًا (آخر تابع استُدعي)
+في Java، ماذا يحدث لسجل تنشيط التابع عندما يعود التابع. :: يُسحب (pop) من مكدس الاستدعاءات
+في Java، عدد التوابع المسماة getRandomCharacter في صنف RandomCharacter في الشرائح. :: 2 (محمّلان تحميلًا زائدًا)
+في Java، ناتج System.out.println(after('a')) حيث static char after(char c) { return (char)(c + 1); }. :: b
+في Java، ناتج System.out.println(code('a')) حيث static int code(char c) { return c + 1; }. :: 98
+في Java، ناتج System.out.println(sum(5, 5)) مع تابع الشرائح الذي يجمع الأعداد الصحيحة من i1 إلى i2. :: 5
+في Java، ناتج System.out.println(sum(10, 1)) مع تابع الشرائح الذي يجمع الأعداد الصحيحة من i1 إلى i2. :: 0
+في Java، عدد جمل return التي يجب أن يستطيع تابع يعيد قيمة بلوغها في كل مسار. :: واحدة على الأقل
+في Java، ماذا تفعل return; بلا قيمة داخل تابع void. :: تنهي التابع مبكرًا
+في Java، هل يُسمح بـ return 5; داخل تابع void. :: لا (خطأ ترجمة)
+في Java، في الاستدعاء max(i, j)، اسم المتغيرين i وj. :: المعاملات الفعلية (الوسائط)
+في Java، قيمة i بعد int i = 5; increment(i); حيث void increment(int n) { n++; }. :: 5
+في Java، عدد المعاملات الشكلية في public static double Pay(int x, int y). :: 2
+في Java، قيمة Math.pow(2, 10). :: 1024.0
+في Java، القيمة التي يعيدها Math.max(4, 9). :: 9
+في Java، قيمة sum(1, 3) + sum(4, 6) مع تابع الشرائح الذي يجمع الأعداد الصحيحة من i1 إلى i2. :: 21
+في Java، أصغر قيمة يمكن أن يعيدها roll()، حيث static int roll() { return (int)(Math.random() * 6) + 1; }. :: 1
+في Java، توقيع تابع Pay في الشرائح. :: Pay(int x, int y)
+في Java، هل يمكن استدعاء تابع يعيد قيمة كجملة مستقلة مع تجاهل القيمة. :: نعم
+في ترويسة تابع Java هذه، ما الجزء المعلَّم بالحرف A؟ {img:java-header.svg} :: المعدّلات (Modifiers)
+في ترويسة تابع Java هذه، ما الجزء المعلَّم بالحرف B؟ {img:java-header.svg} :: نوع القيمة المعادة
+## 300
+في Java، نتيجة تابع Pay في الشرائح لأجر 10 و50 ساعة. :: 550.0
+في Java، نتيجة تابع Pay في الشرائح لأجر 20 و45 ساعة. :: 950.0
+في Java، نتيجة تابع Pay في الشرائح لأجر 12 و41 ساعة. :: 498.0
+في Java، القيمة العشرية للعدد الست عشري ABCD من دراسة الحالة في الشرائح. :: 43981
+في Java، الصيغة المتداخلة (طريقة Horner) التي تستخدمها الشرائح لحساب العدد الست عشري ABCD. :: ((A*16 + B)*16 + C)*16 + D
+في Java، القيمة العشرية للعدد الست عشري 7F. :: 127
+في Java، القيمة العشرية للعدد الست عشري 100. :: 256
+في Java، القيمة العشرية للعدد الست عشري 2A. :: 42
+في Java، قيمة 'F' - 'A' + 10، وتُستخدم لتحويل حرف ست عشري إلى قيمته. :: 15
+في Java، القيمة التي يعيدها digit('7')، حيث static int digit(char c) { return c - '0'; }. :: 7
+في Java، ناتج int x = 3; m(x); System.out.print(x); حيث static void m(int n) { n = n * 2; }. :: 3
+في Java، ناتج int x = 3; x = m(x); System.out.print(x); حيث static int m(int n) { return n * 2; }. :: 6
+في Java، قيمتا x وy بعد swap(x, y) مع x = 1, y = 2، إذا كان swap(int a, int b) يبدّل معامليه. :: x = 1, y = 2 (دون تغيير)
+في Java، ماذا يولّد (char)('a' + Math.random() * ('z' - 'a' + 1)). :: حرفًا صغيرًا عشوائيًا
+في Java، التعبير العام في الشرائح لمحرف عشوائي بين ch1 وch2. :: (char)(ch1 + Math.random() * (ch2 - ch1 + 1))
+في Java، سبب إضافة الشرائح 1 في (int)(Math.random() * (65535 + 1)). :: Math.random() لا تبلغ 1.0 أبدًا، فيُضمَّن 65535
+في Java، المشكلة في static int sign(int n) { if (n > 0) return 1; else if (n == 0) return 0; else if (n < 0) return -1; }. :: خطأ ترجمة: جملة return مفقودة
+في Java، إصلاح الشرائح لتابع يعيد قيمة وفرعه الأخير else if (n < 0) return -1;. :: حذف if (n < 0) ليعيد else عادي دائمًا
+في Java، ناتج System.out.println(max(max(3, 9), 5)) مع max في الشرائح. :: 9
+في Java، الاستدعاء في الحل الأفضل في الشرائح الذي يطبع المجموع من 1 إلى 10. :: sum(1, 10)
+في Java، عدد مرات تنفيذ جسم حلقة تابع sum في الشرائح لـ sum(35, 45). :: 11
+في Java، أي نسخة محمّلة تُنفذ لـ m(5) مع وجود m(long x) وm(double x). :: m(long x)
+في Java، أي نسخة محمّلة تُنفذ لـ m('a') مع وجود m(int x) وm(double x). :: m(int x)
+في Java، هل يمكن أن يوجد int max(int a, int b) وdouble max(int a, int b) معًا في صنف واحد. :: لا (اختلاف نوع الإرجاع وحده ليس تحميلًا زائدًا)
+في Java، هل يمكن أن يوجد void f(int a, double b) وvoid f(double a, int b) معًا في صنف واحد. :: نعم (قائمتا المعاملات مختلفتان)
+في Java، ناتج System.out.print(f(f(1))) حيث static int f(int x) { return x * x + 1; }. :: 5
+في Java، ناتج System.out.print(f(3) + f(0)) حيث static int f(int x) { return x * x + 1; }. :: 11
+في Java، ناتج p(3) حيث static void p(int n) { if (n > 0) { System.out.print(n); p(n - 1); } }. :: 321
+في Java، عدد سجلات التنشيط في مكدس الاستدعاءات بينما ينفذ main الاستدعاء max(i, j). :: 2
+في Java، المتغيرات المخزنة في سجل تنشيط max في تتبع مكدس الاستدعاءات في الشرائح. :: num1 وnum2 وresult
+في Java، المتغيرات المخزنة في سجل تنشيط main في تتبع مكدس الاستدعاءات في الشرائح. :: i وj وk (وargs)
+في Java، القيمة المسندة إلى k في تتبع مكدس الاستدعاءات في الشرائح، حيث i = 5 وj = 2 وk = max(i, j). :: 5
+في Java، ناتج int x = 1; System.out.print(x + " " + inc(x) + " " + x); حيث inc(int n) يعيد n + 1. :: 1 2 1
+في Java، ناتج System.out.print(toChar(66)) حيث static char toChar(int n) { return (char) n; }. :: B
+في Java، آخر حرف أبجدي يمكن أن يعيده getRandomUpperCaseLetter(). :: Z
+في Java، المشكلة في static void f() { { int a = 1; } System.out.print(a); }. :: خطأ ترجمة (a خارج نطاقه)
+في Java، هل يمكن لتابع واحد أن يصرّح عن int x في كتلتين شقيقتين غير متداخلتين. :: نعم
+في Java، ناتج System.out.print(avg(3, 4)) حيث static double avg(int a, int b) { return (a + b) / 2; }. :: 3.0
+في Java، قيمة avg(3, 4) إذا كان avg(int a, int b) يعيد (a + b) / 2.0. :: 3.5
+في Java، ناتج System.out.print(sq(2 + 3)) حيث static int sq(int n) { return n * n; }. :: 25
+في Java، ناتج System.out.print("" + sq(2) + sq(3)) حيث sq(n) يعيد n * n. :: 49
+في Java، ناتج System.out.print(sq(2) + sq(3) + "") حيث sq(n) يعيد n * n. :: 13
+في Java، مصطلح التوابع البسيطة المؤقتة التي تُكتب أولًا عند بناء البرنامج من الأعلى إلى الأسفل. :: توابع مؤقتة بديلة (Stubs)
+في Java، الطريقتان لتنفيذ تصميم صُنع بالتحسين التدريجي. :: من الأعلى إلى الأسفل ومن الأسفل إلى الأعلى (Top-down وBottom-up)
+في Java، عدد سجلات التنشيط في مكدس الاستدعاءات عندما يستدعي main التابع a، ويستدعي a التابع b، وb قيد التنفيذ. :: 3
+في Java، قيمة count("banana", 'a') لتابع يعد مرات ظهور محرف في سلسلة نصية. :: 3
+في Java، القيمة العشرية للعدد الست عشري 3E8. :: 1000
+في Java، عدد التواقيع المختلفة بين void f(int a) وvoid f(int b) وvoid f(double a). :: 2
+في Java، ناتج System.out.print(sub(sub(10, 3), 2)) حيث sub(int a, int b) يعيد a - b. :: 5
+في Java، المحرف الذي يعيده getRandomCharacter('a', 'a') دائمًا. :: 'a'
+في Java، ناتج System.out.print(isPrime(1)) لتابع مكتوب بشكل صحيح لاختبار الأعداد الأولية. :: false
+في ترويسة تابع Java هذه، ما الجزء المعلَّم بالحرف D؟ {img:java-header.svg} :: المعاملات الشكلية (قائمة المعاملات)
+## 400
+في Java، القيمة العشرية للعدد الست عشري 1000. :: 4096
+في Java، القيمة العشرية للعدد الست عشري C0DE. :: 49374
+في Java، القيمة العشرية للعدد الست عشري FACE. :: 64206
+في Java، نتيجة تابع Pay في الشرائح لأجر 15 و60 ساعة. :: 1050.0
+في Java، النتيجة المطبوعة لتابع Pay في الشرائح، حيث يُخزن حاصل ضرب int x في int y في double، لأجر 7 و40 ساعة. :: 280.0
+في Java، أي نسخة محمّلة تُنفذ لـ m(5) مع وجود m(double x) وm(Integer x). :: m(double x) (التوسيع يسبق التغليف boxing)
+في Java، أي نسخة محمّلة تُنفذ لـ m(5, 5) مع وجود m(int a, double b) وm(double a, double b). :: m(int a, double b) (الأكثر تحديدًا)
+في Java، ناتج System.out.print(f(f(3))) حيث static int f(int n) { int r = 0; for (int i = 1; i <= n; i++) r += i; return r; }. :: 21
+في Java، ناتج int a = 1; int b = m(a); System.out.print(a + " " + b); حيث static int m(int a) { a += 5; return a * 2; }. :: 1 12
+في Java، ناتج int x = 5; m(x); System.out.print(x); حيث static void m(int x) { x = 10; System.out.print(x); }. :: 105
+في Java، عدد مرات طباعة "Hi" في for (int i = 1; i <= 3; i++) hi(i); حيث hi(n) يطبع "Hi" عدد n من المرات. :: 6
+في Java، ناتج System.out.print(g(g(g(7)))) حيث static int g(int n) { return n % 2 == 0 ? n / 2 : 3 * n + 1; }. :: 34
+في Java، ناتج System.out.print(isEven(-4) + " " + isEven(-3)) حيث isEven(n) يعيد n % 2 == 0. :: true false
+في Java، قيمة isOdd(-3) حيث static boolean isOdd(int n) { return n % 2 == 1; }. :: false (-3 % 2 تساوي -1)
+في Java، أكبر قيمة يمكن أن يعطيها (int)(Math.random() * 100) + 50. :: 149
+في Java، مدى قيم int للتعبير (int)(ch1 + Math.random() * (ch2 - ch1 + 1)) عندما ch1 = 'a', ch2 = 'c'. :: من 97 إلى 99
+في Java، هل يُترجم max(1, 2) عندما لا يُصرّح إلا عن max(int num1, double num2). :: نعم (يوسَّع 2 إلى double)
+في Java، ناتج System.out.println(max(1, 2)) عندما لا يُصرّح إلا عن double max(int num1, double num2). :: 2.0
+في Java، ناتج int x = 2; x = twice(x) + twice(x); System.out.print(x); حيث twice(n) يعيد 2 * n. :: 8
+في Java، ناتج System.out.print(next() + next() * next()) حيث next() يعيد ++counter وcounter يبدأ من 0. :: 7
+في Java، ناتج System.out.print(next() - next()) حيث next() يعيد ++counter وcounter يبدأ من 0. :: -1
+في Java، القيمة العشرية للعدد الست عشري 1A3. :: 419
+في Java، القيمة الجارية بعد معالجة "AB" عندما تحول طريقة Horner في الشرائح العدد الست عشري ABCD. :: 171
+في Java، القيمة الجارية بعد معالجة "ABC" عندما تحول طريقة Horner في الشرائح العدد الست عشري ABCD. :: 2748
+في Java، ناتج System.out.print(half(7)) حيث static double half(int n) { return n / 2; }. :: 3.0
+في Java، ناتج System.out.print(half(7.9)) حيث static int half(double d) { return (int) d / 2; }. :: 3
+في Java، ناتج show('A') مع show(double d) الذي يطبع "double" وshow(int i) الذي يطبع "int". :: int
+في Java، ناتج show(5L) مع show(double d) الذي يطبع "double" وshow(int i) الذي يطبع "int". :: double
+في Java، ناتج show(5.0f) مع show(double d) الذي يطبع "double" وshow(int i) الذي يطبع "int". :: double
+في Java، عدد التواقيع المختلفة بين f(int a, int b) وf(int x, int y) وf(int a, double b) وf(double a, int b). :: 3
+في Java، ناتج System.out.print(f(f(1, 2), 3)) حيث static int f(int a, int b) { return a * 10 + b; }. :: 123
+في Java، ناتج System.out.print(f(5)) حيث static int f(int n) { if (n <= 1) return 1; return n * f(n - 1); }. :: 120
+في Java، ناتج int i = 0; System.out.print(add(i++, i++)); حيث add(a, b) يعيد a + b. :: 1
+في Java، ناتج int i = 5; System.out.print(sub(i, ++i)); حيث sub(a, b) يعيد a - b. :: -1
+في Java، الراتب الذي يطبعه برنامج Pay في الشرائح لأجر 10 و44 ساعة. :: 460.0
+في Java، نتيجة استدعاء Pay(10.5, 40) لتابع الشرائح Pay(int x, int y). :: خطأ ترجمة (لا يمكن تمرير double إلى معامل int)
+في Java، ناتج System.out.print(Pay('A', 1)) لتابع الشرائح Pay(int x, int y). :: 65.0
+في Java، عدد سجلات التنشيط في المكدس عند أعمق نقطة عندما يستدعي main التابع f(4)، ويستدعي f(n) التابع f(n - 1) حتى يصبح n صفرًا. :: 6
+في Java، الخطأ الذي يُرمى عندما يظل تابع يستدعي نفسه ولا يتوقف أبدًا. :: StackOverflowError
+في Java، ناتج int n = 1; m(n); m(n); System.out.print(n); حيث static void m(int n) { n++; System.out.print(n); }. :: 221
+في Java، ناتج int n = 1; n = m(n); n = m(n); System.out.print(n); حيث static int m(int n) { return ++n; }. :: 3
+في Java، قيمة Character.toUpperCase('b') - 'A' + 10، وتُستخدم في تابع تحويل ست عشري. :: 11
+في Java، قيمة Integer.parseInt("FF", 16). :: 255
+في Java، قيمة Integer.toHexString(255). :: ff
+في Java، قيمة Integer.toHexString(43981). :: abcd
+في Java، هل يحتفظ المتغير المحلي لتابع بقيمته بين استدعاءين لذلك التابع. :: لا (يُنشأ من جديد في كل استدعاء)
+في Java، عدد المحارف المختلفة التي يمكن أن يعيدها getRandomLowerCaseLetter(). :: 26
+في Java، عدد المحارف المختلفة التي يمكن أن يعيدها getRandomCharacter('0', '9'). :: 10
+في Java، ناتج int a = 4; f(a); System.out.print(a); حيث static int f(int x) { x = x * 2; return x; }. :: 4
+في Java، قيمة Pay(x, y) عندما x = 9 وy = 41 في تابع Pay في الشرائح. :: 373.5
+## 500
+في Java، سبب كون max(1, 2) خطأ ترجمة عند وجود max(int, double) وmax(double, int) معًا. :: لا يوجد تابع أكثر تحديدًا من الآخر
+في Java، أي نسخة محمّلة تُنفذ لـ m(5) مع وجود m(long x) وm(Integer x). :: m(long x)
+في Java، أي نسخة محمّلة تُنفذ لـ m(5) مع وجود m(Object x) وm(double x). :: m(double x)
+في Java، أي نسخة محمّلة تُنفذ لـ m(5) مع وجود m(Integer x) وm(int... x). :: m(Integer x) (يُجرَّب التغليف قبل varargs)
+في Java، أي نسخة محمّلة تُنفذ لـ m(null) مع وجود m(String s) وm(Object o). :: m(String s) (الأكثر تحديدًا)
+في Java، نتيجة m(null) مع وجود m(String s) وm(Integer i). :: خطأ ترجمة (استدعاء ملتبس)
+في Java، قيمة f(-2) حيث static int f(int n) { while (true) { if (n > 0) return n; n++; } }. :: 1 (يُترجم، لأن while (true) لا تنتهي إلى ما بعدها)
+في Java، هل يُترجم static int f(boolean b) { if (b) return 1; if (!b) return 0; }. :: لا (جملة return مفقودة)
+في Java، ناتج System.out.print(f(9876)) حيث static int f(int n) { return n == 0 ? 0 : n % 10 + f(n / 10); }. :: 30
+في Java، ناتج System.out.print(bin(19)) حيث static String bin(int n) { return n < 2 ? "" + n : bin(n / 2) + n % 2; }. :: 10011
+في Java، ناتج System.out.print(f() * f() - f()) حيث static int f() { c += 2; return c; } وc يبدأ من 0. :: 2
+في Java، ناتج System.out.print(a(1) + a(2)) حيث static int a(int x) { System.out.print("a"); return x; }. :: aa3
+في Java، ناتج if (f() && t()) System.out.print("!"); حيث f() يطبع F ويعيد false، وt() يطبع T ويعيد true. :: F
+في Java، ناتج if (t() || f()) System.out.print("!"); حيث t() يطبع T ويعيد true، وf() يطبع F ويعيد false. :: T!
+في Java، القيمة العشرية للعدد الست عشري 7FFFFFFF. :: 2147483647 (Integer.MAX_VALUE)
+في Java، نتيجة Integer.parseInt("FFFFFFFF", 16). :: NumberFormatException (أكبر من أن يتسع في int)
+في Java، قيمة (int) Long.parseLong("FFFFFFFF", 16). :: -1
+في Java، نتيجة تابع Pay في الشرائح لأجر 3 و43 ساعة. :: 133.5
+في Java، نتيجة تابع Pay في الشرائح لأجر 10 و-5 ساعات. :: -50.0
+في Java، ناتج System.out.print(Pay(100000000, 40)) لتابع Pay في الشرائح، الذي يحسب p = x*y بأعداد int. :: -2.94967296E8 (فيض int)
+في Java، ناتج String t = "Hi"; m(t); System.out.print(t); حيث static void m(String s) { s = s + "!"; }. :: Hi
+في Java، ناتج StringBuilder sb = new StringBuilder("Hi"); m(sb); System.out.print(sb); حيث m يُلحق "!". :: Hi!
+في Java، عدد سجلات التنشيط عند أعمق نقطة عندما يستدعي main التابع fib(4) الساذج، حيث fib(n) = fib(n - 1) + fib(n - 2) والحالة الأساسية n < 2. :: 5
+في Java، العدد الكلي لاستدعاءات fib التي ينفذها fib(5) التعاودي الساذج، مع عدّ الاستدعاء الأول. :: 15
+في Java، ناتج System.out.print(f(100)) حيث static int f(int n) { if (n == 0) return 0; return f(n - 1) + n; }. :: 5050
+في Java، ناتج pr(3); pr(3L); pr(3f); حيث pr(int) يطبع I وpr(long) يطبع L وpr(double) يطبع D. :: ILD
+في Java، ناتج pr('3'); pr((byte) 3); pr(3.0); حيث pr(int) يطبع I وpr(long) يطبع L وpr(double) يطبع D. :: IID
+في Java، ناتج System.out.println(Math.max(1, 2.0)). :: 2.0
+في Java، ناتج System.out.print(m(5 / 2) + m(5 / 2.0)) حيث int m(int x) وdouble m(double x) كلاهما يعيد x. :: 4.5
+في Java، المحارف التي يمكن أن ينتجها (char)('a' + Math.random() * ('z' - 'a')) مع نسيان + 1. :: من 'a' إلى 'y' (لا يظهر 'z' أبدًا)
+في Java، ناتج f(); System.out.print(x); حيث static int x = 10; وstatic void f() { int x = 5; x++; }. :: 10
+في Java، هل يُترجم static void f() { int x = 1; { int x = 2; } }. :: لا (أُعيد التصريح عن x في كتلة متداخلة)
+في Java، هل يُترجم static void f() { { int x = 1; } int x = 2; }. :: نعم (x الأول خرج من نطاقه)
+في Java، هل يُترجم static void f() { for (int i = 0; i < 3; i++) { } int i = 5; }. :: نعم
+في Java، هل يُترجم static void f() { int i = 5; for (int i = 0; i < 3; i++) { } }. :: لا (i معرّف مسبقًا)
+في Java، ناتج System.out.print(f(5)) حيث static int f(int x) { return x++; }. :: 5
+في Java، ناتج System.out.print(f(5)) حيث static int f(int x) { return x++ + ++x; }. :: 12
+في Java، عدد مرات طباعة "x" لـ p(3) حيث static void p(int n) { if (n <= 0) return; System.out.print("x"); p(n - 1); p(n - 1); }. :: 7
+في Java، ناتج p(3) حيث static void p(int n) { if (n > 0) { p(n - 1); System.out.print(n); } }. :: 123
+في Java، ناتج p(3) حيث static void p(int n) { if (n > 0) { System.out.print(n); p(n - 2); System.out.print(n); } }. :: 3113
+في Java، قيمة Integer.toHexString(65535). :: ffff
+في Java، قيمة Integer.toHexString(-1). :: ffffffff
+في Java، هل يمكن أن يوجد int f(int a) وint f(final int a) معًا في صنف واحد. :: لا (لهما التوقيع نفسه)
+في Java، ناتج System.out.print(f(2)) مع static long f(long x) { return x * 10; } وstatic int f(double x) { return 1; }. :: 20
+في Java، ناتج System.out.print(next('z')) حيث static char next(char c) { return (char)(c + 1); }. :: {
+في Java، ناتج System.out.print(next('A') + next('B')) حيث next(char c) يعيد (char)(c + 1). :: 133
+في Java، ناتج System.out.print("" + next('A') + next('B')) حيث next(char c) يعيد (char)(c + 1). :: BC
+في Java، القيمة التي يعيدها تابع تحويل من الست عشري إلى العشري للسلسلة "FFF". :: 4095
+في Java، يوم الأسبوع الموافق January 1, 1800 (الأول من يناير 1800)، وهو تاريخ البداية الذي يعد منه PrintCalendar في الكتاب. :: الأربعاء
+في Java، اختبار السنة الكبيسة المستخدم في دراسة حالة PrintCalendar. :: year % 400 == 0 || (year % 4 == 0 && year % 100 != 0)
+في Java، الرقم الذي تعالجه حلقة Horner من اليسار إلى اليمين أولًا عند تحويل العدد الست عشري "ABCD". :: A (الرقم الأيسر)

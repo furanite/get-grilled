@@ -1,0 +1,257 @@
+# Urdu for geen2211-3python-2-operators.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Python: آپریٹرز
+## 100
+Python میں حقیقی تقسیم (true division) کا آپریٹر، جو ہمیشہ float دیتا ہے۔ :: /
+Python میں floor division کا آپریٹر، جو کسر کو چھوڑ دیتا ہے۔ :: //
+Python کا وہ آپریٹر جو تقسیم کا باقی (remainder) دیتا ہے۔ :: %
+Python کا وہ آپریٹر جو کسی عدد کو طاقت (power) دیتا ہے۔ :: **
+Python کا وہ آپریٹر جو جانچتا ہے کہ دو قدریں برابر ہیں۔ :: ==
+Python کا وہ آپریٹر جو جانچتا ہے کہ دو قدریں برابر نہیں ہیں۔ :: !=
+Python کا وہ آپریٹر جو variable میں قدر محفوظ کرتا ہے۔ :: =
+Python کا وہ منطقی آپریٹر جو صرف تب True ہوتا ہے جب دونوں اطراف True ہوں۔ :: and
+Python کا وہ منطقی آپریٹر جو تب True ہوتا ہے جب کم از کم ایک طرف True ہو۔ :: or
+Python کا وہ منطقی آپریٹر جو Boolean قدر کو الٹ دیتا ہے۔ :: not
+Python کورس میں آپریٹرز کے چار خاندان: arithmetic، assignment، relational اور یہ۔ :: منطقی (Logical)
+Python آپریٹرز کا وہ خاندان جس میں < > <= >= == != شامل ہیں۔ :: Relational (موازنہ)
+Python آپریٹرز کا وہ خاندان جس میں + - * / // % ** شامل ہیں۔ :: حسابی (Arithmetic)
+Python آپریٹرز کا وہ خاندان جس میں = += -= *= /= شامل ہیں۔ :: Assignment (تفویض)
+وہ Python ماڈیول جسے import کر کے sqrt، pi اور floor ملتے ہیں۔ :: math
+وہ Python بیان جو math ماڈیول کے فنکشن قابلِ استعمال بناتا ہے۔ :: import math
+Python میں x میں 1 جمع کرنے والا بیان، کیونکہ اس میں ++ آپریٹر نہیں ہے۔ :: x += 1
+کسی قدر کو ایک type سے دوسری میں بدلنا، جیسے int(x) سے۔ :: Casting (type conversion)
+Python میں کسی expression میں آپریٹرز کے حساب کی ترتیب کو یہ کہتے ہیں۔ :: Precedence (ترجیح)
+Python کے موازنے ہمیشہ کیا واپس کرتے ہیں؟ :: True یا False (ایک bool)
+Python میں اس کی قدر: 13 + 5 :: 18
+Python میں اس کی قدر: 13 - 5 :: 8
+Python میں اس کی قدر: 13 * 5 :: 65
+Python میں اس کی قدر: 13 / 5 :: 2.6
+Python میں اس کی قدر: 13 // 5 :: 2
+Python میں اس کی قدر: 13 % 5 :: 3
+Python میں اس کی قدر: 13 ** 2 :: 169
+Python میں اس کی قدر: 7 / 2 :: 3.5
+Python میں اس کی قدر: 7 // 2 :: 3
+Python میں اس کی قدر: 10 % 3 :: 1
+Python میں اس کی قدر: 2 ** 3 :: 8
+Python میں اس کی قدر: 10 > 20 :: False
+Python میں اس کی قدر: 25 < 35.5 :: True
+Python میں اس کی قدر: 12 >= 12 :: True
+Python میں اس کی قدر: 32 != 21 :: True
+Python میں اس کا نتیجہ: True and False :: False
+Python میں اس کا نتیجہ: True or False :: True
+Python میں اس کا نتیجہ: not True :: False
+Python میں اس کی قدر: not False :: True
+Python میں اس کی قدر: False or False :: False
+Python میں اس کی قدر: int("42") :: 42
+Python میں اس کی قدر: float(3) :: 3.0
+Python میں اس کی قدر: str(99) :: '99' (متن 99)
+Python میں اس کی قدر: int(3.9) :: 3
+import math کے بعد، Python میں اس کی قدر: math.sqrt(900) :: 30.0
+import math کے بعد، Python میں اس کی قدر: math.ceil(4.1) :: 5
+import math کے بعد، Python میں اس کی قدر: math.floor(4.9) :: 4
+Python میں 3.14159... کے لیے math ماڈیول کا constant۔ :: math.pi
+Python میں وہ آپریٹر جو غلطی سے قدر تفویض کر دیتا ہے جب آپ == سے موازنہ کرنا چاہتے تھے۔ :: = (ایک برابر کا نشان)
+Python کے math ماڈیول کے trig فنکشن زاویے کی کس اکائی کی توقع کرتے ہیں؟ :: ریڈین (Radians)
+## 200
+Python میں اس کی قدر: 2 + 3 * 4 :: 14
+Python میں اس کی قدر: (2 + 3) * 4 :: 20
+Python میں اس کی قدر: 2 + 3 * 4 ** 2 :: 50
+Python میں اس کی قدر: 10 - 4 - 3 :: 3
+Python میں اس کی قدر: 20 / 4 / 5 :: 1.0
+Python میں اس کی قدر: 8 / 2 :: 4.0
+Python میں اس کی قدر: 9 // 2 :: 4
+Python میں اس کی قدر: 9 % 2 :: 1
+Python میں اس کی قدر: 8 % 2 :: 0
+Python میں اس کی قدر: 3 % 7 :: 3
+Python میں اس کی قدر: 7 / 2 + 7 // 2 :: 6.5
+Python میں اس کی قدر: 10 ** 0 :: 1
+Python میں اس کی قدر: 4 ** 0.5 :: 2.0
+import math کے بعد، Python میں اس کی قدر: math.pow(2, 10) :: 1024.0
+import math کے بعد، Python میں اس کی قدر: math.fabs(-7) :: 7.0
+import math کے بعد، Python میں اس کی قدر: math.sqrt(16) :: 4.0
+import math کے بعد، Python میں اس کی قدر: math.ceil(4.0) :: 4
+import math کے بعد، Python میں اس کی قدر: math.floor(7.9) :: 7
+import math کے بعد، Python میں اس کی قدر: math.ceil(7.1) :: 8
+import math کے بعد، Python میں اس کی قدر: math.sqrt(49) :: 7.0
+Python میں اس کی قدر: 3 == 3 and 4 != 4 :: False
+Python میں اس کی قدر: 5 <= 4 :: False
+Python میں اس کی قدر: 0 < 5 < 100 :: True
+Python میں اس کی قدر: 0 < 150 < 100 :: False
+Python میں اس کی قدر: True and True :: True
+Python میں اس کی قدر: not (3 > 2) :: False
+Python میں اس کی قدر: 5 > 3 and 2 > 4 :: False
+Python میں اس کی قدر: 5 > 3 or 2 > 4 :: True
+Python میں اس کی قدر: int("7") + 3 :: 10
+Python میں اس کی قدر: str(7) + "3" :: '73'
+Python میں اس کی قدر: float("2.5") * 2 :: 5.0
+Python میں اس کی قدر: int(7.99) :: 7
+Python میں یہ کوڈ چلنے کے بعد total کی قدر: total = 0، پھر total += 5، پھر total += 5 :: 10
+Python میں یہ کوڈ چلنے کے بعد count کی قدر: count = 10، پھر count -= 1 :: 9
+Python میں یہ کوڈ چلنے کے بعد x کی قدر: x = 4، پھر x *= 3 :: 12
+Python میں یہ کوڈ چلنے کے بعد x کی قدر: x = 9، پھر x /= 3 :: 3.0
+Python میں یہ کوڈ چلنے کے بعد x کی قدر: x = 17، پھر x %= 5 :: 2
+Python میں یہ کوڈ چلنے کے بعد x کی قدر: x = 17، پھر x -= 5 :: 12
+Python میں یہ کوڈ چلنے کے بعد x کی قدر: x = 3، پھر x *= x :: 9
+Python میں total += 5 کو لمبے طریقے سے لکھیں۔ :: total = total + 5
+Python میں وہ augmented assignment جو price کو 1.15 سے ضرب دے کر 15% بڑھاتا ہے۔ :: price *= 1.15
+Python میں expression کی سب سے زیادہ ترجیح والی چیز، ** سے بھی اوپر۔ :: قوسین (Parentheses) ( )
+Python کے منطقی آپریٹرز میں سب سے زیادہ ترجیح والا۔ :: not
+Python کے منطقی آپریٹرز میں سب سے کم ترجیح والا۔ :: or
+Python میں ** کے سوا ایک ہی ترجیحی سطح کے آپریٹرز اس سمت میں چلتے ہیں۔ :: بائیں سے دائیں
+Python میں ترجیح کے بارے میں شک ہو تو کورس کا مشورہ۔ :: قوسین (parentheses) لگا دیں
+Python میں math ماڈیول کا وہ فنکشن جو e کی طاقت x نکالتا ہے۔ :: math.exp
+Python میں math کا وہ فنکشن جو مطلق قدر (absolute value) کو float کی شکل میں دیتا ہے۔ :: math.fabs
+Python میں متن "abc" کو int() سے cast کرنے کی کوشش پر کیا ہوتا ہے؟ :: ناکام ہو جاتا ہے: "abc" جیسا متن عدد نہیں بن سکتا
+Python میں input فنکشن متن واپس کرتا ہے، اس لیے اس کے ساتھ اکثر یہ تبدیلی درکار ہوتی ہے۔ :: int() یا float() سے Casting
+## 300
+Python میں اس کی قدر: 47 // 5 :: 9
+Python میں اس کی قدر: 47 % 5 :: 2
+Python میں اس کی قدر: 2 ** 3 * 2 :: 16
+Python میں اس کی قدر: 90 // 4 % 5 :: 2
+Python میں اس کی قدر: int(-7 / 2) :: -3
+Python میں اس کی قدر: 5 + 2 * 3 ** 2 :: 23
+Python میں اس کی قدر: (2 ** 3) ** 2 :: 64
+Python میں اس کی قدر: 4 ** 2 / 8 :: 2.0
+Python میں اس کی قدر: (-2) ** 2 :: 4
+Python میں اس کی قدر: 100 / 10 / 2 :: 5.0
+Python میں اس کی قدر: 100 // 10 // 3 :: 3
+Python میں اس کی قدر: 2 * 3 % 4 :: 2
+Python میں اس کی قدر: 2 * (3 % 4) :: 6
+Python میں اس کی قدر: 17 % 5 * 2 :: 4
+Python میں اس کی قدر: 10 - 2 * 3 + 4 :: 8
+Python میں اس کی قدر: 1 + 2 * 3 ** 2 :: 19
+Python میں اس کی قدر: (1 + 2) * 3 ** 2 :: 27
+Python میں اس کی قدر: 6 / 2 * 3 :: 9.0
+Python میں اس کی قدر: 6 / (2 * 3) :: 1.0
+Python میں اس کی قدر: 8 // 3 * 3 + 8 % 3 :: 8
+Python میں 47 // 10 اور 47 % 10 کی قدریں، یعنی 47 کے دہائی اور اکائی کے ہندسے۔ :: 4 اور 7
+Python میں 365 // 7 کی قدر، یعنی ایک سال میں مکمل ہفتوں کی تعداد۔ :: 52
+Python میں 365 % 7 کی قدر، یعنی مکمل ہفتوں کے بعد بچ جانے والے دن۔ :: 1
+Python میں // سے حساب کریں: 100 اشیاء سے 12 والے کتنے مکمل ڈبے بنیں گے؟ :: 8
+Python میں 125 // 60 کی قدر، یعنی 125 منٹ کو پورے گھنٹوں میں بدلنا۔ :: 2
+Python میں 125 % 60 کی قدر، یعنی پورے گھنٹوں کے بعد بچ جانے والے منٹ۔ :: 5
+Python میں اس کی قدر: 1234 % 10 :: 4
+Python میں اس کی قدر: 1234 // 100 % 10 :: 2
+Python میں اس کی قدر: 3 > 2 > 1 :: True
+Python میں اس کا نتیجہ: 1 < 3 > 2 :: True
+Python میں اس کی قدر: 5 == 5 == 5 :: True
+Python میں اس کی قدر: 2 != 3 != 2 :: True
+Python میں اس کی قدر: not 5 > 3 :: False
+Python میں اس کی قدر: True or False and False :: True
+Python میں اس کی قدر: (True or False) and False :: False
+Python میں اس کی قدر: not True or True :: True
+Python میں اس کی قدر: not (True or True) :: False
+Python میں اس کی قدر: 3 + 2 > 4 and 10 % 2 == 0 :: True
+Python میں day = 7 ہو تو day == 6 or day == 7 کی قدر۔ :: True
+Python میں age = 25 اور has_id = False ہو تو age >= 21 and has_id کی قدر۔ :: False
+Python میں math.sqrt((3 - 2) ** 2 + (4 - 7) ** 2) کی قدر، 4 اعشاری مقامات تک۔ :: 3.1623
+import math کے بعد، Python میں اس کی قدر: math.sqrt(3 ** 2 + 4 ** 2) :: 5.0
+import math کے بعد، Python میں اس کی قدر: math.sin(0) :: 0.0
+import math کے بعد، Python میں اس کی قدر: math.cos(0) :: 1.0
+import math کے بعد، Python میں اس کی قدر: math.log(1) :: 0.0
+import math کے بعد، Python میں اس کی قدر: math.exp(0) :: 1.0
+import math کے بعد، Python میں اس کی قدر: math.sqrt(2 ** 6) :: 8.0
+import math کے بعد، Python میں اس کی قدر: math.pow(3, 4) :: 81.0
+import math کے بعد، Python میں اس کی قدر: math.floor(9.99) + math.ceil(0.01) :: 10
+import math کے بعد، Python میں اس کی قدر: math.tan(0) :: 0.0
+## 400
+Python میں اس کی قدر: 2 * 3 ** 2 - 4 // 3 :: 17
+Python میں اس کی قدر: 9 ** 0.5 * 2 :: 6.0
+Python میں اس کی قدر: 9 ** 0.5 + 16 ** 0.5 :: 7.0
+Python میں اس کی قدر: 10 % 3 ** 2 :: 1
+Python میں اس کی قدر: 10 - 3 ** 2 + 4 :: 5
+Python میں اس کی قدر: 7 // 2 * 2 + 7 % 2 :: 7
+Python میں اس کی قدر: 5 - 3 - 2 ** 2 :: -2
+Python میں اس کی قدر: 2 * 3 ** 2 // 4 :: 4
+Python میں اس کی قدر: 20 // 3 % 4 :: 2
+Python میں اس کی قدر: 20 % 6 // 2 :: 1
+Python میں اس کی قدر: 4 + 4 / 4 - 4 :: 1.0
+Python میں اس کی قدر: 7 // 2 + 7 % 2 * 10 :: 13
+Python میں اس کی قدر: 15 % 4 ** 2 :: 15
+Python میں اس کی قدر: 100 // 7 % 3 * 2 :: 4
+Python میں اس کی قدر: 10 / 4 == 10 // 4 :: False
+Python میں اس کی قدر: 7 / 2 == 7 // 2 + 0.5 :: True
+Python میں اس کی قدر: 3 + 4 > 6 and not 2 > 5 :: True
+Python میں اس کی قدر: not 4 > 3 or 2 + 2 == 4 :: True
+Python میں اس کی قدر: 1 < 2 and 3 < 2 or 5 > 4 :: True
+Python میں اس کی قدر: int(-3.9) :: -3
+import math کے بعد، Python میں اس کی قدر: math.floor(2.5) + math.ceil(2.5) :: 5
+Python میں اس کی قدر: int(9.99) + int(0.99) :: 9
+Python میں اس کی قدر: int("12") + float("0.5") :: 12.5
+Python میں اس کی قدر: float("3") + int(2.7) :: 5.0
+Python میں اس کی قدر: str(2 + 3) + str(4) :: '54'
+Python میں اس کی قدر: int(str(2) + str(3)) * 2 :: 46
+Python میں اس کی قدر: str(10) + str(5) + str(10 + 5) :: '10515'
+Python میں اس کی قدر: float(str(3) + "." + str(5)) * 2 :: 7.0
+Python میں اس کی قدر: int(7 / 2) + 7 // 2 :: 6
+Python میں اس کی قدر: int(float("8.9")) :: 8
+Python میں اس کی قدر: not (5 != 5) and 3 >= 3 :: True
+Python میں اس کی قدر: 0 < 50 < 100 and 50 % 2 == 0 :: True
+Python میں اس کی قدر: not True and False :: False
+Python میں اس کی قدر: False or not False and True :: True
+Python میں یہ کوڈ چلنے کے بعد x کی قدر: x = 10، پھر x -= 3، پھر x *= 2 :: 14
+Python میں یہ کوڈ چلنے کے بعد x کی قدر: x = 7، پھر x %= 4، پھر x *= 5 :: 15
+Python میں یہ کوڈ چلنے کے بعد x کی قدر: x = 5، پھر x += x * 2 :: 15
+Python میں یہ کوڈ چلنے کے بعد x کی قدر: x = 2، پھر x += 3، پھر x *= x :: 25
+Python میں یہ کوڈ چلنے کے بعد x کی قدر: x = 1، پھر x /= 2، پھر x += 1 :: 1.5
+Python میں a, b, c, d = 1, 4, 2, 2 ہو تو a + b / c / d * 10 * 5 - b کی قدر۔ :: 47.0
+Python میں P = 1000، N = 3، R = 5 کے لیے سادہ سود P*N*R/100۔ :: 150.0
+import math کے بعد، Python میں اس کی قدر: math.ceil(7 / 2) :: 4
+import math کے بعد، Python میں اس کی قدر: math.floor(7 / 2) + math.ceil(7 / 2) :: 7
+import math کے بعد، Python میں اس کی قدر: math.sqrt(16) * math.pow(2, 2) :: 16.0
+import math کے بعد، Python میں اس کی قدر: math.ceil(math.sqrt(10)) :: 4
+import math کے بعد، Python میں اس کی قدر: math.floor(math.pi) :: 3
+import math کے بعد، Python میں اس کی قدر: math.floor(math.sqrt(50)) :: 7
+import math کے بعد، Python میں اس کی قدر: math.fabs(3 - 10) :: 7.0
+import math کے بعد، Python میں اس کی قدر: math.pow(10, 3) / 4 :: 250.0
+Python میں (0, 0) سے (6, 8) تک فاصلہ، جو import math کے بعد math.sqrt((6 - 0) ** 2 + (8 - 0) ** 2) سے نکالا گیا۔ :: 10.0
+## 500
+Python میں اس کی قدر: 2 + 3 * 4 ** 2 // 5 % 7 :: 4
+Python میں اس کی قدر: (2 + 3) * 4 ** 2 // (5 % 7) :: 16
+Python میں اس کی قدر: 100 / 4 / 5 * 2 :: 10.0
+Python میں اس کی قدر: 7 + 8 % 3 * 2 ** 3 :: 23
+Python میں اس کی قدر: 60 // 7 * 7 + 60 % 7 :: 60
+Python میں اس کی قدر: 2 ** 2 * 3 ** 2 :: 36
+Python میں اس کی قدر: 81 ** 0.5 / 3 ** 2 :: 1.0
+Python میں اس کی قدر: (1 + 2) ** 2 // 4 * 4 :: 8
+Python میں اس کی قدر: 100 - 25 * 3 % 4 :: 97
+Python میں اس کی قدر: 5 + 4 * 3 // 2 ** 2 - 1 :: 7
+Python میں اس کی قدر: (5 + 4) * 3 // (2 ** 2 - 1) :: 9
+Python میں اس کی قدر: 1 / 2 / 2 * 4 ** 0.5 :: 0.5
+Python میں اس کی قدر: 3 * 3 ** 3 % 10 // 2 :: 0
+Python میں اس کی قدر: 3 > 2 and 2 > 1 or 1 > 2 and 0 > 1 :: True
+Python میں اس کی قدر: not (3 > 2 and 2 > 1) or 5 != 5 :: False
+Python میں اس کی قدر: not 2 + 3 == 5 and 4 > 1 :: False
+Python میں اس کی قدر: 10 > 5 > 2 and not 10 > 20 > 5 :: True
+Python میں اس کی قدر: 0 < 7 % 3 < 2 :: True
+Python میں اس کی قدر: (1 < 2) == True :: True
+Python میں اس کا نتیجہ: not 1 == 2 :: True
+Python میں اس کی قدر: not 1 + 1 == 2 :: False
+Python میں اس کی قدر: 2 ** 3 > 3 ** 2 or 15 // 4 == 3 :: True
+Python میں یہ کوڈ چلنے کے بعد x کی قدر: x = 10، پھر x -= 4، پھر x *= 2، پھر x %= 5 :: 2
+Python میں یہ کوڈ چلنے کے بعد x کی قدر: x = 5، پھر x /= 2، پھر x *= 4 :: 10.0
+Python میں یہ کوڈ چلنے کے بعد total کی قدر: total = 100، پھر total -= 30، پھر total *= 1.5 :: 105.0
+Python میں یہ کوڈ چلنے کے بعد price کی قدر: price = 80، پھر price *= 1.5، پھر price -= 20 :: 100.0
+Python میں اس کی قدر: int("7") * float("1.5") + int(2.9) :: 12.5
+Python میں اس کی قدر: str(int(3.99)) + str(float(2)) :: '32.0'
+Python میں اس کی قدر: int(str(12) + str(34)) // 100 :: 12
+Python میں اس کی قدر: float(str(7) + "5") / 10 :: 7.5
+Python میں اس کی قدر: int(int("98") / 10) + 98 % 10 :: 17
+Python میں اس کی قدر: int(-9 / 4) :: -2
+Python میں اس کی قدر: int(-0.9) + int(0.9) :: 0
+import math کے بعد، Python میں اس کی قدر: math.ceil(10 / 4) * math.floor(10 / 4) :: 6
+import math کے بعد، Python میں اس کی قدر: math.sqrt(math.pow(5, 2) + math.pow(12, 2)) :: 13.0
+Python میں اس کی قدر: int(float("2.9") + 0.2) :: 3
+Python میں اس کی قدر: int(-0.5) :: 0
+import math کے بعد، Python میں اس کی قدر: math.floor(math.sqrt(99)) + math.ceil(math.sqrt(99)) :: 19
+import math کے بعد، Python میں اس کی قدر: math.ceil(math.pi) * math.floor(math.pi) :: 12
+Python میں نقاط (1, 1) اور (4, 5) کے لیے فاصلے کی مثال کا آؤٹ پٹ: d = math.sqrt((x1 - x2) ** 2 + (y1 - y2) ** 2)، پھر print(f"{d:.4f}") :: 5.0000
+import math کے بعد، Python میں اس کوڈ کا آؤٹ پٹ: print(f"Distance = {math.sqrt(2):.4f}") :: Distance = 1.4142
+Python میں a, b, c, d = 2, 8, 4, 2 ہو تو a + b / c / d * 10 * 5 - b کی قدر۔ :: 44.0
+Python میں P = 2500، N = 4، R = 3 کے لیے سادہ سود P*N*R/100، جو :.2f کے ساتھ print کیا جائے۔ :: 300.00
+Python میں 583 // 10 % 10 کی قدر، یعنی 583 کا دہائی والا ہندسہ۔ :: 8
+Python میں // 60 اور % 60 سے حساب کریں: 200 منٹ میں پورے گھنٹے اور بچے ہوئے منٹ۔ :: 3 اور 20
+Python میں یہ کوڈ چلنے کے بعد x کی قدر: x = 7، پھر x *= 2، پھر x %= 4، پھر x += 1 :: 3
+Python میں یہ کوڈ چلنے کے بعد x کی قدر: x = 50، پھر x /= 4، پھر x -= 0.5 :: 12.0
+Python میں اس کی قدر: (5 > 3) == (2 > 1) :: True
+Python میں اس کی قدر: not (10 // 3 == 3) or 10 % 3 == 1 :: True
+Python میں اس کی قدر: 12 >= 12 > 11 != 11 :: False

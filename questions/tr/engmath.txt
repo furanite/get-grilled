@@ -1,0 +1,547 @@
+# Turkish for engmath.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Mühendislik Matematiği
+## 100
+Değişim hızlarını ve birikimi inceleyen matematik dalı. :: Kalkülüs (diferansiyel ve integral hesap)
+Bir fonksiyonun değişim hızı. :: Türev
+Bir eğrinin altındaki alan bununla bulunur. :: İntegral (integral alma)
+x²'nin türevi. :: 2x
+Bir sabitin türevi. :: 0
+x'in türevi. :: 1
+sin x'in türevi. :: cos x
+cos x'in türevi. :: −sin x
+eˣ'in türevi. :: eˣ
+ln x'in türevi. :: 1/x
+2x dx'in integrali. :: x² + C
+Belirsiz integralin sonuna eklenen C harfi bunu ifade eder. :: İntegral sabiti
+1/x dx'in integrali. :: ln|x| + C
+π sayısının iki ondalık basamağa kadar değeri. :: 3.14
+e sayısının iki ondalık basamağa kadar değeri. :: 2.72
+144'ün karekökü. :: 12
+−1'in karekökü; mühendisler bunu j ile gösterir. :: Sanal birim (i)
+10³ olarak yazılan sayı. :: 1,000
+1000'in 10 tabanında logaritması. :: 3
+1'in doğal logaritması. :: 0
+100'ün 10 tabanında logaritması. :: 2
+Sıfırdan farklı her sayının 0. kuvveti buna eşittir. :: 1
+sin 90°'nin değeri. :: 1
+cos 0°'nin değeri. :: 1
+sin 30°'nin değeri. :: 0.5
+cos 60°'nin değeri. :: 0.5
+tan 45°'nin değeri. :: 1
+Karşı kenarın hipotenüse oranı. :: Sinüs
+Komşu kenarın hipotenüse oranı. :: Kosinüs
+Karşı kenarın komşu kenara oranı. :: Tanjant
+Dik üçgenler için a² + b² = c² teoremi. :: Pisagor teoremi
+sin²x + cos²x'in değeri. :: 1
+Tam bir çemberdeki radyan sayısı. :: 2π
+180 derece bu kadar radyana eşittir. :: π
+Yarıçapı r olan dairenin alanı. :: πr²
+Yarıçapı r olan çemberin çevresi. :: 2πr
+Yarıçapı r olan kürenin hacmi. :: (4/3)πr³
+Yarıçapı r olan kürenin yüzey alanı. :: 4πr²
+Yarıçapı r, yüksekliği h olan silindirin hacmi. :: πr²h
+Tabanı b, yüksekliği h olan üçgenin alanı. :: ½bh
+y = 3x + 2 doğrusunun eğimi. :: 3
+y = 3x + 2 doğrusunun y eksenini kestiği nokta. :: 2
+Bir doğrunun eğim-kesişim biçimi. :: y = mx + c
+İkinci dereceden denklemin kökleri bu formülle bulunur. :: İkinci derece denklem kök formülü (diskriminant formülü)
+x² − 9 = 0 denkleminin kökleri. :: 3 ve −3
+x² − 5x + 6 = 0 denkleminin kökleri. :: 2 ve 3
+Kök formülündeki b² − 4ac kısmı. :: Diskriminant
+Diskriminant negatifse kökler böyledir. :: Karmaşık (reel değil)
+y = x² grafiğinin şekli. :: Parabol
+x² + y² = r² grafiğinin şekli. :: Çember
+Sayılardan oluşan dikdörtgen biçimli dizi. :: Matris
+Satır ve sütun sayısı eşit olan matris. :: Kare matris
+Köşegeninde 1'ler, diğer yerlerde 0'lar olan matris. :: Birim matris
+Bir matrisin satırlarıyla sütunlarının yer değiştirmesi. :: Transpoz (devrik)
+2×2'lik [a b; c d] matrisinin determinantı. :: ad − bc
+Determinantı sıfır olan matrise bu ad verilir. :: Tekil (singüler)
+Yalnızca büyüklüğü olan nicelik. :: Skaler
+(3, 4) vektörünün uzunluğu. :: 5
+İki vektörün skaler sonuç veren çarpımı. :: Skaler (nokta) çarpım
+İki vektörün vektör sonuç veren çarpımı. :: Vektörel çarpım
+Birbirine dik iki vektörün nokta çarpımı. :: 0
+Bir fonksiyonu ve türevlerini içeren denklem. :: Diferansiyel denklem
+Bir sayı kümesinin ortalaması. :: Aritmetik ortalama
+Sıralanmış bir sayı kümesinin ortadaki değeri. :: Medyan (ortanca)
+En sık görülen değer. :: Mod (tepe değer)
+2, 4, 6 ve 8'in ortalaması. :: 5
+1, 3, 3, 7 ve 9'un medyanı. :: 3
+Verinin ortalama etrafında ne kadar yayıldığının ölçüsü. :: Standart sapma
+Standart sapmanın karesi. :: Varyans
+Çan biçimli olasılık dağılımı. :: Normal (Gauss) dağılım
+Hilesiz bir parayla yazı-turada tura gelme olasılığı. :: 0.5
+Hilesiz bir zarla altı atma olasılığı. :: 1/6
+Olasılıklar her zaman bu iki değer arasındadır. :: 0 ve 1
+Veriyi, yükseklikleri frekansları gösteren dikdörtgenlerle sunan grafik. :: Histogram
+İki değişken arasındaki ilişkiyi görmek için noktalardan oluşan grafik. :: Serpilme (saçılım) grafiği
+3.2 × 10⁴ şeklinde yazılan bir sayı bu biçimdedir. :: Bilimsel gösterim
+3.14159'u üç anlamlı basamağa yuvarlayın. :: 3.14
+Bir milyonu gösteren ön ek. :: Mega
+Binde biri gösteren ön ek. :: Mili
+μ ile yazılan, milyonda biri gösteren ön ek. :: Mikro
+10⁹'u gösteren ön ek. :: Giga
+10⁻⁹'u gösteren ön ek. :: Nano
+Bir üçgenin iç açıları toplamı. :: 180°
+Bir dörtgenin iç açıları toplamı. :: 360°
+Değerlerini düzenli aralıklarla tekrarlayan fonksiyon. :: Periyodik fonksiyon
+sin x'in periyodu. :: 2π
+Her terimin bir öncekinin sabit bir oranla çarpımı olduğu dizi. :: Geometrik dizi
+x sonsuza giderken 1/x'in limiti. :: 0
+Türev, grafiğin bir noktasında bize bunu verir. :: Teğetin eğimi
+Düzgün bir fonksiyonun maksimum veya minimum noktasında türev buna eşittir. :: 0
+Hızın zamana göre integrali bunu verir. :: Yer değiştirme
+Yer değiştirmenin zamana göre türevi. :: Hız
+Mühendislerin hızlı hesaplar için sık kullandığı Microsoft'un hesap tablosu programı. :: Excel
+Mühendislik matematiğinde yaygın kullanılan, MathWorks'ün programlama ortamı. :: MATLAB
+50'den 60'a yüzde değişim. :: %20
+(0, 0)'dan (2, 3)'e giden vektörün x bileşeni. :: 2
+4! (dört faktöriyel) değeri. :: 24
+3! (üç faktöriyel) değeri. :: 6
+2⁵'in değeri. :: 32
+Burada hangi fonksiyonun grafiği çizilmiş? {img:graph-sine.svg} :: y = sin x
+Burada hangi fonksiyonun grafiği çizilmiş? {img:graph-parabola.svg} :: y = x²
+## 200
+uv çarpımının türevini alma kuralı. :: Çarpım kuralı (u′v + uv′)
+Bileşke fonksiyonun türevini alma kuralı. :: Zincir kuralı
+u/v'nin türevini alma kuralı. :: Bölüm kuralı
+tan x'in türevi. :: sec²x
+sin(3x)'in türevi. :: 3cos(3x)
+e^(2x)'in türevi. :: 2e^(2x)
+x ln x'in türevi. :: ln x + 1
+x'in karekökünün türevi. :: 1/(2√x)
+cos x dx'in integrali. :: sin x + C
+eˣ dx'in integrali. :: eˣ + C
+sin x dx'in integrali. :: −cos x + C
+x²'nin 0'dan 3'e integrali. :: 9
+1/(1 + x²) dx'in integrali. :: arctan x + C
+∫u dv = uv − ∫v du tekniği. :: Kısmi integrasyon
+İntegrandın bir kısmını yeni bir değişkenle değiştirme tekniği. :: Değişken değiştirme (yerine koyma)
+İntegral almak için rasyonel bir fonksiyonu daha basit kesirlere ayırma. :: Basit kesirlere ayırma
+Türev ile integrali birbirine bağlayan teorem. :: Kalkülüsün temel teoremi
+0/0 belirsizliklerinde türev kullanarak limit bulma kuralı. :: L'Hôpital kuralı
+x 0'a giderken sin x / x'in limiti. :: 1
+n sonsuza giderken (1 + 1/n)ⁿ'nin limiti. :: e
+Bir fonksiyonu bir nokta etrafında sonsuz polinom olarak yazan seri. :: Taylor serisi
+Sıfır merkezli Taylor serisi. :: Maclaurin serisi
+eˣ'in Maclaurin serisi 1 + x + ___ ile başlar. :: x²/2!
+sin x'in Maclaurin serisinin sıfırdan farklı ilk iki terimi. :: x − x³/6
+sin θ için küçük açı yaklaşımı. :: sin θ ≈ θ
+1 + ½ + ¼ + ... sonsuz geometrik serisinin toplamı. :: 2
+Çok değişkenli bir fonksiyonun, diğerleri sabit tutularak bir değişkene göre türevi. :: Kısmi türev
+Skaler bir fonksiyonun tüm kısmi türevlerinden oluşan vektör. :: Gradyan
+Gradyan bu yönü gösterir. :: En hızlı artış yönü
+Bir vektör alanının diverjansı skaler mi vektör mü? :: Skaler
+Bir vektör alanının rotasyoneli (curl) skaler mi vektör mü? :: Vektör
+∇ operatörünün adı. :: Del (nabla)
+İkinci kısmi türevlerin toplamı olan ∇²f'nin adı. :: Laplasyen
+İntegrand 1 olduğunda bir bölge üzerindeki iki katlı integral bunu verir. :: Alan
+Kutupsal koordinatlarda iki katlı integraldeki r çarpanı buradan gelir. :: Koordinat dönüşümünün Jacobian'ı
+2×2'lik [a b; c d] matrisinin tersi, 1/(ad − bc) ile bunun çarpımıdır. :: [d −b; −c a]
+Bir matrisin doğrusal bağımsız satırlarının sayısı. :: Rank (rütbe)
+Ax = λx bunları tanımlar. :: Özdeğerler ve özvektörler
+Özdeğerlerin toplamı buna eşittir. :: İz (trace)
+Özdeğerlerin çarpımı buna eşittir. :: Determinant
+Üçgensel bir matrisin özdeğerleri bunlardır. :: Köşegen elemanları
+Kendi transpozuna eşit olan matris. :: Simetrik matris
+Reel simetrik bir matrisin özdeğerleri her zaman böyledir. :: Reel
+Tersi transpozuna eşit olan matris. :: Ortogonal matris
+Doğrusal sistemleri satır indirgemesiyle çözen yöntem. :: Gauss eliminasyonu
+Doğrusal sistemleri determinant oranlarıyla çözen kural. :: Cramer kuralı
+Bilinmeyenden çok denklemi olan sistemin adı. :: Aşırı belirli (overdetermined)
+Hataların karelerini en aza indirerek doğru uyduran yöntem. :: En küçük kareler
+a × b vektörel çarpımının büyüklüğü |a||b| ile bunun çarpımıdır. :: sin θ
+a · (b × c) karma çarpımı bu geometrik niceliği verir. :: Paralelyüzün hacmi
+3 + 4j karmaşık sayısının modülü. :: 5
+2 − 5j'nin karmaşık eşleniği. :: 2 + 5j
+e^(jθ) = cos θ + j sin θ eşitliğinin adı. :: Euler formülü
+e^(jπ) + 1 = 0 denkleminin adı. :: Euler özdeşliği
+j²'nin değeri. :: −1
+Karmaşık sayının kutupsal biçimi büyüklük ve bunu kullanır. :: Açı (argüman)
+Kutupsal biçimdeki iki karmaşık sayı çarpılınca büyüklükler çarpılır, açılar ise ne olur? :: Toplanır
+y″ + 3y′ + 2y = 0 diferansiyel denkleminin mertebesi. :: İkinci mertebe
+Yalnızca bir bağımsız değişkeni olan diferansiyel denklem. :: Adi diferansiyel denklem (ADD/ODE)
+Birden çok bağımsız değişkeni olan diferansiyel denklem. :: Kısmi diferansiyel denklem (KDD/PDE)
+dy/dx = ky denkleminin çözümü. :: y = Ce^(kx)
+Tüm y terimlerini bir tarafa, x terimlerini diğer tarafa ayırabildiğiniz birinci mertebe ADD. :: Değişkenlerine ayrılabilir
+Birinci mertebe doğrusal ADD'leri çözmekte kullanılan çarpan. :: İntegrasyon çarpanı
+Sabit katsayılı doğrusal bir ADD'de y = e^(rx) yazılınca elde edilen denklem. :: Karakteristik (yardımcı) denklem
+y″ + 3y′ + 2y = 0'ın karakteristik denkleminin kökleri. :: −1 ve −2
+Karakteristik denklemin karmaşık kökleri bu fonksiyonlarla çözümler verir. :: Sinüs ve kosinüsler (üstellerle çarpılmış)
+Bir ADD'nin homojen kısmının çözümü. :: Tamamlayıcı (homojen) çözüm
+Çözümün zorlama teriminden kaynaklanan kısmı. :: Özel çözüm
+Özel çözümü biçimini tahmin ederek bulma yöntemi. :: Belirsiz katsayılar yöntemi
+Özel çözümü tamamlayıcı fonksiyonların integralleriyle bulma yöntemi. :: Parametrelerin değişimi (sabitin değişimi)
+ADD'leri s cinsinden cebirsel denklemlere çeviren dönüşüm. :: Laplace dönüşümü
+1'in Laplace dönüşümü. :: 1/s
+e^(at)'nin Laplace dönüşümü. :: 1/(s − a)
+sin(ωt)'nin Laplace dönüşümü. :: ω/(s² + ω²)
+f′(t) türevinin Laplace dönüşümü. :: sF(s) − f(0)
+Birim impuls δ(t)'nin Laplace dönüşümü. :: 1
+Sinüs ve kosinüslerin toplamı olarak yazılan periyodik fonksiyon. :: Fourier serisi
+Tek bir fonksiyonun Fourier serisi yalnızca bunları içerir. :: Sinüs terimleri
+Çift bir fonksiyonun Fourier serisi yalnızca kosinüsleri ve bunu içerir. :: Sabit terim
+n adet evet/hayır denemesindeki başarı sayısının olasılık dağılımı. :: Binom dağılımı
+Sabit bir aralıktaki rastgele olay sayısının dağılımı. :: Poisson dağılımı
+Poisson olayları arasındaki bekleme sürelerinin dağılımı. :: Üstel dağılım
+Normal dağılımda verinin yaklaşık bu yüzdesi ortalamadan bir standart sapma içindedir. :: %68
+Normal dağılımda verinin yaklaşık bu yüzdesi iki standart sapma içindedir. :: %95
+Standart normal dağılımın ortalaması 0, standart sapması budur. :: 1
+z-skoru, ortalamadan uzaklığı bu birimle ölçer. :: Standart sapma
+Örneklem ortalamalarının normal dağılıma yaklaştığını söyleyen teorem. :: Merkezi limit teoremi
+Birinin diğerini etkilemediği iki olay. :: Bağımsız olaylar
+B verildiğinde A'nın olasılığı. :: Koşullu olasılık
+Koşullu olasılığı tersine çevirme kuralı. :: Bayes teoremi
+İki değişken arasındaki doğrusal ilişkinin −1 ile 1 arasındaki ölçüsü. :: Korelasyon katsayısı (r)
+Bir regresyonun açıkladığı değişkenlik oranı. :: R² (belirlilik katsayısı)
+Kökleri teğet doğrularla bulan sayısal yöntem. :: Newton–Raphson yöntemi
+Her adımda aralığı ikiye bölen kök bulma yöntemi. :: İkiye bölme (bisection) yöntemi
+Doğru parçaları kullanan sayısal integrasyon kuralı. :: Yamuk kuralı
+Paraboller kullanan sayısal integrasyon kuralı. :: Simpson kuralı
+ADD'ler için eğim boyunca adım atan en basit sayısal yöntem. :: Euler yöntemi
+ADD çözmek için popüler dördüncü mertebe yöntem. :: Runge–Kutta (RK4)
+Sonsuz bir süreci birkaç terimden sonra kesmekten doğan hata. :: Kesme hatası
+Sayıları sınırlı basamakla saklamaktan doğan hata. :: Yuvarlama hatası
+Burada hangi fonksiyonun grafiği çizilmiş? {img:graph-exponential.svg} :: y = eˣ (üstel)
+Burada hangi fonksiyonun grafiği çizilmiş? {img:graph-log.svg} :: y = ln x (doğal logaritma)
+Burada hangi fonksiyonun grafiği çizilmiş? {img:graph-abs.svg} :: y = |x| (mutlak değer)
+Bir radyandaki yaklaşık derece sayısı. :: Yaklaşık 57.3°
+Hilesiz altı yüzlü bir zar atışının beklenen değeri. :: 3.5
+Kalkülüsü birbirinden bağımsız olarak bulan iki matematikçi. :: Newton ve Leibniz
+'Algoritma' kelimesi bu kişinin adından gelir. :: Harezmî
+Gauss'un okul çocuğuyken 1'den 100'e kadar sayıları hızla topladığı anlatılır. Toplam kaçtır? :: 5,050
+Olasılık üzerine çalışmaları olan ve adı bir dönüşüme verilen Fransız matematikçi. :: Pierre-Simon Laplace
+Kuantum mekaniğinde delta fonksiyonunu tanıtan fizikçi. :: Paul Dirac
+Monte Carlo yöntemi bu ülkedeki bir kumarhanenin adını taşır. :: Monako
+MATLAB'ı yapan yazılım şirketi. :: MathWorks
+Wolfram Research'ün yaptığı sembolik matematik yazılımı. :: Mathematica
+Sayısal diziler için açık kaynaklı Python kütüphanesi. :: NumPy
+1637 tarihli eseriyle analitik geometriyi başlatan Fransız filozof. :: René Descartes
+Matematik tablolarını basmak için Fark Makinesi'ni tasarlayan İngiliz öncü. :: Charles Babbage
+Bernoulli sayılarını hesaplayan ve yayımlanan ilk bilgisayar programını yazan kişi. :: Ada Lovelace
+## 300
+sec x dx'in integrali. :: ln|sec x + tan x| + C
+ln x dx'in integrali. :: x ln x − x + C
+e^(−x²)'nin −∞'dan ∞'a integrali. :: √π
+x e^x dx'in integrali. :: (x − 1)eˣ + C
+e^(−x) dx'in 0'dan ∞'a integrali. :: 1
+1 bölü (1 − x²)'nin karekökü, dx'in integrali. :: arcsin x + C
+Pozitif bir n tam sayısı için Gama fonksiyonu Γ(n) buna eşittir. :: (n − 1)!
+Γ(½)'nin değeri. :: √π
+Oran testine göre |aₙ₊₁/aₙ|'nin limiti böyleyse seri yakınsar. :: 1'den küçük
+1 + ½ + ⅓ + ... harmonik serisi ne yapar? :: Iraksar
+Σ1/nᵖ p-serisi p böyle olduğunda yakınsar. :: 1'den büyük
+n = 1'den ∞'a 1/n²'nin toplamı. :: π²/6
+1 − ½ + ⅓ − ¼ + ... alterne serisinin toplamı. :: ln 2
+ln(1 + x)'in Maclaurin serisi x − ___ ile başlar. :: x²/2
+1/(1 − x)'in Maclaurin serisi. :: 1 + x + x² + x³ + ...
+1/(1 − x) serisinin yakınsaklık aralığı. :: −1 < x < 1
+Kapalı bir eğri boyunca çizgi integralini, bölge üzerindeki iki katlı integrale bağlayan teorem. :: Green teoremi
+Kapalı bir yüzeyden geçen akıyı, diverjansın hacim integraline bağlayan teorem. :: Diverjans (Gauss) teoremi
+Bir halka boyunca çizgi integralini, rotasyonelin yüzey integraline bağlayan teorem. :: Stokes teoremi
+Basit bağlantılı bir bölgede her yerde rotasyoneli sıfır olan vektör alanı. :: Korunumlu
+Diverjansı sıfır olan vektör alanı. :: Solenoidal
+Bir gradyanın rotasyoneli her zaman budur. :: Sıfır
+Bir rotasyonelin diverjansı her zaman budur. :: Sıfır
+Küresel koordinatlar (r, θ, φ) için Jacobian. :: r² sin θ
+Bir kısıt altında ekstremum bulma yöntemi. :: Lagrange çarpanları
+İkinci kısmi türevlerden oluşan matris. :: Hessian matrisi
+Hessian'ın hem pozitif hem negatif özdeğerleri olduğu kritik nokta. :: Eyer noktası
+Kritik noktaları fxx fyy − fxy² ile sınıflandıran test. :: İkinci türev testi
+D köşegen olmak üzere PDP⁻¹ biçiminde yazılabilen matris. :: Köşegenleştirilebilir
+Simetrik ve tüm özdeğerleri pozitif olan matris. :: Pozitif tanımlı
+Bir matrisi alt ve üst üçgensel matrislere ayırma. :: LU ayrışımı
+Pozitif tanımlı bir matrisi LLᵀ biçiminde ayırma. :: Cholesky ayrışımı
+Bir ortogonal matris ile bir üst üçgensel matrise ayırma. :: QR ayrışımı
+A = UΣVᵀ ayrışımı. :: Tekil değer ayrışımı (SVD)
+Ax = 0'ın tüm çözümlerinin kümesi. :: Sıfır uzayı (çekirdek)
+Rank artı sıfırlık (nullity) buna eşittir. :: Sütun sayısı
+Doğrusal sistemlerde her bilinmeyeni en yeni değerlerle güncelleyen iteratif yöntem. :: Gauss–Seidel yöntemi
+Yalnızca bir önceki taramanın değerlerini kullanan iteratif yöntem. :: Jacobi yöntemi
+Jacobi gibi iteratif yöntemler bu özelliğe sahip matrislerde yakınsar. :: Köşegen baskınlık
+En büyük özdeğeri tekrarlı çarpmayla bulan yöntem. :: Kuvvet yöntemi
+Bir vektör kümesini ortonormal yapan süreç. :: Gram–Schmidt süreci
+Bir matrisin üsteli bu tür sistemleri çözmekte kullanılır. :: Doğrusal ADD sistemleri (x′ = Ax)
+x²y″ + axy′ + by = 0 biçimindeki ADD. :: Cauchy–Euler denklemi
+Çözümleri Legendre polinomları olan ADD. :: Legendre denklemi
+y′ + p(x)y = q(x)yⁿ ADD'si. :: Bernoulli denklemi
+∂M/∂y = ∂N/∂x olan M dx + N dy = 0 ADD'si. :: Tam diferansiyel denklem
+t'nin Laplace dönüşümü. :: 1/s²
+tⁿ'nin Laplace dönüşümü. :: n!/sⁿ⁺¹
+cos(ωt)'nin Laplace dönüşümü. :: s/(s² + ω²)
+Zaman bölgesinde e^(at) ile çarpmak Laplace dönüşümünü şöyle kaydırır. :: F(s − a)
+a kadar geciktirilmiş f(t − a)u(t − a) fonksiyonunun Laplace dönüşümü. :: e^(−as)F(s)
+f(∞)'u, s → 0 iken sF(s)'nin limiti olarak veren teorem. :: Son değer teoremi
+f(0⁺)'ı, s → ∞ iken sF(s)'nin limiti olarak veren teorem. :: Başlangıç değer teoremi
+İki fonksiyonun konvolüsyonunun Laplace dönüşümü buna eşittir. :: Dönüşümlerinin çarpımı
+Sıfır başlangıç koşullarında çıkış dönüşümünün giriş dönüşümüne oranı. :: Transfer fonksiyonu
+Transfer fonksiyonunu sonsuz yapan s değerleri. :: Kutuplar
+Transfer fonksiyonunu sıfır yapan s değerleri. :: Sıfırlar
+Dikdörtgen darbenin Fourier dönüşümü bu biçimdedir. :: Sinc fonksiyonu
+Bir Gauss fonksiyonunun Fourier dönüşümü. :: Yine bir Gauss fonksiyonu
+Zamanda konvolüsyon, frekansta buna karşılık gelir. :: Çarpma
+Zamandaki enerjinin frekanstaki enerjiye eşit olduğunu söyleyen teorem. :: Parseval (Plancherel) teoremi
+Örneklenmiş sistemlerde Laplace dönüşümünün yerini tutan, ayrık zamanlı sinyaller için dönüşüm. :: Z-dönüşümü
+s cinsinden Z-dönüşümü değişkeni z. :: e^(sT)
+Bir sinyali örtüşme (aliasing) olmadan yakalamak için en düşük örnekleme hızı. :: En yüksek frekansın iki katı (Nyquist hızı)
+∂u/∂t = k ∂²u/∂x² KDD'si. :: Isı (difüzyon) denklemi
+∂²u/∂t² = c² ∂²u/∂x² KDD'si. :: Dalga denklemi
+∇²u = 0 KDD'si. :: Laplace denklemi
+∇²u = f KDD'si. :: Poisson denklemi
+u = X(x)T(t) kabul ederek KDD çözme yöntemi. :: Değişkenlere ayırma
+d'Alembert'in dalga denklemi çözümü, bu şekilde ilerleyen iki dalganın toplamıdır. :: Zıt yönlerde
+Laplace denklemini içeren ikinci mertebe KDD türü. :: Eliptik
+Isı denklemini içeren ikinci mertebe KDD türü. :: Parabolik
+Dalga denklemini içeren ikinci mertebe KDD türü. :: Hiperbolik
+Fonksiyonun değerini sabitleyen sınır koşulları. :: Dirichlet koşulları
+Normal türevi sabitleyen sınır koşulları. :: Neumann koşulları
+Türevleri bir ızgara üzerinde farklarla değiştiren sayısal yöntem. :: Sonlu farklar yöntemi
+f′(x)'in merkezi fark yaklaşımının hata mertebesi. :: O(h²)
+Bölgeyi elemanlara ayıran ve zayıf formları kullanan sayısal yöntem. :: Sonlu elemanlar yöntemi
+Simpson kuralının adım boyuna göre hata mertebesi. :: O(h⁴)
+Eklem yerleri düzgün olan parçalı kübiklerden oluşan uydurma eğrisi. :: Kübik spline (şerit)
+Bölünmüş farkları kullanan polinom interpolasyon formülü. :: Newton bölünmüş farklar
+Türev kullanmadan önceki iki noktayı kullanan kök bulma yöntemi. :: Kiriş (secant) yöntemi
+Newton–Raphson basit bir kökün yakınında bu hızla yakınsar. :: Karesel olarak
+Newton yönteminin adımı: xₙ₊₁ = xₙ eksi bu. :: f(xₙ)/f′(xₙ)
+Gözlenen ve beklenen sayıları karşılaştıran test. :: Ki-kare testi
+İki küçük örneklemin ortalamalarını karşılaştıran test. :: t-testi
+t-dağılımını 'Student' takma adıyla yayımlayan kişi. :: William Sealy Gosset
+Üç veya daha fazla grubun ortalamalarını karşılaştıran yöntem. :: ANOVA (varyans analizi)
+Doğru bir sıfır hipotezini reddetme olasılığı. :: I. tip hata (anlamlılık düzeyi α)
+Yanlış bir sıfır hipotezini reddedememek. :: II. tip hata
+p < 0.05 olan sonuca genellikle böyle denir. :: İstatistiksel olarak anlamlı
+Bir ortalama için %95 güven aralığı kabaca ortalama artı-eksi bu kadar standart hatadır. :: 1.96 (yaklaşık 2)
+Ortalamanın standart hatası σ'nın buna bölümüdür. :: √n
+Arıza süreleri ve rüzgâr hızları için sık kullanılan, şekil ve ölçek parametreli dağılım. :: Weibull dağılımı
+0 veya 1 puanlanan hilesiz bir yazı-tura atışının varyansı. :: 0.25
+Fourier serisinin bir sıçrama yakınındaki salınımlı aşımı. :: Gibbs olayı
+(cos θ + j sin θ)ⁿ = cos nθ + j sin nθ teoremi. :: De Moivre teoremi
+s = +2'de kutbu olan sürekli zamanlı sistem böyledir. :: Kararsız
+z düzleminde s = 0'a karşılık gelen nokta. :: z = 1
+Johann Bernoulli'den öğrendiği kuralı 1696 tarihli ders kitabıyla yayan Fransız matematikçi. :: Guillaume de l'Hôpital
+Maclaurin serisine adını veren İskoç matematikçi. :: Colin Maclaurin
+Serisini 1715'te yayımlayan İngiliz matematikçi. :: Brook Taylor
+'Matematikçilerin Prensi' denen Alman matematikçi. :: Carl Friedrich Gauss
+1906'dan itibaren rastgele olay zincirlerini inceleyen Rus matematikçi. :: Andrey Markov
+t-testini bulan Guinness fabrikası çalışanı. :: William Sealy Gosset
+Kutta ile birlikte bir ADD yöntemleri ailesine adını veren Alman matematikçi. :: Carl Runge
+1901'de Runge'nin yöntemini klasik dördüncü mertebeye genişleten Alman matematikçi. :: Martin Wilhelm Kutta
+1948'de bilgi kuramını kuran Amerikalı mühendis. :: Claude Shannon
+Kalman filtresi 1960'lardaki bu Ay programında yön bulmaya yardım etti. :: Apollo
+1932 tarihli kararlılık ölçütü sarmalamaları kullanan Amerikalı mühendis. :: Harry Nyquist
+Katherine Johnson ve meslektaşlarını anlatan 2016 filmi. :: Hidden Figures (Gizli Sayılar)
+MATLAB adı aslında bunun kısaltmasıydı. :: Matrix Laboratory
+IBM'de bilimsel hesaplama için 1957'de geliştirilen programlama dili. :: FORTRAN
+Tüketme yöntemiyle parabolik bir parçanın alanını bulan Yunan matematikçi. :: Arşimet
+1202 tarihli Liber Abaci ile Hint-Arap rakamlarını Avrupa'ya taşıyan İtalyan. :: Fibonacci (Pisalı Leonardo)
+Bu çan biçimli eğri hangi olasılık dağılımını gösteriyor? {img:graph-normal.svg} :: Normal (Gauss) dağılım
+Burada grafiği çizilen fonksiyonun türevi nedir? {img:graph-sine.svg} :: cos x
+## 400
+sin x / x'in 0'dan ∞'a genelleştirilmiş integrali. :: π/2
+xⁿ e^(−x) dx'in 0'dan ∞'a integrali. :: n! (Γ(n + 1))
+Beta fonksiyonu B(m, n), Γ(m)Γ(n)'nin buna bölümüdür. :: Γ(m + n)
+erf(x) fonksiyonu bunun integraliyle tanımlanır. :: e^(−t²)
+İntegral işareti altında türev alma kuralı. :: Leibniz integral kuralı
+Reel integralleri kontur integrali ve rezidülerle hesaplama yöntemi. :: Rezidü teoremi
+f içeride analitikken f(z)'nin kapalı bir kontur boyunca integrali buna eşittir. :: Sıfır (Cauchy teoremi)
+∂u/∂x = ∂v/∂y ve ∂u/∂y = −∂v/∂x koşulları. :: Cauchy–Riemann denklemleri
+Bir bölgenin her yerinde türevlenebilen karmaşık fonksiyon. :: Analitik (holomorf)
+Analitik bir fonksiyonun reel ve sanal kısımları bu denklemi sağlar. :: Laplace denklemi (harmoniktirler)
+1/(z − a)'nın z = a'daki rezidüsü. :: 1
+Laurent serisinde negatif kuvvetli bir terim bu tür tekilliği verir. :: Kutup (veya esaslı tekillik)
+Sonsuz sayıda negatif kuvvetli terimi olan tekillik. :: Esaslı tekillik
+Sınırlı bir tam fonksiyonun sabit olduğunu söyleyen teorem. :: Liouville teoremi
+Açıları koruyan dönüşüm. :: Konform dönüşüm
+w = (az + b)/(cz + d) dönüşümü. :: Möbius (bilineer) dönüşümü
+Bir çemberi kanat profiline çevirmekte kullanılan dönüşüm. :: Joukowski dönüşümü
+Dirac deltanın Fourier dönüşümü. :: 1 (bir sabit)
+Bir sabitin Fourier dönüşümü. :: Bir delta fonksiyonu
+Bir sinyali zamanda kaydırmak Fourier dönüşümünde yalnızca bunu değiştirir. :: Faz
+N noktalı DFT doğrudan yaklaşık bu kadar işlem gerektirir. :: N²
+FFT yaklaşık bu kadar işlem gerektirir. :: N log N
+1965'te iki yazarın yaygınlaştırdığı FFT algoritması. :: Cooley–Tukey
+JPEG sıkıştırmasında kullanılan dönüşüm. :: Ayrık kosinüs dönüşümü (DCT)
+Sinyalleri yerel taban fonksiyonlarıyla birden çok ölçekte analiz eden dönüşüm. :: Dalgacık (wavelet) dönüşümü
+Analitik sinyali ve zarfı bulmakta kullanılan dönüşüm. :: Hilbert dönüşümü
+Birinci mertebe alçak geçiren filtrenin Bode diyagramı bu hızla düşer. :: Dekad başına −20 dB
+Birinci mertebe filtrenin kazancının 3 dB düştüğü frekans. :: Köşe (kesim) frekansı
+Polinom katsayılarından oluşan tabloyu kullanan kararlılık ölçütü. :: Routh–Hurwitz ölçütü
+Bir frekans eğrisinde −1 noktasının sarmalanmasını sayan kararlılık ölçütü. :: Nyquist ölçütü
+Bir kazanç değiştikçe kapalı çevrim kutuplarının yerlerini gösteren çizim. :: Kök yer eğrisi
+Kontrol kuramında e^(At) matrisinin adı. :: Durum geçiş matrisi
+Bu matris tam ranklı ise sistem kontrol edilebilirdir. :: Kontrol edilebilirlik matrisi [B AB A²B ...]
+Gauss gürültülü doğrusal sistemler için optimal kestirici. :: Kalman filtresi
+Sturm–Liouville problemi bu özelliğe sahip özfonksiyonlar verir. :: Ortogonallik
+Legendre polinomu P₂(x). :: (3x² − 1)/2
+İkinci dereceden birinci tür Chebyshev polinomu T₂(x). :: 2x² − 1
+Chebyshev düğümleri bu interpolasyon sorununu azaltmak için kullanılır. :: Runge olayı
+Tüm reel eksende e^(−x²) ağırlığıyla ortogonal olan polinomlar. :: Hermite polinomları
+[0, ∞) üzerinde e^(−x) ağırlığıyla ortogonal olan polinomlar. :: Laguerre polinomları
+Bessel fonksiyonları bu biçimdeki bir davulun titreşim modlarını tanımlar. :: Dairesel
+Sınır değer problemini, eğimleri tahmin edilen başlangıç değer problemlerine çeviren teknik. :: Atış (shooting) yöntemi
+Isı denklemi için Crank–Nicolson şeması zamanda bu mertebeden doğrudur. :: İkinci mertebe
+Isı denkleminin açık şeması ancak r = kΔt/Δx² en fazla buysa kararlıdır. :: ½
+Sonlu fark kararlılığını Fourier modlarıyla denetleyen analiz. :: Von Neumann kararlılık analizi
+Doğrusal şemalarda tutarlılık artı kararlılığın yakınsaklığa eşit olduğunu söyleyen teorem. :: Lax denklik teoremi
+Simetrik pozitif tanımlı sistemler için Krylov yöntemi. :: Eşlenik gradyan yöntemi
+Genel simetrik olmayan sistemler için Krylov yöntemi. :: GMRES
+Bir matrisi tekrar tekrar ayrıştırıp yeniden birleştiren özdeğer algoritması. :: QR algoritması
+Çok ızgaralı (multigrid) yöntemler çözücüleri bunun üzerinde çalışarak hızlandırır. :: Birkaç farklı ızgara çözünürlüğü
+Doğrusal programlarda köşeler boyunca ilerleyen optimizasyon yöntemi. :: Simpleks yöntemi
+Doğal seçilimden esinlenen optimizasyon yöntemi. :: Genetik algoritma
+Metallerin soğumasından esinlenen optimizasyon yöntemi. :: Benzetimli tavlama
+Eşitsizlik kısıtlı problemlerde optimallik koşulları. :: KKT (Karush–Kuhn–Tucker) koşulları
+Her yerel minimumun global minimum olduğu problem. :: Konveks optimizasyon
+Yaklaşık Hessian'ı güncelleyen, dört yazarın adını taşıyan quasi-Newton yöntemi. :: BFGS
+Gauss–Newton ile gradyan inişini harmanlayan doğrusal olmayan en küçük kareler yöntemi. :: Levenberg–Marquardt algoritması
+En büyük varyans yönlerini bulan istatistiksel yöntem. :: Temel bileşen analizi (PCA)
+Gözlenen verinin olasılığını en büyükleyen kestirim yöntemi. :: En çok olabilirlik kestirimi
+İntegralleri ve riskleri tahmin etmekte kullanılan rastgele örnekleme yöntemi. :: Monte Carlo yöntemi
+Monte Carlo hatası örneklem büyüklüğü N ile böyle azalır. :: 1/√N
+Geleceğin yalnızca şimdiye bağlı olduğu belleksiz süreç. :: Markov süreci
+Durumlar arası geçiş olasılıklarını tutan matris. :: Geçiş matrisi
+Bir Markov zincirinin uzun dönemli dağılımı. :: Durağan dağılım
+Süreç ortalamaları için kalite kontrol çizelgesi. :: X-bar çizelgesi (Shewhart çizelgesi)
+Milyonda 3.4 hatayı hedefleyen kalite yöntemi. :: Altı Sigma
+Bir sürecin yayılımını tolerans genişliğiyle karşılaştıran indeks. :: Süreç yeterliliği (Cp)
+Faktör düzeylerinin tüm kombinasyonlarını kullanan deney tasarımı yöntemi. :: Tam faktöriyel tasarım
+Sinyal-gürültü oranlarıyla gürbüz tasarım yöntemleriyle tanınan Japon mühendis. :: Genichi Taguchi
+k adet standart normal değişkenin karelerinin toplamının dağılımı. :: Ki-kare dağılımı
+Ölçeklenmiş iki ki-kare değişkeninin oranı bu dağılıma uyar. :: F-dağılımı
+İki bağımsız örneklemi sıralarla karşılaştıran parametrik olmayan test. :: Mann–Whitney U testi
+Yerine koyarak çekim yaparak belirsizliği tahmin eden yeniden örnekleme yöntemi. :: Bootstrap
+Seri bağlı bileşenlerin güvenilirliği, güvenilirliklerinin budur. :: Çarpımı
+Sabit arıza oranı λ için ortalama arızaya kadar geçen süre. :: 1/λ
+Küvet eğrisi bir ürünün ömrü boyunca bunu gösterir. :: Arıza oranı
+Tepe değerinde zirve yapan ve PERT iş süreleri için kullanılan olasılık yoğunluğu. :: Beta dağılımı
+e^(jπ/2)'nin değeri. :: j
+Reel bir sayı olan j^j'nin değeri. :: e^(−π/2) (yaklaşık 0.208)
+Karmaşık düzlemde 8'in farklı küp köklerinin sayısı. :: Üç
+Birimin küp köklerinin toplamı. :: 0
+Hamilton'ın kuaterniyon kuralı: i² = j² = k² = ijk = ___. :: −1
+Tek boyutlu ısı denkleminin temel çözümü uzayda bu biçimdedir. :: Gauss eğrisi
+Bir ADD'nin Green fonksiyonu, onun buna verdiği yanıttır. :: Birim impuls (delta fonksiyonu)
+KDD çözümünü artığı en aza indiren ağırlıklı taban fonksiyonları toplamı olarak yaklaşıklayan yöntem. :: Galerkin yöntemi
+SEY'de (FEM) diverjans teoremi bu formu elde etmek için kullanılır. :: Zayıf (varyasyonel) form
+SEY'de kullanılan, gerçek çözümün toplam potansiyel enerjiyi en aza indirdiği ilkesi. :: Minimum potansiyel enerji ilkesi
+Her kare matrisin kendi karakteristik denklemini sağladığını söyleyen teorem. :: Cayley–Hamilton teoremi
+En büyük tekil değerin en küçüğüne oranı; hatalara duyarlılığı gösterir. :: Koşul sayısı
+Düzgün tekil bir nokta yakınında ADD çözmek için seri yöntemi. :: Frobenius yöntemi
+Düzgün fonksiyonlu bir başlangıç değer probleminin tek çözümünü garanti eden teorem. :: Picard–Lindelöf (varlık ve teklik) teoremi
+Hem noktaları hem ağırlıkları en yüksek doğruluk için seçen integrasyon yöntemi. :: Gauss kuadratürü
+Eşit aralıklı noktalarda yüksek dereceli interpolasyonun çılgınca salınması. :: Runge olayı
+Çözümleri çok farklı zaman ölçeklerine sahip, kapalı yöntemler gerektiren ADD. :: Katı (stiff) denklem
+ADD çözümlerinin doğrusal bağımsızlığını test etmekte kullanılan determinant. :: Wronskiyen
+Çözümleri Bessel fonksiyonları olan ADD. :: Bessel denklemi
+Herhangi bir 3×3 dönme matrisinin determinantı. :: 1
+θ açısıyla 2B dönme matrisinin özdeğerleri. :: e^(±jθ)
+En büyük tekil değere eşit matris normu. :: Spektral (2-) norm
+Sinir ağlarını eğitmede popüler, momentumlu ve uyarlamalı adım boylu optimize edici. :: Adam
+FFT algoritmasını 1965'te yayımlayan iki bilim insanı. :: James Cooley ve John Tukey
+Burada grafiği çizilen fonksiyonun türevi nedir? {img:graph-exponential.svg} :: eˣ (kendi türevine eşittir)
+## 500
+dy/dx gösterimi bu matematikçiden gelir. :: Gottfried Wilhelm Leibniz
+f′(x) gösterimini bu matematikçi tanıttı. :: Joseph-Louis Lagrange
+Newton'ın türevlere verdiği ad. :: Fluxion'lar (akışlar)
+1821 tarihli Cours d'analyse ile limit ve sürekliliği sağlam temele oturtan Fransız matematikçi. :: Augustin-Louis Cauchy
+ε–δ tanımını tamamen titiz hâle getiren Alman matematikçi. :: Karl Weierstrass
+Kitabı cebire adını veren 9. yüzyıl Bağdatlı matematikçi. :: Muhammed bin Musa el-Harezmî
+Harezmî'nin kitap adındaki, 'cebir' kelimesine dönüşen Arapça sözcük. :: El-cebr
+Kübik denklemleri geometrik olarak çözen 11. yüzyıl İranlı şair-matematikçi. :: Ömer Hayyam
+Bir paraboloidin hacmini bulmak için dördüncü kuvvetleri toplayan 11. yüzyıl âlimi. :: İbnü'l-Heysem
+π'yi 16 ondalık basamağa kadar hesaplayan 15. yüzyıl İranlı astronom. :: Gıyaseddin Cemşid el-Kâşî
+Fransa'da Pisagor teoreminin bu genellemesine el-Kâşî'nin adı verilir. :: Kosinüs teoremi
+Trigonometriyi ayrı bir bilim dalı olarak ortaya koyan 13. yüzyıl İranlı âlim. :: Nasîrüddîn-i Tûsî
+Trigonometrik tabloları geliştiren ve güneş yılını ölçen 10. yüzyıl Harranlı âlim. :: El-Bettânî
+1400 civarında sinüs ve π için seriler bulan Keralalı Hint matematikçi. :: Sangamagramalı Madhava
+Kübik denklemin çözümünü 1545'te Ars Magna'da yayımlayan İtalyan. :: Gerolamo Cardano
+Logaritmayı 1614'te bulan İskoç matematikçi. :: John Napier
+e sabitine adını veren İsviçreli matematikçi. :: Leonhard Euler
+Euler'in 1/n²'nin toplamını bularak Basel problemini çözdüğü yıl. :: 1734
+1882'de π'nin aşkın sayı olduğunu gösteren Alman matematikçi. :: Ferdinand von Lindemann
+1873'te e'nin aşkın olduğunu kanıtlayan Fransız matematikçi. :: Charles Hermite
+Kuaterniyonları 1843'te bulan İrlandalı matematikçi. :: William Rowan Hamilton
+Hamilton'ın kuaterniyon formülünü kazıdığı Dublin köprüsü. :: Broome Köprüsü
+1850'de 'matris' terimini ortaya atan İngiliz matematikçi. :: James Joseph Sylvester
+1858'de matris cebirini geliştiren İngiliz matematikçi. :: Arthur Cayley
+Gauss 1801'de en küçük kareleri bu cüce gezegeni bulmak için kullandı. :: Ceres
+En küçük kareleri ilk kez 1805'te yayımlayan Fransız matematikçi. :: Adrien-Marie Legendre
+1822 tarihli 'Isının Analitik Teorisi' kitabıyla kendi serisini tanıtan Fransız matematikçi. :: Joseph Fourier
+Telgraf denklemleri için operasyonel hesap kullanan, sonradan Laplace dönüşümleriyle doğrulanan İngiliz mühendis. :: Oliver Heaviside
+Heaviside'ın şöyle dediği anlatılır: "___ sürecini tam anlamıyorum diye yemeğimi mi reddedeyim?" :: Sindirim
+Birim basamak fonksiyonu bu kişinin adını taşır. :: Oliver Heaviside
+1940'larda dağılımların (distribution) titiz kuramını kuran Fransız matematikçi. :: Laurent Schwartz
+1854'te integralin ilk titiz tanımını veren Alman matematikçi. :: Bernhard Riemann
+1902 tarihli integrali çok düzensiz fonksiyonları da kapsayan Fransız matematikçi. :: Henri Lebesgue
+Genel beşinci derece denklemin köklerle ifade edilen bir formülü olmadığını kanıtlayan Norveçli matematikçi. :: Niels Henrik Abel
+1832'de 20 yaşında bir düelloda ölen, grup kuramının kurucusu genç Fransız matematikçi. :: Évariste Galois
+1900'de 23 ünlü problem öneren Alman matematikçi. :: David Hilbert
+Ulam ile ilk bilgisayarlarda Monte Carlo yöntemine öncülük eden Macar asıllı Amerikalı. :: John von Neumann
+Monte Carlo yöntemini tek başına iskambil falı (solitaire) oynarken tasarlayan Polonya asıllı Amerikalı matematikçi. :: Stanisław Ulam
+1933'te olasılık aksiyomlarını ortaya koyan Sovyet matematikçi. :: Andrey Kolmogorov
+Deney tasarımını ve ANOVA'yı kuran İngiliz istatistikçi. :: Ronald Fisher
+Korelasyon katsayısını ve ki-kare testini tanıtan İngiliz matematikçi. :: Karl Pearson
+'Ortalama insan' fikrini ortaya atan Belçikalı istatistikçi. :: Adolphe Quetelet
+1763 tarihli makalesi ters olasılık teoremini veren İngiliz matematikçi. :: Thomas Bayes
+1654'te Pascal ile mektuplaşarak olasılık kuramını kuran Fransız matematikçi. :: Pierre de Fermat
+1924 tarihli kontrol çizelgesi istatistiksel kalite kontrolünü başlatan Amerikalı istatistikçi. :: Walter Shewhart
+1950'den sonra Japon sanayisine kalite yöntemlerini öğreten Amerikalı istatistikçi. :: W. Edwards Deming
+Simpleks yöntemini 1947'de bulan Amerikalı matematikçi. :: George Dantzig
+Dantzig, çözülmemiş iki istatistik problemini bunlar sandığı için çözdüğüyle ünlüdür. :: Ev ödevi
+Doğrusal programlamayı 1939'da kuran ve ekonomi Nobel'i kazanan Sovyet matematikçi. :: Leonid Kantorovich
+Richard Courant'ın 1943 tarihli makalesi bu sayısal yöntemin temelini attı. :: Sonlu elemanlar yöntemi
+1960'ta 'sonlu eleman' terimini ortaya atan Amerikalı mühendis. :: Ray Clough
+1967'de ilk SEY ders kitabını yazan İngiliz-Polonyalı mühendis. :: Olgierd Zienkiewicz
+Gauss, asteroit yörüngelerini interpole etmek için bu yılda FFT benzeri bir yöntem kullanmıştı. :: 1805
+'Bit' kelimesini ortaya atan Amerikalı matematikçi. :: John Tukey
+Kalman filtresini 1960'ta geliştiren Macar asıllı Amerikalı mühendis. :: Rudolf Kálmán
+1930'lardaki asimptotik çizimleri kontrol tasarımında kullanılan Bell Labs mühendisi. :: Hendrik Bode
+1870'lerde bir polinom kararlılık testi geliştiren İngiliz matematikçi. :: Edward Routh
+En iyi polinom yaklaşımını inceleyen ve bir ortogonal polinom ailesine adını veren Rus matematikçi. :: Pafnuty Chebyshev
+Newton'ın kalkülüsünü savunmak için 1742'de 'Treatise on Fluxions' yazan İskoç matematikçi. :: Colin Maclaurin
+Defterleri tuhaf serilerle dolu olan ve Hardy ile çalışan Hint matematikçi. :: Srinivasa Ramanujan
+Ramanujan'ın 1/π serisi bu hızla yakınsar. :: Terim başına yaklaşık 8 basamak
+Ramanujan'ın Hardy'ye söz ettiği 'taksi sayısı'. :: 1,729
+John Glenn'in 1962 uçuşundan önce bilgisayarın yörünge hesaplarını kontrol etmesini istediği NASA matematikçisi. :: Katherine Johnson
+2014'te Fields Madalyası'nı kazanan ilk kadın olan İranlı matematikçi. :: Meryem Mirzahani
+1990'lardan beri standart olan, doğrusal cebir için FORTRAN kütüphanesi. :: LAPACK
+Arşimet, π'nin 3 10/71 ile bunun arasında olduğunu gösterdi. :: 3 1/7
+π ≈ 355/113 yaklaşımını bulan 5. yüzyıl Çinli matematikçi. :: Zu Chongzhi
+Çember oranı için π sembolünü ilk kez 1706'da kullanan Galli matematikçi. :: William Jones
+Eşittir işaretini 1557'de bulan Galli matematikçi. :: Robert Recorde
+Sürgülü hesap cetvelini 1622 civarında bulan İngiliz matematikçi. :: William Oughtred
+1950'de ENIAC üzerinde ilk bilgisayarlı hava tahminlerine öncülük eden meteorolog. :: Jule Charney
+x³/(eˣ − 1) dx'in 0'dan ∞'a integralinin değeri. :: π⁴/15
+Riemann zeta fonksiyonu ζ(−1)'e analitik devamla atanan değer. :: −1/12
+n = 1'den ∞'a 1/n⁴'ün toplamı. :: π⁴/90
+Bir sıçrama yakınında Fourier serisinin Gibbs aşımı, sıçrama büyüklüğünün yaklaşık bu kesrine yaklaşır. :: Yaklaşık %9
+Bir sinyalin süresi ve bant genişliğinin ikisinin birden küçük olamayacağını söyleyen ilke, Δt·Δω ≥ ½. :: Gabor (zaman–frekans) belirsizlik ilkesi
+Strassen algoritmasının 2×2 blok çarpımında 8 yerine kullandığı blok çarpma sayısı. :: 7
+Her özdeğerin, merkezi bir köşegen eleman ve yarıçapı köşegen dışı satır toplamı olan bir diskte bulunduğunu söyleyen teorem. :: Gershgorin çember teoremi
+Kesilmiş SVD'nin bir matrisin en iyi k ranklı yaklaşımını verdiğini söyleyen teorem. :: Eckart–Young teoremi
+SVD'den kurulan, en küçük normlu en küçük kareler çözümleri veren genelleştirilmiş ters. :: Moore–Penrose sözde tersi
+Dahlquist'in ikinci bariyerine göre A-kararlı doğrusal çok adımlı bir yöntemin en yüksek mertebesi. :: 2
+y′ = λy için açık Euler ancak hλ bu bölgenin içindeyse mutlak kararlıdır. :: |1 + hλ| ≤ 1 (merkezi −1 olan birim disk)
+Kiriş yönteminin yakınsama mertebesi. :: Yaklaşık 1.618 (altın oran)
+n noktalı Gauss–Legendre kuralı bu dereceye kadar polinomları tam integre eder. :: 2n − 1
+1/√t'nin Laplace dönüşümü. :: √(π/s)
+sin(t)/t'nin Laplace dönüşümü. :: arctan(1/s)
+Bilineer (Tustin) dönüşüm s'nin yerine bu ifadeyi koyar. :: (2/T)(z − 1)/(z + 1)
+Bilineer dönüşümün ön bükme (pre-warping) ile düzeltilen frekans bozulması. :: Frekans bükülmesi (warping)
+Dalga denklemi için açık şemaların kararlılığını sağlayan c·Δt/Δx ≤ 1 koşulu. :: CFL (Courant–Friedrichs–Lewy) koşulu
+y > 0 için eliptik, y < 0 için hiperbolik olan, transonik akışta kullanılan y·u_xx + u_yy = 0 KDD'si. :: Tricomi denklemi
+Şoklar için basit bir model olan doğrusal olmayan u_t + u·u_x = ν·u_xx KDD'si. :: Burgers denklemi
+Burgers denklemini ısı denklemine çeviren değişken dönüşümü. :: Cole–Hopf dönüşümü
+Çözümleri bir kostik yakınındaki ışığı tanımlayan y″ − xy = 0 ADD'si. :: Airy denklemi
+1963 konveksiyon modellerinden çıkan, kelebek çekerini (attractor) üreten üç değişkenli ADD sistemi. :: Lorenz sistemi
+eᶻ/z³'ün z = 0'daki rezidüsü. :: ½
+Bir kontur boyunca f'nin argümanındaki değişimin içerideki sıfırlar eksi kutupları saydığını söyleyen teorem. :: Argüman ilkesi
+Sabit olmayan analitik bir fonksiyonun modülünün tanım bölgesinin içinde maksimumu olmadığını söyleyen teorem. :: Maksimum modül ilkesi
+İki bağımsız standart normal değişkenin oranının dağılımı. :: Cauchy dağılımı
+Herhangi bir yansız kestiricinin varyansı için Fisher bilgisinin belirlediği alt sınır. :: Cramér–Rao sınırı
+Kararlı durum Kalman filtresi kazancı ve LQR denetleyicisi için çözülen matris denklemi. :: Cebirsel Riccati denklemi
+Bir kare dalganın bu Fourier serisi her sıçramanın yanında yaklaşık %9 aşma yapıyor. Bu aşmanın adı nedir? {img:fourier-square.svg} :: Gibbs olayı
+Bu faz portresindeki her yörünge orijine doğru sarmal çiziyor. Bu ne tür bir denge noktasıdır? {img:phase-spiral.svg} :: Kararlı sarmal (kararlı odak): reel kısmı negatif karmaşık özdeğerler
+Bu faz portresi ne tür bir denge noktasını gösteriyor? {img:phase-saddle.svg} :: Eyer noktası (zıt işaretli reel özdeğerler)

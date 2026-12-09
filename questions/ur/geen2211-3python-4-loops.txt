@@ -1,0 +1,261 @@
+# Urdu for geen2211-3python-4-loops.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Python: لوپس
+## 100
+Python میں وہ لوپ جو اس وقت تک دہرایا جاتا ہے جب تک اس کی شرط True رہے۔ :: while
+Python میں وہ لوپ جو کسی سیکوئنس کے آئٹمز سے ایک ایک کر کے گزرتا ہے۔ :: for
+Python کا وہ بلٹ اِن فنکشن جو for لوپ کے لیے پورے اعداد کا سلسلہ بناتا ہے۔ :: range()
+Python میں وہ کی ورڈ جو لوپ سے فوراً باہر نکال دیتا ہے۔ :: break
+Python میں وہ کی ورڈ جو موجودہ چکر کا باقی حصہ چھوڑ کر اگلے چکر پر چلا جاتا ہے۔ :: continue
+وہ لوپ جو کبھی نہیں رکتا کیونکہ اس کی شرط کبھی False نہیں ہوتی۔ :: لامتناہی لوپ (Infinite loop)
+Python میں وہ لوپ جو کسی دوسرے لوپ کی باڈی کے اندر لکھا گیا ہو۔ :: نیسٹڈ لوپ (Nested loop)
+Python میں for i in range(3): print(i) کون سے اعداد پرنٹ کرتا ہے؟ :: 0 1 2
+Python میں for والی لائن میں لوپ ویری ایبل اور سیکوئنس کے درمیان آنے والا کی ورڈ۔ :: in
+Python میں for یا while والی لائن کس علامت پر ختم ہوتی ہے؟ :: کولن (:)
+Python میں کیا چیز بتاتی ہے کہ کون سے اسٹیٹمنٹس لوپ کی باڈی کے اندر ہیں؟ :: انڈینٹیشن (Indentation)
+کسی ویری ایبل کو 0 سے شروع کر کے لوپ کے ہر چکر میں اس میں جمع کرتے جانے کا طریقہ۔ :: اکیومولیٹر پیٹرن (Accumulator pattern)
+Python میں range(5) کا پہلا عدد۔ :: 0
+Python میں range(5) کا آخری عدد۔ :: 4
+Python میں range(5) کتنے اعداد بناتا ہے؟ :: 5
+Python میں for i in range(1, 6): print(i) کون سے اعداد پرنٹ کرتا ہے؟ :: 1 2 3 4 5
+Python میں for i in range(0, 10, 2): print(i) کون سے اعداد پرنٹ کرتا ہے؟ :: 0 2 4 6 8
+Python میں range() کے تیسرے آرگیومنٹ کو کورس یہ نام دیتا ہے، جو طے کرتا ہے کہ ہر بار کتنا آگے بڑھا جائے۔ :: step
+Python میں خالی جگہ پُر کریں: range(a, b) میں گنتی a سے ___ تک جاتی ہے۔ :: b - 1 (خود b شامل نہیں)
+Python میں for letter in "Ada": print(letter) کون سے حروف پرنٹ کرتا ہے؟ :: A d a (ہر ایک الگ لائن میں)
+Python میں کاؤنٹر میں جمع کرنے کا مختصر آپریٹر، جیسے count ___ 1۔ :: +=
+Python میں اکیومولیٹر کو ضرب دینے کا مختصر آپریٹر، جیسے result ___ k۔ :: *=
+Python میں مجموعہ (sum) والے اکیومولیٹر کی عام ابتدائی قدر۔ :: 0
+Python میں حاصلِ ضرب والے اکیومولیٹر کی عام ابتدائی قدر، مثلاً فیکٹوریل کے لیے۔ :: 1
+Python میں سلائیڈ کی مثال کا آؤٹ پٹ: count = 1; while count <= 3: print("Attempt", count); count += 1 :: Attempt 1 Attempt 2 Attempt 3
+Python میں اگر while لوپ کے اندر کوئی چیز شرط کو False کی طرف نہ لے جائے تو کیا ہوتا ہے؟ :: وہ لامتناہی لوپ بن جاتا ہے
+Python میں range(1, 6) کا آخری عدد۔ :: 5
+Python میں range(4, 9) کا پہلا عدد۔ :: 4
+Python میں کسی اسٹرنگ پر for لوپ ہر چکر میں کیا دیتا ہے؟ :: ایک حرف (باری باری ہر آئٹم)
+Python میں print() کا وہ آرگیومنٹ جو نئی لائن شروع کرنے کے بجائے آؤٹ پٹ کو ایک ہی لائن میں رکھتا ہے۔ :: end (مثلاً end=" ")
+Python میں جب پہلے سے معلوم ہو کہ کتنی بار دہرانا ہے تو کون سا لوپ چنا جائے؟ :: for
+Python میں جب کسی واقعے تک دہرانا ہو، جیسے صارف 0 لکھ دے، تو کون سا لوپ چنا جائے؟ :: while
+Python میں while لوپ رکنے کے لیے اس کی شرط کو آخرکار کیا بننا ہوگا؟ :: False
+سلائیڈ والا فیکٹوریل لوپ n = 5 کے لیے کون سا ریاضیاتی نتیجہ نکالتا ہے؟ :: 120
+Python میں for i in range(4): کی باڈی کتنی بار چلتی ہے؟ :: 4
+Python میں کورس کس قسم کے لوپس کو جدولوں اور گرڈز کے لیے بہترین کہتا ہے؟ :: نیسٹڈ لوپس (Nested loops)
+Python میں کیا for لوپ انڈیکس کے بغیر سیدھا کسی لسٹ سے گزر سکتا ہے؟ ہاں یا نہیں۔ :: ہاں
+Python میں for letter in "Hi": print(letter) کا آؤٹ پٹ۔ :: H اور i، ہر ایک الگ لائن میں
+Python میں for i in range(2, 5): print(i) کون سے اعداد پرنٹ کرتا ہے؟ :: 2 3 4
+Python میں for i in range(0, 7, 3): print(i) کون سے اعداد پرنٹ کرتا ہے؟ :: 0 3 6
+Python میں اکیومولیٹر پیٹرن میں حتمی نتیجہ کہاں پڑھا جاتا ہے؟ :: لوپ کے بعد
+Python میں count = 1; while count <= 2: print(count); count += 1 کا آؤٹ پٹ۔ :: 1 2 (ہر ایک الگ لائن میں)
+Python میں range(n) گنتی کرتے ہوئے آخری کس قدر تک پہنچتا ہے؟ :: n - 1
+Python میں دو قسم کے سیکوئنس بتائیں جن سے for لوپ سیدھا گزر سکتا ہے۔ :: اسٹرنگز اور لسٹس (اور range بھی)
+Python میں for i in range(3): print("Hi") کتنی لائنیں پرنٹ کرتا ہے؟ :: 3
+Python میں count = 1; while count <= 3: print("Attempt", count) میں کون سی لائن لوپ کو ہمیشہ چلنے سے روکتی ہے؟ :: count += 1
+Python میں بغیر آرگیومنٹ والی وہ کال جو جدول کی ایک قطار ختم کرنے کے لیے اندرونی لوپ کے بعد لکھی جاتی ہے۔ :: print()
+Python میں فیکٹوریل کی مثال میں 1 سے n تک ضرب دینے کے لیے استعمال ہونے والا range۔ :: range(1, n + 1)
+Python میں for city in ["Cairo", "Riyadh"]: print("Visit", city) کا آؤٹ پٹ۔ :: Visit Cairo Visit Riyadh (دو لائنوں میں)
+Python میں range() سے بننے والی قدروں کی ٹائپ۔ :: int (پورے اعداد)
+## 200
+Python میں اس کا آؤٹ پٹ: for n in range(1, 10): if n == 5: break; if n % 2 == 0: continue; print(n) :: 1 3
+Python میں اس کا آؤٹ پٹ: total = 0; for n in [4, 8, 15, 16]: total += n; پھر لوپ کے بعد print(total) :: 43
+Python میں اس کا آؤٹ پٹ: total = 0; count = 0; for n in [4, 8, 15, 16]: total += n; count += 1; پھر لوپ کے بعد print(total / count) :: 10.75
+Python میں اس کا آؤٹ پٹ: result = 1; for k in range(1, 5): result *= k; پھر لوپ کے بعد print(result) :: 24
+Python میں اس کا آؤٹ پٹ: for i in range(3): print(i * 10, end=" ") :: 0 10 20
+Python میں اس کا آؤٹ پٹ: for i in range(2, 6): print(i, end=" ") :: 2 3 4 5
+Python میں اس کا آؤٹ پٹ: for i in range(1, 10, 3): print(i, end=" ") :: 1 4 7
+Python میں اس کا آؤٹ پٹ: for i in range(5, 8): print(i) :: 5 6 7 (ہر ایک الگ لائن میں)
+Python میں اس کا آؤٹ پٹ: total = 0; for n in [2, 4, 6]: total += n; پھر لوپ کے بعد print(total) :: 12
+Python میں اس کا آؤٹ پٹ: count = 0; for ch in "Engineer": count += 1; پھر لوپ کے بعد print(count) :: 8
+Python میں اس کا آؤٹ پٹ: total = 0; for i in range(1, 11): total += i; پھر لوپ کے بعد print(total) :: 55
+Python میں اس کا آؤٹ پٹ: for i in range(3): print(i, end=" ") :: 0 1 2
+Python میں اس کا آؤٹ پٹ: for ch in "abc": print(ch, end=".") :: a.b.c.
+Python میں اس کا آؤٹ پٹ: i = 10; while i > 0: print(i, end=" "); i -= 3 :: 10 7 4 1
+Python میں اس کا آؤٹ پٹ: i = 1; while i < 50: i *= 2; پھر لوپ کے بعد print(i) :: 64
+Python میں اس کا آؤٹ پٹ: for i in range(1, 4): print(i * i, end=" ") :: 1 4 9
+Python میں وہ range کال جو جفت اعداد 2، 4، ...، 20 بناتی ہے۔ :: range(2, 21, 2)
+Python میں وہ range کال جو 5، 10، 15، 20 دیتی ہے۔ :: range(5, 21, 5)
+Python میں وہ range کال جو 1 سے 10 تک (10 سمیت) اعداد بناتی ہے۔ :: range(1, 11)
+Python میں سلائیڈ کے پہاڑے for i in range(1, 4): for j in range(1, 4): print(i * j, end=" "); print() کی درمیانی قطار۔ :: 2 4 6
+Python میں نیسٹڈ لوپس for i in range(3): for j in range(4): میں اندرونی باڈی کُل کتنی بار چلتی ہے؟ :: 12
+Python میں اس کا آؤٹ پٹ: count = 0; for ch in "banana": if ch == "a": count += 1; پھر لوپ کے بعد print(count) :: 3
+Python میں اس کا آؤٹ پٹ: for name in ["Sara", "Omar"]: print("Hi", name) :: Hi Sara، Hi Omar (دو لائنیں)
+Python میں x = 1; while x < 20: x += 5 کے بعد لوپ سے باہر print(x) کا آؤٹ پٹ۔ :: 21
+Python میں اس کا آؤٹ پٹ: for n in [3, 6, 9]: print(n // 3, end="") :: 123
+Python میں اس کا آؤٹ پٹ: n = 0; while n < 5: n += 1; پھر لوپ کے بعد print(n) :: 5
+Python میں اس کا آؤٹ پٹ: for i in range(5): if i == 3: break; print(i, end="") :: 012
+Python میں اس کا آؤٹ پٹ: for i in range(5): if i == 3: continue; print(i, end="") :: 0124
+Python میں اس کا آؤٹ پٹ: largest = 0; for n in [3, 9, 2, 7]: if n > largest: largest = n; پھر لوپ کے بعد print(largest) :: 9
+Python میں اس کا آؤٹ پٹ: for n in range(1, 6): if n % 2 == 0: continue; print(n, end=" ") :: 1 3 5
+Python میں اس کا آؤٹ پٹ: for n in range(1, 6): if n == 3: break; print(n, end=" ") :: 1 2
+Python میں اس کا آؤٹ پٹ: for i in range(3): print("*", end="") :: ***
+Python میں for i in range(4, 9): کی باڈی کتنی بار چلتی ہے؟ :: 5
+Python میں اس کا آؤٹ پٹ: s = ""; for ch in "abc": s = ch + s; پھر لوپ کے بعد print(s) :: cba
+Python میں اس کا آؤٹ پٹ: evens = 0; for n in range(1, 11): if n % 2 == 0: evens += 1; پھر لوپ کے بعد print(evens) :: 5
+Python میں اس کا آؤٹ پٹ: n = 5; while n > 0: print(n, end=" "); n -= 2 :: 5 3 1
+Python میں اس کا آؤٹ پٹ: result = 1; for k in [2, 3, 5]: result *= k; پھر لوپ کے بعد print(result) :: 30
+Python میں اس کا آؤٹ پٹ: total = 0; count = 0; for n in [2, 4, 9]: total += n; count += 1; پھر لوپ کے بعد print(total / count) :: 5.0
+Python میں اس کا آؤٹ پٹ: for x in [10, 20, 30]: print(x // 10, end=" ") :: 1 2 3
+Python میں اس کا آؤٹ پٹ: for i in range(1, 4): print(i, i * i) :: 1 1، 2 4، 3 9 (تین لائنیں)
+Python میں اس کا آؤٹ پٹ: total = 0; for i in range(1, 6): total += i * i; پھر لوپ کے بعد print(total) :: 55
+Python میں اس کا آؤٹ پٹ، جب print لوپ کے اندر ہو: i = 0; while i < 3: i += 1; print(i, end="") :: 123
+Python میں اس کا آؤٹ پٹ: word = "loop"; for i in range(len(word)): print(i, end="") :: 0123
+Python میں اس کا آؤٹ پٹ: x = 3; while x: print(x, end=" "); x -= 1 :: 3 2 1
+Python میں اس کا آؤٹ پٹ: for c in "ab": for d in "xy": print(c + d, end=" ") :: ax ay bx by
+Python میں اس کا آؤٹ پٹ: for c in "Hi!": print(c, end="-") :: H-i-!-
+Python میں اس کا آؤٹ پٹ: evens = 0; for n in [3, 8, 10, 7]: if n % 2 == 0: evens += 1; پھر لوپ کے بعد print(evens) :: 2
+Python میں اس کا آؤٹ پٹ: s = ""; for ch in "dog": s = s + ch + ch; پھر لوپ کے بعد print(s) :: ddoogg
+Python میں x = 2; while x < 100: x = x * x کے بعد لوپ سے باہر print(x) کا آؤٹ پٹ۔ :: 256
+Python میں اس کا آؤٹ پٹ: for i in range(2): for j in range(2): print(i, j) :: 0 0 0 1 1 0 1 1 (ہر جوڑا الگ لائن میں)
+## 300
+Python میں اس کا آؤٹ پٹ: for i in range(10, 20, 4): print(i, end=" ") :: 10 14 18
+Python میں اس کا آؤٹ پٹ: for i in range(1, 4): for j in range(1, 3): print(i * j, end=" ") :: 1 2 2 4 3 6
+Python میں اس کا آؤٹ پٹ: n = 4096; digits = 0; while n > 0: n = n // 10; digits += 1; پھر لوپ کے بعد print(digits) :: 4
+Python میں for i in range(0, 100, 7): کی باڈی کتنی بار چلتی ہے؟ :: 15
+Python میں اس کا آؤٹ پٹ: total = 0; for i in range(0, 101, 5): total += i; پھر لوپ کے بعد print(total) :: 1050
+Python میں اس کا آؤٹ پٹ: n = 1234; while n > 0: print(n % 10, end=""); n = n // 10 :: 4321
+Python میں اس کا آؤٹ پٹ: for i in range(1, 10): if i % 3: continue; print(i, end="") :: 369
+Python میں اس کا آؤٹ پٹ: for i in range(1, 4): for j in range(i): print(i, end="") :: 122333
+Python میں اس کا آؤٹ پٹ: x = 0; for i in range(4): for j in range(i): x += 1; پھر لوپ کے بعد print(x) :: 6
+Python میں اس کا آؤٹ پٹ: for n in [2, 4, 6]: if n == 4: break; print(n, end=" ") :: 2
+Python میں for n in [2, 5, 6]: if n == 5: print("found"); break اور پھر if کے بعد لوپ کے اندر print(n) کا آؤٹ پٹ۔ :: 2، پھر found (دو لائنیں)
+Python میں i = 0; while i < 3: i += 1 کے بعد لوپ سے باہر print("done", i) کا آؤٹ پٹ۔ :: done 3
+Python میں for i in range(3): for j in range(2): print("*", end="") اور پھر بیرونی لوپ کے اندر print() کا آؤٹ پٹ۔ :: تین لائنوں میں **
+Python میں اس کا آؤٹ پٹ، جب print لوپ کے اندر ہو: total = 0; for n in [10, 20, 30]: total += n; print(total, end=" ") :: 10 30 60
+Python میں for i in range(1, 4): print(i, end=" ") اور پھر لوپ کے بعد print("end") کا آؤٹ پٹ۔ :: 1 2 3 end
+Python میں for word in ["hi", "yo"]: for ch in word: print(ch, end="-") اور پھر بیرونی لوپ کے اندر print() کا آؤٹ پٹ۔ :: دو لائنوں میں h-i- اور y-o-
+Python میں اس کا آؤٹ پٹ: n = 6; c = 0; while n != 1: n = n // 2 if n % 2 == 0 else 3 * n + 1; c += 1; پھر لوپ کے بعد print(c) :: 8
+Python میں اس کا آؤٹ پٹ: n = 0; total = 0; while total < 20: n += 1; total += n; پھر لوپ کے بعد print(n) :: 6
+Python میں a = 0; b = 1; for i in range(5): c = a + b; a = b; b = c اور پھر print(b) کا آؤٹ پٹ۔ :: 8
+Python میں اس کا آؤٹ پٹ: s = 0; for ch in "2024": s += int(ch); پھر لوپ کے بعد print(s) :: 8
+Python میں for i in range(3): print(i, end="") اور پھر print(" end") کا آؤٹ پٹ۔ :: 012 end
+Python میں for row in range(1, 4): for col in range(row): print("*", end="") اور پھر بیرونی لوپ کے اندر print() کا آؤٹ پٹ۔ :: *، ** اور *** (قائمہ مثلث)
+Python میں اس کا آؤٹ پٹ: n = 5; f = 1; while n > 1: f *= n; n -= 1; پھر لوپ کے بعد print(f) :: 120
+Python میں اس کا آؤٹ پٹ: smallest = 100; for n in [5, 3, 8]: if n < smallest: smallest = n; پھر لوپ کے بعد print(smallest) :: 3
+Python میں [-5, -2, -9] کا سب سے بڑا عدد ڈھونڈتے وقت largest = 0 سے شروع کرنا کیوں غلط ہے؟ :: یہ غلطی سے 0 دے گا؛ پہلے آئٹم سے شروع کریں
+Python میں اس کا آؤٹ پٹ: count = 0; for i in range(1, 101): if i % 7 == 0: count += 1; پھر لوپ کے بعد print(count) :: 14
+Python میں total = 0; for i in range(1, 6): if i == 4: break; total += i اور پھر print(total) کا آؤٹ پٹ۔ :: 6
+Python میں اس کا آؤٹ پٹ: x = 100; c = 0; while x > 1: x = x // 2; c += 1; پھر لوپ کے بعد print(c) :: 6
+Python میں اس کا آؤٹ پٹ: for word in ["hi", "yo"]: for ch in word: print(ch, end=""); print(end="|") :: hi|yo|
+Python میں اس کا آؤٹ پٹ: for i in range(10): if i % 4 == 0: print(i, end=" ") :: 0 4 8
+Python میں اس کا آؤٹ پٹ: for c in "ab": print(c, c, end=" ") :: a a b b
+Python میں اس کا آؤٹ پٹ: total = 0; for i in range(5): if i % 2: total += i; پھر لوپ کے بعد print(total) :: 4
+Python میں اس کا آؤٹ پٹ: for i in range(3): for j in range(3): if j == 1: break; print(i, j, end="; ") :: 0 0; 1 0; 2 0;
+Python میں نیسٹڈ لوپ کے اندرونی لوپ میں لکھا گیا break کس لوپ سے باہر نکالتا ہے؟ :: صرف سب سے اندرونی لوپ سے
+Python میں i = 0; while i <= 7: i += 2 کے بعد لوپ سے باہر print(i) کا آؤٹ پٹ۔ :: 8
+Python میں اس کا آؤٹ پٹ: n = 10; while n > 0: n -= 4; پھر لوپ کے بعد print(n) :: -2
+Python میں for i in range(3, 30, 3): کی باڈی کتنی بار چلتی ہے؟ :: 9
+Python میں اس کا آؤٹ پٹ: for x in range(2, 20, 5): print(x, end=",") :: 2,7,12,17,
+Python میں اس کا آؤٹ پٹ: t = 0; for i in range(1, 5): t = t * 10 + i; پھر لوپ کے بعد print(t) :: 1234
+Python میں اس کا آؤٹ پٹ: p = 1; for _ in range(10): p *= 2; پھر لوپ کے بعد print(p) :: 1024
+Python میں اس کا آؤٹ پٹ: count = 0; for ch in "level": if ch == "e" or ch == "l": count += 1; پھر لوپ کے بعد print(count) :: 4
+Python میں اس کا آؤٹ پٹ: for i in range(4): print(i % 2, end="") :: 0101
+Python میں "جب تک صارف 0 نہ لکھے، اعداد مانگتے رہو" کے لیے کنڈیشن کنٹرولڈ لوپ۔ :: while لوپ، جیسے while n != 0:
+Python میں اس کا آؤٹ پٹ: for i in range(3): print(3 - i, end=" ") :: 3 2 1
+Python میں for row in range(2): for col in range(3): print(row, end="") اور پھر بیرونی لوپ کے اندر print() کا آؤٹ پٹ۔ :: دو لائنوں میں 000 اور 111
+Python میں اس کا آؤٹ پٹ: total = 0; for n in range(1, 4): total += n * 10; پھر لوپ کے بعد print(total) :: 60
+Python میں اس کا آؤٹ پٹ: i = 5; while i > 0: i -= 2; if i == 1: continue; print(i, end=" ") :: 3 -1
+Python میں اس کا آؤٹ پٹ: n = 1; while n < 100: n *= 3; پھر لوپ کے بعد print(n) :: 243
+Python میں for i in range(1, 4): for j in range(i): print(i, end="") اور پھر بیرونی لوپ کے اندر print(end=" ") کا آؤٹ پٹ۔ :: 1 22 333
+Python میں اس کا آؤٹ پٹ: n = 0; while n < 3: n += 1; if n == 2: continue; print(n) :: 1 اور 3 (دو لائنیں)
+## 400
+Python میں اس کا آؤٹ پٹ: i = 0; while i < 10: i += 3; if i == 6: continue; print(i, end=" ") :: 3 9 12
+Python میں اس کا آؤٹ پٹ: for i in range(1, 4): for j in range(1, i + 1): print(j, end="") :: 112123
+Python میں اس کا آؤٹ پٹ: x = 0; for i in range(1, 11): for j in range(1, 11): if i + j == 10: x += 1; پھر لوپ کے بعد print(x) :: 9
+Python میں اس کا آؤٹ پٹ: n = 100; c = 0; while n > 1: n = 3 * n + 1 if n % 2 else n // 2; c += 1; پھر لوپ کے بعد print(c) :: 25
+Python میں i = 1; while i <= 1024: i *= 2 کی باڈی کتنی بار چلتی ہے؟ :: 11
+Python میں i = 100; while i > 0: i = i // 2 کی باڈی کتنی بار چلتی ہے؟ :: 7
+Python میں for i in range(7, 50, 6): کی باڈی کتنی بار چلتی ہے؟ :: 8
+Python میں اس کا آؤٹ پٹ: for i in range(0, 10, 3): print(i, end=",") :: 0,3,6,9,
+Python میں اس کا آؤٹ پٹ: total = 0; for i in range(2, 21, 2): total += i; پھر لوپ کے بعد print(total) :: 110
+Python میں اس کا آؤٹ پٹ: x = 0; for i in range(1, 5): x += i * i; پھر لوپ کے بعد print(x) :: 30
+Python میں اس کا آؤٹ پٹ: count = 0; for i in range(1, 51): if i % 6 == 0: count += 1; پھر لوپ کے بعد print(count) :: 8
+Python میں اس کا آؤٹ پٹ: s = 0; for ch in "12345": s += int(ch) * int(ch); پھر لوپ کے بعد print(s) :: 55
+Python میں اس کا آؤٹ پٹ: t = 0; for i in range(1, 4): for j in range(1, 4): if i == j: t += i; پھر لوپ کے بعد print(t) :: 6
+Python میں اس کا آؤٹ پٹ: n = 3; f = 1; for k in range(1, n + 1): f *= k; پھر لوپ کے بعد print(f"{n}! = {f}") :: 3! = 6
+Python میں اس کا آؤٹ پٹ: for i in range(3): if i == 1: continue; for j in range(2): print(i, j, end="; ") :: 0 0; 0 1; 2 0; 2 1;
+Python میں n = 0; total = 0; while total < 50: n += 1; total += n * n اور پھر print(n, total) کا آؤٹ پٹ۔ :: 5 55
+Python میں n = 15; is_prime = True; for d in range(2, n): if n % d == 0: is_prime = False; break اور پھر print(is_prime) کا آؤٹ پٹ۔ :: False
+Python میں اس کا آؤٹ پٹ: count = 0; for d in range(1, 13): if 12 % d == 0: count += 1; پھر لوپ کے بعد print(count) :: 6
+Python میں اس کا آؤٹ پٹ: total = 0; for i in range(1, 5): for j in range(i, 5): total += 1; پھر لوپ کے بعد print(total) :: 10
+Python میں اس کا آؤٹ پٹ: s = 0; i = 0; while i < 10: i += 1; if i % 2: continue; s += i; پھر لوپ کے بعد print(s) :: 30
+Python میں اس کا آؤٹ پٹ: for i in range(5): if i == 2: continue; if i == 4: break; print(i, end="") :: 013
+Python میں اس کا آؤٹ پٹ: x = 1; for i in range(1, 4): x = x * i + 1; پھر لوپ کے بعد print(x) :: 16
+Python میں اس کا آؤٹ پٹ: n = 12345; s = 0; while n > 0: s += n % 10; n = n // 10; پھر لوپ کے بعد print(s) :: 15
+Python میں x = 1; while x < 1000: x = x * 3 اور پھر print(x) کا آؤٹ پٹ۔ :: 2187
+Python میں اس کا آؤٹ پٹ: for i in range(3): for j in range(i, 3): print(j, end=""); print(end=" ") :: 012 12 2
+Python میں اس کا آؤٹ پٹ: c = 0; for ch in "Mississippi": if ch == "s": c += 1; elif ch == "i": c -= 1; پھر لوپ کے بعد print(c) :: 0
+Python میں اس کا آؤٹ پٹ: for i in range(1, 3): for j in range(1, 3): print(i * j, end=" ") :: 1 2 2 4
+Python میں اس کا آؤٹ پٹ: count = 0; for ch in "hello world": if ch == "o": count += 1; پھر لوپ کے بعد print(count) :: 2
+Python میں اس کوڈ کے ساتھ کیا ہوتا ہے: i = 10; while i: i -= 3 :: یہ کبھی نہیں رکتا (i کی قدریں 7، 4، 1، -2، ... اور 0 چھوٹ جاتا ہے)
+Python میں اس کا آؤٹ پٹ: x = 0; for _ in range(3): for _ in range(4): x += 1; پھر لوپ کے بعد print(x) :: 12
+Python میں اس کا آؤٹ پٹ: s = ""; for n in [3, 1, 2]: s = str(n) + s; پھر لوپ کے بعد print(s) :: 213
+Python میں اس کا آؤٹ پٹ: k = 0; while k * k < 50: k += 1; پھر لوپ کے بعد print(k) :: 8
+Python میں اس کا آؤٹ پٹ: last = 0; for i in range(2, 10, 3): last = i; پھر لوپ کے بعد print(last) :: 8
+Python میں اس کا آؤٹ پٹ: found = 0; for x in [4, 7, 9, 7]: if x == 7: found += 1; پھر لوپ کے بعد print(found) :: 2
+Python میں pos = 0; for x in [4, 7, 9, 7]: pos += 1; if x == 7: break اور پھر print(pos) کا آؤٹ پٹ۔ :: 2
+Python میں اس کا آؤٹ پٹ: x = 10; while x > 0: x -= 3; if x % 2 == 0: continue; print(x, end=" ") :: 7 1
+Python میں اس کا آؤٹ پٹ: n = 1; steps = 0; while n < 1000: n *= 10; steps += 1; پھر لوپ کے بعد print(steps) :: 3
+Python میں total = 0; for i in range(10): if i == 7: break; total += i اور پھر print(total) کا آؤٹ پٹ۔ :: 21
+Python میں total = 0; for i in range(5): total += i، پھر لوپ کے بعد total *= 2 اور پھر print(total) کا آؤٹ پٹ۔ :: 20
+Python میں اس کا آؤٹ پٹ: for ch in "abc": if ch != "b": print(ch, end="") :: ac
+Python میں اس کا آؤٹ پٹ: x = 5; while x > 0: x -= 2; print(x, end=" ") :: 3 1 -1
+Python میں اس کا آؤٹ پٹ: n = 0; for i in range(1, 4): for j in range(i, 4): n += j; پھر لوپ کے بعد print(n) :: 14
+Python میں اس کا آؤٹ پٹ: m = 0; for x in [3, 11, 6]: for y in [2, 4]: if x * y > m: m = x * y; پھر لوپ کے بعد print(m) :: 44
+Python میں اس کا آؤٹ پٹ: out = ""; for ch in "abcdef": if ch == "c": continue; out = out + ch; پھر لوپ کے بعد print(out) :: abdef
+Python میں for i in range(1, 4): t = 0; for j in range(1, i + 1): t += j اور پھر بیرونی لوپ کے اندر print(t, end=" ") کا آؤٹ پٹ۔ :: 1 3 6
+Python میں اس کا آؤٹ پٹ: count = 0; for i in range(3): for j in range(3): if i == j: continue; count += 1; پھر لوپ کے بعد print(count) :: 6
+Python میں اس کا آؤٹ پٹ: for i in range(3): for ch in "xy": print(i, ch, end=" ") :: 0 x 0 y 1 x 1 y 2 x 2 y
+Python میں اس کا آؤٹ پٹ: i = 0; for ch in "hi": print(i, ch); i += 1 :: 0 h، پھر 1 i (دو لائنیں)
+Python میں اس کا آؤٹ پٹ: for x in range(20): if x % 3 == 0 and x % 2 == 0: print(x, end=" ") :: 0 6 12 18
+Python میں اس کا آؤٹ پٹ: total = 0; for n in range(1, 1001): total += n; پھر لوپ کے بعد print(total) :: 500500
+Python میں for i in range(4): for j in range(i): print("#", end="") اور پھر بیرونی لوپ کے اندر print(".") کا آؤٹ پٹ۔ :: .، #.، ##.، ###. (چار لائنیں)
+Python میں اس کا آؤٹ پٹ: n = 20; while n > 0: print(n, end=" "); n -= 6 :: 20 14 8 2
+Python میں اس کا آؤٹ پٹ: total = 0; for n in range(2, 11, 2): total += n; پھر لوپ کے بعد print(total) :: 30
+## 500
+Python میں اس کا آؤٹ پٹ: x = 0; for i in range(1, 4): for j in range(1, 4): for k in range(1, 4): x += 1; پھر لوپ کے بعد print(x) :: 27
+Python میں اس کا آؤٹ پٹ: n = 12; steps = 0; while n != 1: if n % 2 == 0: n = n // 2 else: n = 3 * n + 1; پھر if/else کے بعد، لوپ کے اندر steps += 1; پھر لوپ کے بعد print(steps) :: 9
+Python میں count = 0; for n in range(2, 20): prime = True; for d in range(2, n): if n % d == 0: prime = False; break؛ پھر if prime: count += 1؛ آخر میں print(count) کا آؤٹ پٹ۔ :: 8
+Python میں اس کا آؤٹ پٹ: total = 0; n = 1; while n < 100: total += n; n = n * 2; پھر لوپ کے بعد print(total) :: 127
+Python میں a = 0; b = 1; for i in range(10): c = a + b; a = b; b = c اور پھر print(a) کا آؤٹ پٹ۔ :: 55
+Python میں اس کا آؤٹ پٹ: for i in range(1, 4): for j in range(1, 4): if (i + j) % 2 == 0: continue; print(i, j, end="; ") :: 1 2; 2 1; 2 3; 3 2;
+Python میں اس کا آؤٹ پٹ: n = 27; c = 0; while n != 1: n = n // 2 if n % 2 == 0 else 3 * n + 1; c += 1; پھر لوپ کے بعد print(c) :: 111
+Python میں اس کا آؤٹ پٹ: x = 0; for i in range(5): for j in range(i, 5): for k in range(j, 5): x += 1; پھر لوپ کے بعد print(x) :: 35
+Python میں اس کا آؤٹ پٹ: x = 0; for i in range(10): if i % 2: continue; if i > 6: break; x += i; پھر لوپ کے بعد print(x) :: 12
+Python میں for i in range(3, 1000, 7): کی باڈی کتنی بار چلتی ہے؟ :: 143
+Python میں اس کا آؤٹ پٹ: n = 0; for i in range(1, 100, 2): if i % 3 == 0: n += 1; پھر لوپ کے بعد print(n) :: 17
+Python میں اس کا آؤٹ پٹ: r = 0; n = 1230; while n > 0: r = r * 10 + n % 10; n = n // 10; پھر لوپ کے بعد print(r) :: 321
+Python میں اس کا آؤٹ پٹ: b = ""; n = 13; while n > 0: b = str(n % 2) + b; n = n // 2; پھر لوپ کے بعد print(b) :: 1101
+Python میں اس کا آؤٹ پٹ: s = 0; for i in range(1, 101, 2): s += i; پھر لوپ کے بعد print(s) :: 2500
+Python میں اس کا آؤٹ پٹ: total = 0; for i in range(1, 6): total += i if i % 2 else -i; پھر لوپ کے بعد print(total) :: 3
+Python میں n = 0; while n < 100: n += 7; if n % 5 == 0: break اور پھر print(n) کا آؤٹ پٹ۔ :: 35
+Python میں اس کا آؤٹ پٹ: total = 0; for i in range(1, 6): for j in range(1, 6): if i == j: break; total += 1; پھر لوپ کے بعد print(total) :: 10
+Python میں اس کا آؤٹ پٹ: count = 0; for n in range(1, 31): if n % 2 == 0 or n % 3 == 0: count += 1; پھر لوپ کے بعد print(count) :: 20
+Python میں اس کا آؤٹ پٹ: s = 0; for i in range(1, 4): for j in range(1, 4): s += i * j; پھر لوپ کے بعد print(s) :: 36
+Python میں اس کا آؤٹ پٹ: x = 1; for i in range(1, 5): x = x * 2 + i; پھر لوپ کے بعد print(x) :: 42
+Python میں اس کا آؤٹ پٹ: n = 9875; s = 0; while n > 0: s += n % 10; n = n // 10; پھر لوپ کے بعد print(s) :: 29
+Python میں اس کا آؤٹ پٹ: x = 1; while x < 1000: x = x * 2 + 1; پھر لوپ کے بعد print(x) :: 1023
+Python میں اس کا آؤٹ پٹ: t = 0; for i in range(1, 5): t = t * 10 + i * i; پھر لوپ کے بعد print(t) :: 1506
+Python میں اس کا آؤٹ پٹ: c = 0; for i in range(100): if i % 3 == 0 or i % 5 == 0: c += 1; پھر لوپ کے بعد print(c) :: 47
+Python میں اس کا آؤٹ پٹ: s = 0; for i in range(1000): if i % 3 == 0 or i % 5 == 0: s += i; پھر لوپ کے بعد print(s) :: 233168
+Python میں اس کا آؤٹ پٹ: for i in range(3): for j in range(i): print(i, end="") :: 122
+Python میں اس کا آؤٹ پٹ: k = 0; for i in range(4): for j in range(4): if j >= i: k += 1; پھر لوپ کے بعد print(k) :: 10
+Python میں total = 0; for i in range(1, 11): if i % 2 == 0: total += i * i else: total -= i اور پھر print(total) کا آؤٹ پٹ۔ :: 195
+Python میں اس کا آؤٹ پٹ: total = 0; for ch in "a1b22c333": if ch == "1" or ch == "2" or ch == "3": total += int(ch); پھر لوپ کے بعد print(total) :: 14
+Python میں for i in range(1, 5): for j in range(2 * i - 1): print(i, end="") اور پھر بیرونی لوپ کے اندر print() سے پرنٹ ہونے والی آخری لائن۔ :: 4444444
+Python میں x = 0; for i in range(5): if i % 2 == 0: x += i else: x -= 1 اور پھر print(x) کا آؤٹ پٹ۔ :: 4
+Python میں اس کا آؤٹ پٹ: i = 0; while i < 5: i += 1; continue; print("never"); پھر لوپ کے بعد print(i) :: 5
+Python میں اس کا آؤٹ پٹ: for x in "abc": for y in "ab": if x == y: print(x, end=""); break :: ab
+Python میں اس کا آؤٹ پٹ: n = 10; total = 0; for i in range(1, n + 1, 2): total += i; پھر لوپ کے بعد print(total) :: 25
+Python میں سلائیڈ کے پہاڑے for i in range(1, 4): for j in range(1, 4): print(i * j, end=" ") اور پھر بیرونی لوپ کے اندر print() کی آخری لائن۔ :: 3 6 9
+Python میں n = 0; while n < 20: n += 3; print(n) کتنی لائنیں پرنٹ کرتا ہے، جبکہ print لوپ کے اندر ہو؟ :: 7
+Python میں for i in range(1, 4): for j in range(i, 4): print(i, j) کتنی لائنیں پرنٹ کرتا ہے؟ :: 6
+Python میں اس کا آؤٹ پٹ: k = 0; for i in range(1, 10): if i % 2 == 0: continue; for j in range(i): k += 1; پھر لوپ کے بعد print(k) :: 25
+Python میں اس کا آؤٹ پٹ: n = 0; for i in range(5): n = n * 2 + (i % 2); پھر لوپ کے بعد print(n) :: 10 (بائنری 01010)
+Python میں اس کا آؤٹ پٹ: big = -100; for x in range(-5, 5, 3): if x > big: big = x; پھر لوپ کے بعد print(big) :: 4
+Python میں اس کا آؤٹ پٹ: total = 0; for x in range(1, 11): total += x * x * x; پھر لوپ کے بعد print(total) :: 3025
+Python میں اس کا آؤٹ پٹ: count = 0; for i in range(1, 101): if i % 10 == i // 10: count += 1; پھر لوپ کے بعد print(count) :: 9
+Python میں اس کا آؤٹ پٹ: m = 1; for i in range(1, 5): m *= i; m %= 7; پھر لوپ کے بعد print(m) :: 3 (24 mod 7)
+Python میں اس کا آؤٹ پٹ: word = "level"; rev = ""; for ch in word: rev = ch + rev; پھر لوپ کے بعد print(rev == word) :: True
+Python میں اس کا آؤٹ پٹ: t = 0; for i in range(4): for j in range(4): if j > i: break; t += j; پھر لوپ کے بعد print(t) :: 10
+Python میں اس کا آؤٹ پٹ: x = 50; count = 0; while x > 1: if x % 2 == 0: x = x // 2 else: x = x - 1; پھر if/else کے بعد، لوپ کے اندر count += 1; پھر لوپ کے بعد print(count) :: 7
+Python میں اس کا آؤٹ پٹ: s = 0; i = 1; while i <= 100: s += i; i *= 3; پھر لوپ کے بعد print(s) :: 121 (1 + 3 + 9 + 27 + 81)
+Python میں اس کا آؤٹ پٹ: pairs = 0; for a in range(1, 6): for b in range(a + 1, 6): pairs += 1; پھر لوپ کے بعد print(pairs) :: 10
+Python میں اس کا آؤٹ پٹ: n = 1; while n % 3 != 0 or n % 4 != 0: n += 1; پھر لوپ کے بعد print(n) :: 12
+Python میں اس کا آؤٹ پٹ: for i in range(4): print(i * 2 if i % 2 else "-", end="") :: -2-6
+Python میں اس کا آؤٹ پٹ: total = 0; for i in range(3): for j in range(3): total += 1 if i < j else 0; پھر لوپ کے بعد print(total) :: 3

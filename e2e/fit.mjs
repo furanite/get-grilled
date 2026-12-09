@@ -86,7 +86,7 @@ async function run(size, lang, theme) {
   const has = async (id) => (await page.getByTestId(id).count()) > 0
   const home = async () => { await tap('.brand'); await page.waitForSelector('.logo-card, [data-testid="study-files"]') }
   // The built-in categories with the longest names (playable ones only).
-  const longest = async (n) => page.$$eval('.cat-pick[data-cat]:not([disabled])', (els, n) => els.map((e) => [e.dataset.cat, e.textContent.length]).filter(([id]) => !id.startsWith('c-')).sort((a, b) => b[1] - a[1]).slice(0, n).map(([id]) => id), n)
+  const longest = async (n) => page.$$eval('.cat-pick[data-cat]:not([disabled])', (els, n) => els.filter((e) => !e.closest('details:not([open])') && e.getClientRects().length).map((e) => [e.dataset.cat, e.textContent.length]).filter(([id]) => !id.startsWith('c-')).sort((a, b) => b[1] - a[1]).slice(0, n).map(([id]) => id), n)
   const newGame = async () => { await page.getByTestId('new-game').or(page.getByRole('button', { name: /new game|لعبة جديدة/i })).first().click(); await page.waitForSelector('.cat-pick') }
 
   try {
@@ -100,7 +100,7 @@ async function run(size, lang, theme) {
     }
     await check('home')
     if (await has('study-files')) { await page.getByTestId('study-files').click(); await page.waitForSelector('[data-testid="study"]'); await check('question files'); await home() }
-    await page.getByRole('button', { name: /category builder|منشئ الفئات|الفئات/i }).first().click(); await page.waitForTimeout(400); await check('builder'); await home()
+    await page.getByTestId('open-builder').click(); await page.waitForTimeout(400); await check('builder'); await home()
 
     // Single game, with every long name and the fun extras on.
     await newGame()
