@@ -651,7 +651,7 @@ async function api(req, res, path) {
     if (!allowed('send:' + seat.id, 10, 10_000)) return send(res, 429, { error: 'slow down' })
     const body = await readBody(req, MAX_BODY_OTHER)
     const type = body.type
-    if (type !== 'final' && type !== 'intro') return send(res, 400, { error: 'type' })
+    if (type !== 'final' && type !== 'intro' && type !== 'vote') return send(res, 400, { error: 'type' })
     const text = String(body.text ?? '').replace(/[\u0000-\u001f\u007f]/g, ' ').trim().slice(0, 200)
     toHost('msg', { seat: seat.id, team: seat.index, type, text, at: now() })
     return send(res, 200, { ok: true })

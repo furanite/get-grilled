@@ -1,8 +1,10 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { Lang } from '../lib/types'
 import type { Strings } from '../lib/i18n'
 import { CatIcon } from './Brand'
 import { sfx } from '../lib/sound'
+import { ensureSeats, useHostLive } from '../lib/live'
+import { isLiveServer } from './LiveHost'
 
 /** A category on the vote's shortlist. */
 export interface VoteCat {
@@ -94,12 +96,32 @@ export function Vote({ t, lang, cats, teams, busy, error, onChange, onDone, onBa
   useEffect(() => () => onChange(null), [onChange])
   const done = vote.picks.length >= vote.voters.length
   const pick = (id: string) => {
-    if (done || vote.picks.includes(id)) return
+    if (done || vote.picks.includes(id) || !vote.cats.some((c) => c.id === id)) return
     sfx.soft()
     setVote((v) => ({ ...v, picks: [...v.picks, id] }))
   }
   const left = vote.cats.filter((c) => !vote.picks.includes(c.id))
   const turn = vote.voters[vote.picks.length]
+
+  // On the Pi, a team can tap its pick on its own tablet. It counts only on that team's turn and only
+  // once; the host can still pick for a team, or undo.
+  const { msgs } = useHostLive()
+  const since = useRef(Date.now())
+  const used = useRef(new Set<string>())
+  useEffect(() => {
+    if (isLiveServer()) void ensureSeats(teams)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
+  useEffect(() => {
+    for (const m of msgs) {
+      if (m.type !== 'vote' || m.at < since.current) continue
+      const k = `${m.team}:${m.at}:${m.text}`
+      if (used.current.has(k)) continue
+      used.current.add(k)
+      if (turn?.kind === 'team' && vote.picks.length === m.team) pick(m.text)
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [msgs])
   return (
     <main className="vote-screen stack">
       <VoteBoard t={t} lang={lang} vote={vote} onPick={pick} />
