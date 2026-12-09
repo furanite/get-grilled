@@ -322,6 +322,38 @@ try {
     await h.context().close()
   })
 
+  await test('the Pi sends the tablets and projector a view only when it changed', async () => {
+    const h = await newPage()
+    await hostIn(h)
+    // Count the views the projector receives.
+    await projector.addInitScript(() => {
+      const ES = window.EventSource
+      window.__views = 0
+      window.EventSource = class extends ES {
+        constructor(u, o) {
+          super(u, o)
+          this.addEventListener('view', () => window.__views++)
+        }
+      }
+    })
+    await projector.reload()
+    await projector.waitForFunction(() => window.__views >= 1)
+    await h.waitForTimeout(800)
+    const views = () => projector.evaluate(() => window.__views)
+    const pub = (v) => h.evaluate(async (v) => (await fetch('/api/host/publish', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-GG': '1' }, body: JSON.stringify({ view: v, sentAt: Date.now() }) })).status, v)
+    const v = { screen: 'home', theme: 'neon', lang: 'en', reduceFx: true }
+    const n0 = await views()
+    assert((await pub(v)) === 200, 'publish')
+    await projector.waitForFunction((n) => window.__views === n + 1, n0)
+    assert((await pub(v)) === 200, 'publish the same view again')
+    await h.waitForTimeout(800)
+    assert((await views()) === n0 + 1, 'the same view was sent again: ' + ((await views()) - n0))
+    assert((await pub({ ...v, theme: 'amethyst' })) === 200, 'publish a changed view')
+    await projector.waitForFunction((n) => window.__views === n + 2, n0)
+    assert(!projector.errors.length && !h.errors.length, [...projector.errors, ...h.errors].join(' | '))
+    await h.context().close()
+  })
+
   await test('attack checks: no host access without the PIN, no cross-site posts, no file escapes', async () => {
     const r1 = await raw('/api/host/seats')
     assert(r1.status === 401, 'host api without sign-in: ' + r1.status)

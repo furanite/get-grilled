@@ -344,6 +344,8 @@ function ClueCard({ t, lang, game, open, onJudge, onSteal, onClose, onState, tim
   const [phase, setPhase] = useState<'opening' | 'open' | 'closing'>('opening')
   const [revealed, setRevealed] = useState(false)
   const [wrong, setWrong] = useState<number[]>([])
+  // One right answer per clue: a double tap or a held key must not score twice, or score a second team.
+  const rightGiven = useRef(false)
   const [clock, setClock] = useState<Clock | null>(null)
   const [stealer, setStealer] = useState<number | null>(null)
   const clue = game.clues[open.c][open.l]
@@ -487,9 +489,10 @@ function ClueCard({ t, lang, game, open, onJudge, onSteal, onClose, onState, tim
 
   const judge = useCallback(
     (team: number, right: boolean) => {
-      if (intro || phase === 'closing' || stealer !== null || team >= game.teams.length || wrong.includes(team)) return
+      if (rightGiven.current || intro || phase === 'closing' || stealer !== null || team >= game.teams.length || wrong.includes(team)) return
       onJudge(team, right)
       if (right) {
+        rightGiven.current = true
         if (!revealed) setRevealed(true)
         stopTimer()
         // A Steal tile waits for the host to pick whose points are taken.

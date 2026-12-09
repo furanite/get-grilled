@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import type { Category, CategorySummary, Game, Lang, PoolEdit, Screen, ThemeId } from './lib/types'
 import { hasConsent, loadBracketRaw, loadCustom, loadFlags, loadGame, loadLobby, loadPools, loadSettings, loadView, saveBracketRaw, saveCustom, saveGame, saveLobby, savePools, saveSettings, saveTipsSeen, saveView, tipsSeen, type LobbyInfo, type ViewPrefs } from './lib/store'
-import { INTRO_MS, enterRound, finishIntro, isEmptyPool, nextRound, nextStage, startTie } from './lib/game'
+import { INTRO_MS, enterRound, finishIntro, isEmptyPool, nextRound, nextStage, startTie, tieOver } from './lib/game'
 import { introSound, prepareIntros, setSoundEnabled, sfx, stopTune, titleTune, unlockAudio } from './lib/sound'
 import { CONSENT_TEXT, LEGAL } from './lib/legal'
 import { ConsentDialog, Footer, LegalViewer } from './components/Legal'
@@ -84,8 +84,9 @@ export default function App() {
   const liveHost = HOST_EDITION && isLiveServer()
   // On the Pi: send the projector and team tablets what the room may see.
   const crowd = useHostAudience()
-  usePublisher(
-    {
+  // Built again only when something in it changes, so the Pi view isn't re-encoded on every render.
+  const published = useMemo(
+    () => ({
       screen,
       game,
       live: screen === 'game' ? live : null,
@@ -97,9 +98,10 @@ export default function App() {
       display: { big: view.big, cb: view.cb },
       lobby: screen === 'lobby' ? lobby : undefined,
       bracket: screen === 'bracket' ? bracket.divisions[bracket.at] : undefined,
-    },
-    liveHost,
+    }),
+    [screen, game, live, vote, theme, lang, reduceFx, crowd, view.big, view.cb, lobby, bracket],
   )
+  usePublisher(published, liveHost)
   const inGame = screen === 'intro' || screen === 'game' || screen === 'mode' || screen === 'lightning' || screen === 'final' || screen === 'round' || screen === 'tiebreak'
 
   useEffect(() => {
@@ -172,7 +174,7 @@ export default function App() {
       setScreen(nx === 'mode' ? 'mode' : nx === 'lightning' ? 'lightning' : 'final')
     } else setScreen('results')
   }
-  const stageScreen = (g: Game): Screen => (g.tieState && g.tieState.winner === undefined ? 'tiebreak' : g.intro ? 'intro' : g.tournament?.intro ? 'round' : g.stage === 'mode' ? 'mode' : g.stage === 'lightning' ? 'lightning' : g.stage === 'final' ? 'final' : 'game')
+  const stageScreen = (g: Game): Screen => (g.tieState && !tieOver(g) ? 'tiebreak' : g.intro ? 'intro' : g.tournament?.intro ? 'round' : g.stage === 'mode' ? 'mode' : g.stage === 'lightning' ? 'lightning' : g.stage === 'final' ? 'final' : 'game')
 
   const notify = useCallback((text: string) => setToast({ text, id: Date.now() }), [])
 
@@ -235,12 +237,16 @@ export default function App() {
   }
 
   const setGame = useCallback((u: Game | null | ((g: Game) => Game)) => {
-    setGameState((prev) => {
-      const next = typeof u === 'function' ? (prev ? u(prev) : prev) : u
-      saveGame(next)
-      return next
-    })
+    setGameState((prev) => (typeof u === 'function' ? (prev ? u(prev) : prev) : u))
   }, [])
+  // The game is stored once the screen has updated, not while each tap is being handled, and several
+  // changes in one go are stored once; that keeps taps quick on slower touch screens.
+  const savedGame = useRef(game)
+  useEffect(() => {
+    if (savedGame.current === game) return
+    savedGame.current = game
+    saveGame(game)
+  }, [game])
 
   return (
     <>

@@ -34,12 +34,6 @@ export function TimerBar({ clock, total, lang, timeUpText, onTick, big }: Props)
   const lastSec = useRef<number | null>(null)
 
   const running = !!clock && clock.stoppedAt === undefined
-  useEffect(() => {
-    if (!running) return
-    const win = ref.current?.ownerDocument.defaultView ?? window
-    const id = win.setInterval(() => setNow(Date.now()), 250)
-    return () => win.clearInterval(id)
-  }, [running])
 
   const end = clock ? clock.stoppedAt ?? now : 0
   const elapsed = clock ? Math.max(0, (end - clock.start) / 1000) : 0
@@ -47,6 +41,15 @@ export function TimerBar({ clock, total, lang, timeUpText, onTick, big }: Props)
   const secs = Math.ceil(left - 0.001)
   const frac = clock ? left / total : 1
   const out = !!clock && left <= 0
+
+  // Ticks while time is left; once it runs out nothing on screen can change, so the ticking stops.
+  // A new clock (a later start) puts time back on it, and the ticking starts again.
+  useEffect(() => {
+    if (!running || out) return
+    const win = ref.current?.ownerDocument.defaultView ?? window
+    const id = win.setInterval(() => setNow(Date.now()), 250)
+    return () => win.clearInterval(id)
+  }, [running, out])
   const low = !!clock && !out && secs <= LOW
 
   useEffect(() => {

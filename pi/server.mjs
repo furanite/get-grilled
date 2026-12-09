@@ -441,8 +441,13 @@ async function api(req, res, path) {
     if (path === '/api/host/publish' && req.method === 'POST') {
       const body = await readBody(req, MAX_BODY_HOST)
       if (!body || typeof body.view !== 'object') return send(res, 400, { error: 'view' })
-      view = hidePictureNames(body.view)
-      viewJson = JSON.stringify(view)
+      const hidden = hidePictureNames(body.view)
+      const json = JSON.stringify(hidden)
+      // The same view again (the host reconnecting re-sends its last one): the devices already have it.
+      // Picture names are hidden the same way each time, so an identical view still matches.
+      if (json === viewJson) return send(res, 200, { ok: true })
+      view = hidden
+      viewJson = json
       const sentAt = Number(body.sentAt)
       viewOffset = Number.isFinite(sentAt) && sentAt > 0 ? Math.round(now() - sentAt) : 0
       // Keep team names on the seats up to date for the host's list.
