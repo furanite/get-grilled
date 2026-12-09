@@ -69,7 +69,7 @@ export default function Home({ t, lang, theme, setTheme, hasGame, onNew, onResum
           {t.tapLogo}
         </p>
         <div className="home-actions">
-          <button className="btn big" onClick={onNew}>
+          <button className="btn big" data-testid="new-game" onClick={onNew}>
             {t.newGame}
           </button>
           {hasGame && (
@@ -77,7 +77,7 @@ export default function Home({ t, lang, theme, setTheme, hasGame, onNew, onResum
               {t.resume}
             </button>
           )}
-          <button className="btn alt big" onClick={onBuilder}>
+          <button className="btn alt big" data-testid="open-builder" onClick={onBuilder}>
             {t.builder}
           </button>
           <button className="btn alt big" onClick={onStudy} data-testid="study-files">
