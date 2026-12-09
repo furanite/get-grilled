@@ -326,11 +326,11 @@ const RULES_TR: Section[] = [
   },
 ]
 
-const WORDS: Record<Lang, { close: string; openFiles: string; gotIt: string; howTo: string; rules: string; studyTips: string; buzzers: string; buzzQ: string; buzzLink: string; buzzPrint: string }> = {
-  en: { close: 'Close', openFiles: 'Open question files', gotIt: 'Got it, let’s play', howTo: 'How to play', rules: 'Rules', studyTips: 'Study group tips', buzzers: 'Buzzers', buzzQ: 'Using a buzzer box or the Raspberry Pi?', buzzLink: 'Open the setup guide with pictures', buzzPrint: '(it prints too).' },
-  ar: { close: 'إغلاق', openFiles: 'افتح ملفات الأسئلة', gotIt: 'فهمت، لنلعب', howTo: 'طريقة اللعب', rules: 'القواعد', studyTips: 'نصائح لمجموعة المذاكرة', buzzers: 'الأجراس', buzzQ: 'تستخدم صندوق الأجراس أو جهاز راسبيري باي؟', buzzLink: 'افتح دليل التركيب المصوّر (بالإنجليزية)', buzzPrint: '(ويمكن طباعته).' },
-  ur: { close: 'بند کریں', openFiles: 'سوالات کی فائلیں کھولیں', gotIt: 'سمجھ گئے، کھیلتے ہیں', howTo: 'کھیلنے کا طریقہ', rules: 'قواعد', studyTips: 'مطالعے کے گروپ کے لیے مشورے', buzzers: 'بزر', buzzQ: 'بزر باکس یا راسبیری پائی استعمال کر رہے ہیں؟', buzzLink: 'تصویروں والی ترتیب کی گائیڈ کھولیں (انگریزی میں)', buzzPrint: '(اسے پرنٹ بھی کیا جا سکتا ہے)۔' },
-  tr: { close: 'Kapat', openFiles: 'Soru dosyalarını aç', gotIt: 'Anladım, oynayalım', howTo: 'Nasıl oynanır', rules: 'Kurallar', studyTips: 'Çalışma grubu ipuçları', buzzers: 'Butonlar', buzzQ: 'Buton kutusu ya da Raspberry Pi mi kullanıyorsunuz?', buzzLink: 'Resimli kurulum rehberini açın (İngilizce)', buzzPrint: '(yazdırılabilir).' },
+const WORDS: Record<Lang, { close: string; openFiles: string; gotIt: string; howTo: string; rules: string; studyTips: string; buzzers: string; buzzQ: string; buzzLink: string; buzzPrint: string; comp: string; compQ: string; compLink: string; compWhat: string }> = {
+  en: { close: 'Close', openFiles: 'Open question files', gotIt: 'Got it, let’s play', howTo: 'How to play', rules: 'Rules', studyTips: 'Study group tips', buzzers: 'Buzzers', buzzQ: 'Using a buzzer box or the Raspberry Pi?', buzzLink: 'Open the setup guide with pictures', buzzPrint: '(it prints too).', comp: 'Competition rules', compQ: 'Entering the PMU competition?', compLink: 'Read the official competition rules', compWhat: '(teams, divisions, judges, prizes and privacy).' },
+  ar: { close: 'إغلاق', openFiles: 'افتح ملفات الأسئلة', gotIt: 'فهمت، لنلعب', howTo: 'طريقة اللعب', rules: 'القواعد', studyTips: 'نصائح لمجموعة المذاكرة', buzzers: 'الأجراس', buzzQ: 'تستخدم صندوق الأجراس أو جهاز راسبيري باي؟', buzzLink: 'افتح دليل التركيب المصوّر (بالإنجليزية)', buzzPrint: '(ويمكن طباعته).', comp: 'قواعد المسابقة', compQ: 'ستشارك في مسابقة الجامعة؟', compLink: 'اقرأ القواعد الرسمية للمسابقة (بالإنجليزية)', compWhat: '(الفرق، الأقسام، الحكام، الجوائز والخصوصية).' },
+  ur: { close: 'بند کریں', openFiles: 'سوالات کی فائلیں کھولیں', gotIt: 'سمجھ گئے، کھیلتے ہیں', howTo: 'کھیلنے کا طریقہ', rules: 'قواعد', studyTips: 'مطالعے کے گروپ کے لیے مشورے', buzzers: 'بزر', buzzQ: 'بزر باکس یا راسبیری پائی استعمال کر رہے ہیں؟', buzzLink: 'تصویروں والی ترتیب کی گائیڈ کھولیں (انگریزی میں)', buzzPrint: '(اسے پرنٹ بھی کیا جا سکتا ہے)۔', comp: 'مقابلے کے قواعد', compQ: 'یونیورسٹی کے مقابلے میں حصہ لے رہے ہیں؟', compLink: 'مقابلے کے سرکاری قواعد پڑھیں (انگریزی میں)', compWhat: '(ٹیمیں، گروپ، جج، انعامات اور رازداری)۔' },
+  tr: { close: 'Kapat', openFiles: 'Soru dosyalarını aç', gotIt: 'Anladım, oynayalım', howTo: 'Nasıl oynanır', rules: 'Kurallar', studyTips: 'Çalışma grubu ipuçları', buzzers: 'Butonlar', buzzQ: 'Buton kutusu ya da Raspberry Pi mi kullanıyorsunuz?', buzzLink: 'Resimli kurulum rehberini açın (İngilizce)', buzzPrint: '(yazdırılabilir).', comp: 'Yarışma kuralları', compQ: 'Üniversite yarışmasına mı katılıyorsunuz?', compLink: 'Resmî yarışma kurallarını okuyun (İngilizce)', compWhat: '(takımlar, gruplar, jüri, ödüller ve gizlilik).' },
 }
 const TIPS_ALL: Record<Lang, typeof TIPS> = { en: TIPS, ar: TIPS_AR, ur: TIPS_UR, tr: TIPS_TR }
 const RULES_ALL: Record<Lang, Section[]> = { en: RULES, ar: RULES_AR, ur: RULES_UR, tr: RULES_TR }
@@ -421,6 +421,16 @@ export function RulesDialog({ onClose, onTips, lang }: { onClose: () => void; on
       }
     >
       <Sections list={RULES_ALL[lang]} />
+      <section>
+        <h2>{w.comp}</h2>
+        <p>
+          {w.compQ}{' '}
+          <a href="rules.html" target="_blank" rel="noopener" data-testid="rules-competition">
+            {w.compLink}
+          </a>{' '}
+          {w.compWhat}
+        </p>
+      </section>
       <section>
         <h2>{w.buzzers}</h2>
         <p>
