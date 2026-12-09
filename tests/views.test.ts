@@ -124,6 +124,20 @@ describe('what other devices may see', () => {
     expect(s).toContain('"kind":"mode"')
   })
 
+  it('a built-in photo on show carries its credit line (devices on the Pi get the picture under another name)', () => {
+    const g = game()
+    g.clues[0][0] = { ...g.clues[0][0], img: 'packs/img/lm-big-ben.jpg' }
+    g.clues[1][0] = { ...g.clues[1][0], img: 'packs/img/lm-atomium.jpg' }
+    const v = publicView({ screen: 'game', game: g, live: { c: 0, l: 0, revealed: false }, vote: null, theme: 'amethyst', lang: 'en', reduceFx: false })
+    const open = v.game!.clues[0][0]
+    expect(open.img).toBe('packs/img/lm-big-ben.jpg')
+    expect(open.credit).toMatch(/^Photo: .+Wikimedia Commons/)
+    // A tile not on show sends neither its picture nor its credit.
+    expect(v.game!.clues[1][0].img).toBeUndefined()
+    expect(v.game!.clues[1][0].credit).toBeUndefined()
+    expect(g.clues[0][0].credit).toBeUndefined()
+  })
+
   it('does not change the host\'s own game', () => {
     const g = game()
     const before = text(g)

@@ -342,6 +342,41 @@ function seatOf(req) {
   return seats.find((s) => s.device && safeEqual(s.device, h)) || null
 }
 
+// ---------- built-in picture names ----------
+// A built-in picture's file name often says what it shows (packs/img/flag-norway.svg), and the clue is
+// the question "which flag is this?". So the room's devices never see those names: each picture in the
+// view goes out under a random name that only this server can turn back into the file.
+const PACK_PIC = /^packs\/img\/([a-z0-9-]+)\.(svg|png|webp|jpg)$/
+const ALIAS = /^z[0-9a-f]{32}\.(svg|png|webp|jpg)$/
+const picAlias = new Map() // real file name -> random name
+const picReal = new Map() // random name -> real file name
+function aliasPicture(img) {
+  const m = PACK_PIC.exec(img)
+  if (!m) return img
+  const real = `${m[1]}.${m[2]}`
+  let a = picAlias.get(real)
+  if (!a) {
+    if (picReal.size > 20000) (picReal.clear(), picAlias.clear())
+    a = `z${randomBytes(16).toString('hex')}.${m[2]}`
+    picAlias.set(real, a)
+    picReal.set(a, real)
+  }
+  return `packs/img/${a}`
+}
+/** The view with every built-in picture under its random name (changes the view in place). */
+function hidePictureNames(v, depth = 0) {
+  if (!v || typeof v !== 'object' || depth > 40) return v
+  if (Array.isArray(v)) {
+    for (let i = 0; i < v.length; i++) v[i] = hidePictureNames(v[i], depth + 1)
+    return v
+  }
+  for (const k of Object.keys(v)) {
+    if (k === 'img' && typeof v[k] === 'string') v[k] = aliasPicture(v[k])
+    else if (v[k] && typeof v[k] === 'object') hidePictureNames(v[k], depth + 1)
+  }
+  return v
+}
+
 // ---------- API ----------
 async function api(req, res, path) {
   const ip = ipOf(req)
@@ -406,7 +441,7 @@ async function api(req, res, path) {
     if (path === '/api/host/publish' && req.method === 'POST') {
       const body = await readBody(req, MAX_BODY_HOST)
       if (!body || typeof body.view !== 'object') return send(res, 400, { error: 'view' })
-      view = body.view
+      view = hidePictureNames(body.view)
       viewJson = JSON.stringify(view)
       const sentAt = Number(body.sentAt)
       viewOffset = Number.isFinite(sentAt) && sentAt > 0 ? Math.round(now() - sentAt) : 0
@@ -668,6 +703,13 @@ function serveFile(req, res, path) {
     return send(res, 400, 'Bad request')
   }
   if (rel.includes('\0')) return send(res, 400, 'Bad request')
+  // A picture asked for by its random name (see hidePictureNames) is the real file.
+  const pic = /^(.*\/packs\/img\/)([^/]+)$/.exec(rel)
+  if (pic && ALIAS.test(pic[2])) {
+    const real = picReal.get(pic[2])
+    if (!real) return send(res, 404, 'Not found')
+    rel = pic[1] + real
+  }
   if (rel === '' || rel.endsWith('/')) rel += 'index.html'
   if (rel === 'index.html') rel = '/index.html'
   const file = normalize(join(DIST, rel))
