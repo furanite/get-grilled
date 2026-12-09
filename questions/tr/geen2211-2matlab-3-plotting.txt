@@ -1,0 +1,267 @@
+# Turkish for geen2211-2matlab-3-plotting.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: MATLAB: Grafik Çizimi
+## 100
+MATLAB'de y'yi x'e karşı 2 boyutlu çizgi grafiği olarak çizen temel fonksiyon. :: plot
+MATLAB'de yatay eksene etiket koyan fonksiyon. :: xlabel
+MATLAB'de dikey eksene etiket koyan fonksiyon. :: ylabel
+MATLAB'de bir grafiğin üstüne başlık koyan fonksiyon. :: title
+MATLAB'de bir grafiğe ızgara çizgileri ekleyen komut. :: grid on
+MATLAB'de 'r--' örneğindeki gibi kesikli çizgi yapan line-spec (çizgi biçimi) karakterleri. :: -- (iki tire)
+MATLAB'de bir grafikteki her çizgiyi adlandıran açıklama kutusunu (lejant) ekleyen fonksiyon. :: legend
+MATLAB'de yeni ve boş bir şekil (figure) penceresi açan komut. :: figure
+MATLAB'de slayttaki y2 = cos(x) satırında x'e uygulanan fonksiyon. :: cos
+MATLAB'de plot(x, y) örneğindeki gibi y'yi x'e karşı çizen grafik fonksiyonu. :: plot
+MATLAB'de 'b:' örneğindeki gibi noktalı çizgi yapan line-spec karakteri. :: : (iki nokta)
+MATLAB'de slaytlarda bir grafiğin arka plan ızgarasını açan komut. :: grid on
+MATLAB'de radyan cinsinden verilen bir açının sinüsünü döndüren fonksiyon. :: sin
+MATLAB'de radyan cinsinden verilen bir açının kosinüsünü döndüren fonksiyon. :: cos
+MATLAB'de slaytta kosinüs eğrisi için kullanılan line-spec dizgesi. :: 'b:'
+MATLAB'de bir grafikteki 'r' çizgi rengi kodu. :: Kırmızı
+MATLAB'de bir grafikteki 'b' çizgi rengi kodu. :: Mavi
+MATLAB'de slaytlarda legend('sin(x)', 'cos(x)') örneğindeki gibi her eğriyi adlandıran fonksiyon. :: legend
+MATLAB'de title('Sine Function') komutunun slayttaki grafiğe koyduğu başlık. :: Sine Function
+MATLAB'de slaytta ikinci grafikteki sinüs eğrisi için kullanılan line-spec dizgesi. :: 'r--'
+MATLAB'de 'r--' örneğindeki gibi çizgiyi kırmızı yapan line-spec harfi. :: r
+MATLAB'de slaytta sinüs grafiği için x değerlerini oluşturan satır. :: x = 0:0.2:2*pi;
+MATLAB'de 'b:' örneğindeki gibi çizgiyi mavi yapan line-spec harfi. :: b
+MATLAB'de bir grafikteki '--' çizgi stili kodu. :: Kesikli çizgi
+MATLAB'de bir grafikteki ':' çizgi stili kodu. :: Noktalı çizgi
+MATLAB'de ylabel('Voltage (V)') komutunun dikey eksenin yanına yazdığı metin. :: Voltage (V)
+MATLAB'de title('Signal Test') komutundan sonra grafiğin üstünde görünen başlık. :: Signal Test
+MATLAB'de plot(s, w, 'b:') komutunun çizdiği çizgi. :: Mavi noktalı çizgi
+MATLAB'de plot(x, p, 'r:', x, y2, 'r--') komutunun çizdiği çizgi sayısı. :: 2
+MATLAB'de x = 1:0.1:7 dizisinin ilk değeri. :: 1
+MATLAB'de ylabel('Current (A)') komutunun dikey eksenin yanına yazdığı metin. :: Current (A)
+MATLAB'de title('Pump Pressure') komutundan sonra grafiğin üstünde görünen başlık. :: Pump Pressure
+MATLAB'de plot(t, h, 'r--') komutunun çizdiği çizgi. :: Kırmızı kesikli çizgi
+MATLAB'de plot(t, h, 'b:', t, y2, 'r--') komutunun çizdiği çizgi sayısı. :: 2
+MATLAB'de x = 4:0.2:7 dizisinin ikinci değeri. :: 4.2
+MATLAB'de ylabel('Current (A)') komutundan sonra etiketi alan eksen. :: Dikey (y) ekseni
+MATLAB'de title('Lab 3 Results') komutundan sonra grafiğin üstünde görünen başlık. :: Lab 3 Results
+MATLAB'de plot(x, h, 'b--', x, q, 'r:', x, y, 'b:') komutunun çizdiği çizgi sayısı. :: 3
+MATLAB'de x = 8:0.2:12 dizisinin ikinci değeri. :: 8.2
+MATLAB'de ylabel('Force (N)') komutundan sonra etiketi alan eksen. :: Dikey (y) ekseni
+MATLAB'de title('Motor Speed') komutundan sonra grafiğin üstünde görünen başlık. :: Motor Speed
+MATLAB'de plot(x, q, 'b:') komutunun çizdiği çizgi. :: Mavi noktalı çizgi
+MATLAB'de plot(x, h, 'r--') komutunun çizdiği çizgi sayısı. :: 1
+MATLAB'de x = 1:0.7:7 dizisinin ikinci değeri. :: 1.7
+MATLAB'de xlabel('Position (cm)') komutundan sonra etiketi alan eksen. :: Yatay (x) ekseni
+MATLAB'de title('Beam Deflection') komutundan sonra grafiğin üstünde görünen başlık. :: Beam Deflection
+MATLAB'de plot(x, p, 'b--') komutunun çizdiği çizgi. :: Mavi kesikli çizgi
+MATLAB'de plot(x, p, 'b--') komutunun çizdiği çizgi sayısı. :: 1
+MATLAB'de x = 0:0.2:2*pi içinde tam bir çember turunu tamamlamak için kullanılan yerleşik sabit. :: pi
+MATLAB'de bir grafiğin göründüğü pencere. :: Şekil penceresi (Figure window)
+MATLAB'de x = 5:0.25:11 dizisinin ilk değeri. :: 5
+MATLAB'de ylabel('Charge (C)') komutundan sonra etiketi alan eksen. :: Dikey (y) ekseni
+MATLAB'de title('Spring Motion') komutundan sonra grafiğin üstünde görünen başlık. :: Spring Motion
+## 200
+MATLAB'de plot(x, y, 'r--') komutunun çizdiği çizginin stili ve rengi. :: Kırmızı kesikli çizgi
+MATLAB'de plot(x, y2, 'b:') komutunun çizdiği çizginin stili ve rengi. :: Mavi noktalı çizgi
+MATLAB'de xlabel('Load (N)') komutundan sonra etiketi alan eksen. :: Yatay (x) ekseni
+MATLAB'de x = 1:0.25:3 iken plot(x, y) komutunun çizdiği nokta sayısı. :: 9
+MATLAB'de x = 0:0.8:2*pi için x(6) değeri. :: 4
+MATLAB'de plot(x, p, 'b:', x, q, 'r:'); legend('Ada', 'Input') komutlarından sonra mavi noktalı çizginin etiketi. :: Ada
+MATLAB'de x = 0:0.6:2*pi; y = cos(x); komutlarından sonra y dizisinin ilk değeri. :: 1
+MATLAB'de t = linspace(3, 4, 3) iken plot(t, h) komutunun çizdiği nokta sayısı. :: 3
+MATLAB'de x = 0:0.2:2*pi dizisinin ilk değeri. :: 0
+MATLAB'de x = 0:0.2:2*pi dizisinin ikinci değeri. :: 0.2
+MATLAB'de x = 0:0.2:2*pi içindeki adım büyüklüğü. :: 0.2
+MATLAB'de x = 0:0.2:2*pi; y = sin(x); komutlarından sonra y dizisinin ilk değeri. :: 0
+MATLAB'de x = 0:0.2:2*pi; y2 = cos(x); komutlarından sonra y2 dizisinin ilk değeri. :: 1
+MATLAB'de title('Sine Function') komutunun grafiğe yazdığı metin. :: Sine Function
+MATLAB'de ylabel('sin(x)') komutunun dikey eksene koyduğu etiket. :: sin(x)
+MATLAB'de legend('sin(x)', 'cos(x)') komutunun gösterdiği iki çizgi adı, sırasıyla. :: Önce sin(x), sonra cos(x)
+MATLAB'de plot(x, y, 'r--', x, y2, 'b:') komutunun çizdiği çizgi sayısı. :: 2
+MATLAB'de slaytlarda sinüs ve kosinüs birlikte çizilmeden önce yeni bir pencere açan komut. :: figure
+MATLAB'de sin(0) ifadesinin değeri. :: 0
+MATLAB'de cos(0) ifadesinin değeri. :: 1
+MATLAB'de plot(x, q, ___) içinde q – x grafiğini mavi kesikli çizgiyle çizen line-spec dizgesi. :: 'b--'
+MATLAB'de ylabel('Angle (rad)') komutunun dikey eksenin yanına yazdığı metin. :: Angle (rad)
+MATLAB'de 0:0.5:2 ile oluşan nokta sayısı. :: 5
+MATLAB'de 0:0.1:1 ile oluşan nokta sayısı. :: 11
+MATLAB'de linspace(0, 2*pi, 100) ile oluşan nokta sayısı. :: 100
+MATLAB'de x = 3:0.2:7 iken plot(x, y) komutunun çizdiği nokta sayısı. :: 21
+MATLAB'de x = 0:0.5:pi için x(2) değeri. :: 0.5
+MATLAB'de plot(x, p, 'r--', x, q, 'b:'); legend('Test 2', 'Left') komutlarından sonra mavi noktalı çizginin etiketi. :: Left
+MATLAB'de x = 0:0.3:3*pi; y = cos(x); komutlarından sonra y dizisinin ilk değeri. :: 1
+MATLAB'de t = linspace(0, 1, 11) iken plot(t, h) komutunun çizdiği nokta sayısı. :: 11
+MATLAB'de plot(x, p, ___) içinde p – x grafiğini mavi noktalı çizgiyle çizen line-spec dizgesi. :: 'b:'
+MATLAB'de ylabel('Position (cm)') komutundan sonra etiketi alan eksen. :: Dikey (y) ekseni
+MATLAB'de x = 1:0.5:4 iken plot(x, y) komutunun çizdiği nokta sayısı. :: 7
+MATLAB'de x = 0:0.8:3*pi için x(3) değeri. :: 1.6
+MATLAB'de plot(x, p, 'b--', x, q, 'b:'); legend('Data', 'Model') komutlarından sonra mavi kesikli çizginin etiketi. :: Data
+MATLAB'de x = 0:0.6:3*pi; y = cos(x); komutlarından sonra y dizisinin ilk değeri. :: 1
+MATLAB'de t = linspace(5, 15, 6) iken plot(t, h) komutunun çizdiği nokta sayısı. :: 6
+MATLAB'de plot(x, p, ___) içinde p – x grafiğini kırmızı kesikli çizgiyle çizen line-spec dizgesi. :: 'r--'
+MATLAB'de x = 2:2:4 iken plot(x, y) komutunun çizdiği nokta sayısı. :: 2
+MATLAB'de x = 0:1:4*pi için x(6) değeri. :: 5
+MATLAB'de plot(x, p, 'r:', x, q, 'b:'); legend('Model', 'Test 2') komutlarından sonra mavi noktalı çizginin etiketi. :: Test 2
+MATLAB'de x = 0:0.6:pi; y = cos(x); komutlarından sonra y dizisinin ilk değeri. :: 1
+MATLAB'de t = linspace(4, 8, 5) iken plot(t, h) komutunun çizdiği nokta sayısı. :: 5
+MATLAB'de plot(x, q, ___) içinde q – x grafiğini mavi noktalı çizgiyle çizen line-spec dizgesi. :: 'b:'
+MATLAB'de ylabel('Time (s)') komutundan sonra etiketi alan eksen. :: Dikey (y) ekseni
+MATLAB'de x = 2:0.2:5 iken plot(x, y) komutunun çizdiği nokta sayısı. :: 16
+MATLAB'de x = 0:0.25:pi için x(8) değeri. :: 1.75
+MATLAB'de plot(x, p, 'r--', x, q, 'r:'); legend('Ada', 'Lina') komutlarından sonra kırmızı kesikli çizginin etiketi. :: Ada
+MATLAB'de x = 0:0.2:pi; y = cos(x); komutlarından sonra y dizisinin ilk değeri. :: 1
+MATLAB'de t = linspace(0, 1, 6) iken plot(t, h) komutunun çizdiği nokta sayısı. :: 6
+MATLAB'de plot(t, h, ___) içinde h – t grafiğini mavi noktalı çizgiyle çizen line-spec dizgesi. :: 'b:'
+MATLAB'de xlabel('Distance (m)') komutunun yatay eksenin yanına yazdığı metin. :: Distance (m)
+## 300
+MATLAB'de x = 0:0.2:2*pi dizisindeki nokta sayısı. :: 32
+MATLAB'de x = 0:0.2:2*pi dizisinin son değeri. :: 6.2 (2*pi değerine, yani yaklaşık 6.2832'ye varmadan durur)
+MATLAB'de x = 0:0.2:2*pi dizisinin altıncı değeri. :: 1
+MATLAB'de x = 0:0.5:pi; y = sin(x); komutlarından sonra y(7) değeri (4 ondalık basamak). :: 0.1411
+MATLAB'de x = 0:0.6:4*pi dizisinin son değeri. :: 12
+MATLAB'de x = 0:0.6:pi dizisindeki nokta sayısı. :: 6
+MATLAB'de linspace(4, 8, 3) dizisinde komşu noktalar arasındaki aralık. :: 2
+MATLAB'de plot(t, a, 'r--', t, b, 'b:', t, c, 'r:'); legend('Right', 'Model', 'Ada') komutlarından sonra kırmızı noktalı çizginin etiketi. :: Ada
+MATLAB'de x = 0:0.25:4; y = x .* x; plot(x, y) kodunun 7. noktada çizdiği y değeri. :: 2.25
+MATLAB'de x = 0:1:pi; y = sin(x); komutlarından sonra y(4) değeri (4 ondalık basamak). :: 0.1411
+MATLAB'de x = 0:0.4:pi dizisinin son değeri. :: 2.8
+MATLAB'de x = 0:0.4:4*pi dizisindeki nokta sayısı. :: 32
+MATLAB'de linspace(5, 7.5, 11) dizisinde komşu noktalar arasındaki aralık. :: 0.25
+MATLAB'de plot(t, a, 'r--', t, b, 'b--', t, c, 'b:'); legend('Test 1', 'Lina', 'Night') komutlarından sonra mavi kesikli çizginin etiketi. :: Lina
+MATLAB'de x = 0:0.2:3; y = x .* x; plot(x, y) kodunun 16. noktada çizdiği y değeri. :: 9
+MATLAB'de x = 0:0.8:3*pi; y = sin(x); komutlarından sonra y(11) değeri (4 ondalık basamak). :: 0.9894
+MATLAB'de x = 0:0.3:4*pi dizisinin son değeri. :: 12.3
+MATLAB'de x = 0:0.4:2*pi dizisindeki nokta sayısı. :: 16
+MATLAB'de linspace(1, 11, 21) dizisinde komşu noktalar arasındaki aralık. :: 0.5
+MATLAB'de plot(t, a, 'r:', t, b, 'r--', t, c, 'b:'); legend('Input', 'Test 2', 'Sara') komutlarından sonra mavi noktalı çizginin etiketi. :: Sara
+MATLAB'de x = 0:0.2:7; y = x .* x; plot(x, y) kodunun 32. noktada çizdiği y değeri. :: 38.44
+MATLAB'de x = 0:0.25:pi; y = cos(x); komutlarından sonra y(8) değeri (4 ondalık basamak). :: -0.1782
+MATLAB'de x = 0:0.9:3*pi dizisinin son değeri. :: 9
+MATLAB'de x = 0:0.2:pi dizisindeki nokta sayısı. :: 16
+MATLAB'de linspace(4, 24, 11) dizisinde komşu noktalar arasındaki aralık. :: 2
+MATLAB'de plot(t, a, 'b:', t, b, 'b--', t, c, 'r--'); legend('Sara', 'Lina', 'cos(x)') komutlarından sonra kırmızı kesikli çizginin etiketi. :: cos(x)
+MATLAB'de x = 0:0.2:4; y = x .* x; plot(x, y) kodunun 4. noktada çizdiği y değeri. :: 0.36
+MATLAB'de x = 0:0.3:2*pi; y = cos(x); komutlarından sonra y(2) değeri (4 ondalık basamak). :: 0.9553
+MATLAB'de x = 0:0.3:pi dizisinin son değeri. :: 3
+MATLAB'de x = 0:1:4*pi dizisindeki nokta sayısı. :: 13
+MATLAB'de linspace(2, 3, 11) dizisinde komşu noktalar arasındaki aralık. :: 0.1
+MATLAB'de plot(t, a, 'r--', t, b, 'b--', t, c, 'b:'); legend('Day', 'Night', 'cos(x)') komutlarından sonra kırmızı kesikli çizginin etiketi. :: Day
+MATLAB'de x = 0:0.5:3; y = x .* x; plot(x, y) kodunun 5. noktada çizdiği y değeri. :: 4
+MATLAB'de x = 0:0.6:4*pi; y = cos(x); komutlarından sonra y(11) değeri (4 ondalık basamak). :: 0.9602
+MATLAB'de legend fonksiyonunun etiketleri çizgilerle eşleştirme sırası. :: Çizgilerin çizildiği sıra
+MATLAB'de x = 0:0.25:3*pi dizisinin son değeri. :: 9.25
+MATLAB'de x = 0:0.8:2*pi dizisindeki nokta sayısı. :: 8
+MATLAB'de linspace(8, 48, 21) dizisinde komşu noktalar arasındaki aralık. :: 2
+MATLAB'de plot(t, a, 'b:', t, b, 'r--', t, c, 'r:'); legend('Night', 'Output', 'Omar') komutlarından sonra mavi noktalı çizginin etiketi. :: Night
+MATLAB'de x = 0:2:9; y = x .* x; plot(x, y) kodunun 2. noktada çizdiği y değeri. :: 4
+MATLAB'de x = 0:1:pi; y = cos(x); komutlarından sonra y(3) değeri (4 ondalık basamak). :: -0.4161
+MATLAB'de x = 0:0.5:3*pi dizisinin son değeri. :: 9
+MATLAB'de x = 0:0.7:2*pi dizisindeki nokta sayısı. :: 9
+MATLAB'de linspace(9, 14, 21) dizisinde komşu noktalar arasındaki aralık. :: 0.25
+MATLAB'de plot(t, a, 'b:', t, b, 'b--', t, c, 'r--'); legend('Left', 'Omar', 'Night') komutlarından sonra kırmızı kesikli çizginin etiketi. :: Night
+MATLAB'de x = 0:0.2:6; y = x .* x; plot(x, y) kodunun 20. noktada çizdiği y değeri. :: 14.44
+MATLAB'de x = 0:0.6:4*pi; y = cos(x); komutlarından sonra y(8) değeri (4 ondalık basamak). :: -0.4903
+MATLAB'de x = 0:0.7:4*pi dizisindeki nokta sayısı. :: 18
+MATLAB'de linspace(5, 55, 11) dizisinde komşu noktalar arasındaki aralık. :: 5
+MATLAB'de plot(t, a, 'b:', t, b, 'r:', t, c, 'r--'); legend('Right', 'Model', 'Test 2') komutlarından sonra mavi noktalı çizginin etiketi. :: Right
+MATLAB'de x = 0:2:5; y = x .* x; plot(x, y) kodunun 2. noktada çizdiği y değeri. :: 4
+MATLAB'de bu grafikteki eğrinin line-spec dizgesini verin. {img:mat-dashed.svg} :: 'r--'
+MATLAB'de x = 0:0.8:4*pi; y = cos(x); komutlarından sonra y(5) değeri (4 ondalık basamak). :: -0.9983
+## 400
+MATLAB'de x = 0:0.2:2*pi; y = sin(x); komutlarından sonra y'nin en büyük değeri (4 ondalık basamak). :: 0.9996 (x = 1.6 noktasında)
+MATLAB'de x = 0:0.2:2*pi için y = sin(x) değerinin en büyük olduğu x değeri. :: 1.6
+MATLAB'de x = 0:0.2:2*pi için y2 = cos(x) değerinin en küçük olduğu x değeri. :: 3.2
+MATLAB'de x = 0:0.2:2*pi; y = sin(x); komutlarından sonra y'nin son değeri (2 anlamlı basamak). :: -0.083 (sin(6.2))
+MATLAB'de x = 0:0.2:2*pi için y = sin(x) içindeki kesinlikle pozitif değer sayısı. :: 15 (x = 0.2 ile 3.0 arası)
+MATLAB'de x = 0:0.2:2*pi iken y = sin(x) vektöründeki eleman sayısı. :: 32 (x ile aynı)
+MATLAB'de x = 0:0.3:3*pi için y = cos(x) içindeki kesinlikle pozitif değer sayısı. :: 17
+MATLAB'de x = 0:0.1:2*pi; y = sin(x) .* 9; komutlarından sonra y(20) değeri (4 ondalık basamak). :: 8.5167
+MATLAB'de x = 0:0.1:3; y = x .* x; komutlarından sonra y(15) değeri. :: 1.96
+MATLAB'de hold on kullanmadan y ve y2'yi aynı eksenlerde x'e karşı çizen tek çağrı. :: plot(x, y, x, y2)
+MATLAB'de 0:0.1:pi dizisinin 0:0.2:pi dizisinden kaç fazla noktası olduğu. :: 16
+MATLAB'de plot(x, y, 'r:', x, y2, 'r--') komutunun çizdiği çizgiler. :: y için kırmızı noktalı çizgi, y2 için kırmızı kesikli çizgi
+MATLAB'de x = 0:0.4:4*pi için y = sin(x) içindeki kesinlikle pozitif değer sayısı. :: 15
+MATLAB'de x = 0:0.7:3*pi; y = cos(x) .* 4; komutlarından sonra y(7) değeri (4 ondalık basamak). :: -1.9610
+MATLAB'de x = 0:0.5:4; y = x .* x; komutlarından sonra y(7) değeri. :: 9
+MATLAB'de 0:0.25:3*pi dizisinin 0:1:3*pi dizisinden kaç fazla noktası olduğu. :: 28
+MATLAB'de plot(x, y, 'b--', x, y2, 'r--') komutunun çizdiği çizgiler. :: y için mavi kesikli çizgi, y2 için kırmızı kesikli çizgi
+MATLAB'de x = 0:0.7:4*pi için y = cos(x) değerinin en küçük olduğu x değeri. :: 9.1
+MATLAB'de x = 0:1:pi için y = cos(x) içindeki kesinlikle pozitif değer sayısı. :: 2
+MATLAB'de x = 0:0.8:2*pi; y = cos(x) .* 6; komutlarından sonra y(5) değeri (4 ondalık basamak). :: -5.9898
+MATLAB'de x = 0:0.25:3; y = x .* x; komutlarından sonra y(5) değeri. :: 1
+MATLAB'de 0:0.1:4*pi dizisinin 0:0.25:4*pi dizisinden kaç fazla noktası olduğu. :: 75
+MATLAB'de x = 0:1:4*pi için y = sin(x) değerinin en küçük olduğu x değeri. :: 11
+MATLAB'de x = 0:0.4:3*pi için y = cos(x) içindeki kesinlikle pozitif değer sayısı. :: 12
+MATLAB'de x = 0:0.9:pi; y = cos(x) .* 9; komutlarından sonra y(4) değeri (4 ondalık basamak). :: -8.1366
+MATLAB'de x = 0:0.1:3; y = x .* x; komutlarından sonra y(29) değeri. :: 7.84
+MATLAB'de 0:0.1:3*pi dizisinin 0:1:3*pi dizisinden kaç fazla noktası olduğu. :: 85
+MATLAB'de x eksenine 'Time (s)' etiketini ekleyen kod. :: xlabel('Time (s)')
+MATLAB'de plot(x, y, 'b--', x, y2, 'b:') komutunun çizdiği çizgiler. :: y için mavi kesikli çizgi, y2 için mavi noktalı çizgi
+MATLAB'de x = 0:1:4*pi için y = sin(x) içindeki kesinlikle pozitif değer sayısı. :: 6
+MATLAB'de x = 0:0.9:4*pi; y = cos(x) .* 4; komutlarından sonra y(7) değeri (4 ondalık basamak). :: 2.5388
+MATLAB'de x = 0:0.25:3; y = x .* x; komutlarından sonra y(8) değeri. :: 3.0625
+MATLAB'de 0:0.1:3*pi dizisinin 0:0.5:3*pi dizisinden kaç fazla noktası olduğu. :: 76
+MATLAB'de plot(x, y, 'r:', x, y2, 'b:') komutunun çizdiği çizgiler. :: y için kırmızı noktalı çizgi, y2 için mavi noktalı çizgi
+MATLAB'de x = 0:0.7:2*pi için y = cos(x) değerinin en küçük olduğu x değeri. :: 2.8
+MATLAB'de x = 0:1:4*pi için y = cos(x) içindeki kesinlikle pozitif değer sayısı. :: 7
+MATLAB'de x = 0:0.2:2*pi; y = sin(x) .* 2; komutlarından sonra y(14) değeri (4 ondalık basamak). :: 1.0310
+MATLAB'de x = 0:0.5:3; y = x .* x; komutlarından sonra y(5) değeri. :: 4
+MATLAB'de 0:0.25:pi dizisinin 0:1:pi dizisinden kaç fazla noktası olduğu. :: 9
+MATLAB'de x = 0:0.1:4*pi için y = sin(x) içindeki kesinlikle pozitif değer sayısı. :: 63
+MATLAB'de x = 0:0.2:pi; y = sin(x) .* 6; komutlarından sonra y(15) değeri (4 ondalık basamak). :: 2.0099
+MATLAB'de x = 0:0.25:2; y = x .* x; komutlarından sonra y(6) değeri. :: 1.5625
+MATLAB'de 0:0.1:3*pi dizisinin 0:0.25:3*pi dizisinden kaç fazla noktası olduğu. :: 57
+MATLAB'de x = 0:0.2:2*pi için y = sin(x) değerinin en küçük olduğu x değeri. :: 4.8
+MATLAB'de x = 0:0.5:2*pi için y = sin(x) içindeki kesinlikle pozitif değer sayısı. :: 6
+MATLAB'de x = 0:0.2:3*pi; y = sin(x) .* 6; komutlarından sonra y(47) değeri (4 ondalık basamak). :: 1.3373
+MATLAB'de x = 0:0.2:3; y = x .* x; komutlarından sonra y(2) değeri. :: 0.04
+MATLAB'de linspace(0, 1, 5) içindeki nokta sayısı ve noktalar arasındaki aralık. :: 5 nokta, aralık 0.25
+MATLAB'de x = 0:0.3:4*pi için y = cos(x) değerinin en küçük olduğu x değeri. :: 9.3
+MATLAB'de x = 0:0.25:2*pi için y = sin(x) içindeki kesinlikle pozitif değer sayısı. :: 12
+MATLAB'de x = 0:1:4*pi; y = cos(x) .* 2; komutlarından sonra y(12) değeri (4 ondalık basamak). :: 0.0089
+MATLAB'de x = 0:0.2:4; y = x .* x; komutlarından sonra y(8) değeri. :: 1.96
+## 500
+MATLAB'de x = 0:0.8:4*pi; y = cos(x) .* cos(x); komutlarından sonra y(4) değeri (4 ondalık basamak). :: 0.5437
+MATLAB'de 0:0.3:2 içindeki nokta sayısı. :: 7 (0'dan 1.8'e kadar)
+MATLAB'de 0:0.3:2 dizisinin son değeri. :: 1.8
+MATLAB'de x = 0:0.7:pi dizisinin son noktası ile pi arasındaki fark (4 ondalık basamak). :: 0.3416
+MATLAB'de x = 0:0.2:2*pi; y = sin(x); komutlarından sonra y'nin en küçük değeri (4 ondalık basamak). :: -0.9962 (x = 4.8 noktasında)
+MATLAB'de x = 0:0.2:2*pi için sin(x) > cos(x) olan nokta sayısı. :: 16
+MATLAB'de x = 0:0.2:2*pi için cos(x) içindeki kesinlikle pozitif değer sayısı. :: 16
+MATLAB'de x = 0:2:20 ile plot(x, sin(x)) grafiğinin düzgün bir sinüs dalgası yerine neden kırık çizgili göründüğü. :: 2'lik adım çok büyük: çok az nokta örneklenir
+MATLAB'de x = 0:pi:10*pi ile y = sin(x) çizilince neden 0'da neredeyse düz bir çizgi çıktığı. :: Her örnek, sinüsün 0 olduğu pi'nin bir katına denk gelir
+MATLAB'de x = 0:0.4:pi için sin(x) > cos(x) olan nokta sayısı. :: 6
+MATLAB'de x = 0:0.5:2*pi için sin(x) değerlerinden 0.5'ten büyük olanların sayısı. :: 4
+MATLAB'de x = 0:0.2:3*pi; y = sin(x) .* cos(x); komutlarından sonra y(43) değeri (4 ondalık basamak). :: -0.4438
+MATLAB'de t = 0:10 için plot(t, t) komutunun çizdiği şekil. :: Orijinden geçen, eğimi 1 olan düz bir doğru
+MATLAB'de x = 0:0.9:4*pi için y = sin(x) .* cos(x) değerinin en büyük olduğu x değeri. :: 0.9
+MATLAB'de y = sin(x) ve y2 = cos(x) iken plot(x, y, 'r--', x, y2, 'b:') komutunun çizdiği. :: Kırmızı kesikli bir sinüs eğrisi ve mavi noktalı bir kosinüs eğrisi
+MATLAB'de plot(x, sin(x), x, cos(x)) komutundan sonra legend('cos(x)', 'sin(x)') yazılırsa ortaya çıkan hata. :: Etiketler yer değiştirir: legend, çizim sırasını izler
+MATLAB'de x = 0:0.25:2*pi; y = sin(x) .* sin(x); komutlarından sonra y(4) değeri (4 ondalık basamak). :: 0.4646
+MATLAB'de x = 0:0.9:2*pi dizisinin son noktası ile 2*pi arasındaki fark (4 ondalık basamak). :: 0.8832
+MATLAB'de x = 0:0.05:1 içindeki nokta sayısı ve x(end) değeri. :: 21 nokta, son değer 1
+MATLAB'de x = 0:0.5:2*pi için sin(x) > cos(x) olan nokta sayısı. :: 6
+MATLAB'de x = 0:0.5:2*pi için cos(x) değerlerinden 0.5'ten büyük olanların sayısı. :: 5
+MATLAB'de x = 0:0.2:pi; y = sin(x) .* cos(x); komutlarından sonra y(15) değeri (4 ondalık basamak). :: -0.3156
+MATLAB'de linspace(0, 1, 101) dizisinin adım büyüklüğü. :: 0.01
+MATLAB'de linspace(0, 2*pi, 9) dizisinin pi cinsinden adım büyüklüğü. :: pi/4
+MATLAB'de x = 0:0.4:pi için y = sin(x) .* cos(x) değerinin en büyük olduğu x değeri. :: 0.8
+MATLAB'de x = 0:0.8:3*pi; y = sin(x) .* sin(x); komutlarından sonra y(2) değeri (4 ondalık basamak). :: 0.5146
+MATLAB'de y = sin(x) için x = 0.2*5 noktasında çizilen y değeri (4 ondalık basamak). :: 0.8415 (sin(1))
+MATLAB'de x = 0:0.2:pi dizisinin son noktası ile pi arasındaki fark (4 ondalık basamak). :: 0.1416
+MATLAB'de x = 0:0.8:3*pi için sin(x) > cos(x) olan nokta sayısı. :: 7
+MATLAB'de x = 0:0.4:4*pi için sin(x) değerlerinden 0.5'ten büyük olanların sayısı. :: 10
+MATLAB'de x = 0:0.7:2*pi; y = sin(x) .* cos(x); komutlarından sonra y(7) değeri (4 ondalık basamak). :: 0.4273
+MATLAB'de x = 0:0.5:4*pi için y = sin(x) .* cos(x) değerinin en büyük olduğu x değeri. :: 7
+MATLAB'de x = 0:0.6:4*pi; y = sin(x) .* sin(x); komutlarından sonra y(15) değeri (4 ondalık basamak). :: 0.7303
+MATLAB'de x = 0:0.8:pi dizisinin son noktası ile pi arasındaki fark (4 ondalık basamak). :: 0.7416
+MATLAB'de x = linspace(0, 1, 51) için x(26) değeri. :: 0.5
+MATLAB'de x = 0:0.6:pi için sin(x) > cos(x) olan nokta sayısı. :: 4
+MATLAB'de x = 0:0.9:3*pi için cos(x) değerlerinden 0.5'ten büyük olanların sayısı. :: 5
+MATLAB'de figure; figure; plot(x, y) kodunun ekranda bıraktığı sonuç. :: İki şekil penceresi; grafik yalnızca ikincisinde
+MATLAB'de x = 0:0.4:3*pi; y = sin(x) .* cos(x); komutlarından sonra y(12) değeri (4 ondalık basamak). :: 0.2925
+MATLAB'de x = 0:0.7:2*pi için y = sin(x) .* cos(x) değerinin en büyük olduğu x değeri. :: 0.7
+MATLAB'de x = 0:0.4:2*pi; y = sin(x) .* sin(x); komutlarından sonra y(8) değeri (4 ondalık basamak). :: 0.1122
+MATLAB'de x = 0:0.6:4*pi dizisinin son noktası ile 4*pi arasındaki fark (4 ondalık basamak). :: 0.5664
+MATLAB'de x = 0:0.9:pi için sin(x) > cos(x) olan nokta sayısı. :: 3
+MATLAB'de x = 0:0.5:pi için sin(x) değerlerinden 0.5'ten büyük olanların sayısı. :: 4
+MATLAB'de x = 0:0.4:4*pi; y = sin(x) .* cos(x); komutlarından sonra y(3) değeri (4 ondalık basamak). :: 0.4998
+MATLAB'de x = 0:0.4:3*pi için y = sin(x) .* cos(x) değerinin en büyük olduğu x değeri. :: 0.8
+MATLAB'de x = 0:0.2:4*pi; y = cos(x) .* cos(x); komutlarından sonra y(7) değeri (4 ondalık basamak). :: 0.1313
+MATLAB'de x = 0:0.6:3*pi dizisinin son noktası ile 3*pi arasındaki fark (4 ondalık basamak). :: 0.4248
+MATLAB'de x = 0:0.8:4*pi için sin(x) değerlerinden 0.5'ten büyük olanların sayısı. :: 6
+MATLAB'de x = 0:0.5:pi; y = sin(x) .* cos(x); komutlarından sonra y(3) değeri (4 ondalık basamak). :: 0.4546

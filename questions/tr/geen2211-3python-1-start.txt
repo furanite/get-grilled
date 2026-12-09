@@ -1,0 +1,257 @@
+# Turkish for geen2211-3python-1-start.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Python: Başlangıç
+## 100
+Ekrana metin yazdıran Python fonksiyonu. :: print()
+Kullanıcının yazdığı bir satırı okuyan Python fonksiyonu. :: input()
+Bir string'deki karakterleri sayan Python fonksiyonu. :: len()
+Bir değişkenin ne tür bir değer tuttuğunu söyleyen Python fonksiyonu. :: type()
+Bir Python kaynak dosyasının uzantısı. :: .py
+Bir Python dosyasını okuyup satır satır çalıştıran program. :: Python yorumlayıcısı (interpreter)
+Python derleme adımı olmadan satır satır çalışır; bu yüzden bu tür bir dil olarak adlandırılır. :: Yorumlanan (interpreted)
+Python neredeyse İngilizce gibi okunur; bu yüzden bu tür bir dil olarak adlandırılır. :: Yüksek seviyeli
+Python sizden bir değişkenin tipini yazmanızı asla istemez; bu yüzden böyle adlandırılır. :: Dinamik tipli
+Terminalde python yazınca açılan etkileşimli Python istemi. :: REPL
+Python REPL isteminde görünen üç karakter. :: >>>
+Python'da tek satırlık bir yorumu başlatan sembol. :: #
+Python'da tırnak içindeki metin bu tür bir değerdir. :: String (str)
+42 ve -7 gibi tam sayılar için Python tipi. :: int
+3.14 gibi ondalık noktalı sayılar için Python tipi. :: float
+"Hello" gibi metinler için Python tipi. :: str
+True ve False değerleri için Python tipi. :: bool
+Python'daki iki Boolean değer, tam olarak yazıldığı gibi. :: True ve False
+Python'da bir if satırının sonundaki gibi, bir bloğun başlangıcını gösteren sembol. :: İki nokta üst üste (:)
+Python dersinin her girinti seviyesi için önerdiği boşluk sayısı. :: 4
+Python'da hangi satırların bir bloğun içinde olduğunu gösteren şey. :: Girinti (indentation)
+Python program çalışırken bu notları yok sayar. :: Yorumlar
+Python dersinin önerdiği, student_name örneğindeki adlandırma stili. :: snake_case
+Python'da bir sabiti belirtmek için kullanılan adlandırma geleneği. :: TAMAMI BÜYÜK HARF (ALL_CAPS) adlar
+Python'da bir değişkene ya da fonksiyona verilen ad. :: Tanımlayıcı (identifier)
+Python'da if, for ya da class gibi ad olarak kullanılamayan kelime. :: Anahtar kelime (ayrılmış kelime)
+Python'da x = 5 ifadesini ilk kez yazmak x'e bunu yapar. :: Değişkeni oluşturur (5 atar)
+Python'da print("Hello, world!") kodunun çıktısı. :: Hello, world!
+Python'da print(len("Ada")) kodunun çıktısı. :: 3
+Python'da print(10 > 20) kodunun çıktısı. :: False
+Python'da print(3 == 3) kodunun çıktısı. :: True
+Python'da print(type(42)) kodunun çıktısı. :: <class 'int'>
+Python'da print(type(3.14)) kodunun çıktısı. :: <class 'float'>
+Python'da print(type("hi")) kodunun çıktısı. :: <class 'str'>
+Python'da print(type(True)) kodunun çıktısı. :: <class 'bool'>
+Python'da print(2 + 3) kodunun çıktısı. :: 5
+Python'da print("Ada" + " Lovelace") kodunun çıktısı. :: Ada Lovelace
+Python'da biçimlendirilmiş string yapmak için açılış tırnağının önüne konan harf. :: f
+Python'da bir f-string içinde değişkeni tutan parantezler. :: Süslü parantezler { }
+Python'da input() fonksiyonunun her zaman döndürdüğü değer tipi. :: str (metin)
+Python'da tam sayı almak için input() etrafına sarılan fonksiyon. :: int()
+Python'da ondalık sayı almak için input() etrafına sarılan fonksiyon. :: float()
+Python dersinin, hiçbir şey kurmadan Python çalıştırmak için önerdiği iki ücretsiz çevrim içi yer. :: Google Colab ve replit.com
+Python dersinin adını verdiği, çalıştır düğmesi ve sözdizimi renklendirmesi olan iki tam editör. :: VS Code ve IDLE
+Python'da program.py adlı bir dosyayı terminalden çalıştırma komutu. :: python program.py
+Python'un devasa standart kütüphanesi için sloganı: "Batteries ___." :: Included
+Python aynı dosyayı her işletim sisteminde çalıştırır; bu yüzden böyle adlandırılır. :: Taşınabilir (portable)
+speed ile Speed aynı Python değişkeni midir? :: Hayır (Python büyük/küçük harfe duyarlıdır)
+Bir karakterin karakter kodunu veren Python fonksiyonu. :: ord()
+Bir koda karşılık gelen karakteri veren Python fonksiyonu. :: chr()
+## 200
+Python'da print(ord("A")) kodunun çıktısı. :: 65
+Python'da print(chr(66)) kodunun çıktısı. :: B
+Python'da print(chr(67)) kodunun çıktısı; kod, chr(66) = "B" kodunun bir sonrasıdır. :: C
+Python'da print(type(-7)) kodunun çıktısı. :: <class 'int'>
+Python'da print(len("Hello")) kodunun çıktısı. :: 5
+Python'da print(len("")) kodunun çıktısı. :: 0
+Python'da print(len("C")) kodunun çıktısı. :: 1
+Python'da print(5 / 2) kodunun çıktısı. :: 2.5
+Python'da print(type(2.0)) kodunun çıktısı. :: <class 'float'>
+Python'da print(type("42")) kodunun çıktısı. :: <class 'str'>
+Python'da print("Hello", "Sara") kodunun çıktısı. :: Hello Sara
+Python'da print(1, 2, 3) kodunun çıktısı. :: 1 2 3
+Python'da a, b = 15, 23 ve ardından print(f"{a} + {b} = {a + b}") kodunun çıktısı. :: 15 + 23 = 38
+Python'da print(f"{19:.2f}") kodunun çıktısı. :: 19.00
+Python'da x = 4 ve ardından print(f"x is {x}") kodunun çıktısı. :: x is 4
+Python'da x = 5, sonra x = "hi", sonra print(x) kodunun çıktısı. :: hi
+Python'da print(1_000_000) kodunun çıktısı. :: 1000000
+Python'da bir sayıyı 2 ondalık basamakla gösteren f-string biçim belirteci. :: :.2f
+Python'da bir sayıyı 1 ondalık basamakla gösteren f-string biçim belirteci. :: :.1f
+2names geçerli bir Python tanımlayıcısı mıdır? :: Hayır (rakamla başlıyor)
+_total geçerli bir Python tanımlayıcısı mıdır? :: Evet
+grade2 geçerli bir Python tanımlayıcısı mıdır? :: Evet
+sum-total geçerli bir Python tanımlayıcısı mıdır? :: Hayır (kısa çizgiye izin verilmez)
+my var geçerli bir Python tanımlayıcısı mıdır? :: Hayır (boşluk içeriyor)
+class geçerli bir Python tanımlayıcısı mıdır? :: Hayır (ayrılmış anahtar kelime)
+max_speed geçerli bir Python tanımlayıcısı mıdır? :: Evet
+Bir Python tanımlayıcısı ya bir harfle ya da bu karakterle başlamalıdır. :: Alt çizgi (_)
+İlk karakterinden sonra bir Python tanımlayıcısı yalnızca bu üç tür karakteri içerebilir. :: Harfler, rakamlar ve alt çizgiler
+Bir Python tanımlayıcısının uzunluk sınırı. :: Yok (sınır yok)
+Python'da ikisi de string oluşturabilen iki tür tırnak. :: Tek ' ve çift "
+Python'da tek bir karakter, bu uzunlukta bir string'den ibarettir. :: 1
+Python'da print() varsayılan olarak çıktısından sonra bunu ekler. :: Yeni satır
+Python'da print() virgülle ayrılmış birkaç değerin arasına bunu koyar. :: Bir boşluk
+Python'da birkaç satıra yayılan daha uzun bir notu tutan tırnaklar. :: Üçlü tırnak (""" """)
+Python dersine göre yorumlar bariz olan "ne"yi değil, bunu açıklamalıdır. :: Neden
+Python'da bir sabiti değiştirilmeye karşı büyük ölçüde koruyan anahtar kelime. :: Yok (sabit anahtar kelimesi yok; ALL_CAPS yalnızca bir gelenek)
+Python'da 299_792_458 örneğindeki gibi rakamları gruplamak için kullanılan karakter. :: Alt çizgi (_)
+Python'da bir int değeri, ne kadar büyük olursa olsun bunu asla yapmaz. :: Taşma (overflow)
+Python'da aritmetikte int ile float karıştırmak bu tipi verir. :: float
+Python'da girintide asla karıştırmamanız gereken şey. :: Boşluklar ve tab'lar
+Python'da bir hata oluştuğunda mesaj bunu gösterir. :: Satır numarası
+Python'da print("Hello") tam bir program olarak çalışmadan önce gereken hazırlık satırları. :: Hiçbiri
+Python dersine göre tek harfli bir ad yalnızca bunun için uygundur. :: Sayaçlar
+Python'da age = int("20") ifadesinden sonra age değişkeninin değeri. :: 20 (bir int)
+Python'da input("Your name: ") beklemeden önce bu metni gösterir. :: Your name: (istem metni)
+Python'da print("Next year you are", 19 + 1) kodunun çıktısı. :: Next year you are 20
+Python'da print("Sara", "Omar", "Lina") kodunun çıktısı. :: Sara Omar Lina
+Python'da print("5" + "5") kodunun çıktısı. :: 55
+Python'da print(int("5") + 5) kodunun çıktısı. :: 10
+Python'da print(float(7)) kodunun çıktısı. :: 7.0
+## 300
+Python'da print(2 ** 10) kodunun çıktısı. :: 1024
+Python'da print(2 ** 100) kodunun çıktısı. :: 1267650600228229401496703205376
+Python'da print(type(2 ** 100)) kodunun çıktısı. :: <class 'int'>
+Python'da print(type(2.5 + 4)) kodunun çıktısı. :: <class 'float'>
+Python'da print(type(10 > 3)) kodunun çıktısı. :: <class 'bool'>
+Python'da speed = 30, sonra speed = 30.0, sonra print(type(speed)) kodunun çıktısı. :: <class 'float'>
+Python'da print(ord("A") + 1) kodunun çıktısı. :: 66
+Python'da print(chr(65) + chr(66)) kodunun çıktısı. :: AB
+Python'da print(chr(65) + chr(68) + chr(65)) kodunun çıktısı. :: ADA
+Python'da print(len("Lina" + "Sara")) kodunun çıktısı. :: 8
+Python'da name = "Omar" ve ardından print(name + "!", len(name)) kodunun çıktısı. :: Omar! 4
+Python'da print(len("Hello, engineers!")) kodunun çıktısı. :: 17
+Python'da print(len("hi there")) kodunun çıktısı. :: 8
+Python'da print(len("2026")) kodunun çıktısı. :: 4
+Python'da print(f"Average is {(15 + 23) / 2:.2f}") kodunun çıktısı. :: Average is 19.00
+Python'da print(f"{2.345:.1f}") kodunun çıktısı. :: 2.3
+Python'da print(f"{9.5:.2f}") kodunun çıktısı. :: 9.50
+Python'da x = 7.25 ve ardından print(f"{x * 2:.1f}") kodunun çıktısı. :: 14.5
+Python'da print(f"{7:.1f}") kodunun çıktısı. :: 7.0
+Python'da r = 2 ve ardından print(f"{3.14159 * r ** 2:.2f}") kodunun çıktısı. :: 12.57
+Python'da c = 36.6 ve ardından print(f"{c:.1f} C") kodunun çıktısı. :: 36.6 C
+Python'da name = "Omar" ve ardından print(f"Hi {name}!") kodunun çıktısı. :: Hi Omar!
+Python'da print(f"{10 > 5}") kodunun çıktısı. :: True
+Python'da print(f"{len('Lina')} letters") kodunun çıktısı. :: 4 letters
+Python'da a, b = 6, 8 ve ardından print(f"{a} * {b} = {a * b}") kodunun çıktısı. :: 6 * 8 = 48
+Python'da print("Total:", 15 + 23) kodunun çıktısı. :: Total: 38
+Python'da x = 4 # explain ve ardından print(x) kodunun çıktısı. :: 4
+Python'da tek başına bir satırdaki # print("hi") kodunun çıktısı. :: Hiçbir şey (bu bir yorum)
+Python'da x = "5", sonra x = 5, sonra print(type(x)) kodunun çıktısı. :: <class 'int'>
+Python'da print(type(7 / 2)) kodunun çıktısı. :: <class 'float'>
+Python'da kullanıcı 4 yazarsa print(float(input())) kodunun çıktısı. :: 4.0
+Python'da kullanıcı 32 yazarsa print(int(input()) + 10) kodunun çıktısı. :: 42
+Python'da print(len("Hi") == 2) kodunun çıktısı. :: True
+Python'da passed = True ve ardından print(type(passed)) kodunun çıktısı. :: <class 'bool'>
+Python'da print(type(1_000)) kodunun çıktısı. :: <class 'int'>
+Python'da a, b = "Ada", 36 ve ardından print(a, b) kodunun çıktısı. :: Ada 36
+Python'da x = 10, sonra x = x + 5, sonra print(x) kodunun çıktısı. :: 15
+Python'da first = "Sara", sonra last = "Ali", sonra print(first + " " + last) kodunun çıktısı. :: Sara Ali
+Python'da print("2" + "3") ve print(2 + 3) kodlarının çıktıları. :: 23 ve 5
+Python'da print(type(len("Ada"))) kodunun çıktısı. :: <class 'int'>
+Python'da print(2 ** 5) kodunun çıktısı. :: 32
+Python'da x = 3, sonra x = x ** 2, sonra print(x) kodunun çıktısı. :: 9
+Python'da print(f"{5 / 2:.2f}") kodunun çıktısı. :: 2.50
+Python'da temperature = 25 iken çıktı: if temperature > 30: altında girintili print("It is hot"), ardından girintisiz print("Always runs"). :: Always runs
+Python'da kullanıcı 7 yazarsa print(int(input("n: ")) * 3) kodunun çıktısı, istem metni sayılmadan. :: 21
+Python'da kullanıcı 20 yazarsa age = input() ve ardından print(age + "1") kodunun çıktısı. :: 201
+Python'da kullanıcı 20 yazarsa age = int(input()) ve ardından print(age + 1) kodunun çıktısı. :: 21
+Python'da kullanıcı 42 yazarsa print(type(input())) kodunun çıktısı. :: <class 'str'>
+Python'da PI = 3.14159, sonra PI = 3, sonra print(PI) kodunun çıktısı. :: 3 (ALL_CAPS değişikliği engellemez)
+Python'da PI = 3.14159, sonra r = 10, sonra print(f"{PI * r ** 2:.1f}") kodunun çıktısı. :: 314.2
+## 400
+Python'da print(len("Hello" + ", " + "Sara")) kodunun çıktısı. :: 11
+Python'da print(chr(ord("A") + len("Omar"))) kodunun çıktısı. :: E
+Python'da x = 4, sonra x = x * 2.5, sonra print(x) kodunun çıktısı. :: 10.0
+Python'da a, b = "3", "4" ve ardından print(a + b, int(a) + int(b)) kodunun çıktısı. :: 34 7
+Python'da a, b = 2.5, 4 ve ardından print(f"{a} x {b} = {a * b}") kodunun çıktısı. :: 2.5 x 4 = 10.0
+Python'da print(f"{len('Ada') * 2.5:.2f}") kodunun çıktısı. :: 7.50
+Python'da print(type(9 ** 0.5)) kodunun çıktısı. :: <class 'float'>
+Python'da kullanıcı 12 yazarsa n = input() ve ardından print(n + n) kodunun çıktısı. :: 1212
+Python'da kullanıcı 12 yazarsa n = int(input()) ve ardından print(n + n) kodunun çıktısı. :: 24
+Python'da kullanıcı 12 yazarsa n = float(input()) ve ardından print(n + n) kodunun çıktısı. :: 24.0
+Python'da print(type(len("hi") > 1)) kodunun çıktısı. :: <class 'bool'>
+Python'da print(1_000 == 1000) kodunun çıktısı. :: True
+Python'da print((2 ** 10) > 1_000) kodunun çıktısı. :: True
+Python'da x = 5, sonra y = x, sonra x = "hi", sonra print(y) kodunun çıktısı. :: 5
+Python'da print(f"{(7 + 8) / 2:.1f}") kodunun çıktısı. :: 7.5
+Python'da print(f"{(10 + 15 + 20) / 3:.2f}") kodunun çıktısı. :: 15.00
+Python'da print(f"Area is {3.14159 * 5 ** 2:.2f}") kodunun çıktısı. :: Area is 78.54
+_2names geçerli bir Python tanımlayıcısı mıdır? :: Evet (alt çizgiyle başlıyor)
+total$ geçerli bir Python tanımlayıcısı mıdır? :: Hayır ($ harf, rakam ya da alt çizgi değildir)
+Python'da şunlardan kaçı geçerli tanımlayıcıdır: grade2, 2grade, _grade, grade 2? :: 2 (grade2 ve _grade)
+Python'da print("Ada", 36, 2.5, True) kodunun çıktısı. :: Ada 36 2.5 True
+Python'da print(ord("A") * 2) kodunun çıktısı. :: 130
+Python'da print(len("Ada" + " Lovelace")) kodunun çıktısı. :: 12
+Python'da print(chr(ord("M") + 1)) kodunun çıktısı. :: N
+Python'da print(type(ord("A")), type(chr(65))) kodunun çıktısı. :: <class 'int'> <class 'str'>
+Python'da print(chr(ord("A") + 25)) kodunun çıktısı. :: Z
+Python'da print(len(chr(65))) kodunun çıktısı. :: 1
+Python'da a, b = 15, 23 ve ardından print(f"{a}{b}") kodunun çıktısı. :: 1523
+Python'da first, last = "Ada", "Lovelace" ve ardından print(f"{last}, {first}") kodunun çıktısı. :: Lovelace, Ada
+Python'da x = 10, sonra x = x / 4, sonra print(x) kodunun çıktısı. :: 2.5
+Python'da x = "5", sonra x = int(x), sonra x = x * 3, sonra print(x) kodunun çıktısı. :: 15
+Python'da x = 3, sonra x = x + 0.5, sonra print(x, type(x)) kodunun çıktısı. :: 3.5 <class 'float'>
+Python'da print(type("3.14")) kodunun çıktısı. :: <class 'str'>
+Python'da kullanıcı 3.5 yazarsa print(float(input()) + 1) kodunun çıktısı. :: 4.5
+Python'da print("Hello", "Sara" + "!") kodunun çıktısı. :: Hello Sara!
+Python'da print("Sum:", 2 + 3, "Product:", 2 * 3) kodunun çıktısı. :: Sum: 5 Product: 6
+Python'da print(len("Hello, world!")) kodunun çıktısı. :: 13
+Python'da print(f"{len('Lovelace') / 2:.1f}") kodunun çıktısı. :: 4.0
+Python'da x = 7 ve ardından print(f"{x} / 2 = {x / 2}") kodunun çıktısı. :: 7 / 2 = 3.5
+Python'da print(f"{1_000_000 / 8:.2f}") kodunun çıktısı. :: 125000.00
+Python'da print("a", "b"), sonra print("c"), sonra print("d", "e", "f") kodunun gösterdiği satır sayısı. :: 3 (her print için bir satır)
+Python'da x = 4, sonra x = "four", sonra print(x, len(x)) kodunun çıktısı. :: four 4
+Python'da temperature = 35 iken çıktı: if temperature > 30: altında girintili print("It is hot") ve print("Drink water"), ardından girintisiz print("Always runs"). :: It is hot, Drink water, Always runs (3 satır)
+Python'da x = 4  # double it ve ardından print(x * 2)  # show it kodunun çıktısı. :: 8
+Python'da yalnızca üçlü tırnaklı bir not ve ardından print("done") satırlarından oluşan bir programın çıktısı. :: done
+Python'da MAX_STUDENTS = 50, sonra MAX_STUDENTS = MAX_STUDENTS + 10, sonra print(MAX_STUDENTS) kodunun çıktısı. :: 60
+Python'da SPEED_OF_LIGHT = 299_792_458 ve ardından print(SPEED_OF_LIGHT) kodunun çıktısı. :: 299792458
+Python'da a, b = 15, 23, sonra avg = (a + b) / 2, sonra print(f"Average is {avg:.1f}") kodunun çıktısı. :: Average is 19.0
+Python'da a, b, c = 4, 5, 6 ve ardından print(f"{(a + b + c) / 3:.2f}") kodunun çıktısı. :: 5.00
+Python'da print(ord("A") == 65, chr(66) == "B") kodunun çıktısı. :: True True
+## 500
+Python'da print(chr(ord("A") + len("Lovelace"))) kodunun çıktısı. :: I
+Python'da print(chr(ord("A") + (len("Ada") * 2))) kodunun çıktısı. :: G
+Python'da print(ord("D") + ord("A")) kodunun çıktısı; ord("A") = 65'ten saymaya devam edin. :: 133
+Python'da a = input() ve ardından b = int(input()); kullanıcı iki kez de 7 yazıyor, sonra print(a + a, b + b) kodunun çıktısı. :: 77 14
+Python'da kullanıcı 2.5 yazarsa x = input() ve ardından print(float(x) * 4) kodunun çıktısı. :: 10.0
+Python'da kullanıcı 9 yazarsa x = int(input()) ve ardından print(f"{x / 2:.2f}") kodunun çıktısı. :: 4.50
+Python'da a, b = 15, 23, sonra a = b, sonra b = a, sonra print(a, b) kodunun çıktısı. :: 23 23
+Python'da x = 5, sonra y = x, sonra y = y + 1, sonra print(x, y) kodunun çıktısı. :: 5 6
+Python'da x = "4", sonra y = int(x) + 0.5, sonra print(y, type(y)) kodunun çıktısı. :: 4.5 <class 'float'>
+Python'da a, b = 15, 23 ve ardından print(len(f"{a} + {b} = {a + b}")) kodunun çıktısı. :: 12
+Python'da print(len(f"Average is {19:.2f}")) kodunun çıktısı. :: 16
+Python'da print(f"{2 ** 10:.2f}") kodunun çıktısı. :: 1024.00
+Python'da print(2 ** 64) kodunun çıktısı. :: 18446744073709551616
+Python'da print(len("Ada" + " " + "Lovelace") + len("Sara")) kodunun çıktısı. :: 16
+Python'da print(type(2 ** 100 + 0.5)) kodunun çıktısı. :: <class 'float'>
+for bir anahtar kelime ve adlar büyük/küçük harfe duyarlı olduğuna göre, For geçerli bir Python tanımlayıcısı mıdır? :: Evet
+Python'da 2nd_place, second-place, second place ve _2nd_place arasındaki tek geçerli tanımlayıcı. :: _2nd_place
+Python'da class, Class, my_class ve my class arasından kaçı geçerli tanımlayıcıdır? :: 2 (Class ve my_class)
+Python'da x = 5, sonra x = "hi", sonra print(x + "!", len(x)) kodunun çıktısı. :: hi! 2
+Python'da PI = 3.14159, sonra PI = PI * 2, sonra print(f"{PI:.2f}") kodunun çıktısı. :: 6.28
+Python'da temperature = 30 iken çıktı: if temperature > 30: altında girintili print("It is hot"), ardından girintisiz print("Always runs"). :: Always runs (30 > 30 False'tur)
+Python'da print("Ada", "Lovelace", len("Ada" + "Lovelace")) kodunun çıktısı. :: Ada Lovelace 11
+Python'da print(ord(chr(66)) + 1) kodunun çıktısı. :: 67
+Python'da print(chr(ord(chr(65)) + 1)) kodunun çıktısı. :: B
+Python'da x = int(input()) ve ardından y = float(input()); kullanıcı iki kez de 5 yazıyor, sonra print(x, y, type(x + y)) kodunun çıktısı. :: 5 5.0 <class 'float'>
+Python'da r = 2.5 ve ardından print(f"{3.14159 * r ** 2:.2f}") kodunun çıktısı. :: 19.63
+Python'da c = 21.36 ve ardından print(f"{c:.1f} C") kodunun çıktısı. :: 21.4 C
+Python'da kullanıcı Omar yazarsa name = input("Your name: ") ve ardından print("Hello", name, "has", len(name), "letters") kodunun çıktısı. :: Hello Omar has 4 letters
+Python'da kullanıcı 19 yazarsa age = int(input("Your age: ")) ve ardından print("In 10 years you are", age + 10) kodunun çıktısı. :: In 10 years you are 29
+Python'da print(chr(72) + chr(73)) kodunun çıktısı; chr(65) = "A"dan saymaya devam edin. :: HI
+Python'da print(ord("E")) kodunun çıktısı; ord("A") = 65'ten saymaya devam edin. :: 69
+Python'da print(chr(90)) kodunun çıktısı; chr(65) = "A"dan saymaya devam edin. :: Z
+Python'da x = 1_000, sonra x = x * 1_000, sonra print(x) kodunun çıktısı. :: 1000000
+Python'da x = 2, sonra x = x ** 10, sonra print(x > 1_000) kodunun çıktısı. :: True
+Python'da print(10 > 20, 3 == 3, type(3 == 3)) kodunun çıktısı. :: False True <class 'bool'>
+Python'da print(len("True"), type("True")) kodunun çıktısı. :: 4 <class 'str'>
+Python'da greeting = 'Hello', sonra name = "Ada", sonra print(greeting + ", " + name + "!") kodunun çıktısı. :: Hello, Ada!
+Python'da price = 19.99 ve ardından print(f"{price * 3:.2f}") kodunun çıktısı. :: 59.97
+Python'da count = 42, sonra price = 19.99, sonra print(type(count * price)) kodunun çıktısı. :: <class 'float'>
+Python'da a = 1, sonra b = a, sonra a = 2, sonra print(b) kodunun çıktısı. :: 1
+Python'da count, price = 42, 19.99 ve ardından print(f"{count} items cost {count * price:.2f}") kodunun çıktısı. :: 42 items cost 839.58
+Python'da big = 2 ** 100 ve ardından print(big == 2 ** 100, type(big)) kodunun çıktısı. :: True <class 'int'>
+Python'da print(f"{(2 ** 10) / 1_000:.2f}") kodunun çıktısı. :: 1.02
+Python'da x = 4, sonra x = x / 2, sonra x = x ** 2, sonra print(x) kodunun çıktısı. :: 4.0
+Python'da kullanıcı 7 yazarsa n = int(input()) ve ardından print(f"{n} squared is {n ** 2} and half is {n / 2}") kodunun çıktısı. :: 7 squared is 49 and half is 3.5
+Python'da x = "Ada", sonra y = x + x, sonra print(len(y), y) kodunun çıktısı. :: 6 AdaAda
+Python'da print(len(f"{3.14159:.2f}")) kodunun çıktısı. :: 4
+Python'da print(len(f"{1000000 * 2}")) kodunun çıktısı. :: 7
+Python'da kullanıcı 7 yazarsa x = float(input()) ve ardından print(x, type(x)) kodunun çıktısı. :: 7.0 <class 'float'>
+Python'da a, b = 15, 23, sonra a = a + b, sonra print(a, b, a + b) kodunun çıktısı. :: 38 23 61

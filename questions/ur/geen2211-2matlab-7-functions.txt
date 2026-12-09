@@ -1,0 +1,259 @@
+# Urdu for geen2211-2matlab-7-functions.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: MATLAB: فنکشنز (Functions)
+## 100
+MATLAB میں وہ keyword جو function کی تعریف شروع کرتا ہے۔ :: function
+MATLAB میں function files اور script files دونوں کا file extension۔ :: .m
+MATLAB میں function squareNum کو کس file نام سے محفوظ کرنا ہوگا؟ :: squareNum.m
+MATLAB میں وہ keyword جو squareNum function کی تعریف کو بند کرتا ہے۔ :: end
+MATLAB میں function result = squareNum(x) میں output variable کیا ہے؟ :: result
+MATLAB میں function result = squareNum(x) میں input argument کیا ہے؟ :: x
+MATLAB میں function result = squareNum(x) میں function کا نام کیا ہے؟ :: squareNum
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں result = squareNum(4) کون سی قدر محفوظ کرتا ہے؟ :: 16
+MATLAB میں squareNum.m کی وہ لائن جس میں حساب ہوتا ہے۔ :: result = x^2;
+MATLAB میں squareNum.m کی پہلی لائن کس keyword سے شروع ہوتی ہے؟ :: function
+MATLAB کی slide میں وہ متغیر جو squareNum(4) کی قدر وصول کرتا ہے۔ :: result
+MATLAB کی slide میں script کے اندر squareNum کا code علامت % کے بعد کیوں لکھا گیا ہے؟ :: یہ comments ہیں: یہ code اپنی الگ file squareNum.m میں محفوظ کرنا ہے
+MATLAB میں لائن function result = cubeNum(x) میں output variable کیا ہے؟ :: result
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(27) کی قدر کیا ہے؟ :: 729
+MATLAB میں function result = cubeVolume(r) کو کس file نام سے محفوظ کرنا ہوگا؟ :: cubeVolume.m
+MATLAB میں لائن function p = cubeVolume(len) میں input argument کیا ہے؟ :: len
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(5) کی قدر کیا ہے؟ :: 25
+MATLAB کا built-in function جو جذر (square root) لوٹاتا ہے۔ :: sqrt
+MATLAB کا built-in function جو مطلق قدر (absolute value) لوٹاتا ہے۔ :: abs
+MATLAB میں function value = toKelvin(w) کو کس file نام سے محفوظ کرنا ہوگا؟ :: toKelvin.m
+MATLAB میں لائن function y = sumTo(r) میں input argument کیا ہے؟ :: r
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(20) کی قدر کیا ہے؟ :: 400
+MATLAB میں function value = scoreBonus(a) کو کس file نام سے محفوظ کرنا ہوگا؟ :: scoreBonus.m
+MATLAB میں لائن function v = plusOne(r) میں input argument کیا ہے؟ :: r
+MATLAB میں function file کے اندر comment والی لائن کس حرف سے شروع ہوتی ہے؟ :: % (فیصد کی علامت)
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(14) کی قدر کیا ہے؟ :: 196
+MATLAB میں function answer = doubleIt(w) کو کس file نام سے محفوظ کرنا ہوگا؟ :: doubleIt.m
+MATLAB میں لائن function y = kineticE(a) میں input argument کیا ہے؟ :: a
+MATLAB میں function call کرتے وقت inputs کن بریکٹس میں ہوتے ہیں، جیسے squareNum(4) میں؟ :: گول بریکٹس ( )
+MATLAB میں function call کرتے وقت اسے دی جانے والی قدریں۔ :: Input arguments (داخلی دلائل)
+MATLAB میں وہ قدریں جو function اپنے call کرنے والے کو واپس بھیجتا ہے۔ :: Output arguments (خارجی دلائل)
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(23) کی قدر کیا ہے؟ :: 529
+MATLAB میں function answer = areaRect(a) کو کس file نام سے محفوظ کرنا ہوگا؟ :: areaRect.m
+MATLAB میں لائن function result = plusOne(n) میں output variable کیا ہے؟ :: result
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(3) کی قدر کیا ہے؟ :: 9
+MATLAB میں function p = magnitudeOf(r) کو کس file نام سے محفوظ کرنا ہوگا؟ :: magnitudeOf.m
+MATLAB میں لائن function result = countUp(k) میں output variable کیا ہے؟ :: result
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(29) کی قدر کیا ہے؟ :: 841
+MATLAB میں function result = plusOne(n) کو کس file نام سے محفوظ کرنا ہوگا؟ :: plusOne.m
+MATLAB میں لائن function p = getMax(n) میں input argument کیا ہے؟ :: n
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(9) کی قدر کیا ہے؟ :: 81
+MATLAB میں function v = countUp(a) کو کس file نام سے محفوظ کرنا ہوگا؟ :: countUp.m
+MATLAB میں لائن function r = toKelvin(k) میں function کا نام کیا ہے؟ :: toKelvin
+MATLAB میں function answer = circleArea(d) کو کس file نام سے محفوظ کرنا ہوگا؟ :: circleArea.m
+MATLAB میں لائن function answer = magnitudeOf(k) میں function کا نام کیا ہے؟ :: magnitudeOf
+MATLAB میں function answer = countUp(t) کو کس file نام سے محفوظ کرنا ہوگا؟ :: countUp.m
+MATLAB میں لائن function v = stepCount(w) میں input argument کیا ہے؟ :: w
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(6) کی قدر کیا ہے؟ :: 36
+MATLAB میں function answer = lineValue(x) کو کس file نام سے محفوظ کرنا ہوگا؟ :: lineValue.m
+MATLAB میں لائن function result = doubleIt(x) میں output variable کیا ہے؟ :: result
+MATLAB میں function area = speedCalc(w) کو کس file نام سے محفوظ کرنا ہوگا؟ :: speedCalc.m
+## 200
+MATLAB میں area نامی function کی پہلی لائن، جو r لیتا ہے اور A لوٹاتا ہے۔ :: function A = area(r)
+MATLAB میں plus4(8) کی قدر، جب function یہ ہو: function y = plus4(x), y = x + 4; end :: 12
+MATLAB میں netForce نامی function کی پہلی لائن، جو t لیتا ہے اور p لوٹاتا ہے۔ :: function p = netForce(t)
+MATLAB میں cube(2) کی قدر، جب function یہ ہو: function y = cube(x) y = x^3; end :: 8
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں اس code کے بعد y کی قدر: y = squareNum(14) + 6; :: 202
+MATLAB میں cubeNum(4) کی قدر، جب function یہ ہو: function v = cubeNum(s), v = s^3; end :: 64
+MATLAB میں plus7(7) کی قدر، جب function یہ ہو: function y = plus7(x), y = x + 7; end :: 14
+MATLAB میں magnitudeOf نامی function کی پہلی لائن، جو x لیتا ہے اور r لوٹاتا ہے۔ :: function r = magnitudeOf(x)
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں اس code کے بعد y کی قدر: y = squareNum(8) + 6; :: 70
+MATLAB میں cubeNum(9) کی قدر، جب function یہ ہو: function v = cubeNum(s), v = s^3; end :: 729
+MATLAB میں times2(18) کی قدر، جب function یہ ہو: function y = times2(x), y = x * 2; end :: 36
+MATLAB میں halfPlus نامی function کی پہلی لائن، جو w لیتا ہے اور result لوٹاتا ہے۔ :: function result = halfPlus(w)
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں اس code کے بعد y کی قدر: y = squareNum(6) + 7; :: 43
+MATLAB میں cubeNum(5) کی قدر، جب function یہ ہو: function v = cubeNum(s), v = s^3; end :: 125
+MATLAB میں plus4(4) کی قدر، جب function یہ ہو: function y = plus4(x), y = x + 4; end :: 8
+MATLAB میں tripleSum نامی function کی پہلی لائن، جو n لیتا ہے اور r لوٹاتا ہے۔ :: function r = tripleSum(n)
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں اس code کے بعد y کی قدر: y = squareNum(15) + 6; :: 231
+MATLAB میں cubeVolume(9) کی قدر، جب function یہ ہو: function v = cubeVolume(s), v = s^3; end :: 729
+MATLAB میں plus6(7) کی قدر، جب function یہ ہو: function y = plus6(x), y = x + 6; end :: 13
+MATLAB میں cubeNum نامی function کی پہلی لائن، جو k لیتا ہے اور value لوٹاتا ہے۔ :: function value = cubeNum(k)
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں اس code کے بعد y کی قدر: y = squareNum(6) + 4; :: 40
+MATLAB میں times8(3) کی قدر، جب function یہ ہو: function y = times8(x), y = x * 8; end :: 24
+MATLAB میں scoreBonus نامی function کی پہلی لائن، جو x لیتا ہے اور answer لوٹاتا ہے۔ :: function answer = scoreBonus(x)
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں اس code کے بعد y کی قدر: y = squareNum(2) + 1; :: 5
+MATLAB میں cubeNum(3) کی قدر، جب function یہ ہو: function v = cubeNum(s), v = s^3; end :: 27
+MATLAB میں plus6(17) کی قدر، جب function یہ ہو: function y = plus6(x), y = x + 6; end :: 23
+MATLAB میں doubleIt نامی function کی پہلی لائن، جو w لیتا ہے اور result لوٹاتا ہے۔ :: function result = doubleIt(w)
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں اس code کے بعد y کی قدر: y = squareNum(4) + 5; :: 21
+MATLAB میں cubeNum(2) کی قدر، جب function یہ ہو: function v = cubeNum(s), v = s^3; end :: 8
+MATLAB میں function file کے نام اور اس کے مرکزی function کے نام کا باہمی اصول۔ :: دونوں ایک جیسے ہونے چاہییں (squareNum.m میں squareNum)
+MATLAB میں plus7(3) کی قدر، جب function یہ ہو: function y = plus7(x), y = x + 7; end :: 10
+MATLAB میں speedCalc نامی function کی پہلی لائن، جو a لیتا ہے اور v لوٹاتا ہے۔ :: function v = speedCalc(a)
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں اس code کے بعد y کی قدر: y = squareNum(10) + 4; :: 104
+MATLAB میں times6(13) کی قدر، جب function یہ ہو: function y = times6(x), y = x * 6; end :: 78
+MATLAB میں countUp نامی function کی پہلی لائن، جو k لیتا ہے اور p لوٹاتا ہے۔ :: function p = countUp(k)
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں اس code کے بعد y کی قدر: y = squareNum(14) + 4; :: 200
+MATLAB میں cubeNum(6) کی قدر، جب function یہ ہو: function v = cubeNum(s), v = s^3; end :: 216
+MATLAB میں times5(7) کی قدر، جب function یہ ہو: function y = times5(x), y = x * 5; end :: 35
+MATLAB میں boxVolume نامی function کی پہلی لائن، جو t لیتا ہے اور r لوٹاتا ہے۔ :: function r = boxVolume(t)
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں اس code کے بعد y کی قدر: y = squareNum(7) + 6; :: 55
+MATLAB میں cubeVolume(3) کی قدر، جب function یہ ہو: function v = cubeVolume(s), v = s^3; end :: 27
+MATLAB میں times12(13) کی قدر، جب function یہ ہو: function y = times12(x), y = x * 12; end :: 156
+MATLAB میں magnitudeOf نامی function کی پہلی لائن، جو len لیتا ہے اور result لوٹاتا ہے۔ :: function result = magnitudeOf(len)
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں اس code کے بعد y کی قدر: y = squareNum(3) + 7; :: 16
+MATLAB میں times4(4) کی قدر، جب function یہ ہو: function y = times4(x), y = x * 4; end :: 16
+MATLAB میں plusOne نامی function کی پہلی لائن، جو k لیتا ہے اور y لوٹاتا ہے۔ :: function y = plusOne(k)
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں اس code کے بعد y کی قدر: y = squareNum(8) + 3; :: 67
+MATLAB میں plus4(6) کی قدر، جب function یہ ہو: function y = plus4(x), y = x + 4; end :: 10
+MATLAB میں getMax نامی function کی پہلی لائن، جو w لیتا ہے اور p لوٹاتا ہے۔ :: function p = getMax(w)
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں اس code کے بعد y کی قدر: y = squareNum(12) + 3; :: 147
+## 300
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(7) + squareNum(10) کی قدر کیا ہے؟ :: 149
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(squareNum(5)) کی قدر کیا ہے؟ :: 625
+MATLAB میں magnitudeOf(9 + 12i) کی قدر، جب function یہ ہو: function m = magnitudeOf(z), m = abs(z); end :: 15
+MATLAB میں rootOf(256) کی قدر، جب function یہ ہو: function r = rootOf(x), r = sqrt(x) * 2; end :: 32
+MATLAB میں isAbove(7) کی قدر، جب function یہ ہو: function t = isAbove(x), t = (x > 24); end :: 0 (غلط / false)
+MATLAB میں gradeOf(94) کی قدر، جب function یہ ہو: function p = gradeOf(g), if (g >= 94), p = 3; elseif (g >= 61), p = 2; else, p = 1; end end :: 3
+MATLAB میں clampVal(21) کی قدر، جب function یہ ہو: function r = clampVal(x), if (x > 16), r = 16; else, r = x; end end :: 16
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(10) + squareNum(7) کی قدر کیا ہے؟ :: 149
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(squareNum(3)) کی قدر کیا ہے؟ :: 81
+MATLAB میں rootOf(4) کی قدر، جب function یہ ہو: function r = rootOf(x), r = sqrt(x) * 3; end :: 6
+MATLAB میں isAbove(30) کی قدر، جب function یہ ہو: function t = isAbove(x), t = (x > 10); end :: 1 (درست / true)
+MATLAB میں gradeOf(78) کی قدر، جب function یہ ہو: function p = gradeOf(g), if (g >= 93), p = 3; elseif (g >= 55), p = 2; else, p = 1; end end :: 2
+MATLAB میں clampVal(20) کی قدر، جب function یہ ہو: function r = clampVal(x), if (x > 6), r = 6; else, r = x; end end :: 6
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(10) + squareNum(3) کی قدر کیا ہے؟ :: 109
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(squareNum(4)) کی قدر کیا ہے؟ :: 256
+MATLAB میں magnitudeOf(8 + 15i) کی قدر، جب function یہ ہو: function m = magnitudeOf(z), m = abs(z); end :: 17
+MATLAB میں isAbove(17) کی قدر، جب function یہ ہو: function t = isAbove(x), t = (x > 16); end :: 1 (درست / true)
+MATLAB میں gradeOf(50) کی قدر، جب function یہ ہو: function p = gradeOf(g), if (g >= 91), p = 3; elseif (g >= 73), p = 2; else, p = 1; end end :: 1
+MATLAB میں clampVal(21) کی قدر، جب function یہ ہو: function r = clampVal(x), if (x > 15), r = 15; else, r = x; end end :: 15
+MATLAB میں f(4) کی قدر، جب function یہ ہو: function r = f(n) r = 0; for k = 1:n r = r + k; end end :: 10
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(12) + squareNum(6) کی قدر کیا ہے؟ :: 180
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(squareNum(2)) کی قدر کیا ہے؟ :: 16
+MATLAB میں magnitudeOf(6 + 8i) کی قدر، جب function یہ ہو: function m = magnitudeOf(z), m = abs(z); end :: 10
+MATLAB میں rootOf(64) کی قدر، جب function یہ ہو: function r = rootOf(x), r = sqrt(x) * 4; end :: 32
+MATLAB میں isAbove(14) کی قدر، جب function یہ ہو: function t = isAbove(x), t = (x > 14); end :: 0 (غلط / false)
+MATLAB میں gradeOf(44) کی قدر، جب function یہ ہو: function p = gradeOf(g), if (g >= 93), p = 3; elseif (g >= 58), p = 2; else, p = 1; end end :: 1
+MATLAB میں clampVal(15) کی قدر، جب function یہ ہو: function r = clampVal(x), if (x > 7), r = 7; else, r = x; end end :: 7
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(5) + squareNum(2) کی قدر کیا ہے؟ :: 29
+MATLAB میں rootOf(121) کی قدر، جب function یہ ہو: function r = rootOf(x), r = sqrt(x) * 3; end :: 33
+MATLAB میں isAbove(25) کی قدر، جب function یہ ہو: function t = isAbove(x), t = (x > 18); end :: 1 (درست / true)
+MATLAB میں gradeOf(40) کی قدر، جب function یہ ہو: function p = gradeOf(g), if (g >= 93), p = 3; elseif (g >= 73), p = 2; else, p = 1; end end :: 1
+MATLAB میں clampVal(3) کی قدر، جب function یہ ہو: function r = clampVal(x), if (x > 17), r = 17; else, r = x; end end :: 3
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(2) + squareNum(7) کی قدر کیا ہے؟ :: 53
+MATLAB میں magnitudeOf(20 + 21i) کی قدر، جب function یہ ہو: function m = magnitudeOf(z), m = abs(z); end :: 29
+MATLAB میں rootOf(64) کی قدر، جب function یہ ہو: function r = rootOf(x), r = sqrt(x) * 2; end :: 16
+MATLAB میں isAbove(15) کی قدر، جب function یہ ہو: function t = isAbove(x), t = (x > 9); end :: 1 (درست / true)
+MATLAB میں gradeOf(73) کی قدر، جب function یہ ہو: function p = gradeOf(g), if (g >= 84), p = 3; elseif (g >= 64), p = 2; else, p = 1; end end :: 2
+MATLAB میں clampVal(26) کی قدر، جب function یہ ہو: function r = clampVal(x), if (x > 14), r = 14; else, r = x; end end :: 14
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(6) + squareNum(10) کی قدر کیا ہے؟ :: 136
+MATLAB میں rootOf(81) کی قدر، جب function یہ ہو: function r = rootOf(x), r = sqrt(x) * 5; end :: 45
+MATLAB میں isAbove(6) کی قدر، جب function یہ ہو: function t = isAbove(x), t = (x > 15); end :: 0 (غلط / false)
+MATLAB میں gradeOf(70) کی قدر، جب function یہ ہو: function p = gradeOf(g), if (g >= 92), p = 3; elseif (g >= 62), p = 2; else, p = 1; end end :: 2
+MATLAB میں clampVal(2) کی قدر، جب function یہ ہو: function r = clampVal(x), if (x > 5), r = 5; else, r = x; end end :: 2
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(4) + squareNum(2) کی قدر کیا ہے؟ :: 20
+MATLAB میں rootOf(289) کی قدر، جب function یہ ہو: function r = rootOf(x), r = sqrt(x) * 4; end :: 68
+MATLAB میں isAbove(26) کی قدر، جب function یہ ہو: function t = isAbove(x), t = (x > 24); end :: 1 (درست / true)
+MATLAB میں gradeOf(89) کی قدر، جب function یہ ہو: function p = gradeOf(g), if (g >= 92), p = 3; elseif (g >= 69), p = 2; else, p = 1; end end :: 2
+MATLAB میں clampVal(29) کی قدر، جب function یہ ہو: function r = clampVal(x), if (x > 20), r = 20; else, r = x; end end :: 20
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(4) + squareNum(7) کی قدر کیا ہے؟ :: 65
+MATLAB میں rootOf(100) کی قدر، جب function یہ ہو: function r = rootOf(x), r = sqrt(x) * 2; end :: 20
+MATLAB میں isAbove(23) کی قدر، جب function یہ ہو: function t = isAbove(x), t = (x > 9); end :: 1 (درست / true)
+## 400
+MATLAB میں stepCount(4) کی قدر، جب function یہ ہو: function n = stepCount(x), n = 0; while (x < 283), x = x * 2; n = n + 1; end end :: 7
+MATLAB میں addC(addC(9)) کی قدر، جب function یہ ہو: function y = addC(x), y = x + 5; end :: 19
+MATLAB میں powerOf(4) کی قدر، جب function یہ ہو: function p = powerOf(n), p = 1; for k = 1:n, p = p * 4; end end :: 256
+MATLAB میں countBig([4 3 24 5 12]) کی قدر، جب function یہ ہو: function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 8), c = c + 1; end, end end :: 2
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں یہ code کیا دکھاتا ہے: if (squareNum(12) > 50), disp('over'), else, disp('under'), end :: over
+MATLAB میں sumTo(8) کی قدر، جب function یہ ہو: function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 36
+MATLAB میں prodTo(6) کی قدر، جب function یہ ہو: function p = prodTo(n), p = 1; for k = 1:n, p = p * k; end end :: 720
+MATLAB میں stepCount(1) کی قدر، جب function یہ ہو: function n = stepCount(x), n = 0; while (x < 230), x = x * 2; n = n + 1; end end :: 8
+MATLAB میں addC(addC(7)) کی قدر، جب function یہ ہو: function y = addC(x), y = x + 5; end :: 17
+MATLAB میں powerOf(6) کی قدر، جب function یہ ہو: function p = powerOf(n), p = 1; for k = 1:n, p = p * 2; end end :: 64
+MATLAB میں countBig([27 8 20 9 23]) کی قدر، جب function یہ ہو: function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 12), c = c + 1; end, end end :: 3
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں یہ code کیا دکھاتا ہے: if (squareNum(2) > 44), disp('big'), else, disp('small'), end :: small
+MATLAB میں sumTo(12) کی قدر، جب function یہ ہو: function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 78
+MATLAB میں prodTo(5) کی قدر، جب function یہ ہو: function p = prodTo(n), p = 1; for k = 1:n, p = p * k; end end :: 120
+MATLAB میں stepCount(2) کی قدر، جب function یہ ہو: function n = stepCount(x), n = 0; while (x < 101), x = x * 2; n = n + 1; end end :: 6
+MATLAB میں addC(addC(6)) کی قدر، جب function یہ ہو: function y = addC(x), y = x + 5; end :: 16
+MATLAB میں powerOf(2) کی قدر، جب function یہ ہو: function p = powerOf(n), p = 1; for k = 1:n, p = p * 2; end end :: 4
+MATLAB میں countBig([8 28 29 5 18]) کی قدر، جب function یہ ہو: function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 21), c = c + 1; end, end end :: 2
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں یہ code کیا دکھاتا ہے: if (squareNum(10) > 26), disp('high'), else, disp('low'), end :: high
+MATLAB میں sumTo(5) کی قدر، جب function یہ ہو: function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 15
+MATLAB میں stepCount(2) کی قدر، جب function یہ ہو: function n = stepCount(x), n = 0; while (x < 141), x = x * 2; n = n + 1; end end :: 7
+MATLAB میں addC(addC(8)) کی قدر، جب function یہ ہو: function y = addC(x), y = x + 5; end :: 18
+MATLAB میں powerOf(3) کی قدر، جب function یہ ہو: function p = powerOf(n), p = 1; for k = 1:n, p = p * 3; end end :: 27
+MATLAB میں countBig([9 9 19 23 26]) کی قدر، جب function یہ ہو: function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 9), c = c + 1; end, end end :: 3
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں یہ code کیا دکھاتا ہے: if (squareNum(9) > 116), disp('big'), else, disp('small'), end :: small
+MATLAB میں sumTo(9) کی قدر، جب function یہ ہو: function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 45
+MATLAB میں prodTo(4) کی قدر، جب function یہ ہو: function p = prodTo(n), p = 1; for k = 1:n, p = p * k; end end :: 24
+MATLAB میں stepCount(2) کی قدر، جب function یہ ہو: function n = stepCount(x), n = 0; while (x < 320), x = x * 2; n = n + 1; end end :: 8
+MATLAB میں addC(addC(2)) کی قدر، جب function یہ ہو: function y = addC(x), y = x + 7; end :: 16
+MATLAB میں countBig([7 12 14 30 16]) کی قدر، جب function یہ ہو: function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 12), c = c + 1; end, end end :: 3
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں یہ code کیا دکھاتا ہے: if (squareNum(4) > 52), disp('over'), else, disp('under'), end :: under
+MATLAB میں prodTo(3) کی قدر، جب function یہ ہو: function p = prodTo(n), p = 1; for k = 1:n, p = p * k; end end :: 6
+MATLAB میں stepCount(3) کی قدر، جب function یہ ہو: function n = stepCount(x), n = 0; while (x < 224), x = x * 2; n = n + 1; end end :: 7
+MATLAB میں addC(addC(5)) کی قدر، جب function یہ ہو: function y = addC(x), y = x + 5; end :: 15
+MATLAB میں powerOf(4) کی قدر، جب function یہ ہو: function p = powerOf(n), p = 1; for k = 1:n, p = p * 3; end end :: 81
+MATLAB میں countBig([6 30 23 22 1]) کی قدر، جب function یہ ہو: function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 11), c = c + 1; end, end end :: 3
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں اس code کے بعد y کی قدر: x = 4; y = squareNum(x) + x; :: 20
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں یہ code کیا دکھاتا ہے: if (squareNum(4) > 40), disp('high'), else, disp('low'), end :: low
+MATLAB میں sumTo(4) کی قدر، جب function یہ ہو: function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 10
+MATLAB میں prodTo(7) کی قدر، جب function یہ ہو: function p = prodTo(n), p = 1; for k = 1:n, p = p * k; end end :: 5040
+MATLAB میں stepCount(5) کی قدر، جب function یہ ہو: function n = stepCount(x), n = 0; while (x < 356), x = x * 2; n = n + 1; end end :: 7
+MATLAB میں addC(addC(8)) کی قدر، جب function یہ ہو: function y = addC(x), y = x + 4; end :: 16
+MATLAB میں countBig([19 6 22 3 28]) کی قدر، جب function یہ ہو: function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 15), c = c + 1; end, end end :: 3
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں یہ code کیا دکھاتا ہے: if (squareNum(7) > 42), disp('big'), else, disp('small'), end :: big
+MATLAB میں sumTo(10) کی قدر، جب function یہ ہو: function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 55
+MATLAB میں stepCount(2) کی قدر، جب function یہ ہو: function n = stepCount(x), n = 0; while (x < 362), x = x * 2; n = n + 1; end end :: 8
+MATLAB میں powerOf(2) کی قدر، جب function یہ ہو: function p = powerOf(n), p = 1; for k = 1:n, p = p * 3; end end :: 9
+MATLAB میں countBig([15 27 10 12 15]) کی قدر، جب function یہ ہو: function c = countBig(v), c = 0; for i = 1:5, if (v(i) > 15), c = c + 1; end, end end :: 1
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں یہ code کیا دکھاتا ہے: if (squareNum(6) > 110), disp('over'), else, disp('under'), end :: under
+MATLAB میں sumTo(11) کی قدر، جب function یہ ہو: function s = sumTo(n), s = 0; for k = 1:n, s = s + k; end end :: 66
+## 500
+MATLAB میں function یہ ہے: function y = times4(x), y = x * 4; end — اس code کے بعد t کی قدر: t = 0; for k = 1:4, t = t + times4(k); end :: 40
+MATLAB میں cmp(8 + 18i) کی قدر، جب function یہ ہو: function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 3
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں اس code کے بعد k کی قدر: k = 0; while (squareNum(k + 1) <= 792), k = k + 1; end :: 28
+MATLAB میں fibStep(4) کی قدر، جب function یہ ہو: function b = fibStep(n), a = 1; b = 1; for k = 1:n, t = a + b; a = b; b = t; end end :: 8
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(scale(3)) کی قدر، جب function یہ ہو: function y = scale(x), y = x * 4; end :: 144
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں scale(squareNum(4)) کی قدر، جب function یہ ہو: function y = scale(x), y = x + 5; end :: 21
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں sumSq(6) کی قدر، جب function یہ ہو: function s = sumSq(n), s = 0; for k = 1:n, s = s + squareNum(k); end end :: 91
+MATLAB میں getMax([39 16 35 80 50]) کی قدر، جب function یہ ہو: function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 80
+MATLAB میں firstOver(40) کی قدر، جب function یہ ہو: function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 9
+MATLAB میں function یہ ہے: function y = times2(x), y = x * 2; end — اس code کے بعد t کی قدر: t = 0; for k = 3:6, t = t + times2(k); end :: 36
+MATLAB میں cmp(13 + 5i) کی قدر، جب function یہ ہو: function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 1
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں اس code کے بعد k کی قدر: k = 0; while (squareNum(k + 1) <= 650), k = k + 1; end :: 25
+MATLAB میں fibStep(6) کی قدر، جب function یہ ہو: function b = fibStep(n), a = 1; b = 1; for k = 1:n, t = a + b; a = b; b = t; end end :: 21
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(scale(1)) کی قدر، جب function یہ ہو: function y = scale(x), y = x * 5; end :: 25
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں scale(squareNum(2)) کی قدر، جب function یہ ہو: function y = scale(x), y = x + 5; end :: 9
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں sumSq(4) کی قدر، جب function یہ ہو: function s = sumSq(n), s = 0; for k = 1:n, s = s + squareNum(k); end end :: 30
+MATLAB میں getMax([66 63 37 41 29]) کی قدر، جب function یہ ہو: function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 66
+MATLAB میں firstOver(65) کی قدر، جب function یہ ہو: function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 11
+MATLAB میں function یہ ہے: function y = times4(x), y = x * 4; end — اس code کے بعد t کی قدر: t = 0; for k = 1:5, t = t + times4(k); end :: 60
+MATLAB میں cmp(9 + 14i) کی قدر، جب function یہ ہو: function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 3
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں اس code کے بعد k کی قدر: k = 0; while (squareNum(k + 1) <= 171), k = k + 1; end :: 13
+MATLAB میں fibStep(8) کی قدر، جب function یہ ہو: function b = fibStep(n), a = 1; b = 1; for k = 1:n, t = a + b; a = b; b = t; end end :: 55
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(scale(5)) کی قدر، جب function یہ ہو: function y = scale(x), y = x * 2; end :: 100
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں scale(squareNum(4)) کی قدر، جب function یہ ہو: function y = scale(x), y = x + 2; end :: 18
+MATLAB میں getMax([51 64 64 19 65]) کی قدر، جب function یہ ہو: function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 65
+MATLAB میں firstOver(51) کی قدر، جب function یہ ہو: function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 10
+MATLAB میں function یہ ہے: function y = times3(x), y = x * 3; end — اس code کے بعد t کی قدر: t = 0; for k = 1:3, t = t + times3(k); end :: 18
+MATLAB میں cmp(12 + 10i) کی قدر، جب function یہ ہو: function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 1
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں اس code کے بعد k کی قدر: k = 0; while (squareNum(k + 1) <= 235), k = k + 1; end :: 15
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(scale(2)) کی قدر، جب function یہ ہو: function y = scale(x), y = x * 5; end :: 100
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں scale(squareNum(3)) کی قدر، جب function یہ ہو: function y = scale(x), y = x + 6; end :: 15
+MATLAB میں getMax([25 69 30 63 48]) کی قدر، جب function یہ ہو: function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 69
+MATLAB میں firstOver(55) کی قدر، جب function یہ ہو: function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 10
+MATLAB میں function یہ ہے: function y = times3(x), y = x * 3; end — اس code کے بعد t کی قدر: t = 0; for k = 2:5, t = t + times3(k); end :: 42
+MATLAB میں cmp(13 + 1i) کی قدر، جب function یہ ہو: function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 1
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں اس code کے بعد k کی قدر: k = 0; while (squareNum(k + 1) <= 513), k = k + 1; end :: 22
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں squareNum(scale(2)) کی قدر، جب function یہ ہو: function y = scale(x), y = x * 2; end :: 16
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں scale(squareNum(3)) کی قدر، جب function یہ ہو: function y = scale(x), y = x + 4; end :: 13
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں sumSq(3) کی قدر، جب function یہ ہو: function s = sumSq(n), s = 0; for k = 1:n, s = s + squareNum(k); end end :: 14
+MATLAB میں getMax([34 77 33 19 64]) کی قدر، جب function یہ ہو: function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 77
+MATLAB میں firstOver(52) کی قدر، جب function یہ ہو: function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 10
+MATLAB میں function یہ ہے: function y = times2(x), y = x * 2; end — اس code کے بعد t کی قدر: t = 0; for k = 2:5, t = t + times2(k); end :: 28
+MATLAB میں cmp(3 + 15i) کی قدر، جب function یہ ہو: function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 3
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں اس code کے بعد k کی قدر: k = 0; while (squareNum(k + 1) <= 519), k = k + 1; end :: 22
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں اس code کے بعد c کی قدر: c = 0; for k = 1:3 c = c + squareNum(k); end :: 14
+MATLAB میں fibStep(7) کی قدر، جب function یہ ہو: function b = fibStep(n), a = 1; b = 1; for k = 1:n, t = a + b; a = b; b = t; end end :: 34
+فرض کریں squareNum قدر x^2 لوٹاتا ہے۔ MATLAB میں scale(squareNum(3)) کی قدر، جب function یہ ہو: function y = scale(x), y = x + 7; end :: 16
+MATLAB میں getMax([49 25 28 47 35]) کی قدر، جب function یہ ہو: function m = getMax(v), m = v(1); for i = 1:5, if (v(i) > m), m = v(i); end, end end :: 49
+MATLAB میں firstOver(49) کی قدر، جب function یہ ہو: function n = firstOver(lim), n = 0; s = 0; while (s < lim), n = n + 1; s = s + n; end end :: 10
+MATLAB میں cmp(14 + 5i) کی قدر، جب function یہ ہو: function c = cmp(z), if (real(z) > imag(z)), c = 1; elseif (real(z) == imag(z)), c = 2; else, c = 3; end end :: 1

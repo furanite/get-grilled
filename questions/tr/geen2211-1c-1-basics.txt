@@ -1,0 +1,257 @@
+# Turkish for geen2211-1c-1-basics.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: C: Dilin Temelleri
+## 100
+Her C programının çalışmaya başladığı fonksiyon. :: main
+Ekrana metin yazdıran C fonksiyonu. :: printf
+Klavyeden girdi okuyan C fonksiyonu. :: scanf
+printf ve scanf kullanmak için dahil ettiğiniz başlık dosyası. :: stdio.h
+Standart giriş/çıkış başlığını C programına getiren satır: #___ <stdio.h>. :: include
+Neredeyse her C deyimini bitiren karakter. :: Noktalı virgül
+C'de bir kod bloğunu açıp kapatan sembol çifti. :: Süslü parantezler { }
+C'de tek satırlık yorumu başlatan semboller. :: //
+C'de blok yorumu başlatan semboller. :: /*
+C'de blok yorumu bitiren semboller. :: */
+C'de yazdırmayı yeni satıra geçiren kaçış dizisi. :: \n
+C'de tamsayı veri tipinin anahtar kelimesi. :: int
+C'de tek karakterlik veri tipinin anahtar kelimesi. :: char
+C'de slaytların payRate = 14.25 tanımlamak için kullandığı gerçel tip anahtar kelimesi. :: float
+C'de slaytların pi = 3.1415926536 tanımlamak için kullandığı gerçel tip anahtar kelimesi. :: double
+printf'te bir int yazdıran biçim belirteci. :: %d
+printf'te bir float yazdıran biçim belirteci. :: %f
+Tek bir karakter yazdıran biçim belirteci. :: %c
+C'de slaytlardaki Tip Özeti'nin Void kategorisi için verdiği tip anahtar kelimesi. :: void
+C'de bir değişkene ya da fonksiyona verdiğiniz ad. :: Tanımlayıcı (identifier)
+Belirli tipte bir değer tutan, adı olan bellek konumu. :: Değişken
+Program çalışırken değişemeyen veri değeri. :: Sabit
+C, "Total" ve "total" adlarını farklı kabul ettiği için böyle tanımlanır. :: Büyük/küçük harfe duyarlı
+Dünyaya selam yazdıran meşhur ilk program. :: Hello world
+C'de slaytlardaki Hello world programında main'in sonunda return'den sonra yazılan sayı. :: 0
+Klavyeden tek bir karakter okuyan C fonksiyonu. :: getchar
+C'de slaytların char'ın yanında saydığı geniş karakter tipi. :: wchar_t
+Slaytlardaki C tarihçesinde 1978 C standardındaki isim çifti. :: Kernighan ve Ritchie
+Bjarne Stroustrup'un 1979'da C üzerine kurarak oluşturduğu dil. :: C++
+Java dilini oluşturan şirket. :: Sun Microsystems
+Java'nın meşhur sloganı: "Write once, run ___." (Bir kez yaz, her yerde çalıştır) :: Anywhere
+İnsanın okuyabileceği C kodunu bir kez makine koduna çeviren program. :: Derleyici (compiler)
+Komutları program her çalıştığında makine koduna çeviren program. :: Yorumlayıcı (interpreter)
+Derleyiciden önce çalışan ve başlık dosyalarını içeri yapıştıran program. :: Önişlemci (preprocessor)
+printf gibi kütüphane kodlarını nesne kodunuza ekleyen program. :: Bağlayıcı (linker)
+CPU'nun çalıştırabilmesi için çalıştırılabilir dosyayı RAM'e kopyalayan program. :: Yükleyici (loader)
+C kaynak dosyasının dosya uzantısı. :: .c
+Başlık dosyasının dosya uzantısı. :: .h
+Windows çalıştırılabilir dosyasının uzantısı. :: .exe
+Derleyicinin bağlamadan önce ürettiği, hello.obj gibi dosya. :: Nesne dosyası (object file)
+Slaytlarda geçen ücretsiz çevrim içi C derleyicisi: www.___.com. :: onlinegdb
+Slaytlarda adı geçen Windows için ücretsiz C derleyicisi. :: MinGW
+Slaytlarda adı geçen Windows için ücretsiz metin düzenleyici. :: Notepad++
+Yapıyı göstermek için süslü parantezler içindeki satırların başında boşluk bırakmak. :: Girinti
+Slaytların /* this program adds two numbers */ ve //first number ile gösterdiği iyi alışkanlık. :: Yorumlar
+Slaytlara göre değişken adları bu tür harfle başlamalıdır. :: Küçük harf
+myVariable gibi her kelimede büyük harf kullanmak bir stildir; my_variable ise kelimeleri bununla birleştirir. :: Alt çizgi
+Slaytlarda C, bir satırı birçok assembly satırına karşılık gelen bu seviyede bir dil olarak tanımlanır. :: Yüksek seviyeli
+C'nin ANSI standardının yılı. :: 1989
+main'in bir tamsayı döndürdüğünü belirtmek için önüne yazılan C anahtar kelimesi. :: int
+## 200
+C'nin BCPL artı tipli B olarak oluşturulduğu yıl. :: 1972
+Slaytlardaki C tarihçesinde ALGOL dilinin yılı. :: 1960
+ALGOL bunun kısaltmasıdır. :: ALGOrithmic Language (algoritmik dil)
+BCPL bunun kısaltmasıdır. :: Basic Combined Programming Language
+Slaytlardaki tarihçede BCPL'nin ortaya çıktığı yıl. :: 1967
+Slaytlara göre B dilinin ortaya çıktığı yıl. :: 1970
+Slaytlarda B dili, veri tipleri olmadığı için böyle tanımlanır. :: Tipsiz (typeless)
+C standardının 1999 sürümü bu adla bilinir. :: C99
+C standardının 2011 sürümü bu adla bilinir. :: C11
+Hem C'nin hem C++'ın geliştirildiği laboratuvar. :: Bell Labs
+C++'ın C'ye eklediği temel fikir. :: Nesne yönelimlilik
+Java kısmen buna derlenir ve bir sanal makine tarafından çalıştırılır. :: Bytecode (bayt kodu)
+Kullanılmayan belleği serbest bırakan Java'nın otomatik bellek yöneticisi. :: Çöp toplama (garbage collection)
+Birçok Java Sanal Makinesi bu iki dilde yazılmıştır. :: C ve C++
+Derleyici bir programı bu kadar kez çevirir; yorumlayıcı ise her çalıştığında. :: Bir kez
+Bir C programının geçtiği sıra: editör, önişlemci, derleyici, ___, yükleyici. :: Bağlayıcı (linker)
+Önişlemci stdio.h metnini ekler; bu dosya şu fonksiyonun prototipini içerir. :: printf
+Bağlamadan sonra hello.obj bu dosyaya dönüşür. :: hello.exe
+Yükleyici çalıştırılabilir dosyayı bu belleğe kopyalar. :: RAM
+scanf("%d", &number) içinde number'dan önce gereken sembol. :: & (adres alma)
+C'de slaytlardaki Tip Özeti'nde Boolean tip anahtar kelimesi. :: bool
+scanf, biçim dizesindeki bunların sayısı kadar girdi yazana kadar bekler. :: % belirteçleri
+scanf("%d%d", &a, &b) yazarsanız bu kadar tamsayı girmelisiniz. :: 2
+scanf ile double okumak için biçim belirteci. :: %lf
+Slaytlarda Windows'ta C için sayılan iki IDE: Eclipse ve Microsoft Visual C++ ___ Edition. :: Express
+Programdaki her tanımlanmış nesne bunlardan benzersiz birinde saklanır. :: Adres
+C tanımlayıcısında izin verilen tek karakterler: harfler, rakamlar ve bu. :: Alt çizgi
+Bir C tanımlayıcısı bu tür karakterle başlayamaz. :: Rakam
+Bir C tanımlayıcısı int ya da return gibi bu ayrılmış kelimelerden biri olamaz. :: Anahtar kelimeler
+Bir değişkenin tipi, tutabileceği değerleri ve bunları belirler. :: Üzerinde izin verilen işlemler
+Değişkene tanımlandığı anda ilk değerini vermek. :: İlk değer atama (initialization)
+Derleyiciye bir değişkenin adını ve tipini bildirmek. :: Bildirim (declaration)
+printf("The number is %d\n", 29) çıktısı. :: The number is 29
+printf("%d", 7 + 3) çıktısı. :: 10
+C'de 'B' gibi tek tırnak içinde yazılan karakter. :: Karakter sabiti
+C'de "hello" gibi çift tırnak içinde yazılan metin. :: Dize (string) sabiti
+Sekme (tab) için kaçış dizisi. :: \t
+Ters eğik çizgi yazdıran kaçış dizisi. :: \\
+Bir dize içinde çift tırnak yazdıran kaçış dizisi. :: \"
+C'de geri silme (backspace) için kaçış dizisi. :: \b
+main'i bitirip bir değer döndüren C deyimi. :: return
+Slaytlarda bir C programı global bildirimler ve bunlarla tanımlanır. :: Fonksiyon tanımları
+C'de # ile başlayan satırlar bu tür yönergedir. :: Önişlemci yönergeleri
+Bir C programında bu adda daima tam olarak bir fonksiyon bulunur. :: main
+C'nin tamsayı tiplerinin boyutları şu kurala uyar: short ≤ int ≤ long ≤ bu. :: long long
+C'nin gerçel tiplerinin boyutları şu kurala uyar: float ≤ double ≤ bu. :: long double
+Yorum yazmanın iyi uygulama nedeni: kodunuzu bu kişi kullanabilir. :: Başka biri
+Yorumlar gibi iyi uygulamalar hataları önler ve bunu kolaylaştırır. :: Hata ayıklama
+Slaytların değişken adı uzunluğu tavsiyesi: ne çok kısa ne de çok ___. :: Uzun
+printf("Hello \nGood \nMorning \n") çıktısı bu kadar satıra yazılır. :: 3
+## 300
+printf("%d %d", 5, 9) çıktısı. :: 5 9
+printf("%3d", 7) çıktısı: 7'den önceki boşluk sayısı. :: 2
+printf("%5d", 42) çıktısı: 42'den önceki boşluk sayısı. :: 3
+printf("%7.2f", 3.14159) çıktısı. :: "   3.14" (önünde 3 boşlukla 3.14)
+C'de printf("%.1f", 6.38) çıktısı. :: 6.4
+printf("%.3f", 1.5) çıktısı. :: 1.500
+Varsayılan ondalık basamak sayısıyla printf("%f", 2.5) çıktısı. :: 2.500000
+%f için ondalık noktadan sonraki varsayılan basamak sayısı. :: 6
+printf("%7.2f", x) içinde 2 bunu ifade eder. :: Ondalık noktadan sonra 2 basamak
+printf("%7.2f", x) içinde 7 bunu ifade eder. :: Toplam alan genişliği 7 karakterdir
+C'de slaytlardaki f2 örneğindeki gibi printf("%5.2f", 14.326) çıktısı. :: 14.33
+C'de 12 30 yazdıktan sonra scanf("%d%d", &x, &y); printf("%d plus %d is %d", x, y, x + y); ne yazdırır? :: 12 plus 30 is 42
+C'de printf("%d minus %d is %d", 25, 10, 25 - 10) çıktısı. :: 25 minus 10 is 15
+printf("%c%c", 'H', 'i') çıktısı. :: Hi
+printf("Average of %d and %d is %f", 2, 4, 3.0) çıktısı. :: Average of 2 and 4 is 3.000000
+Boşlukları yok sayarak printf("%3d %3d %5d", 2, 3, 2*3+2) çıktısı. :: 2 3 8
+printf (format string, arg1, arg2) içinde arg'lar bunlardır. :: Değerleri yazdırılan değişkenler ya da ifadeler
+C'de printf("Hell\no World!\n") ile yazdırılan satır sayısı. :: 2
+Geçerli mi geçersiz mi, C tanımlayıcısı: 2names. :: Geçersiz (rakamla başlıyor)
+Geçerli mi geçersiz mi, C tanımlayıcısı: _total. :: Geçerli
+Geçerli mi geçersiz mi, C tanımlayıcısı: sum-total. :: Geçersiz (kısa çizgiye izin yok)
+Geçerli mi geçersiz mi, C tanımlayıcısı: my var. :: Geçersiz (boşluk içeriyor)
+Geçerli mi geçersiz mi, C tanımlayıcısı: int. :: Geçersiz (anahtar kelime)
+Geçerli mi geçersiz mi, C tanımlayıcısı: grade2. :: Geçerli
+Geçerli mi geçersiz mi, C tanımlayıcısı: $cost. :: Geçersiz (standart C'de dolar işaretine izin yok)
+Geçerli mi geçersiz mi, C tanımlayıcısı: MAX_SIZE. :: Geçerli
+C'de slaytlara göre 76542LU tamsayı sabitinin tipi. :: unsigned long int
+C'de slaytlara göre 12789845LL tamsayı sabitinin tipi. :: long long int
+C'de 3.14'ün sabit türü. :: Gerçel (kayan noktalı) sabit
+C'de 25'in sabit türü. :: Tamsayı sabiti
+C'de '\n' sabitinin türü. :: Karakter sabiti
+\0 diye yazılan kontrol karakterinin sembolik adı. :: Null karakter (boş karakter)
+C'de 3.0 sabitinin varsayılan tipi. :: double
+3.0'ı float sabiti yapan son ek. :: f (3.0f)
+100'ü long sabiti yapan son ek. :: L (100L)
+C'de slaytlara göre 3.1415926536L gerçel sabitinin tipi. :: long double
+Slaytlardaki Tip Özeti'nde bool, char ve tamsayı tiplerinin ait olduğu kategori. :: Integral (tam değerli)
+C'de a, b ve c'ye iki int ve ardından bir float okuyan scanf biçim dizesi. :: "%d%d%f"
+Slaytlardaki int d1, d2 = 10; bildiriminde 10 değeriyle başlayan değişken ya da değişkenler. :: Yalnızca d2
+Slaytlardaki tipik boyutlar tablosuna göre 8 bayt kullanan C tamsayı tipi. :: long long int
+Selamlama programında /* thou shalt begin from somewhere */ gibi bir yorumun önünde durduğu satır. :: #include <stdio.h>
+// program prints hello world yorumunun türü. :: Satır yorumu
+Birkaç satıra yayılabilen yorum türü. :: Blok yorum
+Slaytlarda bir sayı okuyup yazdıran C programı ikisi için de bu biçimi kullanır. :: %d
+int a = 4; int b = 5; res = a + b; programı res'e bunu kaydeder. :: 9
+Slaytlarda altı adımlı şemada "Build" altında gruplanan üç adım. :: Önişleme, derleme ve bağlama (link edit)
+Slaytlara göre yükleyicinin getirdiği .dll ya da .so gibi kütüphane türü. :: Paylaşılan kütüphaneler (shared libraries)
+Slaytlara göre bağlayıcının getirdiği .lib ya da .a gibi kütüphane türü. :: Statik kütüphaneler
+C'de slaytlardaki kurallara göre bir tanımlayıcının ilk kaç karakteri anlamlıdır? :: 63
+int gibi bir tipin bayt cinsinden boyutunu veren operatör. :: sizeof
+## 400
+Karakterleri sayarak printf("%5.1f", 3.14159) çıktısı. :: "  3.1" (5 karakter)
+C'de printf("x2 = %10d", 7) çıktısında = ile 7 arasındaki boşluk sayısı. :: 10
+C'de printf("%7.2f", 46.5) çıktısı. :: "  46.50" (önünde 2 boşluk)
+C'de printf("%3d %3d %5d", 4, 6, 4*6+2) ifadesinin 4, 6 ve 26'dan önce koyduğu boşluk sayıları. :: 2, 3 ve 4
+C'de printf("%5.1f|", 9.84) çıktısı. :: "  9.8|"
+C'de printf("Hello, World! \n"); printf("Hello \n World! \n"); printf("Hell\no \t World! \n"); ile yazdırılan satır sayısı. :: 5
+C'de printf("Hi, Lina! "); printf("Hi \n Omar! \n"); çıktısının ilk satırı. :: "Hi, Lina! Hi "
+Slaytlardaki %5.2f'li printf'in 14.326'yı 14.33 göstermesinin nedeni. :: Noktadan sonra yalnızca 2 basamak yazılır, bu yüzden yuvarlanır
+printf("a\nb") çıktısı b'yi buraya koyar. :: Yeni bir satıra
+scanf("%d%d", &a, &b) iki ayrı satırda yazılan 3 ve 4'ü okur: a ve b neyi tutar? :: a = 3, b = 4
+İki değer yazdığınız halde scanf'te "%d%d%d" varsa scanf bunu yapar. :: Üçüncü değeri bekler
+C'de sonraki deyim çalışmadan önce scanf("%f%f%d", &x, &y, &d1) için kaç değer yazmalısınız? :: 3
+C'de slaytlardaki tabloya göre 4 baytlık işaretli int'in en küçük değeri. :: −2,147,483,648
+Slaytlardaki tabloya göre −2,147,483,648 ile 2,147,483,647 aralığını paylaşan iki C tamsayı tipi. :: int ve long int
+16 bitlik işaretli short'un olağan aralığı. :: −32,768 ile 32,767 arası
+32 bitlik işaretli int'in yaklaşık en büyük değeri. :: Yaklaşık 2.1 milyar (2,147,483,647)
+C'de slaytlara göre −32271L tamsayı sabitinin tipi. :: long int
+Slaytlardaki C Tipleri ağacında üç tür kayan noktalı tip. :: Gerçel, sanal ve karmaşık
+Slaytlardaki C Tipleri ağacının dört üst kategorisi. :: Void, integral, kayan noktalı ve türetilmiş
+C'de long long national_debt; bildirimindeki tip ve tanımlayıcı. :: Tip long long, tanımlayıcı national_debt
+Slaytların short maxItems; ve float payRate; yanında işaret ettiği kelime ayırma stili. :: Büyük harfler (her yeni kelimenin ilk harfi büyük)
+Slaytların int a, b; gibi tek satırda iki değişken bildirmek hakkında söylediği. :: Kötü stil
+4. aşamada bağlayıcının nesne kodunu kütüphanelerle bağlamanın yanı sıra oluşturup diske kaydettiği şey. :: Çalıştırılabilir dosya
+Derleyici girintiyi yok saydığına göre C'de girinti bunun içindir. :: Okunabilirlik (insanlar için)
+Slaytlardaki altı adımlı derleme şemasında Girdi alıp Çıktı üreten adım. :: Execute (CPU, çalıştırma)
+Slaytlardaki girintili ve girintisiz iki hello world programı arasındaki fark. :: Yalnızca okunabilirlik (ikisi de aynı çalışır)
+Slaytlardaki beş adımlı problem çözme akışında algoritmayı program koduna çevirmeden hemen sonraki adım. :: Çalıştırılabilir kod elde etmek için programı derlemek
+Slaytlardaki problem çözme akışında program koduna çevirmeden hemen önceki adım. :: Akış şeması çizmek ya da algoritma yazmak
+C'de tek tırnak karakteri için kaçış dizisi. :: \'
+C'de dikey sekme ve sayfa ilerletme (form feed) için kaçış dizileri. :: \v ve \f
+C'de int a, b ve float c okurken scanf("%d%d%f", ...) için değişken listesi. :: &a, &b, &c
+Slaytlardaki selamlama programında kapanış süslü parantezinden sonraki // main yorumunun işaret ettiği şey. :: main'in sonu
+Slaytlar, aynı fikirde olmayan web siteleri sizi "şaşırtmasın" diye uyarır, çünkü farklı ___ izliyor olabilirler. :: Standartlar
+Slaytlarda adı geçen üç C standardı. :: ANSI/ISO 1989 (C89), C99 ve C11
+Slaytlardaki ilk alıştırma problemi iki int ve iki float okumak için bu kadar scanf deyimi kullanır. :: 4
+Bir gerçel sayıyı noktadan sonra tam 3 basamakla yazdırmak için bu belirteç kullanılır. :: %.3f
+Bir tamsayının son basamağını soldan 10 boşluk ötede yazdırmak için bu genişlik kullanılır. :: %10d
+scanf ile tek bir karakter okuyan biçim belirteci. :: %c
+Slaytlardaki C program yapısında Global Bildirimler'in üstüne yerleştirilen bölüm. :: Önişlemci yönergeleri
+Slaytlardaki C program yapısında main'in süslü parantezleri içindeki iki kısım. :: Yerel bildirimler ve deyimler
+int number = 4; printf("Number is %d", number); programının çıktısı. :: Number is 4
+Slaytlardaki dört aşamalı şemada 3. aşamada derleyicinin oluşturup diske kaydettiği şey. :: Nesne kodu
+Slaytlardaki dört aşamalı şemada önişlemcinin aşama numarası. :: 2
+Tüm fonksiyonların dışında bildirilen değişken bu türdendir. :: Global
+main içinde bildirilen değişken bu türdendir. :: Yerel (local)
+Önişlemci bu programdan önce çalışır. :: Derleyici
+Önişlemcinin #include <stdio.h> satırının yerine koyduğu metne verilen ad. :: stdio.h'nin içeriği
+Slaytların anlattığı yaygın blok yorum stili açılış /* sembolünü buraya koyar. :: Kendi başına bir satıra
+Slaytlardaki örneklerden geçerli ama kötü stil olan tanımlayıcı. :: a
+9lives adının çiğnediği C tanımlayıcı kuralı. :: İlk karakter harf ya da alt çizgi olmalıdır
+## 500
+printf("%6.2f|", -1.5) çıktısı. :: " -1.50|"
+C'de printf("f1 = %f, f2 = %5.2f", 7.25, 3.14159) çıktısı. :: f1 = 7.250000, f2 =  3.14 (3.14'ten önce iki boşluk)
+C'de printf("%.2f", 9.999) çıktısı. :: 10.00
+C'de float x, y; ile scanf("%f%f%d", &x, &y, &d1) için 1.5 2.25 7 girilince printf("%f plus %f is %f", x, y, x + y) ne yazdırır? :: 1.500000 plus 2.250000 is 3.750000
+C'de int d1, d2 = 10; ile d1 için 7 yazılınca printf("%d minus %d is %d", d1, d2, d1 - d2) ne yazdırır? :: 7 minus 10 is -3
+C'de boş satırlar da sayılarak printf("Sara\n\nOmar\n") ile yazdırılan satır sayısı. :: 3 (ortadaki satır boştur)
+C'de printf("%7.2f %5.1f", 3.14159, 2.5) ile yazdırılan karakter sayısı. :: 13
+C'de slaytlardaki 5. alıştırma problemindeki gibi printf("%10d", 42) ifadesinin 42'den önce yazdığı boşluk sayısı. :: 8
+Slaytlardaki short, int, long ve long long sizeof zincirine göre long 8 bayt ise long long'un olabileceği en az bayt. :: 8
+Slaytlardaki sizeof(float) ≤ sizeof(double) ≤ sizeof(long double) kuralına göre float ve long double'ın ikisi de 8 bayt ise double'ın boyutu. :: 8 bayt
+Slaytlardaki tabloya göre short int'in bayt boyutu long long int'inkine kaç kez sığar? :: 4 (8 bayta karşı 2)
+$sum, _aSystemName, sum-salary ve 2names arasında tek geçerli C tanımlayıcısı. :: _aSystemName
+student_name, stdnt Nmbr, INT_MIN ve int arasında iki geçersiz C tanımlayıcısı. :: stdnt Nmbr ve int
+Bunlardan kaçı geçerli C tanımlayıcısıdır: a, $sum, _total, 2names, INT_MIN. :: 3 (a, _total ve INT_MIN)
+C büyük/küçük harfe duyarlı olduğundan Total, total ve TOTAL bu kadar farklı değişkeni adlandırır. :: 3
+int geçerli bir tanımlayıcı olmadığı halde Int'in geçerli olmasının nedeni. :: C büyük/küçük harfe duyarlıdır, Int anahtar kelime int değildir
+Slaytlardaki hello örneğinde yükleyicinin RAM'e kopyaladığı dosya ve bağlayıcının onu oluşturduğu dosya. :: hello.exe, hello.obj'den oluşturulur
+C'de printf("%5.2f|%5.2f|", 1.234, 12.346) çıktısı. :: " 1.23|12.35|"
+Çoğu modern 32 ve 64 bitlik sistemde sizeof(int) değeri. :: 4
+C'de slaytlardaki char code = 'B'; int i = 14; sonrasında printf("%c%d", code, i) ne yazdırır? :: B14
+Slaytların 1000000000000'u int yerine long long içinde saklamasının nedeni. :: int'in en büyük değeri 2,147,483,647'den büyüktür
+Slaytlardaki tabloya göre 40,000'i tutabilen en küçük işaretli tamsayı tipi. :: int (short int 32,767'de durur)
+Slaytlardaki tabloya göre 5,000,000,000'u tutabilen en küçük işaretli tamsayı tipi. :: long long int (int ve long int yaklaşık 2.1 milyarda durur)
+C'de scanf("%d%d%f", &a, &b, &c) 3 4 2.5 okuduktan sonra printf("%.2f", c) ne yazdırır? :: 2.50
+C'de printf("C:\\new") ne yazdırır? :: C:\new
+C'de printf("say \"hi\"") ne yazdırır? :: say "hi"
+Terminal zilini çaldıran kaçış dizisi. :: \a
+İmleci satır başına döndüren kaçış dizisi. :: \r
+C'de \n bir kaçış dizisi olduğuna göre printf("C:\new") ne yazdırır? :: C: sonra yeni satır, sonra ew
+C'de printf("%5.1f|%7.2f|", 0.36, 10.0) çıktısı. :: "  0.4|  10.00|"
+C'de bir double'ı 9 karakterlik alanda noktadan sonra tam 3 basamakla yazdıran printf belirteci. :: %9.3f
+C'de printf("%d%d", 4, 2); printf("%d\n", 0); ne yazdırır? :: 420
+Slaytlarda hello.c'yi çalışan bir programa çeviren dört aşama: önişleme, derleme, ___, yükleme. :: Bağlama (link)
+Bağlayıcının selamlama programı için nesne kodunu eklediği kütüphane fonksiyonu. :: printf
+hello.exe simgesine çift tıklamak bu programın onu RAM'e kopyalamasına yol açar. :: Yükleyici (loader)
+Şu dillerin yıl sırası: B, BCPL, C, ALGOL. :: ALGOL (1960), BCPL (1967), B (1970), C (1972)
+Slaytlardaki zaman çizelgesinde C (1972) ile Java (1991) arasındaki dil. :: C++ (1979)
+Slaytlarda Java'nın sanal makine kodu bu tür derleme olarak tanımlanır. :: Kısmi
+scanf("%d%d", &a); ifadesinin çiğnediği scanf kuralı. :: Her % grubu için bir değişken; b eksik
+Tek bir scanf'te 4 tamsayı okumak için biçim dizesinde bu kadar %d gerekir. :: 4
+C'de int n, bir boşluk, sonra float w'yu noktadan sonra 2 basamakla yazdıran printf biçim dizesi. :: "%d %.2f"
+Slaytlardaki problem çözme akışında problemi belirlemeden sonraki ve derlemeden sonraki adımlar. :: Akış şeması çizmek/algoritma yazmak; programı çalıştırmak
+Standart C'de main'in sahip olması gereken dönüş tipi. :: int
+printf'te dönüşüm karakterlerinin sayısı bunların sayısıyla eşleşmelidir. :: Biçim dizesinden sonraki argümanlar
+Slaytlardaki selamlama programında önişlemci yönergesi satırı ve ekrana çıktı gönderen satır. :: #include <stdio.h> ve printf("Hello World!\n");
+C'de printf("%f", 0.5) ve printf("%.1f", 0.5) ne yazdırır? :: 0.500000 ve 0.5
+C'de printf("%6.3f|", 2.5) çıktısı. :: " 2.500|"
+C'de sum_salary geçerli bir tanımlayıcıyken sum-salary'nin geçerli olmamasının nedeni. :: Kısa çizgiye izin yok; yalnızca harf, rakam ve alt çizgi
+C'de printf("%c%c", 'O', 'K'); printf("\n%c", '!'); ne yazdırır? :: OK, sonra bir alt satırda !
+C'de printf("It\'s 5") ne yazdırır? :: It's 5

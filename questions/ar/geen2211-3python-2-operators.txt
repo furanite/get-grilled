@@ -1,0 +1,257 @@
+# Arabic for geen2211-3python-2-operators.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Python: العوامل
+## 100
+عامل Python للقسمة الحقيقية، الذي يعطي دائمًا عددًا عشريًّا float. :: /
+عامل Python للقسمة الصحيحة (Floor division)، الذي يُسقط الكسر. :: //
+عامل Python الذي يعطي باقي القسمة. :: %
+عامل Python الذي يرفع العدد إلى أسّ. :: **
+عامل Python الذي يختبر تساوي قيمتين. :: ==
+عامل Python الذي يختبر عدم تساوي قيمتين. :: !=
+عامل Python الذي يخزّن قيمة في متغير. :: =
+العامل المنطقي في Python الذي يكون True فقط عندما يكون الطرفان True. :: and
+العامل المنطقي في Python الذي يكون True عندما يكون أحد الطرفين على الأقل True. :: or
+العامل المنطقي في Python الذي يعكس القيمة المنطقية. :: not
+عائلات العوامل الأربع في مقرر Python: الحسابية والإسناد والعلائقية وهذه. :: المنطقية (Logical)
+عائلة عوامل Python التي تضم < > <= >= == !=. :: العلائقية (المقارنة)
+عائلة عوامل Python التي تضم + - * / // % **. :: الحسابية (Arithmetic)
+عائلة عوامل Python التي تضم = += -= *= /=. :: الإسناد (Assignment)
+وحدة Python التي تستوردها للحصول على sqrt وpi وfloor. :: math
+عبارة Python التي تتيح دوال الوحدة math. :: import math
+في Python، العبارة التي تضيف 1 إلى x، إذ لا يوجد عامل ++. :: x += 1
+تحويل قيمة من نوع إلى آخر، كما في int(x). :: التحويل (Casting)
+في Python، يُسمّى ترتيب تقييم العوامل في التعبير بهذا الاسم. :: الأسبقية (Precedence)
+ما الذي تعيده مقارنات Python دائمًا؟ :: True أو False (قيمة bool)
+في Python، قيمة 13 + 5. :: 18
+في Python، قيمة 13 - 5. :: 8
+في Python، قيمة 13 * 5. :: 65
+في Python، قيمة 13 / 5. :: 2.6
+في Python، قيمة 13 // 5. :: 2
+في Python، قيمة 13 % 5. :: 3
+في Python، قيمة 13 ** 2. :: 169
+في Python، قيمة 7 / 2. :: 3.5
+في Python، قيمة 7 // 2. :: 3
+في Python، قيمة 10 % 3. :: 1
+في Python، قيمة 2 ** 3. :: 8
+في Python، قيمة 10 > 20. :: False
+في Python، قيمة 25 < 35.5. :: True
+في Python، قيمة 12 >= 12. :: True
+في Python، قيمة 32 != 21. :: True
+في Python، ما نتيجة True and False؟ :: False
+في Python، ما نتيجة True or False؟ :: True
+في Python، ما نتيجة not True؟ :: False
+في Python، قيمة not False. :: True
+في Python، قيمة False or False. :: False
+في Python، قيمة int("42"). :: 42
+في Python، قيمة float(3). :: 3.0
+في Python، قيمة str(99). :: '99' (النص 99)
+في Python، قيمة int(3.9). :: 3
+في Python، قيمة math.sqrt(900) بعد import math. :: 30.0
+في Python، قيمة math.ceil(4.1) بعد import math. :: 5
+في Python، قيمة math.floor(4.9) بعد import math. :: 4
+في Python، ثابت الوحدة math الذي يساوي 3.14159... :: math.pi
+في Python، العامل الذي يُسند خطأً حين كنت تقصد المقارنة بـ ==. :: = (علامة يساوي مفردة)
+في Python، وحدة قياس الزاوية التي تتوقعها الدوال المثلثية في الوحدة math. :: الراديان (Radians)
+## 200
+في Python، قيمة 2 + 3 * 4. :: 14
+في Python، قيمة (2 + 3) * 4. :: 20
+في Python، قيمة 2 + 3 * 4 ** 2. :: 50
+في Python، قيمة 10 - 4 - 3. :: 3
+في Python، قيمة 20 / 4 / 5. :: 1.0
+في Python، قيمة 8 / 2. :: 4.0
+في Python، قيمة 9 // 2. :: 4
+في Python، قيمة 9 % 2. :: 1
+في Python، قيمة 8 % 2. :: 0
+في Python، قيمة 3 % 7. :: 3
+في Python، قيمة 7 / 2 + 7 // 2. :: 6.5
+في Python، قيمة 10 ** 0. :: 1
+في Python، قيمة 4 ** 0.5. :: 2.0
+في Python، قيمة math.pow(2, 10) بعد import math. :: 1024.0
+في Python، قيمة math.fabs(-7) بعد import math. :: 7.0
+في Python، قيمة math.sqrt(16) بعد import math. :: 4.0
+في Python، قيمة math.ceil(4.0) بعد import math. :: 4
+في Python، قيمة math.floor(7.9) بعد import math. :: 7
+في Python، قيمة math.ceil(7.1) بعد import math. :: 8
+في Python، قيمة math.sqrt(49) بعد import math. :: 7.0
+في Python، قيمة 3 == 3 and 4 != 4. :: False
+في Python، قيمة 5 <= 4. :: False
+في Python، قيمة 0 < 5 < 100. :: True
+في Python، قيمة 0 < 150 < 100. :: False
+في Python، قيمة True and True. :: True
+في Python، قيمة not (3 > 2). :: False
+في Python، قيمة 5 > 3 and 2 > 4. :: False
+في Python، قيمة 5 > 3 or 2 > 4. :: True
+في Python، قيمة int("7") + 3. :: 10
+في Python، قيمة str(7) + "3". :: '73'
+في Python، قيمة float("2.5") * 2. :: 5.0
+في Python، قيمة int(7.99). :: 7
+في Python، قيمة total بعد total = 0 ثم total += 5 ثم total += 5. :: 10
+في Python، قيمة count بعد count = 10 ثم count -= 1. :: 9
+في Python، قيمة x بعد x = 4 ثم x *= 3. :: 12
+في Python، قيمة x بعد x = 9 ثم x /= 3. :: 3.0
+في Python، قيمة x بعد x = 17 ثم x %= 5. :: 2
+في Python، قيمة x بعد x = 17 ثم x -= 5. :: 12
+في Python، قيمة x بعد x = 3 ثم x *= x. :: 9
+في Python، الصيغة الطويلة لكتابة total += 5. :: total = total + 5
+في Python، الإسناد المركّب الذي يضرب price في 1.15 لإضافة 15%. :: price *= 1.15
+في Python، أعلى ما في التعبير أسبقيةً، فوق **. :: الأقواس ( )
+من بين العوامل المنطقية في Python، العامل ذو الأسبقية الأعلى. :: not
+من بين العوامل المنطقية في Python، العامل ذو الأسبقية الأدنى. :: or
+في Python، العوامل التي في مستوى الأسبقية نفسه، باستثناء **، تُنفَّذ في هذا الاتجاه. :: من اليسار إلى اليمين
+في Python، نصيحة المقرر عندما لا تكون متأكدًا من الأسبقية. :: أضف أقواسًا
+في Python، الدالة في الوحدة math التي تحسب e مرفوعًا للأسّ x. :: math.exp
+في Python، دالة math التي تعطي القيمة المطلقة عددًا عشريًّا float. :: math.fabs
+في Python، ماذا يحدث عندما تحاول تحويل النص "abc" بـ int()؟ :: يفشل: نص مثل "abc" لا يصبح عددًا
+في Python، تعيد دالة input نصًّا، لذا يُحتاج معها غالبًا إلى هذا النوع من التحويل. :: التحويل بـ int() أو float()
+## 300
+في Python، قيمة 47 // 5. :: 9
+في Python، قيمة 47 % 5. :: 2
+في Python، قيمة 2 ** 3 * 2. :: 16
+في Python، قيمة 90 // 4 % 5. :: 2
+في Python، قيمة int(-7 / 2). :: -3
+في Python، قيمة 5 + 2 * 3 ** 2. :: 23
+في Python، قيمة (2 ** 3) ** 2. :: 64
+في Python، قيمة 4 ** 2 / 8. :: 2.0
+في Python، قيمة (-2) ** 2. :: 4
+في Python، قيمة 100 / 10 / 2. :: 5.0
+في Python، قيمة 100 // 10 // 3. :: 3
+في Python، قيمة 2 * 3 % 4. :: 2
+في Python، قيمة 2 * (3 % 4). :: 6
+في Python، قيمة 17 % 5 * 2. :: 4
+في Python، قيمة 10 - 2 * 3 + 4. :: 8
+في Python، قيمة 1 + 2 * 3 ** 2. :: 19
+في Python، قيمة (1 + 2) * 3 ** 2. :: 27
+في Python، قيمة 6 / 2 * 3. :: 9.0
+في Python، قيمة 6 / (2 * 3). :: 1.0
+في Python، قيمة 8 // 3 * 3 + 8 % 3. :: 8
+في Python، قيمتا 47 // 10 و47 % 10، أي رقما العشرات والآحاد في 47. :: 4 و7
+في Python، قيمة 365 // 7، أي عدد الأسابيع الكاملة في السنة. :: 52
+في Python، قيمة 365 % 7، أي الأيام المتبقية بعد الأسابيع الكاملة. :: 1
+في Python، عدد الصناديق الممتلئة بـ 12 قطعة من 100 قطعة، محسوبًا بـ //. :: 8
+في Python، قيمة 125 // 60، أي تحويل 125 دقيقة إلى ساعات كاملة. :: 2
+في Python، قيمة 125 % 60، أي الدقائق المتبقية بعد الساعات الكاملة. :: 5
+في Python، قيمة 1234 % 10. :: 4
+في Python، قيمة 1234 // 100 % 10. :: 2
+في Python، قيمة 3 > 2 > 1. :: True
+في Python، ما نتيجة 1 < 3 > 2؟ :: True
+في Python، قيمة 5 == 5 == 5. :: True
+في Python، قيمة 2 != 3 != 2. :: True
+في Python، قيمة not 5 > 3. :: False
+في Python، قيمة True or False and False. :: True
+في Python، قيمة (True or False) and False. :: False
+في Python، قيمة not True or True. :: True
+في Python، قيمة not (True or True). :: False
+في Python، قيمة 3 + 2 > 4 and 10 % 2 == 0. :: True
+في Python، قيمة day == 6 or day == 7 عندما day = 7. :: True
+في Python، قيمة age >= 21 and has_id عندما age = 25 وhas_id = False. :: False
+في Python، قيمة math.sqrt((3 - 2) ** 2 + (4 - 7) ** 2) مقرّبة إلى 4 منازل عشرية. :: 3.1623
+في Python، قيمة math.sqrt(3 ** 2 + 4 ** 2) بعد import math. :: 5.0
+في Python، قيمة math.sin(0) بعد import math. :: 0.0
+في Python، قيمة math.cos(0) بعد import math. :: 1.0
+في Python، قيمة math.log(1) بعد import math. :: 0.0
+في Python، قيمة math.exp(0) بعد import math. :: 1.0
+في Python، قيمة math.sqrt(2 ** 6) بعد import math. :: 8.0
+في Python، قيمة math.pow(3, 4) بعد import math. :: 81.0
+في Python، قيمة math.floor(9.99) + math.ceil(0.01) بعد import math. :: 10
+في Python، قيمة math.tan(0) بعد import math. :: 0.0
+## 400
+في Python، قيمة 2 * 3 ** 2 - 4 // 3. :: 17
+في Python، قيمة 9 ** 0.5 * 2. :: 6.0
+في Python، قيمة 9 ** 0.5 + 16 ** 0.5. :: 7.0
+في Python، قيمة 10 % 3 ** 2. :: 1
+في Python، قيمة 10 - 3 ** 2 + 4. :: 5
+في Python، قيمة 7 // 2 * 2 + 7 % 2. :: 7
+في Python، قيمة 5 - 3 - 2 ** 2. :: -2
+في Python، قيمة 2 * 3 ** 2 // 4. :: 4
+في Python، قيمة 20 // 3 % 4. :: 2
+في Python، قيمة 20 % 6 // 2. :: 1
+في Python، قيمة 4 + 4 / 4 - 4. :: 1.0
+في Python، قيمة 7 // 2 + 7 % 2 * 10. :: 13
+في Python، قيمة 15 % 4 ** 2. :: 15
+في Python، قيمة 100 // 7 % 3 * 2. :: 4
+في Python، قيمة 10 / 4 == 10 // 4. :: False
+في Python، قيمة 7 / 2 == 7 // 2 + 0.5. :: True
+في Python، قيمة 3 + 4 > 6 and not 2 > 5. :: True
+في Python، قيمة not 4 > 3 or 2 + 2 == 4. :: True
+في Python، قيمة 1 < 2 and 3 < 2 or 5 > 4. :: True
+في Python، قيمة int(-3.9). :: -3
+في Python، قيمة math.floor(2.5) + math.ceil(2.5) بعد import math. :: 5
+في Python، قيمة int(9.99) + int(0.99). :: 9
+في Python، قيمة int("12") + float("0.5"). :: 12.5
+في Python، قيمة float("3") + int(2.7). :: 5.0
+في Python، قيمة str(2 + 3) + str(4). :: '54'
+في Python، قيمة int(str(2) + str(3)) * 2. :: 46
+في Python، قيمة str(10) + str(5) + str(10 + 5). :: '10515'
+في Python، قيمة float(str(3) + "." + str(5)) * 2. :: 7.0
+في Python، قيمة int(7 / 2) + 7 // 2. :: 6
+في Python، قيمة int(float("8.9")). :: 8
+في Python، قيمة not (5 != 5) and 3 >= 3. :: True
+في Python، قيمة 0 < 50 < 100 and 50 % 2 == 0. :: True
+في Python، قيمة not True and False. :: False
+في Python، قيمة False or not False and True. :: True
+في Python، قيمة x بعد x = 10 ثم x -= 3 ثم x *= 2. :: 14
+في Python، قيمة x بعد x = 7 ثم x %= 4 ثم x *= 5. :: 15
+في Python، قيمة x بعد x = 5 ثم x += x * 2. :: 15
+في Python، قيمة x بعد x = 2 ثم x += 3 ثم x *= x. :: 25
+في Python، قيمة x بعد x = 1 ثم x /= 2 ثم x += 1. :: 1.5
+في Python، قيمة a + b / c / d * 10 * 5 - b عندما a, b, c, d = 1, 4, 2, 2. :: 47.0
+في Python، الفائدة البسيطة P*N*R/100 عندما P = 1000 وN = 3 وR = 5. :: 150.0
+في Python، قيمة math.ceil(7 / 2) بعد import math. :: 4
+في Python، قيمة math.floor(7 / 2) + math.ceil(7 / 2) بعد import math. :: 7
+في Python، قيمة math.sqrt(16) * math.pow(2, 2) بعد import math. :: 16.0
+في Python، قيمة math.ceil(math.sqrt(10)) بعد import math. :: 4
+في Python، قيمة math.floor(math.pi) بعد import math. :: 3
+في Python، قيمة math.floor(math.sqrt(50)) بعد import math. :: 7
+في Python، قيمة math.fabs(3 - 10) بعد import math. :: 7.0
+في Python، قيمة math.pow(10, 3) / 4 بعد import math. :: 250.0
+في Python، المسافة من (0, 0) إلى (6, 8)، محسوبةً بـ math.sqrt((6 - 0) ** 2 + (8 - 0) ** 2) بعد import math. :: 10.0
+## 500
+في Python، قيمة 2 + 3 * 4 ** 2 // 5 % 7. :: 4
+في Python، قيمة (2 + 3) * 4 ** 2 // (5 % 7). :: 16
+في Python، قيمة 100 / 4 / 5 * 2. :: 10.0
+في Python، قيمة 7 + 8 % 3 * 2 ** 3. :: 23
+في Python، قيمة 60 // 7 * 7 + 60 % 7. :: 60
+في Python، قيمة 2 ** 2 * 3 ** 2. :: 36
+في Python، قيمة 81 ** 0.5 / 3 ** 2. :: 1.0
+في Python، قيمة (1 + 2) ** 2 // 4 * 4. :: 8
+في Python، قيمة 100 - 25 * 3 % 4. :: 97
+في Python، قيمة 5 + 4 * 3 // 2 ** 2 - 1. :: 7
+في Python، قيمة (5 + 4) * 3 // (2 ** 2 - 1). :: 9
+في Python، قيمة 1 / 2 / 2 * 4 ** 0.5. :: 0.5
+في Python، قيمة 3 * 3 ** 3 % 10 // 2. :: 0
+في Python، قيمة 3 > 2 and 2 > 1 or 1 > 2 and 0 > 1. :: True
+في Python، قيمة not (3 > 2 and 2 > 1) or 5 != 5. :: False
+في Python، قيمة not 2 + 3 == 5 and 4 > 1. :: False
+في Python، قيمة 10 > 5 > 2 and not 10 > 20 > 5. :: True
+في Python، قيمة 0 < 7 % 3 < 2. :: True
+في Python، قيمة (1 < 2) == True. :: True
+في Python، ما نتيجة not 1 == 2؟ :: True
+في Python، قيمة not 1 + 1 == 2. :: False
+في Python، قيمة 2 ** 3 > 3 ** 2 or 15 // 4 == 3. :: True
+في Python، قيمة x بعد x = 10 ثم x -= 4 ثم x *= 2 ثم x %= 5. :: 2
+في Python، قيمة x بعد x = 5 ثم x /= 2 ثم x *= 4. :: 10.0
+في Python، قيمة total بعد total = 100 ثم total -= 30 ثم total *= 1.5. :: 105.0
+في Python، قيمة price بعد price = 80 ثم price *= 1.5 ثم price -= 20. :: 100.0
+في Python، قيمة int("7") * float("1.5") + int(2.9). :: 12.5
+في Python، قيمة str(int(3.99)) + str(float(2)). :: '32.0'
+في Python، قيمة int(str(12) + str(34)) // 100. :: 12
+في Python، قيمة float(str(7) + "5") / 10. :: 7.5
+في Python، قيمة int(int("98") / 10) + 98 % 10. :: 17
+في Python، قيمة int(-9 / 4). :: -2
+في Python، قيمة int(-0.9) + int(0.9). :: 0
+في Python، قيمة math.ceil(10 / 4) * math.floor(10 / 4) بعد import math. :: 6
+في Python، قيمة math.sqrt(math.pow(5, 2) + math.pow(12, 2)) بعد import math. :: 13.0
+في Python، قيمة int(float("2.9") + 0.2). :: 3
+في Python، قيمة int(-0.5). :: 0
+في Python، قيمة math.floor(math.sqrt(99)) + math.ceil(math.sqrt(99)) بعد import math. :: 19
+في Python، قيمة math.ceil(math.pi) * math.floor(math.pi) بعد import math. :: 12
+في Python، ناتج مثال المسافة للنقطتين (1, 1) و(4, 5): d = math.sqrt((x1 - x2) ** 2 + (y1 - y2) ** 2) ثم print(f"{d:.4f}"). :: 5.0000
+في Python، ناتج print(f"Distance = {math.sqrt(2):.4f}") بعد import math. :: Distance = 1.4142
+في Python، قيمة a + b / c / d * 10 * 5 - b عندما a, b, c, d = 2, 8, 4, 2. :: 44.0
+في Python، الفائدة البسيطة P*N*R/100 عندما P = 2500 وN = 4 وR = 3، مطبوعةً بـ :.2f. :: 300.00
+في Python، قيمة 583 // 10 % 10، أي رقم العشرات في 583. :: 8
+في Python، الساعات الكاملة والدقائق المتبقية في 200 دقيقة، محسوبةً بـ // 60 و% 60. :: 3 و20
+في Python، قيمة x بعد x = 7 ثم x *= 2 ثم x %= 4 ثم x += 1. :: 3
+في Python، قيمة x بعد x = 50 ثم x /= 4 ثم x -= 0.5. :: 12.0
+في Python، قيمة (5 > 3) == (2 > 1). :: True
+في Python، قيمة not (10 // 3 == 3) or 10 % 3 == 1. :: True
+في Python، قيمة 12 >= 12 > 11 != 11. :: False

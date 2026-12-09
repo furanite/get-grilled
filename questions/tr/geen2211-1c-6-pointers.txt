@@ -1,0 +1,270 @@
+# Turkish for geen2211-1c-6-pointers.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: C: İşaretçiler
+## 100
+C'de değeri başka bir değişkenin adresi olan değişken. :: İşaretçi (pointer)
+C'de bir değişkenin adresini veren, ve işaretiyle yazılan operatör. :: & (adres operatörü)
+C'de bir işaretçinin tuttuğu adreste saklanan değeri veren operatör. :: * (içerik operatörü)
+C'de int *ptr; bildiriminde derleyiciye ptr'nin işaretçi olduğunu söyleyen simge. :: Yıldız *
+C'de int *ptr; bildiriminden sonra ptr'nin gösterebileceği değişken türü. :: int
+C'de işaretçi bildiriminin genel biçimi. :: data_type *pointer_name;
+C'de hiçbir yeri göstermeyen özel işaretçi değeri. :: NULL
+C'de bir bellek hücresinin olağan boyutu. :: Bir bayt
+C'de bellekteki her baytın sahip olduğu benzersiz sayı. :: Adresi
+C'de çok baytlı bir verinin adresi olarak adresi kullanılan bayt. :: İlk bayt
+C'de ilk değer verilmeden yazılan int *ptr; sonrasında ptr'nin tuttuğu. :: Çöp değer (bilinmeyen bir adres)
+C'de bir adresi yazdıran printf biçim belirteci. :: %p
+C'de distance değişkeninin adresini veren ifade. :: &distance
+C'de x dizisinin ilk elemanının adresini veren ifade. :: &x[0]
+C'de adresi dizinin taban adresi olan elemanın indisi. :: 0
+C'de dizi adının sabit işaretçi gibi davranarak gösterdiği eleman. :: İlk eleman
+C'de program çalışırken bir bellek bloğu ayıran fonksiyon. :: malloc
+C'de malloc ve free için gereken başlık dosyası. :: stdlib.h
+C'de malloc ile alınan belleği serbest bırakan fonksiyon. :: free
+C'de boyutları koda sabitlemek yerine belleği program çalışırken almanın adı. :: Dinamik bellek ayırma
+C'de belleği dinamik olarak ayıran ya da yeniden boyutlandıran üç standart kütüphane fonksiyonu. :: malloc, calloc, realloc
+C'de malloc'un döndürdüğü işaretçi türü. :: void *
+C'de malloc belleği ayıramadığında döndürdüğü değer. :: NULL
+C'de malloc'un verdiği baytları anlatan sözcük: kesintisiz tek blok, her biri yanındakine bitişik. :: Bitişik (contiguous)
+C'de exit(1) biçiminde kullanılan ve programı bir durum koduyla bitiren stdlib.h fonksiyonu. :: exit
+C'de bir türün bayt sayısını bulmak için malloc ile birlikte kullanılan operatör. :: sizeof
+C'de ayırdığı tüm baytları sıfırlayan bellek ayırma fonksiyonu. :: calloc
+C'de daha önce ayrılmış bir bloğun boyutunu değiştiren fonksiyon. :: realloc
+C'de p = &x sonrasında *p'nin verdiği değer. :: x'in değeri
+C'de int x = 5, *p = &x; sonrasında *p'nin değeri. :: 5
+C'de speed adlı float işaretçisinin bildirimi. :: float *speed;
+C'de c adlı char işaretçisinin bildirimi. :: char *c;
+C'de işaretçiler de birer değişken olduğundan her birinin kendine ait bundan vardır. :: Adres
+C'de ptr işaretçi değişkeninin kendi adresini veren ifade. :: &ptr
+C'de slaytlardaki örnekte int xyz = 50; sonrasında xyz'ye verilen adres. :: 1380
+C'de slaytlardaki tabloda char işaretçisinin ölçek çarpanı. :: 1
+C'de slaytlardaki tablonun double işaretçisi için verdiği ölçek çarpanı. :: 8
+C'de İşaretçiler slaytlarına göre fonksiyonlara argümanlar ___ ile aktarılır. :: Değer (by value)
+C'de p = &x sonrasında p'nin x'e yaptığı söylenen şey. :: x'i gösterir (point to)
+C'de bir char adresi döndüren slayt fonksiyonu firstupper'ın dönüş türü. :: char *
+C'de ptr = (type *) malloc(byte_size); ifadesindeki (type *) kısmının adı. :: Tür dönüştürme (type cast)
+C'de cptr = (char *) malloc(20); ile ayrılan bayt sayısı. :: 20
+C'de bir dizi içinde ilerlemek için işaretçilere tamsayı ekleyip çıkarmanın adı. :: İşaretçi aritmetiği
+C'de p++ ifadesinin bir int işaretçisini kaç bayt ilerlettiği, operatörle yazılmış hâli. :: sizeof(int)
+C'de bir işaretçiye 1 eklendiğinde ilerlediği bayt sayısının slaytlardaki adı. :: Ölçek çarpanı (scale factor)
+C'de ikisi de aynı diziyi gösterirken p2 - p1 ifadesinin verdiği nicelik. :: Aralarındaki eleman sayısı
+C'de &x argümanıyla scanf'e aktarılan şey. :: x'in adresi
+C'de string'de büyük harf yoksa slaytlardaki firstupper'ın döndürdüğü değer. :: NULL
+C'de return'den sonra yok olacağı için bir fonksiyonun asla işaretçisini döndürmemesi gereken değişken türü. :: Yerel değişken
+C'de doğru mu yanlış mı: int A[50]; olarak bildirilmiş bir diziyi free ile serbest bırakabilirsiniz. :: Yanlış
+Bu bellek şemasında *p kaçtır? {img:ptr-basic.svg} :: 25
+
+## 200
+C'de int x = 7, *p = &x; printf("%d", *p); kodunun çıktısı. :: 7
+C'de int x = 7, *p = &x; *p = 9; printf("%d", x); kodunun çıktısı. :: 9
+C'de int x = 3, *p = &x; *p = *p + 2; printf("%d", x); kodunun çıktısı. :: 5
+C'de int x[5] = {10, 20, 30, 40, 50}; int *p = &x[1]; printf("%d", *p); kodunun çıktısı. :: 20
+C'de int x[5] = {10, 20, 30, 40, 50}; int *p = &x[1]; p++; printf("%d", *p); kodunun çıktısı. :: 30
+C'de int A[] = {4, 8, 15, 16}; için *(A + 2) değeri. :: 15
+C'de A[i] ile aynı anlama gelen işaretçi ifadesi. :: *(A + i)
+C'de &A[i] ile aynı anlama gelen işaretçi ifadesi. :: A + i
+C'de &235 ifadesinin geçersiz olmasının nedeni. :: Bir sabitin adresi yoktur
+C'de &(a + b) ifadesinin geçersiz olmasının nedeni. :: Bir ifadenin adresi yoktur
+C'de & operatörü yalnızca basit bir değişkenle ya da bununla kullanılabilir. :: Bir dizi elemanı
+C'de p1 + p2 gibi iki işaretçiyi toplamaya izin var mıdır? :: Hayır
+C'de aynı diziyi gösteren iki işaretçiyi p2 - p1 gibi çıkarmaya izin var mıdır? :: Evet (eleman sayısını verir)
+C'de p2 / 5 gibi bir işaretçiyi bölmeye izin var mıdır? :: Hayır
+C'de p + 3 gibi bir işaretçiye tamsayı eklemeye izin var mıdır? :: Evet
+C'de double x; int *p; p = &x; için derleyicinin tepkisi. :: Uyarı/hata verir (uyumsuz işaretçi türü)
+C'de bir int işaretçisinin double x'in adresini tutmasını sağlayan p = ___&x; ifadesindeki tür dönüştürme. :: (int *)
+C'de A 1000'den başlıyor ve int 4 bayt iken int *p = &A[0]; p = p + 1; sonrasında p'deki adres. :: 1004
+C'de double işaretçisi q 2000'i tutuyor ve double 8 bayt iken q = q + 3; sonrasında q'daki adres. :: 2024
+C'de char işaretçisi c 500'ü tutarken c++; sonrasında c'deki adres. :: 501
+C'de int a = 4, b = 6, *p1 = &a, *p2 = &b; printf("%d", (*p1) + (*p2)); kodunun çıktısı. :: 10
+C'de int a = 4, b = 6, *p1 = &a, *p2 = &b; printf("%d", (*p1) * (*p2)); kodunun çıktısı. :: 24
+C'de int a = 10, b = 5, *x = &a, *y = &b; *x = 20; *y = *x + 3; sonrasında a ve b'nin değerleri. :: a = 20, b = 23
+C'de 100 int'lik yer isteyen, sizeof ile yazılmış malloc çağrısı. :: malloc(100 * sizeof(int))
+C'de int 4 bayt iken malloc(100 * sizeof(int)) ile istenen bayt sayısı. :: 400
+C'de p = malloc(...) çağrısının başarısız olup olmadığını denetleyen koşul. :: p == NULL
+C'de exit() fonksiyonunu bildiren başlık dosyası. :: stdlib.h
+C'de scanf("%d", &x) çağrısında & gerekmesinin nedeni. :: scanf değeri oraya yazmak için x'in adresine ihtiyaç duyar
+C'de int A[] = {5, 7, 9}, *p = A; printf("%d", *p + 1); kodunun çıktısı. :: 6
+C'de int A[] = {5, 7, 9}, *p = A; printf("%d", *(p + 1)); kodunun çıktısı. :: 7
+C'de int A[] = {5, 7, 9}, *p = A + 2; printf("%d", *p); kodunun çıktısı. :: 9
+C'de int A[] = {5, 7, 9}, *p = A + 2; sonrasında p - A değeri. :: 2
+C'de int x = 5, *p = &x; printf("%d", *p * 2); kodunun çıktısı. :: 10
+C'de char s[] = "pointer", *p = s; printf("%c", *p); kodunun çıktısı. :: p
+C'de char carr[5] = {'A', 'B', 'p', '?', 'S'}, *p = carr; p = p + 1; printf("%c", *p); kodunun çıktısı. :: B
+C'de int A[5], *p = A; sonrasında p == &A[0] değeri. :: 1 (doğru)
+C'de bir int işaretçisi p'yi baştan güvenle hiçbir yeri göstermeyecek şekilde tanımlayan bildirim. :: int *p = NULL;
+C'de slaytlardaki ölçek çarpanı tablosuna göre p2-- sonrasında double işaretçisi p2'nin değerinin değişimi. :: 8 azalır
+C'de N 30 ve float 4 bayt iken height = (float *) malloc(N * sizeof(float)); ile ayrılan bayt sayısı. :: 120
+C'de int f(int a, int b, int *p, int *q) { *p = a + b; *q = a - b; return a * b; } fonksiyonu f(9, 4, &x, &y) olarak çağrılınca y'ye yazılan değer. :: 5
+C'de cptr = (char *) malloc(20); ile alınan bloğa sığan char sayısı. :: 20
+C'de int x = 1, y = 2, *p = &x; p = &y; *p = 5; printf("%d %d", x, y); kodunun çıktısı. :: 1 5
+C'de int x = 8, *p = &x; x = 3; printf("%d", *p); kodunun çıktısı. :: 3
+C'de int *p; *p = 5; kodundaki tehlike. :: p'ye ilk değer verilmemiş, 5 bilinmeyen bir adrese yazılır
+C'de double d = 2.5, *q = &d; printf("%.1f", *q * 2); kodunun çıktısı. :: 5.0
+C'de p'nin A dizisinin üçüncü elemanını göstermesini sağlayan deyim. :: p = &A[2]; (ya da p = A + 2;)
+C'de x bir int iken &x ifadesinin türü. :: int * (int işaretçisi)
+C'de p bir double * iken *p ifadesinin türü. :: double
+C'de kendi kopyalarını değiştiren slayttaki ilk swap(int x, int y) için, main'de a = 5, b = 20 iken a ve b yazdırılınca çıktı. :: a = 5, b = 20
+C'de bir dizi adına A = p; gibi yeni bir adres verilebilir mi? :: Hayır (sabit bir işaretçidir)
+Bu bellek şemasında p'nin değeri nedir? {img:ptr-basic.svg} :: 1000
+Bu bellek şemasında &p nedir? {img:ptr-basic.svg} :: 2000
+
+## 300
+C'de int x[5] = {10, 20, 30, 40, 50}; int *p = &x[1]; p++; p = p + 2; printf("%d", *p); kodunun çıktısı. :: 50
+C'de int A[] = {2, 4, 6, 8}, *p = A; p += 3; printf("%d", *p - *A); kodunun çıktısı. :: 6
+C'de int A[] = {2, 4, 6, 8}, *p = A, s = 0; for (i = 0; i < 4; i++) s += *(p + i); printf("%d", s); kodunun çıktısı. :: 20
+C'de int A[] = {1, 2, 3, 4}, *p = A, s = 1; for (i = 0; i < 4; i++) { s = s * *p; p++; } printf("%d", s); kodunun çıktısı. :: 24
+C'de int x[5] = {1, 2, 3, 4, 5}, *p = &x[4]; p--; p--; printf("%d", *p); kodunun çıktısı. :: 3
+C'de int A[] = {1, 2, 3}, *p = A; (*p)++; printf("%d %d", A[0], *p); kodunun çıktısı. :: 2 2
+C'de int a = 10, b = 5, *x = &a, *y = &b; *x = 20; *y = *x + 3; y = x; printf("%d", *y); kodunun çıktısı. :: 20
+C'de int a = 10, b = 5, *x = &a, *y = &b; y = x; *y = 7; printf("%d %d", a, b); kodunun çıktısı. :: 7 5
+C'de int x = 4, y = 9, *p1 = &x, *p2 = &y, t; t = *p1; *p1 = *p2; *p2 = t; printf("%d %d", x, y); kodunun çıktısı. :: 9 4
+C'de int a = 10, b = 4, *p1 = &a, *p2 = &b; printf("%d", *p1 / *p2 + 5); kodunun çıktısı. :: 7
+C'de int a = 10, *p1 = &a; *p1 = *p1 + 2; printf("%d", a); kodunun çıktısı. :: 12
+C'de void swap(int *x, int *y) { int t; t = *x; *x = *y; *y = t; } ile int a = 3, b = 8; swap(&a, &b); swap(&a, &b); printf("%d %d", a, b); kodunun çıktısı. :: 3 8
+C'de int A[10], *p1 = &A[2], *p2 = &A[7]; sonrasında p2 - p1 değeri. :: 5
+C'de int'ler 4 bayt iken int A[10] dizisinde &A[2] ile &A[7] arasındaki bayt sayısı. :: 20
+C'de char s[] = "Hello", *p = s; while (*p) p++; printf("%d", (int)(p - s)); kodunun çıktısı. :: 5
+C'de char s[] = "abc"; for (i = 2; i >= 0; i--) printf("%c", *(s + i)); kodunun çıktısı. :: cba
+C'de int A[] = {3, 6, 9}; printf("%d", *A + *(A + 2)); kodunun çıktısı. :: 12
+C'de int f(int a, int b, int *p, int *q) { *p = a + b; *q = a - b; return a * b; } ile int x, y, z; z = f(7, 3, &x, &y); printf("%d %d %d", x, y, z); kodunun çıktısı. :: 10 4 21
+C'de slaytların çıktısında int işaretçisi ip 0x7ffd297f1b70 iken ip + 1 değeri. :: 0x7ffd297f1b74
+C'de slaytların çıktısında double işaretçisi dp 0x7ffd297f1c40 iken dp + 1 değeri. :: 0x7ffd297f1c48
+C'de int *p = (int *) malloc(3 * sizeof(int)); p[0] = 1; p[1] = 2; p[2] = 3; printf("%d", p[0] + p[2]); kodunun çıktısı. :: 4
+C'de slaytların çıktısının gösterdiği gibi, int'ler 4 bayt iken int A[16] için &A + 1'in &A'nın kaç bayt ötesinde olduğu. :: 64
+C'de slaytların çıktısında int işaretçisi p için &p + 1'in &p'nin kaç bayt ötesinde olduğu (0x...9518'den 0x...9520'ye). :: 8
+C'de slaytlardaki firstupper programının engIneer girdisi için yazdırdığı. :: I found
+C'de slaytlardaki firstupper programının lowercase gibi büyük harf içermeyen bir girdi için yazdırdığı. :: No upper-case letter found
+C'de int *p = (int *) malloc(sizeof(int)); *p = 6; p[0] = p[0] * 7; printf("%d", *p); kodunun çıktısı. :: 42
+C'de int x = 1, *p = &x, *q = p; *q = 7; printf("%d", *p); kodunun çıktısı. :: 7
+C'de int A[4] = {2, 3, 5, 7}, *p = A; printf("%d", *(p + 2) * *(p + 3)); kodunun çıktısı. :: 35
+C'de int marks[4] = {60, 70, 80, 90}, *p = marks + 3; p = p - 2; printf("%d", *p + 5); kodunun çıktısı. :: 75
+C'de char s[] = "Omar", *p = s; p[0] = 'A'; printf("%s", s); kodunun çıktısı. :: Amar
+C'de float h[3] = {1.5, 2.0, 2.5}, *p = h, sum = 0; for (i = 0; i < 3; i++) sum += p[i]; printf("%.1f", sum / 3); kodunun çıktısı. :: 2.0
+C'de int n = 3, *A = (int *) malloc(n * sizeof(int)); for (i = 0; i < n; i++) *(A + i) = 5 * i; printf("%d", A[2] - *A); kodunun çıktısı. :: 10
+C'de int A[] = {1, 3, 5, 7}, *p = A + 1, *q = A + 3; printf("%d", *q - *p); kodunun çıktısı. :: 4
+C'de int A[] = {1, 3, 5, 7}, *p = A + 1, *q = A + 3; sonrasında q - p değeri. :: 2
+C'de int A[] = {9, 8, 7}, *p = A; *p = *p + 2; *(p + 1) = *p * 2; printf("%d %d", A[0], A[1]); kodunun çıktısı. :: 11 22
+C'de double D[] = {1.5, 2.5, 3.5}, *q = D; q++; printf("%.1f", *q); kodunun çıktısı. :: 2.5
+C'de double 8 bayt iken p = p + 2 için bir double işaretçisinin ilerlediği bayt sayısı. :: 16
+C'de void f(int *p) { *p = *p + 10; } ile int a = 5; f(&a); f(&a); printf("%d", a); kodunun çıktısı. :: 25
+C'de void g(int x) { x = x + 10; } ile int a = 5; g(a); printf("%d", a); kodunun çıktısı. :: 5
+C'de int A[] = {4, 5, 6}, *p = A; printf("%d", (int)(sizeof(A) / sizeof(*p))); kodunun çıktısı. :: 3
+C'de int x = 2, y = 3, *p = &x, *q = &y; *p = *q * 4; printf("%d", x); kodunun çıktısı. :: 12
+C'de int x = 5, *p = &x, *q = &x; *p += 1; *q += 1; printf("%d", x); kodunun çıktısı. :: 7
+C'de int A[5], *p = A; for (i = 0; i < 5; i++) *(p + i) = i * 2; printf("%d", A[4]); kodunun çıktısı. :: 8
+C'de malloc ile d'nin n double'lık yeri göstermesini sağlayan deyim. :: d = (double *) malloc(n * sizeof(double));
+C'de int n = 4, *p = malloc(n * sizeof(int)), s = 0; for (i = 0; i < n; i++) p[i] = i + 1; for (i = 0; i < n; i++) s += p[i]; printf("%d", s); kodunun çıktısı. :: 10
+C'de p malloc'tan geldiğinde p[2]'nin işaretçi gösterimi. :: *(p + 2)
+C'de void clear(int *A, int n) { int i; for (i = 0; i < n; i++) A[i] = 0; } ile int B[3] = {4, 5, 6}; clear(B, 2); printf("%d%d%d", B[0], B[1], B[2]); kodunun çıktısı. :: 006
+C'de slaytlara göre func_name(int A[100], ...) içindeki A parametresinin türü. :: int * (int işaretçisi)
+C'de char C[10] = "dog", *cp = C; cp = cp + 2; printf("%c", *cp); kodunun çıktısı. :: g
+C'de p'nin n elemanlı int dizisi A'nın son elemanını göstermesini sağlayan deyim. :: p = A + n - 1;
+C'de int x = 10, *p = &x; printf("%d", *p / 3); kodunun çıktısı. :: 3
+Bu bellek şemasında kod *p = 40 çalıştırıyor. x şimdi kaçtır? {img:ptr-basic.svg} :: 40
+Bu şemada p, a dizisinin içini gösteriyor. *p kaçtır? {img:ptr-array.svg} :: 30
+
+## 400
+C'de int A[] = {3, 6, 9}; printf("%d", *(A + *A - 1)); kodunun çıktısı. :: 9
+C'de int a = 10, b = 5, *x = &a, *y = &b; *x = *y * 3; *y = *x - b; x = y; *x = *x + 1; printf("%d %d", a, b); kodunun çıktısı. :: 15 11
+C'de int A[] = {10, 20, 30}, *p = A; int a = (*p)++; printf("%d %d", a, A[0]); kodunun çıktısı. :: 10 11
+C'de slaytlardaki firstupper ile char S[] = "dataBase", *p; p = firstupper(S); printf("%d", (int)(p - S)); kodunun çıktısı. :: 4
+C'de int *p = (int *) malloc(4 * sizeof(int)); for (i = 0; i < 4; i++) p[i] = i + 2; printf("%d", *(p + p[0])); kodunun çıktısı. :: 4
+C'de *p = a + b, *q = a - b yapıp a * b döndüren slayttaki f(int a, int b, int *p, int *q) ile z = f(5, 8, &x, &y); printf("%d", x + y + z); kodunun çıktısı. :: 50
+C'de slaytlardaki f (*p = a + b; *q = a - b; return a * b;) ile int x = 6, y = 2, z; z = f(x, y, &x, &y); printf("%d %d %d", x, y, z); kodunun çıktısı. :: 8 4 12
+C'de char s[] = "Grilled", *p = s; while (*p) { if (*p == 'l') *p = 'L'; p++; } printf("%s", s); kodunun çıktısı. :: GriLLed
+C'de void swap(int *x, int *y) { int t; t = *x; *x = *y; *y = t; } ile int A[] = {1, 2, 3}; swap(&A[0], &A[2]); printf("%d%d%d", A[0], A[1], A[2]); kodunun çıktısı. :: 321
+C'de slaytlardaki swap(int *x, int *y) ile int A[] = {5, 6, 7}, *p = A; swap(p, p + 1); swap(p + 1, p + 2); printf("%d%d%d", A[0], A[1], A[2]); kodunun çıktısı. :: 675
+C'de int A[] = {5, 1, 4}, *p = A, *m = A; for (i = 1; i < 3; i++) if (*(p + i) > *m) m = p + i; printf("%d", (int)(m - A)); kodunun çıktısı. :: 0
+C'de int A[] = {2, 4, 6, 8, 10}, *p = A + 1, *q = A + 4; printf("%d", *q - *p + (int)(q - p)); kodunun çıktısı. :: 9
+C'de int x[5] = {10, 20, 30, 40, 50}, *p = x + 4; p -= 3; printf("%d", *p); kodunun çıktısı. :: 20
+C'de int d[5] = {10, 20, 30, 40, 50}, *q = d; q = q + 1; q = q + 2; q--; printf("%d", *q * 2); kodunun çıktısı. :: 60
+C'de p1 ve p2 aynı double dizisinin içini gösterip 2000 ve 2040 adreslerini tutarken aralarındaki eleman sayısı. :: 5
+C'de int A[3] = {4, 5, 6}, *p = A, *q = &A[2]; *p = *q - *p; *q = *q - *p; printf("%d %d", A[0], A[2]); kodunun çıktısı. :: 2 4
+C'de int A[3] = {1, 2, 3}, *p = A; p[1] = p[0] + p[2]; printf("%d", A[1]); kodunun çıktısı. :: 4
+C'de 1000 adresinden başlayan int A[10] için, int'ler 4 bayt iken A + 5'in tuttuğu adres. :: 1020
+C'de int x = 10, y = 20, *p = &x, *q = &y, *t; t = p; p = q; q = t; printf("%d %d", x, *p); kodunun çıktısı. :: 10 20
+C'de int x = 3, *p = &x; *p = *p * *p; printf("%d", x); kodunun çıktısı. :: 9
+C'de int *p = malloc(4 * sizeof(int)); for (i = 0; i < 4; i++) *(p + i) = (i + 1) * (i + 1); printf("%d", *(p + 3) - *p); kodunun çıktısı. :: 15
+C'de int x = 4, y = 9, *p = &x, *q = &y; p = q; *p = *p + x; printf("%d %d", x, y); kodunun çıktısı. :: 4 13
+C'de float F[3] = {2.0, 4.0, 8.0}, *fp = F, avg = 0; for (i = 0; i < 3; i++) avg += *(fp + i); avg = avg / 3; printf("%.2f", avg); kodunun çıktısı. :: 4.67
+C'de char s[] = "abcdef", *p = s + 1; *(p + 2) = 'X'; printf("%s", s); kodunun çıktısı. :: abcXef
+C'de slaytlardaki ölçek çarpanı tablosuna göre fp bir float işaretçisiyken fp ile fp + 3 arasındaki bayt sayısı. :: 12
+C'de int a[4] = {1, 2, 3, 4}, *p = a + 1, *q = p + 2; *q = *p * 10; printf("%d", a[3]); kodunun çıktısı. :: 20
+C'de char C[] = "pointer"; for (i = 6; i >= 0; i -= 2) printf("%c", *(C + i)); kodunun çıktısı. :: rtip
+C'de double 8 bayt iken malloc(20 * sizeof(double)) ile istenen bayt sayısı. :: 160
+C'de int 4 bayt iken malloc(100) ile alınan bloğa sığan int sayısı. :: 25
+C'de int n = 4, *p = (int *) malloc(n * sizeof(int)); p[0] = 1; for (i = 1; i < n; i++) *(p + i) = *(p + i - 1) * 3; printf("%d", p[n - 1]); kodunun çıktısı. :: 27
+C'de void f(int *A, int n) { int i; for (i = 0; i < n; i++) A[i] = A[i] + i; } ile int B[] = {1, 1, 1}; f(B + 1, 2); printf("%d%d%d", B[0], B[1], B[2]); kodunun çıktısı. :: 112
+C'de int A[] = {3, 0, 1, 2}, *p = A; p = p + *p; p = p - *p; printf("%d", *p); kodunun çıktısı. :: 0
+C'de int x = 5, *p = &x; int *q = p; *q = *p * *q; printf("%d", x); kodunun çıktısı. :: 25
+C'de int a = 2, b = 3, *p = &a, *q = &b, *t; t = p; p = q; q = t; *p = *p * 10; printf("%d %d", a, b); kodunun çıktısı. :: 2 30
+C'de int A[] = {4, 3, 2, 0}, *p = A; printf("%d", p[p[3]]); kodunun çıktısı. :: 4
+C'de int A[] = {4, 3, 1, 2}, *p = A; printf("%d", *(p + *(p + 2))); kodunun çıktısı. :: 3
+C'de slaytlardaki firstupper ile char S[] = "ABcd", *p = firstupper(S + 2); printf("%d", p == NULL); kodunun çıktısı. :: 1
+C'de int get(int *p, int *q) { *p = *p + *q; *q = *p - *q; return *p - *q; } ile int a = 7, b = 3; int r = get(&a, &b); printf("%d %d %d", a, b, r); kodunun çıktısı. :: 10 7 3
+C'de int I[20], *ip = I; for (i = 0; i < 20; i++) I[i] = i * i; ip = ip + 3; printf("%d", *(ip + 2)); kodunun çıktısı. :: 25
+C'de int A[4] = {2, 3, 5, 7}, *p = A + 3; printf("%d", *p * *(p - 3) - *(p - 1)); kodunun çıktısı. :: 9
+C'de char s[] = "ABC", *p = s; *p = *(p + 2); printf("%s", s); kodunun çıktısı. :: CBC
+C'de int A[16] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 8, 7, 6, 5, 4, 3, 2}, *p = A + 8; printf("%d", *p + *(p + 7)); kodunun çıktısı. :: 11
+C'de taban adresi 1000 olan int A[10] için, int'ler 4 bayt iken &A + 1 adresi. :: 1040
+C'de int A[] = {1, 2, 3}, *p = A + 1; printf("%d", *p * p[1] - *(p - 1)); kodunun çıktısı. :: 5
+C'de int a = 1, b = 2, c = 3, *p = &a; p = &b; *p = *p + c; p = &c; *p = *p * b; printf("%d %d %d", a, b, c); kodunun çıktısı. :: 1 5 15
+C'de double D[4] = {1.5, 2.5, 3.5, 4.5}, *dp = D + 3; dp--; dp--; printf("%.1f", *dp + *(dp + 2)); kodunun çıktısı. :: 7.0
+C'de int A[] = {1, 2, 3, 4, 5, 6}, *p = A, s = 0; for (i = 0; i < 3; i++) { s += *p * *(p + 1); p = p + 2; } printf("%d", s); kodunun çıktısı. :: 44
+C'de int x = 4, *p = &x; *p += *p; *p *= *p; printf("%d", x); kodunun çıktısı. :: 64
+C'de int A[] = {5, 10, 15}, *p = A; printf("%d", (*p + 1) * *(p + 1)); kodunun çıktısı. :: 60
+C'de void addTo(int *t, int v) { *t = *t + v; } ile int total = 0, A[] = {4, 5, 6}; for (i = 0; i < 3; i++) addTo(&total, A[i]); printf("%d", total); kodunun çıktısı. :: 15
+Bu şemada p, a dizisinin içini gösteriyor. *(p + 1) kaçtır? {img:ptr-array.svg} :: 40
+Bu şemada p, a dizisinin içini gösteriyor. p + 1 hangi adrestir? {img:ptr-array.svg} :: 2012
+
+## 500
+C'de int A[] = {1, 2, 3, 4, 5}, *p = A; p += *(p + 2); printf("%d", *p); kodunun çıktısı. :: 4
+C'de int A[] = {1, 2, 3, 4, 5}, *p = A + 4; p -= *p - 2; printf("%d", *p); kodunun çıktısı. :: 2
+C'de int a = 1, b = 2, *x = &a, *y = &b; *x = *x + *y; y = x; *y = *y * 4; x = &b; *x = *y - *x; printf("%d %d", a, b); kodunun çıktısı. :: 12 10
+C'de int x = 2, y = 5, *p = &x, *q = &y; *p += *q; *q -= *p; *p -= *q; printf("%d %d", x, y); kodunun çıktısı. :: 9 -2
+C'de int A[5] = {5, 4, 3, 2, 1}, *p = A + *(A + 4); printf("%d", *p + p[2]); kodunun çıktısı. :: 6
+C'de int x[5] = {10, 20, 30, 40, 50}, *p = &x[1]; p++; p = p + 2; p = p - *x / 10; printf("%d", *p); kodunun çıktısı. :: 40
+C'de void split(int n, int *q, int *r) { *q = n / 10; *r = n % 10; } ile int a, b; split(47, &a, &b); split(a + b, &a, &b); printf("%d %d", a, b); kodunun çıktısı. :: 1 1
+C'de slaytlardaki swap(int *x, int *y) ile int A[] = {4, 3, 2, 1}; for (i = 0; i < 2; i++) swap(&A[i], &A[3 - i]); printf("%d%d%d%d", A[0], A[1], A[2], A[3]); kodunun çıktısı. :: 1234
+C'de int A[] = {3, 0, 2, 1}, *p = A; for (i = 0; i < 4; i++) printf("%d", *(p + *(p + i))); kodunun çıktısı. :: 1320
+C'de slaytlardaki swap(int *x, int *y) ile int a = 1, b = 2, c = 3; swap(&a, &b); swap(&b, &c); swap(&a, &c); printf("%d %d %d", a, b, c); kodunun çıktısı. :: 1 3 2
+C'de int mn(int A[], int n, int *b) { int i, m = A[0]; *b = m; for (i = 1; i < n; i++) { if (A[i] < m) m = A[i]; if (A[i] > *b) *b = A[i]; } return m; } ile B = {7, 2, 9, 4}; lo = mn(B, 4, &hi); printf("%d", hi - lo); kodunun çıktısı. :: 7
+C'de slaytlardaki firstupper ile char S[] = "GeEN2211x", *p; int count = 0; p = firstupper(S); while (p) { count++; p = firstupper(p + 1); } printf("%d", count); kodunun çıktısı. :: 3
+C'de slaytlardaki ölçek çarpanı örneğinde cp + 1, ip + 1, fp + 1 ve dp + 1 bayt adımlarının toplamı. :: 17 (1 + 4 + 4 + 8)
+C'de int *p = (int *) malloc(5 * sizeof(int)), *q; for (i = 0; i < 5; i++) p[i] = 10 - 2 * i; q = p + 4; printf("%d", (int)(q - p) + *q + *p); kodunun çıktısı. :: 16
+C'de int x = 10, *p = &x, *q = p; p = NULL; printf("%d", *q); kodunun çıktısı. :: 10
+C'de int A[] = {1, 2, 3, 4}, *p = A, *q = &A[3]; printf("%d", (int)(q - p) * *q); kodunun çıktısı. :: 12
+C'de int'ler 4 bayt iken int A[5] için &A + 1'in &A'nın kaç bayt ötesine geçtiği. :: 20 (dizinin tamamını atlar)
+C'de int A[] = {1, 3, 5, 7}, *p = A + 3; *p = *(p - 1) + *(p - 3); p = p - 2; *p = *(p + 2) - *p; printf("%d %d", A[1], A[3]); kodunun çıktısı. :: 3 6
+C'de void f(int *A, int n) { int i; for (i = 1; i < n; i++) *(A + i) = *(A + i) + *(A + i - 1); } ile int B[] = {2, 4, 6, 8}; f(B, 4); printf("%d", B[3]); kodunun çıktısı. :: 20
+C'de void g(int *a, int b) { *a = *a + b; b = *a; } ile int x = 3, y = 4; g(&x, y); g(&y, x); printf("%d %d", x, y); kodunun çıktısı. :: 7 11
+C'de int A[] = {1, 2, 3, 4, 5}, *p = A + 1, *q = A + 4; printf("%d", (int)(q - p) * *p + *(q - 1)); kodunun çıktısı. :: 10
+C'de float F[30], *fp = F; for (i = 0; i < 30; i++) F[i] = i / 2.0; fp = fp + 7; printf("%.1f", *fp + *(fp + 1)); kodunun çıktısı. :: 7.5
+C'de char S[] = "Hello", *p = S; *(p + 1) = *(p + 4); p = p + 1; *(p + 3) = 'a'; printf("%s", S); kodunun çıktısı. :: Holla
+C'de int x = 6, y = 3, *p = &x, *q = &y; *p = *p / *q + 5; *q = *p * *q - x; printf("%d %d", x, y); kodunun çıktısı. :: 7 14
+C'de int A[16] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 8, 7, 6, 5, 4, 3, 2}, *p = A + 12, s = 0; for (i = 0; i < 4; i++) s += *(p + i); printf("%d", s); kodunun çıktısı. :: 14
+C'de float *height = (float *) malloc(4 * sizeof(float)), sum = 0; height[0] = 1.5; height[1] = 1.7; height[2] = 1.6; height[3] = 1.8; for (i = 0; i < 4; i++) sum += height[i]; printf("%.2f", sum / 4); kodunun çıktısı. :: 1.65
+C'de int x = 6, y = 4, *a = &x, *b = &y, *t; if (*a > *b) { t = a; a = b; b = t; } printf("%d %d %d", *a, x, y); kodunun çıktısı. :: 4 6 4
+C'de int A[6] = {6, 5, 4, 3, 2, 1}, *p = A; while (*p > 3) p = p + 2; printf("%d", (int)(p - A)); kodunun çıktısı. :: 4
+C'de int n = 4, *A = (int *) malloc(n * sizeof(int)); for (i = 0; i < n; i++) A[i] = n - i; for (i = 0; i < n; i++) *(A + i) = *(A + i) * *(A + n - 1 - i); printf("%d %d", A[0], A[3]); kodunun çıktısı. :: 4 4
+C'de int sumdiff(int a, int b, int *s, int *d) { *s = a + b; *d = a - b; return *s * *d; } ile int s, d, r; r = sumdiff(7, 3, &s, &d); printf("%d", r - s); kodunun çıktısı. :: 30
+C'de double D[3] = {0.5, 1.5, 2.5}, *dp = D, s = 0; for (i = 0; i < 3; i++) s = s + *(dp + i) * (i + 1); printf("%.1f", s); kodunun çıktısı. :: 11.0
+C'de void put(int A[], int *n) { A[*n] = 9; *n = *n + 1; } ile int B[5] = {1, 2, 0, 0, 0}, k = 2; put(B, &k); put(B, &k); printf("%d %d", k, B[3]); kodunun çıktısı. :: 4 9
+C'de int x = 2, *p = &x, *q = p; *p = *q + *p; *q = *p * *q; printf("%d", x); kodunun çıktısı. :: 16
+C'de int A[] = {4, 8, 12}, *p = A; p = p + 2; p = p - 1; *p = *p / 4; sonrasında *p değeri. :: 2
+C'de int A[] = {1, 2, 3, 4, 5, 6}, *p = A, *q = A + 5; while (q - p > 1) { p++; q -= 2; } printf("%d %d", *p, *q); kodunun çıktısı. :: 3 2
+C'de int a[3] = {1, 2, 3}, *p = a; *(p + 2) = *p + *(p + 1); *p = *(p + 2) * 2; printf("%d %d", a[0], a[2]); kodunun çıktısı. :: 6 3
+C'de int x = 3, y = 4, *p = &x, *q = &y; *p = *p * *q - *q; *q = *p - *q * 2; printf("%d %d", x, y); kodunun çıktısı. :: 8 0
+C'de p = &x[3] 2512'yi tutuyor ve int'ler 4 bayt iken int x[5] dizisinin taban adresi. :: 2500
+C'de int A[3] = {1, 2, 3}, *p = A, *q = A; q++; *q = *p + *q; q++; *q = *(q - 1) + *q; printf("%d", A[2]); kodunun çıktısı. :: 6
+C'de slaytlardaki f (*p = a + b; *q = a - b; return a * b;) ile u = 12 ve v = 5 için z = f(u, v, &x, &y); printf("x = %d, y = %d, z = %d", x, y, z); kodunun çıktısı. :: x = 17, y = 7, z = 60
+C'de a = 5 ve b = 20 önce slaytlardaki swap(int x, int y)'ye, sonra swap(&a, &b) olarak swap(int *x, int *y)'ye aktarılıp a ve b yazdırılınca çıktı. :: a = 20, b = 5
+C'de int A[] = {5, 4, 3, 2, 1}, *p = A, n = 0; while (*p > 2) { p++; n++; } printf("%d %d", n, *p); kodunun çıktısı. :: 3 2
+C'de char C[] = "ABCDE", *cp = C + 4; int n = 0; while (*cp != 'A') { cp--; n++; } printf("%d", n); kodunun çıktısı. :: 4
+C'de int x[5] = {10, 20, 30, 40, 50}, *p = &x[1]; printf("%d", *(p + 2) - *(p - 1)); kodunun çıktısı. :: 30
+C'de int I[4] = {3, 1, 4, 1}, *ip = I, s = 0; for (i = 0; i < 4; i++) s = s * 10 + *(ip + i); printf("%d", s); kodunun çıktısı. :: 3141
+C'de int A[] = {5, 1, 4}, *p = A; *(p + *(p + 1)) = *p + *(p + 2); printf("%d%d%d", A[0], A[1], A[2]); kodunun çıktısı. :: 594
+C'de void halve(float *v) { *v = *v / 2; } ile float w = 9.0; halve(&w); halve(&w); printf("%.2f", w); kodunun çıktısı. :: 2.25
+C'de int *p = (int *) malloc(3 * sizeof(int)), *q; p[0] = 4; p[1] = 5; p[2] = 6; q = p + 2; *q = *q + *(q - 2); printf("%d %d", p[2], (int)(q - p)); kodunun çıktısı. :: 10 2
+C'de char S[] = "Grill", *p = S + 4; *p = *(p - 4); p = p - 2; *p = 'a'; printf("%s", S); kodunun çıktısı. :: GralG
+C'de slaytlardaki firstupper'ın abcdE girdisinde geri dönmeden önce yaptığı ++S adımı sayısı. :: 4
+Bu şemada p, a dizisinin içini gösteriyor. *(p - 2) kaçtır? {img:ptr-array.svg} :: 10

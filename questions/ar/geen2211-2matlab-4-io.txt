@@ -1,0 +1,258 @@
+# Arabic for geen2211-2matlab-4-io.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: MATLAB: الإدخال والإخراج
+## 100
+دالة MATLAB التي تعرض رسالة طلب وتنتظر أن يكتب المستخدم قيمة. :: input
+الوسيط الثاني الذي تعطيه لدالة input في MATLAB لكي تعيد النص المكتوب بدلًا من حسابه. :: 's'
+دالة MATLAB البسيطة التي تعرض قيمة أو نصًا دون طباعة اسم المتغير. :: disp
+في MATLAB، نوع القيمة التي يحملها name بعد name = input('Enter your name: ', 's'). :: نص (الحروف المكتوبة)
+محدِّد التنسيق في fprintf في MATLAB للعدد الصحيح. :: %d
+في MATLAB، رسالة الطلب التي تعرضها الشريحة عند سؤال المستخدم عن عمره. :: Enter your age: 
+محدِّد التنسيق في fprintf في MATLAB للنص. :: %s
+في MATLAB، نوع علامات الاقتباس التي تحيط بالنص مثل 'Enter your name: ' في الشرائح. :: علامات اقتباس مفردة (')
+في MATLAB، الترتيب الذي تملأ به fprintf المحدِّدين %s و%d بالمتغيرين name وage في سطر الشريحة. :: من اليسار إلى اليمين: name يملأ %s، وage يملأ %d
+تسلسل الهروب الذي يبدأ سطرًا جديدًا في تنسيق fprintf في MATLAB. :: \n
+في MATLAB، الدالة في الشرائح التي تطبع نصًا منسّقًا مثل 'Hello, %s!'. :: fprintf
+في MATLAB، الدالة في الشرائح التي تعرض الرد في برنامج الترديد (echo). :: disp
+في MATLAB، محدِّد التنسيق في fprintf('Hello, %s!\n', name) الذي يُستبدل بالنص الموجود في name. :: %s
+في MATLAB، نوع القيمة التي يحملها age بعد age = input('Enter your age: ') عندما يكتب المستخدم 20. :: عدد (20)
+في MATLAB، النص الذي يظهر للمستخدم عند تنفيذ L = input('Enter the mass: '). :: Enter the mass:
+في MATLAB، مخرجات fprintf('Year: %d\n', 354). :: Year: 354
+في MATLAB، مخرجات fprintf('%d\n', 78). :: 78
+في سطر الشريحة في MATLAB fprintf('Hello, %s! You are %d years old.\n', name, age)، المحدِّد الذي يملؤه name. :: %s
+في سطر الشريحة في MATLAB fprintf('Hello, %s! You are %d years old.\n', name, age)، المحدِّد الذي يملؤه age. :: %d
+في MATLAB، مخرجات fprintf('Hi, %s!\n', 'Omar'). :: Hi, Omar!
+الحرف الذي يبدأ به كل محدِّد تنسيق في تنسيق fprintf في MATLAB. :: % (علامة النسبة المئوية)
+ما يطبعه MATLAB عند disp('Hello'). :: Hello
+ما يطبعه MATLAB عند disp(7). :: 7
+مخرجات fprintf('%d\n', 12) في MATLAB. :: 12
+اسم الرسالة، مثل 'Enter your age: '، التي تعرضها دالة input في MATLAB للمستخدم. :: رسالة الطلب (Prompt)
+في MATLAB، ما يعرضه disp('Test passed'). :: Test passed
+في MATLAB، النص الذي يظهر للمستخدم عند تنفيذ n = input('Enter the width: '). :: Enter the width:
+في MATLAB، مخرجات fprintf('Count: %d\n', 338). :: Count: 338
+في MATLAB، مخرجات fprintf('%d\n', 16). :: 16
+في MATLAB، مخرجات fprintf('Salam, %s!\n', 'Sara'). :: Salam, Sara!
+في MATLAB، النص الذي يظهر للمستخدم عند تنفيذ L = input('Enter your city: '). :: Enter your city:
+في MATLAB، مخرجات fprintf('Year: %d\n', 421). :: Year: 421
+الرمز الذي يبدأ التعليق في MATLAB. :: %
+مخرجات fprintf('%s\n', 'MATLAB') في MATLAB. :: MATLAB
+في MATLAB، مخرجات fprintf('%d\n', 388). :: 388
+في MATLAB، مخرجات fprintf('Hello, %s!\n', 'Omar'). :: Hello, Omar!
+في MATLAB، ما يعرضه disp('Next step'). :: Next step
+في MATLAB، النص الذي يظهر للمستخدم عند تنفيذ k = input('Enter the score: ', 's'). :: Enter the score:
+في MATLAB، مخرجات fprintf('Year: %d\n', 157). :: Year: 157
+في MATLAB، مخرجات fprintf('%d\n', 323). :: 323
+في MATLAB، مخرجات fprintf('Hello, %s!\n', 'Ada'). :: Hello, Ada!
+في MATLAB، ما يعرضه disp('All set'). :: All set
+في MATLAB، النص الذي يظهر للمستخدم عند تنفيذ n = input('How many items? ', 's'). :: How many items?
+في MATLAB، مخرجات fprintf('Total: %d\n', 333). :: Total: 333
+في MATLAB، مخرجات fprintf('%d\n', 573). :: 573
+في MATLAB، مخرجات fprintf('Welcome, %s!\n', 'Omar'). :: Welcome, Omar!
+في MATLAB، ما يعرضه disp('Loading'). :: Loading
+ما يطبعه MATLAB عند disp('2 + 3'). :: 2 + 3
+ما يطبعه MATLAB عند disp(2 + 3). :: 5
+اسم العنصر النائب مثل %d داخل سلسلة التنسيق في fprintf في MATLAB. :: محدِّد التنسيق (Format specifier)
+## 200
+في MATLAB، مخرجات fprintf('%d / %d\n', 64, 10). :: 64 / 10
+في MATLAB، عدد الأسطر التي يطبعها fprintf('Ready\nFinished\nSaved\n'). :: 3
+في MATLAB، مخرجات fprintf('Ready'); fprintf(' Welcome\n'); :: Ready Welcome (في سطر واحد)
+في MATLAB، مخرجات fprintf('%s has %d\n', 'Omar', 59). :: Omar has 59
+في MATLAB، مخرجات name = input('Name: ', 's'); fprintf('Hi %s\n', name); عندما يكتب المستخدم Sara. :: Hi Sara
+مخرجات fprintf('%d apples\n', 3) في MATLAB. :: 3 apples
+في MATLAB، قيمة age + 1 بعد age = input('Enter your age: '); عندما يكتب المستخدم 22. :: 23
+في MATLAB، مخرجات fprintf('%d, %d\n', 43, 85). :: 43, 85
+في MATLAB، عدد الأسطر التي يطبعها fprintf('Try again\nNext step\nLoading\n'). :: 3
+في MATLAB، مخرجات fprintf('All set'); fprintf(' Ready\n'); :: All set Ready (في سطر واحد)
+في MATLAB، مخرجات fprintf('%s ran %d\n', 'Sara', 49). :: Sara ran 49
+في MATLAB، مخرجات name = input('Name: ', 's'); fprintf('Welcome %s\n', name); عندما يكتب المستخدم Lina. :: Welcome Lina
+في MATLAB، قيمة age + 17 بعد age = input('Enter your age: '); عندما يكتب المستخدم 50. :: 67
+في MATLAB، مخرجات fprintf('%d / %d\n', 11, 39). :: 11 / 39
+في MATLAB، عدد الأسطر التي يطبعها fprintf('Well done\nStart\n'). :: 2
+في MATLAB، مخرجات fprintf('Ready'); fprintf(' Well done\n'); :: Ready Well done (في سطر واحد)
+في MATLAB، مخرجات fprintf('%s ran %d\n', 'Sara', 84). :: Sara ran 84
+في MATLAB، مخرجات name = input('Name: ', 's'); fprintf('Thanks %s\n', name); عندما يكتب المستخدم Omar. :: Thanks Omar
+في MATLAB، قيمة age + 14 بعد age = input('Enter your age: '); عندما يكتب المستخدم 41. :: 55
+في MATLAB، مخرجات fprintf('%d and %d\n', 24, 70). :: 24 and 70
+في MATLAB، عدد الأسطر التي يطبعها fprintf('Test passed\nWell done\nLoading\n'). :: 3
+في MATLAB، مخرجات fprintf('Test passed'); fprintf(' Ready\n'); :: Test passed Ready (في سطر واحد)
+في MATLAB، مخرجات fprintf('%s has %d\n', 'Lina', 100). :: Lina has 100
+في MATLAB، قيمة age + 14 بعد age = input('Enter your age: '); عندما يكتب المستخدم 37. :: 51
+في MATLAB، مخرجات fprintf('%d and %d\n', 2, 46). :: 2 and 46
+في MATLAB، عدد الأسطر التي يطبعها fprintf('Welcome\nWell done\nStart\nLab open\n'). :: 4
+في MATLAB، مخرجات fprintf('Lab open'); fprintf(' All set\n'); :: Lab open All set (في سطر واحد)
+مخرجات fprintf('Hello'); fprintf('World\n') في MATLAB. :: HelloWorld
+في MATLAB، مخرجات fprintf('%s ran %d\n', 'Ada', 54). :: Ada ran 54
+في MATLAB، مخرجات name = input('Name: ', 's'); fprintf('Bye %s\n', name); عندما يكتب المستخدم Ada. :: Bye Ada
+في MATLAB، قيمة age + 12 بعد age = input('Enter your age: '); عندما يكتب المستخدم 52. :: 64
+في MATLAB، مخرجات fprintf('%d, %d\n', 6, 53). :: 6, 53
+في MATLAB، عدد الأسطر التي يطبعها fprintf('Saved\nDone\nNext step\n'). :: 3
+في MATLAB، مخرجات fprintf('Finished'); fprintf(' Well done\n'); :: Finished Well done (في سطر واحد)
+في MATLAB، مخرجات fprintf('%s ran %d\n', 'Omar', 91). :: Omar ran 91
+في MATLAB، قيمة age + 8 بعد age = input('Enter your age: '); عندما يكتب المستخدم 11. :: 19
+في MATLAB، مخرجات fprintf('%d %d\n', 89, 58). :: 89 58
+في MATLAB، عدد الأسطر التي يطبعها fprintf('Test passed\nDone\nStart\nNext step\n'). :: 4
+في MATLAB، مخرجات fprintf('%s solved %d\n', 'Ada', 87). :: Ada solved 87
+في MATLAB، مخرجات name = input('Name: ', 's'); fprintf('Welcome %s\n', name); عندما يكتب المستخدم Sara. :: Welcome Sara
+في MATLAB، قيمة age + 12 بعد age = input('Enter your age: '); عندما يكتب المستخدم 43. :: 55
+في MATLAB، مخرجات fprintf('%d %d\n', 31, 31). :: 31 31
+في MATLAB، عدد الأسطر التي يطبعها fprintf('Goodbye\nDone\nStart\n'). :: 3
+في MATLAB، مخرجات fprintf('Finished'); fprintf(' Start\n'); :: Finished Start (في سطر واحد)
+في MATLAB، مخرجات fprintf('%s solved %d\n', 'Omar', 97). :: Omar solved 97
+في MATLAB، مخرجات name = input('Name: ', 's'); fprintf('Bye %s\n', name); عندما يكتب المستخدم Lina. :: Bye Lina
+في MATLAB، قيمة age + 5 بعد age = input('Enter your age: '); عندما يكتب المستخدم 14. :: 19
+في MATLAB، مخرجات fprintf('%d / %d\n', 40, 62). :: 40 / 62
+في MATLAB، عدد الأسطر التي يطبعها fprintf('Finished\nAll set\nLoading\nNext step\n'). :: 4
+في MATLAB، مخرجات fprintf('Well done'); fprintf(' Lab open\n'); :: Well done Lab open (في سطر واحد)
+## 300
+في MATLAB، ما تطبعه شيفرة الشريحة عندما يكتب المستخدم Sara ثم 24. :: Hello, Sara! You are 24 years old.
+في MATLAB، مخرجات fprintf('%s\n%s\n', 'Saved', 'Welcome'). :: Saved، ثم Welcome في السطر التالي
+في MATLAB، مخرجات fprintf('%s bought %d boxes.\n', 'Ada', 9). :: Ada bought 9 boxes.
+في MATLAB، مخرجات x = input('x = '); fprintf('%d squared is %d\n', x, x^2); عندما يكتب المستخدم 15. :: 15 squared is 225
+في MATLAB، ما يعرضه reply = input('Your choice: ', 's'); disp(reply) عندما يكتب المستخدم Chemical. :: Chemical
+في MATLAB، مخرجات n = input('Enter n: '); fprintf('Result: %d\n', n * 4); عندما يكتب المستخدم 28. :: Result: 112
+في MATLAB، مخرجات fprintf('%d', 6); fprintf('%d\n', 55); :: 655
+في MATLAB، ما تطبعه شيفرة الشريحة عندما يكتب المستخدم Sara ثم 25. :: Hello, Sara! You are 25 years old.
+في MATLAB، مخرجات fprintf('%s\n%s\n', 'Test passed', 'Try again'). :: Test passed، ثم Try again في السطر التالي
+في MATLAB، مخرجات fprintf('%s bought %d boxes.\n', 'Ada', 20). :: Ada bought 20 boxes.
+في MATLAB، مخرجات x = input('x = '); fprintf('%d squared is %d\n', x, x^2); عندما يكتب المستخدم 5. :: 5 squared is 25
+في MATLAB، ما يعرضه reply = input('Your choice: ', 's'); disp(reply) عندما يكتب المستخدم Jeddah. :: Jeddah
+في MATLAB، مخرجات n = input('Enter n: '); fprintf('Result: %d\n', n * 5); عندما يكتب المستخدم 13. :: Result: 65
+في MATLAB، مخرجات fprintf('%d', 8); fprintf('%d\n', 28); :: 828
+في MATLAB، ما تطبعه شيفرة الشريحة عندما يكتب المستخدم Lina ثم 28. :: Hello, Lina! You are 28 years old.
+في MATLAB، مخرجات fprintf('%s\n%s\n', 'Next step', 'Try again'). :: Next step، ثم Try again في السطر التالي
+في MATLAB، مخرجات fprintf('%s bought %d boxes.\n', 'Ada', 13). :: Ada bought 13 boxes.
+في MATLAB، مخرجات x = input('x = '); fprintf('%d squared is %d\n', x, x^2); عندما يكتب المستخدم 28. :: 28 squared is 784
+في MATLAB، ما يعرضه reply = input('Your choice: ', 's'); disp(reply) عندما يكتب المستخدم Jubail. :: Jubail
+في MATLAB، مخرجات n = input('Enter n: '); fprintf('Result: %d\n', n * 3); عندما يكتب المستخدم 16. :: Result: 48
+في MATLAB، مخرجات fprintf('%d', 1); fprintf('%d\n', 12); :: 112
+في MATLAB، ما تطبعه شيفرة الشريحة عندما يكتب المستخدم Omar ثم 19. :: Hello, Omar! You are 19 years old.
+في MATLAB، مخرجات fprintf('%s\n%s\n', 'Finished', 'Good luck'). :: Finished، ثم Good luck في السطر التالي
+في MATLAB، مخرجات fprintf('%s bought %d bolts.\n', 'Ada', 11). :: Ada bought 11 bolts.
+في MATLAB، مخرجات x = input('x = '); fprintf('%d squared is %d\n', x, x^2); عندما يكتب المستخدم 4. :: 4 squared is 16
+في MATLAB، مخرجات n = input('Enter n: '); fprintf('Result: %d\n', n * 3); عندما يكتب المستخدم 31. :: Result: 93
+في MATLAB، مخرجات fprintf('%d', 5); fprintf('%d\n', 25); :: 525
+في MATLAB، ما تطبعه شيفرة الشريحة عندما يكتب المستخدم Ada ثم 21. :: Hello, Ada! You are 21 years old.
+في MATLAB، مخرجات fprintf('%s\n%s\n', 'Goodbye', 'Test passed'). :: Goodbye، ثم Test passed في السطر التالي
+في MATLAB، مخرجات fprintf('%s bought %d boxes.\n', 'Omar', 11). :: Omar bought 11 boxes.
+في MATLAB، مخرجات x = input('x = '); fprintf('%d squared is %d\n', x, x^2); عندما يكتب المستخدم 27. :: 27 squared is 729
+في MATLAB، مخرجات n = input('Enter n: '); fprintf('Result: %d\n', n * 5); عندما يكتب المستخدم 49. :: Result: 245
+في MATLAB، مخرجات fprintf('%d', 8); fprintf('%d\n', 32); :: 832
+في MATLAB، ما تطبعه شيفرة الشريحة عندما يكتب المستخدم Omar ثم 26. :: Hello, Omar! You are 26 years old.
+في MATLAB، مخرجات fprintf('%s bought %d chairs.\n', 'Lina', 21). :: Lina bought 21 chairs.
+في MATLAB، مخرجات x = input('x = '); fprintf('%d squared is %d\n', x, x^2); عندما يكتب المستخدم 8. :: 8 squared is 64
+في MATLAB، ما يعرضه reply = input('Your choice: ', 's'); disp(reply) عندما يكتب المستخدم Mechanical. :: Mechanical
+في MATLAB، مخرجات n = input('Enter n: '); fprintf('Result: %d\n', n * 5); عندما يكتب المستخدم 46. :: Result: 230
+في MATLAB، مخرجات fprintf('%d', 1); fprintf('%d\n', 87); :: 187
+في MATLAB، ما تطبعه شيفرة الشريحة عندما يكتب المستخدم Sara ثم 19. :: Hello, Sara! You are 19 years old.
+في MATLAB، مخرجات fprintf('%s\n%s\n', 'Good luck', 'Start'). :: Good luck، ثم Start في السطر التالي
+مخرجات fprintf('%d %s\n', 3, 'cats') في MATLAB. :: 3 cats
+في MATLAB، مخرجات fprintf('%s bought %d boxes.\n', 'Sara', 10). :: Sara bought 10 boxes.
+في MATLAB، ما يعرضه reply = input('Your choice: ', 's'); disp(reply) عندما يكتب المستخدم Khobar. :: Khobar
+في MATLAB، مخرجات n = input('Enter n: '); fprintf('Result: %d\n', n * 5); عندما يكتب المستخدم 32. :: Result: 160
+في MATLAB، مخرجات fprintf('%d', 9); fprintf('%d\n', 84); :: 984
+في MATLAB، ما تطبعه شيفرة الشريحة عندما يكتب المستخدم Ada ثم 30. :: Hello, Ada! You are 30 years old.
+في MATLAB، مخرجات fprintf('%s\n%s\n', 'Ready', 'All set'). :: Ready، ثم All set في السطر التالي
+في MATLAB، مخرجات fprintf('%s bought %d tests.\n', 'Omar', 23). :: Omar bought 23 tests.
+في MATLAB، مخرجات x = input('x = '); fprintf('%d squared is %d\n', x, x^2); عندما يكتب المستخدم 20. :: 20 squared is 400
+## 400
+في MATLAB، مخرجات fprintf('%s was born in %d\n', 'Ada', 2003); fprintf('%s turns %d in 2021\n', 'Ada', 18); :: Ada was born in 2003، ثم Ada turns 18 in 2021 في السطر التالي
+في MATLAB، ما يعرضه برنامج الترديد (echo) في الشريحة عندما يكتب المستخدم y. :: y
+مخرجات fprintf('%s=%d\n', 'x', 5) في MATLAB. :: x=5
+في MATLAB، مخرجات a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); عندما يكتب المستخدم 2 ثم 36. :: 2 + 36 = 38
+في MATLAB، مخرجات w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); عندما يكتب المستخدم 15 ثم 15. :: Area = 225
+في MATLAB، مخرجات fprintf('%d\n%d\n', 11, 3). :: 11، ثم 3 في السطر التالي
+في MATLAB، مخرجات s = input('Name: ', 's'); if strcmp(s, 'Sara'), fprintf('Welcome back, %s\n', s); end عندما يكتب المستخدم Lina. :: لا شيء
+في MATLAB، مخرجات fprintf('%s was born in %d\n', 'Sara', 2001); fprintf('%s turns %d in 2020\n', 'Sara', 19); :: Sara was born in 2001، ثم Sara turns 19 in 2020 في السطر التالي
+في MATLAB، ما يعرضه برنامج الترديد (echo) في الشريحة عندما يكتب المستخدم yes. :: لا شيء
+في MATLAB، مخرجات a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); عندما يكتب المستخدم 11 ثم 44. :: 11 + 44 = 55
+في MATLAB، مخرجات w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); عندما يكتب المستخدم 14 ثم 13. :: Area = 182
+في MATLAB، مخرجات fprintf('%d\n%d\n', 94, 61). :: 94، ثم 61 في السطر التالي
+في MATLAB، مخرجات s = input('Name: ', 's'); if strcmp(s, 'Omar'), fprintf('Welcome back, %s\n', s); end عندما يكتب المستخدم Lina. :: لا شيء
+في MATLAB، مخرجات fprintf('%s was born in %d\n', 'Omar', 2010); fprintf('%s turns %d in 2028\n', 'Omar', 18); :: Omar was born in 2010، ثم Omar turns 18 in 2028 في السطر التالي
+في MATLAB، مخرجات a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); عندما يكتب المستخدم 41 ثم 12. :: 41 + 12 = 53
+في MATLAB، مخرجات w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); عندما يكتب المستخدم 14 ثم 6. :: Area = 84
+في MATLAB، مخرجات fprintf('%d\n%d\n', 99, 31). :: 99، ثم 31 في السطر التالي
+في MATLAB، مخرجات s = input('Name: ', 's'); if strcmp(s, 'Ada'), fprintf('Welcome back, %s\n', s); end عندما يكتب المستخدم Lina. :: لا شيء
+في MATLAB، مخرجات fprintf('%s was born in %d\n', 'Lina', 2000); fprintf('%s turns %d in 2015\n', 'Lina', 15); :: Lina was born in 2000، ثم Lina turns 15 in 2015 في السطر التالي
+في MATLAB، مخرجات a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); عندما يكتب المستخدم 48 ثم 7. :: 48 + 7 = 55
+في MATLAB، مخرجات w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); عندما يكتب المستخدم 14 ثم 10. :: Area = 140
+في MATLAB، مخرجات fprintf('%d\n%d\n', 99, 13). :: 99، ثم 13 في السطر التالي
+في MATLAB، مخرجات s = input('Name: ', 's'); if strcmp(s, 'Ada'), fprintf('Welcome back, %s\n', s); end عندما يكتب المستخدم Ada. :: Welcome back, Ada
+في MATLAB، مخرجات fprintf('%s was born in %d\n', 'Lina', 2002); fprintf('%s turns %d in 2018\n', 'Lina', 16); :: Lina was born in 2002، ثم Lina turns 16 in 2018 في السطر التالي
+في MATLAB، ما يعرضه برنامج الترديد (echo) في الشريحة عندما يكتب المستخدم n. :: لا شيء
+في MATLAB، مخرجات a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); عندما يكتب المستخدم 26 ثم 43. :: 26 + 43 = 69
+في MATLAB، مخرجات fprintf('%d\n%d\n', 12, 20). :: 12، ثم 20 في السطر التالي
+في MATLAB، مخرجات s = input('Name: ', 's'); if strcmp(s, 'Sara'), fprintf('Welcome back, %s\n', s); end عندما يكتب المستخدم Omar. :: لا شيء
+في MATLAB، مخرجات fprintf('%s was born in %d\n', 'Ada', 2007); fprintf('%s turns %d in 2027\n', 'Ada', 20); :: Ada was born in 2007، ثم Ada turns 20 in 2027 في السطر التالي
+في MATLAB، ما يعرضه برنامج الترديد (echo) في الشريحة عندما يكتب المستخدم no. :: لا شيء
+في MATLAB، مخرجات a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); عندما يكتب المستخدم 4 ثم 32. :: 4 + 32 = 36
+مخرجات fprintf('%d\n', 3.0) في MATLAB. :: 3
+في MATLAB، مخرجات w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); عندما يكتب المستخدم 8 ثم 12. :: Area = 96
+في MATLAB، مخرجات fprintf('%d\n%d\n', 59, 36). :: 59، ثم 36 في السطر التالي
+في MATLAB، مخرجات s = input('Name: ', 's'); if strcmp(s, 'Ada'), fprintf('Welcome back, %s\n', s); end عندما يكتب المستخدم Sara. :: لا شيء
+في MATLAB، مخرجات fprintf('%s was born in %d\n', 'Ada', 2003); fprintf('%s turns %d in 2023\n', 'Ada', 20); :: Ada was born in 2003، ثم Ada turns 20 in 2023 في السطر التالي
+في MATLAB، مخرجات a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); عندما يكتب المستخدم 7 ثم 12. :: 7 + 12 = 19
+في MATLAB، مخرجات w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); عندما يكتب المستخدم 8 ثم 15. :: Area = 120
+في MATLAB، مخرجات fprintf('%d\n%d\n', 26, 95). :: 26، ثم 95 في السطر التالي
+في MATLAB، مخرجات fprintf('%s was born in %d\n', 'Sara', 2002); fprintf('%s turns %d in 2018\n', 'Sara', 16); :: Sara was born in 2002، ثم Sara turns 16 in 2018 في السطر التالي
+في MATLAB، مخرجات a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); عندما يكتب المستخدم 5 ثم 40. :: 5 + 40 = 45
+في MATLAB، مخرجات w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); عندما يكتب المستخدم 11 ثم 10. :: Area = 110
+في MATLAB، مخرجات fprintf('%d\n%d\n', 58, 94). :: 58، ثم 94 في السطر التالي
+في MATLAB، مخرجات s = input('Name: ', 's'); if strcmp(s, 'Omar'), fprintf('Welcome back, %s\n', s); end عندما يكتب المستخدم Omar. :: Welcome back, Omar
+في MATLAB، مخرجات a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); عندما يكتب المستخدم 21 ثم 40. :: 21 + 40 = 61
+في MATLAB، مخرجات w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); عندما يكتب المستخدم 10 ثم 15. :: Area = 150
+في MATLAB، مخرجات fprintf('%d\n%d\n', 9, 34). :: 9، ثم 34 في السطر التالي
+في MATLAB، مخرجات fprintf('%s was born in %d\n', 'Sara', 2008); fprintf('%s turns %d in 2028\n', 'Sara', 20); :: Sara was born in 2008، ثم Sara turns 20 in 2028 في السطر التالي
+في MATLAB، مخرجات a = input('a: '); b = input('b: '); fprintf('%d + %d = %d\n', a, b, a + b); عندما يكتب المستخدم 19 ثم 36. :: 19 + 36 = 55
+في MATLAB، مخرجات w = input('w: '); h = input('h: '); fprintf('Area = %d\n', w * h); عندما يكتب المستخدم 4 ثم 9. :: Area = 36
+في MATLAB، مخرجات fprintf('%d\n%d\n', 84, 17). :: 84، ثم 17 في السطر التالي
+## 500
+في MATLAB، مخرجات n = input('Name: ', 's'); disp(n); disp('Welcome'); عندما يكتب المستخدم Omar. :: Omar، ثم Welcome في السطر التالي
+في MATLAB، مخرجات for k = 2:4, fprintf('Lap %d\n', k); end :: Lap 2, Lap 3, Lap 4 (كل واحد في سطر)
+في MATLAB، مخرجات for k = 1:4, fprintf('%d', k); end; fprintf('\n'); :: 1234 (في سطر واحد)
+في MATLAB، مخرجات n = input('n: '); p = n^3; fprintf('%d^3 = %d\n', n, p); عندما يكتب المستخدم 6. :: 6^3 = 216
+في MATLAB، مخرجات name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d chairs.\n', name, k * 2); عندما يكتب المستخدم Sara ثم 2. :: Sara has 4 chairs.
+في MATLAB، مخرجات r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Test passed'), else, disp('Start'), end عندما يكتب المستخدم y. :: Test passed
+في MATLAB، مخرجات i = 1; while i <= 3, fprintf('Pass = %d\n', i); i = i + 1; end :: Pass = 1, Pass = 2, Pass = 3 (كل واحد في سطر)
+في MATLAB، مخرجات x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); عندما يكتب المستخدم 25. :: Root of 625 is 25
+في MATLAB، مخرجات n = input('Name: ', 's'); disp(n); disp('Lab open'); عندما يكتب المستخدم Lina. :: Lina، ثم Lab open في السطر التالي
+في MATLAB، مخرجات for k = 3:5, fprintf('Row %d\n', k); end :: Row 3, Row 4, Row 5 (كل واحد في سطر)
+في MATLAB، مخرجات n = input('n: '); p = n^3; fprintf('%d^3 = %d\n', n, p); عندما يكتب المستخدم 7. :: 7^3 = 343
+في MATLAB، مخرجات name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d bolts.\n', name, k * 5); عندما يكتب المستخدم Ada ثم 3. :: Ada has 15 bolts.
+في MATLAB، مخرجات r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Ready'), else, disp('Welcome'), end عندما يكتب المستخدم y. :: Ready
+في MATLAB، مخرجات i = 1; while i <= 2, fprintf('Pass = %d\n', i); i = i + 1; end :: Pass = 1، ثم Pass = 2 في السطر التالي
+في MATLAB، مخرجات x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); عندما يكتب المستخدم 3. :: Root of 9 is 3
+في MATLAB، مخرجات for k = 2:5, fprintf('Step %d\n', k); end :: Step 2, Step 3, Step 4, Step 5 (كل واحد في سطر)
+في MATLAB، مخرجات for k = 3:7, fprintf('%d', k); end; fprintf('\n'); :: 34567 (في سطر واحد)
+في MATLAB، مخرجات n = input('n: '); p = n^4; fprintf('%d^4 = %d\n', n, p); عندما يكتب المستخدم 6. :: 6^4 = 1296
+في MATLAB، مخرجات name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d cars.\n', name, k * 5); عندما يكتب المستخدم Lina ثم 8. :: Lina has 40 cars.
+في MATLAB، مخرجات r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('All set'), else, disp('Test passed'), end عندما يكتب المستخدم y. :: All set
+في MATLAB، مخرجات x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); عندما يكتب المستخدم 6. :: Root of 36 is 6
+في MATLAB، مخرجات n = input('Name: ', 's'); disp(n); disp('All set'); عندما يكتب المستخدم Ada. :: Ada، ثم All set في السطر التالي
+في MATLAB، مخرجات for k = 1:4, fprintf('Step %d\n', k); end :: Step 1, Step 2, Step 3, Step 4 (كل واحد في سطر)
+في MATLAB، مخرجات for k = 1:5, fprintf('%d', k); end; fprintf('\n'); :: 12345 (في سطر واحد)
+في MATLAB، مخرجات n = input('n: '); p = n^4; fprintf('%d^4 = %d\n', n, p); عندما يكتب المستخدم 4. :: 4^4 = 256
+في MATLAB، مخرجات name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d bolts.\n', name, k * 4); عندما يكتب المستخدم Omar ثم 2. :: Omar has 8 bolts.
+في MATLAB، مخرجات r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Well done'), else, disp('Loading'), end عندما يكتب المستخدم n. :: Loading
+في MATLAB، مخرجات i = 1; while i <= 3, fprintf('Count = %d\n', i); i = i + 1; end :: Count = 1, Count = 2, Count = 3 (كل واحد في سطر)
+في MATLAB، مخرجات x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); عندما يكتب المستخدم 8. :: Root of 64 is 8
+في MATLAB، مخرجات for k = 4:7, fprintf('Row %d\n', k); end :: Row 4, Row 5, Row 6, Row 7 (كل واحد في سطر)
+في MATLAB، مخرجات for k = 2:4, fprintf('%d', k); end; fprintf('\n'); :: 234 (في سطر واحد)
+في MATLAB، مخرجات n = input('n: '); p = n^2; fprintf('%d^2 = %d\n', n, p); عندما يكتب المستخدم 2. :: 2^2 = 4
+في MATLAB، مخرجات name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d bolts.\n', name, k * 4); عندما يكتب المستخدم Sara ثم 9. :: Sara has 36 bolts.
+في MATLAB، مخرجات r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Saved'), else, disp('Good luck'), end عندما يكتب المستخدم y. :: Saved
+في MATLAB، مخرجات i = 1; while i <= 4, fprintf('Count = %d\n', i); i = i + 1; end :: Count = 1, Count = 2, Count = 3, Count = 4 (كل واحد في سطر)
+في MATLAB، مخرجات x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); عندما يكتب المستخدم 5. :: Root of 25 is 5
+في MATLAB، مخرجات n = input('Name: ', 's'); disp(n); disp('Try again'); عندما يكتب المستخدم Sara. :: Sara، ثم Try again في السطر التالي
+في MATLAB، مخرجات for k = 1:3, fprintf('Lap %d\n', k); end :: Lap 1, Lap 2, Lap 3 (كل واحد في سطر)
+في MATLAB، مخرجات name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d bolts.\n', name, k * 5); عندما يكتب المستخدم Ada ثم 7. :: Ada has 35 bolts.
+في MATLAB، مخرجات r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Test passed'), else, disp('Saved'), end عندما يكتب المستخدم y. :: Test passed
+في MATLAB، مخرجات i = 1; while i <= 4, fprintf('Pass = %d\n', i); i = i + 1; end :: Pass = 1, Pass = 2, Pass = 3, Pass = 4 (كل واحد في سطر)
+في MATLAB، مخرجات x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); عندما يكتب المستخدم 27. :: Root of 729 is 27
+في MATLAB، مخرجات n = input('Name: ', 's'); disp(n); disp('All set'); عندما يكتب المستخدم Omar. :: Omar، ثم All set في السطر التالي
+في MATLAB، مخرجات for k = 1:4, fprintf('Row %d\n', k); end :: Row 1, Row 2, Row 3, Row 4 (كل واحد في سطر)
+في MATLAB، مخرجات for k = 3:6, fprintf('%d', k); end; fprintf('\n'); :: 3456 (في سطر واحد)
+في MATLAB، مخرجات n = input('n: '); p = n^4; fprintf('%d^4 = %d\n', n, p); عندما يكتب المستخدم 3. :: 3^4 = 81
+في MATLAB، مخرجات name = input('Name: ', 's'); k = input('k: '); fprintf('%s has %d pens.\n', name, k * 3); عندما يكتب المستخدم Omar ثم 2. :: Omar has 6 pens.
+في MATLAB، مخرجات r = input('(y/n): ', 's'); if strcmp(r, 'y'), disp('Try again'), else, disp('Ready'), end عندما يكتب المستخدم y. :: Try again
+في MATLAB، مخرجات x = input('x: '); fprintf('Root of %d is %d\n', x^2, sqrt(x^2)); عندما يكتب المستخدم 18. :: Root of 324 is 18
+في MATLAB، مخرجات n = input('Name: ', 's'); disp(n); disp('Finished'); عندما يكتب المستخدم Lina. :: Lina، ثم Finished في السطر التالي

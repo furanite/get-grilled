@@ -1,0 +1,258 @@
+# Turkish for geen2211-3python-9-files.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Python: Dosyalar ve Hatalar
+## 100
+Programınızı diskteki bir dosyaya bağlayan yerleşik Python fonksiyonu. :: open
+Dosyanın tamamını tek bir string olarak yükleyen Python dosya metodu. :: read
+Bir dosyaya string yazan Python dosya metodu. :: write
+Bir dosyayı blok içinde açıp blok bitince otomatik kapatan Python anahtar kelimesi. :: with
+Bir satırın sonundaki yeni satır karakterini ve boşlukları silen Python string metodu. :: strip
+Python'da dosyaya yazmak için open() fonksiyonuna verilen tek harfli mod string'i. :: "w"
+Python'da dosyanın sonuna eklemek için open() fonksiyonuna verilen tek harfli mod string'i. :: "a"
+Python'da with open("data.txt") ___ f: satırında dosya değişkenini adlandıran anahtar kelime. :: as
+Hata verebilecek bir kod bloğunu başlatan Python anahtar kelimesi. :: try
+Yalnızca try bloğunda hata oluşursa çalışan bloğu başlatan Python anahtar kelimesi. :: except
+Python'da kullanıcı yaşı için hello yazdığında dersteki try örneğinin yazdırdığı mesaj. :: Please enter a whole number
+Python'da kullanıcı yaşı için 19 yazdığında dersteki try örneğinin yazdırdığı satır. :: Next year: 20
+Python'da program çalışırken oluşan ve yakalanabilen hata. :: İstisna (exception)
+int("hello") ifadesinin fırlattığı Python istisnası. :: ValueError
+Python'da dersteki "Dosyadaki sayıları topla" örneğinin yazdırdığı toplam. :: Total: 143.5
+Python'da dersteki dosya toplama döngüsünden önce total'in başlangıç değeri. :: 0
+Python'da with bloğunda açılan bir dosyaya blok bitince olan. :: Otomatik olarak kapatılır
+Python'da dosyayı satır satır okuyan ___ line in f: satırındaki döngü anahtar kelimesi. :: for
+Python'da f.read() size dosyanın tamamını tek bir ___ olarak verir. :: String
+Python'da açık bir dosya üzerinde dönmenin size teker teker verdiği şey. :: Satırlar
+Python'da dersteki yazma örneğinin out.txt dosyasına koyduğu iki satırın metni. :: First line ve Second line
+Python'da except ValueError: bloğunun, hatalı girdi geldiğinde çökmek yerine programa yaptırdığı. :: Çalışmaya devam etmek
+Bir sonraki yazma işleminin yeni satırdan başlaması için Python string'ine eklenen kaçış dizisi. :: \n
+Python'da dersteki try örneğinde input() fonksiyonunu saran dönüşüm (casting) fonksiyonu. :: int
+Python'da bir dosyayı "w" ile açmanın dosyadaki mevcut içeriğe yaptığı. :: Siler (yerine yazar)
+Python'da bir dosyayı "a" ile açmanın yazdığınız yeni metne yaptığı. :: Dosyanın sonuna ekler
+Python'da bir istisna fırlatılıp kimse yakalamazsa programın yaptığı. :: Çöker (traceback ile durur)
+Python'da metin dosyası üzerinde f.read() çağrısının döndürdüğü veri tipi. :: str (string)
+Python'da with open("data.txt") as ___: satırında, as sözcüğünden sonra dosya değişkenine genellikle verilen tek harfli ad. :: f (dosya nesnesi)
+Python'da bir dosyayı satır satır dolaşmanın en basit yolu. :: Dosya nesnesi üzerinde for döngüsü
+Python'da open() fonksiyonunun programınızı bağladığı şey. :: Diskteki bir dosya
+Python'da programın çökmek yerine devam etmesi için bir hatayı yakalama. :: İstisna yakalama (exception handling)
+Python'da dersteki dosya toplama örneğinin her sayıyı eklediği değişken. :: total
+Python'da bir programın okuduğu veya yazdığı, diskte duran ve program bittikten sonra da kalan şey. :: (Metin) dosyası
+Python'da open("out.txt", "w") içindeki "w" modunun karşılık geldiği İngilizce kelime. :: Write (yazma)
+Python'da dosyadan okunan "42" string'ini tam sayıya çeviren yerleşik fonksiyon. :: int
+Python'da dosyadan okunan "3.5" string'ini ondalıklı sayıya çeviren yerleşik fonksiyon. :: float
+Python'da open("out.txt", "a") içindeki "a" modunun karşılık geldiği İngilizce kelime. :: Append (ekleme)
+Python'da try satırını bitiren noktalama işareti. :: İki nokta (:)
+Python'da hiçbir şey ters gitmediğinde atlanan try deyimi bloğu. :: except bloğu
+Python'da open() fonksiyonuna verilen, "data.txt" gibi ilk argüman. :: Dosya adı
+Python'da dersteki okuma örneklerinin açtığı dosyanın adı. :: data.txt
+Python'da with open("data.txt") as f satırını bitiren noktalama işareti. :: İki nokta (:)
+Kullanıcı yaş yerine harf yazdığında except içinde belirtmeniz gereken Python istisnası. :: ValueError
+Python'da f.read() çağrısının dosyanın ne kadarını tek seferde yüklediği. :: Tamamını (bütün dosyayı)
+Python'da "out.txt" dosyasını yazmak için açan tam çağrı. :: open("out.txt", "w")
+Python'da "log.txt" dosyasını sona eklemek için açan tam çağrı. :: open("log.txt", "a")
+Python'da dersteki dosya toplama örneğinin dosyalar, döngüler ve dönüşümle birleştirdiği kalıp. :: Biriktirici (accumulator) kalıbı
+Python'da dersteki yazma örneğinin out.txt dosyasına koyduğu metin satırı sayısı. :: 2
+Python'da dersin for ___ in f: içinde her satır için kullandığı değişken adı. :: line
+## 200
+Python'da write() dosya metodu kendiliğinden yeni satıra geçmediği için sizin eklemeniz gereken şey. :: Yeni satır karakteri \n
+Python'da düz open() yerine with open(...) tercih etmenin nedeni. :: Hata olsa bile dosya otomatik kapanır
+Python'da şunun çıktısı: try: age = int("21"); print("Next year:", age + 1) except ValueError: print("Please enter a whole number"). :: Next year: 22
+Python'da şunun çıktısı: try: n = int("abc"); print("ok") except ValueError: print("bad"). :: bad
+Python'da for line in f içindeki her satırın sonunda hâlâ bulunan ve strip() ile silinen şey. :: Yeni satır karakteri \n
+Python'da şunun çıktısı: try: n = int("12"); print(n * 2) except ValueError: print("bad"). :: 24
+Python'da şunun çıktısı: try: n = int("9"); print("B") except ValueError: print("C"). :: B
+Python'da int(input()) hatasını yakalayıp adını veren satır, except ___: biçiminde. :: except ValueError:
+Python'da with open("out.txt", "w") as f: f.write("Hi\n") kodundan sonra out.txt içeriği. :: Hi (tek satır)
+Python'da bir dosyaya "w" ile "old\n" yazıldıktan sonra yeniden "w" ile açılıp "new\n" yazılırsa dosyanın içeriği. :: new
+Python'da bir dosyaya "w" ile "old\n" yazıldıktan sonra "a" ile açılıp "new\n" yazılırsa dosyanın içeriği. :: old, sonraki satırda new
+Python'da "w" ile açılan tek bir with bloğunda f.write("A"); f.write("B") kodundan sonra dosyanın içeriği. :: AB (tek satırda)
+Python'da "w" ile açılan tek bir with bloğunda f.write("A\n"); f.write("B\n") kodundan sonra dosyanın içeriği. :: A ve B ayrı satırlarda
+Python'da line "42\n" iken line.strip() değeri. :: '42'
+Python'da dosyadan okunan bir sayıya ekleme yaparkenki gibi float("2.5") + 1 değeri. :: 3.5
+Python'da şunun değeri: float("10"). :: 10.0
+Python'da şunun çıktısı: print(int(float("3.5"))). :: 3
+Python'da dersteki dosya toplama döngüsünün 1.5 ve 2.5 satırlarını içeren bir dosya için yazdırdığı toplam. :: Total: 4.0
+Python'da dersteki dosya toplama döngüsünün 2 ve 3.5 satırlarını içeren bir dosya için yazdırdığı toplam. :: Total: 5.5
+Python'da dersteki okuma döngüsünün, print(line.strip()), "Sara\nOmar\n" içeren bir dosya için yazdırdığı iki satır. :: Sara, ardından Omar
+Python'da "hi" içeren bir dosyada contents = f.read() kodundan sonra print(contents) çıktısı. :: hi
+Python'da şunun çıktısı: try: x = int("7") except ValueError: x = 0, ardından print(x). :: 7
+Python'da şu koddan sonra x değeri: try: x = int("seven") except ValueError: x = 0. :: 0
+Python'da şunun çıktısı: try: print(int("5") + 1) except ValueError: print("error"). :: 6
+Python'da kullanıcı 30 yazdığında dersteki try örneğinde except ValueError bloğunun çalışıp çalışmadığı. :: Hayır (hata oluşmaz)
+Python'da kullanıcı yaşı için 0 yazdığında dersteki try örneğinin yazdırdığı satır. :: Next year: 1
+Python'da şunun değeri: "  7  \n".strip(). :: '7'
+Python'da şunun çıktısı: d = {"a": 1}; print(d.get("b", 0)). :: 0
+Python'da şunun değeri: int("8\n".strip()) * 2. :: 16
+Python'da şunun değeri: float("2.5\n".strip()). :: 2.5
+Python'da dersteki yazma örneği ("w" modu) iki kez çalıştırıldıktan sonra out.txt dosyasındaki satır sayısı. :: 2 ("w" eski içeriği siler)
+Python'da out.txt dersteki iki satırı zaten içeriyorsa ve örnek "w" yerine "a" ile yeniden çalıştırılırsa satır sayısı. :: 4
+Python'da "ab\ncd\n" içeren bir dosya için for line in f: print(line.strip().upper()) kodunun yazdırdığı iki satır. :: AB, ardından CD
+Python'da dersteki okuma döngüsünde 4 satırlık bir dosya için print'in çalışma sayısı. :: 4
+Python'da dosyadan okunan bir yiyeceği numaralandırırkenki gibi str(3) + ". " + "dates" değeri. :: '3. dates'
+Python'da "rice" kelimesini kendi satırına koymak için write() fonksiyonuna verilecek string. :: "rice\n"
+Python'da şunun değeri: "First line\n".strip(). :: 'First line'
+Python'da şunun çıktısı: try: total = 10 / 2 except ValueError: total = 0, ardından print(total). :: 5.0
+Python'da şunun çıktısı: try: print(int("3") * int("4")) except ValueError: print("oops"). :: 12
+Python'da şunun çıktısı: try: print(int("3") * int("four")) except ValueError: print("oops"). :: oops
+Python'da "10 20\n30\n" içeren bir dosyada contents = f.read() kodundan sonra contents.split() değeri. :: ['10', '20', '30']
+Python'da yalnızca "ab" içeren bir dosyada contents = f.read() kodundan sonra len(contents) değeri. :: 2
+Python'da şunun değeri: sum([float(x) for x in ["1.5", "2"]]). :: 3.5
+Python'da şunun çıktısı: try: v = float("2.5") except ValueError: v = -1, ardından print(v * 2). :: 5.0
+Python'da line = "  Omar \n" için print(line.strip()) komutunun gösterdiği metin. :: Omar
+Python'da line = "Sara,90\n" için line.strip().split(",") değeri. :: ['Sara', '90']
+Python'da line = "Sara,90\n" için int(line.strip().split(",")[1]) değeri. :: 90
+Python'da with open("out.txt", "w") as f: f.write("x\n"), ardından with open("out.txt") as f: print(f.read().strip()) kodunun çıktısı. :: x
+Python'da "w" ile açılan bir with bloğunda for food in ["rice", "dates"]: f.write(food + "\n") kodundan sonra dosyanın içeriği. :: rice ve dates ayrı satırlarda
+Python'da şu koddan sonra y değeri: try: y = int("4") * 2 except ValueError: y = -1. :: 8
+## 300
+Python'da try: print("a"); n = int("x"); print("b") except ValueError: print("c") ve bloktan sonra print("d") kodunun çıktısı. :: a, c, d (her biri ayrı satırda)
+Python'da bir dosya "10\n20\n30\n" içeriyor. total = 0, ardından for line in f: total += float(line) kodundan sonra total değeri. :: 60.0
+Python'da bir dosya "3\n4\n" içeriyor. float(line) değerini total'e, 1'i count'a ekleyip sonra total / count yazdıran döngünün yazdırdığı ortalama. :: 3.5
+Python'da bir dosya "Sara\nOmar\nLina\n" içeriyor. for line in f: print(line.strip()[-1], end="") kodunun çıktısı. :: ara
+Python'da bir dosya "Sara\nOmar\n" içeriyor. n = 1, ardından for line in f: print(n, line.strip()); n += 1 kodunun yazdırdığı iki satır. :: 1 Sara, ardından 2 Omar
+Python'da with open("t.txt","w") as f: f.write("x"); f.write("y") kodundan sonra dosyanın içeriği. :: xy
+Python'da "w" modunda for i in range(3): f.write(str(i)) çalıştıran bir with bloğundan sonra dosyanın içeriği. :: 012
+Python'da bir dosya "ab\ncd\n" içeriyor. print(f.read().strip().upper()) kodunun yazdırdığı iki satır. :: AB, ardından CD
+Python'da bir dosya "5\n7\n" içeriyor. int(f.read().split()[1]) * 2 değeri. :: 14
+Python'da bir dosya "rice\ndates\n" içeriyor. f.read().count("a") değeri. :: 1
+Python'da bir dosya "a\nb\nc\n" içeriyor. count = 0, ardından for line in f: count += 1 kodundan sonra count değeri. :: 3
+Python'da bir dosya ayrı satırlarda 10, 20 ve 30 içeriyor. print(f.read().split()) kodunun çıktısı. :: ['10', '20', '30']
+Python'da with open("t.txt", "w") as f: for food in ["rice", "dates"]: f.write(food) kodundan sonra dosyanın içeriği. :: ricedates
+Python'da with open("t.txt", "w") as f: for i in range(1, 4): f.write(str(i * i) + "\n") kodundan sonra dosyanın içeriği. :: 1, 4 ve 9 ayrı satırlarda
+Python'da bir dosyaya "w" ile "1\n" yazılıyor, sonra "a" ile "2\n", ardından yine "a" ile "3\n" ekleniyor. Dosyanın satırları. :: 1, 2 ve 3 ayrı satırlarda
+Python'da bir dosya "x\n" içeriyor. "a" ile açılıp "y\n" yazılıyor, sonra "w" ile açılıp "z\n" yazılıyor. Dosyanın içeriği. :: z
+Python'da şunun çıktısı: try: n = int("12"); print(n + 1) except ValueError: print("bad"), ardından print("done"). :: 13, ardından done
+Python'da şunun çıktısı: try: n = int("1two"); print(n + 1) except ValueError: print("bad"), ardından print("done"). :: bad, ardından done
+Python'da şu koddan sonra bad değeri: bad = 0, ardından for s in ["4", "x", "6", "y"]: try: int(s) except ValueError: bad += 1. :: 2
+Python'da şu koddan sonra total değeri: total = 0, ardından for s in ["4", "x", "6"]: try: total += int(s) except ValueError: total -= 1. :: 9
+Python'da şu koddan sonra nums değeri: nums = [], ardından for s in ["3", "a", "5"]: try: nums.append(int(s)) except ValueError: nums.append(0). :: [3, 0, 5]
+Python'da while True: try: n = int(input()); break except ValueError: print("again") kodunda kullanıcı sırasıyla x, y ve 7 yazarsa "again" kaç kez yazdırılır? :: 2
+Python'da while True: try: n = int(input()); break except ValueError: print("Try again") kodunda kullanıcı önce abc, sonra 12 yazarsa n değeri. :: 12
+Python'da şunun çıktısı: try: x = int("5"); y = int("z") except ValueError: print(x). :: 5
+Python'da şu koddan sonra x değeri: x = 1; try: x = int("q") except ValueError: x = x + 1. :: 2
+Python'da şu koddan sonra x değeri: x = 1; try: x = int("3") except ValueError: x = x + 1. :: 3
+Python'da şunun çıktısı: try: print(int("7") + float("0.5")) except ValueError: print("bad"). :: 7.5
+Python'da bir dosya "Sara,90\nOmar,75\n" içeriyor. 0'dan başlayarak for line in f: total += int(line.strip().split(",")[1]) kodundan sonra total değeri. :: 165
+Python'da bir dosya "Sara,90\nOmar,75\n" içeriyor. for line in f: name, mark = line.strip().split(","); print(name, mark) kodunun yazdırdığı iki satır. :: Sara 90, ardından Omar 75
+Python'da bir dosya "2.5\n4\n" içeriyor. max([float(line) for line in f]) değeri. :: 4.0
+Python'da bir dosya "x\ny\n" içeriyor. [line.strip() for line in f] değeri. :: ['x', 'y']
+Python'da bir dosya "1\n2\n3\n" içeriyor. len(f.read().split()) değeri. :: 3
+Python'da bir dosya "to be or not\n" içeriyor. f.read().split()[-1] değeri. :: 'not'
+Python'da bir dosya "Sara 90\nOmar 75\nLina 88\n" içeriyor. f.read().split() çağrısının döndürdüğü toplam kelime sayısı. :: 6
+Python'da bir dosya "Sara 90\nOmar 75\nLina 88\n" içeriyor. [l.strip() for l in f][1] değeri. :: 'Omar 75'
+Python'da bir dosya "Sara 90\nOmar 75\nLina 88\n" içeriyor. f.read().count("\n") değeri. :: 3
+Python'da dosyadan okunan satırları yazdırırken print(line, end="") kullanılmasının nedeni. :: Her satır zaten \n ile biter; böylece aralarda boş satır oluşmaz
+Python'da her dosya satırı için strip() olmadan print(line) yazarsanız gördüğünüz çıktı düzeni. :: Her satırdan sonra boş bir satır (çift aralık)
+Python'da bir dosyaya "A" yazılıyor, sonra "B" ekleniyor, sonra "C" yazılıyor, sonra "D" ekleniyor. Dosyanın son içeriği. :: CD
+Python'da bir dosya "Lina\n" içeriyor. contents = f.read().strip() + "!" kodundan sonra contents değeri. :: 'Lina!'
+Python'da şu koddan sonra out.count("\n") değeri: out = "", ardından for food in ["rice", "dates"]: out += food + "\n". :: 2
+Python'da with open("t.txt", "w") as f: f.write("7\n") kodundan sonra, contents bu dosyanın f.read() ile geri okunmuş hâli iken float(contents) * 2 değeri. :: 14.0
+Python'da Sara ile Omar arasında boş bir satır olan dosya için dersteki okuma döngüsünün yazdırdığı. :: Sara, boş bir satır, ardından Omar
+Python'da bir dosya "3\n4\n" içeriyor. for line in f: print(float(line) * 2) kodunun yazdırdığı iki satır. :: 6.0, ardından 8.0
+Python'da bir dosya "3\n4\n" içeriyor. for line in f: print(line.strip() + "0") kodunun yazdırdığı iki satır. :: 30, ardından 40
+Python'da şunun çıktısı: try: v = float("1.5"); print(v + 1) except ValueError: print("bad"). :: 2.5
+Python'da şunun çıktısı: print(int("-5 ".strip()) * 2). :: -10
+Python'da şunun çıktısı: a = "10"; try: print(int(a) // 3) except ValueError: print("bad"). :: 3
+Python'da şunun çıktısı: try: print(int("9") % 4) except ValueError: print("bad"). :: 1
+Python'da şunun çıktısı: s = "hello"; try: print(int(s)) except ValueError: print(s.upper()). :: HELLO
+## 400
+Python'da şunun çıktısı: c = 0, ardından for s in ["1", "x", "3", "y", "5"]: try: c += int(s) except ValueError: c += 10, ardından print(c). :: 29
+Python'da şu koddan sonra t değeri: t = 0, ardından for s in ["2", "two", "3.5", "4"]: try: t += float(s) except ValueError: t -= 1. :: 8.5
+Python'da nums = [], ardından for s in "4,x,9".split(","): try: nums.append(int(s)) except ValueError: print("skip", s), sonra print(nums) kodunun yazdırdığı satırlar. :: skip x, ardından [4, 9]
+Python'da bir dosya "Sara 90\nOmar 75\nLina 87\n" içeriyor. Her satırı bölüp ikinci kelimenin float değerini total'e ekleyen ve satırları sayan döngüden çıkan not ortalaması. :: 84.0
+Python'da bir dosya "Sara 90\nOmar 75\nLina 88\n" içeriyor. Yalnızca notu 80 veya üstü olan adı yazdıran bir döngünün kaç ad yazdırdığı. :: 2
+Python'da bir dosya "Sara 90\nOmar 75\nLina 88\n" içeriyor. marks = {}, ardından for line in f: name, m = line.split(); marks[name] = int(m) kodundan sonra marks değeri. :: {'Sara': 90, 'Omar': 75, 'Lina': 88}
+Python'da bir dosya "to be\nor not to be\n" içeriyor. Dersteki kelime sayımı her satırın split() sonucu üzerinde çalıştıktan sonra counts["be"] değeri. :: 2
+Python'da bir dosya "red\nblue\nred\n" içeriyor. counts = {}, ardından for line in f: c = line.strip(); counts[c] = counts.get(c, 0) + 1 kodundan sonra counts değeri. :: {'red': 2, 'blue': 1}
+Python'da bir dosya "4\n4\n7\n" içeriyor. unique = {0}, ardından for line in f: unique.add(int(line.strip())) kodundan sonra unique değeri. :: {0, 4, 7}
+Python'da bir dosya "10\n20\n30\n" içeriyor. big = 0, ardından for line in f: v = float(line); if v > big: big = v kodundan sonra big değeri. :: 30.0
+Python'da bir dosya "10\nx\n30\n" içeriyor. total = 0, ardından for line in f: try: total += float(line) except ValueError: print("skip") kodundan sonra total değeri. :: 40.0
+Python'da bir dosya "1\na\n2\nb\n" içeriyor. float(line) deneyip her ValueError'ı atlama sayan bir döngüde atlanan satır sayısı. :: 2
+Python'da with open("out.txt", "w") as f: for n in [3, 1, 2]: f.write(str(n * 10) + "\n") kodundan sonra out.txt içeriği. :: 30, 10 ve 20 ayrı satırlarda
+Python'da with open("t.txt", "w") as f: for i, food in enumerate(["rice", "dates"]): f.write(f"{i + 1}. {food}\n") kodundan sonra dosyanın içeriği. :: 1. rice ve 2. dates ayrı satırlarda
+Python'da bir dosya "rice\ndates\n" içeriyor. for i, line in enumerate(f): print(i + 1, line.strip()) kodunun yazdırdığı iki satır. :: 1 rice, ardından 2 dates
+Python'da log.txt "w" ile 2 satır yazıldıktan sonra iki kez "a" ile açılıp her seferinde 1 satır eklenirse satır sayısı. :: 4
+Python'da 2 satırlık log.txt dosyasına "a" ile 3 satır eklendikten sonra "w" ile 1 satır yazılırsa satır sayısı. :: 1
+Python'da with open("t.txt", "w") as f: f.write("a\n"), ardından with open("t.txt", "a") as f: f.write("b\n") kodundan sonra t.txt geri okununca f.read().split() değeri. :: ['a', 'b']
+Python'da with open("t.txt", "w") as f: f.write("5"), ardından with open("t.txt", "a") as f: f.write("5") kodundan sonra, contents dosyanın geri okunmuş hâli iken int(contents) değeri. :: 55
+Python'da with open("numbers.txt", "w") as f: f.write("5\n") ve ardından aynısı "a" ile çalıştıktan sonra dersteki dosya toplama döngüsünün yazdırdığı toplam. :: Total: 10.0
+Python'da int(input()) başarılı olana kadar sorup sonra sayının iki katını yazdıran bir döngünün, kullanıcı önce five sonra 5 yazınca çıktısı. :: 10
+Python'da safe_int(s), try içinde int(s), except ValueError içinde 0 döndürüyorsa safe_int("7") + safe_int("seven") değeri. :: 7
+Python'da safe_int(s), try içinde int(s), except ValueError içinde -1 döndürüyorsa [safe_int(s) for s in ["1", "b", "3"]] değeri. :: [1, -1, 3]
+Python'da bir dosya "Sara 90\nOmar 75\nLina 88\n" içeriyor. Her satırı bölüp en yüksek notu tutan bir döngünün yazdırdığı ad. :: Sara
+Python'da şunun çıktısı: def to_num(s): try: return float(s) except ValueError: return 0, ardından print(to_num("2.5") + to_num("x")). :: 2.5
+Python'da şunun çıktısı: try: age = int("20"); print("Next year:", age + 1) except ValueError: print("Please enter a whole number"), ardından print("Bye"). :: Next year: 21, ardından Bye
+Python'da şunun çıktısı: try: age = int("twenty"); print("Next year:", age + 1) except ValueError: print("Please enter a whole number"), ardından print("Bye"). :: Please enter a whole number, ardından Bye
+Python'da for s in ["3", "c"]: try: print(int(s) * 2) except ValueError: print("?") kodunun yazdırdığı iki satır. :: 6, ardından ?
+Python'da şu koddan sonra ok değeri: ok = [], ardından for s in ["7", "x7", "70"]: try: int(s); ok.append(s) except ValueError: ok.append("bad"). :: ['7', 'bad', '70']
+Python'da "a\n\nb\n\n" içeren bir dosyada count = 0, ardından for line in f: if line.strip() == "": count += 1 kodundan sonra count değeri. :: 2
+Python'da kullanıcı geçerli bir tam sayı yazana kadar soran kalıp. :: while True: try int(input()) ve break; except ValueError: yeniden sor
+Python'da for s in ["4", "four", "6"] için int(s) değerlerini toplayan, hatalı değerlerde hiçbir şey eklemeyen ve sonra toplamı yazdıran döngünün çıktısı. :: 10
+Python'da bir dosya "a\n\nb\n" içeriyor. for line in f: if line.strip(): print(line.strip()) kodunun yazdırdığı satırlar. :: a, ardından b
+Python'da bir dosya "Sara\nOmar\n" içeriyor. names = [], ardından for line in f: names.append(line.strip().upper()) kodundan sonra names değeri. :: ['SARA', 'OMAR']
+Python'da bir dosya "Sara\nOmar\n" içeriyor. strip() olmadan names = [], ardından for line in f: names.append(line) kodundan sonra names değeri. :: ['Sara\n', 'Omar\n']
+Python'da bir dosya "3 4\n5 6\n" içeriyor. total = 0, ardından for line in f: for w in line.split(): total += int(w) kodundan sonra total değeri. :: 18
+Python'da bir dosya "3 4\n5 6\n" içeriyor. [int(line.split()[0]) for line in f] değeri. :: [3, 5]
+Python'da bir dosya "3,4\n5,6\n" içeriyor. grid = [], ardından for line in f: grid.append(line.strip().split(",")) kodundan sonra grid değeri. :: [['3', '4'], ['5', '6']]
+Python'da grid, "3,4\n5,6\n" içeren dosyanın her satırı için line.strip().split(",") eklenerek kurulduktan sonra grid[1][0] değeri. :: '5'
+Python'da bir dosya "2024-11-29\n" içeriyor. int(f.read().strip().split("-")[2]) + 1 değeri. :: 30
+Python'da bir dosya "rice\ndates\nrice\n" içeriyor. Her temizlenmiş (strip) satırı bir kümeye ekleyerek bulunan farklı yiyecek sayısı. :: 2
+Python'da bir dosya "rice\ndates\n" içeriyor. "dates" in f.read() değeri. :: True
+Python'da bir dosya "rice\ndates\n" içeriyor. f.read().split()[1].upper() değeri. :: 'DATES'
+Python'da bir dosya "a b c\nd\n" içeriyor. contents = f.read() kodundan sonra len(contents.split()) değeri. :: 4
+Python'da şunun çıktısı: try: a = int("8"); b = int("0x") except ValueError: b = 1, ardından print(a // b). :: 8
+Python'da şunun çıktısı: x = 0, ardından for s in ["1", "2", "q", "4"]: try: x = x * 10 + int(s) except ValueError: x = 0, ardından print(x). :: 4
+Python'da şunun çıktısı: total = 0, ardından for s in "3x4": try: total += int(s) except ValueError: total *= 2, ardından print(total). :: 10
+Python'da numbers.txt "1\n2\n3.5\n" içeriyorsa dersteki dosya toplama örneğinin yazdırdığı toplam. :: Total: 6.5
+Python'da dersteki dosya toplama fikri numbers.txt'den 2, 4 ve 9'u okuyup satırları da sayınca total / count ortalaması. :: 5.0
+Python'da with open("t.txt", "w") as f: f.write("Hi"), ardından with open("t.txt", "a") as f: f.write(" there") kodundan sonra dosya geri okununca print(f.read().upper()) komutunun yazdırdığı metin. :: HI THERE
+## 500
+Python'da bir dosya "Sara 90\nOmar 75\nLina 88\n" içeriyor. Her satırı bölen, notu int() ile çeviren ve en düşüğü tutan döngünün yazdırdığı ad. :: Omar
+Python'da bir dosya "Sara 90\nOmar x\nLina 88\n" içeriyor. Notu int() ile çevrilemeyen satırlar try/except ValueError ile atlanınca geçerli notların ortalaması. :: 89.0
+Python'da "Sara 90\nOmar x\nLina y\n" içeren dosyanın her satırının ikinci kelimesine int() uygulanınca yakalanan ValueError sayısı. :: 2
+Python'da bir dosya "tea 5\ncoffee 8\n" içeriyor. prices = {}, ardından for line in f: item, cost = line.split(); prices[item] = int(cost) kodundan sonra prices değeri. :: {'tea': 5, 'coffee': 8}
+Python'da bir dosya "tea 5\ncoffee 8\ntea 4\n" içeriyor. Her satır prices[item] = int(cost) ile yüklendikten sonra prices["tea"] değeri. :: 4
+Python'da bir dosya "tea 5\ncoffee 8\ntea 4\n" içeriyor. totals = {}, ardından her satır için totals[item] = totals.get(item, 0) + int(cost) kodundan sonra totals değeri. :: {'tea': 9, 'coffee': 8}
+Python'da bir dosya "a b a\nb c\n" içeriyor. Dersteki kelime sayımı her satırın split() sonucu üzerinde çalıştıktan sonra counts değeri. :: {'a': 2, 'b': 2, 'c': 1}
+Python'da bir dosya "a b a\nb c\n" içeriyor. Her satırın her kelimesini bir kümeye ekleyerek bulunan farklı kelime sayısı. :: 3
+Python'da bir dosya "CS MA\nMA PH\n" içeriyor. first ve second, 1. ve 2. satırın kelimelerinden add() ile kurulan kümeler iken first & second değeri. :: {'MA'}
+Python'da bir dosya "3\n-1\n4\n" içeriyor. [float(line) for line in f if float(line) > 0] değeri. :: [3.0, 4.0]
+Python'da bir dosya "3\nx\n4\n" içeriyor. good = [], ardından for line in f: try: good.append(int(line.strip())) except ValueError: good.append(-1) kodundan sonra good değeri. :: [3, -1, 4]
+Python'da bir dosya "5\n7\n" içeriyor. Her sayı float(line) ile okunup "w" ile açılan out.txt'ye f.write(str(n * 2) + "\n") ile iki katı yazılınca out.txt içeriği. :: 10.0 ve 14.0 ayrı satırlarda
+Python'da data.txt "ab\ncd\n" içerirken with open("data.txt") as src: with open("copy.txt", "w") as dst: for line in src: dst.write(line.upper()) kodundan sonra copy.txt içeriği. :: AB ve CD ayrı satırlarda
+Python'da with open("out.txt", "w") as f: for line in ["x\n", "y\n"]: f.write(line.strip()) kodundan sonra out.txt içeriği. :: xy
+Python'da bir döngü 3 kez çalışıp her seferinde log.txt'yi "w" ile açar ve \n ile biten bir satır yazarsa log.txt'deki satır sayısı. :: 1
+Python'da log.txt boşken bir döngü 3 kez çalışıp her seferinde log.txt'yi "a" ile açar ve \n ile biten bir satır yazarsa satır sayısı. :: 3
+Python'da t.txt'ye "w" ile "1" yazılıp, sonra "a" ile "2\n", ardından "a" ile "3" eklenince t.txt içeriği. :: İlk satırda 12, ikinci satırda 3
+Python'da "12\n3" içeren bir dosya için dersteki dosya toplama döngüsünün yazdırdığı toplam. :: Total: 15.0
+Python'da bir dosya "x\n\ny\n" içeriyor. [l.strip() for l in f if l.strip()] değeri. :: ['x', 'y']
+Python'da for s in ["5", "five", "0"]: try: n = int(s); print("Next year:", n + 1) except ValueError: print("Please enter a whole number") kodunun yazdırdığı satırlar. :: Next year: 6, Please enter a whole number, Next year: 1
+Python'da attempts = 0, ardından for s in ["a", "b", "9", "c"]: attempts += 1; try: n = int(s) except ValueError: continue; sonra break kodundan sonra attempts değeri. :: 3
+Python'da for s in ["4", "x", "6"]: try: v = int(s) except ValueError: continue; sonra print(v * v) kodunun yazdırdığı iki satır. :: 16, ardından 36
+Python'da total = 0, ardından for s in ["4", "x", "6"]: try: total += int(s) except ValueError: break; döngüden sonra print(total) kodunun çıktısı. :: 4
+Python'da dersteki yaş örneğinde int(input("Age: ")) try dışına taşınır ve kullanıcı hello yazarsa olan. :: Program ValueError ile çöker
+Python'da şunun çıktısı: try: x = int("3"); y = int("y"); print(x + y) except ValueError: print(x * 10). :: 30
+Python'da şunun çıktısı: x = 0; try: x = int("4"); x = int("k") except ValueError: x += 100, ardından print(x). :: 104
+Python'da şunun çıktısı: def parse(s): try: return int(s) except ValueError: return len(s), ardından print(parse("12") + parse("abc")). :: 15
+Python'da parse(s), int(s) ya da ValueError olursa len(s) döndürüyorsa print([parse(w) for w in "7 is 10".split()]) kodunun çıktısı. :: [7, 2, 10]
+Python'da şu koddan sonra sum(nums) / len(nums) değeri: nums = [], ardından for s in "4 x 8 y".split(): try: nums.append(int(s)) except ValueError: continue. :: 6.0
+Python'da şu koddan sonra bad değeri: bad = [], ardından for line in ["3\n", "x\n", "5\n", "y\n"]: try: float(line) except ValueError: bad.append(line.strip()). :: ['x', 'y']
+Python'da dersteki dosya toplama döngüsü, "1\n2\n" içeren dosya üzerinde total aralarda 0'lanmadan iki kez çalışınca total değeri. :: 6.0
+Python'da bir dosya "1\n2\n3\n" içeriyor. Bir döngü float(line) değerini total'e, 1'i count'a ekledikten sonra total / count ortalaması. :: 2.0
+Python'da bir dosya "9\n1\n5\n" içeriyor. nums = [float(l) for l in f]; nums.sort() kodundan sonra nums değeri. :: [1.0, 5.0, 9.0]
+Python'da bir dosya "9\n1\n5\n" içeriyor. min() kullanmadan nums = f.read().split(); small = int(nums[0]) ve ardından daha küçük her int(n) değerini tutan döngüyle bulunan en küçük sayı. :: 1
+Python'da bir dosya "Sara,90\nOmar,75\n" içeriyor. [line.strip().split(",")[0] for line in f] değeri. :: ['Sara', 'Omar']
+Python'da bir dosya "Sara,90\nOmar,75\n" içeriyor. for line in f: name, mark = line.strip().split(","); print(f"{name}: {int(mark) + 5}") kodunun yazdırdığı iki satır. :: Sara: 95, ardından Omar: 80
+Python'da with open("t.txt", "w") as f: f.write("ab") kodundan sonra, contents t.txt'nin f.read() ile geri okunmuş hâli iken print(contents[::-1]) çıktısı. :: ba
+Python'da with open("t.txt", "w") as f: f.write("abc"), ardından with open("t.txt", "w") as f: f.write("x") kodundan sonra t.txt içeriği. :: x
+Python'da with open("t.txt", "w") as f: f.write("abc"), ardından with open("t.txt", "a") as f: f.write("abc"[::-1]) kodundan sonra t.txt içeriği. :: abccba
+Python'da bir dosya "level\nrotor\nhello\n" içeriyor. Her temizlenmiş satır w üzerinde w == w[::-1] testiyle bulunan palindrom sayısı. :: 2
+Python'da bir dosya "Engineering\n" içeriyor. Dersteki sesli harf sayma döngüsü f.read().lower() üzerinde çalışınca çıktı. :: Vowels: 5
+Python'da bir dosya "to be or not to be\n" içeriyor. Dersteki kelime sayımı f.read().split() üzerinde çalıştıktan sonra counts["to"] * counts["be"] değeri. :: 4
+Python'da bir dosya "rice\ndates\nfigs\n" içeriyor. for i, line in enumerate(f): if i % 2 == 0: print(line.strip()) kodunun yazdırdığı satırlar. :: rice, ardından figs
+Python'da bir dosya "1\n2\n3\n4\n" içeriyor. [int(l.strip()) for l in f if int(l.strip()) % 2 == 0] değeri. :: [2, 4]
+Python'da bir dosya "1\n2\n3\n4\n" içeriyor. total = 0, ardından for line in f: n = int(line.strip()); if n == 3: break; total += n kodundan sonra total değeri. :: 3
+Python'da bir dosya "1\n2\n3\n4\n" içeriyor. total = 0, ardından for line in f: n = int(line.strip()); if n % 2: continue; total += n kodundan sonra total değeri. :: 6
+Python'da şunun çıktısı: n = 0; for s in "1a2b": try: n = n * 10 + int(s) except ValueError: n += 1, ardından print(n). :: 23
+Python'da bir dosya "5\nfive\n" içeriyor. for line in f: try: print(float(line) + 1) except ValueError: print(line.strip().upper()) kodunun yazdırdığı iki satır. :: 6.0, ardından FIVE
+Python'da bir dosya "8\n0\n2\n" içeriyor. total = 0, ardından for line in f: v = float(line); if v: total += 8 / v kodundan sonra total değeri. :: 5.0
+Python'da şu koddan sonra result değeri: result = [], ardından for s in ["10", "abc", "25"]: try: result.append(int(s) // 5) except ValueError: result.append(len(s)). :: [2, 3, 5]
+Python'da bir dosya "2\n4\n" içeriyor. Bir döngü float(line) değerini total'e, 1'i count'a ekledikten sonra print("Average:", total / count) komutunun yazdırdığı satır. :: Average: 3.0

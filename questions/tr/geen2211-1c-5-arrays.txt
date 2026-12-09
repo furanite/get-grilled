@@ -1,0 +1,272 @@
+# Turkish for geen2211-1c-5-arrays.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: C: Diziler ve Karakter Dizileri
+## 100
+C'de, ortak bir adla erişilen, aynı türden değişkenlerin topluluğu. :: Dizi (array)
+C'de bir dizinin ilk elemanının indisi. :: 0
+C'de int A[6] dizisinin son elemanının indisi. :: 5
+C'de int A[6] dizisindeki eleman sayısı. :: 6
+C'de dizi bildiriminin genel biçimi type var_name[___] şeklindedir. :: size (boyut)
+C'de dizi bildirmek ve elemanına erişmek için kullanılan parantez türü. :: Köşeli parantez [ ]
+C'de köşeli parantez içinde yazılan ve dizinin bir elemanını seçen sayı. :: İndis (subscript)
+C'de ilk değer verilmeden bildirilen yerel bir dizinin hemen sonra içerdiği değerler. :: Çöp değerler
+C'de int A[] = {1, 2, 3} gibi, bildirim sırasında değerleri süslü parantezle vermenin slaytlardaki adı. :: Statik ilk değer verme
+C'de program çalışırken diziyi bir döngü içinde değerlerle doldurmanın adı. :: Çalışma zamanında ilk değer verme
+C'de özel bir null karakteriyle biten karakter dizisi. :: String (karakter dizisi)
+C'de bir string'in sonunu belirten karakter. :: '\0' (null karakter)
+C'de strlen, strcpy, strcmp ve strcat'i bildiren başlık dosyası. :: string.h
+C'de bir string'in uzunluğunu döndüren string.h fonksiyonu. :: strlen
+C'de bir string'i başka birine kopyalayan string.h fonksiyonu. :: strcpy
+C'de iki string'i karşılaştıran string.h fonksiyonu. :: strcmp
+C'de bir string'i başka birinin sonuna ekleyen string.h fonksiyonu. :: strcat
+C'de bir string'in tamamını yazdıran printf biçim belirteci. :: %s
+C'de tek bir karakter yazdıran printf biçim belirteci. :: %c
+C'de "hello" gibi bir string sabitini çevreleyen tırnak türü. :: Çift tırnak
+C'de 'A' gibi tek bir karakter sabitini çevreleyen tırnak türü. :: Tek tırnak
+C'de bir string'in her elemanının veri türü. :: char
+C'de dizi boyutu değişince yalnızca tek satırın değişmesi için slaytlarda kullanılan, ___ size 10 biçimindeki önişlemci satırı. :: #define
+C'de const int MAX_SIZE = 100; ifadesinde MAX_SIZE'ı sabit tutarak dizi boyutu olarak kullanılmasını sağlayan anahtar kelime. :: const
+C'de slaytların float a[25] dizisinin her elemanını okumak için kullandığı scanf biçimi. :: %f
+C'de x[9], int x[10] dizisinin hangi elemanıdır: birinci, dokuzuncu mu, onuncu mu? :: Onuncu
+C'de A dizisinin 2 indisli elemanının yazılışı. :: A[2]
+C'de A dizisinin ilk elemanının yazılışı. :: A[0]
+C'de int month_days[] = {31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31} dizisindeki eleman sayısı. :: 12
+C'de slaytlardaki aylara göre gün sayısı dizisinde month_days[1] değeri. :: 28
+C'de bir dizinin her elemanını dolaşmak için en sık kullanılan döngü. :: for döngüsü
+C'de int A[10] olarak bildirilmiş diziden A[10] okumak bunu aşar. :: Dizi sınırlarını (dizinin sonunu)
+C'de doğru mu yanlış mı: derleyici dizi indisinin sınırlar içinde olup olmadığını her zaman denetler. :: Yanlış
+C'de dizi elemanlarının bellekte art arda yerleşmesini anlatan sözcük. :: Bitişik (contiguous)
+C'de boş string'i gösteren string sabiti. :: "" (arasında hiçbir şey olmayan iki çift tırnak)
+C'de char s[10] dizisinin bayt sayısı. :: 10
+C'de null karakter de sayılırsa "cat" sabiti için saklanan char sayısı. :: 4
+C'de strlen("cat") çağrısının döndürdüğü değer. :: 3
+C'de bir char dizisine tek bir sözcük okuyan scanf biçimi. :: %s
+C'de bir char değişkeninin 'a' gibi tek bir karakteri saklamak için kullandığı bayt sayısı. :: 1
+C'de iki string eşit olduğunda strcmp'in döndürdüğü değer. :: 0
+C'de double d[15] gibi bir bildirimde köşeli parantez içine yazılan sayının adı. :: Boyut (dizi uzunluğu)
+C'de double d[15] dizisindeki eleman sayısı. :: 15
+C'de double d[15] dizisindeki her elemanın türü. :: double
+C'de slaytların bir satırı karakter karakter okumak için döngüde çağırdığı kütüphane fonksiyonu. :: getchar
+C'de birbiriyle ilgili 1000 sayıyı 1000 ayrı değişken yerine saklamak için kullanılan yapı. :: Dizi
+C'de koda doğrudan çift tırnak içinde yazılan "hi" gibi string. :: String sabiti (string literal)
+C'de slaytlara göre strcmp'in iki string arasında yaptığı karşılaştırma türü. :: Sözlüksel (lexicographic)
+C'de slaytların dizi adreslerini işaretsiz tamsayı olarak yazdırmak için ilk kullandığı printf biçimi. :: %u
+C'de int x[10] gibi, elemanlarına tek bir indisle erişilen dizinin slaytlardaki adı. :: Tek boyutlu dizi
+Bu diziye göre a[3] kaçtır? {img:arr-c.svg} :: 4
+Bu dizi 12 değerini hangi indiste tutar? {img:arr-c.svg} :: 4
+
+## 200
+C'de int A[] = {5, 10, 15, 20}; sonrasında A[2] değeri. :: 15
+C'de int A[6]; for (i = 0; i < 6; i++) A[i] = 6 - i; sonrasında A[0] değeri. :: 6
+C'de int A[6]; for (i = 0; i < 6; i++) A[i] = 6 - i; sonrasında A[5] değeri. :: 1
+C'de int x[5] = {76, 99, 0, -3, 8}; printf("%d", x[1] + x[3]); kodunun çıktısı. :: 96
+C'de int marks[] = {72, 83, 65, 80, 76}; sonrasında marks[4] değeri. :: 76
+C'de int A[] = {4, 8, 15, 16, 23, 42}; için derleyicinin diziye verdiği boyut. :: 6
+C'de char name[] = {'A', 'm', 'i', 't'}; için derleyicinin verdiği eleman sayısı. :: 4
+C'de char C[8] = "program"; sonrasında C[3] değeri. :: 'g'
+C'de char C[8] = "program"; bildiriminde '\0' karakterinin yerleştiği konumun indisi. :: 7
+C'de strlen("hello") değeri. :: 5
+C'de int dizisi a 3000 adresinden başlıyor ve her int 4 bayt ise a[5]'in adresi. :: 3020
+C'de char s[] = "hello"; sonrasında s[0] değeri. :: 'h'
+C'de char s[] = "hello"; sonrasında s[4] değeri. :: 'o'
+C'de char s[] = "hello"; sonrasında s[5] değeri. :: '\0' (null karakter)
+C'de char s[] = "code"; printf("%c", s[1]); kodunun çıktısı. :: o
+C'de char name[] = "Omar"; sonrasında strlen(name) değeri. :: 4
+C'de strcmp("abc", "abc") değeri. :: 0
+C'de strcmp("apple", "banana") sonucunun işareti. :: Negatif
+C'de strcmp("dog", "cat") sonucunun işareti. :: Pozitif
+C'de char s[20] = "Lina"; strcat(s, "!"); sonrasında s'nin içeriği. :: Lina!
+C'de char t[10]; strcpy(t, "Ada"); sonrasında t'nin içeriği. :: Ada
+C'de char s[] = "hi"; char t[3]; t = s; kodunun derlenmemesinin nedeni. :: Diziye atama yapılamaz; strcpy kullanılmalı
+C'de iki string'in aynı metni tutup tutmadığını denetlemek için == yerine kullanılacak fonksiyon. :: strcmp
+C'de int A[3] = {1, 2, 3}; printf("%d", A[0] + A[2]); kodunun çıktısı. :: 4
+C'de int A[] = {2, 4, 6, 8}, s = 0; for (i = 0; i < 4; i++) s += A[i]; printf("%d", s); kodunun çıktısı. :: 20
+C'de n elemanla bildirilmiş bir dizinin geçerli indis aralığı. :: 0'dan n - 1'e
+C'de int A[10] dizisinin her elemanını dolaşan for (i = 0; ___; i++) döngüsündeki koşul. :: i < 10
+C'de A, int A[10] iken for (i = 0; i <= 10; i++) A[i] = 0; kodundaki hata. :: Sondan bir sonraki A[10]'a yazar (bir fazla hatası)
+C'de char dizisi c 500 adresinden başlıyor ve her char 1 bayt ise c[6]'nın adresi. :: 506
+C'de slaytların çıktısında &Data[0] 3221224480 ve int'ler 4 bayt iken &Data[1] adresi. :: 3221224484
+C'de int data[10]; for (i = 0; i < 10; i++) data[i] = i; printf("%d", data[7]); kodunun çıktısı. :: 7
+C'de int a[25], b[50]; for (j = 0; j < 50; j++) b[j] = j; for (j = 0; j < 25; j++) a[j] = b[2*j]; sonrasında a[3] değeri. :: 6
+C'de for (j = 0; j < 25; j++) a[j] = b[2*j]; ile a[10]'a kopyalanan b elemanı. :: b[20]
+C'de slaytlardaki sayma programının Alarafah girdisi için bildirdiği a sayısı. :: 3
+C'de slaytlardaki string uzunluğu programının Abdullah-Ali girdisi için yazdırdığı uzunluk. :: 12
+C'de "engineer" sözcüğünü tutabilecek en küçük char dizisi boyutu. :: 9
+C'de char s[] = "Hello"; s[0] = 'J'; printf("%s", s); kodunun çıktısı. :: Jello
+C'de char s[] = "Hello"; s[2] = '\0'; printf("%s", s); kodunun çıktısı. :: He
+C'de char name[20] dizisine bir sözcük okuyan scanf çağrısı. :: scanf("%s", name);
+C'de name bir char dizisiyken scanf("%s", name) çağrısında & gerekmemesinin nedeni. :: Dizi adı zaten bir adrestir
+C'de %s ile scanf'in sözcük okumayı durdurduğu karakter. :: Boşluk karakteri (ilk boşluk)
+C'de kullanıcı Omar Ali yazınca char name[25]; scanf("%s", name); çağrısının name'e kaydettiği. :: Omar (okuma boşlukta durur)
+C'de int marks[5] = {72, 83, 65, 80, 76}, t = 0; for (i = 0; i < 5; i++) t = t + marks[i]; printf("%d", t); kodunun çıktısı. :: 376
+C'de slaytlardaki GPA programında gp_sum 35 ve cred_sum 10 iken gpa = ((float) gp_sum) / cred_sum değeri. :: 3.5
+C'de 0'dan başlayan gp_sum'ın, grade_pt = {4, 3} ve cred = {3, 2} üzerinde gp_sum += grade_pt[i] * cred[i] çalıştıktan sonraki değeri. :: 18
+C'de int x = 2, a[10]; a[x + 2] = 25; sonrasında a[4] değeri. :: 25
+C'de strcat adının kısaltması olduğu İngilizce sözcük. :: Concatenate (birleştirme)
+C'de strcpy(a, b) çağrısında kopyayı alan argüman. :: Birincisi (a, hedef)
+C'de int A[5] dizisini son elemandan ilkine doğru yazdıran döngüde i'nin başlangıç değeri. :: 4
+C'de int A[4] = {7, 3, 9, 2}, m = A[0]; for (i = 1; i < 4; i++) if (A[i] > m) m = A[i]; printf("%d", m); kodunun çıktısı. :: 9
+C'de strlen("") değeri. :: 0
+Bu diziye göre a[0] + a[5] kaçtır? {img:arr-c.svg} :: 12
+Burada çizilen s char dizisi için strlen(s) ne döndürür? {img:str-c.svg} :: 5
+Bu C string'inin son kutusundaki karakterin adı. {img:str-c.svg} :: Null karakter '\0'
+
+## 300
+C'de int A[] = {3, 1, 4, 1, 5}; printf("%d", A[A[0]]); kodunun çıktısı. :: 1
+C'de int A[] = {3, 1, 4, 1, 5}; printf("%d", A[A[2]]); kodunun çıktısı. :: 5
+C'de int A[5]; for (i = 0; i < 5; i++) A[i] = i * i; printf("%d", A[3]); kodunun çıktısı. :: 9
+C'de int A[] = {2, 4, 6, 8, 10}, c = 0; for (i = 0; i < 5; i++) if (A[i] > 5) c++; printf("%d", c); kodunun çıktısı. :: 3
+C'de int A[] = {5, 3, 8, 1}, m = A[0]; for (i = 1; i < 4; i++) if (A[i] < m) m = A[i]; printf("%d", m); kodunun çıktısı. :: 1
+C'de int A[] = {1, 2, 3, 4}; for (i = 3; i >= 0; i--) printf("%d", A[i]); kodunun çıktısı. :: 4321
+C'de int A[] = {-2, 5, -1, 4}, s = 0; for (i = 0; i < 4; i++) if (A[i] < 0) s = s - A[i]; else s = s + A[i]; printf("%d", s); kodunun çıktısı. :: 12
+C'de strlen("Hello World") değeri. :: 11
+C'de 1200 adresinden başlayan float marks[50] dizisinde, float'lar 4 bayt iken marks[9]'un adresi. :: 1236
+C'de strlen("A\0BC") değeri. :: 1
+C'de int A[6]; for (i = 0; i < 6; i++) A[i] = 6 - i; for (i = 5; i >= 3; i--) printf("%d", A[i]); kodunun çıktısı. :: 123
+C'de char s[20] = "Get"; strcat(s, " "); strcat(s, "Grilled"); sonrasında s'nin içeriği. :: Get Grilled
+C'de char s[20] = "abc"; strcat(s, "de"); sonrasında strlen(s) değeri. :: 5
+C'de char s[10]; strcpy(s, "hello"); strcpy(s, "hi"); printf("%s", s); kodunun çıktısı. :: hi
+C'de int x[5] = {76, 99, 0, -3, 8}, c = 0; for (i = 0; i < 5; i++) if (x[i] <= 0) c++; printf("%d", c); kodunun çıktısı. :: 2
+C'de char s[] = "Abdullah"; c = 0; for (i = 0; s[i] != '\0'; i++) if (s[i] == 'l') c++; printf("%d", c); kodunun çıktısı. :: 2
+C'de strcmp("abc", "abcd") sonucunun işareti. :: Negatif
+C'de strcmp("abd", "abc") sonucunun işareti. :: Pozitif
+C'de char s[] = "level"; int n = strlen(s); printf("%c", s[n - 1]); kodunun çıktısı. :: l
+C'de char s[] = "banana"; c = 0; for (i = 0; s[i] != '\0'; i++) if (s[i] == 'a') c++; printf("%d", c); kodunun çıktısı. :: 3
+C'de bir string'i sonuna kadar dolaşmak için s[i] != ___ döngü koşulunda sınanan karakter. :: '\0'
+C'de char s[] = "abc"; for (i = 2; i >= 0; i--) printf("%c", s[i]); kodunun çıktısı. :: cba
+C'de char s[] = "radar"; int i, flag = 0, len = 5; for (i = 0; i < len; i++) if (s[i] != s[len-1-i]) flag = 1; printf("%d", flag); kodunun çıktısı. :: 0
+C'de char C[8] = "program"; for (i = 0; C[i] != '\0'; i += 2) printf("%c", C[i]); kodunun çıktısı. :: porm
+C'de char t[20]; strcpy(t, "Get"); strcat(t, "Get"); printf("%s", t); kodunun çıktısı. :: GetGet
+C'de char s[30] = "Engineering"; strcat(s, "Computing"); sonrasında strlen(s) değeri. :: 20
+C'de char A[20] = "dog", B[20] = "cat"; if (strcmp(A, B) < 0) printf("%s", A); else printf("%s", B); kodunun çıktısı. :: cat
+C'de int n = strlen("Omar") + strlen("Lina"); printf("%d", n); kodunun çıktısı. :: 8
+C'de slaytlardaki not programının size 3 ve notlar 2, 3, 4 iken yazdırdığı Avg. :: 3.000000
+C'de slaytlardaki programın 1 2 2 2 3 2 2 2 2 7 için bildirdiği en uzun eşit sayı dizisinin uzunluğu. :: 4 (A[5]'ten başlar, değeri 2)
+C'de char s[] = "Omar"; printf("%c%c", s[3], s[0]); kodunun çıktısı. :: rO
+C'de int A[5] = {1, 2, 3, 4, 5}; for (i = 0; i < 5; i++) A[i] = A[i] * A[i]; printf("%d", A[2] + A[4]); kodunun çıktısı. :: 34
+C'de int x = 3, a[10]; for (i = 0; i < 10; i++) a[i] = i * 10; printf("%d", a[10 - x] + a[x + 2]); kodunun çıktısı. :: 120
+C'de int A[] = {1, 2, 3, 4, 5}; for (i = 0; i < 5; i++) A[i] *= 2; sonrasında A[4] değeri. :: 10
+C'de int A[] = {4, 7, 1}, t; t = A[0]; A[0] = A[2]; A[2] = t; printf("%d%d%d", A[0], A[1], A[2]); kodunun çıktısı. :: 174
+C'de char s[5]; strcpy(s, "hello"); kodundaki sorun. :: Taşma: "hello" '\0' ile birlikte 6 bayt ister
+C'de int b[10], x = 2, y = 1; for (i = 0; i < 10; i++) b[i] = i; printf("%d", b[3*x - y]); kodunun çıktısı. :: 5
+C'de char B[5] = {'a', 'e', 'i', 'o', 'u'}; printf("%c%c", B[4], B[1]); kodunun çıktısı. :: ue
+C'de char s[] = "level"; int n = 0; while (s[n]) n++; printf("%d", n); kodunun çıktısı. :: 5
+C'de int A[] = {3, 6, 9}, B[3]; for (i = 0; i < 3; i++) B[i] = A[i] + 1; printf("%d", B[0] + B[2]); kodunun çıktısı. :: 14
+C'de int A[] = {1, 2, 3, 4}, B[4]; for (j = 0; j < 4; j++) B[j] = A[3 - j]; printf("%d%d", B[0], B[3]); kodunun çıktısı. :: 41
+C'de char s[20]; strcpy(s, "on"); strcat(s, "e"); int n = strlen(s); printf("%d", n); kodunun çıktısı. :: 3
+C'de int A[6] = {1, 2, 3, 4, 5, 6}; for (i = 0; i < 6; i += 2) printf("%d", A[i]); kodunun çıktısı. :: 135
+C'de char s[25]; int len = 0; strcpy(s, "Omar"); while (s[len]) len++; printf("%d", len); kodunun çıktısı. :: 4
+C'de int A[] = {1, 2, 2, 2, 3}, count = 1, k; for (k = 1; k < 5; k++) if (A[k] == A[k-1]) count++; printf("%d", count); kodunun çıktısı. :: 3
+C'de float m[3] = {2.5, 3.5, 6.0}, total = 0; for (i = 0; i < 3; i++) total = total + m[i]; printf("%.1f", total / 3); kodunun çıktısı. :: 4.0
+C'de int A[] = {1, 3, 5, 7}, B[] = {3, 4, 5}, c = 0; for (i = 0; i < 4; i++) for (j = 0; j < 3; j++) if (A[i] == B[j]) c++; printf("%d", c); kodunun çıktısı. :: 2
+C'de alıştırma programının A = {2, 4, 6} ve B = {4, 6, 8, 10} dizilerinden kurduğu birleşim dizisi C'nin eleman sayısı. :: 5
+C'de char s[] = "abc", t[] = "abc"; printf("%d", strcmp(s, t) == 0); kodunun çıktısı. :: 1
+C'de char s[] = "abc"; s[0] = s[2]; printf("%s", s); kodunun çıktısı. :: cbc
+C'de int A[] = {10, 20, 30}; A[0] = A[1] + A[2]; A[2] = A[0] - A[1]; printf("%d", A[2]); kodunun çıktısı. :: 30
+C'de int grade_pt[3] = {4, 3, 2}, cred[3] = {3, 3, 4}, gp_sum = 0, cred_sum = 0; for (i = 0; i < 3; i++) { gp_sum += grade_pt[i] * cred[i]; cred_sum += cred[i]; } printf("%d %d", gp_sum, cred_sum); kodunun çıktısı. :: 29 10
+C'de slaytlardaki ters yazdırma programının n = 3 ve 7, 8, 9 sayılarını okuduktan sonra yazdırdığı. :: 9 8 7
+C'de char s[] = "Omar"; i = 0; while (s[i] != 'a') i++; printf("%d", i); kodunun çıktısı. :: 2
+C'de slaytlardaki ünlü harf sayma programının thequickbrownfoxjumpsoverthelazydog için bildirdiği e sayısı. :: 3
+
+## 400
+C'de int A[5] = {1, 2, 3, 4, 5}; for (i = 0; i < 5; i++) A[i] = A[4 - i]; for (i = 0; i < 5; i++) printf("%d", A[i]); kodunun çıktısı. :: 54345
+C'de int A[] = {1, 2, 3, 4, 5}; for (i = 0; i < 2; i++) { t = A[i]; A[i] = A[4 - i]; A[4 - i] = t; } ardından beş elemanın hepsi yazdırılınca çıktı. :: 54321
+C'de int A[] = {1, 2, 3, 4, 5}; for (i = 1; i < 5; i++) A[i] += A[i - 1]; ardından beş elemanın hepsi %d ile yazdırılınca çıktı. :: 1361015
+C'de int A[] = {1, 2, 3, 4, 5}; for (i = 4; i > 0; i--) A[i] = A[i - 1]; ardından beş elemanın hepsi yazdırılınca çıktı. :: 11234
+C'de int A[] = {1, 2, 3, 4, 5}; for (i = 0; i < 4; i++) A[i] = A[i + 1]; ardından beş elemanın hepsi yazdırılınca çıktı. :: 23455
+C'de A[0] ile A[1]'i, A[2] ile A[3]'ü ve böyle devam ederek yer değiştiren alıştırmadan sonra {1, 2, 3, 4, 5} dizisi. :: 2 1 4 3 5
+C'de alıştırma programının {-3, 4, -5, 6} dizisi için hesapladığı mutlak değerler toplamı. :: 18
+C'de alıştırma programının A = {1, 3, 5, 7} ve B = {3, 4, 5, 6} dizilerinden kurduğu kesişim dizisi C. :: 3 5
+C'de alıştırma programının A = {1, 2, 3} ve B = {2, 3, 4} dizilerinden kurduğu birleşim dizisi C. :: 1 2 3 4
+C'de alıştırma programının A = {1, 3, 5, 7} ve B = {3, 4, 5, 6} dizilerinden kurduğu fark dizisi C (A'da olup B'de olmayanlar). :: 1 7
+C'de char s[] = "hello"; n = strlen(s); for (i = 0; i < n / 2; i++) { t = s[i]; s[i] = s[n-1-i]; s[n-1-i] = t; } printf("%s", s); kodunun çıktısı. :: olleh
+C'de char s[] = "engineer"; int ok = 1, n = strlen(s); for (i = 0; i < n / 2; i++) if (s[i] != s[n-1-i]) ok = 0; printf("%d", ok); kodunun çıktısı. :: 0
+C'de char s[] = "Hello World"; c = 0; for (i = 0; s[i]; i++) if (s[i] == ' ') c++; printf("%d", c + 1); kodunun çıktısı. :: 2
+C'de slaytlardaki programın A = {4, 4, 9, 9, 9, 9, 4} için bulduğu en uzun eşit dizi uzunluğu. :: 4
+C'de char s[] = "abc"; strcat(s, "def"); kodundaki tehlike. :: Arabellek taşması: s'de yalnızca 4 char'lık yer var
+C'de char s[10] = "abcdef"; s[3] = '\0'; sonrasında strlen(s) değeri. :: 3
+C'de slaytlardaki en uzun eşit dizi programının A = {7, 3, 3, 8, 8, 8, 1} için bulduğu maxbegin. :: 3
+C'de char A[] = "occupation", B[5] = {'a', 'e', 'i', 'o', 'u'}; int C[5] = {0, 0, 0, 0, 0}; her A[i] ve her j < 5 için if (A[i] == B[j]) C[j]++; ardından printf("%d%d%d%d%d", C[0], C[1], C[2], C[3], C[4]); çıktısı. :: 10121
+C'de slaytlardaki palindrom programının noon girdisi için yazdırdığı. :: noon is a Palindrome
+C'de int A[] = {3, -2, 0, -7, 5}, B[5], C[5], nb = 0, nc = 0; for (i = 0; i < 5; i++) if (A[i] > 0) B[nb++] = A[i]; else if (A[i] < 0) C[nc++] = A[i]; printf("%d %d", nb, C[nc - 1]); kodunun çıktısı. :: 2 -7
+C'de alıştırma programı A = {2, 5, 9} ve B = {4, 8, 12} için A'daki bir x + y toplamını B'deki bir z'ye eşit bulur mu? :: Hayır (toplamlar 7, 11 ve 14)
+C'de int a[10]; for (i = 0; i < 10; i++) a[i] = i * i; printf("%d", a[a[2] + a[1]]); kodunun çıktısı. :: 25
+C'de char line[101] = "Get Grilled"; int c = 0; while (line[c] != ' ') c++; printf("%d", c); kodunun çıktısı. :: 3
+C'de char A[20] = "Omar", B[20] = "Lina"; strcpy(A, B); strcat(B, A); int n = strlen(B); printf("%s %d", B, n); kodunun çıktısı. :: LinaLina 8
+C'de char A[20] = "apple", B[20] = "apricot"; int val = strcmp(A, B); if (val == 0) printf("same"); else if (val < 0) printf("%s", A); else printf("%s", B); kodunun çıktısı. :: apple
+C'de int marks[5] = {72, 83, 65, 80, 76}, t = 0, c = 0; for (i = 0; i < 5; i++) t += marks[i]; for (i = 0; i < 5; i++) if (marks[i] * 5 > t) c++; printf("%d", c); kodunun çıktısı. :: 3
+C'de int A[10], n = 0; for (i = 1; i <= 20; i++) if (i % 3 == 0) A[n++] = i; printf("%d %d", n, A[n - 1]); kodunun çıktısı. :: 6 18
+C'de A = {3, -1, 4, -1, -5} dizisinin pozitiflerini B'ye, negatiflerini C'ye kopyaladıktan sonra nb ve nc sayaçları. :: nb = 2, nc = 3
+C'de int A[] = {2, 7, 1, 8, 2, 8}, c = 0; for (i = 0; i < 6; i++) for (j = i + 1; j < 6; j++) if (A[i] == A[j]) c++; printf("%d", c); kodunun çıktısı. :: 2
+C'de A = {1, 4, 6} ve B = {5, 9, 13} için "A'da B'deki bir z'ye eşit x + y var mı" alıştırmasının yanıtı. :: Evet (1 + 4 = 5)
+C'de slaytlardaki programın 4, 2, 3 not puanları ve 2, 3, 4 kredileri için iki ondalıkla hesapladığı GPA. :: 2.89 (26 / 9)
+C'de int x[10]; for (j = 0; j < 10; j++) x[j] = 2 * j + 1; printf("%d", x[x[2]]); kodunun çıktısı. :: 11
+C'de char a[] = "cat", b[] = "car"; printf("%d", strcmp(a, b) > 0); kodunun çıktısı. :: 1
+C'de char s[] = "abcde"; int c = 0, n = 5; for (i = 0; i < n; i++) if (s[i] != s[n-1-i]) c++; printf("%d", c); kodunun çıktısı. :: 4
+C'de char s[] = "hello", t[10]; for (i = 0; s[i] != '\0'; i++) t[i] = s[i]; t[i] = '\0'; printf("%s %d", t, i); kodunun çıktısı. :: hello 5
+C'de int a[25], b[50]; for (j = 0; j < 50; j++) b[j] = 50 - j; for (j = 0; j < 25; j++) a[j] = b[2*j]; printf("%d %d", a[0], a[24]); kodunun çıktısı. :: 50 2
+C'de int A[3] = {1, 2, 3}, B[3]; for (i = 0; i < 3; i++) B[i] = A[2 - i] * 10; printf("%d", B[0] + B[2]); kodunun çıktısı. :: 40
+C'de dizi 4000 adresinden başlıyor ve her eleman için k = 8 bayt kullanılıyorsa a[7] elemanının adresi. :: 4056 (s + i*k)
+C'de int dizisi a 1000'den başlıyor ve int'ler 4 bayt iken a[i]'nin 1036 adresinde bulunduğu i indisi. :: 9
+C'de char s[] = "Alarafah"; c = 0; for (i = 0; s[i] != '\0'; i++) if (s[i] == 'a' || s[i] == 'A') c++; printf("%d", c); kodunun çıktısı. :: 4
+C'de char s[25] = "Lina", t[25]; strcpy(t, s); t[0] = 'D'; if (strcmp(s, t) > 0) printf("%s", s); else printf("%s", t); kodunun çıktısı. :: Lina
+C'de 1000 adresinden başlayan int A[5] dizisinde, int'ler 4 bayt iken A[3]'ün adresi. :: 1012
+C'de 2000 adresinden başlayan double D[10] dizisinde, double'lar 8 bayt iken D[4]'ün adresi. :: 2032
+C'de n = 10 iken slaytlardaki en uzun eşit dizi while döngüsünün yaptığı A[k] == A[k-1] karşılaştırması sayısı. :: 9
+C'de int x[5] = {76, 99, 0, -3, 8}, min = x[0], max = x[0]; for (i = 1; i < 5; i++) { if (x[i] < min) min = x[i]; if (x[i] > max) max = x[i]; } printf("%d", max - min); kodunun çıktısı. :: 102
+C'de char A[20] = "abc", B[20] = "pq"; strcat(A, B); strcpy(B, A); strcat(B, "z"); printf("%s", B); kodunun çıktısı. :: abcpqz
+C'de int A[] = {5, 2, 9, 1} üzerinde tek kabarcık sıralaması geçişi: for (i = 0; i < 3; i++) if (A[i] > A[i + 1]) yer değiştir; sonra hepsini yazdır. Çıktı? :: 2519
+C'de int A[8] = {1, 1, 0, 1, 1, 1, 0, 1}, count = 0, best = 0; for (i = 0; i < 8; i++) { if (A[i] == 1) count++; else count = 0; if (count > best) best = count; } printf("%d", best); kodunun çıktısı. :: 3
+C'de char s[] = "sara"; for (i = 0; s[i] != '\0'; i++) if (s[i] == 'a') s[i] = 'o'; printf("%s", s); kodunun çıktısı. :: soro
+C'de char s[] = "aXbXc"; int c = 0; for (i = 0; s[i] != '\0'; i++) if (s[i] != 'X') s[c++] = s[i]; s[c] = '\0'; printf("%s", s); kodunun çıktısı. :: abc
+
+## 500
+C'de int A[] = {1, 2, 3, 4, 5}; for (i = 0; i < 5; i++) A[i] = A[(i + 1) % 5]; ardından beş elemanın hepsi yazdırılınca çıktı. :: 23452
+C'de int A[] = {0, 0, 0, 0}; for (i = 0; i < 4; i++) A[A[i]]++; for (i = 0; i < 4; i++) printf("%d", A[i]); kodunun çıktısı. :: 4000
+C'de int A[] = {2, 0, 3, 1}; for (i = 0; i < 4; i++) printf("%d", A[A[A[i]]]); kodunun çıktısı. :: 1302
+C'de char s[] = "Grill"; int i = 0, j = strlen(s) - 1; while (i < j) { char t = s[i]; s[i++] = s[j]; s[j--] = t; } printf("%s", s); kodunun çıktısı. :: llirG
+C'de char s[] = "Engineers"; for (i = 0; s[i]; i += 3) printf("%c", s[i]); kodunun çıktısı. :: Eie
+C'de int A[6]; for (i = 0; i < 6; i++) A[i] = 6 - i; for (i = 0; i < 6; i++) A[i] = A[A[i] - 1]; for (i = 0; i < 6; i++) printf("%d", A[i]); kodunun çıktısı. :: 123321
+C'de slaytlardaki ünlü harf sayacının onomatopoeia sözcüğü için C[0]'dan C[4]'e (a, e, i, o, u) boşluksuz yazdırdığı. :: 21140
+C'de slaytlardaki en uzun eşit dizi programının n = 9 ve 3 3 1 1 1 1 3 3 3 için bildirdiği başlangıç indisi, uzunluk ve değer. :: A[2], uzunluk 4, değer 1
+C'de char s[20]; strcpy(s, "abc"); strcat(s, "abc"); printf("%d", strcmp(s, "abcabc")); kodunun çıktısı. :: 0
+C'de A = {1, 4, 6} dizisinin iki farklı elemanından oluşup B = {7, 9, 10} içindeki bir z'ye eşit olan x + y çiftlerinin sayısı. :: 2 (1 + 6 = 7 ve 4 + 6 = 10)
+C'de A = {5, 1, 3} ve B = {3, 2, 5, 4} için önce A kopyalanıp sonra B'nin C'de henüz olmayan her elemanı eklenerek kurulan birleşim dizisi C. :: 5 1 3 2 4
+C'de {1, 2, 3, 4, 5, 6, 7} üzerinde çift değiştirme alıştırma programı çalıştıktan sonra printf("%d%d", A[5], A[6]); çıktısı. :: 57
+C'de int a[10], c[3] = {0, 0, 0}; for (j = 0; j < 10; j++) a[j] = j % 3; for (j = 0; j < 10; j++) c[a[j]]++; printf("%d%d%d", c[0], c[1], c[2]); kodunun çıktısı. :: 433
+C'de char A[] = "Engineer", B[5] = {'a', 'e', 'i', 'o', 'u'}; int n = 0; for (i = 0; A[i] != '\0'; i++) for (j = 0; j < 5; j++) if (A[i] == B[j]) n++; printf("%d", n); kodunun çıktısı. :: 3 (büyük E, 'e' ile eşleşmez)
+C'de int A[] = {3, 8, 1, 9, 4}, b = 0; for (i = 1; i < 5; i++) if (A[i] > A[b]) b = i; printf("%d", b); kodunun çıktısı. :: 3
+C'de int A[] = {3, 8, 1, 9, 4}, m1 = -1, m2 = -1; for (i = 0; i < 5; i++) if (A[i] > m1) { m2 = m1; m1 = A[i]; } else if (A[i] > m2) m2 = A[i]; printf("%d", m2); kodunun çıktısı. :: 8
+C'de char A[20], B[20]; strcpy(A, "ab"); strcpy(B, A); strcat(A, B); strcat(B, A); int n = strlen(B); printf("%s %d", B, n); kodunun çıktısı. :: ababab 6
+C'de solundaki büyükse komşuları yer değiştiren tam bir kabarcık sıralaması geçişinden sonra int A[] = {5, 1, 4, 2, 8} dizisi. :: 1 4 2 5 8
+C'de char A[20] = "cat", B[20] = "cab"; int v = strcmp(A, B); strcat(A, B); if (v > 0) printf("%s", A); else printf("%s", B); kodunun çıktısı. :: catcab
+C'de int A[] = {4, 7, 1, 7}, k = -1; for (i = 0; i < 4; i++) if (A[i] == 7) k = i; printf("%d", k); kodunun çıktısı. :: 3
+C'de int x[5] = {76, 99, 0, -3, 8}, s = 0; for (i = 0; i < 5; i++) if (x[i] % 2 == 0) s += x[i]; printf("%d", s); kodunun çıktısı. :: 84
+C'de int month_days[] = {31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31}, s = 10; for (i = 0; i < 3; i++) s += month_days[i]; printf("%d", s); kodunun çıktısı. :: 100
+C'de int A[5] = {2, 4, 6, 8, 10}, B[5]; for (j = 0; j < 5; j++) B[j] = A[4 - j] - A[j]; printf("%d %d", B[0], B[4]); kodunun çıktısı. :: 8 -8
+C'de char s[] = "aabbbc"; for (i = 0; s[i]; ) { j = i; while (s[j] == s[i]) j++; printf("%c%d", s[i], j - i); i = j; } kodunun çıktısı. :: a2b3c1
+C'de int A[] = {3, 1, 2}, B[3]; for (i = 0; i < 3; i++) B[A[i] - 1] = i; printf("%d%d%d", B[0], B[1], B[2]); kodunun çıktısı. :: 120
+C'de int a[10], n = 0, x = 37; while (x > 0) { a[n++] = x % 2; x = x / 2; } for (i = n - 1; i >= 0; i--) printf("%d", a[i]); kodunun çıktısı. :: 100101
+C'de int n = 2026, d[10], k = 0; while (n) { d[k++] = n % 10; n /= 10; } for (i = 0; i < k; i++) printf("%d", d[i]); kodunun çıktısı. :: 6202
+C'de int f[10] = {0, 1}; for (i = 2; i < 10; i++) f[i] = f[i-1] + f[i-2]; printf("%d", f[9]); kodunun çıktısı. :: 34
+C'de int A[] = {4, 1, 3}, t; for (i = 0; i < 3; i++) for (j = i + 1; j < 3; j++) if (A[j] < A[i]) { t = A[i]; A[i] = A[j]; A[j] = t; } printf("%d%d%d", A[0], A[1], A[2]); kodunun çıktısı. :: 134
+C'de char s[] = "abcdef"; int n = strlen(s); char t; for (i = 0; i < n; i += 2) { t = s[i]; s[i] = s[i+1]; s[i+1] = t; } printf("%s", s); kodunun çıktısı. :: badcfe
+C'de int A[] = {1, 2, 3, 4, 5, 6}, B[6], nb = 0; for (i = 5; i >= 0; i -= 2) B[nb++] = A[i]; printf("%d %d", nb, B[nb - 1]); kodunun çıktısı. :: 3 2
+C'de int x[5] = {1, 2, 3, 4, 5}; for (i = 1; i < 5; i++) x[i] = x[i] * x[i - 1]; printf("%d", x[4]); kodunun çıktısı. :: 120
+C'de int A[] = {10, 20, 30, 40}, s = 0; for (i = 0; i < 4; i++) s = s * 2 + A[i] / 10; printf("%d", s); kodunun çıktısı. :: 26
+C'de char s[] = "Omar", t[10]; int n = strlen(s); for (i = 0; i < n; i++) t[i] = s[n - 1 - i]; t[n] = '\0'; printf("%s%s", t, s); kodunun çıktısı. :: ramOOmar
+C'de int A[] = {3, 5, 3, 3, 5, 7}, n = 0, f; for (i = 0; i < 6; i++) { f = 0; for (j = 0; j < i; j++) if (A[j] == A[i]) f = 1; if (f == 0) n++; } printf("%d", n); kodunun çıktısı. :: 3
+C'de int A[6] = {1, 2, 3, 4, 5, 6}; for (i = 0; i < 6; i += 2) A[i] = A[i] + A[i + 1]; for (i = 1; i < 6; i += 2) A[i] = A[i - 1] - A[i]; printf("%d %d %d", A[1], A[3], A[5]); kodunun çıktısı. :: 1 3 5
+C'de char a[10] = "Sara", b[10]; strcpy(b, a); b[0] = 'T'; printf("%s %s", a, b); kodunun çıktısı. :: Sara Tara
+C'de char s[] = "Abdullah", t[20]; int n = 0; for (i = 0; s[i] != '\0'; i++) if (s[i] != s[i + 1]) t[n++] = s[i]; t[n] = '\0'; printf("%s", t); kodunun çıktısı. :: Abdulah
+C'de int a[5] = {1, 2, 3, 4, 5}, b[5]; for (j = 0; j < 5; j++) b[j] = a[(j + 2) % 5]; for (j = 0; j < 5; j++) printf("%d", b[j]); kodunun çıktısı. :: 34512
+C'de int A[4] = {8, 3, 5, 1}, swaps = 0; for (i = 0; i < 3; i++) if (A[i] > A[i + 1]) { t = A[i]; A[i] = A[i + 1]; A[i + 1] = t; swaps++; } printf("%d %d", swaps, A[3]); sonrasında yer değiştirme sayısı ve son eleman. :: 3 8
+C'de int A[5] = {1, 2, 3, 4, 5}, s = 0; for (i = 0; i < 5; i++) s += A[i] * A[4 - i]; printf("%d", s); kodunun çıktısı. :: 35
+C'de int A[] = {1, 2, 3, 4, 5, 6}, k = 0; for (i = 0; i < 6; i++) if (A[i] % 2) A[k++] = A[i]; printf("%d %d", k, A[k]); kodunun çıktısı. :: 3 4
+C'de int A[] = {4, 2, 7}; for (i = 0; i < 3; i++) A[i] = A[i] * A[i] - A[(i + 2) % 3]; printf("%d %d %d", A[0], A[1], A[2]); kodunun çıktısı. :: 9 -5 54
+C'de char s[] = "mississippi"; int c[3] = {0, 0, 0}; for (i = 0; s[i] != '\0'; i++) if (s[i] == 'i') c[0]++; else if (s[i] == 's') c[1]++; else if (s[i] == 'p') c[2]++; printf("%d%d%d", c[0], c[1], c[2]); kodunun çıktısı. :: 442
+C'de int A[] = {2, 7, 4, 7, 1}, first = -1, last = -1; for (i = 0; i < 5; i++) if (A[i] == 7) { if (first == -1) first = i; last = i; } printf("%d %d", first, last); kodunun çıktısı. :: 1 3
+C'de int A[] = {1, 2, 3}, B[] = {4, 5, 6}, s = 0; for (i = 0; i < 3; i++) s += A[i] * B[i]; printf("%d", s); kodunun çıktısı. :: 32
+C'de int A[4] = {1, 2, 3, 4}; for (i = 0; i < 4; i++) A[i] = A[3 - i] - A[i]; printf("%d %d %d %d", A[0], A[1], A[2], A[3]); kodunun çıktısı. :: 3 1 -2 -1
+C'de char s[] = "Get Grilled"; int n = 0; while (s[n] != ' ') n++; for (i = n - 1; i >= 0; i--) printf("%c", s[i]); kodunun çıktısı. :: teG
+C'de char s[] = "GEEN"; int i, n = 0; while (s[n]) n++; for (i = 0; i < n; i++) if (s[i] == s[n - 1 - i]) printf("%d", i); kodunun çıktısı. :: 12
+C'de int A[] = {1, 2, 3, 4, 5, 6}; for (i = 0; i < 3; i++) A[i] += A[5 - i]; printf("%d%d%d", A[0], A[1], A[2]); kodunun çıktısı. :: 777

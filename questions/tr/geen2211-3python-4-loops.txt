@@ -1,0 +1,261 @@
+# Turkish for geen2211-3python-4-loops.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Python: Döngüler
+## 100
+Python'da koşulu True kaldığı sürece tekrar eden döngü. :: while
+Python'da bir dizinin (sequence) öğelerini tek tek dolaşan döngü. :: for
+Python'da bir for döngüsü için tam sayılar dizisi üreten yerleşik fonksiyon. :: range()
+Python'da bir döngüden hemen çıkan anahtar kelime. :: break
+Python'da bu geçişin geri kalanını atlayıp sonraki tekrara geçen anahtar kelime. :: continue
+Koşulu hiçbir zaman False olmadığı için hiç durmayan döngü. :: Sonsuz döngü
+Python'da başka bir döngünün gövdesine yazılmış döngü. :: İç içe döngü (nested loop)
+Python'da şu kodun yazdırdığı sayılar: for i in range(3): print(i). :: 0 1 2
+Python'da bir for satırında döngü değişkeni ile dizi arasında duran anahtar kelime. :: in
+Python'da bir for ya da while satırını bitiren noktalama işareti. :: İki nokta üst üste (:)
+Python'da hangi deyimlerin döngü gövdesinde olduğunu gösteren şey. :: Girinti (indentation)
+Bir değişkeni 0'dan başlatıp döngünün her geçişinde ona ekleme kalıbı. :: Biriktirici kalıbı (accumulator pattern)
+Python'da range(5) tarafından üretilen ilk sayı. :: 0
+Python'da range(5) tarafından üretilen son sayı. :: 4
+Python'da range(5) kaç sayı üretir? :: 5
+Python'da şu kodun yazdırdığı sayılar: for i in range(1, 6): print(i). :: 1 2 3 4 5
+Python'da şu kodun yazdırdığı sayılar: for i in range(0, 10, 2): print(i). :: 0 2 4 6 8
+Python'da dersin range() fonksiyonunun üçüncü argümanına verdiği, her seferinde ne kadar atlanacağını belirleyen ad. :: step
+Python'da tamamlayın: range(a, b), a'dan ___ değerine kadar sayar. :: b - 1 (b'nin kendisi dahil değil)
+Python'da şu kodun yazdırdığı harfler: for letter in "Ada": print(letter). :: A d a (her satıra bir tane)
+Python'da count ___ 1 örneğindeki gibi bir sayaca ekleme yapan kısa yol operatörü. :: +=
+Python'da result ___ k örneğindeki gibi bir biriktiriciyi çarpmak için kullanılan kısa yol operatörü. :: *=
+Python'da bir toplam biriktiricisinin olağan başlangıç değeri. :: 0
+Python'da faktöriyel gibi bir çarpım biriktiricisinin olağan başlangıç değeri. :: 1
+Python'da slayt örneğinin çıktısı: count = 1; while count <= 3: print("Attempt", count); count += 1. :: Attempt 1 Attempt 2 Attempt 3
+Python'da içindeki hiçbir şey koşulu False'a yaklaştırmazsa bir while döngüsüne ne olur? :: Sonsuz döngüye dönüşür
+Python'da range(1, 6) tarafından üretilen son sayı. :: 5
+Python'da range(4, 9) tarafından üretilen ilk sayı. :: 4
+Python'da bir string üzerindeki for döngüsü her geçişte size ne verir? :: Bir karakter (sırayla her öğe)
+Python'da yeni satıra geçmek yerine çıktıyı aynı satırda tutan print() argümanı. :: end (örneğin end=" ")
+Python'da kaç kez tekrar edileceğini önceden bildiğinizde seçilecek döngü. :: for
+Python'da kullanıcının 0 yazması gibi bir şey olana kadar tekrar ederken seçilecek döngü. :: while
+Python'da döngünün durması için bir while koşulunun sonunda ne olması gerekir? :: False
+Slayttaki faktöriyel döngüsünün n = 5 için hesapladığı sonuç. :: 120
+Python'da for i in range(4): döngüsünün gövdesinin kaç kez çalıştığı. :: 4
+Python'da dersin tablolar ve ızgaralar için mükemmel dediği döngü türü. :: İç içe döngüler
+Python'da bir for döngüsü indeks kullanmadan bir listeyi doğrudan dolaşabilir mi? Evet ya da hayır. :: Evet
+Python'da şu kodun çıktısı: for letter in "Hi": print(letter). :: H ve i, her satıra bir tane
+Python'da şu kodun yazdırdığı sayılar: for i in range(2, 5): print(i). :: 2 3 4
+Python'da şu kodun yazdırdığı sayılar: for i in range(0, 7, 3): print(i). :: 0 3 6
+Python'da biriktirici kalıbında nihai sonucu okuduğunuz yer. :: Döngüden sonra
+Python'da şu kodun çıktısı: count = 1; while count <= 2: print(count); count += 1. :: 1 2 (her satıra bir tane)
+Python'da range(n) fonksiyonunun sayarak ulaştığı son değer. :: n - 1
+Python'da bir for döngüsünün doğrudan dolaşabileceği iki dizi türünü söyleyin. :: String'ler ve listeler (range'ler de)
+Python'da şu kodun yazdırdığı satır sayısı: for i in range(3): print("Hi"). :: 3
+Python'da count = 1; while count <= 3: print("Attempt", count) içinde döngünün sonsuza dek çalışmasını önleyen satır. :: count += 1
+Python'da bir tablonun satırını bitirmek için iç döngüden sonra yazılan argümansız çağrı. :: print()
+Python'da faktöriyel örneğinde 1'den n'ye kadar çarpmak için kullanılan range. :: range(1, n + 1)
+Python'da şu kodun çıktısı: for city in ["Cairo", "Riyadh"]: print("Visit", city). :: Visit Cairo Visit Riyadh (iki satırda)
+Python'da range() tarafından üretilen değerlerin tipi. :: int (tam sayılar)
+## 200
+Python'da şu kodun çıktısı: for n in range(1, 10): if n == 5: break; if n % 2 == 0: continue; print(n). :: 1 3
+Python'da şu kodun çıktısı: total = 0; for n in [4, 8, 15, 16]: total += n; ardından döngüden sonra print(total). :: 43
+Python'da şu kodun çıktısı: total = 0; count = 0; for n in [4, 8, 15, 16]: total += n; count += 1; ardından döngüden sonra print(total / count). :: 10.75
+Python'da şu kodun çıktısı: result = 1; for k in range(1, 5): result *= k; ardından döngüden sonra print(result). :: 24
+Python'da şu kodun çıktısı: for i in range(3): print(i * 10, end=" "). :: 0 10 20
+Python'da şu kodun çıktısı: for i in range(2, 6): print(i, end=" "). :: 2 3 4 5
+Python'da şu kodun çıktısı: for i in range(1, 10, 3): print(i, end=" "). :: 1 4 7
+Python'da şu kodun çıktısı: for i in range(5, 8): print(i). :: 5 6 7 (her satıra bir tane)
+Python'da şu kodun çıktısı: total = 0; for n in [2, 4, 6]: total += n; ardından döngüden sonra print(total). :: 12
+Python'da şu kodun çıktısı: count = 0; for ch in "Engineer": count += 1; ardından döngüden sonra print(count). :: 8
+Python'da şu kodun çıktısı: total = 0; for i in range(1, 11): total += i; ardından döngüden sonra print(total). :: 55
+Python'da şu kodun çıktısı: for i in range(3): print(i, end=" "). :: 0 1 2
+Python'da şu kodun çıktısı: for ch in "abc": print(ch, end="."). :: a.b.c.
+Python'da şu kodun çıktısı: i = 10; while i > 0: print(i, end=" "); i -= 3. :: 10 7 4 1
+Python'da şu kodun çıktısı: i = 1; while i < 50: i *= 2; ardından döngüden sonra print(i). :: 64
+Python'da şu kodun çıktısı: for i in range(1, 4): print(i * i, end=" "). :: 1 4 9
+Python'da 2, 4, ..., 20 çift sayılarını üreten range çağrısı. :: range(2, 21, 2)
+Python'da 5, 10, 15, 20 değerlerini veren range çağrısı. :: range(5, 21, 5)
+Python'da 1'den 10'a kadar (dahil) sayıları üreten range çağrısı. :: range(1, 11)
+Python'da slayttaki çarpım tablosunun orta satırı: for i in range(1, 4): for j in range(1, 4): print(i * j, end=" "); print(). :: 2 4 6
+Python'da for i in range(3): for j in range(4): iç içe döngülerinde iç gövde toplam kaç kez çalışır? :: 12
+Python'da şu kodun çıktısı: count = 0; for ch in "banana": if ch == "a": count += 1; ardından döngüden sonra print(count). :: 3
+Python'da şu kodun çıktısı: for name in ["Sara", "Omar"]: print("Hi", name). :: Hi Sara, Hi Omar (iki satır)
+Python'da şu kodun çıktısı: x = 1; while x < 20: x += 5; ardından döngüden sonra print(x). :: 21
+Python'da şu kodun çıktısı: for n in [3, 6, 9]: print(n // 3, end=""). :: 123
+Python'da şu kodun çıktısı: n = 0; while n < 5: n += 1; ardından döngüden sonra print(n). :: 5
+Python'da şu kodun çıktısı: for i in range(5): if i == 3: break; print(i, end=""). :: 012
+Python'da şu kodun çıktısı: for i in range(5): if i == 3: continue; print(i, end=""). :: 0124
+Python'da şu kodun çıktısı: largest = 0; for n in [3, 9, 2, 7]: if n > largest: largest = n; ardından döngüden sonra print(largest). :: 9
+Python'da şu kodun çıktısı: for n in range(1, 6): if n % 2 == 0: continue; print(n, end=" "). :: 1 3 5
+Python'da şu kodun çıktısı: for n in range(1, 6): if n == 3: break; print(n, end=" "). :: 1 2
+Python'da şu kodun çıktısı: for i in range(3): print("*", end=""). :: ***
+Python'da for i in range(4, 9): için döngü gövdesinin çalışma sayısı. :: 5
+Python'da şu kodun çıktısı: s = ""; for ch in "abc": s = ch + s; ardından döngüden sonra print(s). :: cba
+Python'da şu kodun çıktısı: evens = 0; for n in range(1, 11): if n % 2 == 0: evens += 1; ardından döngüden sonra print(evens). :: 5
+Python'da şu kodun çıktısı: n = 5; while n > 0: print(n, end=" "); n -= 2. :: 5 3 1
+Python'da şu kodun çıktısı: result = 1; for k in [2, 3, 5]: result *= k; ardından döngüden sonra print(result). :: 30
+Python'da şu kodun çıktısı: total = 0; count = 0; for n in [2, 4, 9]: total += n; count += 1; ardından döngüden sonra print(total / count). :: 5.0
+Python'da şu kodun çıktısı: for x in [10, 20, 30]: print(x // 10, end=" "). :: 1 2 3
+Python'da şu kodun çıktısı: for i in range(1, 4): print(i, i * i). :: 1 1, 2 4, 3 9 (üç satır)
+Python'da şu kodun çıktısı: total = 0; for i in range(1, 6): total += i * i; ardından döngüden sonra print(total). :: 55
+Python'da print döngünün içindeyken şu kodun çıktısı: i = 0; while i < 3: i += 1; print(i, end=""). :: 123
+Python'da şu kodun çıktısı: word = "loop"; for i in range(len(word)): print(i, end=""). :: 0123
+Python'da şu kodun çıktısı: x = 3; while x: print(x, end=" "); x -= 1. :: 3 2 1
+Python'da şu kodun çıktısı: for c in "ab": for d in "xy": print(c + d, end=" "). :: ax ay bx by
+Python'da şu kodun çıktısı: for c in "Hi!": print(c, end="-"). :: H-i-!-
+Python'da şu kodun çıktısı: evens = 0; for n in [3, 8, 10, 7]: if n % 2 == 0: evens += 1; ardından döngüden sonra print(evens). :: 2
+Python'da şu kodun çıktısı: s = ""; for ch in "dog": s = s + ch + ch; ardından döngüden sonra print(s). :: ddoogg
+Python'da şu kodun çıktısı: x = 2; while x < 100: x = x * x; ardından döngüden sonra print(x). :: 256
+Python'da şu kodun çıktısı: for i in range(2): for j in range(2): print(i, j). :: 0 0 0 1 1 0 1 1 (her satıra bir çift)
+## 300
+Python'da şu kodun çıktısı: for i in range(10, 20, 4): print(i, end=" "). :: 10 14 18
+Python'da şu kodun çıktısı: for i in range(1, 4): for j in range(1, 3): print(i * j, end=" "). :: 1 2 2 4 3 6
+Python'da şu kodun çıktısı: n = 4096; digits = 0; while n > 0: n = n // 10; digits += 1; ardından döngüden sonra print(digits). :: 4
+Python'da for i in range(0, 100, 7): döngüsünün gövdesinin kaç kez çalıştığı. :: 15
+Python'da şu kodun çıktısı: total = 0; for i in range(0, 101, 5): total += i; ardından döngüden sonra print(total). :: 1050
+Python'da şu kodun çıktısı: n = 1234; while n > 0: print(n % 10, end=""); n = n // 10. :: 4321
+Python'da şu kodun çıktısı: for i in range(1, 10): if i % 3: continue; print(i, end=""). :: 369
+Python'da şu kodun çıktısı: for i in range(1, 4): for j in range(i): print(i, end=""). :: 122333
+Python'da şu kodun çıktısı: x = 0; for i in range(4): for j in range(i): x += 1; ardından döngüden sonra print(x). :: 6
+Python'da şu kodun çıktısı: for n in [2, 4, 6]: if n == 4: break; print(n, end=" "). :: 2
+Python'da şu kodun çıktısı: for n in [2, 5, 6]: if n == 5: print("found"); break; ardından döngünün içinde, if'ten sonra print(n). :: Önce 2, sonra found (iki satır)
+Python'da şu kodun çıktısı: i = 0; while i < 3: i += 1; ardından döngüden sonra print("done", i). :: done 3
+Python'da şu kodun çıktısı: for i in range(3): for j in range(2): print("*", end=""); ardından dış döngünün içinde print(). :: Üç satırda **
+Python'da print döngünün içindeyken şu kodun çıktısı: total = 0; for n in [10, 20, 30]: total += n; print(total, end=" "). :: 10 30 60
+Python'da şu kodun çıktısı: for i in range(1, 4): print(i, end=" "); ardından döngüden sonra print("end"). :: 1 2 3 end
+Python'da şu kodun çıktısı: for word in ["hi", "yo"]: for ch in word: print(ch, end="-"); ardından dış döngünün içinde print(). :: İki satırda h-i- ve y-o-
+Python'da şu kodun çıktısı: n = 6; c = 0; while n != 1: n = n // 2 if n % 2 == 0 else 3 * n + 1; c += 1; ardından döngüden sonra print(c). :: 8
+Python'da şu kodun çıktısı: n = 0; total = 0; while total < 20: n += 1; total += n; ardından döngüden sonra print(n). :: 6
+Python'da şu kodun çıktısı: a = 0; b = 1; for i in range(5): c = a + b; a = b; b = c; ardından print(b). :: 8
+Python'da şu kodun çıktısı: s = 0; for ch in "2024": s += int(ch); ardından döngüden sonra print(s). :: 8
+Python'da şu kodun çıktısı: for i in range(3): print(i, end=""); ardından print(" end"). :: 012 end
+Python'da şu kodun çıktısı: for row in range(1, 4): for col in range(row): print("*", end=""); ardından dış döngünün içinde print(). :: *, ** ve *** (dik üçgen)
+Python'da şu kodun çıktısı: n = 5; f = 1; while n > 1: f *= n; n -= 1; ardından döngüden sonra print(f). :: 120
+Python'da şu kodun çıktısı: smallest = 100; for n in [5, 3, 8]: if n < smallest: smallest = n; ardından döngüden sonra print(smallest). :: 3
+Python'da [-5, -2, -9] listesinin en büyüğünü bulurken largest = 0 neden kötü bir başlangıçtır? :: Yanlışlıkla 0 verir; ilk öğeyle başlayın
+Python'da şu kodun çıktısı: count = 0; for i in range(1, 101): if i % 7 == 0: count += 1; ardından döngüden sonra print(count). :: 14
+Python'da şu kodun çıktısı: total = 0; for i in range(1, 6): if i == 4: break; total += i; ardından print(total). :: 6
+Python'da şu kodun çıktısı: x = 100; c = 0; while x > 1: x = x // 2; c += 1; ardından döngüden sonra print(c). :: 6
+Python'da şu kodun çıktısı: for word in ["hi", "yo"]: for ch in word: print(ch, end=""); print(end="|"). :: hi|yo|
+Python'da şu kodun çıktısı: for i in range(10): if i % 4 == 0: print(i, end=" "). :: 0 4 8
+Python'da şu kodun çıktısı: for c in "ab": print(c, c, end=" "). :: a a b b
+Python'da şu kodun çıktısı: total = 0; for i in range(5): if i % 2: total += i; ardından döngüden sonra print(total). :: 4
+Python'da şu kodun çıktısı: for i in range(3): for j in range(3): if j == 1: break; print(i, j, end="; "). :: 0 0; 1 0; 2 0;
+Python'da iç içe bir döngünün iç döngüsündeki break hangi döngüden çıkar? :: Yalnızca en içteki döngüden
+Python'da şu kodun çıktısı: i = 0; while i <= 7: i += 2; ardından döngüden sonra print(i). :: 8
+Python'da şu kodun çıktısı: n = 10; while n > 0: n -= 4; ardından döngüden sonra print(n). :: -2
+Python'da for i in range(3, 30, 3): döngüsünün gövdesi kaç kez çalışır? :: 9
+Python'da şu kodun çıktısı: for x in range(2, 20, 5): print(x, end=","). :: 2,7,12,17,
+Python'da şu kodun çıktısı: t = 0; for i in range(1, 5): t = t * 10 + i; ardından döngüden sonra print(t). :: 1234
+Python'da şu kodun çıktısı: p = 1; for _ in range(10): p *= 2; ardından döngüden sonra print(p). :: 1024
+Python'da şu kodun çıktısı: count = 0; for ch in "level": if ch == "e" or ch == "l": count += 1; ardından döngüden sonra print(count). :: 4
+Python'da şu kodun çıktısı: for i in range(4): print(i % 2, end=""). :: 0101
+Python'da "kullanıcı 0 girene kadar sayı istemeye devam et" için koşul denetimli döngü. :: while n != 0: gibi bir while döngüsü
+Python'da şu kodun çıktısı: for i in range(3): print(3 - i, end=" "). :: 3 2 1
+Python'da şu kodun çıktısı: for row in range(2): for col in range(3): print(row, end=""); ardından dış döngünün içinde print(). :: İki satırda 000 ve 111
+Python'da şu kodun çıktısı: total = 0; for n in range(1, 4): total += n * 10; ardından döngüden sonra print(total). :: 60
+Python'da şu kodun çıktısı: i = 5; while i > 0: i -= 2; if i == 1: continue; print(i, end=" "). :: 3 -1
+Python'da şu kodun çıktısı: n = 1; while n < 100: n *= 3; ardından döngüden sonra print(n). :: 243
+Python'da şu kodun çıktısı: for i in range(1, 4): for j in range(i): print(i, end=""); ardından dış döngünün içinde print(end=" "). :: 1 22 333
+Python'da şu kodun çıktısı: n = 0; while n < 3: n += 1; if n == 2: continue; print(n). :: 1 ve 3 (iki satır)
+## 400
+Python'da şu kodun çıktısı: i = 0; while i < 10: i += 3; if i == 6: continue; print(i, end=" "). :: 3 9 12
+Python'da şu kodun çıktısı: for i in range(1, 4): for j in range(1, i + 1): print(j, end=""). :: 112123
+Python'da şu kodun çıktısı: x = 0; for i in range(1, 11): for j in range(1, 11): if i + j == 10: x += 1; ardından döngüden sonra print(x). :: 9
+Python'da şu kodun çıktısı: n = 100; c = 0; while n > 1: n = 3 * n + 1 if n % 2 else n // 2; c += 1; ardından döngüden sonra print(c). :: 25
+Python'da i = 1; while i <= 1024: i *= 2 döngüsünün gövdesinin kaç kez çalıştığı. :: 11
+Python'da i = 100; while i > 0: i = i // 2 döngüsünün gövdesinin kaç kez çalıştığı. :: 7
+Python'da for i in range(7, 50, 6): döngüsünün gövdesi kaç kez çalışır? :: 8
+Python'da şu kodun çıktısı: for i in range(0, 10, 3): print(i, end=","). :: 0,3,6,9,
+Python'da şu kodun çıktısı: total = 0; for i in range(2, 21, 2): total += i; ardından döngüden sonra print(total). :: 110
+Python'da şu kodun çıktısı: x = 0; for i in range(1, 5): x += i * i; ardından döngüden sonra print(x). :: 30
+Python'da şu kodun çıktısı: count = 0; for i in range(1, 51): if i % 6 == 0: count += 1; ardından döngüden sonra print(count). :: 8
+Python'da şu kodun çıktısı: s = 0; for ch in "12345": s += int(ch) * int(ch); ardından döngüden sonra print(s). :: 55
+Python'da şu kodun çıktısı: t = 0; for i in range(1, 4): for j in range(1, 4): if i == j: t += i; ardından döngüden sonra print(t). :: 6
+Python'da şu kodun çıktısı: n = 3; f = 1; for k in range(1, n + 1): f *= k; ardından döngüden sonra print(f"{n}! = {f}"). :: 3! = 6
+Python'da şu kodun çıktısı: for i in range(3): if i == 1: continue; for j in range(2): print(i, j, end="; "). :: 0 0; 0 1; 2 0; 2 1;
+Python'da şu kodun çıktısı: n = 0; total = 0; while total < 50: n += 1; total += n * n; ardından print(n, total). :: 5 55
+Python'da şu kodun çıktısı: n = 15; is_prime = True; for d in range(2, n): if n % d == 0: is_prime = False; break; ardından print(is_prime). :: False
+Python'da şu kodun çıktısı: count = 0; for d in range(1, 13): if 12 % d == 0: count += 1; ardından döngüden sonra print(count). :: 6
+Python'da şu kodun çıktısı: total = 0; for i in range(1, 5): for j in range(i, 5): total += 1; ardından döngüden sonra print(total). :: 10
+Python'da şu kodun çıktısı: s = 0; i = 0; while i < 10: i += 1; if i % 2: continue; s += i; ardından döngüden sonra print(s). :: 30
+Python'da şu kodun çıktısı: for i in range(5): if i == 2: continue; if i == 4: break; print(i, end=""). :: 013
+Python'da şu kodun çıktısı: x = 1; for i in range(1, 4): x = x * i + 1; ardından döngüden sonra print(x). :: 16
+Python'da şu kodun çıktısı: n = 12345; s = 0; while n > 0: s += n % 10; n = n // 10; ardından döngüden sonra print(s). :: 15
+Python'da şu kodun çıktısı: x = 1; while x < 1000: x = x * 3; ardından print(x). :: 2187
+Python'da şu kodun çıktısı: for i in range(3): for j in range(i, 3): print(j, end=""); print(end=" "). :: 012 12 2
+Python'da şu kodun çıktısı: c = 0; for ch in "Mississippi": if ch == "s": c += 1; elif ch == "i": c -= 1; ardından döngüden sonra print(c). :: 0
+Python'da şu kodun çıktısı: for i in range(1, 3): for j in range(1, 3): print(i * j, end=" "). :: 1 2 2 4
+Python'da şu kodun çıktısı: count = 0; for ch in "hello world": if ch == "o": count += 1; ardından döngüden sonra print(count). :: 2
+Python'da şu kodda ne olur: i = 10; while i: i -= 3 :: Hiç durmaz (i 7, 4, 1, -2, ... olur ve 0'ı atlar)
+Python'da şu kodun çıktısı: x = 0; for _ in range(3): for _ in range(4): x += 1; ardından döngüden sonra print(x). :: 12
+Python'da şu kodun çıktısı: s = ""; for n in [3, 1, 2]: s = str(n) + s; ardından döngüden sonra print(s). :: 213
+Python'da şu kodun çıktısı: k = 0; while k * k < 50: k += 1; ardından döngüden sonra print(k). :: 8
+Python'da şu kodun çıktısı: last = 0; for i in range(2, 10, 3): last = i; ardından döngüden sonra print(last). :: 8
+Python'da şu kodun çıktısı: found = 0; for x in [4, 7, 9, 7]: if x == 7: found += 1; ardından döngüden sonra print(found). :: 2
+Python'da şu kodun çıktısı: pos = 0; for x in [4, 7, 9, 7]: pos += 1; if x == 7: break; ardından print(pos). :: 2
+Python'da şu kodun çıktısı: x = 10; while x > 0: x -= 3; if x % 2 == 0: continue; print(x, end=" "). :: 7 1
+Python'da şu kodun çıktısı: n = 1; steps = 0; while n < 1000: n *= 10; steps += 1; ardından döngüden sonra print(steps). :: 3
+Python'da şu kodun çıktısı: total = 0; for i in range(10): if i == 7: break; total += i; ardından print(total). :: 21
+Python'da şu kodun çıktısı: total = 0; for i in range(5): total += i; ardından döngüden sonra total *= 2; ardından print(total). :: 20
+Python'da şu kodun çıktısı: for ch in "abc": if ch != "b": print(ch, end=""). :: ac
+Python'da şu kodun çıktısı: x = 5; while x > 0: x -= 2; print(x, end=" "). :: 3 1 -1
+Python'da şu kodun çıktısı: n = 0; for i in range(1, 4): for j in range(i, 4): n += j; ardından döngüden sonra print(n). :: 14
+Python'da şu kodun çıktısı: m = 0; for x in [3, 11, 6]: for y in [2, 4]: if x * y > m: m = x * y; ardından döngüden sonra print(m). :: 44
+Python'da şu kodun çıktısı: out = ""; for ch in "abcdef": if ch == "c": continue; out = out + ch; ardından döngüden sonra print(out). :: abdef
+Python'da şu kodun çıktısı: for i in range(1, 4): t = 0; for j in range(1, i + 1): t += j; ardından dış döngünün içinde print(t, end=" "). :: 1 3 6
+Python'da şu kodun çıktısı: count = 0; for i in range(3): for j in range(3): if i == j: continue; count += 1; ardından döngüden sonra print(count). :: 6
+Python'da şu kodun çıktısı: for i in range(3): for ch in "xy": print(i, ch, end=" "). :: 0 x 0 y 1 x 1 y 2 x 2 y
+Python'da şu kodun çıktısı: i = 0; for ch in "hi": print(i, ch); i += 1. :: Önce 0 h, sonra 1 i (iki satır)
+Python'da şu kodun çıktısı: for x in range(20): if x % 3 == 0 and x % 2 == 0: print(x, end=" "). :: 0 6 12 18
+Python'da şu kodun çıktısı: total = 0; for n in range(1, 1001): total += n; ardından döngüden sonra print(total). :: 500500
+Python'da şu kodun çıktısı: for i in range(4): for j in range(i): print("#", end=""); ardından dış döngünün içinde print("."). :: ., #., ##., ###. (dört satır)
+Python'da şu kodun çıktısı: n = 20; while n > 0: print(n, end=" "); n -= 6. :: 20 14 8 2
+Python'da şu kodun çıktısı: total = 0; for n in range(2, 11, 2): total += n; ardından döngüden sonra print(total). :: 30
+## 500
+Python'da şu kodun çıktısı: x = 0; for i in range(1, 4): for j in range(1, 4): for k in range(1, 4): x += 1; ardından döngüden sonra print(x). :: 27
+Python'da şu kodun çıktısı: n = 12; steps = 0; while n != 1: if n % 2 == 0: n = n // 2 else: n = 3 * n + 1; ardından if/else'ten sonra, döngünün içinde steps += 1; ardından döngüden sonra print(steps). :: 9
+Python'da şu kodun çıktısı: count = 0; for n in range(2, 20): prime = True; for d in range(2, n): if n % d == 0: prime = False; break; ardından if prime: count += 1; en sonda print(count). :: 8
+Python'da şu kodun çıktısı: total = 0; n = 1; while n < 100: total += n; n = n * 2; ardından döngüden sonra print(total). :: 127
+Python'da şu kodun çıktısı: a = 0; b = 1; for i in range(10): c = a + b; a = b; b = c; ardından print(a). :: 55
+Python'da şu kodun çıktısı: for i in range(1, 4): for j in range(1, 4): if (i + j) % 2 == 0: continue; print(i, j, end="; "). :: 1 2; 2 1; 2 3; 3 2;
+Python'da şu kodun çıktısı: n = 27; c = 0; while n != 1: n = n // 2 if n % 2 == 0 else 3 * n + 1; c += 1; ardından döngüden sonra print(c). :: 111
+Python'da şu kodun çıktısı: x = 0; for i in range(5): for j in range(i, 5): for k in range(j, 5): x += 1; ardından döngüden sonra print(x). :: 35
+Python'da şu kodun çıktısı: x = 0; for i in range(10): if i % 2: continue; if i > 6: break; x += i; ardından döngüden sonra print(x). :: 12
+Python'da for i in range(3, 1000, 7): döngüsünün gövdesi kaç kez çalışır? :: 143
+Python'da şu kodun çıktısı: n = 0; for i in range(1, 100, 2): if i % 3 == 0: n += 1; ardından döngüden sonra print(n). :: 17
+Python'da şu kodun çıktısı: r = 0; n = 1230; while n > 0: r = r * 10 + n % 10; n = n // 10; ardından döngüden sonra print(r). :: 321
+Python'da şu kodun çıktısı: b = ""; n = 13; while n > 0: b = str(n % 2) + b; n = n // 2; ardından döngüden sonra print(b). :: 1101
+Python'da şu kodun çıktısı: s = 0; for i in range(1, 101, 2): s += i; ardından döngüden sonra print(s). :: 2500
+Python'da şu kodun çıktısı: total = 0; for i in range(1, 6): total += i if i % 2 else -i; ardından döngüden sonra print(total). :: 3
+Python'da şu kodun çıktısı: n = 0; while n < 100: n += 7; if n % 5 == 0: break; ardından print(n). :: 35
+Python'da şu kodun çıktısı: total = 0; for i in range(1, 6): for j in range(1, 6): if i == j: break; total += 1; ardından döngüden sonra print(total). :: 10
+Python'da şu kodun çıktısı: count = 0; for n in range(1, 31): if n % 2 == 0 or n % 3 == 0: count += 1; ardından döngüden sonra print(count). :: 20
+Python'da şu kodun çıktısı: s = 0; for i in range(1, 4): for j in range(1, 4): s += i * j; ardından döngüden sonra print(s). :: 36
+Python'da şu kodun çıktısı: x = 1; for i in range(1, 5): x = x * 2 + i; ardından döngüden sonra print(x). :: 42
+Python'da şu kodun çıktısı: n = 9875; s = 0; while n > 0: s += n % 10; n = n // 10; ardından döngüden sonra print(s). :: 29
+Python'da şu kodun çıktısı: x = 1; while x < 1000: x = x * 2 + 1; ardından döngüden sonra print(x). :: 1023
+Python'da şu kodun çıktısı: t = 0; for i in range(1, 5): t = t * 10 + i * i; ardından döngüden sonra print(t). :: 1506
+Python'da şu kodun çıktısı: c = 0; for i in range(100): if i % 3 == 0 or i % 5 == 0: c += 1; ardından döngüden sonra print(c). :: 47
+Python'da şu kodun çıktısı: s = 0; for i in range(1000): if i % 3 == 0 or i % 5 == 0: s += i; ardından döngüden sonra print(s). :: 233168
+Python'da şu kodun çıktısı: for i in range(3): for j in range(i): print(i, end=""). :: 122
+Python'da şu kodun çıktısı: k = 0; for i in range(4): for j in range(4): if j >= i: k += 1; ardından döngüden sonra print(k). :: 10
+Python'da şu kodun çıktısı: total = 0; for i in range(1, 11): if i % 2 == 0: total += i * i else: total -= i; ardından print(total). :: 195
+Python'da şu kodun çıktısı: total = 0; for ch in "a1b22c333": if ch == "1" or ch == "2" or ch == "3": total += int(ch); ardından döngüden sonra print(total). :: 14
+Python'da şu kodun yazdırdığı son satır: for i in range(1, 5): for j in range(2 * i - 1): print(i, end=""); ardından dış döngünün içinde print(). :: 4444444
+Python'da şu kodun çıktısı: x = 0; for i in range(5): if i % 2 == 0: x += i else: x -= 1; ardından print(x). :: 4
+Python'da şu kodun çıktısı: i = 0; while i < 5: i += 1; continue; print("never"); ardından döngüden sonra print(i). :: 5
+Python'da şu kodun çıktısı: for x in "abc": for y in "ab": if x == y: print(x, end=""); break. :: ab
+Python'da şu kodun çıktısı: n = 10; total = 0; for i in range(1, n + 1, 2): total += i; ardından döngüden sonra print(total). :: 25
+Python'da slayttaki çarpım tablosunun yazdırdığı son satır: for i in range(1, 4): for j in range(1, 4): print(i * j, end=" "); ardından dış döngünün içinde print(). :: 3 6 9
+Python'da şu kodun yazdırdığı satır sayısı: n = 0; while n < 20: n += 3; print(n); burada print döngünün içindedir. :: 7
+Python'da for i in range(1, 4): for j in range(i, 4): print(i, j) kodunun yazdırdığı satır sayısı. :: 6
+Python'da şu kodun çıktısı: k = 0; for i in range(1, 10): if i % 2 == 0: continue; for j in range(i): k += 1; ardından döngüden sonra print(k). :: 25
+Python'da şu kodun çıktısı: n = 0; for i in range(5): n = n * 2 + (i % 2); ardından döngüden sonra print(n). :: 10 (ikili 01010)
+Python'da şu kodun çıktısı: big = -100; for x in range(-5, 5, 3): if x > big: big = x; ardından döngüden sonra print(big). :: 4
+Python'da şu kodun çıktısı: total = 0; for x in range(1, 11): total += x * x * x; ardından döngüden sonra print(total). :: 3025
+Python'da şu kodun çıktısı: count = 0; for i in range(1, 101): if i % 10 == i // 10: count += 1; ardından döngüden sonra print(count). :: 9
+Python'da şu kodun çıktısı: m = 1; for i in range(1, 5): m *= i; m %= 7; ardından döngüden sonra print(m). :: 3 (24 mod 7)
+Python'da şu kodun çıktısı: word = "level"; rev = ""; for ch in word: rev = ch + rev; ardından döngüden sonra print(rev == word). :: True
+Python'da şu kodun çıktısı: t = 0; for i in range(4): for j in range(4): if j > i: break; t += j; ardından döngüden sonra print(t). :: 10
+Python'da şu kodun çıktısı: x = 50; count = 0; while x > 1: if x % 2 == 0: x = x // 2 else: x = x - 1; ardından if/else'ten sonra, döngünün içinde count += 1; ardından döngüden sonra print(count). :: 7
+Python'da şu kodun çıktısı: s = 0; i = 1; while i <= 100: s += i; i *= 3; ardından döngüden sonra print(s). :: 121 (1 + 3 + 9 + 27 + 81)
+Python'da şu kodun çıktısı: pairs = 0; for a in range(1, 6): for b in range(a + 1, 6): pairs += 1; ardından döngüden sonra print(pairs). :: 10
+Python'da şu kodun çıktısı: n = 1; while n % 3 != 0 or n % 4 != 0: n += 1; ardından döngüden sonra print(n). :: 12
+Python'da şu kodun çıktısı: for i in range(4): print(i * 2 if i % 2 else "-", end=""). :: -2-6
+Python'da şu kodun çıktısı: total = 0; for i in range(3): for j in range(3): total += 1 if i < j else 0; ardından döngüden sonra print(total). :: 3

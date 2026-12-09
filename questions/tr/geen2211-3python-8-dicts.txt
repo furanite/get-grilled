@@ -1,0 +1,261 @@
+# Turkish for geen2211-3python-8-dicts.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Python: Sözlükler ve Kümeler
+## 100
+Python'da süslü parantez içinde yazılan anahtar-değer çiftleri topluluğu. :: Sözlük (dict)
+Python'da bir sözlük çiftinin, veriyi bulmak için kullandığınız kısmı. :: Anahtar (key)
+Python'da bir sözlükte bir anahtarın altında saklanan veri. :: Değer (value)
+Bir Python sözlüğünü yazmak için kullanılan parantez türü. :: Süslü parantez { }
+Bir Python sözlüğünde anahtarı değerden ayıran sembol. :: İki nokta (:)
+Python'da boş bir sözlüğün yazılışı. :: {}
+Python'da yalnızca benzersiz değerler tutan ve sıra gözetmeyen topluluk. :: Küme (set)
+Python'da şunun değeri: {"name": "Sara", "age": 20, "major": "CE"}["major"]. :: 'CE'
+Python'da şunun değeri: {"name": "Sara", "age": 20}["name"]. :: 'Sara'
+Python'da prices sözlüğüne fiyatı 6 olan juice'u ekleyen komut. :: prices["juice"] = 6
+Python'da ___ prices["tea"] örneğindeki gibi prices'tan "tea" çiftini silen anahtar kelime. :: del
+Python'da bir anahtarın sözlükte olup olmadığını kontrol eden operatör. :: in
+Bir döngü için her anahtarı ve değeri birlikte veren Python sözlük metodu. :: items()
+Tüm anahtarları veren Python sözlük metodu. :: keys()
+Tüm değerleri veren Python sözlük metodu. :: values()
+Bir anahtar yoksa hata yerine varsayılan bir değer döndüren Python sözlük metodu. :: get()
+Python'da bir sözlük üzerinde düz bir for döngüsünün size verdiği şey. :: Anahtarlar
+Tek bir eleman ekleyen Python küme metodu. :: add()
+İki kümede ortak olan elemanları veren Python küme operatörü. :: & (kesişim)
+Kümelerden herhangi birinde bulunan elemanları veren Python küme operatörü. :: | (birleşim)
+Birinci kümede olup ikincide olmayan elemanları veren Python küme operatörü. :: - (fark)
+Python'da & ile yazılan küme işleminin adı. :: Kesişim
+Python'da | ile yazılan küme işleminin adı. :: Birleşim
+Python'da - ile yazılan küme işleminin adı. :: Fark
+Python'da print({3, 1, 3, 2, 1}) komutunun gösterdiği. :: {1, 2, 3}
+Python'da şunun değeri: 5 in {3, 1, 3, 2, 1}. :: False
+Python'da şunun değeri: 2 in {1, 2, 3}. :: True
+Python'da şunun değeri: {1, 2, 3} & {2, 3, 4}. :: {2, 3}
+Python'da şunun değeri: {"tea": 5, "coffee": 8}["coffee"]. :: 8
+Python'da şunun değeri: "cocoa" in {"tea": 5, "coffee": 8}. :: False
+Python'da şunun değeri: "tea" in {"tea": 5, "coffee": 8}. :: True
+Python'da prices sözlüğünden "coffee" anahtarını silen komut. :: del prices["coffee"]
+Python'da nums kümesine 7 ekleyen komut. :: nums.add(7)
+Derste belirtilen, hızlı üyelik testinin yanı sıra Python kümelerinin ana kullanımı. :: Tekrarları (kopyaları) ayıklamak
+Python'da prices sözlüğünde tea'nin fiyatını 4 yapan komut. :: prices["tea"] = 4
+Python'da sözlükte zaten var olan bir anahtara atama yapmanın etkisi. :: Değerini günceller (değiştirir)
+Python'da sözlükte henüz olmayan bir anahtara atama yapmanın etkisi. :: Yeni bir çift ekler
+Python'da şunun değeri: {"tea": 5}.get("tea", 0). :: 5
+Python'da şunun değeri: {"tea": 5}.get("milk", 0). :: 0
+Python'da şunun değeri: {1, 2} | {3}. :: {1, 2, 3}
+Python'da d sözlüğünden k anahtarını ve v değerini veren döngü başlığı. :: for k, v in d.items():
+Python'da şunun değeri: {1, 2, 3} - {3}. :: {1, 2}
+Python'da dersteki student sözlüğü için print(student["name"]) komutunun gösterdiği. :: Sara
+Python'da name, age ve major içeren dersteki student sözlüğündeki anahtar-değer çifti sayısı. :: 3
+Python'un sözlük ve küme yapılarından, anahtar-değer çiftlerini saklayan. :: Sözlük
+Python'da bir kümenin {3, 1, 3} içindeki ikinci 3 gibi tekrarlanan bir değere yaptığı. :: Yalnızca bir kopyasını tutar (tekrarı atar)
+Python'da bir sözlüğün, sayısal konum yerine değer bulmak için kullandığı şey. :: Anahtar
+Python'da şunun değeri: {"a": 1, "b": 2}["b"]. :: 2
+Python'da şunun değeri: counts.get("to", 0) for counts = {"to": 2, "be": 2}. :: 2
+Dersteki kelime sayma satırında eksik operatör: counts[word] = counts.get(word, 0) ___ 1. :: +
+## 200
+Python'da dersteki kelime sıklığı kodunun "to be or not to be" için yazdırdığı. :: {'to': 2, 'be': 2, 'or': 1, 'not': 1}
+Python'da şunun çıktısı: for item in {"tea": 5, "coffee": 8}: print(item). :: tea, ardından coffee
+Python'da for item, cost in {"tea": 5, "coffee": 8}.items(): print(item, "costs", cost) kodunun yazdırdığı ilk satır. :: tea costs 5
+Python'da şu koddan sonra prices değeri: prices = {"tea": 5, "coffee": 8}; prices["juice"] = 6. :: {'tea': 5, 'coffee': 8, 'juice': 6}
+Python'da şu koddan sonra prices değeri: prices = {"tea": 5, "coffee": 8}; del prices["tea"]. :: {'coffee': 8}
+Python'da şu koddan sonra prices değeri: prices = {"tea": 5}; prices["tea"] = 4. :: {'tea': 4}
+Python'da şu koddan sonra nums değeri: nums = {1, 2, 3}; nums.add(5). :: {1, 2, 3, 5}
+Python'da şu koddan sonra nums değeri: nums = {1, 2, 3}; nums.add(2). :: {1, 2, 3}
+Python'da şunun değeri: {1, 2, 3} | {2, 3, 4}. :: {1, 2, 3, 4}
+Python'da şunun değeri: {1, 2, 3} - {2, 3, 4}. :: {1}
+Python'da şunun değeri: {2, 3, 4} - {1, 2, 3}. :: {4}
+Python'da şu koddan sonra prices değeri: prices = {"tea": 5}; prices["milk"] = 3. :: {'tea': 5, 'milk': 3}
+Python'da şu koddan sonra prices değeri: prices = {"tea": 5, "milk": 3}; del prices["milk"]. :: {'tea': 5}
+Python'da şu koddan sonra prices değeri: prices = {"tea": 5}; prices["tea"] = prices["tea"] + 1. :: {'tea': 6}
+Python'da şu koddan sonra prices["juice"] değeri: prices = {"tea": 5}; prices["juice"] = 6. :: 6
+Python'da şu koddan sonra "juice" in prices değeri: prices = {"tea": 5}; prices["juice"] = 6. :: True
+Python'da şu koddan sonra "tea" in prices değeri: prices = {"tea": 5, "coffee": 8}; del prices["tea"]. :: False
+Python'da şunun değeri: 1 in {"a": 1}. :: False (in anahtarlara bakar)
+Python'da şunun değeri: "a" in {"a": 1}. :: True
+Python'da {} değerinin tipi. :: dict
+Python'da {1, 2} değerinin tipi. :: set
+Python'da şunun değeri: {5, 6} & {6, 7}. :: {6}
+Python'da şunun değeri: {5, 6} | {6, 7}. :: {5, 6, 7}
+Python'da şunun değeri: student["age"] + 1 for student = {"name": "Sara", "age": 20}. :: 21
+Python'da şunun değeri: {5, 6} - {6, 7}. :: {5}
+Python'da print({4, 4, 4}) komutunun gösterdiği. :: {4}
+Python'da şu koddan sonra nums değeri: nums = {1, 2}; nums.add(3); nums.add(1). :: {1, 2, 3}
+Python'da şu koddan sonra 4 in nums değeri: nums = {1, 2, 3}; nums.add(4). :: True
+Python'da for k in {"pen": 2, "ink": 4}: print(k) kodunun yazdırdığı iki satır. :: pen, ardından ink
+Python'da for item, cost in {"tea": 5, "coffee": 8}.items(): print(item, "costs", cost) kodunun yazdırdığı ikinci satır. :: coffee costs 8
+Python'da şunun çıktısı: for item, cost in {"pen": 2}.items(): print(item, cost * 2). :: pen 4
+Python'da şunun değeri: {"a": 3, "b": 1}["a"] * 2. :: 6
+Python'da şunun değeri: student["name"] + " " + student["major"] for student = {"name": "Sara", "age": 20, "major": "CE"}. :: 'Sara CE'
+Python'da şunun değeri: capitals["Oman"] for capitals = {"Oman": "Muscat", "Egypt": "Cairo"}. :: 'Muscat'
+Python'da dersteki kelime sayma sonucu {"to": 2, "be": 2, "or": 1, "not": 1} için counts.get("or", 0) değeri. :: 1
+Python'da dersteki kelime sayma sonucu {"to": 2, "be": 2, "or": 1, "not": 1} için counts.get("is", 0) değeri. :: 0
+Python'da şunun değeri: {"a": 1, "b": 2}["a"] + {"a": 1, "b": 2}["b"]. :: 3
+Python'da şunun değeri: len({"a": [1, 2, 3]}["a"]). :: 3
+Python'da şunun değeri: {"a": [1, 2, 3]}["a"][-1]. :: 3
+Python'da şunun değeri: {"pt": (3, 4)}["pt"][0]. :: 3
+Python'da şu koddan sonra prices["tea"] * 2 değeri: prices = {"tea": 5}; prices["tea"] = 4. :: 8
+Python'da şunun çıktısı: for v in {"a": 1, "b": 2}.values(): print(v, end=" "). :: 1 2
+Python'da şunun çıktısı: for k in {"a": 1, "b": 2}.keys(): print(k, end=" "). :: a b
+Python'da bir kümenin s[0] gibi indekslenememesinin nedeni. :: Küme sıra tutmaz (konum yoktur)
+Python'da şunun değeri: "CE" in {"name": "Sara", "major": "CE"}. :: False (in anahtarlara bakar)
+Python'da şunun değeri: {"CS", "MA"} & {"MA", "PH"}. :: {'MA'}
+Python'da şunun değeri: {"tea": 5, "coffee": 8}.get("coffee", 0) + 1. :: 9
+Python'da şunun değeri: {"CS", "MA"} - {"MA", "PH"}. :: {'CS'}
+Python'da şunun değeri: {10, 20} | {20, 30}. :: {10, 20, 30}
+Python'da şu koddan sonra counts değeri: counts = {}; counts["a"] = counts.get("a", 0) + 1. :: {'a': 1}
+Python'da şu koddan sonra counts değeri: counts = {"a": 1}; counts["a"] = counts.get("a", 0) + 1. :: {'a': 2}
+## 300
+Python'da dersteki kelime sıklığı kodunun "a b a" metni için yazdırdığı. :: {'a': 2, 'b': 1}
+Python'da dersteki kelime sayımı "to be or not to be" üzerinde çalıştıktan sonra counts["be"] değeri. :: 2
+Python'da dersteki kelime sayımının "to be or not to be" için oluşturduğu anahtar sayısı. :: 4
+Python'da şu koddan sonra counts değeri: counts = {}, ardından for ch in "hello": counts[ch] = counts.get(ch, 0) + 1. :: {'h': 1, 'e': 1, 'l': 2, 'o': 1}
+Python'da dersteki kelime sayma döngüsü "go go stop" metni üzerinde çalıştıktan sonra counts değeri. :: {'go': 2, 'stop': 1}
+Python'da şunun değeri: {"a": 1, "b": 2}.get("c", "none"). :: 'none'
+Python'da "hello" harfleri counts[ch] = counts.get(ch, 0) + 1 ile sayıldıktan sonra counts["l"] değeri. :: 2
+Python'da {} ile başlayıp "noon" harfleri counts[ch] = counts.get(ch, 0) + 1 ile sayıldıktan sonra counts değeri. :: {'n': 2, 'o': 2}
+Python'da dersteki kelime sayımı "to be or not to be" üzerinde çalıştıktan sonra counts["to"] + counts["not"] değeri. :: 3
+Python'da marks = {"Sara": 88, "Omar": 95, "Lina": 72} için marks.items() üzerinde dönüp en yüksek notu tutarak bulunan birinci. :: Omar
+Python'da şunun değeri: [k for k, v in {"a": 1, "b": 5, "c": 7}.items() if v > 3]. :: ['b', 'c']
+Python'da şu koddan sonra total değeri: total = 0; for v in {"Sara": 88, "Omar": 95, "Lina": 72}.values(): total += v. :: 255
+Python'da şu koddan sonra total değeri: total = 0; for item, cost in {"tea": 5, "coffee": 8}.items(): total += cost. :: 13
+Python'da for item, cost in {"tea": 5, "coffee": 8}.items(): print(f"{item}: {cost}") kodunun yazdırdığı iki satır. :: tea: 5, ardından coffee: 8
+Python'da şunun değeri: [k for k in {"a": 1, "b": 5, "c": 7}]. :: ['a', 'b', 'c']
+Python'da şunun değeri: [v * 2 for v in {"a": 1, "b": 5}.values()]. :: [2, 10]
+Python'da şunun değeri: [k for k, v in {"tea": 5, "coffee": 8, "juice": 6}.items() if v < 7]. :: ['tea', 'juice']
+Python'da şunun değeri: {1, 2, 3, 4} - {2} - {4}. :: {1, 3}
+Python'da şu koddan sonra prices değeri: prices = {"tea": 5, "coffee": 8}; prices["juice"] = 6; prices["tea"] = 4; del prices["coffee"]. :: {'tea': 4, 'juice': 6}
+Python'da şu koddan sonra prices değeri: prices = {"tea": 5}; prices["tea"] = 4; prices["tea"] = 3. :: {'tea': 3}
+Python'da şu koddan sonra d değeri: d = {"a": 1}; d["b"] = d["a"] * 5; del d["a"]. :: {'b': 5}
+Python'da şunun değeri: {1, 2, 3, 4} & {2, 4, 6} & {4, 8}. :: {4}
+Python'da şunun değeri: {1, 2} | {3} | {1, 4}. :: {1, 2, 3, 4}
+Python'da şu koddan sonra d değeri: d = {"a": 1}; d["b"] = d["a"] + 1. :: {'a': 1, 'b': 2}
+Python'da şunun değeri: ({1, 2, 3} - {1}) | {9}. :: {2, 3, 9}
+Python'da şunun değeri: {1, 2, 3} - ({1, 2} & {2, 3}). :: {1, 3}
+Python'da şu koddan sonra nums değeri: nums = {3, 1, 3, 2, 1}; nums.add(5); nums.add(3). :: {1, 2, 3, 5}
+Python'da a = {1, 2, 3} ve b = {2, 3, 4} için 1 in (a & b) değeri. :: False
+Python'da şunun değeri: {"CS101", "MA201", "PH110"} & {"MA201", "PH110", "EN100"}. :: {'MA201', 'PH110'}
+Python'da şunun çıktısı: for k in {"x": 1, "y": 2}: print(k, end=""). :: xy
+Python'da şunun çıktısı: for k, v in {"x": 1, "y": 2}.items(): print(v, end=""). :: 12
+Python'da şunun değeri: {"CS101", "MA201"} | {"MA201"}. :: {'CS101', 'MA201'}
+Python'da şu koddan sonra capitals["Japan"] değeri: capitals = {"France": "Paris"}; capitals["Japan"] = "Tokyo". :: 'Tokyo'
+Python'da şu koddan sonra "Japan" in capitals değeri: capitals = {"France": "Paris", "Japan": "Tokyo"}; del capitals["Japan"]. :: False
+Python'da şunun çıktısı: for k in {"x": 1, "y": 2}: print(k.upper(), end=""). :: XY
+Python'da for k, v in {"x": 1, "y": 2}.items(): print(k, v + 10) kodunun yazdırdığı iki satır. :: x 11, ardından y 12
+Python'da şu koddan sonra counts değeri: counts = {}, ardından for n in [3, 1, 3]: counts[n] = counts.get(n, 0) + 1. :: {3: 2, 1: 1}
+Python'da şunun değeri: capitals["France"] for capitals = {"France": "Paris", "Japan": "Tokyo"}. :: 'Paris'
+Python'da şu koddan sonra student["age"] değeri: student = {"name": "Sara", "age": 20}; student["age"] += 2. :: 22
+Python'da şu koddan sonra student değeri: student = {"name": "Sara"}; student["major"] = "CE". :: {'name': 'Sara', 'major': 'CE'}
+Python'da şunun değeri: [student[k] for k in ["name", "major"]] for student = {"name": "Sara", "age": 20, "major": "CE"}. :: ['Sara', 'CE']
+Python'da şunun değeri: {"a": 0}.get("b", 5) + {"a": 0}["a"]. :: 5
+Python'da şunun değeri: prices.get("cocoa", 0) + prices.get("tea", 0) for prices = {"tea": 5, "coffee": 8}. :: 5
+Python'da şunun değeri: sum([v for v in {"a": 3, "b": 10}.values()]). :: 13
+Python'da şunun değeri: [k for k, v in {"Sara": 88, "Omar": 95, "Lina": 72}.items() if v >= 80]. :: ['Sara', 'Omar']
+Python'da şunun değeri: {"a": 0}.get("a", 5). :: 0
+Python'da şunun değeri: [w for w in "to be or not to be".split() if w in {"to", "be"}]. :: ['to', 'be', 'to', 'be']
+Python'da şunun değeri: {"red", "blue"} | {"blue", "green"}. :: {'red', 'blue', 'green'}
+Python'da şunun değeri: [x for x in [1, 2, 3, 4] if x in {2, 4, 6}]. :: [2, 4]
+Python'da {} ile başlayıp "abca" harfleri counts[ch] = counts.get(ch, 0) + 1 ile sayıldıktan sonra counts değeri. :: {'a': 2, 'b': 1, 'c': 1}
+Python'da şunun değeri: capitals["Egypt"] for capitals = {"France": "Paris", "Egypt": "Cairo", "Japan": "Tokyo"}. :: 'Cairo'
+## 400
+Python'da "banana" harfleri counts[ch] = counts.get(ch, 0) + 1 ile sayıldıktan sonra counts değeri. :: {'b': 1, 'a': 3, 'n': 2}
+Python'da {} ile başlayıp "level" harfleri counts[ch] = counts.get(ch, 0) + 1 ile sayıldıktan sonra counts değeri. :: {'l': 2, 'e': 2, 'v': 1}
+Python'da dersteki kelime sayma döngüsü "the cat and the hat" üzerinde çalıştıktan sonra counts değeri. :: {'the': 2, 'cat': 1, 'and': 1, 'hat': 1}
+Python'da "Banana".lower() harfleri counts[ch] = counts.get(ch, 0) + 1 ile sayıldıktan sonra counts["a"] değeri. :: 3
+Python'da {} ile başlayıp "Aa" harfleri lower() olmadan counts[ch] = counts.get(ch, 0) + 1 ile sayıldıktan sonra counts değeri. :: {'A': 1, 'a': 1}
+Python'da marks = {"Ada": 70, "Lina": 91, "Omar": 85} için marks.items() üzerinde dönüp en yüksek notu tutarak bulunan birinci. :: Lina
+Python'da marks = {"Ada": 70, "Lina": 91, "Omar": 85} iken low = 100, ardından for m in marks.values(): if m < low: low = m ile bulunan en düşük not. :: 70
+Python'da marks = {"Ada": 70, "Lina": 91, "Omar": 85} iken total = 0; n = 0; for m in marks.values(): total += m; n += 1 kodundan sonra total / n değeri. :: 82.0
+Python'da prices = {"tea": 5, "coffee": 8}; prices["tea"] = 4; for item, cost in prices.items(): print(item, cost) kodunun yazdırdığı iki satır. :: tea 4, ardından coffee 8
+Python'da dersteki kelime sayımı "to be or not to be" üzerinde çalıştıktan sonra [k for k, v in counts.items() if v == 2] değeri. :: ['to', 'be']
+Python'da dersteki kelime sayımı "to be or not to be" üzerinde çalıştıktan sonra [w for w in counts if counts[w] == 1] değeri. :: ['or', 'not']
+Python'da dersteki kelime sayımı "to be or not to be" üzerinde çalıştıktan sonra sum([v for v in counts.values()]) değeri. :: 6
+Python'da "a b a" kelimeleri counts.get ile sayılıp ardından counts["c"] = counts.get("c", 10) çalıştıktan sonra counts değeri. :: {'a': 2, 'b': 1, 'c': 10}
+Python'da şu koddan sonra d değeri: d = {"x": 1, "y": 2}; d["x"] = d["y"]; d["y"] = 0. :: {'x': 2, 'y': 0}
+Python'da şu koddan sonra d değeri: d = {"x": 1}; d["y"] = d.get("x", 0) + d.get("z", 5). :: {'x': 1, 'y': 6}
+Python'da şu koddan sonra d değeri: d = {"a": 1, "b": 2}; del d["a"]; d["c"] = d["b"] * 3. :: {'b': 2, 'c': 6}
+Python'da şu koddan sonra stock değeri: stock = {"pen": 10}; stock["pen"] -= 3; stock["ink"] = stock["pen"] + 1. :: {'pen': 7, 'ink': 8}
+Python'da şunun değeri: ({1, 2, 3} | {3, 4, 5}) - ({2, 3} & {3, 4}). :: {1, 2, 4, 5}
+Python'da şunun değeri: ({1, 2} & {2, 4}) | {5}. :: {2, 5}
+Python'da a = {1, 2, 3} ve b = {2, 3, 4} için (a | b) - (a & b) değeri. :: {1, 4}
+Python'da a = {"x", "y"} ve b = {"y", "z"} için (a - b) | (b - a) değeri. :: {'x', 'z'}
+Python'da a = {1, 2, 3}, b = {2, 3, 4} ve c = {3, 4, 5} için (a & b) & c değeri. :: {3}
+Python'da şu koddan sonra tags değeri: tags = {"a"}; tags.add("b"); tags.add("a"). :: {'a', 'b'}
+Python'da şunun değeri: [n for n in [4, 4, 7, 1, 7] if n in {4, 7}]. :: [4, 4, 7, 7]
+Python'da her kelimeyi bir kümeye ekleyerek bulunan, "to be or not to be" içindeki farklı kelime sayısı. :: 4
+Python'da şunun değeri: ({1, 2} | {3}) & {2, 3, 4}. :: {2, 3}
+Python'da "Mississippi" kelimesindeki farklı harf sayısı (büyük-küçük harf fark eder). :: 4
+Python'da şu koddan sonra seen değeri: seen = {0}; for n in [3, 1, 3]: seen.add(n). :: {0, 1, 3}
+Python'da seen = {0}, ardından for n in [3, 1, 3]: if n in seen: print(n), sonra döngü içinde seen.add(n) kodunun yazdırdığı değer. :: 3
+Python'da "engineering" kelimesindeki farklı harf sayısı. :: 5
+Python'da şunun değeri: [k for k in {"b": 2, "a": 1, "c": 3} if k != "a"]. :: ['b', 'c']
+Python'da şunun değeri: [k for k in {"b": 2, "a": 1}]. :: ['b', 'a']
+Python'da şunun değeri: [v for k, v in {"b": 2, "a": 1, "c": 3}.items() if v > 1]. :: [2, 3]
+Python'da şunun değeri: [k + str(v) for k, v in {"a": 1, "b": 2}.items()]. :: ['a1', 'b2']
+Python'da şunun değeri: [f"{k}={v}" for k, v in {"x": 3, "y": 4}.items()]. :: ['x=3', 'y=4']
+Python'da şu koddan sonra d["Omar"] değeri: d = {}; for name, mark in [("Sara", 88), ("Omar", 95)]: d[name] = mark. :: 95
+Python'da şunun değeri: d.get("a", 0) + d.get("z", 10) for d = {"a": 1}. :: 11
+Python'da şu koddan sonra d değeri: d = {}; for i, ch in enumerate("abc"): d[ch] = i. :: {'a': 0, 'b': 1, 'c': 2}
+Python'da şu koddan sonra d değeri: d = {}; for w in ["hi", "sun", "ok"]: d[w] = len(w). :: {'hi': 2, 'sun': 3, 'ok': 2}
+Python'da şunun değeri: [d["n"] for d in [{"n": 1}, {"n": 2}]]. :: [1, 2]
+Python'da şu koddan sonra d değeri: d = {}; for n in range(1, 4): d[n] = n * n. :: {1: 1, 2: 4, 3: 9}
+Python'da şunun değeri: [d[k] for k in "ca"] for d = {"a": 1, "b": 2, "c": 3}. :: [3, 1]
+Python'da şunun değeri: d.get("b", 0) * 2 + d["a"] for d = {"a": 1, "b": 2}. :: 5
+Python'da dersteki kelime sayımı "to be or not to be" üzerinde çalıştıktan sonra [counts.get(w, 0) for w in ["to", "is", "be"]] değeri. :: [2, 0, 2]
+Python'da text = "be be be" iken dersteki kelime sıklığı programının çıktısı. :: {'be': 3}
+Python'da dersteki kelime sayımı "to be or not to be" üzerinde çalıştıktan sonra "be" in counts and "is" in counts değeri. :: False
+Python'da şu koddan sonra total değeri: total = 0; for k in {"tea": 5, "coffee": 8}: total += len(k). :: 9
+Python'da şu koddan sonra codes değeri: codes = {"CS101", "MA201"}; codes.add("PH110"); codes = codes & {"PH110", "CS101"}. :: {'CS101', 'PH110'}
+Python'da şu koddan sonra s değeri: s = {1, 2, 3}; s = s - {2}; s.add(2); s = s | {4}. :: {1, 2, 3, 4}
+Python'da şunun değeri: [n for n in range(10) if n in ({1, 2, 3} | {8})]. :: [1, 2, 3, 8]
+Python'da şunun değeri: [len(v) for v in {"a": "xyz", "b": "hi"}.values()]. :: [3, 2]
+## 500
+Python'da {} ile başlayıp "Mississippi".lower() harfleri counts[ch] = counts.get(ch, 0) + 1 ile sayıldıktan sonra counts değeri. :: {'m': 1, 'i': 4, 's': 4, 'p': 2}
+Python'da "Mississippi" harfleri counts.get ile sayıldıktan sonra counts["s"] - counts["p"] değeri. :: 2
+Python'da dersteki kelime sayımı "a b b c c c" üzerinde çalıştıktan sonra counts.items() üzerinde dönüp yalnızca kesinlikle daha büyük sayıyı tutarak bulunan en sık kelime. :: c
+Python'da text = "red blue red green blue red" için dersteki kelime sıklığı programının çıktısı. :: {'red': 3, 'blue': 2, 'green': 1}
+Python'da "a b a c b a" kelimeleri counts[w] = counts.get(w, 0) + 1 ile sayıldıktan sonra counts değeri. :: {'a': 3, 'b': 2, 'c': 1}
+Python'da dersteki kelime sayımı lower() çağrısı olmadan "To be to Be" üzerinde çalıştıktan sonra counts değeri. :: {'To': 1, 'be': 1, 'to': 1, 'Be': 1}
+Python'da dersteki kelime sayımı "To be to Be".lower() üzerinde çalıştıktan sonra counts değeri. :: {'to': 2, 'be': 2}
+Python'da dersteki kelime sayımı "x y z x y x" üzerinde çalıştıktan sonra [w for w, c in counts.items() if c > 1] değeri. :: ['x', 'y']
+Python'da şu koddan sonra counts değeri: counts = {}; for n in [1, 2, 1, 3, 1]: counts[n % 2] = counts.get(n % 2, 0) + 1. :: {1: 4, 0: 1}
+Python'da şu koddan sonra groups değeri: groups = {}; for w in ["ant", "bee", "ape"]: groups[w[0]] = groups.get(w[0], "") + w. :: {'a': 'antape', 'b': 'bee'}
+Python'da şu koddan sonra lengths değeri: lengths = {}; for w in "to be or not".split(): lengths[len(w)] = lengths.get(len(w), 0) + 1. :: {2: 3, 3: 1}
+Python'da şu koddan sonra d değeri: d = {"a": 1, "b": 2}; for k in ["a", "c"]: d[k] = d.get(k, 0) + 10. :: {'a': 11, 'b': 2, 'c': 10}
+Python'da şu koddan sonra stock değeri: stock = {"pen": 5, "ink": 2}; for item in ["pen", "ink", "pen"]: stock[item] -= 1. :: {'pen': 3, 'ink': 1}
+Python'da şu koddan sonra total değeri: prices = {"tea": 5, "coffee": 8, "juice": 6}; total = 0; for item in ["tea", "juice", "tea"]: total += prices[item]. :: 16
+Python'da şu koddan sonra total değeri: prices = {"tea": 5, "coffee": 8}; total = 0; for item in ["tea", "cocoa"]: total += prices.get(item, 0). :: 5
+Python'da şunun değeri: [i for i in ["tea", "cocoa", "juice"] if prices.get(i, 0) == 0] for prices = {"tea": 5}. :: ['cocoa', 'juice']
+Python'da şu koddan sonra best değeri: marks = {"Sara": 88, "Omar": 95, "Lina": 72}; best = "Sara"; for name in marks: if marks[name] > marks[best]: best = name. :: 'Omar'
+Python'da şu koddan sonra best değeri: marks = {"Sara": 88, "Omar": 88, "Lina": 72}; best = "Lina"; for name in marks: if marks[name] > marks[best]: best = name. :: 'Sara'
+Python'da şunun değeri: [n for n, m in marks.items() if m >= 60] for marks = {"Sara": 88, "Omar": 55, "Lina": 72}. :: ['Sara', 'Lina']
+Python'da şu koddan sonra marks değeri: marks = {"Sara": 88, "Omar": 55}; for n in marks: marks[n] = marks[n] + 5. :: {'Sara': 93, 'Omar': 60}
+Python'da şu koddan sonra inverse değeri: inverse = {}; for k, v in {"a": 1, "b": 2}.items(): inverse[v] = k. :: {1: 'a', 2: 'b'}
+Python'da şu koddan sonra inverse değeri: inverse = {}; for k, v in {"a": 1, "b": 1}.items(): inverse[v] = k. :: {1: 'b'}
+Python'da a = {1, 2}, b = {2, 3} ve c = {3} için (a | b) - c değeri. :: {1, 2}
+Python'da a = {1, 2, 3} ve b = {2, 3, 4} için ((a | b) - (a & b)) & {1, 2} değeri. :: {1}
+Python'da a = {"CS", "MA", "PH"}, b = {"MA", "PH", "EN"} ve c = {"PH", "MA"} için a & b & c ile bulunan ortak dersler. :: {'MA', 'PH'}
+Python'da sara = {"CS", "MA", "PH"} ve omar = {"MA", "EN"} için sara - omar ile bulunan, Sara'nın alıp Omar'ın almadığı dersler. :: {'CS', 'PH'}
+Python'da şu koddan sonra unique değeri: unique = {0}; for n in [5, 5, 6, 0, 6]: unique.add(n). :: {0, 5, 6}
+Python'da şu koddan sonra repeats değeri: seen = {0}; repeats = []; for n in [5, 5, 6, 0, 6]: (if n in seen: repeats.append(n)), ardından seen.add(n). :: [5, 0, 6]
+Python'da şunun değeri: [n for n in [4, 9, 4, 2] if n in ({2, 4} & {4, 9})]. :: [4, 4]
+Python'da şu koddan sonra letters değeri: letters = {"x"}; for ch in "banana": letters.add(ch). :: {'x', 'b', 'a', 'n'}
+Python'da letters = {"a"}; for ch in "Mississippi".lower(): letters.add(ch) kodundan sonra letters içindeki eleman sayısı. :: 5
+Python'da şu koddan sonra "b" in s değeri: s = {"a", "b"}; s = s - {"b"}; s.add("c"). :: False
+Python'da şunun değeri: [k for k in d if d[k] in {1, 3}] for d = {"a": 1, "b": 2, "c": 3}. :: ['a', 'c']
+Python'da şunun değeri: [k for k in d if k in {"b", "z"}] for d = {"a": 1, "b": 2, "c": 3}. :: ['b']
+Python'da şunun değeri: sum([d[k] for k in d if k != "b"]) for d = {"a": 1, "b": 2, "c": 3}. :: 4
+Python'da şunun değeri: {"a": 0}.get("a", 5) + {"a": 0}.get("b", 5). :: 5
+Python'da şunun değeri: d["row2"][1] + d["row1"][-1] for d = {"row1": [1, 2, 3], "row2": [4, 5, 6]}. :: 8
+Python'da şunun değeri: {"pt": (3, 4)}["pt"][0] * {"pt": (3, 4)}["pt"][1]. :: 12
+Python'da şu koddan sonra x + y değeri: x, y = {"pt": (3, 4)}["pt"]. :: 7
+Python'da şunun çıktısı: student = {"name": "Sara", "age": 20}; student["age"] += 1; print(f"{student['name']} is {student['age']}"). :: Sara is 21
+Python'da şunun değeri: [d.get(k, "?") for k in "abc"] for d = {"a": 1, "c": 3}. :: [1, '?', 3]
+Python'da şu koddan sonra student değeri: student = {"name": "Sara", "age": 20, "major": "CE"}; del student["age"]; student["major"] = "EE". :: {'name': 'Sara', 'major': 'EE'}
+Python'da şunun çıktısı: for item, cost in {"tea": 5, "coffee": 8}.items(): if cost > 6: print(item, "costs", cost). :: coffee costs 8
+Python'da şu koddan sonra prices değeri: prices = {"tea": 5, "coffee": 8}, ardından for item in prices: prices[item] = prices[item] * 2. :: {'tea': 10, 'coffee': 16}
+Python'da şunun değeri: capitals.get("Peru", "unknown") + "/" + capitals["Oman"] for capitals = {"Oman": "Muscat"}. :: 'unknown/Muscat'
+Python'da {} ile başlayıp "a a" karakterleri (boşluk dahil) counts[ch] = counts.get(ch, 0) + 1 ile sayıldıktan sonra counts değeri. :: {'a': 2, ' ': 1}
+Python'da {} ile başlayıp str(1221) karakterleri counts[ch] = counts.get(ch, 0) + 1 ile sayıldıktan sonra counts değeri. :: {'1': 2, '2': 2}
+Python'da str(2 ** 10) karakterleri counts.get ile sayıldıktan sonra counts["1"] değeri. :: 1
+Python'da get satırı counts[word] = 1 ile değiştirilirse dersteki kelime sıklığı programının "to be or not to be" için çıktısı. :: {'to': 1, 'be': 1, 'or': 1, 'not': 1}
+Python'da şu koddan sonra d değeri: d = {}; for w in "aa b".split(): d[w] = d.get(w, 0) + len(w). :: {'aa': 2, 'b': 1}
+Python'da dersteki kelime sayımı "to be or not to be" üzerinde çalıştıktan sonra [len(w) for w in counts] değeri. :: [2, 2, 2, 3]

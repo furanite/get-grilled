@@ -1,0 +1,260 @@
+# Urdu for geen2211-2matlab-1-variables.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: MATLAB: متغیرات اور عملیات
+## 100
+MATLAB میں کسی عدد کو طاقت (power) دینے والا آپریٹر، جیسے a^b میں۔ :: ^ (caret)
+MATLAB کا بلٹ اِن فنکشن جو کسی عدد کا جذرِ مربع (square root) دیتا ہے۔ :: sqrt
+MATLAB میں z = 3 + 4i کس قسم کا عدد ہے، جس کا ایک حقیقی حصہ اور ایک خیالی حصہ ہوتا ہے؟ :: مختلط عدد (Complex number)
+MATLAB میں سلائیڈ کا وہ متغیر جو real(z) محفوظ کرتا ہے۔ :: realPart
+MATLAB میں سلائیڈ کا وہ متغیر جو (x == y) کا نتیجہ محفوظ کرتا ہے۔ :: isEqual
+MATLAB میں z = 3 + 4i کے لیے abs(z) محفوظ کرنے والا سلائیڈ کا متغیر۔ :: magnitude
+MATLAB میں تبصرہ (comment) شروع کرنے والی علامت۔ :: % (فیصد کا نشان)
+MATLAB اسکرپٹ میں نیا کوڈ سیکشن شروع کرنے والے دو حروف۔ :: %%
+MATLAB میں وہ relational آپریٹر جو جانچتا ہے کہ دو قدریں برابر ہیں یا نہیں۔ :: ==
+MATLAB میں سلائیڈ کا وہ متغیر جو imag(z) محفوظ کرتا ہے۔ :: imagPart
+MATLAB میں "سے بڑا" (greater than) کے معنی والا relational آپریٹر۔ :: >
+MATLAB میں دو حروف سے لکھا جانے والا short-circuit منطقی AND آپریٹر۔ :: &&
+MATLAB میں دو scalars کو ضرب دینے والا آپریٹر، جیسے product_ab = a * b میں۔ :: * (ستارہ / asterisk)
+MATLAB کا بلٹ اِن مستقل جو دائرے کے محیط اور قطر کی نسبت ہے۔ :: pi
+MATLAB میں سلائیڈ کا وہ متغیر جو a + b محفوظ کرتا ہے۔ :: sum_ab
+MATLAB میں دو عدد جمع کرنے والا آپریٹر، جیسے sum_ab = a + b میں۔ :: + (جمع کا نشان)
+MATLAB میں (x == y) کس قسم کی قدر دیتا ہے: true یا false، جو 1 یا 0 کی صورت میں دکھائی دیتی ہے؟ :: منطقی (Logical)
+MATLAB میں a = 5 کے لیے sqrt(a) محفوظ کرنے والا سلائیڈ کا متغیر۔ :: sqrt_a
+MATLAB کا وہ فنکشن جو مختلط عدد (complex number) کا حقیقی حصہ دیتا ہے۔ :: real
+MATLAB کا وہ فنکشن جو مختلط عدد کا خیالی (imaginary) حصہ دیتا ہے۔ :: imag
+MATLAB کا وہ فنکشن جو مختلط عدد کی مقدار (magnitude یا modulus) دیتا ہے۔ :: abs
+MATLAB کا وہ فنکشن جو مختلط عدد کا phase زاویہ ریڈین میں دیتا ہے۔ :: angle
+MATLAB میں سلائیڈ کا وہ متغیر جو angle(z) محفوظ کرتا ہے۔ :: angleRad
+MATLAB میں 3 > 2 جیسا relational اظہار درست ہونے پر کون سا عدد دیتا ہے؟ :: 1 (درست / logical true)
+MATLAB میں 2 > 3 جیسا relational اظہار غلط ہونے پر کون سا عدد دیتا ہے؟ :: 0 (غلط / logical false)
+MATLAB میں a = 5 اور b = 3 کے لیے a^b محفوظ کرنے والا سلائیڈ کا متغیر۔ :: power_ab
+MATLAB میں سلائیڈ کے متغیر angleRad = angle(z) کی اکائی۔ :: ریڈین (Radians)
+MATLAB میں عدد کو خیالی بنانے کے لیے اس کے فوراً بعد لکھا جانے والا حرف، جیسے z = 3 + 4i میں۔ :: i
+MATLAB میں "سے چھوٹا" (less than) کے معنی والا relational آپریٹر۔ :: <
+MATLAB میں سلائیڈ کا وہ متغیر جو (x > 0) && (y < 10) کا نتیجہ محفوظ کرتا ہے۔ :: logicalCheck
+MATLAB میں n = 11; w = 10; product_nw = n * w; کے بعد product_nw کی قدر۔ :: 110
+MATLAB میں 6^3 کی قدر۔ :: 216
+MATLAB میں کسی متغیر میں قدر محفوظ کرنے والا آپریٹر۔ :: = (تفویض / assignment)
+MATLAB میں a = 5; b = 3; کے بعد a + b کی قدر۔ :: 8
+MATLAB میں a = 5; b = 3; کے بعد a * b کی قدر۔ :: 15
+MATLAB میں 2^3 کی قدر۔ :: 8
+MATLAB میں sqrt(16) کی قدر۔ :: 4
+MATLAB میں real(3 + 4i) کی قدر۔ :: 3
+MATLAB میں imag(3 + 4i) کی قدر۔ :: 4
+MATLAB میں 10 == 5 کی قدر۔ :: 0 (غلط / false)
+MATLAB میں 10 > 5 کی قدر۔ :: 1 (درست / true)
+MATLAB میں ایک ہی قدر رکھنے والا متغیر، جو 1-by-1 array کے طور پر محفوظ ہوتا ہے۔ :: اسکیلر (Scalar)
+MATLAB میں sqrt(225) کی قدر۔ :: 15
+MATLAB میں imag(28 + 4i) کی قدر۔ :: 4
+MATLAB میں 29 < 34 کی قدر۔ :: 1 (درست / true)
+MATLAB میں n = 34; s = 29; total = n + s; کے بعد total کی قدر۔ :: 63
+MATLAB میں u = 4; m = 5; prod1 = u * m; کے بعد prod1 کی قدر۔ :: 20
+MATLAB میں 5^2 کی قدر۔ :: 25
+MATLAB میں sqrt(784) کی قدر۔ :: 28
+MATLAB میں "سے چھوٹا یا برابر" (less than or equal to) کے معنی والا relational آپریٹر۔ :: <=
+MATLAB میں "سے بڑا یا برابر" (greater than or equal to) کے معنی والا relational آپریٹر۔ :: >=
+## 200
+MATLAB میں u = 2; s = 8; c = (u + s) * 4; کے بعد c کی قدر۔ :: 40
+MATLAB میں 9^0.5 کی قدر۔ :: 3
+MATLAB میں sqrt(25) + 2 کی قدر۔ :: 7
+MATLAB میں x = 1; y = 3; check = (x == y); کے بعد check کی قدر۔ :: 0 (غلط / false)
+MATLAB میں abs(3 + 4i) کی قدر۔ :: 5
+MATLAB میں x = 8; y = 13; logicalCheck = (x < 1) && (y >= 0); کے بعد logicalCheck کی قدر۔ :: 0 (غلط / false)
+MATLAB میں (5 > 3) && (2 > 4) کی قدر۔ :: 0 (غلط / false)
+MATLAB میں abs(60 + 80i) کی قدر۔ :: 100
+MATLAB میں n = 9; r = sqrt(n) + 10; کے بعد r کی قدر۔ :: 13
+MATLAB میں a = 3; b = 3; power_ab = a^b; کے بعد power_ab کی قدر۔ :: 27
+جب z = 15 + 5i ہو تو MATLAB میں real(z) + imag(z) کی قدر۔ :: 20
+MATLAB میں 3 == 3 کی قدر۔ :: 1
+MATLAB میں total = 4; total = total + 10; total = total * 4; کے بعد total کی قدر۔ :: 56
+MATLAB میں a = 5; b = 3; power_ab = a^b; کے بعد power_ab کی قدر۔ :: 125
+MATLAB میں x = 10; y = 5; isEqual = (x == y); کے بعد isEqual کی قدر۔ :: 0 (غلط / false)
+MATLAB میں x = 10; y = 5; logicalCheck = (x > 0) && (y < 10); کے بعد logicalCheck کی قدر۔ :: 1 (درست / true)
+MATLAB میں t = 3; c = 4; c = (t + c) * 3; کے بعد c کی قدر۔ :: 21
+MATLAB میں x = 8; y = 8; same = (x == y); کے بعد same کی قدر۔ :: 1 (درست / true)
+MATLAB میں x = 0; y = 18; logicalCheck = (x >= 20) && (y <= 4); کے بعد logicalCheck کی قدر۔ :: 0 (غلط / false)
+MATLAB میں abs(30 + 40i) کی قدر۔ :: 50
+MATLAB میں n = 16; r = sqrt(n) + 20; کے بعد r کی قدر۔ :: 24
+MATLAB میں a = 2; b = 4; power_ab = a^b; کے بعد power_ab کی قدر۔ :: 16
+جب z = 32 + 11i ہو تو MATLAB میں real(z) + imag(z) کی قدر۔ :: 43
+MATLAB میں score = 8; score = score + 1; score = score * 4; کے بعد score کی قدر۔ :: 36
+MATLAB میں m = 3; t = 2; c = (m + t) * 2; کے بعد c کی قدر۔ :: 10
+MATLAB میں x = 6; y = 10; match = (x == y); کے بعد match کی قدر۔ :: 0 (غلط / false)
+MATLAB میں x = 12; y = 14; logicalCheck = (x >= 3) && (y > 15); کے بعد logicalCheck کی قدر۔ :: 0 (غلط / false)
+MATLAB میں abs(4 + 3i) کی قدر۔ :: 5
+MATLAB میں n = 144; r = sqrt(n) + 6; کے بعد r کی قدر۔ :: 18
+جب z = 23 + 6i ہو تو MATLAB میں real(z) + imag(z) کی قدر۔ :: 29
+MATLAB میں count = 6; count = count + 7; count = count * 2; کے بعد count کی قدر۔ :: 26
+MATLAB میں u = 9; n = 4; c = (u + n) * 3; کے بعد c کی قدر۔ :: 39
+MATLAB میں x = 6; y = 6; check = (x == y); کے بعد check کی قدر۔ :: 1 (درست / true)
+MATLAB میں imag(5) کی قدر۔ :: 0
+MATLAB میں z = 3 + 4i; magnitude = abs(z); کے بعد magnitude کی قدر۔ :: 5
+MATLAB میں x = 19; y = 16; logicalCheck = (x < 14) && (y < 8); کے بعد logicalCheck کی قدر۔ :: 0 (غلط / false)
+MATLAB میں abs(40 + 9i) کی قدر۔ :: 41
+MATLAB میں n = 9; r = sqrt(n) + 17; کے بعد r کی قدر۔ :: 20
+MATLAB میں a = 2; b = 2; power_ab = a^b; کے بعد power_ab کی قدر۔ :: 4
+جب z = 14 + 10i ہو تو MATLAB میں real(z) + imag(z) کی قدر۔ :: 24
+MATLAB میں speed = 3; speed = speed + 9; speed = speed * 4; کے بعد speed کی قدر۔ :: 48
+MATLAB میں w = 7; s = 8; c = (w + s) * 3; کے بعد c کی قدر۔ :: 45
+MATLAB میں x = 17; y = 17; isEqual = (x == y); کے بعد isEqual کی قدر۔ :: 1 (درست / true)
+MATLAB میں x = 14; y = 0; logicalCheck = (x <= 12) && (y <= 1); کے بعد logicalCheck کی قدر۔ :: 0 (غلط / false)
+MATLAB میں abs(6 + 8i) کی قدر۔ :: 10
+MATLAB میں n = 169; r = sqrt(n) + 2; کے بعد r کی قدر۔ :: 15
+MATLAB میں a = 5; a = a + 1; کے بعد a کی قدر۔ :: 6
+MATLAB میں a = 2; b = 3; power_ab = a^b; کے بعد power_ab کی قدر۔ :: 8
+جب z = 13 + 2i ہو تو MATLAB میں real(z) + imag(z) کی قدر۔ :: 15
+MATLAB میں load = 10; load = load + 10; load = load * 2; کے بعد load کی قدر۔ :: 40
+MATLAB میں q = 8; w = 5; c = (q + w) * 4; کے بعد c کی قدر۔ :: 52
+## 300
+MATLAB میں (4 + 5)^2 کی قدر۔ :: 81
+MATLAB میں (2 + 3)^2 کی قدر۔ :: 25
+MATLAB میں z = 10 + 24i; m = abs(z) * 2; کے بعد m کی قدر۔ :: 52
+MATLAB میں x = 121; y = 10; check = (x > y) && (sqrt(x) < y); کے بعد check کی قدر۔ :: 0 (غلط / false)
+MATLAB میں abs(5 + 12i) کی قدر۔ :: 13
+MATLAB میں a = 4; b = 3; p = (a * b)^2; کے بعد p کی قدر۔ :: 144
+MATLAB میں angle(36 + 36i) کی قدر، pi کی صورت میں۔ :: pi/4 (تقریباً 0.7854)
+MATLAB میں angle(12 + 4i) کی قدر، ریڈین میں، 4 اعشاری مقامات تک۔ :: 0.3218
+MATLAB میں abs(3 + 7i) کی قدر، 4 اعشاری مقامات تک۔ :: 7.6158
+MATLAB میں angle(1 + 1i) کی قدر، pi کی صورت میں۔ :: pi/4 (تقریباً 0.7854)
+MATLAB میں sqrt(17) کی قدر، 4 اعشاری مقامات تک۔ :: 4.1231
+MATLAB میں angle(1i) کی قدر، pi کی صورت میں۔ :: pi/2 (تقریباً 1.5708)
+جب x = 12, minVal = 8 اور maxVal = 16 ہو تو MATLAB میں (x >= minVal) && (x <= maxVal) کی قدر۔ :: 1 (درست / true)
+MATLAB میں (3 + 3)^3 کی قدر۔ :: 216
+MATLAB میں z = 28 + 45i; m = abs(z) * 5; کے بعد m کی قدر۔ :: 265
+MATLAB میں x = 121; y = 1; check = (x > y) && (sqrt(x) < y); کے بعد check کی قدر۔ :: 0 (غلط / false)
+جب x = 15 ہو تو MATLAB میں (x > 0) && (x < 10) کی قدر۔ :: 0 (غلط / false)
+MATLAB میں angle(26 + 26i) کی قدر، pi کی صورت میں۔ :: pi/4 (تقریباً 0.7854)
+MATLAB میں angle(12 + 7i) کی قدر، ریڈین میں، 4 اعشاری مقامات تک۔ :: 0.5281
+MATLAB میں sqrt(35) کی قدر، 4 اعشاری مقامات تک۔ :: 5.9161
+جب x = 15, minVal = 7 اور maxVal = 19 ہو تو MATLAB میں (x >= minVal) && (x <= maxVal) کی قدر۔ :: 1 (درست / true)
+MATLAB میں (4 + 1)^2 کی قدر۔ :: 25
+MATLAB میں z = 4 + 3i; m = abs(z) * 5; کے بعد m کی قدر۔ :: 25
+MATLAB میں x = 4; y = 7; check = (x > y) && (sqrt(x) < y); کے بعد check کی قدر۔ :: 0 (غلط / false)
+MATLAB میں a = 5; b = 3; p = (a * b)^2; کے بعد p کی قدر۔ :: 225
+MATLAB میں angle(25i) کی قدر، pi کی صورت میں۔ :: pi/2 (تقریباً 1.5708)
+MATLAB میں angle(9 + 1i) کی قدر، ریڈین میں، 4 اعشاری مقامات تک۔ :: 0.1107
+MATLAB میں abs(2 + 5i) کی قدر، 4 اعشاری مقامات تک۔ :: 5.3852
+MATLAB میں sqrt(85) کی قدر، 4 اعشاری مقامات تک۔ :: 9.2195
+جب x = 31, minVal = 1 اور maxVal = 28 ہو تو MATLAB میں (x >= minVal) && (x <= maxVal) کی قدر۔ :: 0 (غلط / false)
+MATLAB میں (4 + 3)^2 کی قدر۔ :: 49
+MATLAB میں z = 28 + 21i; m = abs(z) * 6; کے بعد m کی قدر۔ :: 210
+MATLAB میں 4 >= 4 کی قدر۔ :: 1 (درست / true)
+MATLAB میں x = 49; y = 1; check = (x > y) && (sqrt(x) < y); کے بعد check کی قدر۔ :: 0 (غلط / false)
+MATLAB میں a = 3; b = 4; p = (a * b)^2; کے بعد p کی قدر۔ :: 144
+MATLAB میں angle(24 + 24i) کی قدر، pi کی صورت میں۔ :: pi/4 (تقریباً 0.7854)
+MATLAB میں angle(2 + 4i) کی قدر، ریڈین میں، 4 اعشاری مقامات تک۔ :: 1.1071
+MATLAB میں abs(1 + 3i) کی قدر، 4 اعشاری مقامات تک۔ :: 3.1623
+MATLAB میں sqrt(28) کی قدر، 4 اعشاری مقامات تک۔ :: 5.2915
+جب x = 2, minVal = 2 اور maxVal = 11 ہو تو MATLAB میں (x >= minVal) && (x <= maxVal) کی قدر۔ :: 1 (درست / true)
+MATLAB میں z = 39 + 80i; m = abs(z) * 2; کے بعد m کی قدر۔ :: 178
+MATLAB میں x = 144; y = 15; check = (x > y) && (sqrt(x) < y); کے بعد check کی قدر۔ :: 1 (درست / true)
+MATLAB میں a = 4; b = 4; p = (a * b)^2; کے بعد p کی قدر۔ :: 256
+MATLAB میں angle(15 + 15i) کی قدر، pi کی صورت میں۔ :: pi/4 (تقریباً 0.7854)
+MATLAB میں angle(2 + 12i) کی قدر، ریڈین میں، 4 اعشاری مقامات تک۔ :: 1.4056
+MATLAB میں abs(1 + 1i) کی قدر، 4 اعشاری مقامات تک۔ :: 1.4142 (2 کا جذرِ مربع)
+MATLAB میں abs(3 + 6i) کی قدر، 4 اعشاری مقامات تک۔ :: 6.7082
+MATLAB میں sqrt(11) کی قدر، 4 اعشاری مقامات تک۔ :: 3.3166
+جب x = 28, minVal = 3 اور maxVal = 15 ہو تو MATLAB میں (x >= minVal) && (x <= maxVal) کی قدر۔ :: 0 (غلط / false)
+MATLAB میں (4 + 4)^2 کی قدر۔ :: 64
+## 400
+MATLAB میں x = 8; y = 5; c = (x > y) && (x < (y * 3)); کے بعد c کی قدر۔ :: 1 (درست / true)
+MATLAB میں z = 21 + 20i; t = (abs(z) + real(z)) * 4; کے بعد t کی قدر۔ :: 200
+MATLAB میں x = 9; y = 5; z = 1; ok = (x < y) && (y < z) && (x < z); کے بعد ok کی قدر۔ :: 0 (غلط / false)
+MATLAB میں a = 3; q = (a^3)^2; کے بعد q کی قدر۔ :: 729
+MATLAB میں a = 16; r = sqrt(sqrt(a)); کے بعد r کی قدر۔ :: 2
+MATLAB میں v = 7; v = v * 3; v = v + 2; v = v^3; کے بعد v کی قدر۔ :: 12167
+MATLAB میں z = 39 + 80i; s = (real(z) * imag(z)) + abs(z); کے بعد s کی قدر۔ :: 3209
+MATLAB میں (abs(8 + 6i) == 13) کی قدر۔ :: 0 (غلط / false)
+MATLAB میں sqrt(abs(20 + 15i)) کی قدر۔ :: 5
+MATLAB میں x = 6; y = 1; c = (x > y) && (x < (y * 3)); کے بعد c کی قدر۔ :: 0 (غلط / false)
+MATLAB میں z = 60 + 80i; t = (abs(z) + real(z)) * 6; کے بعد t کی قدر۔ :: 960
+MATLAB میں x = 1; y = 11; z = 2; ok = (x < y) && (y < z) && (x < z); کے بعد ok کی قدر۔ :: 0 (غلط / false)
+MATLAB میں a = 2; q = (a^2)^2; کے بعد q کی قدر۔ :: 16
+MATLAB میں a = 6561; r = sqrt(sqrt(a)); کے بعد r کی قدر۔ :: 9
+MATLAB میں v = 6; v = v * 3; v = v + 3; v = v^2; کے بعد v کی قدر۔ :: 441
+MATLAB میں z = 72 + 65i; s = (real(z) * imag(z)) + abs(z); کے بعد s کی قدر۔ :: 4777
+MATLAB میں (abs(56 + 33i) == 67) کی قدر۔ :: 0 (غلط / false)
+MATLAB میں angle(3 + 4i) کی قدر، ریڈین میں، 4 اعشاری مقامات تک۔ :: 0.9273
+MATLAB میں sqrt(abs(28 + 96i)) کی قدر۔ :: 10
+MATLAB میں x = 15; y = 5; c = (x > y) && (x < (y * 3)); کے بعد c کی قدر۔ :: 0 (غلط / false)
+MATLAB میں z = 33 + 56i; t = (abs(z) + real(z)) * 2; کے بعد t کی قدر۔ :: 196
+MATLAB میں x = 2; y = 5; z = 14; ok = (x < y) && (y < z) && (x < z); کے بعد ok کی قدر۔ :: 1 (درست / true)
+MATLAB میں a = 4; q = (a^2)^2; کے بعد q کی قدر۔ :: 256
+MATLAB میں a = 81; r = sqrt(sqrt(a)); کے بعد r کی قدر۔ :: 3
+MATLAB میں v = 2; v = v * 3; v = v + 4; v = v^2; کے بعد v کی قدر۔ :: 100
+MATLAB میں z = 8 + 6i; s = (real(z) * imag(z)) + abs(z); کے بعد s کی قدر۔ :: 58
+MATLAB میں (abs(24 + 10i) == 27) کی قدر۔ :: 0 (غلط / false)
+MATLAB میں sqrt(abs(119 + 120i)) کی قدر۔ :: 13
+MATLAB میں x = 10; y = 6; c = (x > y) && (x < (y * 3)); کے بعد c کی قدر۔ :: 1 (درست / true)
+MATLAB میں z = 16 + 30i; t = (abs(z) + real(z)) * 5; کے بعد t کی قدر۔ :: 250
+MATLAB میں x = 12; y = 10; z = 14; ok = (x < y) && (y < z) && (x < z); کے بعد ok کی قدر۔ :: 0 (غلط / false)
+MATLAB میں a = 3; q = (a^2)^2; کے بعد q کی قدر۔ :: 81
+MATLAB میں a = 625; r = sqrt(sqrt(a)); کے بعد r کی قدر۔ :: 5
+MATLAB میں v = 5; v = v * 4; v = v + 1; v = v^2; کے بعد v کی قدر۔ :: 441
+MATLAB میں z = 30 + 40i; s = (real(z) * imag(z)) + abs(z); کے بعد s کی قدر۔ :: 1250
+MATLAB میں (abs(10 + 24i) == 26) کی قدر۔ :: 1 (درست / true)
+MATLAB میں sqrt(abs(120 + 119i)) کی قدر۔ :: 13
+MATLAB میں x = 18; y = 4; c = (x > y) && (x < (y * 3)); کے بعد c کی قدر۔ :: 0 (غلط / false)
+MATLAB میں z = 14 + 48i; t = (abs(z) + real(z)) * 5; کے بعد t کی قدر۔ :: 320
+MATLAB میں x = 4; y = 8; z = 3; ok = (x < y) && (y < z) && (x < z); کے بعد ok کی قدر۔ :: 0 (غلط / false)
+MATLAB میں v = 4; v = v * 3; v = v + 2; v = v^3; کے بعد v کی قدر۔ :: 2744
+MATLAB میں z = 24 + 10i; s = (real(z) * imag(z)) + abs(z); کے بعد s کی قدر۔ :: 266
+MATLAB میں (abs(48 + 55i) == 74) کی قدر۔ :: 0 (غلط / false)
+MATLAB میں sqrt(abs(24 + 7i)) کی قدر۔ :: 5
+MATLAB میں x = 20; y = 10; c = (x > y) && (x < (y * 3)); کے بعد c کی قدر۔ :: 1 (درست / true)
+MATLAB میں z = 24 + 10i; t = (abs(z) + real(z)) * 4; کے بعد t کی قدر۔ :: 200
+MATLAB میں x = 13; y = 1; z = 11; ok = (x < y) && (y < z) && (x < z); کے بعد ok کی قدر۔ :: 0 (غلط / false)
+MATLAB میں a = 1296; r = sqrt(sqrt(a)); کے بعد r کی قدر۔ :: 6
+MATLAB میں v = 2; v = v * 3; v = v + 8; v = v^3; کے بعد v کی قدر۔ :: 2744
+MATLAB میں z = 4 + 3i; s = (real(z) * imag(z)) + abs(z); کے بعد s کی قدر۔ :: 17
+## 500
+MATLAB میں a = 22; b = 13; t = a; a = b; b = t; a = a * 2; کے بعد a کی قدر۔ :: 26
+MATLAB میں z = 30 + 16i; m = abs(z); m = m * m; m = m + 3; کے بعد m کی قدر۔ :: 1159
+z = 3 + 8i کے لیے، MATLAB میں angle(z) * 3 کی قدر، 4 اعشاری مقامات تک۔ :: 3.6361
+MATLAB میں z = 5 + 1i; w = 6 + 9i; کے بعد imag(z) * real(w) کی قدر۔ :: 6
+MATLAB میں a = 3; b = 2; x = a^b; y = x + a; z = y * b; کے بعد z کی قدر۔ :: 24
+MATLAB میں z = 16 + 12i کے بعد (abs(z))^2 کی قدر۔ :: 400
+MATLAB میں z = 9 + 4i; s = (real(z) + imag(z))^2; کے بعد s کی قدر۔ :: 169
+MATLAB میں a = 9; b = 2; c = (sqrt(a) * b) + (b^2); کے بعد c کی قدر۔ :: 10
+MATLAB میں a = 8; b = 3; s = a + b; p = a * b; flag = (p > s) && (s > 5); کے بعد flag کی قدر۔ :: 1 (درست / true)
+MATLAB میں a = 30; b = 6; t = a; a = b; b = t; a = a * 2; کے بعد a کی قدر۔ :: 12
+MATLAB میں z = 12 + 5i; m = abs(z); m = m * m; m = m + 4; کے بعد m کی قدر۔ :: 173
+z = 8 + 3i کے لیے، MATLAB میں angle(z) * 5 کی قدر، 4 اعشاری مقامات تک۔ :: 1.7939
+MATLAB میں z = 5 + 7i; w = 8 + 3i; کے بعد imag(z) * real(w) کی قدر۔ :: 56
+MATLAB میں a = 4; b = 2; x = a^b; y = x + a; z = y * b; کے بعد z کی قدر۔ :: 40
+MATLAB میں z = 8 + 15i کے بعد (abs(z))^2 کی قدر۔ :: 289
+MATLAB میں a = 144; b = 5; c = (sqrt(a) * b) + (b^2); کے بعد c کی قدر۔ :: 85
+MATLAB میں a = 8; b = 2; s = a + b; p = a * b; flag = (p > s) && (s > 5); کے بعد flag کی قدر۔ :: 1 (درست / true)
+MATLAB میں a = 2; b = 25; t = a; a = b; b = t; a = a * 2; کے بعد a کی قدر۔ :: 50
+MATLAB میں z = 16 + 12i; m = abs(z); m = m * m; m = m + 3; کے بعد m کی قدر۔ :: 403
+z = 3 + 6i کے لیے، MATLAB میں angle(z) * 5 کی قدر، 4 اعشاری مقامات تک۔ :: 5.5357
+MATLAB میں z = 8 + 3i; w = 8 + 5i; کے بعد imag(z) * real(w) کی قدر۔ :: 24
+MATLAB میں a = 4; b = 3; x = a^b; y = x + a; z = y * b; کے بعد z کی قدر۔ :: 204
+MATLAB میں z = 12 + 5i کے بعد (abs(z))^2 کی قدر۔ :: 169
+MATLAB میں z = 5 + 13i; s = (real(z) + imag(z))^2; کے بعد s کی قدر۔ :: 324
+MATLAB میں a = 64; b = 5; c = (sqrt(a) * b) + (b^2); کے بعد c کی قدر۔ :: 65
+MATLAB میں a = 9; b = 7; s = a + b; p = a * b; flag = (p > s) && (s > 5); کے بعد flag کی قدر۔ :: 1 (درست / true)
+MATLAB میں a = 27; b = 29; t = a; a = b; b = t; a = a * 2; کے بعد a کی قدر۔ :: 58
+MATLAB میں z = 65 + 72i; m = abs(z); m = m * m; m = m + 3; کے بعد m کی قدر۔ :: 9412
+z = 9 + 4i کے لیے، MATLAB میں angle(z) * 3 کی قدر، 4 اعشاری مقامات تک۔ :: 1.2547
+MATLAB میں z = 6 + 1i; w = 1 + 9i; کے بعد imag(z) * real(w) کی قدر۔ :: 1
+MATLAB میں z = 12 + 8i; s = (real(z) + imag(z))^2; کے بعد s کی قدر۔ :: 400
+MATLAB میں a = 81; b = 5; c = (sqrt(a) * b) + (b^2); کے بعد c کی قدر۔ :: 70
+MATLAB میں a = 10; b = 3; s = a + b; p = a * b; flag = (p > s) && (s > 5); کے بعد flag کی قدر۔ :: 1 (درست / true)
+MATLAB میں a = 25; b = 3; t = a; a = b; b = t; a = a * 2; کے بعد a کی قدر۔ :: 6
+MATLAB میں z = 56 + 33i; m = abs(z); m = m * m; m = m + 4; کے بعد m کی قدر۔ :: 4229
+MATLAB میں z = 9 + 8i; w = 4 + 2i; کے بعد imag(z) * real(w) کی قدر۔ :: 32
+MATLAB میں a = 2; b = 3; x = a^b; y = x + a; z = y * b; کے بعد z کی قدر۔ :: 30
+جب z = 3 + 4i ہو تو MATLAB میں real(z) + imag(z) + abs(z) کی قدر۔ :: 12
+MATLAB میں z = 28 + 21i کے بعد (abs(z))^2 کی قدر۔ :: 1225
+MATLAB میں abs(1 + 1i)^2 کی قدر۔ :: 2 (rounding کے معمولی فرق کے ساتھ)
+MATLAB میں z = 13 + 3i; s = (real(z) + imag(z))^2; کے بعد s کی قدر۔ :: 256
+MATLAB میں a = 16; b = 2; c = (sqrt(a) * b) + (b^2); کے بعد c کی قدر۔ :: 12
+MATLAB میں a = 6; b = 10; s = a + b; p = a * b; flag = (p > s) && (s > 5); کے بعد flag کی قدر۔ :: 1 (درست / true)
+MATLAB میں a = 16; b = 19; t = a; a = b; b = t; a = a * 2; کے بعد a کی قدر۔ :: 38
+MATLAB میں z = 77 + 36i; m = abs(z); m = m * m; m = m + 3; کے بعد m کی قدر۔ :: 7228
+z = 9 + 3i کے لیے، MATLAB میں angle(z) * 4 کی قدر، 4 اعشاری مقامات تک۔ :: 1.2870
+MATLAB میں z = 5 + 8i; w = 3 + 2i; کے بعد imag(z) * real(w) کی قدر۔ :: 24
+MATLAB میں z = 6 + 8i کے بعد (abs(z))^2 کی قدر۔ :: 100
+MATLAB میں z = 13 + 9i; s = (real(z) + imag(z))^2; کے بعد s کی قدر۔ :: 484
+MATLAB میں a = 144; b = 2; c = (sqrt(a) * b) + (b^2); کے بعد c کی قدر۔ :: 28
+MATLAB میں a = 7; b = 8; s = a + b; p = a * b; flag = (p > s) && (s > 5); کے بعد flag کی قدر۔ :: 1 (درست / true)

@@ -1,0 +1,259 @@
+# Turkish for geen2211-2matlab-5-conditions.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: MATLAB: Koşul Yapıları
+## 100
+MATLAB'de bir koşul bloğunu başlatan anahtar kelime. :: if
+MATLAB'de if koşulu sağlanmadığında yeni bir koşulu test eden, tek kelimelik anahtar kelime. :: elseif
+MATLAB'de hiçbir koşul doğru olmadığında çalışan dalın anahtar kelimesi. :: else
+MATLAB'de bir if bloğunu kapatan anahtar kelime. :: end
+MATLAB'de "eşittir" anlamındaki ilişkisel operatör. :: ==
+MATLAB'de slayttaki 'Value within specified range.' mesajını gösteren fonksiyon. :: disp
+MATLAB'de slaytta, ilk if koşulu yanlış çıktıktan sonra ikinci bir koşulu test eden anahtar kelime. :: elseif
+MATLAB'de kısa devre (short-circuit) mantıksal VE operatörü. :: &&
+MATLAB'de (x <= maxVal) ifadesinde "küçük veya eşit" anlamına gelen ilişkisel operatör. :: <=
+MATLAB'de slayttaki aralık kontrolünde maxVal değeri. :: 6
+MATLAB'de slayttaki yankı (echo) programının reply değerini 'y' ile karşılaştırmak için kullandığı fonksiyon. :: strcmp
+MATLAB'de iki metnin (string) tamamen aynı olup olmadığını kontrol eden fonksiyon. :: strcmp
+MATLAB'de tek bir if ... elseif ... else bloğunu kapatmak için gereken end sayısı. :: 1
+MATLAB'de slaytta x, minVal değerinin altındayken verilen mesaj. :: Value is below minimum value.
+MATLAB'de slaytta x, maxVal değerinin üstündeyken verilen mesaj. :: Value exceeds maximum value.
+MATLAB'de strcmp('y', 'y') ifadesinin değeri. :: 1 (doğru)
+MATLAB'de slayttaki aralık kontrolünde minVal değeri. :: 2
+MATLAB'de strcmp('Omar', 'Omar') ifadesinin değeri. :: 1 (doğru)
+MATLAB'de 86 == 11 karşılaştırmasının sonucu. :: 0 (yanlış)
+MATLAB'in 5 > 3 gibi doğru bir karşılaştırma için verdiği değer. :: 1 (mantıksal doğru)
+MATLAB'in 5 < 3 gibi yanlış bir karşılaştırma için verdiği değer. :: 0 (mantıksal yanlış)
+MATLAB'de şu kodun çıktısı: temp = 44; if (temp >= 29), disp('safe'), else, disp('unsafe'), end :: safe
+MATLAB'de "büyük veya eşit" anlamındaki ilişkisel operatör. :: >=
+MATLAB'de "küçük veya eşit" anlamındaki ilişkisel operatör. :: <=
+MATLAB'de 2 == 3 ifadesinin sonucu. :: 0
+MATLAB'de strcmp('left', 'left') ifadesinin değeri. :: 1 (doğru)
+MATLAB'de 0 <= 0 karşılaştırmasının sonucu. :: 1 (doğru)
+MATLAB'de şu kodun çıktısı: x = 49; if (x < 49), disp('long'), else, disp('short'), end :: short
+MATLAB'de strcmp('dog', 'dog') ifadesinin değeri. :: 1 (doğru)
+MATLAB'de 20 <= 20 karşılaştırmasının sonucu. :: 1 (doğru)
+MATLAB'de şu kodun çıktısı: x = 32; if (x < 32), disp('fast'), else, disp('slow'), end :: slow
+MATLAB'de strcmp('cat', 'left') ifadesinin değeri. :: 0 (yanlış)
+MATLAB'de 79 <= 62 karşılaştırmasının sonucu. :: 0 (yanlış)
+MATLAB'de şu kodun çıktısı: t = 36; if (t >= 39), disp('full'), else, disp('empty'), end :: empty
+MATLAB slaytındaki yankı programında reply değerinin 'y' olup olmadığını test eden fonksiyon. :: strcmp
+MATLAB slaytındaki aralık kontrolünde (x >= minVal) ile (x <= maxVal) ifadelerini birleştiren operatör. :: &&
+MATLAB slaytında x = 10, minVal = 2, maxVal = 6 iken ekrana gelen mesaj. :: Value exceeds maximum value.
+MATLAB'de == operatöründen farklı olarak tek = işaretinin yaptığı iş. :: Atama
+MATLAB'de strcmp('dog', 'MATLAB') ifadesinin değeri. :: 0 (yanlış)
+MATLAB'de 5 < 37 karşılaştırmasının sonucu. :: 1 (doğru)
+MATLAB'de şu kodun çıktısı: temp = 45; if (temp < 45), disp('big'), else, disp('small'), end :: small
+MATLAB'de strcmp('cat', 'cat') ifadesinin sonucu. :: 1
+MATLAB'de strcmp('gear', 'go') ifadesinin değeri. :: 0 (yanlış)
+MATLAB'de 77 < 56 karşılaştırmasının sonucu. :: 0 (yanlış)
+MATLAB'de şu kodun çıktısı: n = 39; if (n >= 50), disp('safe'), else, disp('unsafe'), end :: unsafe
+MATLAB'de strcmp('stop', 'stop') ifadesinin değeri. :: 1 (doğru)
+MATLAB'de 50 < 90 karşılaştırmasının sonucu. :: 1 (doğru)
+MATLAB'de şu kodun çıktısı: score = 16; if (score < 7), disp('fast'), else, disp('slow'), end :: slow
+MATLAB'de bir if deyiminde doğru ya da yanlış olan ifadenin adı. :: Koşul (mantıksal ifade)
+MATLAB'de if ile end arasındaki deyim bloğu, yalnızca koşul bu durumdayken çalışır. :: Doğru (sıfırdan farklı)
+## 200
+MATLAB'de şu kodun yazdırdığı çıktı: x = 7; if x > 5, disp('big'), else, disp('small'), end :: big
+MATLAB'de şu kodun yazdırdığı çıktı: x = 3; if x > 5, disp('big'), else, disp('small'), end :: small
+MATLAB'de kullanıcı y yazdığında şu kodun çıktısı: reply = input('Show it? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end :: y
+MATLAB'de 10 >= 10 ifadesinin sonucu. :: 1
+MATLAB'de şu kodun çıktısı: temp = 15; if (temp == 14), disp('late'), else, disp('early'), end :: early
+MATLAB'de şu kodun çıktısı: speed = 45; if (speed > 20), disp('high'), elseif (speed > 6), disp('medium'), else, disp('low'), end :: high
+MATLAB'de şu kodun çıktısı: x = 13; y = 8; if (x < 15) && (y <= 12), disp('long'), else, disp('short'), end :: long
+MATLAB'de slayttaki aralık kontrolünün x = 10, minVal = 10 ve maxVal = 26 iken verdiği mesaj. :: Value within specified range.
+MATLAB'de kullanıcı maybe yazdığında şu kodun çıktısı: reply = input('Repeat? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end :: Hiçbir şey
+MATLAB'de şu kodun çıktısı: t = 1; if (t == 1), disp('tall'), else, disp('short'), end :: tall
+MATLAB'de şu kodun çıktısı: level = 76; if (level > 76), disp('high'), elseif (level > 40), disp('medium'), else, disp('low'), end :: medium
+MATLAB'de şu kodun çıktısı: x = 14; y = 10; if (x >= 15) && (y < 12), disp('high'), else, disp('low'), end :: low
+MATLAB'de slayttaki aralık kontrolünün x = 6, minVal = 15 ve maxVal = 18 iken verdiği mesaj. :: Value is below minimum value.
+MATLAB'de kullanıcı yes yazdığında şu kodun çıktısı: reply = input('Echo? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end :: Hiçbir şey
+MATLAB'de şu kodun çıktısı: score = 11; if (score == 20), disp('late'), else, disp('early'), end :: early
+MATLAB'de şu kodun çıktısı: t = 72; if (t > 21), disp('high'), elseif (t > 10), disp('medium'), else, disp('low'), end :: high
+MATLAB'de şu kodun çıktısı: x = 8; y = 14; if (x < 5) && (y > 10), disp('high'), else, disp('low'), end :: low
+MATLAB'de slayttaki aralık kontrolünün x = 13, minVal = 2 ve maxVal = 13 iken verdiği mesaj. :: Value within specified range.
+MATLAB'de kullanıcı yes yazdığında şu kodun çıktısı: reply = input('Show it? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end :: Hiçbir şey
+MATLAB'de şu kodun çıktısı: age = 18; if (age == 18), disp('hot'), else, disp('cold'), end :: hot
+MATLAB'de strcmp('abc', 'abcd') ifadesinin sonucu. :: 0
+MATLAB'de şu kodun çıktısı: g = 48; if (g > 77), disp('high'), elseif (g > 48), disp('medium'), else, disp('low'), end :: low
+MATLAB'de şu kodun çıktısı: x = 19; y = 10; if (x > 4) && (y > 13), disp('fast'), else, disp('slow'), end :: slow
+MATLAB'de slayttaki aralık kontrolünün x = 8, minVal = 8 ve maxVal = 37 iken verdiği mesaj. :: Value within specified range.
+MATLAB'de şu kodun çıktısı: x = 11; if (x == 11), disp('late'), else, disp('early'), end :: late
+MATLAB'de şu kodun çıktısı: load = 69; if (load > 24), disp('high'), elseif (load > 18), disp('medium'), else, disp('low'), end :: high
+MATLAB'de şu kodun çıktısı: x = 1; y = 5; if (x > 12) && (y > 4), disp('big'), else, disp('small'), end :: small
+MATLAB'de slayttaki aralık kontrolünün x = 10, minVal = 12 ve maxVal = 24 iken verdiği mesaj. :: Value is below minimum value.
+MATLAB'de kullanıcı no yazdığında şu kodun çıktısı: reply = input('Repeat? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end :: Hiçbir şey
+MATLAB'de şu kodun çıktısı: temp = 1; if (temp == 1), disp('pass'), else, disp('fail'), end :: pass
+MATLAB'de şu kodun çıktısı: speed = 6; if (speed > 32), disp('high'), elseif (speed > 6), disp('medium'), else, disp('low'), end :: low
+MATLAB'de şu kodun çıktısı: x = 10; y = 7; if (x >= 11) && (y < 7), disp('pass'), else, disp('fail'), end :: fail
+MATLAB'de slayttaki aralık kontrolünün x = 26, minVal = 13 ve maxVal = 17 iken verdiği mesaj. :: Value exceeds maximum value.
+MATLAB'de şu kodun yazdırdığı çıktı: g = 85; if g >= 90, disp('A'), elseif g >= 80, disp('B'), else, disp('C'), end :: B
+MATLAB'de kullanıcı n yazdığında şu kodun çıktısı: reply = input('Repeat? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end :: Hiçbir şey
+MATLAB'de şu kodun çıktısı: level = 5; if (level == 4), disp('full'), else, disp('empty'), end :: empty
+MATLAB'de şu kodun çıktısı: level = 30; if (level > 89), disp('high'), elseif (level > 75), disp('medium'), else, disp('low'), end :: low
+MATLAB'de şu kodun çıktısı: x = 19; y = 18; if (x >= 18) && (y < 8), disp('open'), else, disp('closed'), end :: closed
+MATLAB'de slayttaki aralık kontrolünün x = 7, minVal = 9 ve maxVal = 14 iken verdiği mesaj. :: Value is below minimum value.
+MATLAB'de kullanıcı n yazdığında şu kodun çıktısı: reply = input('Show it? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end :: Hiçbir şey
+MATLAB'de şu kodun çıktısı: n = 4; if (n == 4), disp('long'), else, disp('short'), end :: long
+MATLAB'de şu kodun çıktısı: g = 59; if (g > 70), disp('high'), elseif (g > 59), disp('medium'), else, disp('low'), end :: low
+Kullanıcı n yazdığında MATLAB slaytındaki yankı programının gösterdiği. :: Hiçbir şey
+Kullanıcı y yazdığında MATLAB slaytındaki yankı programının gösterdiği. :: y
+MATLAB'de şu kodun çıktısı: x = 16; y = 5; if (x > 13) && (y <= 20), disp('tall'), else, disp('short'), end :: tall
+MATLAB'de slayttaki aralık kontrolünün x = 34, minVal = 4 ve maxVal = 23 iken verdiği mesaj. :: Value exceeds maximum value.
+MATLAB'de kullanıcı maybe yazdığında şu kodun çıktısı: reply = input('Echo? (y/n): ', 's'); if strcmp(reply, 'y'), disp(reply), end :: Hiçbir şey
+MATLAB'de şu kodun çıktısı: g = 16; if (g == 5), disp('full'), else, disp('empty'), end :: empty
+MATLAB'de 3 < 2 ifadesinin sonucu. :: 0
+MATLAB'de şu kodun çıktısı: x = 75; if (x > 25), disp('high'), elseif (x > 4), disp('medium'), else, disp('low'), end :: high
+MATLAB'de şu kodun çıktısı: x = 4; y = 18; if (x < 13) && (y > 10), disp('open'), else, disp('closed'), end :: open
+## 300
+MATLAB'de şu kodun çıktısı: z = 7 + 24i; if (abs(z) > 9), disp('outside'), else, disp('inside'), end :: outside
+MATLAB'de şu kodun çıktısı: g = 45; if (g >= 95), disp('A'), elseif (g >= 90), disp('B'), elseif (g >= 75), disp('C'), else, disp('F'), end :: F
+MATLAB'de şu kodun çıktısı: t = 24; if (t < 17), disp('cold'), elseif (t <= 27), disp('mild'), else, disp('hot'), end :: mild
+MATLAB'de kullanıcı undo yazdığında şu kodun çıktısı: c = input('Command: ', 's'); if strcmp(c, 'add'), disp('Add chosen'), elseif strcmp(c, 'quit'), disp('Quit chosen'), else, disp('Unknown'), end :: Unknown
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 8; if (x > 10), x = x * 2; else, x = x + 6; end :: 14
+MATLAB'de şu kodun çıktısı: s = sqrt(9); if (s > 2), disp('heavy'), else, disp('light'), end :: heavy
+MATLAB'de şu kodun çıktısı: z = 6 + 8i; if (abs(z) > 10), disp('outside'), else, disp('inside'), end :: inside
+MATLAB'de şu kodun çıktısı: g = 42; if (g >= 85), disp('A'), elseif (g >= 75), disp('B'), elseif (g >= 65), disp('C'), else, disp('F'), end :: F
+MATLAB'de şu kodun çıktısı: t = 9; if (t < 11), disp('cold'), elseif (t <= 31), disp('mild'), else, disp('hot'), end :: cold
+MATLAB'de kullanıcı undo yazdığında şu kodun çıktısı: c = input('Command: ', 's'); if strcmp(c, 'save'), disp('Save chosen'), elseif strcmp(c, 'run'), disp('Run chosen'), else, disp('Unknown'), end :: Unknown
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 10; if (x > 15), x = x * 2; else, x = x + 1; end :: 11
+MATLAB'de şu kodun çıktısı: s = sqrt(36); if (s > 2), disp('high'), else, disp('low'), end :: high
+MATLAB'de şu kodun çıktısı: z = 7 + 24i; if (abs(z) > 7), disp('outside'), else, disp('inside'), end :: outside
+MATLAB'de şu kodun çıktısı: g = 72; if (g >= 80), disp('A'), elseif (g >= 75), disp('B'), elseif (g >= 70), disp('C'), else, disp('F'), end :: C
+MATLAB'de şu kodun çıktısı: t = 42; if (t < 17), disp('cold'), elseif (t <= 25), disp('mild'), else, disp('hot'), end :: hot
+MATLAB'de kullanıcı stop yazdığında şu kodun çıktısı: c = input('Command: ', 's'); if strcmp(c, 'stop'), disp('Stop chosen'), elseif strcmp(c, 'save'), disp('Save chosen'), else, disp('Unknown'), end :: Stop chosen
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 2; if (x > 11), x = x * 3; else, x = x + 5; end :: 7
+MATLAB'de şu kodun çıktısı: s = sqrt(100); if (s > 4), disp('big'), else, disp('small'), end :: big
+MATLAB'de şu kodun çıktısı: z = 6 + 8i; if (abs(z) > 24), disp('outside'), else, disp('inside'), end :: inside
+MATLAB'de şu kodun çıktısı: g = 92; if (g >= 90), disp('A'), elseif (g >= 60), disp('B'), elseif (g >= 55), disp('C'), else, disp('F'), end :: A
+MATLAB'de şu kodun çıktısı: t = 33; if (t < 15), disp('cold'), elseif (t <= 36), disp('mild'), else, disp('hot'), end :: mild
+MATLAB'de kullanıcı list yazdığında şu kodun çıktısı: c = input('Command: ', 's'); if strcmp(c, 'add'), disp('Add chosen'), elseif strcmp(c, 'help'), disp('Help chosen'), else, disp('Unknown'), end :: Unknown
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 7; if (x > 7), x = x * 4; else, x = x + 8; end :: 15
+MATLAB'de şu kodun çıktısı: s = sqrt(4); if (s > 4), disp('pass'), else, disp('fail'), end :: fail
+MATLAB'de şu kodun çıktısı: z = 6 + 8i; if (abs(z) > 14), disp('outside'), else, disp('inside'), end :: inside
+MATLAB'de şu kodun çıktısı: g = 60; if (g >= 80), disp('A'), elseif (g >= 65), disp('B'), elseif (g >= 55), disp('C'), else, disp('F'), end :: C
+MATLAB'de şu kodun çıktısı: t = 4; if (t < 11), disp('cold'), elseif (t <= 28), disp('mild'), else, disp('hot'), end :: cold
+MATLAB'de kullanıcı undo yazdığında şu kodun çıktısı: c = input('Command: ', 's'); if strcmp(c, 'add'), disp('Add chosen'), elseif strcmp(c, 'run'), disp('Run chosen'), else, disp('Unknown'), end :: Unknown
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 3; if (x > 12), x = x * 4; else, x = x + 7; end :: 10
+MATLAB'de şu kodun çıktısı: s = sqrt(81); if (s > 10), disp('full'), else, disp('empty'), end :: empty
+MATLAB'de şu kodun yazdırdığı çıktı: x = 15; if x > 10, disp('A'), elseif x > 5, disp('B'), end :: Yalnızca A
+MATLAB'de minVal = 2 ve maxVal = 6 olan slayt aralık kontrolünde x = 4 iken verilen mesaj. :: Value within specified range.
+MATLAB'de minVal = 2 ve maxVal = 6 olan slayt aralık kontrolünde x = 1 iken verilen mesaj. :: Value is below minimum value.
+MATLAB'de minVal = 2 ve maxVal = 6 olan slayt aralık kontrolünde x = 6 iken verilen mesaj. :: Value within specified range.
+MATLAB'de şu kodun çıktısı: z = 9 + 12i; if (abs(z) > 19), disp('outside'), else, disp('inside'), end :: inside
+MATLAB'de şu kodun çıktısı: g = 81; if (g >= 95), disp('A'), elseif (g >= 90), disp('B'), elseif (g >= 60), disp('C'), else, disp('F'), end :: C
+MATLAB'de şu kodun çıktısı: t = 10; if (t < 18), disp('cold'), elseif (t <= 37), disp('mild'), else, disp('hot'), end :: cold
+MATLAB'de kullanıcı run yazdığında şu kodun çıktısı: c = input('Command: ', 's'); if strcmp(c, 'load'), disp('Load chosen'), elseif strcmp(c, 'run'), disp('Run chosen'), else, disp('Unknown'), end :: Run chosen
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 1; if (x > 12), x = x * 4; else, x = x + 2; end :: 3
+MATLAB'de şu kodun çıktısı: s = sqrt(9); if (s > 8), disp('late'), else, disp('early'), end :: early
+MATLAB'de şu kodun çıktısı: z = 6 + 8i; if (abs(z) > 20), disp('outside'), else, disp('inside'), end :: inside
+MATLAB'de şu kodun çıktısı: g = 78; if (g >= 85), disp('A'), elseif (g >= 65), disp('B'), elseif (g >= 60), disp('C'), else, disp('F'), end :: B
+MATLAB'de şu kodun çıktısı: t = 21; if (t < 11), disp('cold'), elseif (t <= 39), disp('mild'), else, disp('hot'), end :: mild
+MATLAB'de kullanıcı undo yazdığında şu kodun çıktısı: c = input('Command: ', 's'); if strcmp(c, 'load'), disp('Load chosen'), elseif strcmp(c, 'run'), disp('Run chosen'), else, disp('Unknown'), end :: Unknown
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 13; if (x > 14), x = x * 4; else, x = x + 7; end :: 20
+MATLAB'de şu kodun çıktısı: s = sqrt(36); if (s > 5), disp('long'), else, disp('short'), end :: long
+MATLAB'de şu kodun çıktısı: z = 9 + 12i; if (abs(z) > 10), disp('outside'), else, disp('inside'), end :: outside
+MATLAB'de şu kodun çıktısı: g = 100; if (g >= 85), disp('A'), elseif (g >= 70), disp('B'), elseif (g >= 60), disp('C'), else, disp('F'), end :: A
+MATLAB'de şu kodun çıktısı: t = 31; if (t < 18), disp('cold'), elseif (t <= 26), disp('mild'), else, disp('hot'), end :: hot
+MATLAB'de kullanıcı load yazdığında şu kodun çıktısı: c = input('Command: ', 's'); if strcmp(c, 'load'), disp('Load chosen'), elseif strcmp(c, 'stop'), disp('Stop chosen'), else, disp('Unknown'), end :: Load chosen
+Bu akış şemasındaki ikinci karar kutusunu (eşkenar dörtgen) hangi MATLAB anahtar kelimesi karşılar? {img:fc-sign.svg} :: elseif
+## 400
+MATLAB'de şu kodun çıktısı: x = 30; if (x > 6), if (x > 21), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+MATLAB'de şu kodun çıktısı: x = 2; y = 7; z = 5; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+MATLAB'de şu kodun çıktısı: u = 'guest'; p = 4207; if strcmp(u, 'admin') && (p == 4207), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+MATLAB'de şu kod çalıştıktan sonra y değeri: x = 14; if (x > 30), y = x * 3; elseif (x > 10), y = x + 2; else, y = 8; end :: 16
+MATLAB'de önce x = 0; x = x + 1; çalıştırılırsa, minVal = 4 ve maxVal = 6 için slayttaki aralık kontrolünün mesajı. :: Value is below minimum value.
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 6; if (x > 10), x = x * 4; end; if (x > 10), x = x + 8; end :: 6
+MATLAB'de şu kodun çıktısı: x = 16; if (x > 6), if (x > 15), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+MATLAB'de şu kodun çıktısı: x = 10; y = 6; z = 14; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+MATLAB'de şu kodun çıktısı: u = 'guest'; p = 4497; if strcmp(u, 'guest') && (p == 4497), disp('Access granted'), else, disp('Access denied'), end :: Access granted
+MATLAB'de şu kod çalıştıktan sonra y değeri: x = 6; if (x > 23), y = x * 5; elseif (x > 12), y = x + 9; else, y = 6; end :: 6
+MATLAB'de önce x = 1; x = x + 4; çalıştırılırsa, minVal = 4 ve maxVal = 7 için slayttaki aralık kontrolünün mesajı. :: Value within specified range.
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 6; if (x > 6), x = x * 2; end; if (x > 13), x = x + 5; end :: 6
+MATLAB'de şu kodun çıktısı: x = 22; if (x > 12), if (x > 20), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+MATLAB'de şu kodun çıktısı: x = 5; y = 15; z = 9; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+MATLAB'de şu kodun çıktısı: u = 'guest'; p = 6360; if strcmp(u, 'Sara') && (p == 6360), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+MATLAB'de şu kod çalıştıktan sonra y değeri: x = 17; if (x > 26), y = x * 5; elseif (x > 15), y = x + 3; else, y = 6; end :: 20
+MATLAB'de önce x = 2; x = x + 6; çalıştırılırsa, minVal = 1 ve maxVal = 3 için slayttaki aralık kontrolünün mesajı. :: Value exceeds maximum value.
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 9; if (x > 9), x = x * 2; end; if (x > 18), x = x + 7; end :: 9
+MATLAB'de şu kodun çıktısı: x = 29; if (x > 11), if (x > 18), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+MATLAB'de şu kodun çıktısı: x = 2; y = 1; z = 14; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+MATLAB'de şu kodun çıktısı: u = 'Omar'; p = 5968; if strcmp(u, 'admin') && (p == 5968), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+MATLAB'de şu kod çalıştıktan sonra y değeri: x = 24; if (x > 22), y = x * 2; elseif (x > 9), y = x + 9; else, y = 6; end :: 48
+MATLAB'de önce x = 9; x = x + 4; çalıştırılırsa, minVal = 9 ve maxVal = 18 için slayttaki aralık kontrolünün mesajı. :: Value within specified range.
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 2; if (x > 4), x = x * 4; end; if (x > 14), x = x + 4; end :: 2
+MATLAB'de şu kodun çıktısı: x = 19; if (x > 11), if (x > 17), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+MATLAB'de şu kodun çıktısı: x = 3; y = 12; z = 10; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+MATLAB'de şu kodun çıktısı: u = 'admin'; p = 5406; if strcmp(u, 'admin') && (p == 5405), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+MATLAB'de şu kodun yazdırdığı çıktı: x = 4; if x > 2, if x > 5, disp('big'), else, disp('mid'), end, end :: mid
+MATLAB'de şu kod çalıştıktan sonra y değeri: x = 33; if (x > 28), y = x * 5; elseif (x > 13), y = x + 6; else, y = 1; end :: 165
+MATLAB'de önce x = 8; x = x + 5; çalıştırılırsa, minVal = 4 ve maxVal = 8 için slayttaki aralık kontrolünün mesajı. :: Value exceeds maximum value.
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 5; if (x > 9), x = x * 3; end; if (x > 26), x = x + 4; end :: 5
+MATLAB'de şu kodun çıktısı: x = 3; if (x > 6), if (x > 18), disp('big'), else, disp('mid'), end, else, disp('small'), end :: small
+MATLAB'de şu kodun çıktısı: x = 14; y = 12; z = 10; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: falling
+MATLAB'de şu kodun çıktısı: u = 'guest'; p = 8107; if strcmp(u, 'guest') && (p == 8107), disp('Access granted'), else, disp('Access denied'), end :: Access granted
+MATLAB'de şu kod çalıştıktan sonra y değeri: x = 1; if (x > 24), y = x * 4; elseif (x > 10), y = x + 5; else, y = 7; end :: 7
+MATLAB'de önce x = 0; x = x + 2; çalıştırılırsa, minVal = 1 ve maxVal = 9 için slayttaki aralık kontrolünün mesajı. :: Value within specified range.
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 2; if (x > 9), x = x * 3; end; if (x > 17), x = x + 1; end :: 2
+MATLAB'de şu kodun çıktısı: x = 29; if (x > 7), if (x > 15), disp('big'), else, disp('mid'), end, else, disp('small'), end :: big
+MATLAB'de şu kodun çıktısı: x = 10; y = 15; z = 14; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+MATLAB'de şu kodun çıktısı: u = 'guest'; p = 5575; if strcmp(u, 'admin') && (p == 5575), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+MATLAB'de şu kod çalıştıktan sonra y değeri: x = 11; if (x > 24), y = x * 4; elseif (x > 13), y = x + 6; else, y = 1; end :: 1
+MATLAB'de önce x = 4; x = x + 2; çalıştırılırsa, minVal = 5 ve maxVal = 9 için slayttaki aralık kontrolünün mesajı. :: Value within specified range.
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 11; if (x > 3), x = x * 2; end; if (x > 11), x = x + 2; end :: 24
+MATLAB'de şu kodun yazdırdığı çıktı: x = 5; if x > 3, x = x * 2; elseif x > 8, x = 0; end; disp(x) :: 10
+MATLAB'de şu kodun yazdırdığı çıktı: x = 5; if x > 3, x = x * 2; end; if x > 8, x = 0; end; disp(x) :: 0
+MATLAB'de şu kodun çıktısı: x = 10; if (x > 12), if (x > 19), disp('big'), else, disp('mid'), end, else, disp('small'), end :: small
+MATLAB'de şu kodun çıktısı: x = 6; y = 14; z = 3; if (x < y) && (y < z), disp('rising'), elseif (x > y) && (y > z), disp('falling'), else, disp('mixed'), end :: mixed
+MATLAB'de şu kodun çıktısı: u = 'Sara'; p = 9050; if strcmp(u, 'Sara') && (p == 9049), disp('Access granted'), else, disp('Access denied'), end :: Access denied
+MATLAB'de şu kod çalıştıktan sonra y değeri: x = 26; if (x > 28), y = x * 4; elseif (x > 13), y = x + 4; else, y = 8; end :: 30
+MATLAB'de önce x = 4; x = x + 5; çalıştırılırsa, minVal = 8 ve maxVal = 12 için slayttaki aralık kontrolünün mesajı. :: Value within specified range.
+## 500
+MATLAB'de şu kodun çıktısı: x = 3; y = x^2; if (y > 62), disp('over'), elseif (y == 62), disp('equal'), else, disp('under'), end :: under
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 1; if (x < 7), x = x + 7; end; if (x >= (7 * 2)), x = x * 2; else, x = x + 1; end :: 9
+MATLAB'de kullanıcı f yazdığında şu kodun çıktısı: x = 38; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 2), elseif strcmp(m, 'f'), disp(x * 2), else, disp('Unknown'), end :: 76
+MATLAB'de şu kodun çıktısı: z = 1 + 2i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: imaginary part is bigger
+MATLAB'de şu kod çalıştıktan sonra y değeri: x = 15; if (x >= 12) && (x <= 19), y = x * 4; else, y = x + 5; end; if (y > 40), y = 40; end :: 40
+MATLAB'de şu kodun çıktısı: a = 7; b = 4; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: product wins
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 9; y = 13; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 90
+MATLAB'de şu kod çalıştıktan sonra m değeri: a = 8; b = 7; c = 50; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 50
+MATLAB'de şu kodun çıktısı: x = 3; y = x^2; if (y > 48), disp('over'), elseif (y == 48), disp('equal'), else, disp('under'), end :: under
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 2; if (x < 3), x = x + 3; end; if (x >= (3 * 2)), x = x * 2; else, x = x + 1; end :: 6
+MATLAB'de kullanıcı k yazdığında şu kodun çıktısı: x = 35; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 8), elseif strcmp(m, 'f'), disp(x * 8), else, disp('Unknown'), end :: Unknown
+MATLAB'de şu kodun çıktısı: z = 12 + 17i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: imaginary part is bigger
+MATLAB'de şu kod çalıştıktan sonra y değeri: x = 2; if (x >= 12) && (x <= 20), y = x * 4; else, y = x + 2; end; if (y > 40), y = 40; end :: 4
+MATLAB'de şu kodun çıktısı: a = 3; b = 7; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: product wins
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 14; y = 20; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 140
+MATLAB'de şu kod çalıştıktan sonra m değeri: a = 35; b = 11; c = 6; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 35
+MATLAB'de şu kodun çıktısı: x = 3; y = x^3; if (y > 73), disp('over'), elseif (y == 73), disp('equal'), else, disp('under'), end :: under
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 2; if (x < 2), x = x + 2; end; if (x >= (2 * 2)), x = x * 2; else, x = x + 1; end :: 3
+MATLAB'de kullanıcı f yazdığında şu kodun çıktısı: x = 25; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 8), elseif strcmp(m, 'f'), disp(x * 8), else, disp('Unknown'), end :: 200
+MATLAB'de şu kodun çıktısı: z = 12 + 14i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: imaginary part is bigger
+MATLAB'de şu kod çalıştıktan sonra y değeri: x = 14; if (x >= 11) && (x <= 22), y = x * 3; else, y = x + 1; end; if (y > 40), y = 40; end :: 40
+MATLAB'de şu kodun çıktısı: a = 4; b = 2; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: sum wins
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 6; y = 27; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 60
+MATLAB'de şu kod çalıştıktan sonra m değeri: a = 17; b = 31; c = 27; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 31
+MATLAB'de şu kodun çıktısı: x = 3; y = x^3; if (y > 53), disp('over'), elseif (y == 53), disp('equal'), else, disp('under'), end :: under
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 6; if (x < 6), x = x + 6; end; if (x >= (6 * 2)), x = x * 2; else, x = x + 1; end :: 7
+MATLAB'de kullanıcı c yazdığında şu kodun çıktısı: x = 11; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 10), elseif strcmp(m, 'f'), disp(x * 10), else, disp('Unknown'), end :: 21
+MATLAB'de şu kodun çıktısı: z = 13 + 2i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: real part is bigger
+MATLAB'de şu kod çalıştıktan sonra y değeri: x = 25; if (x >= 11) && (x <= 16), y = x * 4; else, y = x + 2; end; if (y > 40), y = 40; end :: 27
+MATLAB'de şu kodun çıktısı: a = 7; b = 5; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: product wins
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 30; y = 25; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 250
+MATLAB'de şu kod çalıştıktan sonra m değeri: a = 8; b = 36; c = 5; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 36
+MATLAB'de şu kodun çıktısı: x = 2; y = x^3; if (y > 53), disp('over'), elseif (y == 53), disp('equal'), else, disp('under'), end :: under
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 2; if (x < 7), x = x + 7; end; if (x >= (7 * 2)), x = x * 2; else, x = x + 1; end :: 10
+MATLAB'de kullanıcı c yazdığında şu kodun çıktısı: x = 28; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 9), elseif strcmp(m, 'f'), disp(x * 9), else, disp('Unknown'), end :: 37
+MATLAB'de şu kodun çıktısı: z = 19 + 11i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: real part is bigger
+MATLAB'de şu kod çalıştıktan sonra y değeri: x = 3; if (x >= 7) && (x <= 19), y = x * 3; else, y = x + 5; end; if (y > 40), y = 40; end :: 8
+MATLAB'de şu kodun çıktısı: a = 5; b = 6; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: product wins
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 26; y = 23; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 230
+MATLAB'de şu kod çalıştıktan sonra m değeri: a = 49; b = 3; c = 17; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 49
+MATLAB'de şu kodun çıktısı: x = 2; y = x^2; if (y > 69), disp('over'), elseif (y == 69), disp('equal'), else, disp('under'), end :: under
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 4; if (x < 8), x = x + 8; end; if (x >= (8 * 2)), x = x * 2; else, x = x + 1; end :: 13
+MATLAB'de kullanıcı f yazdığında şu kodun çıktısı: x = 10; m = input('Mode: ', 's'); if strcmp(m, 'c'), disp(x + 8), elseif strcmp(m, 'f'), disp(x * 8), else, disp('Unknown'), end :: 80
+MATLAB'de şu kodun çıktısı: z = 8 + 1i; if (real(z) > imag(z)), disp('real part is bigger'), elseif (real(z) == imag(z)), disp('equal parts'), else, disp('imaginary part is bigger'), end :: real part is bigger
+MATLAB'de şu kod çalıştıktan sonra y değeri: x = 24; if (x >= 9) && (x <= 25), y = x * 2; else, y = x + 5; end; if (y > 40), y = 40; end :: 40
+MATLAB'de şu kodun çıktısı: a = 5; b = 5; s = a + b; p = a * b; if (p > (s * 2)), disp('product wins'), elseif (p == (s * 2)), disp('tie'), else, disp('sum wins'), end :: product wins
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 28; y = 24; if (x > y), t = x; x = y; y = t; end; x = x * 10; :: 240
+MATLAB'de şu kod çalıştıktan sonra m değeri: a = 12; b = 17; c = 1; m = a; if (b > m), m = b; end; if (c > m), m = c; end :: 17
+MATLAB'de şu kodun çıktısı: x = 3; y = x^3; if (y > 34), disp('over'), elseif (y == 34), disp('equal'), else, disp('under'), end :: under
+MATLAB'de şu kod çalıştıktan sonra x değeri: x = 8; if (x < 3), x = x + 3; end; if (x >= (3 * 2)), x = x * 2; else, x = x + 1; end :: 16

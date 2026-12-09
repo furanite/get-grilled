@@ -1,0 +1,259 @@
+# Urdu for geen2211-3python-5-functions.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Python: فنکشنز
+## 100
+Python میں وہ کی ورڈ جس سے فنکشن کی تعریف (definition) شروع ہوتی ہے۔ :: def
+Python میں وہ کی ورڈ جو فنکشن سے کوئی قدر کال کرنے والے کو واپس دیتا ہے۔ :: return
+Python میں جس فنکشن میں return اسٹیٹمنٹ نہ ہو، وہ کون سی قدر واپس دیتا ہے؟ :: None
+Python میں فنکشن کی def والی لائن کس علامت پر ختم ہوتی ہے؟ :: کولن (:)
+Python میں فنکشن کو کال کرنے کے لیے اس کے نام کے بعد کیا لگانا ضروری ہے؟ :: قوسین ()
+Python میں def والی لائن کا وہ نام دار ویری ایبل جو ان پٹ وصول کرتا ہے۔ :: پیرامیٹر (Parameter)
+Python میں فنکشن کو کال کرتے وقت دی جانے والی اصل قدر۔ :: آرگیومنٹ (Argument)
+Python میں فنکشن کے اندر بننے والا وہ ویری ایبل جو باہر نظر نہیں آتا۔ :: لوکل ویری ایبل (Local variable)
+Python میں اس کا آؤٹ پٹ: def greet(name): print("Hello,", name); greet("Omar") :: Hello, Omar
+Python میں پروگرام کا وہ حصہ جہاں کوئی ویری ایبل نظر آتا اور استعمال ہو سکتا ہے۔ :: اسکوپ (Scope)
+Python میں فنکشن کی باڈی کی پہلی لائن پر لکھی وہ اسٹرنگ جو بتاتی ہے کہ فنکشن کیا کرتا ہے۔ :: ڈاک اسٹرنگ (Docstring)
+Python کا وہ بلٹ اِن فنکشن جو کسی فنکشن کی ڈاک اسٹرنگ دکھاتا ہے۔ :: help()
+Python میں ڈاک اسٹرنگ لکھنے کے لیے عام طور پر کون سے کوٹس استعمال ہوتے ہیں؟ :: تہرے کوٹس """ """
+Python میں پیرامیٹر کی وہ قدر جو کال کرنے والا آرگیومنٹ چھوڑ دے تو استعمال ہوتی ہے۔ :: ڈیفالٹ قدر (Default argument)
+Python میں نام کے ساتھ دیا جانے والا آرگیومنٹ، جیسے power(base=3, exp=4)۔ :: کی ورڈ آرگیومنٹ (Keyword argument)
+Python میں اگر def greet(): print("Hi") لکھیں مگر greet() کبھی کال نہ کریں تو کیا پرنٹ ہوگا؟ :: کچھ نہیں
+Python میں کیا def کے اندر کا کوڈ اس وقت چلتا ہے جب Python تعریف پڑھتا ہے؟ ہاں یا نہیں۔ :: نہیں (صرف فنکشن کال ہونے پر)
+Python میں اس کا آؤٹ پٹ: def greet(): print("Hello, engineers!"); greet(); greet() :: Hello, engineers! (دو بار)
+Python میں اس کا آؤٹ پٹ: def greet(name): print("Hello,", name); greet("Sara") :: Hello, Sara
+Python میں اس کا آؤٹ پٹ: def square(x): return x * x; print(square(6)) :: 36
+Python میں اس کا آؤٹ پٹ: def square(x): return x * x; print(square(9)) :: 81
+Python میں فنکشن کی باڈی کو باقی کوڈ سے کیسے الگ دکھایا جاتا ہے؟ :: انڈینٹیشن سے
+Python میں کوڈ کی وہ لائن جو فنکشن چلاتی ہے، جیسے greet()۔ :: فنکشن کال (Function call)
+Python میں اس کوڈ کا نام جو فنکشن کو کال کرتا ہے اور اس کی واپسی قدر وصول کرتا ہے۔ :: کالر (Caller)
+Python میں کوڈ کو فنکشن میں رکھنے کی بنیادی وجہ۔ :: کوڈ دہرائے بغیر اسے بار بار استعمال کرنا
+Python میں اس کا آؤٹ پٹ: def square(x): return x * x; print(square(4)) :: 16
+Python میں اس کا آؤٹ پٹ: def power(base, exp=2): return base ** exp; print(power(3)) :: 9
+Python میں def والی لائن میں ڈیفالٹ قدر والے پیرامیٹرز کہاں ہونے چاہییں؟ :: ڈیفالٹ کے بغیر والے پیرامیٹرز کے بعد
+Python میں فنکشن کے اندر بنا ویری ایبل کہاں استعمال ہو سکتا ہے؟ :: صرف اسی فنکشن کے اندر، جب تک وہ چل رہا ہو
+Python میں ڈاک اسٹرنگ کو کون سی تین باتیں بیان کرنی چاہییں؟ :: فنکشن کیا کرتا ہے، اس کے ان پٹ اور اس کا نتیجہ
+Python میں اس کا آؤٹ پٹ: def stats(a, b): return a + b, a * b; s, p = stats(2, 3); print(s, p) :: 5 6
+Python میں اس کا آؤٹ پٹ: def is_even(n): return n % 2 == 0; print(is_even(10)) :: True
+Python میں وہ کی ورڈ جو دوسرے ماڈیول سے فنکشن لاتا ہے، جیسے ___ math۔ :: import
+Python میں اس کا آؤٹ پٹ: def celsius_to_f(c): return c * 9 / 5 + 32; print(celsius_to_f(0)) :: 32.0
+Python میں کیا ایک فنکشن کئی پیرامیٹرز لے سکتا ہے؟ ہاں یا نہیں۔ :: ہاں
+Python میں کیا فنکشن ایک سے زیادہ قدریں واپس دے سکتا ہے؟ ہاں یا نہیں۔ :: ہاں (وہ ایک گروپ کی صورت آتی ہیں جسے کھولا جا سکتا ہے)
+Python میں def greet(name): جیسی def لائن میں فنکشن کے نام کے بعد کیا آتا ہے؟ :: پیرامیٹرز والی قوسین، پھر کولن
+Python میں وہ اسٹیٹمنٹ جو فنکشن سے فوراً نکل کر ایک قدر واپس بھیجتا ہے۔ :: return
+Python میں کورس power(base=3, exp=4) کی طرح آرگیومنٹس کو نام دینے کی کیا وجہ بتاتا ہے؟ :: اس سے کالز زیادہ واضح ہو جاتی ہیں
+Python میں def stats(a, b): return a + b, a * b کتنی قدریں واپس دیتا ہے؟ :: 2
+Python میں def square(x): return x * x کے بعد کال square(6) کس قدر میں بدل جاتی ہے؟ :: 36
+Python میں def کے نیچے انڈینٹ کی گئی لائنیں۔ :: فنکشن کی باڈی (Function body)
+Python میں اسکوپ والی سلائیڈ کی طرح def f(): x = 10 کے بعد فنکشن سے باہر print(x) پر کیا ہوتا ہے؟ :: ایرر: x ڈیفائن نہیں ہے
+Python میں فنکشن ڈیفائن ہونے کے بعد اسے کتنی بار کال کیا جا سکتا ہے؟ :: جتنی بار چاہیں
+Python میں اسکوپ والی سلائیڈ کے مطابق لوکل ویری ایبلز فنکشنز کے لیے کیا کرتے ہیں؟ :: انہیں خودمختار اور سمجھنے میں آسان رکھتے ہیں
+Python میں def stats(a, b): کتنے پیرامیٹرز لیتا ہے؟ :: 2
+Python میں اس کا آؤٹ پٹ: def is_even(n): return n % 2 == 0; print(is_even(7)) :: False
+Python میں اس کا آؤٹ پٹ: def celsius_to_f(c): return c * 9 / 5 + 32; print(celsius_to_f(100)) :: 212.0
+Python میں f"{x}" کا سابقہ f، جو فنکشنز میں آؤٹ پٹ بنانے کے لیے عام ہے، کس قسم کی اسٹرنگ بناتا ہے؟ :: f-string (فارمیٹڈ اسٹرنگ)
+Python میں کورس کے مطابق چھوٹے فنکشنز کے ٹول باکس کے دو فائدے۔ :: انہیں کہیں بھی دوبارہ استعمال اور ایک ایک کر کے ٹیسٹ کیا جا سکتا ہے
+## 200
+Python میں اس کا آؤٹ پٹ: def power(base, exp=2): return base ** exp; print(power(5)) :: 25
+Python میں اس کا آؤٹ پٹ: def power(base, exp=2): return base ** exp; print(power(2, 10)) :: 1024
+Python میں اس کا آؤٹ پٹ: def power(base, exp=2): return base ** exp; print(power(base=3, exp=4)) :: 81
+Python میں اس کا آؤٹ پٹ: def power(base, exp=2): return base ** exp; print(power(exp=3, base=2)) :: 8
+Python میں اس کا آؤٹ پٹ: def stats(a, b): return a + b, a * b; total, product = stats(3, 4); print(total, product) :: 7 12
+Python میں اس کا آؤٹ پٹ: def stats(a, b): return a + b, a * b; t, p = stats(5, 6); print(t + p) :: 41
+Python میں اس کا آؤٹ پٹ: def f(): x = 10; print(x); f() :: 10
+Python میں اس کا آؤٹ پٹ: def hello(): print("hi"); print(hello()) :: hi None (دو لائنوں میں)
+Python میں اس کا آؤٹ پٹ: def add(a, b): return a + b; print(add("3", "4")) :: 34
+Python میں اس کا آؤٹ پٹ: def add(a, b): return a + b; print(add(3, 4) * 2) :: 14
+Python میں اس کا آؤٹ پٹ: def maximum(a, b): return a if a > b else b; print(maximum(7, 12)) :: 12
+Python میں اس کا آؤٹ پٹ: def rectangle(width, height=1): return width * height; print(rectangle(5)) :: 5
+Python میں اس کا آؤٹ پٹ: def rectangle(width, height=1): return width * height; print(rectangle(5, 3)) :: 15
+Python میں اس کا آؤٹ پٹ: def power(base, exp=2): return base ** exp; print(power(10, 3)) :: 1000
+Python میں اس کا آؤٹ پٹ: def greet(name): print("Hello,", name); greet("Lina"); greet("Ada") :: Hello, Lina پھر Hello, Ada
+Python میں اس کا آؤٹ پٹ: def square(x): return x * x; print(square(3) + square(4)) :: 25
+Python میں اس کا آؤٹ پٹ: def is_even(n): return n % 2 == 0; print(is_even(0)) :: True
+Python میں اس کا آؤٹ پٹ: def celsius_to_f(c): return c * 9 / 5 + 32; print(celsius_to_f(25)) :: 77.0
+Python میں اس کا آؤٹ پٹ: def maximum(a, b): return a if a > b else b; print(maximum(4, 4)) :: 4
+Python میں اس کا آؤٹ پٹ: def f(x): return x * 2; print(f(f(3))) :: 12
+Python میں اس کا آؤٹ پٹ: def f(): return 1; print("after")، جہاں print("after") کو return کے نیچے indent کیا گیا ہے، پھر بغیر indent کے print(f()) :: 1 (return کے بعد والا کوڈ کبھی نہیں چلتا)
+Python میں اس کا آؤٹ پٹ: def sign(n): if n < 0: return -1; return 1; print(sign(-5), sign(5)) :: -1 1
+Python میں اس کا آؤٹ پٹ: def greet(name="friend"): print("Hi", name); greet() :: Hi friend
+Python میں اس کا آؤٹ پٹ: def show(a, b): print(a, b); show(b=1, a=2) :: 2 1
+Python میں اس کا آؤٹ پٹ: def area(r): return 3 * r ** 2; print(area(2)) :: 12
+Python میں اس کا آؤٹ پٹ: def show(): print("in"); x = show(); print(x) :: in، پھر None
+Python میں اس کا آؤٹ پٹ: def rectangle(width, height=1): return width * height; print(rectangle(height=4, width=2)) :: 8
+Python میں اس کا آؤٹ پٹ: def area(r): """Return the area of a circle of radius r."""; return 3.14159 * r ** 2; print(area(1)) :: 3.14159
+Python میں فنکشن ختم ہونے پر اس کے لوکل ویری ایبلز کا کیا ہوتا ہے؟ :: وہ ختم کر دیے جاتے ہیں
+Python میں اس کا آؤٹ پٹ: def factorial(n): result = 1; for k in range(1, n + 1): result *= k; پھر لوپ کے بعد return result; print(factorial(6)) :: 720
+Python میں اس کا آؤٹ پٹ: def f(a, b, c): return a - b - c; print(f(10, 3, 2)) :: 5
+Python میں اس کا آؤٹ پٹ: def f(a, b, c): return a - b - c; print(f(c=10, a=3, b=2)) :: -9
+Python میں اس کا آؤٹ پٹ: def add(a, b): return a + b; print(add(2.5, 2.5)) :: 5.0
+Python میں اس کا آؤٹ پٹ: def twice(s): return s + s; print(twice("ab")) :: abab
+Python میں اس کا آؤٹ پٹ: def f(n): return n * 10; print(f(2) + f(3)) :: 50
+Python میں اس کا آؤٹ پٹ: def describe(name, age): print(name, "is", age); describe("Sara", 20) :: Sara is 20
+Python میں اس کا آؤٹ پٹ: def describe(name, age): print(name, "is", age); describe(age=19, name="Omar") :: Omar is 19
+Python میں اس کا آؤٹ پٹ: def f(): y = 3; return y * 2; print(f()) :: 6
+Python میں اس کا آؤٹ پٹ: def half(x): return x / 2; print(half(9)) :: 4.5
+Python میں اس کا آؤٹ پٹ: def f(x): return x > 0; print(f(3) and f(-1)) :: False
+Python میں اس کا آؤٹ پٹ: def f(a, b=5): return a - b; print(f(8)) :: 3
+Python میں اس کا آؤٹ پٹ: def label(text, mark="!"): return text + mark; print(label("Go")) :: Go!
+Python میں اس کا آؤٹ پٹ: def first_two(a, b, c): return a, b; x, y = first_two(1, 2, 3); print(x + y) :: 3
+Python میں اس کا آؤٹ پٹ: def avg(a, b): return (a + b) / 2; print(avg(3, 4)) :: 3.5
+Python میں اس کا آؤٹ پٹ: def cube(n): return n ** 3; print(cube(cube(2))) :: 512
+Python میں اس کا آؤٹ پٹ: def f(x): return x > 10; print(f(5), f(50)) :: False True
+Python میں اس کا آؤٹ پٹ: def avg(a, b, c): return (a + b + c) / 3; print(avg(3, 4, 8)) :: 5.0
+Python میں اس کا آؤٹ پٹ: def factorial(n): result = 1; for k in range(1, n + 1): result *= k; پھر لوپ کے بعد return result; print(factorial(4)) :: 24
+Python میں def f(): print("A"); print("B") کا آؤٹ پٹ، جب f() دو بار کال کیا جائے۔ :: A، B، A، B چار لائنوں میں
+Python میں اس کا آؤٹ پٹ: def sign_word(n): return "pos" if n > 0 else "not pos"; print(sign_word(-3)) :: not pos
+## 300
+Python میں اس کا آؤٹ پٹ: x = 5; def f(): x = 10; f(); print(x) :: 5 (f کے اندر والا x لوکل ہے)
+Python میں def f(): x = 10، پھر f() اور پھر print(x) سے کیا ہوتا ہے جب کوئی اور x موجود نہ ہو؟ :: ایرر: x ڈیفائن نہیں ہے
+Python میں اس کا آؤٹ پٹ: def circle(r): return 3.14 * r * r, 2 * 3.14 * r; a, c = circle(10); print(f"{a:.1f} {c:.1f}") :: 314.0 62.8
+Python میں اس کا آؤٹ پٹ: def is_prime(n): if n < 2: return False; for d in range(2, n): if n % d == 0: return False; پھر لوپ کے بعد return True; print(is_prime(29)) :: True
+Python میں اس کا آؤٹ پٹ: def maximum(a, b): return a if a > b else b; print(maximum(maximum(3, 9), 5)) :: 9
+Python میں اس کا آؤٹ پٹ: def factorial(n): result = 1; for k in range(2, n + 1): result *= k; پھر لوپ کے بعد return result; print(factorial(5) // factorial(3)) :: 20
+Python میں اس کا آؤٹ پٹ: def power(base, exp=2): return base ** exp; print(power(2) + power(2, 3)) :: 12
+Python میں اس کا آؤٹ پٹ: def f(a, b, c=0): return a + b + c; print(f(1, 2), f(1, 2, 3)) :: 3 6
+Python میں اس کا آؤٹ پٹ: def stats(a, b): return a + b, a * b; s, p = stats(4, 5); print(p - s) :: 11
+Python میں اس کا آؤٹ پٹ: def count_e(s): n = 0; for ch in s: if ch == "e": n += 1; پھر لوپ کے بعد return n; print(count_e("engineer")) :: 3
+Python میں اس کا آؤٹ پٹ: def greet(name, greeting="Hello"): print(greeting + ",", name); greet("Sara") :: Hello, Sara
+Python میں اس کا آؤٹ پٹ: def total(price, qty=1, tax=0): return price * qty + tax; print(total(10, tax=5)) :: 15
+Python میں اس کا آؤٹ پٹ: def scale(x, factor=10): return x * factor; print(scale(scale(2), 2)) :: 40
+Python میں اس کا آؤٹ پٹ: def f(n): if n % 2 == 0: return "even"; return "odd"; print(f(7), f(8)) :: odd even
+Python میں اس کا آؤٹ پٹ: def sum_to(n): total = 0; for i in range(1, n + 1): total += i; پھر لوپ کے بعد return total; print(sum_to(100)) :: 5050
+Python میں اس کا آؤٹ پٹ: def f(x): y = x * 2; return y; y = 5; print(f(3), y) :: 6 5
+Python میں اس کا آؤٹ پٹ: def area(w, h): return w * h; def perimeter(w, h): return 2 * (w + h); print(area(3, 4), perimeter(3, 4)) :: 12 14
+Python میں اس کا آؤٹ پٹ: def f(): return 5; print(f() * f()) :: 25
+Python میں اس کا آؤٹ پٹ: def f(x): print(x * 2); y = f(4); print(y) :: 8، پھر None
+Python میں اس کا آؤٹ پٹ: def f(n): if n > 0: return "pos"; print(f(-2)) :: None (کوئی return نہیں پہنچا)
+Python میں اس کا آؤٹ پٹ: def f(x, y=10): return x + y; print(f(y=1, x=2)) :: 3
+Python میں اس کا آؤٹ پٹ: def f(a, b): return a * 10 + b; print(f(b=1, a=2)) :: 21
+Python میں اس کا آؤٹ پٹ: def mix(a, b=2, c=3): return a * b * c; print(mix(1), mix(1, c=1)) :: 6 2
+Python میں اس کا آؤٹ پٹ: def counter(): count = 0; count += 1; return count; counter(); print(counter()) :: 1 (ہر کال پر count نئے سرے سے شروع ہوتا ہے)
+Python میں اس کا آؤٹ پٹ: def minmax(a, b): if a < b: return a, b; return b, a; lo, hi = minmax(9, 4); print(lo, hi) :: 4 9
+Python میں اس کا آؤٹ پٹ: def is_even(n): return n % 2 == 0; print(is_even(3) or is_even(4)) :: True
+Python میں اس کا آؤٹ پٹ: def celsius_to_f(c): return c * 9 / 5 + 32; print(celsius_to_f(-40)) :: -40.0
+Python میں اس کا آؤٹ پٹ: def f(n): return n + 1; x = 1; x = f(x); x = f(x); print(x) :: 3
+Python میں اس کا آؤٹ پٹ: def f(s): return len(s) * 2; print(f("Ada") + f("")) :: 6
+Python میں def count_down(n): while n > 0: print(n, end=" "); n -= 1 اور پھر count_down(3) کا آؤٹ پٹ۔ :: 3 2 1
+Python میں اس کا آؤٹ پٹ: def show(x): print("x is", x); show(show(1)) :: x is 1، پھر x is None
+Python میں اس کا آؤٹ پٹ: def f(x): x = x + 100; return x; x = 1; f(x); print(x) :: 1
+Python میں اس کا آؤٹ پٹ: def g(n): return n * n; def h(n): return g(n) + 1; print(h(3)) :: 10
+Python میں اس کا آؤٹ پٹ: def is_prime(n): if n < 2: return False; for d in range(2, n): if n % d == 0: return False; پھر لوپ کے بعد return True; print(is_prime(21)) :: False
+Python میں اس کا آؤٹ پٹ: def is_prime(n): if n < 2: return False; for d in range(2, n): if n % d == 0: return False; پھر لوپ کے بعد return True; print(is_prime(1), is_prime(2)) :: False True
+Python میں اس کا آؤٹ پٹ: def circle(r): return 3 * r * r, 2 * 3 * r; a, c = circle(2); print(a, c) :: 12 12
+Python میں اس کا آؤٹ پٹ: def f(x): print(x, end=" "); return x; f(1) + f(2) :: 1 2
+Python میں اس کا آؤٹ پٹ: def f(x): print(x, end=" "); return x; print(f(1) + f(2)) :: 1 2 3
+Python میں اس کا آؤٹ پٹ: def total(amount, tax=0.1): return amount * (1 + tax); print(f"{total(30):.2f}") :: 33.00
+Python میں def table(n): for i in range(1, 4): print(n * i, end=" ") اور پھر table(7) کا آؤٹ پٹ۔ :: 7 14 21
+Python میں def stars(n): for i in range(n): print("*", end="")؛ پھر print()؛ پھر stars(3); stars(1) کا آؤٹ پٹ۔ :: *** پھر * (دو لائنیں)
+Python میں اس کا آؤٹ پٹ: def greet(name, greeting="Hello"): return f"{greeting}, {name}!"; print(greet("Ada", "Hi")) :: Hi, Ada!
+Python میں اس کا آؤٹ پٹ: def f(a, b=1): return a ** b; print(f(5), f(5, 0)) :: 5 1
+Python میں اس کا آؤٹ پٹ: def f(): return "done"; print(f() + "!") :: done!
+Python میں اس کا آؤٹ پٹ: def power(base, exp=2): return base ** exp; print(power(exp=0, base=7)) :: 1
+Python میں اس کا آؤٹ پٹ: def grade(m): if m >= 90: return "A" elif m >= 80: return "B"; return "F"; print(grade(85), grade(95), grade(10)) :: B A F
+Python میں اس کا آؤٹ پٹ: def add(a, b): return a + b; print(add("Py", "thon")) :: Python
+Python میں اس کا آؤٹ پٹ: def f(n): result = 1; for k in range(n): result *= 2; پھر لوپ کے بعد return result; print(f(5)) :: 32
+Python میں اس کا آؤٹ پٹ: def ratio(a, b): return a / b, a // b; q, w = ratio(7, 2); print(q, w) :: 3.5 3
+Python میں اس کا آؤٹ پٹ: def four(): return 4; def double(n): return n * 2; print(double(four())) :: 8
+Python میں اس کا آؤٹ پٹ: def f(a, b=2): return a - b; print(f(b=10, a=3)) :: -7
+## 400
+Python میں def is_prime(n) (جو 2 سے کم پر یا range(2, n) میں کوئی مقسوم علیہ ملنے پر False، ورنہ True دیتا ہے)؛ count = 0; for n in range(1, 20): if is_prime(n): count += 1; پھر لوپ کے بعد print(count) کا آؤٹ پٹ۔ :: 8
+Python میں اس کا آؤٹ پٹ: def factorial(n): r = 1; for k in range(1, n + 1): r *= k; پھر لوپ کے بعد return r; print(factorial(0), factorial(1)) :: 1 1
+Python میں اس کا آؤٹ پٹ: def f(x): print(x, end=" "); return x * 2; print(f(f(3))) :: 3 6 12
+Python میں اس کا آؤٹ پٹ: def stats(a, b): return a + b, a * b; t, p = stats(2, 3); t, p = stats(t, p); print(t, p) :: 11 30
+Python میں اس کا آؤٹ پٹ: def power(base, exp=2): return base ** exp; print(power(power(3), power(1, 5))) :: 9
+Python میں اس کا آؤٹ پٹ: def f(a, b=2, c=3): return a * b + c; print(f(1), f(1, c=0), f(1, 0)) :: 5 2 3
+Python میں اس کا آؤٹ پٹ: def sum_digits(n): s = 0; while n > 0: s += n % 10; n = n // 10; پھر لوپ کے بعد return s; print(sum_digits(9875)) :: 29
+Python میں اس کا آؤٹ پٹ: def count_digits(n): c = 0; while n > 0: n = n // 10; c += 1; پھر لوپ کے بعد return c; print(count_digits(1000)) :: 4
+Python میں اس کا آؤٹ پٹ: def f(n): return n * 2 if n < 10 else n; x = 1; for i in range(5): x = f(x); پھر لوپ کے بعد print(x) :: 16
+Python میں اس کا آؤٹ پٹ: def maximum(a, b): return a if a > b else b; m = 0; for v in [4, 11, 7]: m = maximum(m, v); پھر لوپ کے بعد print(m) :: 11
+Python میں اس کا آؤٹ پٹ: def rev(s): out = ""; for ch in s: out = ch + out; پھر لوپ کے بعد return out; print(rev("code")) :: edoc
+Python میں اس کا آؤٹ پٹ: def common(a, b): g = 1; for d in range(1, a + 1): if a % d == 0 and b % d == 0: g = d; پھر لوپ کے بعد return g; print(common(84, 36)) :: 12
+Python میں اس کا آؤٹ پٹ: def f(n): total = 0; for i in range(n): total += i; پھر لوپ کے بعد return total; print(f(f(4))) :: 15
+Python میں def f(n): for i in range(n): if i * i > n: return i؛ لوپ کے بعد return -1؛ پھر print(f(10), f(0)) کا آؤٹ پٹ۔ :: 4 -1
+Python میں اس کا آؤٹ پٹ: def area(r): """Return the area of a circle of radius r."""; return 3.14159 * r ** 2; print(f"{area(3):.2f}") :: 28.27
+Python میں اس کا آؤٹ پٹ: def circle(r): return 3.14159 * r ** 2, 2 * 3.14159 * r; a, c = circle(1); print(f"{a:.2f} {c:.2f}") :: 3.14 6.28
+Python میں اس کا آؤٹ پٹ: def show(a, b=1, c=2): print(a, b, c); show(0, c=9) :: 0 1 9
+Python میں اس کا آؤٹ پٹ: def f(n): if n > 5: return "big"; if n > 2: return "mid"; return "small"; print(f(6), f(3), f(1)) :: big mid small
+Python میں اس کا آؤٹ پٹ: def f(n): if n > 2: return "mid"; if n > 5: return "big"; return "small"; print(f(6)) :: mid
+Python میں اس کا آؤٹ پٹ: def is_even(n): return n % 2 == 0; c = 0; for k in range(1, 11): if not is_even(k): c += k; پھر لوپ کے بعد print(c) :: 25
+Python میں def row(n): for i in range(1, 4): print(n * i, end=" ")؛ پھر print()؛ پھر for n in range(1, 3): row(n) کا آؤٹ پٹ۔ :: 1 2 3، پھر 2 4 6 (دو لائنیں)
+Python میں اس کا آؤٹ پٹ: def f(): x = 1; x += 1; return x; print(f() + f() + f()) :: 6
+Python میں اس کا آؤٹ پٹ: def f(a, b): return b, a; x, y = f(1, 2); x, y = f(x, y); print(x, y) :: 1 2
+Python میں اس کا آؤٹ پٹ: def avg(a, b): return (a + b) / 2; print(avg(avg(2, 4), avg(6, 8))) :: 5.0
+Python میں اس کا آؤٹ پٹ: def tri(n): total = 0; for i in range(1, n + 1): total += i; پھر لوپ کے بعد return total; print(tri(3) + tri(4)) :: 16
+Python میں اس کا آؤٹ پٹ: def f(a, b=2, c=3): return a + b * c; print(f(1, c=10)) :: 21
+Python میں اس کا آؤٹ پٹ: def f(n): return n % 3 == 0 or n % 5 == 0; c = 0; for i in range(1, 16): if f(i): c += 1; پھر لوپ کے بعد print(c) :: 7
+Python میں اس کا آؤٹ پٹ: def f(a, b=10): return a + b; print(f(f(1)), f(1, f(1))) :: 21 12
+Python میں اس کا آؤٹ پٹ: def pair(): return 3, 4; a, b = pair(); print(a ** 2 + b ** 2) :: 25
+Python میں اس کا آؤٹ پٹ: def f(n): count = 0; while n != 1: if n % 2 == 0: n = n // 2 else: n = 3 * n + 1; پھر if/else کے بعد، لوپ کے اندر count += 1; پھر لوپ کے بعد return count; print(f(3)) :: 7
+Python میں اس کا آؤٹ پٹ: def f(x): return x * x; def g(x): return x + 1; print(f(g(2)), g(f(2))) :: 9 5
+Python میں اس کا آؤٹ پٹ: def f(n): result = ""; for i in range(n): result = result + str(i); پھر لوپ کے بعد return result; print(f(4)) :: 0123
+Python میں اس کا آؤٹ پٹ: def f(a, b): if b == 0: return "no"; return a / b; print(f(6, 0), f(6, 4)) :: no 1.5
+Python میں اس کا آؤٹ پٹ: def f(): return 1, 2; a, b = f(); print(b, a, a + b) :: 2 1 3
+Python میں اس کا آؤٹ پٹ: def f(): print("A", end=""); return "B"; x = f(); print(x) :: AB
+Python میں اس کا آؤٹ پٹ: def f(x): if x: return "yes"; else: return "no"; print(f([]), f([0])) :: no yes
+Python میں اس کا آؤٹ پٹ: def swap(a, b): return b, a; x, y = 1, 2; x, y = swap(x, y); print(x, y) :: 2 1
+Python میں اس کا آؤٹ پٹ: def squares(n): total = 0; for i in range(n): total += i * i; پھر لوپ کے بعد return total; print(squares(4)) :: 14
+Python میں اس کا آؤٹ پٹ: def f(x, y): return x // y, x % y; q, r = f(17, 5); print(q, r) :: 3 2
+Python میں اس کا آؤٹ پٹ: def to_seconds(h, m=0, s=0): return h * 3600 + m * 60 + s; print(to_seconds(1, s=5)) :: 3605
+Python میں اس کا آؤٹ پٹ: def f(n): if n % 2 == 0: return n // 2; return n * 3; x = 4; x = f(x); x = f(x); x = f(x); print(x) :: 3
+Python میں اس کا آؤٹ پٹ: def power(b, e=2): return b ** e; print(power(power(2), 3)) :: 64
+Python میں اس کا آؤٹ پٹ: x = 10; def f(x): x = x + 1; return x; print(f(x), x) :: 11 10
+Python میں def f(x): x = x * 2; print(x, end=" ")؛ پھر x = 5; f(x); print(x) کا آؤٹ پٹ۔ :: 10 5
+Python میں def show(): msg = "local"; print(msg)؛ پھر msg = "outside"; show(); print(msg) کا آؤٹ پٹ۔ :: local، پھر outside
+Python میں اس کا آؤٹ پٹ: def bits(n): b = ""; while n > 0: b = str(n % 2) + b; n = n // 2; پھر لوپ کے بعد return b; print(bits(10)) :: 1010
+Python میں اس کا آؤٹ پٹ: def f(a, b=3, c=4): print(a, b, c); f(1, 2) :: 1 2 4
+Python میں اس کا آؤٹ پٹ: def biggest(a, b, c): m = a; if b > m: m = b; if c > m: m = c; return m; print(biggest(4, 9, 2)) :: 9
+Python میں اس کا آؤٹ پٹ: def f(n): if n > 0: return n; print(f(3), f(-3)) :: 3 None
+Python میں اس کا آؤٹ پٹ: def f(s): out = ""; for ch in s: out = out + ch + ch; پھر لوپ کے بعد return out; print(f("ab")) :: aabb
+## 500
+Python میں range(1, 30) کے ان تمام n کا مجموعہ جن کے لیے is_prime(n) کی قدر True ہو؛ is_prime، 2 سے کم پر یا range(2, n) میں مقسوم علیہ ملنے پر False دیتا ہے۔ :: 129
+Python میں اس کا آؤٹ پٹ: def f(n): r = 1; for k in range(1, n + 1): r *= k; پھر لوپ کے بعد return r; print(f(5) // f(4) + f(3)) :: 11
+Python میں اس کا آؤٹ پٹ: def f(a, b=2): return a ** b; print(f(f(2), f(1, 5))) :: 4
+Python میں def stats(a, b): return a + b, a * b; s, p = stats(1, 2); for i in range(3): s, p = stats(s, p) اور پھر print(s, p) کا آؤٹ پٹ۔ :: 41 330
+Python میں اس کا آؤٹ پٹ: def fib(n): a = 0; b = 1; for i in range(n): c = a + b; a = b; b = c; پھر لوپ کے بعد return a; print(fib(12)) :: 144
+Python میں اس کا آؤٹ پٹ: def count(n): c = 0; for a in range(1, n): for b in range(a + 1, n): if a + b == n: c += 1; پھر لوپ کے بعد return c; print(count(10)) :: 4
+Python میں اس کا آؤٹ پٹ: def h(n): moves = 0; for i in range(n): moves = moves * 2 + 1; پھر لوپ کے بعد return moves; print(h(10)) :: 1023
+Python میں اس کا آؤٹ پٹ: def f(x): return x // 2 if x % 2 == 0 else 3 * x + 1; n = 9; steps = 0; while n != 1: n = f(n); steps += 1; پھر لوپ کے بعد print(steps) :: 19
+Python میں اس کا آؤٹ پٹ: def is_pal(s): rev = ""; for ch in s: rev = ch + rev; پھر لوپ کے بعد return s == rev; print(is_pal("racecar"), is_pal("abca")) :: True False
+Python میں اس کا آؤٹ پٹ: def f(n): print(n, end=""); return n + 1; x = f(f(f(1))); print(x) :: 1234
+Python میں اس کا آؤٹ پٹ: def digit_sum(n): s = 0; while n > 0: s += n % 10; n = n // 10; پھر لوپ کے بعد return s; n = 9875; while n >= 10: n = digit_sum(n); پھر لوپ کے بعد print(n) :: 2
+Python میں اس کا آؤٹ پٹ: def f(a, b): return a + b, a - b; x, y = f(10, 4); x, y = f(x, y); print(x, y) :: 20 8
+Python میں اس کا آؤٹ پٹ: def count_calls(n): calls = 0; calls += n; return calls; print(count_calls(2) + count_calls(3)) :: 5
+Python میں اس کا آؤٹ پٹ: def f(a, b): while b > 0: a += 1; b -= 1; پھر لوپ کے بعد return a; print(f(3, 4)) :: 7
+Python میں اس کا آؤٹ پٹ: def m(a, b): total = 0; for i in range(b): total += a; پھر لوپ کے بعد return total; print(m(6, 7)) :: 42
+Python میں اس کا آؤٹ پٹ: def f(n): s = ""; for i in range(1, n + 1): s = s + str(i); پھر لوپ کے بعد return s; print(f(3) + f(2)) :: 12312
+Python میں اس کا آؤٹ پٹ: def lcm(a, b): m = a; while m % b != 0: m += a; پھر لوپ کے بعد return m; print(lcm(4, 6)) :: 12
+Python میں اس کا آؤٹ پٹ: x = "g"; def f(): x = "e"; return x; print(f(), x) :: e g
+Python میں def f(): total = 0; for i in range(3): total += i; پھر لوپ کے بعد return total؛ پھر total = 100; print(f() + total) کا آؤٹ پٹ۔ :: 103
+Python میں اس کا آؤٹ پٹ: def f(n, step=1): out = ""; for i in range(0, n, step): out = out + str(i); پھر لوپ کے بعد return out; print(f(10, step=3)) :: 0369
+Python میں اس کا آؤٹ پٹ: def f(a, b=1, c=2): return a + b * c; print(f(1, c=10), f(c=1, a=2, b=3)) :: 11 5
+Python میں اس کا آؤٹ پٹ: def mx(a, b): return a if a > b else b; print(mx(mx(3, 8), mx(10, 2))) :: 10
+Python میں اس کا آؤٹ پٹ: def classify(n): if n > 0: return "Positive" elif n < 0: return "Negative" else: return "Zero"; print(classify(3 - 3), classify(-2 * -2)) :: Zero Positive
+Python میں اس کا آؤٹ پٹ: def f(): print("call", end=" "); return 1; print(f() + f()) :: call call 2
+Python میں اس کا آؤٹ پٹ: def f(x): return x * 2; def g(x): return f(x) + f(x + 1); print(g(3)) :: 14
+Python میں اس کا آؤٹ پٹ: def sq_sum(n): return n * (n + 1) * (2 * n + 1) // 6; print(sq_sum(10)) :: 385
+Python میں اس کا آؤٹ پٹ: def f(n): count = 0; for d in range(1, n + 1): if n % d == 0: count += 1; پھر لوپ کے بعد return count; print(f(36)) :: 9
+Python میں اس کا آؤٹ پٹ: def f(n): return n * n; total = 0; for i in range(1, 5): total += f(i); پھر لوپ کے بعد print(total) :: 30
+Python میں def f(): print("run", end=" "); return 1؛ پھر print("made", end=" "); x = f(); print(x) کا آؤٹ پٹ۔ :: made run 1
+Python میں اس کا آؤٹ پٹ: def f(a, b): return a * b, a + b; p, s = f(2, 2); print(p == s, p, s) :: True 4 4
+Python میں اس کا آؤٹ پٹ: def twice(n): return n * 2; def inc(n): return n + 1; print(twice(inc(5)), inc(twice(5))) :: 12 11
+Python میں اس کا آؤٹ پٹ: def tri(n): return n * (n + 1) // 2; print(tri(tri(3))) :: 21
+Python میں اس کا آؤٹ پٹ: def prod(a, b, c): return a * b * c; r = 1; for i in range(1, 4): r = prod(r, i, 1); پھر لوپ کے بعد print(r) :: 6
+Python میں اس کا آؤٹ پٹ: def root(n): while n >= 10: s = 0; while n > 0: s += n % 10; n = n // 10; پھر اندرونی لوپ کے بعد n = s; پھر بیرونی لوپ کے بعد return n; print(root(99999)) :: 9
+Python میں اس کا آؤٹ پٹ: def steps(n): c = 0; while n != 1: if n % 2 == 0: n = n // 2 else: n = 3 * n + 1; پھر if/else کے بعد، لوپ کے اندر c += 1; پھر لوپ کے بعد return c; print(steps(7)) :: 16
+Python میں اس کا آؤٹ پٹ: def f(n): if n < 2: return n; a = 0; b = 1; for i in range(n - 1): c = a + b; a = b; b = c; return b; print(f(30)) :: 832040
+Python میں اس کا آؤٹ پٹ: def f(x): print("f", x); return x + 1; def g(x): print("g", x); return x * 2; print(g(f(1))) :: f 1، g 2، 4 (تین لائنیں)
+Python میں اس کا آؤٹ پٹ: def f(n=3): s = 0; for i in range(n): s += i; پھر لوپ کے بعد return s; print(f(), f(5)) :: 3 10
+Python میں اس کا آؤٹ پٹ: def f(a, b=4): return a * b; print(f(b=f(2), a=3)) :: 24
+Python میں اس کا آؤٹ پٹ: def f(a, b=2): return a * b; print(f(3, b=4) + f(b=1, a=5)) :: 17
+Python میں اس کا آؤٹ پٹ: def total(a, b=0, c=100): return a + b + c; print(total(1, 2, 3), total(1)) :: 6 101
+Python میں اس کا آؤٹ پٹ: def f(n): r = 0; for i in range(n): for j in range(i): r += 1; پھر لوپ کے بعد return r; print(f(5)) :: 10
+Python میں اس کا آؤٹ پٹ: n = 3; def f(m): return m * 2; n = 10; print(f(n)) :: 20
+Python میں اس کا آؤٹ پٹ: def f(k): return k + 1; out = ""; for i in range(3): out = out + str(f(i)); پھر لوپ کے بعد print(out) :: 123
+Python میں اس کا آؤٹ پٹ: def fact(n): r = 1; for k in range(2, n + 1): r *= k; پھر لوپ کے بعد return r; def choose(n, k): return fact(n) // (fact(k) * fact(n - k)); print(choose(6, 2)) :: 15
+Python میں print(is_prime(97), is_prime(91)) کا آؤٹ پٹ، جہاں is_prime، 2 سے کم پر یا range(2, n) میں مقسوم علیہ ملنے پر False، ورنہ True دیتا ہے۔ :: True False
+Python میں اس کا آؤٹ پٹ: def pattern(n): out = ""; for i in range(1, n + 1): for j in range(i): out = out + str(i); پھر لوپ کے بعد return out; print(pattern(4)) :: 1223334444
+Python میں اس کا آؤٹ پٹ: def f(n): x = 1; for i in range(n): x = x * 3 - 1; پھر لوپ کے بعد return x; print(f(4)) :: 41
+Python میں اس کا آؤٹ پٹ: def pw(b, e): r = 1; for i in range(e): r *= b; پھر لوپ کے بعد return r; print(pw(3, 5), pw(5, 0)) :: 243 1
+Python میں اس کا آؤٹ پٹ: def f(a, b): if a > b: return a - b; return b - a; print(f(3, 10) + f(10, 3)) :: 14
+Python میں اس کا آؤٹ پٹ: def f(a, b=0, c=0): return a * 100 + b * 10 + c; print(f(1, c=2), f(c=1, a=2)) :: 102 201

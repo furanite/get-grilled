@@ -1,0 +1,262 @@
+# Turkish for geen2211-4ml-2-choosing.txt: one line per question, same order as the English file. Machine translation: needs a fluent reviewer.
+name: Makine Öğrenmesi: Model Seçimi
+## 100
+Kuralları elle yazmak yerine örneklerden öğrenen kod yazmak. :: Makine öğrenmesi
+Her eğitim örneğinin etiketli bir cevapla geldiği makine öğrenmesi ailesi. :: Denetimli öğrenme (supervised)
+Etiket olmadan, yalnızca veriyle çalışan makine öğrenmesi ailesi. :: Denetimsiz öğrenme (unsupervised)
+Fiyat veya sıcaklık gibi bir sayıyı tahmin eden denetimli görev. :: Regresyon
+Spam olup olmaması gibi bir kategoriyi tahmin eden denetimli görev. :: Sınıflandırma
+Etiketsiz verideki doğal grupları keşfeden denetimsiz görev. :: Kümeleme (clustering)
+Çok sayıda özelliği birkaç özelliğe sıkıştıran denetimsiz görev. :: Boyut indirgeme
+Makine öğrenmesinde, her gerçek modelin geçmesi gereken basit referans model. :: Baseline (temel model)
+Makine öğrenmesinde, eğitim verisindeki gürültüyü ezberleyip yeni veride başarısız olan model durumu. :: Aşırı öğrenme (overfitting)
+Makine öğrenmesinde, gerçek örüntüyü yakalayamayacak kadar basit model durumu. :: Eksik öğrenme (underfitting)
+Verinin, modelin öğrendiği kısmı. :: Eğitim kümesi (training set)
+Modeli hiç görmediği örneklerle değerlendirmek için ayrılan veri kısmı. :: Test kümesi (test set)
+Küçük bir veri kümesinde, ayrılan kısmı sırayla değiştirerek modeli her parçada test etme. :: Çapraz doğrulama (cross-validation)
+Tüm tahminler içinde doğru olanların oranı olan sınıflandırma metriği. :: Doğruluk (accuracy)
+Hataların ortalama büyüklüğü olan regresyon metriği. :: MAE (ortalama mutlak hata)
+Model seçimi slaytlarına göre büyük hataları ağır cezalandıran regresyon metriği. :: RMSE
+Model seçimi slaytlarındaki "import sklearn" satırının arkasındaki Python kütüphanesi. :: scikit-learn
+Veriyi eğitim ve test kısımlarına ayıran scikit-learn fonksiyonu. :: train_test_split
+Veriden öğrenen her modelin ortak scikit-learn metodu. :: fit
+Tahmin yapan her modelin ortak scikit-learn metodu. :: predict
+Model seçimi slaytlarında olasılık da veren temel (baseline) sınıflandırıcı. :: Lojistik regresyon
+Model seçimi slaytlarında sayı tahmini için temel model. :: Doğrusal regresyon
+Evet/hayır sorularından oluşan tek bir ağaçtan yapılan, açıklamak için çok iyi model. :: Karar ağacı
+Birçok karar ağacının birleşiminden oluşan, az ayarla tablo verisinde güçlü model. :: Rastgele orman (random forest) ya da boosting
+Slaytların metin ve spam için klasik dediği hızlı sınıflandırıcı. :: Naive Bayes
+Sınıflar arasında net bir marj arayan ve doğru kernel ile güçlü olan sınıflandırıcı. :: SVM
+Bir noktayı ona en yakın örneklere göre etiketleyen model. :: k-en yakın komşu (k-NN)
+Yaklaşık kaç grup olduğunu bildiğinizde yuvarlak (blob) gruplar için hızlı kümeleme modeli. :: k-means
+Tuhaf şekilleri bulan ve gürültü noktalarını otomatik işaretleyen kümeleme modeli. :: DBSCAN
+Küme sayısını önceden sabitlemeye gerek duymadan bir kümeler ağacı kuran kümeleme yaklaşımı. :: Hiyerarşik kümeleme
+Çok sayıda özelliği birkaç güçlü özelliğe sıkıştıran doğrusal yöntem. :: PCA
+Slaytlarda yüksek boyutlu veriyi 2 boyutlu bir resme sığdırmak için adı geçen iki yöntem. :: t-SNE ve UMAP
+Slaytlarda anomali tespiti için olağandışı noktaları yakalayan model. :: Isolation Forest
+Görüntü, ses ve metinde işe yarayan ama çok veri gerektiren model türü. :: Sinir ağı (derin öğrenme)
+Makine öğrenmesinde, modelin öğrendiği ve X ile gösterilen girdi sütunları. :: Özellikler (features)
+Makine öğrenmesinde, modelin tahmin etmeyi öğrendiği ve y ile gösterilen cevap sütunu. :: Hedef (etiket)
+Nadir makine arızaları gibi, bir sınıfın diğerinden çok daha nadir olduğu veri kümesi. :: Dengesiz veri
+Slaytlara göre k-NN, SVM ve k-means'e zarar veren tuzak: özellikleri ___ unutmak. :: Ölçeklemeyi
+Test kümesindeki bilginin eğitime sızması. :: Veri sızıntısı (data leakage)
+Slaytlara göre sınıflar nadir olduğunda veya maliyetler farklı olduğunda önemli olan iki sınıflandırma metriği. :: Kesinlik ve duyarlılık (precision ve recall)
+Bir veri kümesinde diğerlerine uymayan olağandışı noktaları bulma. :: Anomali tespiti
+Kopya kâğıdında (cheat sheet) 'en uygun' kısmı okunabilir kurallar olan model. :: Karar ağacı
+Slaytlardaki, doğrusal olan ama çok özellik için dizginlenmiş regresyon modelleri. :: Ridge ve Lasso
+Hafif eğri veriler için eğri özellikler üzerine doğrusal model kuran regresyon modeli. :: Polinom regresyon
+Slaytlara göre fit ve predict dışında her modelin ortak scikit-learn metodu. :: score
+Slaytların açıklanan değişkenlik oranı olarak tanımladığı regresyon metriği. :: R²
+Dürüst testte model verinin bir kısmında eğitilir ve ___ veride test edilir. :: Hiç görmediği
+Slaytlardaki dört adımlı iş akışının, herhangi bir modelden önceki ilk adımı. :: Önce başarıyı tanımla
+Slaytlardaki karar haritasında denetimliyi denetimsizden ayıran soru. :: Etiketli örneklerim var mı?
+Slaytlara göre bir giriş dersinin derin öğrenmeden önce odaklanması gereken model türü. :: Klasik modeller
+Bu veri bölmesinde, modeli kontrol etmek için ayrılan %20'lik kısmın adı. {img:ml-split.svg} :: Test kümesi
+## 200
+Bugünkü ölçümlerden yarının sıcaklığını tahmin etmek için makine öğrenmesi ailesi. :: Denetimli regresyon
+Slaytların yarının sıcaklığını tahmin etmek için önerdiği başlangıç modeli. :: Doğrusal regresyon
+E-postaları spam ve spam değil diye ayırmak için makine öğrenmesi ailesi. :: Denetimli sınıflandırma
+Etiket yokken müşterileri gruplamak için makine öğrenmesi ailesi. :: Denetimsiz kümeleme
+Gruplar yuvarlak (blob) şekilliyken slaytların müşterileri gruplamak için önerdiği model. :: k-means
+Klasik "ne kadar veya kaç tane?" sorusu bu denetimli göreve aittir. :: Regresyon
+Klasik "hangi tür?" sorusu bu denetimli göreve aittir. :: Sınıflandırma
+Slaytlara göre bir regresyon problemi için naif (en basit) baseline. :: Her seferinde ortalamayı tahmin et
+Slaytlara göre bir sınıflandırma problemi için naif (en basit) baseline. :: Her seferinde en sık sınıfı tahmin et
+Slaytlardaki dört adımlı iş akışının ikinci adımı. :: Naif bir baseline kur
+Slaytlardaki dört adımlı iş akışının üçüncü adımı. :: Basit ve yorumlanabilir başla
+Slaytlardaki dört adımlı iş akışının dördüncü adımı. :: Karmaşıklığı yalnızca hak ederse ekle
+Slaytlardaki veri bölmesinde eğitim kısmının yaklaşık payı. :: Yaklaşık %80
+Slaytlardaki veri bölmesinde test kısmının yaklaşık payı. :: Yaklaşık %20
+train_test_split fonksiyonunun test kümesinin boyutunu belirleyen argümanı. :: test_size
+Slaytlardaki kodda train_test_split fonksiyonunun sırasıyla döndürdüğü dört değişken. :: X_train, X_test, y_train, y_test
+Slaytlardaki train_test_split örneğinde kullanılan random_state değeri. :: 42
+Slaytlara göre bir modeli neden asla eğitim verisi üzerinde puanlamamalısınız? :: Şişirilmiş puanlarla modeli olduğundan iyi gösterir
+Slaytların küçük veri kümelerinde test için önerdiği yöntem. :: Çapraz doğrulama
+Model karmaşıklığı arttıkça eğitim hatasına olan. :: Düşmeye devam eder
+Model karmaşıklığı arttıkça doğrulama (validation) hatasına olan. :: Önce düşer, sonra yeniden yükselir
+Slaytlara göre bir karmaşıklık eğrisinde seçilecek model. :: Doğrulama hatası en düşük olan
+Slaytlarda adı geçen üç regresyon metriği. :: MAE, RMSE ve R²
+Slaytlarda adı geçen üç sınıflandırma metriği. :: Doğruluk, kesinlik ve duyarlılık
+Makinelerin %99'u arızasızken her zaman "sağlam" diyen bir modelin doğruluğu. :: %99
+Slaytlara göre özellikleri ölçeklemeyi unutursanız zarar gören üç model. :: k-NN, SVM ve k-means
+Slaytlardaki kalıpta bir modeli diğeriyle değiştiren tek scikit-learn satırı. :: Modeli oluşturan satır, ör. model = LogisticRegression()
+Slaytlara göre her scikit-learn modelinin paylaştığı üç metot. :: fit, predict ve score
+DecisionTreeClassifier sınıfını barındıran scikit-learn modülü. :: sklearn.tree
+KNeighborsClassifier sınıfını barındıran scikit-learn modülü. :: sklearn.neighbors
+train_test_split fonksiyonunu barındıran scikit-learn modülü. :: sklearn.model_selection
+LogisticRegression sınıfını barındıran scikit-learn modülü. :: sklearn.linear_model
+Slaytlardaki karşılaştırma (bake-off) kodunda karar ağacı için kullanılan sözlük anahtarı. :: "tree"
+Slaytların aynı veri üzerinde üç modeli yan yana çalıştırmaya verdiği ad. :: Bake-off (karşılaştırma yarışı)
+Slaytların tablo verisi için "en iyi varsayılan güç" dediği model ailesi. :: Rastgele orman / boosting
+Slaytlara göre gereksiz özellikleri atabilen regresyon modeli. :: Lasso
+Kopya kâğıdının doğrusal ve lojistik regresyona verdiği açıklanabilirlik derecesi. :: Yüksek
+Kopya kâğıdının SVM ve sinir ağlarına verdiği açıklanabilirlik derecesi. :: Düşük
+Kopya kâğıdının k-NN için verdiği temel varsayım. :: Yakın noktalar benzerdir
+Kopya kâğıdının k-means için verdiği temel varsayım. :: k'yi (küme sayısını) aşağı yukarı bilirsiniz
+Kopya kâğıdının PCA için verdiği temel varsayım. :: Varyans = sinyal
+Kopya kâğıdının SVM için verdiği temel varsayım. :: İyi bir marj vardır
+Kontrol edilecek doğru cevap olmadığından denetimsiz sonuçların değerlendirilme biçimi. :: Yararlı ve yorumlanabilir olup olmadıklarına göre
+Slaytlara göre makine öğrenmesine başvurmamanız gereken bir durum. :: Basit bir formül veya kural sorunu zaten çözüyorsa
+Orman ve boosting modellerinin genellikle sinir ağlarına denk geldiği veya onları geçtiği veri türü. :: Sıradan tablolar (tablo verisi)
+Slaytların mühendislik ortamlarında gerçek dediği sinir ağı maliyeti. :: Yorumlanmaları daha zordur
+Kopya kâğıdının rastgele orman / boosting için verdiği açıklanabilirlik derecesi. :: Orta
+Kopya kâğıdının k-means için 'en uygun' kısmı. :: Yuvarlak (blob) kümeler
+Slaytlardaki altı adımlı özet bu adımla başlar: sayı mı, kategori mi, grup mu, sadeleştirme mi? :: Sınıflandır (türünü belirle)
+Slaytlara göre en iyi yanlış bir aracın başarısız olmasını izleyerek öğrenilen ders. :: Bir modelin gizli varsayımı
+Buradaki hangi panel eksik öğrenen (underfit) bir modeli gösteriyor? {img:ml-fits.svg} :: A (düz bir çizgi)
+Buradaki hangi panel aşırı öğrenen (overfit) bir modeli gösteriyor? {img:ml-fits.svg} :: C (her noktadan geçecek şekilde kıvrılıyor)
+Bu grafikteki gibi etiketli iki nokta sınıfını bir sınırla ayırmak hangi tür makine öğrenmesi problemidir? {img:ml-classes.svg} :: Sınıflandırma
+## 300
+Bir model 200 test satırının 180'inde doğru. Slaytların 'toplam doğru' metriği olan doğruluğu. :: %90
+500 satırda train_test_split(X, y, test_size=0.2) ile eğitim için yaklaşık kaç satır ayrılır? :: Yaklaşık 400
+Bir geçti/kaldı veri kümesinde 70 geçti ve 30 kaldı var. Her zaman geçti diyen naif baseline'ın doğruluğu. :: %70
+Dayanım ölçümleri 20, 30 ve 40 MPa. Slaytlardaki naif regresyon baseline'ı her yeni karışım için ne tahmin eder? :: 30 MPa (ortalama)
+Bir kirişin yükünden milimetre cinsinden sehimini tahmin etmek için aile ve başlangıç modeli. :: Regresyon; doğrusal regresyon
+Her kaynağı ölçümlerinden 'çatlak' veya 'sağlam' diye etiketlemek için aile ve başlangıç modeli. :: Sınıflandırma; lojistik regresyon
+Titreşim ölçümlerini yaklaşık dört yuvarlak (blob) rejime gruplamak için denetimsiz model. :: k-means
+Slaytlar karar haritasını her veri kümesi için izlemek üzere bu şekilde yazdırmayı önerir. :: Tek sayfalık bir el notu
+Slaytların basit bir if deyimi ile bir model hakkındaki öğretici noktası. :: Sağduyu, if deyiminin modeli ne zaman geçtiğini bilmektir
+Denetimsiz öğrenme slaytında yazan iki kümeleme kullanım örneği. :: Müşteri segmentleri ve rejimler
+Denetimli öğrenme slaytında yazan üç regresyon çıktısı örneği. :: Fiyat, sıcaklık ve dayanım
+Regresyon slaytında 'küçük ve düzgün' etiketli, küçük ve ölçeklenmiş veri gerektiren model. :: k-en yakın komşu
+Bir model eğitim satırlarında 0.99, test satırlarında 0.70 puan alıyor. Slaytlara göre hangi sayıyı raporlamalısınız? :: 0.70, görülmemiş verideki puan
+Ağaç derinleştikçe eğitim hatası düşmeye devam ediyor ama doğrulama hatası yükselmeye başlıyor. Ne oluyor? :: Aşırı öğrenme: ideal noktayı geçti
+1000 satırda test_size=0.2 ile train_test_split'ten çıkan test satırı sayısı. :: 200
+Slaytlardaki train_test_split kodunda test_size olarak verilen değer. :: 0.2
+Slaytlarda üç model üzerinde dönen bake-off döngüsünde print kaç satır çıktı verir? :: 3
+Slaytlardaki bake-off döngüsünde her print satırının gösterdiği iki şey. :: Modelin adı ve test puanı
+Slaytlardaki üç satırlık kalıpta model.fit(X_train, y_train) satırının yanına yazılan yorum. :: # 2. learn
+Slaytlardaki üç satırlık kalıpta model.predict(X_test) sonucunu saklayan değişken. :: preds
+Slaytlara göre net bir metrik yokken neden ML kullanmamalısınız? :: Başarıyı ölçemezsiniz
+Slaytlarda ML'ye başvurmama nedenlerinden verinin kendisiyle ilgili ikisi. :: Çok az veri veya düşük kaliteli veri
+Slaytlara göre ML'nin spam, görüntü, tahmin (forecasting) ve önerilerde parlamasının nedeni. :: Kurallar çok fazla, çok belirsiz veya bilinmiyor
+Slaytlardaki elle yazılmış kurallı spam kodunda, mesaj bu kelimeyi içeriyorsa işaretlenir. :: prize
+Slaytlardaki veriden öğrenen spam kodunda model.fit'e verilen iki argüman. :: examples ve labels
+Slaytlara göre yanlış bir tahminin maliyeti kabul edilemez ve denetimsizse ML kullanmalı mısınız? :: Hayır
+Slaytlara göre makine öğrenmesinde hâlâ sizin yaptığınız üç şey. :: Modeli seçmek, veriyi hazırlamak, sonucu değerlendirmek
+Betonun dayanımını karışımından tahmin etmek için aile ve başlangıç modeli. :: Regresyon; doğrusal regresyon
+Parçaları geçti veya kaldı diye ayırmak için basitten başlayarak raporlanacak aile ve model. :: Sınıflandırma; lojistik regresyon
+Bir grafik için 64 sensör ölçümünü 3'e sıkıştırmanın ailesi. :: Boyut indirgeme (ör. PCA)
+Düzensiz şekilli ve bazı gürültü noktaları olan veriyi kümelemek için model. :: DBSCAN
+Kümeleme yapmanız gereken ama kaç küme olduğunu bilmediğiniz durumda model. :: Hiyerarşik kümeleme
+Slaytların bir metin sınıflandırma problemi için önerdiği klasik baseline. :: Naive Bayes
+Slaytlarda bir sensörün az sayıdaki tuhaf ölçümünü işaretlemek için model. :: Isolation Forest
+Slaytların, eğitim verisinde test edilmiş harika sonuçlar bildiren bir meslektaşa söylediği. :: Görülmemiş veride test et; eğitim puanları şişirilmiştir
+Slaytların test bilgisinin eğitime sızmasına çözümü. :: Keşfetmeden önce böl
+Açıkça eğri bir veriye düz bir çizgi uydurursanız gördüğünüz. :: Eksik öğrenme
+Çok derin bir karar ağacı eğitip sonra test ederseniz gördüğünüz. :: Aşırı öğrenme (eğitimde harika, testte zayıf)
+k-means'in iki hilal gibi yuvarlak olmayan şekillere yaptığı. :: Onları yanlış böler
+Çok farklı büyüklükteki özelliklerde k-NN veya SVM kullanmadan önce slaytların unutmayın dediği adım. :: Özellikleri ölçeklemek
+Slaytlara göre bir scikit-learn modelini diğeriyle değiştirmenin kaç satır koda mal olduğu. :: Bir
+İlk önce en gösterişli modele uzanma tuzağı ve slaytların çözümü. :: Baseline ile başla, sonra karmaşıklığı gerekçelendir
+Slaytlarda modeli seçen sorular: çıktı türü, veri miktarı, özellik sayısı, doğrusallık ve bu. :: Açıklanabilir olmalı mı?
+Güvenlik için cevabın açıklanabilir olması gerektiğinde slaytların tercih ettiği model türü. :: Şeffaf modeller (doğrusal, lojistik, sığ ağaç)
+Slaytlardaki sorulara göre birkaç satırlık verinin lehine olduğu şey. :: Basit modeller
+Slaytlara göre çok sayıda özelliğin gerektirdiği. :: Dikkat: düzenlileştirme (regularization) veya indirgeme
+İlişkiler düz gitmek yerine kıvrıldığında slaytların önerdiği model türü. :: Ağaçlar
+Slaytlara göre scikit-learn'de modelleri karşılaştırmanın kolay olmasının nedeni. :: Her model aynı fit / predict / score arayüzünü paylaşır
+Slaytlara göre giriş dersinde derin öğrenme bu şekilde ele alınmalıdır. :: Varsayılan değil, sonraki bir dersin konusu
+Slaytlardaki karmaşıklık grafiğinde ideal noktanın sağındaki bölgenin etiketi. :: Aşırı öğrenme
+Buradaki hangi panel yeni veriyi büyük olasılıkla en iyi tahmin eder? {img:ml-fits.svg} :: B
+## 400
+1000 parçanın 20'si kusurlu. Her zaman 'kusursuz' diyen bir modelin doğruluğu. :: %98
+Üç sınıflı bir veri kümesinde 600, 300 ve 100 satır var. En sık sınıf baseline'ının doğruluğu. :: %60
+A ve B modelleri eğitimde 0.81 ve 0.83, testte 0.80 ve 0.62 alıyor. Hangisini seçmelisiniz? :: A: görülmemiş veride 0.80, 0.62'yi geçer
+1'den 5'e ağaç derinliklerinde doğrulama hataları 9, 6, 4, 5 ve 7. Slaytlara göre hangi derinliği seçmelisiniz? :: Derinlik 3 (en düşük doğrulama hatası)
+1–5 derinliklerinde eğitim hataları 8, 5, 3, 2, 1; doğrulama hataları 9, 6, 4, 5, 7. Hangi derinlikler aşırı öğreniyor? :: Derinlik 4 ve 5 (eğitim düşerken doğrulama yükseliyor)
+Bir orman adil bir testte doğrusal regresyonu çok küçük bir farkla geçiyor ama açıklaması çok daha zor. Slaytların tavsiyesi? :: Basit modeli tut; karmaşıklık yerini hak etmeli
+Bir modelin test doğruluğu %95, ama en sık sınıf baseline'ı da %95 alıyor. Model ne başarmış? :: Hiçbir şey: baseline'ı geçememiş
+18, 22, 20 ve 24 °C sıcaklıklar: slaytlardaki naif baseline'ın yarın için tahmini. :: 21 °C (ortalama)
+test_size=0.2 ile train_test_split 50 test satırı verdi. Tüm veri kümesinde yaklaşık kaç satır vardı? :: Yaklaşık 250
+Slaytlardaki bake-off'ta ek argüman verilen tek model ve o argüman. :: LogisticRegression, max_iter=1000
+Slaytlardaki bake-off models sözlüğündeki üç anahtar. :: "logreg", "tree" ve "knn"
+Slaytlardaki bake-off döngüsünde her model üzerinde çağrılan iki model metodu. :: fit ve score
+Slaytlardaki altı adımlı özette 'Böl ve puanla' adımından önce gelen üç adım. :: Sınıflandır, baseline, basit başla
+Slaytlara göre k-means'in iki hilal şekilli grup için kötü bir seçim olmasının nedeni. :: Yuvarlak gruplara uygundur; yuvarlak olmayanları yanlış böler
+40 satır ve bir güvenlik incelemesiyle, 3 sensörden bir motorun kalan ömrünü saat olarak tahmin etmek: aile ve model? :: Regresyon; doğrusal regresyon (basit, açıklanabilir)
+Bir model bir parçanın arızalanma olasılığını vermeli ve kolay açıklanmalı. Slaytların başlangıç modeli? :: Lojistik regresyon
+Bir veri kümesinde 300 özellik var ve eğitim yavaş. Hangi denetimsiz slayt yöntemi onları sıkıştırır? :: PCA
+200 makinenin 3'ü arızalıyken her zaman "arıza yok" tahmin etmenin doğruluğu. :: %98.5
+200 makine arasındaki 3 arızanın hepsini yakalayan ama 7 yanlış alarm veren bir modelin doğruluğu. :: %96.5
+Doğruluğu daha düşük olan ikinci modelin yine de daha iyi arıza dedektörü olabilmesinin nedeni. :: 3 arızanın hepsini yakalar; %98.5'lik model hiçbirini yakalamaz
+500 parçanın 5'i arızalı. Bir model 5'inin hepsini ve 15 sağlam parçayı işaretliyor. Doğruluğu. :: %97 (500'ün 485'i doğru)
+Aynı 500 parça, 5'i arızalı: hiçbir şeyi işaretlemeyen bir modelin doğruluğu. :: %99
+Bir model 50/50 geçti/kaldı testinde %50 alıyor. Slaytlardaki dört adımlı iş akışının hangi adımında başarısız oldu? :: 2. adım: naif baseline'ı geçemedi
+Derinlik sınırı olmayan bir karar ağacının aşırı öğrenmeye eğilimli olmasının nedeni. :: Fazla karmaşıklaşır ve gürültüyü ezberler
+Derin bir karar ağacı eğitim satırlarında %100, test satırlarında %70 alıyor. Hangi slayt paneline uyar? :: Aşırı öğrenme: gürültüyü ezberliyor
+Slaytlardaki karmaşıklık grafiğinde ideal noktanın solundaki bölgenin etiketi. :: Eksik öğrenme
+Kopya kâğıdında açıklanabilirliği 'Orta' olan modeller. :: Rastgele orman/boosting, k-NN, k-means ve PCA
+Kopya kâğıdında küçük ve düşük boyutlu veri için en uygun model. :: k-NN
+Slaytlara göre eğitim verisinde test etmenin şişirilmiş, anlamsız puanlar vermesinin nedeni. :: Model o satırları zaten gördü
+Slaytlara göre modeli seçen beş soru. :: Çıktı? Veri boyutu? Özellikler? Açıklanabilir mi? Doğrusal mı dağınık mı?
+Slaytların sıradan tablolarda orman ve boosting'i sinir ağlarına tercih etmesinin nedeni. :: Çok daha az zahmetle onlara denk gelir veya geçerler
+Slaytlardaki sorulara göre çok verinin önünü açtığı şey. :: Karmaşık modeller
+Regresyon slaytına göre tek başına kullanılan karar ağacının zayıflığı. :: Aşırı öğrenebilir
+Regresyon ve sınıflandırma slaytlarında doğrusal ve lojistik regresyonun ortak etiketi. :: start here (buradan başla)
+Eksik öğrenme ve aşırı öğrenme slaytında 'tam kararında' panelindeki eğrinin yaptığı. :: Eğilimi yakalar, gürültüyü yok sayar
+Eğitim ve test puanlarını karşılaştırdığınızda aşırı öğrenmenin işareti. :: Eğitim puanı yüksek, test puanı çok daha düşük
+Eğitim ve test puanlarını karşılaştırdığınızda eksik öğrenmenin işareti. :: İki puan da düşük
+Bir güvenlik kontrolcüsünden her seferinde garantili, açıklanabilir bir cevap gerekiyor. Slaytlara göre ML mi, değil mi? :: ML değil
+Bir meslektaş özellik seçerken test kümesini inceledi, sonra %99 raporladı. Bu hangi slayt tuzağı? :: Test bilgisinin eğitime sızması
+Bir kirişin yük testini geçip geçmeyeceğini tahmin etmek: aile ve slaytların eşleştirdiği metrikler. :: Sınıflandırma; doğruluk, kesinlik, duyarlılık
+Bir kirişin sehimini mm cinsinden tahmin etmek: aile ve slaytların eşleştirdiği üç metrik. :: Regresyon; MAE, RMSE, R²
+Tek başına yüksek eğitim doğruluğunun bir model hakkında hiçbir şey kanıtlamamasının nedeni. :: Veriyi ezberlemiş olabilir; genellemeyi yalnızca görülmemiş veri gösterir
+Slaytların model seçimine "bir tartışma, tablodan bakma değil" demesinin nedeni. :: Sabit bir tabloya göre değil, adil testlerin kanıtına göre karar verirsiniz
+Slaytlara göre denetimli bir problemde çıktı türünün belirlediği şey. :: Model ailesi ve metrik
+Slaytlardaki kodda hangi değişkenler model.fit'e, hangileri model.score'a gider? :: X_train, y_train fit'e; X_test, y_test score'a
+Denetimsiz öğrenme slaytının PCA'ya verdiği etiket. :: reduce / speed up (indirge / hızlandır)
+Slaytlardaki üç 'yanlış araç başarısız olsun' gösterimi. :: Eğri veride doğru, yuvarlak olmayanlarda k-means, test edilen derin ağaç
+Sınıflandırma slaytının Naive Bayes'e verdiği etiket. :: text baseline (metin baseline'ı)
+Slaytlardaki nadir makine arızalarında %99 doğruluk sorusu için aile ve metrik. :: Dengesiz sınıflandırma; kesinlik ve duyarlılık kullan
+Slaytlardaki özette doğru metrikle görülmemiş veride test eden adım. :: Böl ve puanla
+## 500
+100 makinenin 10'u arızalı. Her makineye arızalı diyen modelin ve hiçbirine demeyen modelin doğruluğu. :: %10 ve %90
+Bir sınıflandırıcı 1000 parçanın 940'ını doğru biliyor; her zaman çoğunluk sınıfını seçmek 950 bilirdi. Yerini hak etti mi? :: Hayır: %95 baseline'ın altında kalıyor
+Doğrulama hataları: doğrusal 10, sığ ağaç 8, orman 7.9, derin ağaç 12. Slaytlardaki kurallar hangisini tercih eder? :: Sığ ağacı: ormanın kazancı çok küçük; derin ağaç aşırı öğreniyor
+1000 parça, 50'si kusurlu; bir model 40 parçayı işaretliyor ve bunların 30'u gerçekten kusurlu. Doğruluğu. :: %97 (970 doğru)
+Aynı 1000 parça, 50'si kusurlu: her zaman 'sağlam' demenin doğruluğu, %97'lik modele karşı. :: %95; model onu yalnızca 2 puan geçiyor
+Eğitim hedefleri 2, 4, 6, 8; test hedefleri 3 ve 9. Naif baseline'ın tahmini ve iki hata büyüklüğü. :: 5 tahmin eder; hatalar 2 ve 4
+Bir model 1200 satırın %80'inde eğitilip kalanında test ediliyor. Kaç test satırı ve kaç eğitim satırı var? :: 240 test, 960 eğitim
+İki model aynı test kümesinde 0.91 ve 0.88 alıyor; baseline 0.90 alıyor. Hangisi yerini hak ediyor? :: Yalnızca 0.91'lik model baseline'ı geçiyor
+1–6 karmaşıklıklarında doğrulama hataları 11, 8, 6, 6.5, 8, 10. İdeal nokta hangi karmaşıklık? :: 3 (doğrulama hatası 6 en düşük)
+60 satırdan yarının güç talebini MW olarak tahmin edip bir düzenleyiciye açıklamak: aile ve başlangıç modeli? :: Regresyon; doğrusal regresyon
+900 e-posta spam değil, 100'ü spam. Hiç spam işaretlemeyen bir filtrenin doğruluğu ve onun yerine raporlanacak şey. :: %90; kesinlik ve duyarlılık
+Bir model eğitimde %100, testte %60; diğeri %85 ve %83 alıyor. Hangisi aşırı öğreniyor, hangisi seçilmeli? :: İlki aşırı öğreniyor; ikincisini seç
+2.000 satırda test_size=0.2 ile model fit sırasında yaklaşık kaç satırı hiç görmez? :: Yaklaşık 400
+Her birini sınıflandırın: bir pompanın debisini tahmin etmek; bir cıvatayı geçti/kaldı diye etiketlemek; etiketsiz kaynakları gruplamak. :: Regresyon; sınıflandırma; kümeleme
+Bir yay kırılmadan önceki çevrim sayısını tahmin etmek: sayı mı kategori mi, ve slaytların açıklaması kolay dediği metrik? :: Sayı (regresyon); MAE
+Bir mühendisin 30 satırı, 2 özelliği ve düz çizgi eğilimi var. Doğrusal regresyonu işaret eden üç slayt ipucu. :: Az satır, az özellik, doğrusal ilişki
+Bake-off kodunda karşılaştırmaya dördüncü bir model eklemek için ne değişmeli? :: Yalnızca yeni bir sözlük girdisi; döngü aynı kalır
+Slaytlar bir modelin ancak arkasındaki test kadar iyi olduğunu söyler. Dürüst bir testin gerektirdiği iki şey. :: Doğru metrik ve modelin hiç görmediği veri
+400 türbin kanadının 8'i çatlak. Her zaman 'sağlam' diyen bir modelin doğruluğu. :: %98
+Aynı 400 kanat, 8'i çatlak: bir model 8'inin hepsini yakalıyor ama 12 yanlış alarm veriyor. Doğruluğu. :: %97 (388 doğru)
+Bir orman baseline'ı %0.1, sığ bir ağaç %0.09 geçiyor; ağacı açıklamak çok daha kolay. Slaytların seçimi? :: Ağaç: karmaşıklık yerini hak etmeli
+Kopya kâğıdındaki tek denetimsiz modeller ve açıklanabilirlikleri. :: k-Means ve PCA, ikisi de Orta
+Kopya kâğıdında açıklanabilirliği 'Yüksek' olan satırlar. :: Doğrusal / lojistik regresyon ve karar ağacı
+Kopya kâğıdında 'Düşük' derecelendirilen iki model ve temel varsayımları. :: SVM (iyi bir marj vardır); sinir ağı (çok veri)
+40 özellikli sensör verisinin 2 boyutlu bir resmine ve sonra daha hızlı eğitime ihtiyacınız var. Her biri için hangi slayt aracı? :: Resim için t-SNE/UMAP; indirgemek ve hızlandırmak için PCA
+Etiketsiz ölçümler yuvarlak gruplar oluşturuyor ve tuhaf ölçümlerin de işaretlenmesi gerekiyor. Hangi iki slayt modeli? :: Gruplar için k-means; tuhaf ölçümler için Isolation Forest
+Bir meslektaş yalnızca 5 satırdan bir sensör değerini ML ile tahmin etmek istiyor. Slaytlara göre ML mi değil mi, ve neden? :: ML değil: çok az veri
+k = 2 nasıl ayarlanırsa ayarlansın k-means'in iç içe geçmiş iki hilali ayıramamasının nedeni. :: Yuvarlak gruplara uygundur; yuvarlak olmayan şekilleri yanlış böler
+DBSCAN'in k-means'in kaçırdığı hilalleri bulabilmesinin nedeni. :: Tuhaf şekilleri bulur ve gürültüyü otomatik işaretler
+50 etiketli satırla bir parçanın 3 tedarikçiden hangisinden geldiğini tahmin etmek: aile ve basit bir başlangıç modeli. :: Sınıflandırma; lojistik regresyon veya sığ ağaç
+Bir meslektaş 20 satırda doğrudan boosting'e geçiyor. Çiğnediği iki slayt kuralı. :: Önce en gösterişli model; az satır basit modelleri gerektirir
+200 etiketli satır, 5 sayısal özellik ve güvenlik incelemesi için zorunlu açıklama varken model seçimi. :: Doğrusal veya lojistik regresyon ya da sığ bir ağaç
+Milyonlarca etiketli kusur görüntüsü için model seçimi. :: Sinir ağı (derin öğrenme)
+Slaytların basit bir modelden orman veya boosting'e geçmeye izin verdiği an. :: Adil bir test gerçek bir iyileşme gösterdiğinde
+Üç sınıf satırların %50, %30 ve %20'sini tuttuğunda her zaman en sık sınıfı tahmin eden baseline'ın doğruluğu. :: %50
+Slaytların %99'u arızasız veride "doğruluk yalan söyler" uyarısının nedeni. :: Her zaman sağlam diyen model %99 alır ve hiçbir şey yakalamaz
+Slaytlardaki özetin altı adımının sırası. :: Sınıflandır, baseline, basit başla, böl ve puanla, karşılaştır, karmaşıklık ekle
+Eğitim hatasının karmaşıklıkla hep düşmesine rağmen model seçemiyor olmasının nedeni. :: Karmaşık model gürültüye uyabilir; genellemeyi yalnızca doğrulama hatası gösterir
+Slaytların ifadesiyle çok basit ile çok karmaşık: her birinin neyi yanlış yaptığı. :: Çok basit örüntüyü kaçırır; çok karmaşık rastgele dalgalanmalara uyar
+Slaytlardaki iş akışının dört adımı, sırasıyla. :: Başarıyı tanımla, naif baseline, basit başla, hak ederse karmaşıklık ekle
+Bir problemi slaytlardaki haritaya yerleştiren iki soru, sırasıyla. :: Etiketli örnek var mı? Sonra: sayı, kategori, gruplama mı yoksa sade görünüm mü?
+Denetimsiz bir kümelemenin doğrulukla puanlanamamasının nedeni. :: Karşılaştırılacak gerçek etiketler yoktur
+Slaytların X ve y'yi yalnızca bir kez hazırlayın demesinin nedeni. :: Aynı X ve y her model için yeniden kullanılır
+Yalnızca 40 satırla slaytların tek bir eğitim/test bölmesi yerine çapraz doğrulama önermesinin nedeni. :: Küçük veri: çapraz doğrulama her parçada test eder
+50 test satırının 45'inde doğru olan bir sınıflandırıcının doğruluğu ve bir hata daha olursa ne kadar değiştiği. :: %90; bir hata daha onu %88'e düşürür
+Yarının sıcaklığını tahmin etmek: slaytlardaki aile, başlangıç modeli ve naif baseline. :: Regresyon; doğrusal regresyon; ortalamayı tahmin et
+Spam filtreleme: aile, slaytlardaki metin baseline modeli ve spam nadirse raporlanacak metrikler. :: Sınıflandırma; Naive Bayes; kesinlik ve duyarlılık
+Slaytlara göre 500 satırlık bir test sonuçları tablosu için sinir ağının kötü bir ilk seçim olmasının nedeni. :: Çok veri ister; ormanlar ona denk gelir; yorumlaması daha zor
+Slaytların en bilinen modeli seçmek yerine "birkaçını çalıştır, kanıt karar versin" yaklaşımını tercih etmesinin nedeni. :: En iyi model veriye bağlıdır; bunu yalnızca adil bir karşılaştırma gösterir
+Slaytlardaki yönteme göre bir modelin puanını dürüst kılmak için yanında belirtilecek iki şey. :: Baseline'ın puanı ve puanın görülmemiş veride ölçüldüğü
