@@ -42,8 +42,9 @@ export default function offlinePlugin() {
         for (const n of readdirSync(dir)) {
           const p = join(dir, n)
           if (statSync(p).isDirectory()) {
-            // The host edition has its own copy; pictures are stored as they are shown.
-            if (n === 'host' || n === 'img') continue
+            // The host edition has its own copy; pictures (and the buzzer guide's pictures) are stored as
+            // they are shown. The scholars' review pages are for reviewers only, never stored for players.
+            if (n === 'host' || n === 'img' || n === 'buzzer-guide' || n === 'review') continue
             walk(p)
           } else files.push(relative(outDir, p).split('\\').join('/'))
         }

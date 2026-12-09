@@ -94,30 +94,52 @@ self.addEventListener('message', (e) => {
 
 const fresh = /\/(index\.html|packs\/[^/]+\.json|version\.json)$|\/$/
 
+/** Venue Wi-Fi with no internet often neither answers nor fails; after this long the stored copy is used. */
+const SLOW_MS = 3000
+
 async function networkFirst(req, key) {
-  try {
-    const r = await fetch(req)
+  const stored = async () => (await caches.match(key, { ignoreSearch: true })) || (await caches.match(req, { ignoreSearch: true }))
+  const net = fetch(req).then((r) => {
     if (r.ok) {
-      const c = await caches.open(CACHE)
-      c.put(key, r.clone())
+      const copy = r.clone()
+      caches.open(CACHE).then((c) => c.put(key, copy))
     }
     return r
+  })
+  net.catch(() => {}) // a late failure after the stored copy was used is not an error
+  let timer
+  const slow = new Promise((res) => (timer = setTimeout(res, SLOW_MS, 'slow')))
+  try {
+    const first = await Promise.race([net, slow])
+    if (first !== 'slow') return first
+    // Still waiting: answer from the stored copy if there is one (the network copy, if it comes, refreshes it).
+    const hit = await stored()
+    return hit || (await net)
   } catch (err) {
-    const hit = (await caches.match(key, { ignoreSearch: true })) || (await caches.match(req, { ignoreSearch: true }))
+    const hit = await stored()
     if (hit) return hit
     throw err
+  } finally {
+    clearTimeout(timer)
   }
 }
 
+/** Stored pictures, sounds and fonts are used at once; a picture is also checked again in the background
+ * when online, so one that was changed under the same name is fresh the next time it is shown. */
 async function cacheFirst(req) {
   const hit = await caches.match(req, { ignoreSearch: true })
-  if (hit) return hit
-  const r = await fetch(req)
-  if (r.ok && r.type === 'basic') {
-    const c = await caches.open(RUNTIME)
-    c.put(req, r.clone())
+  const save = (r) => {
+    if (r.ok && r.type === 'basic') {
+      const copy = r.clone()
+      caches.open(RUNTIME).then((c) => c.put(req, copy))
+    }
+    return r
   }
-  return r
+  if (hit) {
+    if (/\/img\//.test(new URL(req.url).pathname)) fetch(req).then(save).catch(() => {})
+    return hit
+  }
+  return save(await fetch(req))
 }
 
 self.addEventListener('fetch', (e) => {

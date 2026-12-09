@@ -29,7 +29,7 @@ The kind of quote marks used around a Java char literal such as 'A'. :: Single q
 The kind of quote marks used around a Java String literal such as "Java". :: Double quotes
 The 16-bit character encoding Java uses for its char type. :: Unicode
 The older 7-bit code whose values, like 65 for 'A', match the start of Unicode. :: ASCII
-In Java, the prefix written before four hex digits in a Unicode escape such as 'A'. :: \u
+In Java, the prefix written before four hex digits in a Unicode escape such as '\u0041'. :: \u
 In Java, the character a backslash followed by n stands for. :: Newline
 In Java, the character a backslash followed by t stands for. :: Tab
 The name for codes such as \n, \t and \" in Java strings. :: Escape sequences
@@ -63,9 +63,9 @@ In Java, the Unicode value (int) of 'a'. :: 97
 In Java, the Unicode value (int) of the character '0'. :: 48
 In Java, the Unicode value (int) of a space ' '. :: 32
 In Java, the character stored by char c = 97;. :: a
-In Java, the character 'A'. :: A
-In Java, the character '4'. :: 4
-How many characters Unicode's original 16-bit range, '\u0000' to '￿', can represent. :: 65,536
+In Java, the character '\u0041'. :: A
+In Java, the character '\u0034'. :: 4
+How many characters Unicode's original 16-bit range, '\u0000' to '\uFFFF', can represent. :: 65,536
 In Java, the output of char ch = 'a'; System.out.println(++ch);. :: b
 In Java, the output of System.out.println("Chapter" + 2);. :: Chapter2
 In Java, the value of "Supplement" + 'B'. :: SupplementB

@@ -78,7 +78,8 @@ export function openManifest(manifest, sigText, publicKeyPem) {
   if (sig.length !== 64 || !verify(null, manifest, key, sig)) throw new Error('Signature check failed: this update was not made by the game’s release process')
   const m = JSON.parse(manifest.toString('utf8'))
   if (m.format !== FORMAT || m.app !== 'get-grilled-pi') throw new Error('Manifest is for something else')
-  if (typeof m.version !== 'string' || !/^[A-Za-z0-9._-]{1,64}$/.test(m.version)) throw new Error('Bad version name')
+  // The version names a folder on the Pi, so it must not be "." or ".." (or start with a dot).
+  if (typeof m.version !== 'string' || !/^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$/.test(m.version)) throw new Error('Bad version name')
   if (typeof m.built !== 'string' || Number.isNaN(Date.parse(m.built))) throw new Error('Bad build time')
   const b = m.bundle
   if (!b || typeof b.name !== 'string' || !/^[A-Za-z0-9._-]+\.ggpkg$/.test(b.name) || !Number.isInteger(b.size) || b.size <= 0 || b.size > MAX_BUNDLE || !/^[0-9a-f]{64}$/.test(b.sha256))
@@ -86,13 +87,18 @@ export function openManifest(manifest, sigText, publicKeyPem) {
   return m
 }
 
+/** The program files a release carries next to the site: the only code the Pi itself runs. */
+export const PROGRAM_FILES = ['pi/server.mjs', 'pi/update.mjs', 'pi/bundle.mjs', 'security-headers.mjs']
+
 /** Checks the bundle against the manifest and the site's own list of file hashes; returns the files. */
 export function checkBundle(bundle, m) {
   if (bundle.length !== m.bundle.size) throw new Error('Bundle size does not match the manifest')
   if (sha256(bundle) !== m.bundle.sha256) throw new Error('Bundle does not match the manifest (changed after signing?)')
   const files = unpackBundle(bundle)
-  for (const need of ['site/index.html', 'site/version.json', 'pi/server.mjs', 'pi/update.mjs', 'pi/bundle.mjs', 'security-headers.mjs'])
+  for (const need of ['site/index.html', 'site/version.json', ...PROGRAM_FILES])
     if (!files[need]) throw new Error(`Bundle is missing ${need}`)
+  // Nothing else: the site's files and the program files.
+  for (const p of Object.keys(files)) if (!p.startsWith('site/') && !PROGRAM_FILES.includes(p)) throw new Error(`Unexpected file in bundle: ${p}`)
   const v = JSON.parse(files['site/version.json'].toString('utf8'))
   for (const [p, h] of Object.entries(v.files ?? {})) {
     const f = files[`site/${p}`]
