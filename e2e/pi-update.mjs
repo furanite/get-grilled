@@ -52,6 +52,9 @@ function release(version, built, { signWith = key.privatePem, tamper = false, fi
 // Stand-in for api.github.com and its file store.
 let published = []
 let up = true
+// 'trickle': the bundle arrives in small pieces, slower in total than the stall limit but never
+// silent for long; 'stall': half the bundle arrives, then nothing.
+let pace = null
 const gh = http.createServer((req, res) => {
   if (!up) return req.socket.destroy()
   const url = new URL(req.url, 'http://x')
@@ -64,7 +67,17 @@ const gh = http.createServer((req, res) => {
   const f = published.find((r) => r.tag === tag)?.files[name]
   if (!f) return res.writeHead(404).end()
   res.writeHead(200, { 'content-length': f.length })
-  res.end(f)
+  if (!pace || !name.endsWith('.ggpkg')) return res.end(f)
+  if (pace === 'stall') return res.write(f.subarray(0, f.length >> 1))
+  const step = Math.ceil(f.length / 8)
+  let at = 0
+  const next = () => {
+    res.write(f.subarray(at, at + step))
+    at += step
+    if (at >= f.length) res.end()
+    else setTimeout(next, 150)
+  }
+  next()
 })
 await new Promise((r) => gh.listen(0, '127.0.0.1', r))
 const port = gh.address().port
@@ -72,10 +85,11 @@ const port = gh.address().port
 const home = mkdtempSync(join(tmpdir(), 'gg-update-'))
 const keyFile = join(home, 'release-key.pem')
 writeFileSync(keyFile, key.publicPem)
-const env = { ...process.env, GG_HOME: join(home, 'opt'), GG_KEY: keyFile, GG_RELEASES: `http://127.0.0.1:${port}/releases` }
+const env = { ...process.env, GG_HOME: join(home, 'opt'), GG_KEY: keyFile, GG_RELEASES: `http://127.0.0.1:${port}/releases`, GG_STALL_MS: '500' }
 mkdirSync(env.GG_HOME)
 // Runs the updater as its own process (async, so the stand-in server above keeps answering).
-const update = (...args) =>
+const update = (...args) => updateIn(env, ...args)
+const updateIn = (env, ...args) =>
   new Promise((done) => {
     const p = spawn(process.execPath, ['pi/update.mjs', ...args], { env })
     let out = ''
@@ -111,6 +125,24 @@ await test('first start with no internet and nothing installed: says so and stop
   const r = await update()
   assert(r.code === 1 && /No internet/.test(r.out), r.out)
   up = true
+})
+
+await test('a slow download still arrives; a stalled one stops and says why', async () => {
+  published = [release('2026-11-01-slow', '2026-11-01T00:00:00Z')]
+  const other = { ...env, GG_HOME: join(home, 'slow') }
+  mkdirSync(other.GG_HOME)
+  try {
+    pace = 'stall'
+    let r = await updateIn(other)
+    assert(r.code === 1 && /download stopped/.test(r.out), r.out)
+    // 8 pieces 150 ms apart: about 1 s in all, twice the 0.5 s stall limit
+    pace = 'trickle'
+    r = await updateIn(other)
+    assert(r.code === 0 && /Installed 2026-11-01-slow/.test(r.out), r.out)
+  } finally {
+    pace = null
+    published = []
+  }
 })
 
 await test('installs the newest signed release, and the server starts from it', async () => {
