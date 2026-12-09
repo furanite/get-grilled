@@ -108,8 +108,10 @@ describe('built-in question files', () => {
       const min = chapter ? 50 : allPics ? 30 : 100
       r.levels.forEach((l: unknown[]) => expect(l.length).toBeGreaterThanOrEqual(min))
       for (const l of r.levels) for (const q of l as { img?: string }[]) if (q.img) expect(existsSync(join(dir, 'img', q.img.replace('packs/img/', ''))), q.img).toBe(true)
-      const arPath = join(dir, 'ar', f)
-      if (existsSync(arPath)) expect(mergeArabic(r.levels, readFileSync(arPath, 'utf8'), f).errors).toEqual([])
+      for (const lang of ['ar', 'ur', 'tr']) {
+        const path = join(dir, lang, f)
+        if (existsSync(path)) expect(mergeLang(r.levels, readFileSync(path, 'utf8'), `${lang}/${f}`, lang, r.modes).errors).toEqual([])
+      }
     })
   }
 })

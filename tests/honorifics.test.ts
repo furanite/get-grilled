@@ -35,9 +35,12 @@ describe('honorifics for blessed religious figures', () => {
   })
   it('the Prophet is always "حبيبنا وسيدنا النبي محمد ﷺ" in Arabic', () => {
     for (const { at, text } of ar) {
+      // The owner's ruling (2026-11-20): ﷺ also follows every pronoun for him, once the line names him in full.
+      const full = text.includes('حبيبنا وسيدنا النبي محمد ﷺ')
       for (const m of text.matchAll(/ﷺ/g)) {
         const before = text.slice(0, m.index)
-        expect(/(حبيبنا وسيدنا النبي محمد|رسول الله) $/.test(before), at).toBe(true)
+        const ok = /(حبيبنا وسيدنا النبي محمد|رسول الله|رسوله) $/.test(before) || (full && !/(محمد|النبي|الرسول|المصطفى) $/.test(before))
+        expect(ok, at).toBe(true)
       }
       const rest = text.replace(/حبيبنا وسيدنا النبي محمد ﷺ/g, '').replace(/"النبي"/g, '')
       for (const m of rest.matchAll(/(^|[\s(])النبي(?=[\s.،]|$)/g)) {
@@ -71,8 +74,10 @@ describe('honorifics for blessed religious figures', () => {
     }
   })
   it('the Prophet carries the full form in Urdu and Turkish too', () => {
-    for (const { at, text } of ur) if (text.includes('ﷺ')) expect(text, at).toContain('ہمارے حبیب اور ہمارے آقا نبیِ کریم محمد ﷺ')
-    for (const { at, text } of tr) if (text.includes('ﷺ')) expect(text, at).toMatch(/Sevgilimiz ve Efendimiz Hz\. Muhammed('\p{L}+)? ﷺ/u)
+    // A quoted formula (the shahada on the flag) keeps its own words: ﷺ right after رسول الله / Resûlullah.
+    const quoted = (t: string) => t.replace(/(رسول الله|Resûlullah) ﷺ/g, '')
+    for (const { at, text } of ur) if (quoted(text).includes('ﷺ')) expect(text, at).toContain('ہمارے حبیب اور ہمارے آقا نبیِ کریم محمد ﷺ')
+    for (const { at, text } of tr) if (quoted(text).includes('ﷺ')) expect(text, at).toMatch(/Sevgilimiz ve Efendimiz Hz\. Muhammed('\p{L}+)? ﷺ/u)
   })
   it('Urdu and Turkish never use the plural Companion sign or write honorifics out', () => {
     for (const { at, text } of [...ur, ...tr]) {
