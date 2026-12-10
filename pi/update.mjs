@@ -51,20 +51,36 @@ function pointLink(name, target) {
   renameSync(tmp, join(HOME, name))
 }
 
-/** Downloads up to `max` bytes, with a time limit; follows GitHub's redirect to its file store. */
-async function download(url, max, accept = 'application/octet-stream', ms = 120000) {
-  const res = await fetch(url, { headers: { accept, 'user-agent': 'get-grilled-pi-updater' }, redirect: 'follow', signal: AbortSignal.timeout(ms) })
-  if (!res.ok) throw new Error(`${res.status} from ${new URL(url).host}`)
-  const len = Number(res.headers.get('content-length') || 0)
-  if (len > max) throw new Error('Download is larger than allowed')
-  const parts = []
-  let got = 0
-  for await (const chunk of res.body) {
-    got += chunk.length
-    if (got > max) throw new Error('Download is larger than allowed')
-    parts.push(Buffer.from(chunk))
+/**
+ * Downloads up to `max` bytes; follows GitHub's redirect to its file store. Gives up only when no
+ * data has arrived for `stallMs` (GG_STALL_MS for tests), so a big release still arrives over a slow
+ * connection. The boot-time service has its own overall limit in systemd.
+ */
+async function download(url, max, accept = 'application/octet-stream', stallMs = Number(process.env.GG_STALL_MS) || 60000) {
+  const ctl = new AbortController()
+  let timer
+  const wait = () => {
+    clearTimeout(timer)
+    timer = setTimeout(() => ctl.abort(new DOMException('The download stalled', 'TimeoutError')), stallMs)
   }
-  return Buffer.concat(parts)
+  wait()
+  try {
+    const res = await fetch(url, { headers: { accept, 'user-agent': 'get-grilled-pi-updater' }, redirect: 'follow', signal: ctl.signal })
+    if (!res.ok) throw new Error(`${res.status} from ${new URL(url).host}`)
+    const len = Number(res.headers.get('content-length') || 0)
+    if (len > max) throw new Error('Download is larger than allowed')
+    const parts = []
+    let got = 0
+    for await (const chunk of res.body) {
+      wait()
+      got += chunk.length
+      if (got > max) throw new Error('Download is larger than allowed')
+      parts.push(Buffer.from(chunk))
+    }
+    return Buffer.concat(parts)
+  } finally {
+    clearTimeout(timer)
+  }
 }
 
 function readKey() {
@@ -110,12 +126,12 @@ function prune() {
 
 async function fromGitHub() {
   if (existsSync(HOLD)) return log(`Staying on ${versionAt('current')?.version ?? 'this version'} (chosen with use-previous). Run "update" to get the newest again.`)
-  const list = JSON.parse((await download(RELEASES, 2_000_000, 'application/vnd.github+json', 20000)).toString('utf8'))
+  const list = JSON.parse((await download(RELEASES, 2_000_000, 'application/vnd.github+json')).toString('utf8'))
   const rel = (Array.isArray(list) ? list : []).find((r) => !r.draft && /^pi-/.test(r.tag_name ?? '') && r.assets?.some((a) => a.name === 'manifest.sig'))
   if (!rel) return log('No Pi release published yet; keeping this version.')
   const asset = (name) => rel.assets.find((a) => a.name === name)?.browser_download_url
-  const manifest = await download(asset('manifest.json'), 64 * 1024, undefined, 20000)
-  const sig = (await download(asset('manifest.sig'), 1024, undefined, 20000)).toString('utf8')
+  const manifest = await download(asset('manifest.json'), 64 * 1024)
+  const sig = (await download(asset('manifest.sig'), 1024)).toString('utf8')
   await install(manifest, sig, (m) => {
     const url = asset(m.bundle.name)
     if (!url) throw new Error('Release has no bundle file')
@@ -181,7 +197,7 @@ try {
   else if (!arg) await fromGitHub()
   else throw new Error(`Unknown option ${arg}`)
 } catch (e) {
-  const msg = e?.name === 'TimeoutError' || /fetch failed|ENOTFOUND|EAI_AGAIN|ECONNREFUSED|ENETUNREACH/.test(String(e?.message) + String(e?.cause?.code)) ? 'No internet connection' : String(e?.message || e)
+  const msg = e?.message === 'The download stalled' ? 'The download stopped (no data for a minute): the internet is too slow or cut off' : e?.name === 'TimeoutError' || /fetch failed|ENOTFOUND|EAI_AGAIN|ECONNREFUSED|ENETUNREACH/.test(String(e?.message) + String(e?.cause?.code)) ? 'No internet connection' : String(e?.message || e)
   log(`${msg}. Keeping ${versionAt('current')?.version ?? 'nothing (no version installed yet)'}.`)
   // At start-up the game must still start, so a failed check is not an error; by hand it is.
   process.exitCode = arg ? 1 : versionAt('current') ? 0 : 1

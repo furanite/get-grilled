@@ -379,6 +379,8 @@ export const TR: Deep<Strings> = {
     "finalType": "Takımınızın cevabını yazın. Yalnızca sunucu görür.",
     "finalSend": "Cevabı gönder",
     "finalSent": "Gönderildi. Süre dolana kadar değiştirebilirsiniz.",
+    "voteTap": "Oy sırası sizde: takımınızın kategorisine dokunun.",
+    "voteSent": "Gönderildi. Sunucu bekleniyor…",
     "typedAnswers": "Tabletlerde yazılan cevaplar",
     "noTyped": "henüz bir şey yok",
     "teamsSent": "takım cevap gönderdi"

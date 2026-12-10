@@ -114,6 +114,9 @@ from npm, so third-party build tools never run where the signing key is.
   start-up. `getgrilled update` starts the checks again and gets the newest version.
 - **From a USB stick:** copy the three files of a release (`manifest.json`, `manifest.sig` and the
   `.ggpkg`) to a folder, then `getgrilled update-from /media/<stick>/<folder>`. Same checks.
+- **Slow internet:** a download only stops if nothing arrives for a minute, so the 44 MB release still
+  arrives over a slow line. At start-up the check gives up after 5 minutes so the game isn't held
+  back; `getgrilled update` by hand has no overall limit.
 - `getgrilled status` shows the versions, `getgrilled logs` shows what happened.
 
 ## Lock-down

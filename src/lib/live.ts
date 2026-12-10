@@ -48,11 +48,11 @@ export interface Seat {
   device: string | null
 }
 
-/** A message a team sent from its tablet (a typed final answer). */
+/** A message a team sent from its tablet (a typed final answer, or its pick in the category vote: a category id). */
 export interface TeamMsg {
   seat: string
   team: number
-  type: 'final' | 'intro'
+  type: 'final' | 'intro' | 'vote'
   text: string
   at: number
 }

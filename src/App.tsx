@@ -280,7 +280,7 @@ export default function App() {
               )}
               {!HOST_EDITION && <HostLink lang={lang} />}
               <BuzzButton t={t} lang={lang} teams={game?.teams ?? []} />
-              {liveHost && <DevicesButton t={t} lang={lang} game={game} />}
+              {liveHost && <DevicesButton t={t} lang={lang} game={game} teams={screen === 'setup' && vote ? vote.voters.filter((v) => v.kind === 'team').map((v) => v.name) : undefined} />}
               {liveHost && <SignOut t={t} />}
               {inGame && (
                 <button

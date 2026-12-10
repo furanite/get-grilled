@@ -151,13 +151,14 @@ function SeatRow({ t, lang, seat }: { t: Strings; lang: Lang; seat: Seat }) {
 }
 
 /** The host's list of team tablets and the projector: who has joined, links and QR codes, reissue and remove. */
-export function DevicesPanel({ t, lang, game, onClose }: { t: Strings; lang: Lang; game: Game | null; onClose: () => void }) {
+export function DevicesPanel({ t, lang, game, teams, onClose }: { t: Strings; lang: Lang; game: Game | null; teams?: string[]; onClose: () => void }) {
   const ref = useRef<HTMLDivElement>(null)
   useDialog(ref, onClose)
   const { seats, tally } = useHostLive()
   const audience = useHostAudience()
   const [ending, setEnding] = useState(false)
-  const names = game?.teams.map((tm) => tm.name)
+  // During the category vote there is no game yet: the vote's teams get the tablets.
+  const names = teams ?? game?.teams.map((tm) => tm.name)
   const key = names ? JSON.stringify(names) : ''
   useEffect(() => {
     void ensureSeats(names as string[])
@@ -231,7 +232,7 @@ export function DevicesPanel({ t, lang, game, onClose }: { t: Strings; lang: Lan
 }
 
 /** The Devices button in the host's top bar, with how many devices are on. */
-export function DevicesButton({ t, lang, game }: { t: Strings; lang: Lang; game: Game | null }) {
+export function DevicesButton({ t, lang, game, teams }: { t: Strings; lang: Lang; game: Game | null; teams?: string[] }) {
   const [open, setOpen] = useState(false)
   const { seats, connected } = useHostLive()
   const on = seats.filter((s) => s.online).length
@@ -241,7 +242,7 @@ export function DevicesButton({ t, lang, game }: { t: Strings; lang: Lang; game:
         <span className={`buzz-led ${connected ? 'connected' : 'lost'}`} aria-hidden="true" /> {t.live.devices}
         {seats.length > 0 && ` ${num(on, lang)}/${num(seats.length, lang)}`}
       </button>
-      {open && createPortal(<DevicesPanel t={t} lang={lang} game={game} onClose={() => setOpen(false)} />, document.body)}
+      {open && createPortal(<DevicesPanel t={t} lang={lang} game={game} teams={teams} onClose={() => setOpen(false)} />, document.body)}
     </>
   )
 }

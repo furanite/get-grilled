@@ -5,6 +5,7 @@ import { claim, deviceLink, sendFromTeam, useDeviceFeed } from '../lib/live'
 import { isFinished, turnTeam } from '../lib/game'
 import { setFavicon } from '../lib/favicon'
 import { AudienceView } from './Audience'
+import { VoteBoard, type VoteState } from './Vote'
 import { JoinCard } from './LiveAudience'
 import { Mark } from './Brand'
 import { setDocLang } from '../lib/lang'
@@ -84,6 +85,18 @@ export default function RemoteDevice({ fallbackLang }: { fallbackLang: Lang }) {
   const team = seat.kind === 'team' ? seat.index : null
   const myTurn = team !== null && game && view.screen === 'game' && !view.live && !isFinished(game) && turnTeam(game) === team
   const finalQ = team !== null && game?.final && view.screen === 'final' && game.finalState?.step === 'q'
+  // The category vote before the game: on its own turn, a team taps its pick here.
+  if (team !== null && view.screen === 'setup' && view.vote)
+    return (
+      <div className={`audience remote seat-${seat.kind}`} data-testid="device-team">
+        <header className="remote-bar" data-testid="team-bar">
+          <span className="label">{t.live.yourTeam}</span>
+          <b data-testid="team-name">{view.vote.voters[team]?.name ?? seat.name}</b>
+          {feed.status === 'lost' && <span className="pill bad">{t.live.lost}</span>}
+        </header>
+        <TeamVote t={t} lang={lang} team={team} vote={view.vote} />
+      </div>
+    )
 
   return (
     <div className={`audience remote seat-${seat.kind}`} data-testid={`device-${seat.kind}`}>
@@ -109,6 +122,43 @@ export default function RemoteDevice({ fallbackLang }: { fallbackLang: Lang }) {
         </div>
       )}
     </div>
+  )
+}
+
+/** The vote on a team tablet: the shortlist, and on this team's turn the categories can be tapped. */
+function TeamVote({ t, lang, team, vote }: { t: (typeof STRINGS)['en']; lang: Lang; team: number; vote: VoteState }) {
+  const turnAt = vote.picks.length
+  const mine = vote.voters[turnAt]?.kind === 'team' && turnAt === team
+  // Sent for this turn: wait for the host's screen to take it (the buttons come back if it doesn't arrive).
+  const [sentAt, setSentAt] = useState<number | null>(null)
+  const waiting = sentAt === turnAt
+  useEffect(() => {
+    if (!waiting) return
+    const id = setTimeout(() => setSentAt(null), 5000)
+    return () => clearTimeout(id)
+  }, [waiting])
+  return (
+    <main className="aud-main" data-testid="team-vote">
+      <VoteBoard
+        t={t}
+        lang={lang}
+        vote={vote}
+        big
+        onPick={
+          mine && !waiting
+            ? (id) => {
+                setSentAt(turnAt)
+                void sendFromTeam('vote', id).then((r) => !r.ok && setSentAt(null))
+              }
+            : undefined
+        }
+      />
+      {mine && (
+        <p className="remote-vote-help" role="status" data-testid={waiting ? 'vote-sent' : 'vote-tap'}>
+          {waiting ? t.live.voteSent : t.live.voteTap}
+        </p>
+      )}
+    </main>
   )
 }
 
