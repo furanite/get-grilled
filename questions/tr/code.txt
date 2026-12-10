@@ -101,6 +101,8 @@ Birçok öğrenci projesinde kullanılan, İtalya çıkışlı açık kaynak mik
 QR kodundaki QR'nin açılımı. :: Quick Response
 Guido van Rossum'un yarattığı ve adını bir komedi grubundan alan programlama dili. :: Python (Monty Python'dan)
 Pasaport ve ikamet yenileme gibi hizmetler için Suudi İçişleri Bakanlığı platformu. :: Absher
+=
+=
 ## 200
 Python'da print(len('hello')) ifadesinin yazdırdığı değer. :: 5
 Döngünün bir sonraki adımına atlatan anahtar kelime. :: continue
@@ -220,6 +222,8 @@ Transistör sayısının yaklaşık her iki yılda bir ikiye katlandığını s�
 Tarihleri iki haneyle saklayan sistemlerin çökeceğine dair ünlü 1999 endişesi. :: Y2K hatası (milenyum hatası)
 Bilgisayar biliminin Nobel'i olarak anılan en yüksek ödül. :: Turing Ödülü
 2016'da Go şampiyonu Lee Sedol'u yenen DeepMind programı. :: AlphaGo
+=
+=
 ## 300
 Uzak bir depoyu bilgisayarınıza kopyalayan Git komutu. :: git clone
 GitHub'da incelenen, değişikliklerinizi birleştirme isteği. :: Pull request
@@ -324,6 +328,10 @@ KAUST'un süper bilgisayarı adını bu kuştan alır. :: Shaheen (gökdoğan)
 World Wide Web'in CERN'de önerildiği yıl. :: 1989
 John Conway'in 1970'te icat ettiği hücresel otomat. :: Hayat Oyunu (Game of Life)
 Filtreler kullanan, görüntüler için tasarlanmış sinir ağı türü. :: Evrişimli sinir ağı (CNN)
+=
+=
+=
+=
 ## 400
 En seyrek kullanılan öğeyi çıkaran önbellek değiştirme politikası. :: LFU
 Aynı isteği her seferinde artan bir beklemeyle yeniden gönderme tekniği. :: Üstel geri çekilme (exponential backoff)
@@ -425,6 +433,9 @@ Kayan noktalı sayılar için IEEE standardı. :: IEEE 754
 Veritabanları ve dosya sistemlerinin hızlı disk aramaları için kullandığı ağaç. :: B-ağacı
 8 bitlik 00000001'in ikiye tümleyeni. :: 11111111
 2024 Nobel Fizik Ödülü, Hopfield ile bu yapay zekâ öncüsüne verildi. :: Geoffrey Hinton
+=
+=
+=
 ## 500
 Adı 'global regular expression print' anlamına gelen Unix komut satırı aracı. :: grep
 1986'da Pakistan'da yazılan, PC'lerde geniş çapta yayılan ilk bilgisayar virüsü. :: Brain
@@ -526,3 +537,5 @@ Tek bir hatalı süreç olan asenkron sistemde hiçbir deterministik uzlaşı al
 Leslie Lamport'un, adını bir Yunan adasından alan uzlaşı algoritması. :: Paxos
 Tekrarlanan dizgilerden sözlük kullanan, ZIP ve GIF'in arkasındaki sıkıştırma ailesi. :: Lempel–Ziv (LZ77/LZW)
 FIFO sayfa değiştirmede daha fazla çerçeve vermenin daha çok sayfa hatasına yol açtığı anomali. :: Belady anomalisi
+=
+=

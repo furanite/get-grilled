@@ -169,6 +169,37 @@ export function questionKey({ q, img }, code = false) {
 
 const digits = (s) => (s.replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x660)).match(/\d+/g) ?? []).sort().join(',')
 
+// Latin inside an Arabic-script line ("الوزن 100 N على", "الحرف A؟", "R = 10 kΩ وC = 100 µF") is wrapped in
+// Unicode isolates (LRI … PDI), so each run keeps its own left-to-right order and the punctuation around it
+// lands on the correct side. Runs of only digits ("عام 2016", "6 أيام") are left as they are.
+const LRI = '\u2066', PDI = '\u2069'
+const ARABIC_RUN_END = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/
+const LATIN_LETTER = /[A-Za-z\u00C0-\u024F\u0370-\u03FF\u2090-\u209C]/
+export function isolateLatin(s) {
+  if (!ARABIC_RUN_END.test(s) || s.includes(LRI)) return s
+  let out = '', i = 0
+  while (i < s.length) {
+    const rest = s.slice(i)
+    const m = /^[−+-]?[A-Za-z0-9\u00C0-\u024F\u0370-\u03FF\u2080-\u209C\u00B5]/.exec(rest)
+    if (!m || (i > 0 && /[A-Za-z0-9]/.test(s[i - 1]))) { out += s[i++]; continue }
+    let j = i
+    while (j < s.length && !ARABIC_RUN_END.test(s[j])) j++
+    let run = s.slice(i, j)
+    // Trim spaces, sentence punctuation and unmatched brackets or quotes from the end of the run.
+    for (;;) {
+      const opens = (run.match(/\(/g) ?? []).length, closes = (run.match(/\)/g) ?? []).length
+      if (/[\s.,;:!?«»"'“”(\[-]$/.test(run) || (run.endsWith(')') && closes > opens)) run = run.slice(0, -1)
+      else if (opens > closes) run = run.slice(0, run.lastIndexOf('('))
+      else break
+    }
+    if (LATIN_LETTER.test(run)) out += LRI + run + PDI
+    else out += run
+    i += run.length || 1
+    if (!run.length) out += s[i - 1]
+  }
+  return out
+}
+
 /** The other languages a question can carry, the field suffix each uses, and the folder its file lives in. */
 export const LANGS = { ar: 'Ar', ur: 'Ur', tr: 'Tr' }
 const LANG_NAMES = { ar: 'Arabic', ur: 'Urdu', tr: 'Turkish' }
@@ -178,6 +209,8 @@ const LANG_NAMES = { ar: 'Arabic', ur: 'Urdu', tr: 'Turkish' }
  * It has the same "## level" headings and one "Clue :: Answer" line per English question, in the same order.
  * It may start with a "name:" line (the category's name in that language) and may add the special-round
  * sections ("## tf" and so on), each with one line per English item; a section it leaves out stays English.
+ * A line that is just "=" keeps that question in English in that language.
+ * In Arabic and Urdu, Latin runs inside a line are wrapped in Unicode isolates (see isolateLatin).
  */
 export function mergeLang(levels, text, file = 'ar', lang = 'ar', modes = undefined) {
   const suf = LANGS[lang]
@@ -207,6 +240,7 @@ export function mergeLang(levels, text, file = 'ar', lang = 'ar', modes = undefi
     const nm = /^name:\s*(.+)$/.exec(line)
     if (nm && cur < 0 && !mode) { name = nm[1].trim(); return }
     if (cur < 0) { errors.push(`${at} line before any "## level" heading`); return }
+    if (line === '=' && !mode) { tx[cur].push({ same: true, at }); return }
     const parts = line.split(/(?<=^|\s)::(?=\s|$)/)
     if (parts.length !== 2 || !parts[0].trim() || !parts[1].trim()) { errors.push(`${at} needs "clue :: answer"`); return }
     ;(mode ? txModes[mode] : tx[cur]).push({ q: parts[0].trim(), a: parts[1].trim(), at })
@@ -218,8 +252,10 @@ export function mergeLang(levels, text, file = 'ar', lang = 'ar', modes = undefi
     }
     return lvl.map((qa, qi) => {
       const t = tx[li][qi]
+      if (t.same) return qa
       if (digits(qa.a) !== digits(t.a)) errors.push(`${t.at} numbers in the answer differ from the English (${qa.a}), lines may be out of step`)
-      return { ...qa, [`q${suf}`]: t.q, [`a${suf}`]: t.a }
+      const fix = lang === 'ar' || lang === 'ur' ? isolateLatin : (x) => x
+      return { ...qa, [`q${suf}`]: fix(t.q), [`a${suf}`]: fix(t.a) }
     })
   })
   let outModes = modes

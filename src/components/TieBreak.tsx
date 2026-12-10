@@ -9,6 +9,7 @@ import { CatIcon } from './Brand'
 import { sfx } from '../lib/sound'
 import { burstAt } from '../lib/fx'
 import { aOf, nameOf, qOf } from '../lib/lang'
+import { textDir } from '../lib/textdir'
 
 interface Props {
   t: Strings
@@ -111,10 +112,10 @@ export function TieBreak({ t, lang, game, setGame, onDone }: Props) {
             </>
           ) : (
             <>
-              <p className="q" dir="auto" data-testid="tie-q">
+              <p className="q" dir={textDir(item.q, lang, 'q')} data-testid="tie-q">
                 {q}
               </p>
-              <div className={`answer${st.revealed ? ' show' : HOST_EDITION ? ' peek' : ''}`} dir="auto" data-peek={t.hostOnly} data-testid="tie-a">
+              <div className={`answer${st.revealed ? ' show' : HOST_EDITION ? ' peek' : ''}`} dir={textDir(item.q, lang, 'a')} data-peek={t.hostOnly} data-testid="tie-a">
                 {a}
               </div>
               {winner === undefined && (
@@ -190,14 +191,14 @@ export function TieBreakView({ t, lang, game }: { t: Strings; lang: Lang; game: 
             <CatIcon id={item.cat.id} /> {cat}
           </span>
           {st.shown && item.q.q ? (
-            <p className="q" dir="auto" data-testid="audience-tie-q">
+            <p className="q" dir={textDir(item.q, lang, 'q')} data-testid="audience-tie-q">
               {qOf(item.q, lang)}
             </p>
           ) : (
             <p className="round-msg">{t.tb.help}</p>
           )}
           {st.revealed && item.q.a ? (
-            <div className="answer show" dir="auto" data-testid="audience-tie-a">
+            <div className="answer show" dir={textDir(item.q, lang, 'a')} data-testid="audience-tie-a">
               {aOf(item.q, lang)}
             </div>
           ) : (

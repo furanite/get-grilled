@@ -12,6 +12,7 @@ import { CatIcon } from './Brand'
 import { sfx } from '../lib/sound'
 import { burstAt } from '../lib/fx'
 import { aOf, nameOf, qOf, itemIn } from '../lib/lang'
+import { textDir } from '../lib/textdir'
 
 /** False for a second tap within half a second of the last one (a double tap), so it can't act on the next, unseen question. */
 function tapOnce(last: { current: number }): boolean {
@@ -144,10 +145,10 @@ export function Lightning({ t, lang, game, setGame, onDone, hasFinal }: Props) {
             <span className="label">
               {num(st.i + 1, lang)} {t.ofTotal} {num(list.length, lang)}
             </span>
-            <p className="q" dir="auto" data-testid="lightning-q">
+            <p className="q" dir={textDir(q, lang, 'q')} data-testid="lightning-q">
               {text}
             </p>
-            <div className={`answer${st.revealed ? ' show' : HOST_EDITION ? ' peek' : ''}`} dir="auto" data-peek={t.hostOnly} data-testid="lightning-a">
+            <div className={`answer${st.revealed ? ' show' : HOST_EDITION ? ' peek' : ''}`} dir={textDir(q, lang, 'a')} data-peek={t.hostOnly} data-testid="lightning-a">
               {ans}
             </div>
             <div className="row round-actions">
@@ -240,7 +241,7 @@ export function Final({ t, lang, game, setGame, onDone }: Props) {
               <span className="label">
                 <CatIcon id={f.cat.id} /> {cat}
               </span>
-              <p className="q" dir="auto" data-testid="final-q">
+              <p className="q" dir={textDir(f.q, lang, 'q')} data-testid="final-q">
                 {qOf(f.q, lang)}
               </p>
             </>
@@ -251,7 +252,7 @@ export function Final({ t, lang, game, setGame, onDone }: Props) {
               <p className="muted">{t.finalWrite}</p>
               <TypedFinalAnswers t={t} game={game} showText={false} />
               {HOST_EDITION && (
-                <div className="answer peek" dir="auto" data-peek={t.hostOnly}>
+                <div className="answer peek" dir={textDir(f.q, lang, 'a')} data-peek={t.hostOnly}>
                   {aOf(f.q, lang)}
                 </div>
               )}
@@ -269,7 +270,7 @@ export function Final({ t, lang, game, setGame, onDone }: Props) {
           )}
           {st.step === 'answer' && (
             <>
-              <div className="answer show" dir="auto" data-testid="final-a">
+              <div className="answer show" dir={textDir(f.q, lang, 'a')} data-testid="final-a">
                 {aOf(f.q, lang)}
               </div>
               <p className="muted">{t.finalMark}</p>

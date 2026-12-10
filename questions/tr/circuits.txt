@@ -106,6 +106,8 @@ Herhangi bir giriş 1 olduğunda 1 çıkışı veren mantık kapısı. :: OR (VE
 Girişini tersleyen mantık kapısı. :: NOT (DEĞİL, tersleyici)
 Zamanla değişen bir gerilimi ekranda gösteren alet. :: Osiloskop
 Enerjiyi elektrik alanında depolayan ve DC'yi engelleyen eleman. :: Kondansatör
+=
+=
 ## 200
 Doğru yönde bağlanması gereken, bir şeritle işaretli kondansatör. :: Elektrolitik kondansatör
 Ters kutuplanmış bir diyotun aniden yoğun iletime geçtiği gerilim. :: Kırılma (delinme) gerilimi
@@ -211,6 +213,10 @@ Yalnızca iki girişi farklı olduğunda 1 çıkışı veren mantık kapısı. :
 AC asenkron motor patentlerini 1888'de George Westinghouse'un satın aldığı mucit. :: Nikola Tesla
 Yongaların karmaşıklığı hakkındaki 1965 öngörüsünü yayımlayan kişi. :: Gordon Moore
 Elektrikli ürünler için teknik kuralları belirleyen Suudi standart kuruluşu. :: SASO
+=
+=
+=
+=
 ## 300
 Kararlı durumdaki AC devreleri analiz etmek için kullanılan karmaşık sayı yöntemi. :: Fazörler
 Karmaşık sayı olarak kondansatörün empedansı. :: 1/(jωC)
@@ -320,6 +326,9 @@ Bell Labs'te asimptotik kazanç–faz grafiklerini geliştiren mühendis. :: Hen
 KİK Enterkonneksiyonu altı ülkenin şebekelerini bağlar. Suudi Arabistan'daki sırt sırta dönüştürücüsü 60 Hz'i bu frekansa bağlar. :: 50 Hz
 Çapraz bağlı iki transistörden kurulan gevşemeli osilatör. :: Kararsız (astable) multivibratör
 Ohm'un tersten yazılışı olan 'mho' biriminin bugünkü adı. :: Siemens
+=
+=
+=
 ## 400
 Bir op-amp'in ortak mod gerilim aralığı bunları sınırlar. :: İşleyebileceği giriş gerilimlerini
 Tek bir frekansta en yüksek verim için çoğu RF güç yükseltecinde kullanılan, çevrimin yarısından azında ileten yükselteç sınıfı. :: C sınıfı
@@ -421,6 +430,9 @@ Yük akışı çalışmasında kayıpları dengeleyen bara. :: Salınım (slack)
 ro ihmal edildiğinde, kolektör direnci RC olan ortak emetörlü katın küçük sinyal gerilim kazancı. :: −gm·RC
 Hibrit-π modelinde baz giriş direnci rπ, β'nın buna bölümüdür. :: gm (geçiş iletkenliği)
 Bobin akımının her çevrim sonunda tam sıfıra ulaştığı buck dönüştürücü modu. :: Sınır (kritik) iletim modu
+=
+=
+=
 ## 500
 1954'te satışa çıkan ilk ticari transistörlü radyo. :: Regency TR-1
 Marconi'nin Atlantik ötesi ilk başarılı radyo sinyalini aldığı yıl. :: 1901
@@ -522,3 +534,5 @@ n bitlik flash ADC'deki karşılaştırıcı sayısı. :: 2ⁿ − 1
 Adım büyüklüğü Δ olan ideal bir ADC'nin niceleme gürültü gücü. :: Δ²/12
 Birinci dereceden sigma-delta modülatörde aşırı örnekleme oranının her ikiye katlanması SNR'yi yaklaşık bu kadar artırır. :: 9 dB (1.5 bit)
 Düzleştirme kondansatörlü doğrultucuların güç faktörü faz kaymasından değil, esas olarak bundan dolayı kötüdür. :: Akım bozulması (harmonikler)
+=
+=

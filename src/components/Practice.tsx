@@ -9,6 +9,7 @@ import { diagramSrc } from '../lib/diagram'
 import { creditOf } from '../lib/photos'
 import { speakClue, stopSpeaking } from '../lib/voice'
 import { aOf, nameOf, qOf } from '../lib/lang'
+import { textDir } from '../lib/textdir'
 
 interface Props {
   t: Strings
@@ -140,9 +141,9 @@ export default function Practice({ t, lang, index, custom, pools, onBack }: Prop
               <ol className="practice-review">
                 {missed.map((c, k) => (
                   <li key={k}>
-                    <span dir="auto">{qOf(c.q, lang)}</span>
+                    <span dir={textDir(c.q, lang, 'q')}>{qOf(c.q, lang)}</span>
                     <br />
-                    <i dir="auto">→ {aOf(c.q, lang)}</i>
+                    <i dir={textDir(c.q, lang, 'a')}>→ {aOf(c.q, lang)}</i>
                   </li>
                 ))}
               </ol>
@@ -172,7 +173,7 @@ export default function Practice({ t, lang, index, custom, pools, onBack }: Prop
           <span className="label">
             {num(i + 1, lang)} {t.ofTotal} {num(deck.length, lang)} · {card.cat} · {num(VALUES[card.level], lang)}
           </span>
-          <p className="q" dir="auto" data-testid="practice-q">
+          <p className="q" dir={textDir(card.q, lang, 'q')} data-testid="practice-q">
             {qText}
           </p>
           {card.q.img && (
@@ -183,7 +184,7 @@ export default function Practice({ t, lang, index, custom, pools, onBack }: Prop
           )}
           {shown ? (
             <>
-              <div className="answer show" dir="auto" data-testid="practice-a">
+              <div className="answer show" dir={textDir(card.q, lang, 'a')} data-testid="practice-a">
                 {a}
               </div>
               <div className="row">
