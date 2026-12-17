@@ -75,6 +75,11 @@ describe('Arabic question files', () => {
     const swapped = mergeArabic(en, '## 100\nاثنان :: ب\nواحد :: 1938\n## 200\nب :: ب\n## 300\nج :: ج\n## 400\nد :: د\n## 500\nه :: ه\n')
     expect(swapped.errors.join()).toMatch(/out of step/)
     expect(mergeArabic(en, 'بلا عنوان :: x\n').errors.join()).toMatch(/before any/)
+    // "=" keeps a question English in the Arabic game, and still counts as its line
+    const same = mergeArabic(en, '## 100\nواحد :: ١٩٣٨\n=\n## 200\nب :: ب\n## 300\nج :: ج\n## 400\nد :: د\n## 500\nه :: ه\n')
+    expect(same.errors).toEqual([])
+    expect(same.levels[0][1].qAr).toBeUndefined()
+    expect(same.levels[0][0].qAr).toBe('واحد')
   })
 })
 

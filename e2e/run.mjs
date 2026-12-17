@@ -636,6 +636,8 @@ try {
     const v = await page.textContent('[data-tile="0-0"] .v')
     assert(v === '١٠٠', 'numeral: ' + v)
     await openTile(page, '0-0')
+    // An Arabic clue reads right to left even when it ends with a Latin letter ("... الحرف A؟").
+    assert((await page.getAttribute('[data-testid="question"]', 'dir')) === 'rtl', 'Arabic clue is not right to left')
     await page.click('[data-judge="0-ok"]')
     await waitClosed(page)
     assert((await scores(page))[0] === '١٠٠' || (await scores(page))[0] === '٢٠٠', 'arabic score: ' + (await scores(page))[0])

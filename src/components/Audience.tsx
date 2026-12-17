@@ -26,6 +26,7 @@ import { diagramSrc } from '../lib/diagram'
 import { creditOf } from '../lib/photos'
 import { GameClock, TimerBar } from './Timer'
 import { aOf, itemIn, nameOf, namePair, qOf, setDocLang } from '../lib/lang'
+import { textDir } from '../lib/textdir'
 
 /**
  * Opens a second browser window that the host drags onto the projector.
@@ -294,11 +295,11 @@ export function AudienceView({ t, lang, theme, screen, game, live, vote, win, no
           {st?.startedAt && !st.done && q ? (
             <FitBox className="round-card" key={st.i} deps={[st.i, st.revealed, lang]}>
               <TimerBar clock={{ start: st.startedAt, total: LIGHTNING_SECS }} total={LIGHTNING_SECS} lang={lang} timeUpText={t.timeUp} big />
-              <p className="q" dir="auto" data-testid="audience-lightning-q">
+              <p className="q" dir={textDir(q, lang, 'q')} data-testid="audience-lightning-q">
                 {qOf(q, lang)}
               </p>
               {st.revealed ? (
-                <div className="answer show" dir="auto">
+                <div className="answer show" dir={textDir(q, lang, 'a')}>
                   {aOf(q, lang)}
                 </div>
               ) : (
@@ -339,7 +340,7 @@ export function AudienceView({ t, lang, theme, screen, game, live, vote, win, no
                 <span className="label">
                   <CatIcon id={f.cat.id} /> {cat}
                 </span>
-                <p className="q" dir="auto" data-testid="audience-final-q">
+                <p className="q" dir={textDir(f.q, lang, 'q')} data-testid="audience-final-q">
                   {qOf(f.q, lang)}
                 </p>
               </>
@@ -351,7 +352,7 @@ export function AudienceView({ t, lang, theme, screen, game, live, vote, win, no
               </>
             )}
             {st.step === 'answer' && (
-              <div className="answer show" dir="auto" data-testid="audience-final-a">
+              <div className="answer show" dir={textDir(f.q, lang, 'a')} data-testid="audience-final-a">
                 {aOf(f.q, lang)}
               </div>
             )}
@@ -446,7 +447,7 @@ export function AudienceView({ t, lang, theme, screen, game, live, vote, win, no
               <TileIntro t={t} clue={clue} big />
             ) : (
               <>
-                <p className="q" dir="auto" data-len={qLen(qOf(clue, lang))} data-testid="audience-question">
+                <p className="q" dir={textDir(clue, lang, 'q')} data-len={qLen(qOf(clue, lang))} data-testid="audience-question">
                   {qOf(clue, lang)}
                 </p>
                 {clue.img && (
@@ -456,7 +457,7 @@ export function AudienceView({ t, lang, theme, screen, game, live, vote, win, no
                 </div>
               )}
                 {live!.revealed ? (
-                  <div className="answer show" dir="auto" data-testid="audience-answer">
+                  <div className="answer show" dir={textDir(clue, lang, 'a')} data-testid="audience-answer">
                     {aOf(clue, lang)}
                   </div>
                 ) : (

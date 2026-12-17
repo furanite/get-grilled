@@ -107,6 +107,8 @@ Heat transfer by the bulk motion of a fluid. :: Convection
 The quantity that never decreases in an isolated system, measured in J/K. :: Entropy
 The process in which ions inside the Sun fuse hydrogen into helium. :: Nuclear fusion
 The Saudi giga-project in Tabuk Province planned to run entirely on renewable energy. :: NEOM
+Which line on this P–V diagram is an isobaric (constant pressure) process? {img:thermo-pv-processes.svg} :: A
+On this phase diagram of water, which phase is region A? {img:thermo-water-phase.svg} :: Solid (ice)
 
 ## 200
 The energy needed to raise 2 kg of water by 10 °C, roughly. :: About 84 kJ
@@ -223,6 +225,8 @@ The French physicist who discovered the Peltier effect. :: Jean Charles Athanase
 Ras Al-Khair uses both thermal desalination and this membrane method. :: Reverse osmosis
 The arrow of time is often linked to the increase of this. :: Entropy
 The radiation by which black holes slowly lose energy. :: Hawking radiation
+How much work does the gas do on the path from state 1 to state 2 of this cycle? {img:thermo-pv-cycle.svg} :: 90 kJ
+How much work W does this heat engine deliver? {img:thermo-heat-engine.svg} :: 400 kJ
 
 ## 300
 The heat exchanger type with many tubes inside a large shell. :: Shell-and-tube heat exchanger
@@ -337,6 +341,10 @@ The Austrian physicist who found the T⁴ radiation law experimentally in 1879. 
 The German physicist who discovered thermoelectricity in 1821. :: Thomas Johann Seebeck
 The 'heat death of the universe' idea follows from this law. :: Second law
 The industrial process to make ammonia that depends on high-pressure equilibrium thermodynamics. :: Haber–Bosch process
+Curves C and D are an isothermal and an adiabatic expansion from state 1. Which one is adiabatic? {img:thermo-pv-processes.svg} :: D (the steeper curve)
+What net work does the gas do in one trip around this cycle? {img:thermo-pv-cycle.svg} :: 60 kJ
+What is the thermal efficiency of this heat engine? {img:thermo-heat-engine.svg} :: 40%
+On this phase diagram of water, what is point D called? {img:thermo-water-phase.svg} :: Triple point
 
 ## 400
 The equation of state written as a power series in density. :: Virial equation of state
@@ -439,6 +447,9 @@ The dimensionless product of the Reynolds and Prandtl numbers, comparing advecti
 The Joule–Thomson coefficient of an ideal gas. :: Zero
 In a counterflow heat exchanger whose two fluids have equal heat capacity rates, the temperature difference along its length does this. :: Stays constant
 The Nusselt number for fully developed laminar flow in a tube with constant wall temperature. :: 3.66
+What is the efficiency of this Carnot cycle? {img:thermo-carnot-ts.svg} :: 62.5%
+On this phase diagram of water, what is point E called, where the liquid–vapour line ends? {img:thermo-water-phase.svg} :: Critical point
+What is the rate of heat conduction through this wall? {img:thermo-wall.svg} :: 800 W
 
 ## 500
 The French physicist whose 1908 experiments on Brownian motion won him the 1926 Nobel Prize. :: Jean Perrin
@@ -541,3 +552,5 @@ The gas liquefaction process that adds a work-producing expansion engine to the 
 The critical Rayleigh number for the onset of convection in a fluid layer with two free surfaces. :: 27π⁴/4 (about 657.5)
 The typical COP of a single-effect lithium bromide–water absorption chiller. :: About 0.7
 The engineer who derived the theory of the critical heat flux by hydrodynamic instability. :: Novak Zuber
+What net work does this Carnot cycle produce per cycle? {img:thermo-carnot-ts.svg} :: 1000 kJ
+The line between ice (A) and liquid (B) leans to the left. What happens to water's melting point as pressure rises? {img:thermo-water-phase.svg} :: It falls (decreases)

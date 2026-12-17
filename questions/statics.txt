@@ -106,6 +106,8 @@ A tall slender column fails suddenly by bending sideways. What is this called? :
 A beam fixed at one end and free at the other. :: Cantilever
 The Greek scientist who said 'Give me a place to stand and I will move the Earth.' :: Archimedes
 The point where the whole weight of a body can be taken to act. :: Centre of gravity
+What moment does the 40 N force apply about the centre of the nut? {img:statics-spanner.svg} :: 10 N·m
+Which arrow on this block is the normal force from the ramp? {img:statics-ramp.svg} :: A
 
 ## 200
 A bolt loaded so that it tends to be cut across its shank is in this. :: Shear
@@ -212,6 +214,8 @@ Moving a force along its line of action does not change its effect. What is this
 The stress state where only one principal stress is non-zero. :: Uniaxial stress
 Stress divided by strain in the linear elastic region. :: Young's modulus
 The 1940 suspension bridge failure caused by aeroelastic flutter. :: Tacoma Narrows Bridge
+What is the magnitude of the resultant R of these two perpendicular forces? {img:statics-resultant.svg} :: 10 kN
+The light beam balances on the pivot. What force F is needed? {img:statics-seesaw.svg} :: 400 N
 
 ## 300
 The total strain energy in a beam in bending is the integral of M² divided by this. :: 2EI
@@ -319,6 +323,9 @@ The test that measures impact toughness with a notched bar and pendulum. :: Char
 The test used to measure hardness with a diamond pyramid. :: Vickers hardness test
 The test that measures hardness with a steel ball and gives a number HB. :: Brinell hardness test
 The effective length factor K of a fixed–pinned column. :: About 0.7
+What is the moment of this couple of two 50 N forces? {img:statics-couple.svg} :: 20 N·m
+What is the component of the 100 N weight acting down the 30° slope? {img:statics-ramp.svg} :: 50 N
+Ignoring friction and pulley weight, what effort E holds the 800 N load in this pulley system? {img:statics-pulleys.svg} :: 200 N
 
 ## 400
 The yield criterion that predicts yield at a lower shear stress than von Mises, making it more conservative. :: Tresca
@@ -421,6 +428,9 @@ The angle a frictionless retaining wall's failure wedge makes with the horizonta
 The engineer who developed wedge theory for retaining walls in 1776. :: Charles-Augustin de Coulomb
 A suddenly applied load on an undamped elastic bar produces this many times the static stress. :: Two
 The fixed-end moment at the left end of a fixed-ended beam with a point load P at distance a from the left and b from the right. :: Pab²/L²
+To the nearest degree, what is the angle θ between R and the 6 kN force? {img:statics-resultant.svg} :: 53°
+Two cables at 30° to the ceiling hold a 500 N weight. What is the tension T in each cable? {img:statics-two-cables.svg} :: 500 N
+The block rests on the 30° ramp and is just about to slide. What is the coefficient of static friction? {img:statics-ramp.svg} :: About 0.58 (tan 30°)
 
 ## 500
 The Roman engineer whose book De Architectura described cranes and hoists. :: Vitruvius
@@ -523,3 +533,5 @@ The angle above the horizontal at which a rope drags a block on rough level grou
 A uniform ladder rests on a smooth wall and rough floor of friction μ. The smallest angle θ with the floor at which it does not slip. :: tan θ = 1/(2μ)
 In a hanging cable, the vertical component of tension at any point equals this. :: The weight of cable between that point and the lowest point
 For moving point loads on a simple span, the moment under a load is greatest when midspan bisects the distance from that load to this. :: The resultant of the loads
+Where is the centroid (x̄, ȳ) of this L-shaped area? {img:statics-centroid.svg} :: (2 m, 3 m)
+The 100 N block slides down the 30° ramp with kinetic friction coefficient 0.2. What is the net force along the slope? {img:statics-ramp.svg} :: About 32.7 N

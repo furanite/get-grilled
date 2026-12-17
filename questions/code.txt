@@ -104,6 +104,8 @@ The open-source microcontroller board from Italy used in many student projects. 
 QR in QR code stands for this. :: Quick Response
 The programming language created by Guido van Rossum and named after a comedy group. :: Python (after Monty Python)
 The Saudi Ministry of Interior platform for services like renewing passports and iqamas. :: Absher
+What does this Python slice print? {img:code-slice.svg} :: GIN
+Which lettered curve shows linear growth, O(n)? {img:code-bigo.svg} :: D
 
 ## 200
 The value printed by print(len('hello')) in Python. :: 5
@@ -224,6 +226,8 @@ The law saying that the number of transistors doubles roughly every two years. :
 The famous 1999 worry that dates stored with two digits would fail. :: Y2K bug
 The highest award in computer science, often called its Nobel Prize. :: Turing Award
 The DeepMind program that beat Go champion Lee Sedol in 2016. :: AlphaGo
+What value of total does this loop print? {img:code-loop-squares.svg} :: 30
+These operations run on an empty stack, where add pushes and remove pops. Which value is on top at the end? {img:code-add-remove.svg} :: 5
 
 ## 300
 The Git command that copies a remote repository to your machine. :: git clone
@@ -329,6 +333,10 @@ KAUST's supercomputer is named after this bird. :: Shaheen (peregrine falcon)
 The year the World Wide Web was proposed at CERN. :: 1989
 The cellular automaton invented by John Conway in 1970. :: Game of Life
 The neural network type designed for images, using filters. :: Convolutional neural network
+These operations run on an empty queue, where add enqueues and remove dequeues. Which value is at the front at the end? {img:code-add-remove.svg} :: 7
+Which lettered curve shows the running time of binary search? {img:code-bigo.svg} :: B (O(log n))
+What is a & b (bitwise AND) for these two 8-bit values? {img:code-bits.svg} :: 10000010
+In this call tree for the naive recursive fib(4), how many times is fib(1) called? {img:code-fib-tree.svg} :: 3
 
 ## 400
 The cache replacement policy that evicts the item used least often. :: LFU
@@ -431,6 +439,9 @@ The IEEE standard for floating-point numbers. :: IEEE 754
 The tree used by databases and file systems for fast disk lookups. :: B-tree
 Two's complement of 8-bit 00000001 is this. :: 11111111
 The 2024 Nobel Prize in Physics went to Hopfield and this AI pioneer. :: Geoffrey Hinton
+What count does this halving loop print? {img:code-halving.svg} :: 3
+Binary search for 72 using mid = (lo + hi) // 2. Which values are compared, in order? {img:code-binary-search.svg} :: 23, 56, 72
+What is a ^ b (bitwise XOR) for these two 8-bit values? {img:code-bits.svg} :: 01101100
 
 ## 500
 The Unix command line tool whose name means 'global regular expression print'. :: grep
@@ -533,3 +544,5 @@ The theorem that proved SAT is NP-complete in 1971. :: Cook–Levin theorem
 The consensus algorithm by Leslie Lamport, named after a Greek island. :: Paxos
 The compression family behind ZIP and GIF that uses a dictionary of repeated strings. :: Lempel–Ziv (LZ77/LZW)
 The anomaly where giving FIFO page replacement more frames causes more page faults. :: Belady's anomaly
+What does this Python list code print? {img:code-alias.svg} :: 4
+The naive fib(4) makes the 9 calls shown. How many calls in total does fib(5) make? {img:code-fib-tree.svg} :: 15
